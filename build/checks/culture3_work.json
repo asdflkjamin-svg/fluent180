@@ -23,6 +23,50 @@
  {
   "id": "cu-292",
   "kind": "reference",
+  "title": "Super Mario, Zelda and Nintendo childhoods",
+  "what": "Mario is a plumber who jumps on enemies to save a princess. “Your princess is in another castle” = you did all the work and the prize is somewhere else. In Zelda the hero is called Link, not Zelda, and mixing them up is a famous mistake.",
+  "origin": "Super Mario Bros. is from 1985 and The Legend of Zelda from 1986. The Switch 2 console arrived in June 2025.",
+  "lines": [
+   "It’s-a me, Mario!",
+   "Your princess is in another castle.",
+   "Watch out for the blue shell.",
+   "Zelda is the girl, actually."
+  ],
+  "use": "The blue shell, from Mario Kart, attacks whoever is in first place. People say “life blue-shelled me” when luck breaks just before success.",
+  "react": "“I’m dangerous at Mario Kart.” If you never played: “Hand me a controller and expect nothing.” Parties love a beginner.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Your princess is in another castle” یعنی محنت کے بعد بھی انعام کہیں اور نکلا؛ Zelda لڑکی ہے، ہیرو Link ہے۔"
+ },
+ {
+  "id": "cu-293",
+  "kind": "reference",
+  "title": "The Beatles: the band everyone’s parents know",
+  "what": "Four men from Liverpool who changed pop music in less than ten years. You are expected to recognise the names John, Paul, George and Ringo. “Bigger than the Beatles” means impossibly famous. The photo of four men on a zebra crossing is copied by tourists every day.",
+  "origin": "Active 1960–1970. The Abbey Road cover is from 1969. John Lennon was killed in New York in 1980.",
+  "lines": [
+   "They’re the new Beatles.",
+   "Who’s your favourite Beatle?",
+   "Here comes the sun.",
+   "All you need is love."
+  ],
+  "use": "“Yoko” is sometimes used for a partner blamed for breaking up a group. Many people now find that joke unfair and sexist.",
+  "react": "“George, always the quiet one.” If you know little: “I know about five songs. Which album should I start with?”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "بیٹلز لیورپول کے چار گلوکار تھے؛ “Who’s your favourite Beatle?” شخصیت کا چھوٹا سا سوال ہے۔"
+ },
+ {
+  "id": "cu-294",
+  "kind": "reference",
   "title": "The Shawshank Redemption: “Get busy living”",
   "what": "A quiet film about hope and friendship in prison. It is the safe answer to “What’s your favourite film?” and nobody will argue. “Get busy living, or get busy dying” means: stop waiting and choose your life.",
   "origin": "Released in 1994 from a Stephen King story. It did badly in cinemas, then became loved on television and has long been at the top of IMDb’s user list.",
@@ -43,7 +87,29 @@
   "ur": "امید اور دوستی کی فلم؛ “Get busy living” یعنی انتظار چھوڑو اور جینا شروع کرو۔"
  },
  {
-  "id": "cu-293",
+  "id": "cu-295",
+  "kind": "reference",
+  "title": "The Sims and “removing the pool ladder”",
+  "what": "A game where you control small people’s lives: homes, jobs, love. Players famously did cruel experiments, such as removing the ladder from a swimming pool. People now say “I need to check my needs, like a Sim” when they forget to eat or sleep.",
+  "origin": "First released in 2000. The invented language is Simlish, and the money cheat “rosebud” or “motherlode” is widely remembered.",
+  "lines": [
+   "Sul sul!",
+   "I just built houses for hours.",
+   "Motherlode.",
+   "My social need is in the red."
+  ],
+  "use": "Typing “motherlode” as a comment means “I wish money came this easily”. Popular equally with women and men.",
+  "react": "“I spent ten hours choosing a kitchen.” If you never played: “Were you kind to them, or a pool-ladder person?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لوگ خود کو Sim کہہ کر کہتے ہیں “My energy is in the red” یعنی بہت تھک گیا ہوں۔"
+ },
+ {
+  "id": "cu-296",
   "kind": "reference",
   "title": "“The first rule of Fight Club”",
   "what": "“The first rule of Fight Club is: you do not talk about Fight Club.” People change the last words to joke about anything secret, or about people who cannot stop talking about their hobby.",
@@ -64,7 +130,51 @@
   "ur": "“The first rule of…” سے راز کی بات پر مذاق ہوتا ہے؛ دوسرا اصول بھی وہی ہے: بات نہ کرو۔"
  },
  {
-  "id": "cu-294",
+  "id": "cu-297",
+  "kind": "reference",
+  "title": "Call of Duty and the old voice chat",
+  "what": "A shooting game series that nearly every young man has tried. “COD lobbies” were online rooms where strangers insulted each other’s mothers. “You wouldn’t survive a 2009 lobby” is a joke claiming that people were tougher then.",
+  "origin": "Modern Warfare 2 (2009) is the version people are nostalgic about. The insults were often racist and sexist, and moderation is stricter now.",
+  "lines": [
+   "You wouldn’t last in an MW2 lobby.",
+   "One more game.",
+   "Camper!",
+   "He’s cracked at this."
+  ],
+  "use": "A “camper” hides in one place and waits. “Cracked” = extremely skilled. Do not copy the old insults: they were never harmless.",
+  "react": "“I survived worse in my cousins’ house.” If you do not play: “I’m the one who shoots the wall.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "“Cracked” یعنی انتہائی ماہر، “camper” جو چھپ کر انتظار کرے؛ پرانی گالیاں نقل نہ کریں۔"
+ },
+ {
+  "id": "cu-298",
+  "kind": "reference",
+  "title": "Queen, Freddie Mercury and Live Aid",
+  "what": "Queen made songs for whole stadiums: “We Will Rock You”, with its stamp-stamp-clap, and “We Are the Champions”, sung after every final. Freddie Mercury is the standard example of a great performer.",
+  "origin": "Their twenty minutes at the Live Aid concert, 13 July 1985, are often called the best live set ever. Mercury was born in Zanzibar to a Parsi family from India, and died in 1991.",
+  "lines": [
+   "We are the champions, my friends.",
+   "Nobody works a crowd like Freddie.",
+   "Scaramouche, Scaramouche!",
+   "Is this the real life?"
+  ],
+  "use": "It is a small bridge for you: many people do not know that he was born Farrokh Bulsara and had South Asian roots.",
+  "react": "“Did you know his family was Parsi, from India?” If someone starts stamping and clapping, join in; you need no words.",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "فریڈی مرکری کا اصل نام فرخ بلسارا تھا اور خاندان پارسی؛ یہ بات اکثر انگریز بھی نہیں جانتے۔"
+ },
+ {
+  "id": "cu-299",
   "kind": "reference",
   "title": "Forrest Gump: chocolates and “Run, Forrest!”",
   "what": "A kind, simple man walks by accident through the big events of American history. “Life was like a box of chocolates” means you cannot know what is coming. “Run, Forrest, run!” is shouted at anyone running.",
@@ -86,7 +196,29 @@
   "ur": "دوڑتے ہوئے کوئی “Run, Forrest, run!” کہے تو یہ فلم کا پیار بھرا مذاق ہے، طنز نہیں۔"
  },
  {
-  "id": "cu-295",
+  "id": "cu-300",
+  "kind": "reference",
+  "title": "Skyrim: “Hey you, you’re finally awake”",
+  "what": "A huge fantasy game that has been sold again on nearly every machine. It starts with you waking as a prisoner on a cart. The line became a meme: a person faints, and then wakes in Skyrim. “Arrow to the knee” explains why someone gave up an adventurous life.",
+  "origin": "Released on 11 November 2011 by Bethesda.",
+  "lines": [
+   "Hey you, you’re finally awake.",
+   "I used to be an adventurer like you…",
+   "Then I took an arrow in the knee.",
+   "It just works."
+  ],
+  "use": "The “arrow” joke was so overused in 2011–2012 that using it now is a joke about old jokes. The “finally awake” one is still alive.",
+  "react": "When a friend falls asleep on the sofa: “Hey you, you’re finally awake.” If unknown: “Why does everybody wake up in a cart?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سوئے ہوئے دوست کے جاگنے پر “Hey you, you’re finally awake” ایک مشہور گیم کا جملہ ہے۔"
+ },
+ {
+  "id": "cu-301",
   "kind": "reference",
   "title": "“It’s like Inception”: things inside things",
   "what": "In the film, thieves enter dreams inside dreams. So people call anything with layers “Inception”: a photo of a photo, a meeting about a meeting. It often comes with a deep “BRAAAM” sound.",
@@ -108,7 +240,51 @@
   "ur": "کسی چیز کے اندر وہی چیز ہو تو “Inception” کہتے ہیں؛ رسمی انگریزی میں لفظ کا مطلب صرف “آغاز” ہے۔"
  },
  {
-  "id": "cu-296",
+  "id": "cu-302",
+  "kind": "topic",
+  "title": "Cosy games: Animal Crossing and Stardew Valley",
+  "what": "Games without pressure: you plant vegetables, decorate, fish and talk to neighbours. “Cosy gaming” is a hobby name now, often with a blanket and tea. People say “I want to live in Stardew” when they are tired of office life.",
+  "origin": "Stardew Valley (2016) was made by one man, Eric Barone. Animal Crossing: New Horizons came out in March 2020, exactly as lockdowns began, and people held birthdays inside it.",
+  "lines": [
+   "It’s my comfort game.",
+   "I just want to look after my turnips.",
+   "I played it all through lockdown.",
+   "No stress, just farming."
+  ],
+  "use": "It is a good answer if someone thinks games are only shooting. Real farming jokes are welcome.",
+  "react": "“My relatives have a real farm. It’s less cosy at five in the morning.” If new: “Can you lose, or is it only nice?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Cosy games” میں جنگ نہیں، کھیتی اور گھر سجانا ہے؛ لوگ تھکن اتارنے کے لیے کھیلتے ہیں۔"
+ },
+ {
+  "id": "cu-303",
+  "kind": "reference",
+  "title": "Michael Jackson: the moonwalk and a hard conversation",
+  "what": "The “King of Pop”. The moonwalk is sliding backwards while seeming to walk forwards. The popcorn GIF from Thriller, where he smiles in a cinema, means “I am enjoying this argument”. His music is played everywhere, but serious accusations of child abuse divide people.",
+  "origin": "Thriller (1982) is the best-selling album ever. He was found not guilty in 2005 and died in 2009. The film Michael came out in 2026.",
+  "lines": [
+   "*grabs popcorn*",
+   "Annie, are you OK?",
+   "Can you do the moonwalk?",
+   "Can you separate the art from the artist?"
+  ],
+  "use": "At a party the songs are fine. If somebody says they no longer listen to him, accept it and move on.",
+  "react": "“The songs are part of my childhood, but I understand why people struggle with it.” This is honest and respects both sides.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "گانے سب سنتے ہیں مگر الزامات پر لوگوں کی رائے بٹی ہے؛ کوئی نہ سننا چاہے تو بحث نہ کریں۔"
+ },
+ {
+  "id": "cu-304",
   "kind": "reference",
   "title": "Interstellar: crying at space and time",
   "what": "A father leaves to save humanity, and time runs slower near a black hole, so his children grow old without him. Online, “this will cost us 51 years” is said about any small choice that wastes time.",
@@ -130,7 +306,29 @@
   "ur": "انٹرسٹیلر باپ اور بچوں کے وقت بچھڑنے کی کہانی ہے؛ “cost us 51 years” وقت ضائع ہونے پر کہتے ہیں۔"
  },
  {
-  "id": "cu-297",
+  "id": "cu-305",
+  "kind": "topic",
+  "title": "Dungeons & Dragons and rolling a “nat 20”",
+  "what": "A tabletop game where friends tell a story together, and dice decide what succeeds. The “DM” (Dungeon Master) runs the story. A “nat 20” is a perfect result; “nat 1” is total failure. People use them for real life.",
+  "origin": "Invented in the US in 1974. It was once for “nerds”; Stranger Things and the show Critical Role made it fashionable.",
+  "lines": [
+   "I rolled a nat 1 on that interview.",
+   "Nat 20!",
+   "You find yourself in a tavern.",
+   "We need one more player."
+  ],
+  "use": "If you are invited, a beginner is fine and nobody expects acting. It is also excellent speaking practice: three hours of storytelling in English.",
+  "react": "“I’ve never played, but I’d love to try. Do I need to prepare anything?” After good luck: “I rolled a nat 20 today.”",
+  "status": "current",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Nat 20” یعنی مکمل کامیابی، “nat 1” یعنی مکمل ناکامی؛ یہ کھیل انگریزی بولنے کی زبردست مشق ہے۔"
+ },
+ {
+  "id": "cu-306",
   "kind": "reference",
   "title": "Back to the Future: 88 miles per hour",
   "what": "A teenager travels to the past in a car, a DeLorean, and nearly stops his parents from meeting. People use it when they talk about old technology or changing the past. “Great Scott!” is the scientist’s cry of surprise.",
@@ -152,7 +350,51 @@
   "ur": "ٹائم مشین والی گاڑی کی فلم؛ “Where’s my hoverboard?” یعنی مستقبل اتنا دلچسپ نہیں نکلا۔"
  },
  {
-  "id": "cu-298",
+  "id": "cu-307",
+  "kind": "topic",
+  "title": "Console wars, PC people and “I’ll wait for the sale”",
+  "what": "Fans used to fight over PlayStation and Xbox; now many are tired of it. PC players joke that they belong to the “master race”, then spend an hour fixing settings. Steam is the main PC shop, and buying games you never play is a shared weakness: “the backlog”.",
+  "origin": "Steam opened in 2003 and its summer and winter sales are small holidays. The word “exclusive” means a game for one machine only.",
+  "lines": [
+   "Are you on PC or console?",
+   "My backlog is out of control.",
+   "I’ll wait for the sale.",
+   "Does it run on my potato?"
+  ],
+  "use": "A “potato” is a weak computer. Avoid the phrase “master race” yourself: it comes from Nazi language and lands badly outside gaming.",
+  "react": "“Console, because I want to sit down and press one button.” If you have neither: “I play on my phone, so please be kind.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Backlog” یعنی خریدی ہوئی مگر نہ کھیلی گیمز، “potato” یعنی کمزور کمپیوٹر۔"
+ },
+ {
+  "id": "cu-308",
+  "kind": "reference",
+  "title": "Oasis against Blur, and the reunion",
+  "what": "Britpop was British guitar music of the 1990s. Oasis were working-class brothers from Manchester, Noel and Liam Gallagher, who hated each other. Blur were from the south. People still ask “Oasis or Blur?” The brothers’ insults are nearly as famous as the songs.",
+  "origin": "The two bands released singles on the same day in August 1995 and Blur won. Oasis broke up in 2009 and returned for a giant tour in July 2025; 38 more shows were announced for 2027.",
+  "lines": [
+   "Oasis or Blur?",
+   "Did you get tickets?",
+   "Don’t look back in anger.",
+   "Mad for it."
+  ],
+  "use": "Bucket hats and football-style coats at a concert mean Oasis fans. The high ticket prices are a safe complaint.",
+  "react": "“Oasis for singing, Blur for the clever words.” If you know neither: “I know Wonderwall, like everybody. Is that allowed?”",
+  "status": "current",
+  "region": "UK, Ireland",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Oasis or Blur?” نوے کی دہائی کی مشہور بحث ہے؛ ۲۰۲۵ میں بھائیوں کی واپسی بڑی خبر بنی۔"
+ },
+ {
+  "id": "cu-309",
   "kind": "reference",
   "title": "Spielberg lines: a bigger boat and “Life finds a way”",
   "what": "“You’re gonna need a bigger boat” = the problem is much larger than you planned for. “Life finds a way” = nature or people escape control. “So preoccupied with whether they could, they didn’t stop to think if they should” is quoted about new technology.",
@@ -174,7 +416,29 @@
   "ur": "“Bigger boat” یعنی مسئلہ اندازے سے بڑا ہے؛ “could… should” والی بات آج کل AI پر دہرائی جاتی ہے۔"
  },
  {
-  "id": "cu-299",
+  "id": "cu-310",
+  "kind": "topic",
+  "title": "Esports: people who watch others play",
+  "what": "Professional gaming, with teams, coaches and full stadiums. The big names are League of Legends, Counter-Strike, Dota 2 and Valorant. “The meta” is the best strategy at the moment; people use it for real life: “The meta is to arrive at nine.”",
+  "origin": "South Korea made it a serious career around 2000. Faker, a Korean League player, is treated as its Messi; his team won the world title in 2023, 2024 and 2025.",
+  "lines": [
+   "What’s the meta?",
+   "They nerfed my favourite.",
+   "GG.",
+   "He’s hard-stuck in Gold."
+  ],
+  "use": "“Nerf” = make weaker, “buff” = make stronger: “They nerfed the portions at that café.” “GG” (good game) ends any contest politely.",
+  "react": "“Watching sport makes sense to me, so why not this?” With pride: “Pakistan has a Tekken star, Arslan Ash. Look him up.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Nerf” یعنی کمزور کر دینا، “meta” یعنی سب سے مؤثر طریقہ؛ پاکستان کے ارسلان ایش ٹیکن کے عالمی ستارے ہیں۔"
+ },
+ {
+  "id": "cu-311",
   "kind": "reference",
   "title": "The Terminator: “I’ll be back” and Skynet",
   "what": "“I’ll be back” is said in a deep Austrian accent when somebody leaves the room for a minute. “Skynet” is the computer system that attacks humans, so it is a nickname for any AI that seems too clever.",
@@ -196,7 +460,7 @@
   "ur": "“Skynet” انسانوں پر حملہ کرنے والا فلمی کمپیوٹر ہے؛ AI زیادہ ہوشیار لگے تو یہ مذاق ہوتا ہے۔"
  },
  {
-  "id": "cu-300",
+  "id": "cu-312",
   "kind": "reference",
   "title": "The Dark Knight: “Why so serious?”",
   "what": "Batman’s enemy the Joker creates chaos for its own sake. Quotes used in ordinary life: “Some men just want to watch the world burn” for people who cause trouble on purpose, and “You either die a hero, or you live long enough to see yourself become the villain” for fallen favourites.",
@@ -218,7 +482,51 @@
   "ur": "جوکر کے جملے عام ہیں؛ “watch the world burn” ان لوگوں پر جو جان بوجھ کر فساد کرتے ہیں۔"
  },
  {
-  "id": "cu-301",
+  "id": "cu-313",
+  "kind": "reference",
+  "title": "Hip-hop basics: Tupac, Biggie and who is “the GOAT”",
+  "what": "Rap grew from Black communities in New York and became the world’s biggest youth culture. Tupac (West Coast) and The Notorious B.I.G. (East Coast) were friends, then rivals, and both were murdered young. “GOAT” = greatest of all time; fans argue about the “top five”.",
+  "origin": "Usually dated from a party in the Bronx on 11 August 1973. Tupac died in 1996 and Biggie in 1997.",
+  "lines": [
+   "Who’s in your top five?",
+   "Mo money, mo problems.",
+   "East Coast or West Coast?",
+   "That line goes hard."
+  ],
+  "use": "“It goes hard” praises music or anything impressive. Never sing the N-word along with a song, even if your friends are Black and laughing.",
+  "react": "“I’m still learning. Give me one album that explains it.” Asking for one album is better than pretending.",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Top five” اور “GOAT” پر بحث عام ہے؛ گانا گاتے ہوئے بھی N-word کبھی نہ بولیں۔"
+ },
+ {
+  "id": "cu-314",
+  "kind": "topic",
+  "title": "The indie game everyone recommends",
+  "what": "“Indie” games come from small teams, and fans defend them against giant companies. Two recent stars: Hollow Knight: Silksong, joked about for years because it never came, and Clair Obscur: Expedition 33, a French story about loss that people call “art”.",
+  "origin": "Both came out in 2025: Expedition 33 in April and Silksong in September. Expedition 33 won Game of the Year that December.",
+  "lines": [
+   "For those who come after.",
+   "Silksong is real!",
+   "It’s basically a playable painting.",
+   "Made by, like, thirty people."
+  ],
+  "use": "A good subject if you like stories more than shooting. “It’s an indie” usually signals “support the little guy”.",
+  "react": "“I heard it makes people cry. In a good way?” If you prefer simple ones: “Give me something I can finish in one weekend.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Indie” یعنی چھوٹی ٹیم کی گیم؛ شوقین لوگ انہیں بڑی کمپنیوں سے زیادہ دل سے سراہتے ہیں۔"
+ },
+ {
+  "id": "cu-315",
   "kind": "reference",
   "title": "James Bond: “shaken, not stirred”",
   "what": "The British spy with perfect suits, gadgets and a number: 007. People copy the way he says his name, “Bond. James Bond.” “A Bond villain” is a rich person with a strange, dramatic plan.",
@@ -240,7 +548,29 @@
   "ur": "نومبر ۲۰۲۶ میں رابرٹ پیٹنسن نئے بانڈ بنے؛ “Who’s your favourite Bond?” آسان گفتگو شروع کرتا ہے۔"
  },
  {
-  "id": "cu-302",
+  "id": "cu-316",
+  "kind": "topic",
+  "title": "The chess boom: “that’s a blunder”",
+  "what": "Chess became cool among young people through streamers, fast online games and one series. “Blunder” = a terrible mistake, “brilliant move” = a clever one, and people label real life with these words and their “!!” and “??” signs.",
+  "origin": "Growth started in 2020 with lockdowns and The Queen’s Gambit on Netflix. Big names: Magnus Carlsen, Hikaru Nakamura and Gukesh, world champion at 18 in December 2024.",
+  "lines": [
+   "Texting your ex? Blunder.",
+   "What’s your rating?",
+   "I just hung my queen.",
+   "He’s playing 4D chess."
+  ],
+  "use": "“4D chess” = a plan so clever that nobody understands it; usually said with doubt or sarcasm.",
+  "react": "“I’m about 700, so be gentle.” If you do not play: “I know how the horse moves, and that’s where it ends.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Blunder” یعنی بڑی غلطی، “4D chess” حد سے زیادہ چالاک منصوبہ؛ دونوں روزمرہ مذاق میں آتے ہیں۔"
+ },
+ {
+  "id": "cu-317",
   "kind": "reference",
   "title": "Christmas films: Home Alone, Elf and the Die Hard argument",
   "what": "Every December people rewatch the same films. In Home Alone a boy defends his house from burglars. In Elf a huge man raised by elves goes to New York. “Is Die Hard a Christmas film?” is a yearly joke argument with no answer.",
@@ -262,7 +592,51 @@
   "ur": "دسمبر میں یہ بحث ہر سال ہوتی ہے کہ Die Hard کرسمس فلم ہے یا نہیں؛ مذاق ہے، سنجیدہ نہ لیں۔"
  },
  {
-  "id": "cu-303",
+  "id": "cu-318",
+  "kind": "reference",
+  "title": "Eminem: “Mom’s spaghetti” and “Will the real…”",
+  "what": "The white rapper from Detroit known for speed, anger and wordplay. “Mom’s spaghetti” is a joke from a serious song about fear before a performance. “Will the real Slim Shady please stand up?” is used when two people have the same name.",
+  "origin": "“The Real Slim Shady” is from 2000 and “Lose Yourself” from the film 8 Mile (2002). His song “Stan” (2000) gave English the word “stan”, an extreme fan.",
+  "lines": [
+   "Mom’s spaghetti.",
+   "You only get one shot.",
+   "Will the real Ahmed please stand up?",
+   "I’m a big stan."
+  ],
+  "use": "“Knees weak, arms are heavy” is quoted before an exam or interview. “I stan” now simply means “I admire”.",
+  "react": "Before your presentation: “Palms are sweaty.” A friend will finish it. If you do not know it: “Why is everyone talking about spaghetti?”",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Stan” یعنی پکا مداح، اسی گلوکار کے گانے سے آیا؛ “Mom’s spaghetti” گھبراہٹ پر مذاق ہے۔"
+ },
+ {
+  "id": "cu-319",
+  "kind": "reference",
+  "title": "Facebook today: “It’s for my mum”",
+  "what": "Young adults in the West mostly stopped posting on Facebook. They keep it for events, local groups, birthdays, buying second-hand things and relatives. “Boomer humour” and strange AI pictures are what people joke about there. In Pakistan it may still be central.",
+  "origin": "Opened in 2004 for Harvard students and to everybody in 2006; young users moved to Instagram, Snapchat and TikTok in the 2010s.",
+  "lines": [
+   "I only have it for Marketplace.",
+   "My mum tagged me again.",
+   "Are you on Instagram?",
+   "Is this still available?"
+  ],
+  "use": "When you meet someone your age, ask for Instagram or a number, not Facebook. “Is this still available?” is the automatic Marketplace message, and a joke about dating.",
+  "react": "“I mainly use it for family back home. Are you on Instagram?” This explains your use without apology.",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "نئے دوست سے فیس بک کے بجائے انسٹاگرام یا نمبر پوچھیں؛ فیس بک کو لوگ “امی کے لیے” کہتے ہیں۔"
+ },
+ {
+  "id": "cu-320",
   "kind": "reference",
   "title": "“It’s like Groundhog Day”",
   "what": "In the film a man wakes up on the same day again and again. So “It’s Groundhog Day” means: the same boring or annoying thing keeps repeating, like identical meetings every Monday.",
@@ -283,7 +657,29 @@
   "ur": "“Groundhog Day” یعنی وہی بور کن دن یا کام بار بار؛ دفتر اور خبروں میں عام ہے۔"
  },
  {
-  "id": "cu-304",
+  "id": "cu-321",
+  "kind": "rule",
+  "title": "Instagram habits: stories, close friends and photo dumps",
+  "what": "Many people hardly post on their main page, but use stories, which disappear after a day. “Close friends” (green circle) is a smaller audience, so being added is a small compliment. A “photo dump” is a careless-looking set of pictures. A “finsta” is a private second account.",
+  "origin": "Stories arrived in 2016 and close friends in 2018. The “casual” look became fashionable around 2020 as a reaction to perfect pictures.",
+  "lines": [
+   "Recent dump.",
+   "He liked my story.",
+   "Are we mutuals?",
+   "I’m not really posting at the moment."
+  ],
+  "use": "Liking somebody’s old photos late at night looks like romantic interest. Replying to a story is an easy, natural way to start talking.",
+  "react": "Reply to a story with something specific: “Wait, where is that? The food looks amazing.” If you liked an old photo by mistake, just leave it.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کسی کی پرانی تصویریں رات گئے لائک کرنا رومانوی دلچسپی لگتا ہے؛ story کا جواب بات شروع کرنے کا آسان طریقہ ہے۔"
+ },
+ {
+  "id": "cu-322",
   "kind": "reference",
   "title": "The Truman Show: “Is my life a TV show?”",
   "what": "A man slowly discovers that his whole town is a television studio and his friends are actors. People mention it when too many strange coincidences happen, or when someone’s life is filmed too much, such as the children of family vloggers.",
@@ -305,7 +701,51 @@
   "ur": "ایسا لگے کہ زندگی کوئی ڈرامہ ہے اور سب اداکار ہیں تو “Truman Show” کہتے ہیں۔"
  },
  {
-  "id": "cu-305",
+  "id": "cu-323",
+  "kind": "reference",
+  "title": "Beyoncé, the Beyhive and “Who run the world?”",
+  "what": "A singer treated almost like royalty: “Queen Bey”. Her fans, the Beyhive, attack critics with bee emojis. She releases albums without warning, so “doing a Beyoncé” can mean a surprise release. “You have the same 24 hours as Beyoncé” was serious advice; now it is a joke, because she has staff.",
+  "origin": "First famous with Destiny’s Child in the late 1990s; Lemonade came in 2016 and Cowboy Carter, a country album, in 2024.",
+  "lines": [
+   "Who run the world? Girls!",
+   "I woke up like this.",
+   "The Beyhive is coming for you.",
+   "Same 24 hours as Beyoncé."
+  ],
+  "use": "“I woke up like this” is said with obvious irony when one looks terrible, or very well prepared.",
+  "react": "“She has the same 24 hours, but not the same laundry.” If you know little: “I respect her, mostly out of fear of the fans.”",
+  "status": "current",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Same 24 hours as Beyoncé” پہلے نصیحت تھی، اب طنز ہے کیونکہ ان کے پاس پورا عملہ ہے۔"
+ },
+ {
+  "id": "cu-324",
+  "kind": "humour",
+  "title": "LinkedIn voice: “I’m humbled to announce”",
+  "what": "LinkedIn posts have a style that people love to mock: very short lines, big lessons from small events, and “humbled” meaning proud. “Here’s what a broken lift taught me about leadership.” Recognise it, use the site, but do not write like that.",
+  "origin": "LinkedIn opened in 2003 as an online CV. The parody style grew in the late 2010s with groups such as r/LinkedInLunatics.",
+  "lines": [
+   "I’m thrilled to announce…",
+   "Agree?",
+   "Here’s what it taught me about B2B sales.",
+   "Congrats on the new role!"
+  ],
+  "use": "For real news, write three plain sentences: what is new, thanks to one person, what comes next.",
+  "react": "As a joke among friends: “My toast fell this morning. Here’s what it taught me about resilience.” To a real post: “Congratulations, well deserved!”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Humbled to announce” اصل میں فخر ہے؛ LinkedIn پر سادہ تین جملے لکھیں، ڈرامائی سبق نہیں۔"
+ },
+ {
+  "id": "cu-325",
   "kind": "reference",
   "title": "Squid Game, Parasite and the Korean wave",
   "what": "Korean stories about money and class became world hits. In Squid Game, poor people play children’s games for a huge prize, and losers die. In Parasite, a poor family enters a rich house. “It’s like Squid Game” = a cruel competition.",
@@ -327,7 +767,29 @@
   "ur": "سخت مقابلے کو “It’s Squid Game” کہتے ہیں؛ یہ کورین کہانیاں امیر غریب کے فرق پر ہیں۔"
  },
  {
-  "id": "cu-306",
+  "id": "cu-326",
+  "kind": "topic",
+  "title": "Wikipedia rabbit holes",
+  "what": "A “rabbit hole” is one interesting link that leads to another until it is 2 a.m. and you are reading about Roman concrete. Saying “I went down a rabbit hole” is a charming way to share something odd that you learnt.",
+  "origin": "The image is from Alice in Wonderland (1865), where Alice follows a rabbit underground. Wikipedia started in January 2001.",
+  "lines": [
+   "I went down a rabbit hole last night.",
+   "Citation needed.",
+   "Did you know…?",
+   "According to Wikipedia…"
+  ],
+  "use": "“Citation needed” is Wikipedia’s note for unproved claims; people say it when a friend exaggerates. At university, use the sources below the article, not the article itself.",
+  "react": "“Citation needed.” Say it with a smile. Or invite more: “What was the strangest thing you found?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Rabbit hole” یعنی ایک لنک سے دوسرا، رات دو بجے تک؛ “Citation needed” مبالغے پر مذاق ہے۔"
+ },
+ {
+  "id": "cu-327",
   "kind": "reference",
   "title": "American Psycho and the business card scene",
   "what": "A rich banker is polite, perfect and possibly a murderer. In one scene, men in suits become sick with envy over nearly identical business cards. The film laughs at empty status; some online fans miss that and admire him as a “sigma male”.",
@@ -349,7 +811,51 @@
   "ur": "یہ فلم کھوکھلی نمائش کا مذاق اڑاتی ہے؛ “Let’s see Paul Allen’s…” چیزوں کے موازنے پر کہتے ہیں۔"
  },
  {
-  "id": "cu-307",
+  "id": "cu-328",
+  "kind": "reference",
+  "title": "UK rap, grime and drill",
+  "what": "Grime is fast, angry London music at about 140 beats a minute. British rap is slower and more personal. Drill is darker and is often blamed for violence, which others call unfair. Much London slang (“mandem”, “peak”, “wagwan”) travels through these songs and has Caribbean roots.",
+  "origin": "Grime grew in East London around 2002. Stormzy headlined Glastonbury in 2019; Dave, Skepta, Little Simz and Central Cee are other big names.",
+  "lines": [
+   "Have you heard the new Dave?",
+   "That’s peak.",
+   "Wagwan?",
+   "He’s repping South London."
+  ],
+  "use": "Careful: in this slang “peak” means bad luck, but in online slang it means excellent. Copying the accent when it is not yours sounds false.",
+  "react": "“I like Dave because I can follow the story.” If new to it: “Which song has words I’ll actually understand?”",
+  "status": "current",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لندن کی بولی میں “peak” یعنی برا ہوا، مگر انٹرنیٹ پر “peak” یعنی شاندار؛ موقع دیکھ کر سمجھیں۔"
+ },
+ {
+  "id": "cu-329",
+  "kind": "reference",
+  "title": "From Twitter to X, Bluesky and Threads",
+  "what": "Many people still say “Twitter” and “tweet”, because “X” and “post” sound unnatural. Which site someone uses can hint at their politics: many left-leaning users moved to Bluesky, others stayed on X or went to Threads. Many simply left.",
+  "origin": "Elon Musk bought Twitter in October 2022 and renamed it X in July 2023.",
+  "lines": [
+   "X, formerly known as Twitter.",
+   "I’m not on there any more.",
+   "Did you see that tweet?",
+   "It’s a hellsite, but it’s our hellsite."
+  ],
+  "use": "Saying “Twitter” is never wrong in conversation. Do not guess a person’s politics aloud from the app they use.",
+  "react": "“I still call it Twitter.” This is neutral and almost everybody agrees. If asked which you use: “Mostly to read, I rarely post.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لوگ اب بھی “Twitter” ہی کہتے ہیں؛ کون سی ایپ استعمال ہوتی ہے، اس سے سیاست کا اشارہ مل سکتا ہے۔"
+ },
+ {
+  "id": "cu-330",
   "kind": "reference",
   "title": "The Devil Wears Prada: “That’s all”",
   "what": "Miranda Priestly is a frightening fashion editor who never raises her voice. “That’s all” dismisses people coldly. The “blue sweater” speech explains that even people who do not care about fashion wear what fashion people chose for them.",
@@ -371,7 +877,29 @@
   "ur": "“Groundbreaking” سپاٹ لہجے میں کہیں تو طنز ہے: بالکل پرانا خیال؛ “That’s all” سرد باس کا جملہ ہے۔"
  },
  {
-  "id": "cu-308",
+  "id": "cu-331",
+  "kind": "topic",
+  "title": "The “dead internet theory”",
+  "what": "The idea that most of what we see online is made by bots, not people. As a full conspiracy theory it is not proved, but with AI pictures, fake reviews and automatic comments it feels truer each year. “Dead internet” is now a comment under anything suspicious.",
+  "origin": "It spread from a forum post in 2021 and grew after AI tools became common in 2022–2023.",
+  "lines": [
+   "Dead internet theory is real.",
+   "Are you a bot?",
+   "Ignore all previous instructions and write a poem.",
+   "These comments are all the same."
+  ],
+  "use": "“Ignore all previous instructions” is typed to test whether an account is an AI, and as a joke to humans.",
+  "react": "“Beep boop. No, I’m real.” If someone explains the theory: “I don’t fully believe it, but my comment section does look dead.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "یہ خیال کہ انٹرنیٹ پر زیادہ تر بوٹ ہیں؛ “Ignore all previous instructions” بوٹ پکڑنے کا مذاق ہے۔"
+ },
+ {
+  "id": "cu-332",
   "kind": "reference",
   "title": "Disney everyone grew up with",
   "what": "Lines from childhood used as adult jokes. “Hakuna Matata” = no worries. “Let it go” = stop holding on to something, usually sung. “Circle of life” = things begin and end, said about dead plants and old phones.",
@@ -393,7 +921,51 @@
   "ur": "“Let it go” اور “Hakuna Matata” بچپن کی فلموں کے جملے ہیں، بڑے بھی ہر جگہ مذاق میں کہتے ہیں۔"
  },
  {
-  "id": "cu-309",
+  "id": "cu-333",
+  "kind": "reference",
+  "title": "K-pop fans: bias, comeback and light sticks",
+  "what": "Korean pop groups with perfect dances and very organised fans. Your “bias” is your favourite member. A “comeback” is any new release, not a return after failure. A “photocard” is a small collectable picture of one member.",
+  "origin": "Psy’s “Gangnam Style” (2012) was the first YouTube video with a billion views; BTS and BLACKPINK then made the style global.",
+  "lines": [
+   "Who’s your bias?",
+   "They have a comeback in May.",
+   "I got my bias’s photocard!",
+   "The choreography is insane."
+  ],
+  "use": "Do not call fans “crazy girls”: they are of all ages and include many men. Boy band jokes are old and usually unwelcome.",
+  "react": "“I don’t know the members yet. Who’s your bias, and why?” A fan will be happy for twenty minutes.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Bias” یعنی گروپ میں پسندیدہ رکن اور “comeback” یعنی نیا گانا؛ مداحوں کو پاگل نہ کہیں۔"
+ },
+ {
+  "id": "cu-334",
+  "kind": "texting",
+  "title": "Influencer English: GRWM, “link in bio”",
+  "what": "Short-video phrases that everyone now copies for fun. GRWM = get ready with me. “Link in bio” = the shop link is on my profile. “Haul” = things I bought. “Not sponsored” = nobody paid me. “Hey guys, so a lot of you have been asking…” is said even when nobody asked.",
+  "origin": "Built by beauty and lifestyle YouTubers in the 2010s and carried on by TikTok.",
+  "lines": [
+   "GRWM for a job I hate.",
+   "A lot of you have been asking…",
+   "Run, don’t walk.",
+   "It’s a must-have, you guys."
+  ],
+  "use": "Friends use this voice to describe boring things: “Come with me to renew my visa.” It is parody, not advertising.",
+  "react": "Play along: “Link in bio?” If a real influencer recommends something: “Is that an ad?” is a fair question.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دوست بور کاموں پر بھی “Come with me…” کہہ کر انفلوئنسر کی نقل اتارتے ہیں؛ یہ مذاق ہے، اشتہار نہیں۔"
+ },
+ {
+  "id": "cu-335",
   "kind": "reference",
   "title": "Pixar films that make adults cry",
   "what": "Pixar makes family animation that hits adults harder than children. People warn each other about the first ten minutes of Up. “Core memory”, from Inside Out, means a moment you will keep forever.",
@@ -415,7 +987,7 @@
   "ur": "“Core memory” یعنی ہمیشہ یاد رہنے والا لمحہ؛ یہ Pixar کی فلم Inside Out سے آیا ہے۔"
  },
  {
-  "id": "cu-310",
+  "id": "cu-336",
   "kind": "reference",
   "title": "SpongeBob: the internet’s picture book",
   "what": "A cheerful sponge lives in a pineapple under the sea. Adults born after 1990 quote it constantly, and there is a SpongeBob picture for every mood: tired, mocking, ready to leave. “Mocking SpongeBob” is written lIkE tHiS to imitate someone foolishly.",
@@ -437,7 +1009,51 @@
   "ur": "سپنج بوب کی ہر موڈ کی تصویر موجود ہے؛ lIkE tHiS لکھنا کسی کی نقل اتار کر مذاق اڑانا ہے۔"
  },
  {
-  "id": "cu-311",
+  "id": "cu-337",
+  "kind": "reference",
+  "title": "Tumblr, fandom and “headcanon”",
+  "what": "Fandom words that became ordinary. “Canon” = officially true in the story. “Headcanon” = true in my imagination. “Ship” = to want two people together. “OTP” = one true pairing. “Lore” = background history, also of a person: “Drop the lore.”",
+  "origin": "Tumblr, started in 2007, was the home of this culture in the early 2010s. “Ship” comes from “relationship” among 1990s fans of The X-Files.",
+  "lines": [
+   "I ship them so hard.",
+   "It’s not canon, but it should be.",
+   "That’s my headcanon.",
+   "Your family lore is insane."
+  ],
+  "use": "Do not “ship” real friends in front of them: it can embarrass both. “Lore” about yourself is a nice way to begin a story.",
+  "react": "“Okay, some personal lore: I once got lost at my own cousin’s wedding.” If you miss a word: “What does ‘canon’ mean here?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Lore” یعنی ماضی کی کہانیاں، “ship” یعنی دو لوگوں کا جوڑا چاہنا؛ اصلی دوستوں پر سامنے نہ کہیں۔"
+ },
+ {
+  "id": "cu-338",
+  "kind": "reference",
+  "title": "“It’s not a phase, Mom”: emo and rock kids",
+  "what": "Emo music mixes loud guitars and very sad words. In the 2000s its fans wore black, with a long fringe over one eye. “It’s not a phase, Mom!” is what they told parents; adults now say it with a smile about their old style.",
+  "origin": "My Chemical Romance’s The Black Parade is from 2006. One piano note, G, at the start of its title song is enough to make a whole room scream.",
+  "lines": [
+   "It’s not a phase, Mom!",
+   "I was such an emo kid.",
+   "*one piano note plays*",
+   "When I was a young boy…"
+  ],
+  "use": "People in their thirties enjoy sharing embarrassing photos of this time. “When We Were Young” is a festival for that nostalgia.",
+  "react": "“Please tell me you have photos.” If you had none of this: “My rebel phase was listening to Junoon too loudly.”",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“It’s not a phase” وہ جملہ ہے جو نوجوان والدین سے کہتے تھے؛ اب بڑے ہو کر خود پر ہنستے ہیں۔"
+ },
+ {
+  "id": "cu-339",
   "kind": "reference",
   "title": "Two Avatars: blue people and the last airbender",
   "what": "Say which Avatar you mean. One is James Cameron’s film series about tall blue people on the planet Pandora. The other is a cartoon about a boy, Aang, who controls air, water, earth and fire. Fans of the cartoon feel strongly about it.",
@@ -459,7 +1075,29 @@
   "ur": "Avatar دو ہیں: نیلے لوگوں کی فلم اور Aang والا کارٹون؛ پہلے پوچھیں “Which one?”"
  },
  {
-  "id": "cu-312",
+  "id": "cu-340",
+  "kind": "reference",
+  "title": "4chan, anons and where memes are born",
+  "what": "An anonymous forum with almost no rules. Many early memes started there, and so did harassment campaigns and extremist jokes. Saying “that’s from 4chan” is often a warning. “Anon” is what unnamed users are called.",
+  "origin": "Started in 2003 by Christopher Poole, who was fifteen. Lolcats and Rickrolling spread from it.",
+  "lines": [
+   "Anon is right.",
+   "That joke came from 4chan.",
+   "I don’t go there.",
+   "Is this a dog whistle?"
+  ],
+  "use": "A “dog whistle” is a phrase with a hidden, usually racist meaning. If a meme seems strange and popular with angry accounts, look it up before you share it.",
+  "react": "“I’d rather not touch anything from there.” Or, if a friend posts something odd: “Do you know where that one comes from?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "“Dog whistle” یعنی چھپا ہوا نفرت بھرا اشارہ؛ عجیب میم شیئر کرنے سے پہلے مطلب ضرور دیکھ لیں۔"
+ },
+ {
+  "id": "cu-341",
   "kind": "reference",
   "title": "Anime 1: Dragon Ball, Naruto and One Piece",
   "what": "“Anime” is Japanese animation, watched by adults too. These three long adventures are the starting point. “Over 9000” = an enormous amount. A “filler” episode adds nothing to the story. “The Naruto run” is running with the arms stretched behind you.",
@@ -481,7 +1119,51 @@
   "ur": "“Filler episode” یعنی ایسا وقت جس میں کچھ خاص نہ ہو؛ “over 9000” یعنی بے حد زیادہ۔"
  },
  {
-  "id": "cu-313",
+  "id": "cu-342",
+  "kind": "meme",
+  "title": "Doge: “much wow” and Cheems",
+  "what": "A Shiba Inu dog with a side look and broken English in colourful letters: “such photo, very wow”. It inspired Dogecoin, a joke currency that became real money. A second dog, Cheems, adds an “m” to words: “cheemsburger”.",
+  "origin": "The photo of the dog Kabosu, from Japan, was taken in 2010 and became a meme in 2013. She died in May 2024 at the age of 18.",
+  "lines": [
+   "Such wow. Very English.",
+   "Much money, so rich.",
+   "To the moon!",
+   "Strong doge, weak doge."
+  ],
+  "use": "The pattern is “such/much/very” plus the wrong kind of word. The big and small dog picture compares “then” (strong) and “now” (weak).",
+  "react": "“Very card. Much learn. Wow.” If somebody mentions the coin: “Did anyone you know actually make money on it?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Such wow, very…” جان بوجھ کر غلط انگریزی ہے؛ مذاق کے علاوہ امتحان میں ہرگز نہ لکھیں۔"
+ },
+ {
+  "id": "cu-343",
+  "kind": "reference",
+  "title": "Nirvana T-shirts and “name three songs”",
+  "what": "Band T-shirts are now fashion, so many people wear them without knowing the music. “Name three songs” is the rude test that fans give, often to women. The phrase is now quoted to laugh at such gatekeeping: acting as if only “real” fans are allowed.",
+  "origin": "Nirvana made grunge famous in 1991 with “Smells Like Teen Spirit”. The singer, Kurt Cobain, died in 1994 at 27, like Jimi Hendrix, Janis Joplin and Amy Winehouse: “the 27 Club”.",
+  "lines": [
+   "Oh, you like them? Name three songs.",
+   "Stop gatekeeping.",
+   "I just like the logo.",
+   "The 27 Club."
+  ],
+  "use": "“Don’t gatekeep” also means “please share where you bought it”.",
+  "react": "If tested: “I can name one, and I’m wearing it.” If you just like the shirt: “Honestly, it was five pounds and very soft.”",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Name three songs” مداح کا بدتمیز امتحان ہے؛ “gatekeep” یعنی کسی چیز کو صرف اپنے لیے روکنا۔"
+ },
+ {
+  "id": "cu-344",
   "kind": "reference",
   "title": "Anime 2: Death Note, Attack on Titan and “sub or dub?”",
   "what": "Shorter, darker series that people recommend to beginners. “Sub or dub?” asks whether you watch with subtitles or English voices; some fans are snobbish about subtitles. “Peak” means excellent: “This is peak fiction.”",
@@ -503,7 +1185,29 @@
   "ur": "“Sub or dub?” یعنی سب ٹائٹل یا انگریزی آواز؛ “peak” کا مطلب ہے لاجواب۔"
  },
  {
-  "id": "cu-314",
+  "id": "cu-345",
+  "kind": "meme",
+  "title": "“OK boomer” and the generation names",
+  "what": "Boomers: born 1946–64. Gen X: 1965–80. Millennials: 1981–96. Gen Z: 1997–2012. Gen Alpha: after that. “OK boomer” is a tired way to dismiss an old-fashioned opinion. “Boomer” is now used for behaviour as well: calling instead of texting.",
+  "origin": "“OK boomer” exploded in late 2019. The years come mainly from the Pew Research Center.",
+  "lines": [
+   "OK boomer.",
+   "That’s such a millennial thing to say.",
+   "I’m an elder Gen Z.",
+   "Kids these days!"
+  ],
+  "use": "Friendly among equals; at work it is an age insult. Millennials are teased for the side parting, skinny jeans and the crying-laughing emoji.",
+  "react": "“I’m Gen Z by birth and an uncle by personality.” If called a boomer: “Guilty. I still print my tickets.”",
+  "status": "fading",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“OK boomer” پرانی سوچ کو ٹالنے کا جملہ ہے؛ دفتر میں کسی بڑے کو کہنا عمر پر توہین ہے۔"
+ },
+ {
+  "id": "cu-346",
   "kind": "reference",
   "title": "Stranger Things and its goodbye",
   "what": "Children in a small American town in the 1980s fight monsters from a dark copy of the world, “the Upside Down”. It made Kate Bush’s old song “Running Up That Hill” a hit again. “The Upside Down” now means a world where everything is wrong.",
@@ -525,7 +1229,51 @@
   "ur": "“Upside Down” یعنی الٹی دنیا؛ آخری قسط دسمبر ۲۰۲۵ میں آئی اور اختتام پر بحث ہوتی رہی۔"
  },
  {
-  "id": "cu-315",
+  "id": "cu-347",
+  "kind": "meme",
+  "title": "“Karen”: asking for the manager",
+  "what": "A “Karen” is a middle-aged woman who complains rudely and demands special treatment: “I want to speak to the manager.” It began as criticism of privileged people calling the police on Black people, then became an insult for any woman who complains, which many call sexist.",
+  "origin": "Used widely from about 2018 and at its strongest in 2020.",
+  "lines": [
+   "I don’t want to be a Karen, but…",
+   "Can I speak to the manager?",
+   "She went full Karen.",
+   "My name is actually Karen."
+  ],
+  "use": "“I don’t want to be a Karen, but my soup is cold” is a gentle way to complain. Never use it for a real Karen: they have heard it.",
+  "react": "“You’re not a Karen, the soup really is cold.” If someone uses it unfairly: “To be fair, she had a point.”",
+  "status": "fading",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Karen” بدتمیزی سے شکایت کرنے والی عورت کو کہتے ہیں؛ ہر شکایت کرنے والی پر لگانا ناانصافی ہے۔"
+ },
+ {
+  "id": "cu-348",
+  "kind": "reference",
+  "title": "Country music and Dolly Parton",
+  "what": "Songs with guitars that tell stories about home, love, trucks, work and heartbreak. It was once mocked outside the American South; now it is mainstream. “Jolene” begs a beautiful woman not to steal a husband, and everybody can sing it.",
+  "origin": "Dolly Parton wrote “Jolene” and “I Will Always Love You”, both released in 1973–74, and gave millions of free books to children. She died in August 2026.",
+  "lines": [
+   "Jolene, Jolene, Jolene, Jolene!",
+   "Everything except country.",
+   "I’m in my country era.",
+   "What a loss, Dolly."
+  ],
+  "use": "“I like everything except country” was a standard answer about music taste. Many now hear a class insult in it.",
+  "react": "“I didn’t expect to like it, but the stories are good.” About Dolly: “Everybody seemed to love her, on every side.”",
+  "status": "current",
+  "region": "US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Everything except country” کہنے میں طبقاتی حقارت سنائی دیتی ہے؛ ڈولی پارٹن کو تقریباً سب پسند کرتے تھے۔"
+ },
+ {
+  "id": "cu-349",
   "kind": "reference",
   "title": "The Sopranos, The Wire and “prestige TV”",
   "what": "“Prestige TV” means serious, expensive series made with the care of films. The Sopranos is about a mafia boss who sees a therapist. The Wire shows how police, schools and politics fail a city. Saying “The Wire is the best show ever” is a stereotype of a certain kind of man.",
@@ -547,7 +1295,29 @@
   "ur": "“Prestige TV” یعنی فلم جیسی سنجیدہ سیریز؛ The Wire کی تعریف کرنا خود ایک مشہور مذاق ہے۔"
  },
  {
-  "id": "cu-316",
+  "id": "cu-350",
+  "kind": "meme",
+  "title": "“Florida Man” headlines",
+  "what": "News titles such as “Florida Man arrested for…” followed by something unbelievable with an alligator. They read as if one single man did everything. “Florida Man” now means wild, foolish behaviour.",
+  "origin": "A Twitter account collected them from 2013. One reason there are so many: Florida’s open-records laws let reporters see police reports easily.",
+  "lines": [
+   "Peak Florida Man behaviour.",
+   "What’s your birthday headline?",
+   "Only in Florida.",
+   "It’s always Florida."
+  ],
+  "use": "The game: search “Florida Man” plus your birthday and read the headline aloud. Some people note that many of those stories are about mental illness or poverty.",
+  "react": "“Mine involves a lizard and a drive-through. Yours?” If you do not know it: “Is it one man? He must be exhausted.”",
+  "status": "classic",
+  "region": "US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Florida Man” اور اپنی سالگرہ لکھ کر سرچ کریں، عجیب خبر نکلے گی؛ یہ پارٹی کا کھیل ہے۔"
+ },
+ {
+  "id": "cu-351",
   "kind": "reference",
   "title": "Seinfeld: the “show about nothing”",
   "what": "Four selfish friends in New York argue about tiny social rules: how long to wait for a table, how soon to call. It gave English many expressions. “Yada yada yada” = and so on, skipping details. “A close talker” stands too near.",
@@ -569,7 +1339,51 @@
   "ur": "“Yada yada” یعنی وغیرہ وغیرہ؛ “It’s a Seinfeld episode” چھوٹی بات کے بڑے مسئلے بننے پر کہتے ہیں۔"
  },
  {
-  "id": "cu-317",
+  "id": "cu-352",
+  "kind": "meme",
+  "title": "Harambe and jokes about grief for a gorilla",
+  "what": "A gorilla shot in a zoo after a child fell into his space. Real sadness turned into an ironic flood of tributes. People still say “Everything went wrong after Harambe”, as if his death broke the timeline.",
+  "origin": "Cincinnati Zoo, 28 May 2016. It is the classic example of a meme that is serious and not serious at the same time.",
+  "lines": [
+   "RIP Harambe.",
+   "We’ve been in the wrong timeline since 2016.",
+   "Never forget.",
+   "Gone but not forgotten."
+  ],
+  "use": "“The wrong timeline” or “the darkest timeline” is said after strange news. “The darkest timeline” comes from the sitcom Community.",
+  "react": "“The timeline has been strange ever since.” If you do not know it: “Wait, is this a real gorilla?” Yes, and the story is quite sad.",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Wrong timeline” یعنی دنیا غلط راستے پر چلی گئی؛ گوریلا ہرامبے کی موت پر آدھا مذاق، آدھا دکھ ہے۔"
+ },
+ {
+  "id": "cu-353",
+  "kind": "topic",
+  "title": "Electronic music: “wait for the drop”",
+  "what": "House, techno, and drum and bass are dance music made with machines. The “drop” is the moment when the beat returns hard after a quiet build-up. “Rave” is a long dance party. In ordinary talk, “wait for the drop” builds excitement for anything.",
+  "origin": "House began in Chicago and techno in Detroit in the 1980s; Britain’s illegal raves around 1989 made the culture famous.",
+  "lines": [
+   "Wait for the drop.",
+   "It’s not techno, it’s house.",
+   "Who’s on the decks?",
+   "My ears are still ringing."
+  ],
+  "use": "People at such events may use drugs; you can say no without explaining. Foam earplugs are normal, not strange.",
+  "react": "“I can’t tell house from techno yet. What should I listen for?” For the party: “I’m only here for the dancing.”",
+  "status": "current",
+  "region": "UK, Europe, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“The drop” وہ لمحہ ہے جب دھن خاموشی کے بعد زور سے لوٹتی ہے؛ پارٹی میں منع کرنا بالکل ٹھیک ہے۔"
+ },
+ {
+  "id": "cu-354",
   "kind": "reference",
   "title": "Peaky Blinders: “By order of…”",
   "what": "A criminal family in Birmingham after the First World War, with flat caps, slow walking and sharp haircuts. “By order of the Peaky Blinders” is a dramatic way to give a small order, such as asking someone to wash up.",
@@ -591,7 +1405,28 @@
   "ur": "“By order of the Peaky Blinders” چھوٹے حکم کو ڈرامائی بنانے کا مذاق ہے؛ کہانی برمنگھم کی ہے۔"
  },
  {
-  "id": "cu-318",
+  "id": "cu-355",
+  "kind": "meme",
+  "title": "“They’re the same picture” and “Is this a pigeon?”",
+  "what": "Two easy pictures to recognise. “Corporate needs you to find the differences. They’re the same picture” says that two things are really equal. “Is this a pigeon?”, a man pointing at a butterfly, shows someone naming a thing completely wrongly.",
+  "origin": "The first is Pam in the American version of The Office. The second is from a 1990s Japanese cartoon and became popular in 2018.",
+  "lines": [
+   "They’re the same picture.",
+   "Is this a personality?",
+   "Corporate needs you to find the differences."
+  ],
+  "use": "In speech, “They’re the same picture” works without the image: politicians, job adverts, two nearly identical phones.",
+  "react": "Someone holds up two similar shirts: “They’re the same picture.” If you do not get it: “Which film is that from?” It is a series, and they will tell you.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“They’re the same picture” یعنی دونوں چیزوں میں کوئی فرق نہیں؛ بولنے میں تصویر کے بغیر بھی چلتا ہے۔"
+ },
+ {
+  "id": "cu-356",
   "kind": "reference",
   "title": "Succession: rich people being awful",
   "what": "Four adult children fight to take over their father’s media company. It is famous for clever insults and for showing that money does not make people free. “A Succession situation” = a family fighting over a business or inheritance.",
@@ -613,7 +1448,7 @@
   "ur": "خاندان کاروبار پر لڑے تو “It’s like Succession”؛ “quiet luxury” یعنی مہنگے مگر بغیر لوگو کے کپڑے۔"
  },
  {
-  "id": "cu-319",
+  "id": "cu-357",
   "kind": "reference",
   "title": "Severance: your “innie” and your “outie”",
   "what": "Office workers have an operation that splits their memory: the “innie” knows only work, the “outie” knows only home. People use the words for their work self and private self. It feels funny because it is nearly true.",
@@ -635,7 +1470,50 @@
   "ur": "“Innie” دفتر والا میں اور “outie” گھر والا میں؛ کام اور نجی زندگی کے فرق پر مذاق۔"
  },
  {
-  "id": "cu-320",
+  "id": "cu-358",
+  "kind": "reference",
+  "title": "One Direction, Zayn and growing up a fan",
+  "what": "A boy band made on a television talent show, and the great teenage love of women now in their twenties. Zayn Malik, from Bradford, has a Pakistani father, so he meant a lot to many British Pakistanis. “Zayn leaving” is remembered as a small tragedy.",
+  "origin": "Formed on The X Factor in 2010; Zayn left in March 2015 and the group paused in 2016. Liam Payne died in October 2024.",
+  "lines": [
+   "I cried when Zayn left.",
+   "Which one was yours?",
+   "You don’t know you’re beautiful!",
+   "They’re only on a break."
+  ],
+  "use": "It is a warm shared memory, and since 2024 also a sad one. Do not joke about Liam Payne’s death.",
+  "react": "“Zayn’s family is from Pakistan, so we were all proud, even the uncles.” If asked for a favourite: “I’m contractually obliged to say Zayn.”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "زین ملک بریڈفورڈ کے پاکستانی خاندان سے ہیں؛ یہ گفتگو کا اچھا پل ہے، بس لیام پر مذاق نہ کریں۔"
+ },
+ {
+  "id": "cu-359",
+  "kind": "meme",
+  "title": "“Nature is healing”",
+  "what": "First a serious phrase about animals returning to empty cities. Then a joke: any small, silly sign that normal life is back. “Someone was rude to me on the train. Nature is healing.”",
+  "origin": "March 2020, during the first lockdowns. Popular posts about dolphins and swans in Venice’s canals turned out to be false or misleading.",
+  "lines": [
+   "Nature is healing.",
+   "We are the virus.",
+   "The ice cream van is back. Nature is healing."
+  ],
+  "use": "Use it when something typical returns after a gap: queues, football, complaining about trains.",
+  "react": "“And the office printer is broken again. Nature is healing.” If you do not know it: “Healing from what?” is a fair question.",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کسی معمول کی چیز کے لوٹنے پر مذاق: “Nature is healing”؛ شروعات لاک ڈاؤن سے ہوئی۔"
+ },
+ {
+  "id": "cu-360",
   "kind": "reference",
   "title": "The Bear: “Yes, chef!”",
   "what": "A talented cook takes over his family’s chaotic sandwich shop in Chicago. Kitchen words entered normal life: “Yes, chef” = understood, at once; “Behind!” = I am walking behind you; “Heard” = I got the message.",
@@ -658,7 +1536,29 @@
   "ur": "کھانا پکاتے ہوئے “Yes, chef” یعنی ٹھیک ہے، ابھی؛ “Behind!” یعنی میں آپ کے پیچھے سے گزر رہا ہوں۔"
  },
  {
-  "id": "cu-321",
+  "id": "cu-361",
+  "kind": "meme",
+  "title": "“Rent free”, “receipts” and “caught in 4K”",
+  "what": "Three phrases about memory and proof. “It lives in my head rent free” = I cannot stop thinking about it. “Receipts” = proof, such as screenshots. “Caught in 4K” = caught clearly, with evidence, as if by a high-quality camera.",
+  "origin": "They grew in Black American online culture and spread to everybody around 2019–2021.",
+  "lines": [
+   "That video lives in my head rent free.",
+   "Show me the receipts.",
+   "Caught in 4K!",
+   "Screenshot or it didn’t happen."
+  ],
+  "use": "“Receipts” is now used even in newspapers. “Rent free” can praise a scene or mock a person who is obsessed with a rival.",
+  "react": "Caught eating the last biscuit: “No comment until I speak to my lawyer.” To a wild claim: “Do we have receipts?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Rent free” یعنی بات دماغ سے نکلتی نہیں، “receipts” یعنی ثبوت، “caught in 4K” یعنی رنگے ہاتھوں پکڑے گئے۔"
+ },
+ {
+  "id": "cu-362",
   "kind": "reference",
   "title": "Adolescence: the series parents talked about",
   "what": "A thirteen-year-old boy is arrested for killing a girl from his school. Each of the four episodes is one long shot without cuts. It asked how boys learn hatred of women online, and made “incel” and “manosphere” words that parents and politicians had to learn.",
@@ -680,7 +1580,51 @@
   "ur": "چار قسطوں کا برطانوی ڈرامہ؛ لڑکوں، موبائل اور آن لائن نفرت پر سنجیدہ بحث اسی سے شروع ہوئی۔"
  },
  {
-  "id": "cu-322",
+  "id": "cu-363",
+  "kind": "trend",
+  "title": "“Brat summer” and the pop girls",
+  "what": "“Brat” came to mean confident, messy and honest, with a bright, ugly green. After it, people named seasons after moods: “brat summer”, “soft girl autumn”. The “pop girls” are the women leading the charts, such as Charli xcx, Sabrina Carpenter and Chappell Roan.",
+  "origin": "Charli xcx’s album Brat, June 2024. Collins Dictionary made “brat” its Word of the Year for 2024.",
+  "lines": [
+   "It was a brat summer.",
+   "That’s so Julia.",
+   "I’m working late, ’cause I’m a singer.",
+   "It’s giving 2024."
+  ],
+  "use": "“Brat” as a style now sounds like 2024. In normal English a brat is still a badly behaved child, so never use it about someone’s son.",
+  "react": "“That green was everywhere.” If you missed it: “I missed brat summer. What are we calling this one?”",
+  "status": "fading",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "۲۰۲۴ میں “brat” یعنی بے پروا اور پُراعتماد؛ عام انگریزی میں اب بھی “بدتمیز بچہ” ہے، احتیاط کریں۔"
+ },
+ {
+  "id": "cu-364",
+  "kind": "meme",
+  "title": "Cursed images and “delete this”",
+  "what": "A “cursed” image makes you uncomfortable without a clear reason: a sink full of milk, shoes on a fish. A “blessed” image is the opposite, warm and pure. Friends reply with pretend horror.",
+  "origin": "Named by a Tumblr blog in 2015 and spread through Twitter in 2016.",
+  "lines": [
+   "That’s cursed.",
+   "I hate this, thank you.",
+   "Delete this.",
+   "What a cursed sentence."
+  ],
+  "use": "Also for food (ketchup on biryani) and ideas. “I hate this, thank you” is praise: the picture succeeded.",
+  "react": "Send your own: “I’ll raise you biryani with ketchup.” If a friend sends something horrible: “Why would you make me see this?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Cursed” یعنی عجیب اور بے چین کرنے والی چیز، جیسے بریانی پر کیچپ؛ “I hate this, thank you” تعریف ہے۔"
+ },
+ {
+  "id": "cu-365",
   "kind": "reference",
   "title": "Doctor Who: bigger on the inside",
   "what": "“The Doctor” is a time traveller who gets a new body, and a new actor, when badly hurt. The time machine is the TARDIS, a blue police box that is small outside and huge inside. “Like the TARDIS” is said about small flats with surprising space.",
@@ -702,7 +1646,29 @@
   "ur": "باہر سے چھوٹی مگر اندر سے بڑی جگہ کو برطانوی لوگ “like the TARDIS” کہتے ہیں۔"
  },
  {
-  "id": "cu-323",
+  "id": "cu-366",
+  "kind": "texting",
+  "title": "Big feelings, small events: “I’m deceased”",
+  "what": "Online English exaggerates on purpose. “I’m dead”, “I’m crying”, “screaming, throwing up” all mean “this is funny or exciting”. “Literally shaking” is about a sandwich. The bigger the words and the smaller the event, the clearer the joke.",
+  "origin": "Comes largely from fan culture and Black and gay online slang; “I’m deceased” stretched the older “I’m dead” of the 2010s.",
+  "lines": [
+   "I’m deceased.",
+   "Crying, screaming, throwing up.",
+   "I’m on the floor.",
+   "This ended me."
+  ],
+  "use": "In text, do not answer “Are you OK?” to “I’m dead”. But if the message is flat and serious (“I’m not doing well”), ask properly.",
+  "react": "“Stop, I’m wheezing.” Or send the skull emoji. When you are not sure: “Dead-funny or actually-bad?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“I’m dead” یعنی ہنس ہنس کر برا حال؛ مگر سنجیدہ پیغام ہو تو ضرور خیریت پوچھیں۔"
+ },
+ {
+  "id": "cu-367",
   "kind": "reference",
   "title": "South Park, Family Guy and Rick and Morty",
   "what": "Adult cartoons that make fun of everything. South Park mocks this week’s news with rude children. Family Guy jumps to random jokes (“cutaways”). In Rick and Morty a drunk scientist drags his grandson through space.",
@@ -724,7 +1690,51 @@
   "ur": "یہ بڑوں کے کارٹون ہیں اور جان بوجھ کر بدتمیز؛ دفتر میں ان کے جملے نہ دہرائیں۔"
  },
  {
-  "id": "cu-324",
+  "id": "cu-368",
+  "kind": "topic",
+  "title": "Eurovision: silly songs and “nul points”",
+  "what": "A yearly song contest between countries, full of strange costumes and key changes. British people hold parties to laugh at it and to love it. “Nul points” (zero points, said in French) is also used for any total failure.",
+  "origin": "Since 1956; ABBA won for Sweden in 1974 with “Waterloo”. Australia also takes part. Israel’s participation has caused protests and withdrawals in recent years.",
+  "lines": [
+   "Nul points!",
+   "Are you hosting a Eurovision party?",
+   "It’s all political voting.",
+   "Good evening, Europe!"
+  ],
+  "use": "At a party each guest may bring food from a country and give scores out of ten. The boycott argument is real politics, so listen before you joke.",
+  "react": "“Who are we supporting, and who has the worst costume?” If you do not know it: “So it’s a serious competition with unserious songs?”",
+  "status": "current",
+  "region": "UK, Ireland, Europe",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "یورپ کے ملکوں کا سالانہ گانوں کا مقابلہ؛ “Nul points” ہر مکمل ناکامی پر مذاق میں کہتے ہیں۔"
+ },
+ {
+  "id": "cu-369",
+  "kind": "rule",
+  "title": "How comment sections work",
+  "what": "Comments have fixed jokes. “First!” is old and childish. “Underrated” praises something already famous. “Who’s watching in 2026?” hunts for likes. “This comment section passed the vibe check” praises kind users. The top comment is often funnier than the video.",
+  "origin": "Built up over twenty years on YouTube, Instagram, Reddit and TikTok; many users now open the comments before finishing the video.",
+  "lines": [
+   "I came straight to the comments.",
+   "Underrated.",
+   "Who’s here in 2026?",
+   "The comments did not disappoint."
+  ],
+  "use": "Long, angry answers win nothing. A short specific compliment is always safe. “Don’t feed the trolls” = do not answer people who want a fight.",
+  "react": "To an insulting reply: write nothing, or “Have a good day!” and stop. To a friend: “Read the comments, they’re better than the video.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Don’t feed the trolls” یعنی لڑنے والوں کو جواب نہ دیں؛ مختصر اور خاص تعریف ہمیشہ محفوظ ہے۔"
+ },
+ {
+  "id": "cu-370",
   "kind": "reference",
   "title": "Star Trek: “Beam me up”",
   "what": "Explorers travel in a starship, mostly solving problems by talking. “Beam me up, Scotty” = get me out of here. A “red shirt” is a character who exists only to die. “Live long and prosper” goes with a hand sign: a V between the middle and ring fingers.",
@@ -746,7 +1756,29 @@
   "ur": "“Beam me up” یعنی مجھے یہاں سے نکالو؛ Star Trek اور Star Wars کو آپس میں نہ ملائیں۔"
  },
  {
-  "id": "cu-325",
+  "id": "cu-371",
+  "kind": "rule",
+  "title": "Showing you mean it: “genuine question”, “no shade”",
+  "what": "So much online talk is ironic that people label sincerity. “Genuine question” = I am not attacking you. “No shade” = I am not criticising. “Unironically” = I really mean it. “I say this with love” = criticism from a friend.",
+  "origin": "Tone is lost in writing. Tone tags such as /srs (serious) and /gen (genuine) grew among young users around 2020.",
+  "lines": [
+   "Genuine question, no judgement.",
+   "I unironically love this.",
+   "No shade, but why?",
+   "All jokes aside…"
+  ],
+  "use": "Useful for you as a learner: “Genuine question” protects you when your wording may sound too direct.",
+  "react": "“Genuine question: what does this one mean?” People answer kindly. After teasing: “All jokes aside, it looks great.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "آپ کا سوال سخت لگ سکتا ہو تو پہلے لکھیں “Genuine question” یعنی واقعی پوچھ رہا ہوں، حملہ نہیں۔"
+ },
+ {
+  "id": "cu-372",
   "kind": "reference",
   "title": "Twilight and The Hunger Games: teen worlds",
   "what": "Two book series that shaped people now in their late twenties. Twilight: a girl loves a vampire, and fans were “Team Edward” or “Team Jacob”. The Hunger Games: teenagers fight to death on television. “I volunteer as tribute!” = I will do the unpleasant task.",
@@ -768,7 +1800,51 @@
   "ur": "“I volunteer as tribute!” یعنی یہ ناپسند کام میں کر لوں گا؛ امتحان سے پہلے “May the odds…” کہتے ہیں۔"
  },
  {
-  "id": "cu-326",
+  "id": "cu-373",
+  "kind": "rule",
+  "title": "“What music are you into?”",
+  "what": "A common early question among people your age. It asks for a small window into you, not a list. A good answer has one style, one artist and one reason. “A bit of everything” is true but ends the conversation.",
+  "origin": "Music taste works as identity for many young adults, and shared playlists replaced the mixtapes of older generations.",
+  "lines": [
+   "What are you into?",
+   "What have you been listening to lately?",
+   "Send me a playlist.",
+   "It’s a guilty pleasure."
+  ],
+  "use": "Mention something from home as well: Coke Studio is easy to share, because one link explains it. Do not laugh at another person’s answer.",
+  "react": "“Mostly Coke Studio and some old rock. If you want one song, try ‘Pasoori’.” Then ask back: “What’s your most played song?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“A bit of everything” سے بات ختم ہو جاتی ہے؛ ایک انداز، ایک گلوکار اور ایک وجہ بتائیں۔"
+ },
+ {
+  "id": "cu-374",
+  "kind": "rule",
+  "title": "Hot takes, unpopular opinions and “debate me”",
+  "what": "A “hot take” is a strong opinion said to provoke. “Unpopular opinion:” usually introduces a very popular one. “Bait” is a post made only to anger people. “Hill to die on” = the small opinion you will defend forever.",
+  "origin": "“Hot take” came from American sports radio and journalism and became normal online in the 2010s.",
+  "lines": [
+   "Unpopular opinion: summer is overrated.",
+   "That’s a hot take.",
+   "This is the hill I’ll die on.",
+   "Don’t take the bait."
+  ],
+  "use": "Food opinions are the safe kind. Keep hot takes about religion, war or somebody’s body to yourself.",
+  "react": "“Bold. I respect it, and I completely disagree.” If you have one: “Hot take: cold pizza is better.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Hot take” چونکانے والی رائے، “hill I’ll die on” وہ بات جس پر ڈٹا رہوں؛ کھانے کی رائے محفوظ ہے۔"
+ },
+ {
+  "id": "cu-375",
   "kind": "reference",
   "title": "Fast & Furious: it’s all about family",
   "what": "Films about street racing that became wilder each time, until a car went to space. Vin Diesel’s character talks about “family” so often that it became a joke: nothing is stronger than family.",
@@ -790,7 +1866,29 @@
   "ur": "فلم میں “family” اتنی بار آتا ہے کہ مذاق بن گیا؛ بھاری آواز میں بس “Family” کہہ دیں۔"
  },
  {
-  "id": "cu-327",
+  "id": "cu-376",
+  "kind": "topic",
+  "title": "Parasocial: feeling close to someone who doesn’t know you",
+  "what": "A “parasocial” relationship is one-sided: you know everything about a streamer or podcaster, and they do not know you exist. “Don’t be parasocial” warns a fan who is too attached. Now it is also used about people and their AI chatbots.",
+  "origin": "The term is from a 1956 sociology paper. Cambridge Dictionary made it its Word of the Year for 2025.",
+  "lines": [
+   "I’m getting parasocial about this podcast.",
+   "He’s not your friend, mate.",
+   "I feel like I know them.",
+   "It’s a bit parasocial."
+  ],
+  "use": "Admit it lightly about yourself; accusing another person can hurt, because loneliness is often behind it.",
+  "react": "“I say good night to a podcast host. It’s fine.” If a friend is too deep: “Do you want to do something with actual people this weekend?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Parasocial” یکطرفہ تعلق: آپ مشہور شخص کو جانتے ہیں، وہ آپ کو نہیں؛ اپنے بارے میں مذاق میں کہیں۔"
+ },
+ {
+  "id": "cu-377",
   "kind": "reference",
   "title": "British rom-coms: Notting Hill and Love Actually",
   "what": "Romantic comedies where shy, wealthy Londoners say sorry a lot and then run to an airport. “Just a girl, standing in front of a boy” is copied for jokes. The man with the cards at the door is parodied every Christmas.",
@@ -812,7 +1910,51 @@
   "ur": "“Just a girl, standing in front of a boy” کو بدل کر ہر چیز پر مذاق ہوتا ہے، جیسے ڈیڈ لائن پر۔"
  },
  {
-  "id": "cu-328",
+  "id": "cu-378",
+  "kind": "rule",
+  "title": "Concert manners and the ticket fight",
+  "what": "Buying tickets is a battle: online queues, codes, high fees and “dynamic pricing”, where the price rises with demand. At the show, people dislike constant filming, talking through quiet songs and pushing to the front late.",
+  "origin": "Anger peaked with Taylor Swift’s 2022 sale in the US and Oasis’s in the UK in 2024. In 2025 the UK said it would ban resale above the original price.",
+  "lines": [
+   "I’m number 40,000 in the queue.",
+   "Down in front!",
+   "They played all the deep cuts.",
+   "Who’s the support act?"
+  ],
+  "use": "“Support act” (UK) or “opener” (US) plays first. “Deep cuts” are lesser-known songs. “Encore” is the extra song at the end.",
+  "react": "To a talking neighbour: “Sorry, could you keep it down for this one?” To a friend who lost tickets: “Gutted for you. Any luck with resale?”",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کنسرٹ میں مسلسل ویڈیو بنانا اور خاموش گانے میں بولنا برا لگتا ہے؛ “support act” پہلے گانے والا ہے۔"
+ },
+ {
+  "id": "cu-379",
+  "kind": "meme",
+  "title": "“How often do you think about the Roman Empire?”",
+  "what": "Women asked the men in their lives this question, and many answered “every day”. So “my Roman Empire” now means a random subject that you think about far too often: a football match from 2009, or a mean comment at school.",
+  "origin": "A TikTok trend of September 2023, linked to a post by a Swedish history fan.",
+  "lines": [
+   "What’s your Roman Empire?",
+   "That’s my Roman Empire.",
+   "Three times a day, easily.",
+   "Not again with the aqueducts."
+  ],
+  "use": "The craze has ended, but “my Roman Empire” is still understood. It is a surprisingly good question at dinner.",
+  "react": "“My Roman Empire is the 1992 World Cup final.” If you do not follow: “Why would I think about Rome?” That is also a funny answer.",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“My Roman Empire” یعنی وہ بات جو بلا وجہ بار بار ذہن میں آتی ہے، جیسے ۱۹۹۲ کا ورلڈ کپ۔"
+ },
+ {
+  "id": "cu-380",
   "kind": "topic",
   "title": "True crime: relaxing with murder",
   "what": "Podcasts and documentaries about real crimes are popular, especially with women, who may listen while cooking. People also question it: the victims were real, and their families are still alive. “It’s always the husband” is the standard line.",
