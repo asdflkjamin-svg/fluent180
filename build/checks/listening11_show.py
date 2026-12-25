@@ -4,7 +4,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 for s in sys.argv[2:]:
     v, _, r = s.partition(":")
     a, b = map(int, r.split("-")) if r else (0, 420)
-    f = sorted(glob.glob(f"{sys.argv[1]}/{glob.escape(v)}.*.json3"), key=lambda p: ("orig" in p))
+    f = sorted(glob.glob(f"{sys.argv[1]}/{glob.escape(v)}.*.json3"), key=lambda p: ("orig" not in p))
     i = json.load(open(f"{sys.argv[1]}/{v}.info.json", encoding="utf8"))
     print(f"\n#### {s} | {i['channel']} | {i['title']} | {i['upload_date']} | {i['duration']}s | embed {i.get('playable_in_embed')} | manual subs {[k for k in (i.get('subtitles') or {}) if k.startswith('en')]}")
     if not f: print("no captions"); continue
