@@ -51,3 +51,16 @@ def save(new):
         if not 80 <= n <= 120:
             print(x["id"], "summary has", n, "words")
     print("saved", len(items), "lessons")
+
+
+def gutenberg(number, first, last):
+    """The passage of a Project Gutenberg text from the words `first` to the words `last` (both included), one paragraph per block."""
+    import re
+    import urllib.request
+    page = urllib.request.urlopen(f"https://www.gutenberg.org/cache/epub/{number}/pg{number}.txt", timeout=90).read().decode("utf-8-sig")
+    text = page.replace("\r", "")
+    text = re.sub(r"\[(?:Illustration|Picture)[^\]]*\]", "", text).replace("_", "")
+    paras = [" ".join(p.split()) for p in re.split(r"\n\s*\n", text)]
+    text = "\n\n".join(p for p in paras if p)
+    a = text.index(first)
+    return text[a:text.index(last, a) + len(last)]
