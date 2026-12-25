@@ -504,12 +504,11 @@
     ]
    },
    {
-    "q": "Which size of bed fits in the main bedroom? (NO MORE THAN TWO WORDS)",
+    "q": "Complete the form. The owner's counter-offer: £____",
     "answers": [
-     "king size",
-     "king-size",
-     "kingsize",
-     "king"
+     "77,731",
+     "77731",
+     "£77,731"
     ]
    },
    {
@@ -528,18 +527,18 @@
   ],
   "shadow": [
    "What is it that you love so much about it?",
-   "It instantly puts a smile on my face.",
+   "Instantly puts a smile on my face.",
    "What would you like to offer?",
-   "Get some furniture in.",
-   "How are you feeling about it?",
+   "I just want to get in there.",
+   "She's meeting you in the middle, basically.",
    "You've just bought a house in Spain.",
-   "You've got yourself a deal."
+   "You have got yourself a deal."
   ],
-  "summary": "A British couple visit a small villa on the Spanish coast with a television presenter. They like the fireplace, the light and the view from the roof, and they can already picture their bed in the main room. Then the friendly walk becomes business. The house is empty, so they suggest paying less than the owner wants, and the presenter calls the agent to explain why. There is a nervous wait. The answer is no, but it comes with a very exact new figure, about halfway between the two. The buyers agree at once, and the last minute is full of thanks, surprise and relief.",
+  "summary": "A British couple visit a small villa on the Spanish coast with a television presenter. They like the fireplace, the light and the view from the roof, and they can already picture their own bed in the main room. Then the friendly walk becomes business. The house is empty, so they suggest paying less than the owner wants, and the presenter calls the agent to explain why. There is a nervous wait. The answer is no, but it comes with a very exact new figure, about halfway between the two. The buyers agree at once, and the last minute is full of thanks, surprise and relief.",
   "accent_notes": [
    "This is IELTS section 1 in real life: two or three people arrange something, and you need facts, numbers and names. The tour is chatty; the business starts at about 2:20.",
    "Listen for the pattern before each fact: 'on the market for', 'two bathrooms, one of which is', 'come back with a counter-offer of'.",
-   "British numbers run together. The first offer is said as 'seventy-five and a half thousand' or 'seventy-five five hundred'. The automatic captions write these prices wrongly, so trust your ears.",
+   "British numbers run together. The first offer is 'seventy-five and a half thousand' (£75,500). The automatic captions write these prices wrongly, so trust your ears.",
    "Estate-agent language is a code. 'A bit of TLC' means repairs, and 'needs attention' means that money is needed.",
    "Southern and northern English mix here. Watch 'love', 'much', 'come' with a deeper vowel from northern speakers, and T lost at the end of 'great', 'got', 'market'.",
    "'It's not good, but it's not bad' uses a pause to build suspense. The falling voice prepares you for bad news before the words do."
@@ -703,7 +702,7 @@
   "shadow": [
    "How long have you been married?",
    "Do you live together?",
-   "I've only popped out.",
+   "I'll pop out.",
    "Let's have a quick one.",
    "I didn't even come out.",
    "You might as well come out.",
@@ -716,7 +715,7 @@
    "T in the middle is a catch in the throat: 'pop ou' for 'out', 'bi' for 'bit'.",
    "The joke lives in the stress. 'I'm OUT' is normal, but 'out OUT', with the second word longer and lower, is a different activity. English repeats a word to mean 'the real kind': 'Do you like him, or LIKE him?'",
    "He slows down before the important line ('Look at me...') and lets the audience finish the idea. The pause is part of the grammar.",
-   "Adult language: he uses one of the strongest English swear words near the start. Recognise it, but do not copy it."
+   "Adult language: strong swearing, especially when he questions the couple near the start. The automatic captions leave it out."
   ],
   "speak": "Speak for 60 seconds: tell the story of a time when a small plan became a long day or night. Use 'I only popped out for...', 'five hours later' and 'before I knew it'."
  },
@@ -882,7 +881,7 @@
    "Turning back to the start is okay.",
    "Slipping over is very common.",
    "Stay together as a group.",
-   "Just take photos and enjoy the view.",
+   "Just take photos, enjoy the view.",
    "Leave no trace.",
    "Pack a headtorch."
   ],
@@ -1456,7 +1455,7 @@
   },
   "source": {
    "name": "LibriVox (read by Kristin G.)",
-   "page": "https://librivox.org/hans-christian-andersen-fairytales-and-short-stories-volume-5-1858-to-1862-by-hans-christian-andersen/",
+   "page": "https://librivox.org/hans-christian-andersen-fairytales-and-short-stories-volume-5-1860-to-1865-by-hans-christian-andersen/",
    "licence": "public domain"
   },
   "prepare": [
@@ -2151,7 +2150,7 @@
    "Something will probably happen in the summer."
   ],
   "shadow": [
-   "How are you feeling about this fight?",
+   "Talk to me about this fight.",
    "Everything now is just about the fight.",
    "You know what I mean?",
    "He doesn't make it past the third, lad.",
@@ -2525,9 +2524,9 @@
   ],
   "shadow": [
    "Don't be sick.",
-   "Is that you on the wall?",
+   "Get them out.",
    "They're in the cupboard there.",
-   "This is a new carpet.",
+   "This is new carpet.",
    "There's something burning in here.",
    "I'll sort this out.",
    "Don't talk to my wife like that again."
@@ -2700,7 +2699,7 @@
   "shadow": [
    "What is it that the library does for you?",
    "No prior knowledge is required.",
-   "Pause this video and take a look.",
+   "Our friendly staff help everyone.",
    "Please don't feel overwhelmed.",
    "There is lots to learn and do.",
    "Here are five things we recommend you do next."
@@ -3086,6 +3085,193 @@
   "speak": "Speak for 60 seconds: should scientists stop working on something if it may be dangerous? Give one example from history and your own opinion. Use 'in the same boat' and 'unintended consequences'."
  },
  {
+  "id": "li-158",
+  "day": 79,
+  "title": "Debate: Prime Minister's Questions and the 'tax on television'",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "news",
+  "mins": 9.7,
+  "media": {
+   "type": "youtube",
+   "yt": "LS0Bwl-kUXA",
+   "start": 276,
+   "end": 860
+  },
+  "source": {
+   "name": "UK Parliament (Prime Minister's Questions, 9 December 2026)",
+   "page": "https://www.youtube.com/watch?v=LS0Bwl-kUXA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "the licence fee",
+    "meaning": "British: the yearly payment that supports the BBC",
+    "ur": "بی بی سی کی سالانہ فیس"
+   },
+   {
+    "w": "rule something out",
+    "meaning": "say clearly that something will not happen",
+    "ur": "امکان رد کرنا"
+   },
+   {
+    "w": "standing charge",
+    "meaning": "a fixed amount on a bill, whatever you use",
+    "ur": "بل پر مقررہ رقم"
+   },
+   {
+    "w": "council tax",
+    "meaning": "British: a local tax on homes",
+    "ur": "مقامی گھریلو ٹیکس"
+   },
+   {
+    "w": "poll tax",
+    "meaning": "a tax that is the same for every person; hated in Britain around 1990",
+    "ur": "فی کس ٹیکس"
+   },
+   {
+    "w": "shore up",
+    "meaning": "Literal: support a wall. Implied: help something weak to survive.",
+    "ur": "سہارا دینا"
+   },
+   {
+    "w": "managed decline",
+    "meaning": "letting something become smaller slowly and on purpose",
+    "ur": "منصوبہ بند زوال"
+   },
+   {
+    "w": "make ends meet",
+    "meaning": "Implied: have just enough money for basic needs",
+    "ur": "بمشکل گزارا کرنا"
+   },
+   {
+    "w": "float an idea",
+    "meaning": "suggest something to see how people react",
+    "ur": "تجویز سامنے رکھنا"
+   },
+   {
+    "w": "the party opposite",
+    "meaning": "parliament language: the other side",
+    "ur": "مخالف جماعت"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the Leader of the Opposition want?",
+    "options": [
+     "More money for the BBC",
+     "A clear promise that certain new charges will not come",
+     "A longer debate next week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the Prime Minister respond again and again?",
+    "options": [
+     "He promises that there will be no new charge",
+     "He refuses to stand up",
+     "He praises the BBC and says that the plan will come next week"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does she mention a radio game?",
+    "options": [
+     "To mock his answers as slow, repetitive and off the subject",
+     "Because she used to play it",
+     "To thank the BBC for it"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "What percentage of the public pay the fee, according to the Prime Minister?",
+    "answers": [
+     "80",
+     "80%",
+     "80 per cent",
+     "eighty"
+    ]
+   },
+   {
+    "q": "What percentage use BBC services, according to him?",
+    "answers": [
+     "95",
+     "95%",
+     "95 per cent",
+     "ninety-five"
+    ]
+   },
+   {
+    "q": "With which president was he said to have had a conversation that was fake?",
+    "answers": [
+     "Macron",
+     "President Macron",
+     "Emmanuel Macron"
+    ]
+   },
+   {
+    "q": "How long does he say he has been in the job?",
+    "answers": [
+     "four and a half months",
+     "4.5 months",
+     "four and a half",
+     "4 and a half months"
+    ]
+   },
+   {
+    "q": "Whom did the BBC help when the schools were shut?",
+    "answers": [
+     "children",
+     "kids",
+     "our kids",
+     "the children"
+    ]
+   },
+   {
+    "q": "Which online service does she say a student may watch instead of television?",
+    "answers": [
+     "YouTube",
+     "You Tube"
+    ]
+   },
+   {
+    "q": "In her comparison, what does the tax 'quack like'? (two words)",
+    "answers": [
+     "poll tax",
+     "a poll tax"
+    ]
+   }
+  ],
+  "dictation": [
+   "She asks the same question in several different ways.",
+   "He will not say yes and he will not say no.",
+   "She says that a minister has changed her opinion since July.",
+   "He asks her what her own plan is.",
+   "Both of them talk about families who are short of money."
+  ],
+  "shadow": [
+   "I didn't get an answer to that.",
+   "I don't know who to believe.",
+   "I haven't forgotten the question.",
+   "It is just plain wrong.",
+   "I'm not sure she is listening.",
+   "Whose side is she on?",
+   "What happens to them?"
+  ],
+  "summary": "Every Wednesday the leader of the British government must answer his opponents in a noisy chamber. Here the argument is about how to pay for the national broadcaster. The woman who leads the opposition lists several possible new charges and asks him to reject each one. He never does. He speaks warmly about schools, trusted news and a false story that journalists exposed, and he repeats that details are on their way. She accuses him of hiding a new tax behind fine words; he accuses her of having no ideas and of helping only the rich. Nobody learns the answer, but everyone learns how a politician survives a question that he does not wish to answer.",
+  "accent_notes": [
+   "The hard half of the day: fast formal debate, with shouting in the background and strict rules. Members speak to 'Mr Speaker', never directly to each other, so 'he' and 'she' mean the person opposite.",
+   "Two accents: the Prime Minister's northwest English, with a deep vowel in 'country', 'funding', 'public' and a short A in 'ask' and 'path', and Kemi Badenoch's southern English with very crisp consonants.",
+   "Polite forms are weapons. 'The right honourable Lady' and 'her respected colleague' sound respectful, but the tune is sarcastic.",
+   "Listen to what is missing. The question is 'Will he rule it out?' and the answers begin 'As I said...', 'I am tempted to ask...', 'It is really important to...'.",
+   "Three-part lists give rhythm: 'He won't... He won't... He won't...'. The third part is the loudest. Use the pattern in your own speeches.",
+   "This is British politics of December 2026, and each side presents its own figures. Judge the technique, not the truth. We start after a serious opening about victims of an attack."
+  ],
+  "speak": "Speak for 60 seconds: ask an imaginary politician one difficult question in three different ways. Then give the evasive answer yourself. Use 'rule out' and 'with respect, that does not answer my question'."
+ },
+ {
   "id": "li-159",
   "day": 80,
   "title": "Debate: would you leave a partner who gained weight?",
@@ -3455,5 +3641,1457 @@
    "Mild adult language: rude slang for the body and one strong swear word from the presenter. The insult about the trousers is affectionate; people from Derry often show love by teasing."
   ],
   "speak": "Speak for 60 seconds: describe a funny disaster at work, school or a wedding. Say who was there, what went wrong and who laughed first. Use 'we were convinced that' and 'lads'."
+ },
+ {
+  "id": "li-161",
+  "day": 81,
+  "title": "IELTS section 1: the driving test begins",
+  "accent": "en-GB",
+  "level": "B2",
+  "kind": "vlog",
+  "mins": 7.9,
+  "media": {
+   "type": "youtube",
+   "yt": "v3YLlDYHpXg",
+   "start": 26,
+   "end": 500
+  },
+  "source": {
+   "name": "DGN Driving (mock test with a former examiner, August 2025)",
+   "page": "https://www.youtube.com/watch?v=v3YLlDYHpXg",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "mock test",
+    "meaning": "a practice test under real conditions",
+    "ur": "آزمائشی امتحان"
+   },
+   {
+    "w": "examiner",
+    "meaning": "the person who gives the test",
+    "ur": "ممتحن"
+   },
+   {
+    "w": "approximately",
+    "meaning": "formal: about",
+    "ur": "تقریباً"
+   },
+   {
+    "w": "independent driving",
+    "meaning": "part of the UK test: you follow signs or a satnav without step-by-step help",
+    "ur": "خود رہنمائی میں ڈرائیونگ"
+   },
+   {
+    "w": "manoeuvre",
+    "meaning": "a planned movement of the car, such as reversing into a space",
+    "ur": "گاڑی موڑنے یا پارک کرنے کی مشق"
+   },
+   {
+    "w": "emergency stop",
+    "meaning": "braking as hard as you can, for safety",
+    "ur": "ہنگامی بریک"
+   },
+   {
+    "w": "pull up on the left",
+    "meaning": "stop at the left side of the road",
+    "ur": "بائیں طرف گاڑی روکنا"
+   },
+   {
+    "w": "a minor / a serious fault",
+    "meaning": "a small mistake / a mistake that makes you fail",
+    "ur": "معمولی / سنگین غلطی"
+   },
+   {
+    "w": "sixth form",
+    "meaning": "British: the last two years of school, age 16 to 18",
+    "ur": "برطانیہ میں گیارہویں بارہویں جماعت"
+   },
+   {
+    "w": "apprenticeship",
+    "meaning": "a job in which you learn a trade while you are paid",
+    "ur": "کام سیکھنے کی تنخواہ دار تربیت"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the situation?",
+    "options": [
+     "A driver has been stopped by the police",
+     "A learner practises the test with a man who used to give it",
+     "A customer is buying a car"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the examiner chat about the learner's life?",
+    "options": [
+     "To make him relax while he drives",
+     "To check his school results",
+     "To offer him a job"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will the instructor in the back seat try to do?",
+    "options": [
+     "Correct every mistake aloud",
+     "Hold the wheel",
+     "Stay quiet"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the form. Learner's first name: ____",
+    "answers": [
+     "Dylan",
+     "Dillon",
+     "Dilan"
+    ]
+   },
+   {
+    "q": "Complete the form. The examiner stopped doing this job about ____ months ago.",
+    "answers": [
+     "2",
+     "two",
+     "two months"
+    ]
+   },
+   {
+    "q": "Complete the form. Length of test: about 38 to ____ minutes",
+    "answers": [
+     "40",
+     "forty"
+    ]
+   },
+   {
+    "q": "Complete the form. Independent driving: about ____ minutes",
+    "answers": [
+     "20",
+     "twenty"
+    ]
+   },
+   {
+    "q": "Complete the form. Number of manoeuvres: ____",
+    "answers": [
+     "1",
+     "one"
+    ]
+   },
+   {
+    "q": "Complete the form (ONE WORD). The learner has finished school and is looking for an ____.",
+    "answers": [
+     "apprenticeship"
+    ]
+   },
+   {
+    "q": "Complete the form (ONE WORD). He wants to work with ____.",
+    "answers": [
+     "cars",
+     "car",
+     "mechanics"
+    ]
+   }
+  ],
+  "dictation": [
+   "The real test is only one day away.",
+   "The examiner explains what is going to happen.",
+   "He should continue ahead unless the signs tell him something different.",
+   "There are twenty-three points to notice during the drive.",
+   "He is trying to find a place where he can learn a trade."
+  ],
+  "shadow": [
+   "Ready when you guys are.",
+   "I'm going to ask you to complete one manoeuvre.",
+   "I'll tell you in plenty of time.",
+   "Drive on when you're ready, please.",
+   "At the end of the road, turn left.",
+   "What would you normally be doing?",
+   "Pull up on the left, please."
+  ],
+  "summary": "A young man in England is about to take his driving test, so his teacher has arranged a rehearsal with someone who recently gave real ones. The older man gives the official speech: how long the test will last, how much of it must be done without help, and which exercises may come. Then the car moves off, and the talk changes. Short commands about corners and distances mix with friendly questions about school, free time and work. The teacher, who normally comments on everything, has to be silent behind them. Listeners can play as well: at each numbered moment they decide whether the driver has done something well or made an error.",
+  "accent_notes": [
+   "This is IELTS section 1 in a car: two people, a form full of numbers, and small talk between the facts. There are quiet moments while they drive; use them to write.",
+   "The examiner's speech is a ritual, said hundreds of times, so it is fast and flat: 'I'm gonna ask you to complete one manoeuvre, okay?' The 'okay?' is not a real question.",
+   "Commands are polite but absolute: 'Drive on when you're ready then, please'. 'When you're ready' does not mean 'if you feel like it'.",
+   "The learner speaks young London English: 'nah' for no, 'chillin'', and T lost in 'right', 'not', 'what'. 'I'm just trying to' becomes 'jus' tryna'.",
+   "Distances come before directions: 'After three hundred yards, turn right.' Hold the number until you hear the verb.",
+   "He may ask 'show me, tell me' safety questions, which are part of the British test. The captions and computer transcripts write this in strange ways."
+  ],
+  "speak": "Speak for 60 seconds as an examiner, teacher or trainer. Welcome a nervous person, say how long the test will last, list three parts and calm them. Use 'I may also ask you to' and 'in plenty of time'."
+ },
+ {
+  "id": "li-162",
+  "day": 81,
+  "title": "Ally McCoist meets Carlo Ancelotti",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 8.7,
+  "media": {
+   "type": "youtube",
+   "yt": "AE-r9_4rDaI",
+   "start": 77,
+   "end": 600
+  },
+  "source": {
+   "name": "TNT Sports Football (Ally McCoist and Carlo Ancelotti, December 2025)",
+   "page": "https://www.youtube.com/watch?v=AE-r9_4rDaI",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "this side of the grass",
+    "meaning": "Implied, dark joke: alive, not yet buried",
+    "ur": "ابھی زندہ ہوں (مزاحاً)"
+   },
+   {
+    "w": "a character",
+    "meaning": "an unusual, amusing person with a strong personality",
+    "ur": "دلچسپ شخصیت"
+   },
+   {
+    "w": "a young lad",
+    "meaning": "Scottish and northern English: a boy",
+    "ur": "نوجوان لڑکا"
+   },
+   {
+    "w": "the academy",
+    "meaning": "a club's school for young players",
+    "ur": "کلب کی تربیتی اکیڈمی"
+   },
+   {
+    "w": "step up",
+    "meaning": "move to a higher level",
+    "ur": "اگلے درجے پر جانا"
+   },
+   {
+    "w": "a shock to the system",
+    "meaning": "a sudden big change that is hard to get used to",
+    "ur": "اچانک بڑی تبدیلی کا جھٹکا"
+   },
+   {
+    "w": "high pressure / pressing",
+    "meaning": "football: attacking the other team near its own goal to win the ball",
+    "ur": "مخالف پر اس کے علاقے میں دباؤ"
+   },
+   {
+    "w": "offside",
+    "meaning": "football: too near the goal when the ball is played",
+    "ur": "آف سائیڈ"
+   },
+   {
+    "w": "the training ground",
+    "meaning": "the place where a team practises",
+    "ur": "تربیتی میدان"
+   },
+   {
+    "w": "adapt",
+    "meaning": "change to fit new conditions",
+    "ur": "حالات کے مطابق ڈھلنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the first part of the talk describe?",
+    "options": [
+     "A simple, happy childhood and an early departure from home",
+     "A rich family in Rome",
+     "A difficult relationship with his father"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Milan team so important?",
+    "options": [
+     "It had the richest owner",
+     "It played in a completely new, aggressive way",
+     "It never bought players"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What complaint does Ancelotti make about modern coaching?",
+    "options": [
+     "Players refuse to listen",
+     "Stadiums are too large",
+     "There are too many matches and too little real training"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What does Duncan Ferguson say he misses?",
+    "answers": [
+     "Carlo's singing",
+     "his singing",
+     "singing"
+    ]
+   },
+   {
+    "q": "What did his father's farm produce?",
+    "answers": [
+     "cheese",
+     "parmesan",
+     "milk and cheese"
+    ]
+   },
+   {
+    "q": "What subject did he study at college?",
+    "answers": [
+     "electronics"
+    ]
+   },
+   {
+    "q": "On which day could he see his family?",
+    "answers": [
+     "Sunday",
+     "on Sunday",
+     "Sundays"
+    ]
+   },
+   {
+    "q": "How many years did he spend in Rome?",
+    "answers": [
+     "eight",
+     "8",
+     "eight years"
+    ]
+   },
+   {
+    "q": "Which part of his body was injured?",
+    "answers": [
+     "his knees",
+     "knees",
+     "his knee",
+     "knee"
+    ]
+   },
+   {
+    "q": "What does he say managers have become? (one word)",
+    "answers": [
+     "filmmakers",
+     "film-makers",
+     "film makers",
+     "filmmaker"
+    ]
+   }
+  ],
+  "dictation": [
+   "He left his family when he was fifteen.",
+   "It was harder for his mother than for him.",
+   "The young players needed a patient coach.",
+   "A striker began to think more about the defenders than they thought about him.",
+   "Coaches would prefer to be outside with the players."
+  ],
+  "shadow": [
+   "How are you? Still alive.",
+   "It was a good life.",
+   "I learned to be independent.",
+   "I had the support of my father.",
+   "It was a completely different world.",
+   "You have no time to train.",
+   "We have to adapt."
+  ],
+  "summary": "Two former footballers sit down like old friends. One is a cheerful Scot who once played against the other's great club; the guest is an Italian who has won nearly everything as a coach. They begin with greetings from a friend and a joke about being alive. The Italian remembers a farm in the north, little money, a kind family, and a religious school where he learned to look after himself. Later he explains how one coach changed the whole country's football by asking defenders to move forward. His regret is about the present: the calendar is so full that he prepares his team with screens instead of grass.",
+  "accent_notes": [
+   "The hard half of the day: a fast west-of-Scotland accent and quiet Italian English. Two very different melodies in one conversation.",
+   "McCoist rolls his R in 'incredible', 'career', 'Carlo', shortens his vowels, and says 'aboot' and 'noo' at speed. 'If I may', 'I must say' and 'absolutely' fill the air while he thinks.",
+   "Ancelotti's Italian pattern: a small vowel after final consonants ('and-uh', 'team-uh'), H that comes and goes, and strong double consonants. He gives equal time to each syllable.",
+   "His grammar is simple but complete enough: 'We are not manager now', 'I never been to Rome'. The missing S and verbs never hide the meaning.",
+   "Dry answers are his humour. 'I'm not a talent, but I like to sing' and 'Still alive' come with no smile in the voice. Leave time for them.",
+   "The captions misspell names: 'Saki' is Arrigo Sacchi, 'little news lead' is Nils Liedholm, 'Berei' and 'Berez' are Franco Baresi, 'Parano orig' is Parmigiano Reggiano."
+  ],
+  "speak": "Speak for 60 seconds: how has your work, study or sport changed since your parents' time? Say what is better and what has been lost. Use 'a shock to the system' and 'we have to adapt'."
+ },
+ {
+  "id": "li-163",
+  "day": 82,
+  "title": "IELTS section 3: what would you do? A Harvard class",
+  "accent": "en-US",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 9.4,
+  "media": {
+   "type": "youtube",
+   "yt": "kBdfcR-8hEY",
+   "start": 33,
+   "end": 600
+  },
+  "source": {
+   "name": "Harvard University (Michael Sandel, Justice, episode 1)",
+   "page": "https://www.youtube.com/watch?v=kBdfcR-8hEY",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "trolley car",
+    "meaning": "American: tram",
+    "ur": "ٹرام"
+   },
+   {
+    "w": "hurtle",
+    "meaning": "move very fast and without control",
+    "ur": "تیزی سے بے قابو بڑھنا"
+   },
+   {
+    "w": "side track",
+    "meaning": "a smaller railway line next to the main one",
+    "ur": "بغلی پٹری"
+   },
+   {
+    "w": "spare",
+    "meaning": "here: not kill, not harm",
+    "ur": "جان بخش دینا"
+   },
+   {
+    "w": "take a poll",
+    "meaning": "ask everyone to vote",
+    "ur": "رائے شماری کرنا"
+   },
+   {
+    "w": "the majority / the minority",
+    "meaning": "more than half / less than half",
+    "ur": "اکثریت / اقلیت"
+   },
+   {
+    "w": "genocide",
+    "meaning": "the murder of a whole people",
+    "ur": "نسل کشی"
+   },
+   {
+    "w": "adhere to",
+    "meaning": "formal: continue to follow a rule",
+    "ur": "پر قائم رہنا"
+   },
+   {
+    "w": "onlooker",
+    "meaning": "a person who watches but takes no part",
+    "ur": "تماشائی"
+   },
+   {
+    "w": "reconcile",
+    "meaning": "here: show how two different ideas can both be true",
+    "ur": "ہم آہنگ کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the professor want the students to discover?",
+    "options": [
+     "That trains are dangerous",
+     "That there is one correct answer",
+     "That their moral principles do not always agree with their feelings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do most students vote?",
+    "options": [
+     "No to both",
+     "Yes to turning the wheel, no to pushing the man",
+     "Yes to both"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What reason does Andrew give for the difference?",
+    "options": [
+     "Pushing someone with your own hands feels like killing",
+     "The man on the bridge is important",
+     "It is against the traffic rules"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes. Speed of the trolley: ____ miles an hour",
+    "answers": [
+     "60",
+     "sixty"
+    ]
+   },
+   {
+    "q": "Complete the notes. Workers on the main track: ____",
+    "answers": [
+     "5",
+     "five"
+    ]
+   },
+   {
+    "q": "Complete the notes. Workers on the side track: ____",
+    "answers": [
+     "1",
+     "one"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). In the second story you are not the driver but an ____ on a bridge.",
+    "answers": [
+     "onlooker",
+     "on-looker"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). The professor changes the story: the man stands on a ____ that opens with a wheel.",
+    "answers": [
+     "trap door",
+     "trapdoor"
+    ]
+   },
+   {
+    "q": "Which real event does one student compare with the first case?",
+    "answers": [
+     "9/11",
+     "September 11",
+     "the 9/11 attacks",
+     "September 11th",
+     "nine eleven"
+    ]
+   },
+   {
+    "q": "What does the student who disagrees with the majority compare this way of thinking to? (ONE WORD)",
+    "answers": [
+     "genocide",
+     "totalitarianism"
+    ]
+   }
+  ],
+  "dictation": [
+   "The brakes do not work, but the steering wheel does.",
+   "Most of the students would turn onto the side track.",
+   "It is hard to explain why the two cases feel different.",
+   "He did not choose to be in this situation.",
+   "Either way, somebody has to make a choice."
+  ],
+  "shadow": [
+   "What's the right thing to do?",
+   "Who's willing to volunteer a reason?",
+   "Does everybody agree with that reason?",
+   "That's a brave answer.",
+   "You did very well.",
+   "Who has a reply?",
+   "It still seems wrong."
+  ],
+  "summary": "A university course on justice opens with a frightening story instead of a definition. A vehicle cannot stop, and the driver must choose who will die. The class votes, and most people feel sure of themselves. Then the teacher moves them to a bridge and asks whether they would use their own hands to reach exactly the same result. Suddenly the hands stay down. Volunteers stand up and try to explain what has changed, and other students attack each explanation. The teacher never says who is right. He repeats every idea more clearly, thanks the speaker and adds one new detail that makes the easy answer impossible again.",
+  "accent_notes": [
+   "IELTS section 3 with a lecture hall: a professor and several students, each with a new idea. Note the speaker, the opinion and the objection.",
+   "Michael Sandel speaks slow, precise American English with long pauses. The students are fast, unsure and sometimes far from the microphone.",
+   "American T: 'better', 'situation', 'what about it' have soft or missing T. R is strong in 'driver', 'workers', 'horrors'.",
+   "Students hedge with 'I guess', 'just', 'kind of', 'like'. The main idea comes after the third or fourth filler.",
+   "The professor paraphrases: 'So the principle there was the same...'. He gives you a second chance to understand each answer.",
+   "Tone: when he says 'Presumably yes' or 'Fair enough', he accepts the words but not the argument. The subject is imaginary death; one example uses 'fat man' in a blunt, older style."
+  ],
+  "speak": "Speak for 60 seconds: would you turn the wheel, and would you push the man? Explain the difference, or say why there is none. Use 'either way' and 'the principle is the same'."
+ },
+ {
+  "id": "li-164",
+  "day": 82,
+  "title": "Christmas Eve in Mellstock Lane: a West Country reader",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "audiobook",
+  "mins": 8.1,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/under_greenwood_tree_rl_librivox/underthegreenwoodtree_01_hardy_64kb.mp3",
+   "start": 0,
+   "end": 0
+  },
+  "source": {
+   "name": "LibriVox (read by Rachel Lintern)",
+   "page": "https://librivox.org/under-the-greenwood-tree-by-thomas-hardy/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "dwellers",
+    "meaning": "literary: people who live in a place",
+    "ur": "باسی"
+   },
+   {
+    "w": "bough",
+    "meaning": "a large branch; rhymes with 'now'",
+    "ur": "بڑی شاخ"
+   },
+   {
+    "w": "hamlet",
+    "meaning": "a very small village",
+    "ur": "چھوٹا گاؤں"
+   },
+   {
+    "w": "vehemently",
+    "meaning": "with great force",
+    "ur": "شدت سے"
+   },
+   {
+    "w": "palpable",
+    "meaning": "easy to feel or notice",
+    "ur": "واضح، محسوس ہونے والا"
+   },
+   {
+    "w": "gait",
+    "meaning": "a way of walking",
+    "ur": "چال"
+   },
+   {
+    "w": "rotundity",
+    "meaning": "formal and playful: roundness",
+    "ur": "گولائی"
+   },
+   {
+    "w": "spectacles",
+    "meaning": "old-fashioned: glasses",
+    "ur": "عینک"
+   },
+   {
+    "w": "quire (choir)",
+    "meaning": "a group of singers and players in church",
+    "ur": "گرجا کے گانے والوں کا گروہ"
+   },
+   {
+    "w": "tap a barrel",
+    "meaning": "open a barrel to take out the drink",
+    "ur": "پیپا کھولنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "How does the writer describe the night at first?",
+    "options": [
+     "Through bright colours",
+     "Through sounds, because it is too dark to see",
+     "Through the smell of food"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is comic in the description of the men?",
+    "options": [
+     "They are wearing masks",
+     "They have lost their way",
+     "They look like flat black shapes with odd ways of walking"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why are the men cheerful?",
+    "options": [
+     "They are going to a house where there will be drink",
+     "They have finished their work for ever",
+     "They have won some money"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "On which night does the story begin?",
+    "answers": [
+     "Christmas Eve",
+     "Christmas-eve"
+    ]
+   },
+   {
+    "q": "What is young Dick doing as he walks?",
+    "answers": [
+     "singing",
+     "he is singing",
+     "singing a song"
+    ]
+   },
+   {
+    "q": "What does the old man Michael Mail carry under his arm?",
+    "answers": [
+     "a fiddle",
+     "fiddle",
+     "a violin"
+    ]
+   },
+   {
+    "q": "What is Mr Penny's trade?",
+    "answers": [
+     "shoemaker",
+     "a shoemaker",
+     "boot and shoemaker",
+     "boot- and shoemaker",
+     "he makes shoes"
+    ]
+   },
+   {
+    "q": "How many men come up the hill?",
+    "answers": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "What do Thomas Leaf's hanging arms look like? (two words)",
+    "answers": [
+     "empty sleeves",
+     "sleeves"
+    ]
+   },
+   {
+    "q": "What sound comes over the hills at the end?",
+    "answers": [
+     "church bells",
+     "church-bells",
+     "bells",
+     "a Christmas peal"
+    ]
+   }
+  ],
+  "dictation": [
+   "On a cold and starry Christmas-eve within living memory a man was passing up a lane.",
+   "Is that thee, young Dick Dewy?",
+   "What he consisted of further down was invisible.",
+   "The third was Elias Spinks, who walked perpendicularly and dramatically.",
+   "Never heard a word of it!"
+  ],
+  "shadow": [
+   "Then why not stop?",
+   "Where be the boys?",
+   "The holly whistles as it battles with itself.",
+   "To be sure father did!",
+   "This was Thomas Leaf.",
+   "All was dark as the grave.",
+   "Cleared his throat from a great depth."
+  ],
+  "transcript": "To dwellers in a wood almost every species of tree has its voice as well as its feature. At the passing of the breeze the fir-trees sob and moan no less distinctly than they rock; the holly whistles as it battles with itself; the ash hisses amid its quiverings; the beech rustles while its flat boughs rise and fall. And winter, which modifies the note of such trees as shed their leaves, does not destroy its individuality.\n\nOn a cold and starry Christmas-eve within living memory a man was passing up a lane towards Mellstock Cross in the darkness of a plantation that whispered thus distinctively to his intelligence. All the evidences of his nature were those afforded by the spirit of his footsteps, which succeeded each other lightly and quickly, and by the liveliness of his voice as he sang in a rural cadence:\n\n“With the rose and the lily And the daffodowndilly, The lads and the lasses a-sheep-shearing go.”\n\nThe lonely lane he was following connected one of the hamlets of Mellstock parish with Upper Mellstock and Lewgate, and to his eyes, casually glancing upward, the silver and black-stemmed birches with their characteristic tufts, the pale grey boughs of beech, the dark-creviced elm, all appeared now as black and flat outlines upon the sky, wherein the white stars twinkled so vehemently that their flickering seemed like the flapping of wings. Within the woody pass, at a level anything lower than the horizon, all was dark as the grave. The copse-wood forming the sides of the bower interlaced its branches so densely, even at this season of the year, that the draught from the north-east flew along the channel with scarcely an interruption from lateral breezes.\n\nAfter passing the plantation and reaching Mellstock Cross the white surface of the lane revealed itself between the dark hedgerows like a ribbon jagged at the edges; the irregularity being caused by temporary accumulations of leaves extending from the ditch on either side.\n\nThe song (many times interrupted by flitting thoughts which took the place of several bars, and resumed at a point it would have reached had its continuity been unbroken) now received a more palpable check, in the shape of “Ho-i-i-i-i-i!” from the crossing lane to Lower Mellstock, on the right of the singer who had just emerged from the trees.\n\n“Ho-i-i-i-i-i!” he answered, stopping and looking round, though with no idea of seeing anything more than imagination pictured.\n\n“Is that thee, young Dick Dewy?” came from the darkness.\n\n“Ay, sure, Michael Mail.”\n\n“Then why not stop for fellow-craters—going to thy own father’s house too, as we be, and knowen us so well?”\n\nDick Dewy faced about and continued his tune in an under-whistle, implying that the business of his mouth could not be checked at a moment’s notice by the placid emotion of friendship.\n\nHaving come more into the open he could now be seen rising against the sky, his profile appearing on the light background like the portrait of a gentleman in black cardboard. It assumed the form of a low-crowned hat, an ordinary-shaped nose, an ordinary chin, an ordinary neck, and ordinary shoulders. What he consisted of further down was invisible from lack of sky low enough to picture him on.\n\nShuffling, halting, irregular footsteps of various kinds were now heard coming up the hill, and presently there emerged from the shade severally five men of different ages and gaits, all of them working villagers of the parish of Mellstock. They, too, had lost their rotundity with the daylight, and advanced against the sky in flat outlines, which suggested some processional design on Greek or Etruscan pottery. They represented the chief portion of Mellstock parish choir.\n\nThe first was a bowed and bent man, who carried a fiddle under his arm, and walked as if engaged in studying some subject connected with the surface of the road. He was Michael Mail, the man who had hallooed to Dick.\n\nThe next was Mr. Robert Penny, boot- and shoemaker; a little man, who, though rather round-shouldered, walked as if that fact had not come to his own knowledge, moving on with his back very hollow and his face fixed on the north-east quarter of the heavens before him, so that his lower waist-coat-buttons came first, and then the remainder of his figure. His features were invisible; yet when he occasionally looked round, two faint moons of light gleamed for an instant from the precincts of his eyes, denoting that he wore spectacles of a circular form.\n\nThe third was Elias Spinks, who walked perpendicularly and dramatically. The fourth outline was Joseph Bowman’s, who had now no distinctive appearance beyond that of a human being. Finally came a weak lath-like form, trotting and stumbling along with one shoulder forward and his head inclined to the left, his arms dangling nervelessly in the wind as if they were empty sleeves. This was Thomas Leaf.\n\n“Where be the boys?” said Dick to this somewhat indifferently-matched assembly.\n\nThe eldest of the group, Michael Mail, cleared his throat from a great depth.\n\n“We told them to keep back at home for a time, thinken they wouldn’t be wanted yet awhile; and we could choose the tuens, and so on.”\n\n“Father and grandfather William have expected ye a little sooner. I have just been for a run round by Ewelease Stile and Hollow Hill to warm my feet.”\n\n“To be sure father did! To be sure ’a did expect us—to taste the little barrel beyond compare that he’s going to tap.”\n\n“’Od rabbit it all! Never heard a word of it!” said Mr. Penny, gleams of delight appearing upon his spectacle-glasses, Dick meanwhile singing parenthetically—\n\n“The lads and the lasses a-sheep-shearing go.”\n\n“Neighbours, there’s time enough to drink a sight of drink now afore bedtime?” said Mail.\n\n“True, true—time enough to get as drunk as lords!” replied Bowman cheerfully.\n\nThis opinion being taken as convincing they all advanced between the varying hedges and the trees dotting them here and there, kicking their toes occasionally among the crumpled leaves. Soon appeared glimmering indications of the few cottages forming the small hamlet of Upper Mellstock for which they were bound, whilst the faint sound of church-bells ringing a Christmas peal could be heard floating over upon the breeze from the direction of Longpuddle and Weatherbury parishes on the other side of the hills. A little wicket admitted them to the garden, and they proceeded up the path to Dick’s house.",
+  "summary": "Hardy opens a gentle country novel in complete darkness. Someone who knows the trees can name each one by its noise in the wind, and a young man can be recognised by his quick step and his song. A shout from another road stops him. One after another the village musicians appear against the stars, and the narrator introduces them with affectionate mockery: one studies the ground, one leads with his stomach, one marches like an actor, one seems made of string. They speak in the old dialect of the region and are looking forward to a new barrel of cider or beer. At last, with bells ringing far away, they reach a cottage gate.",
+  "accent_notes": [
+   "The hard half of the day: literary English of 1872, long sentences and old dialect. The reader describes her own accent as soft West Country.",
+   "West Country speech keeps the R after vowels: listen in 'darkness', 'stars', 'father', 'bower'. It is lighter than American R.",
+   "Dialect in the dialogue: 'Where be the boys?' (are), 'as we be' (are), 'thee' and 'thy' (you, your), 'expected ye' (you), ''a did' (he did). Recognise, do not copy.",
+   "The jokes are quiet. 'No distinctive appearance beyond that of a human being' is a polite way to say 'nothing interesting'. The reader keeps a straight face.",
+   "Long sentences need patience: wait for the main verb. In 'the ash hisses... the beech rustles...', each tree has its own verb.",
+   "'Tuens' is 'tunes' and 'fellow-craters' is 'fellow creatures', written as the villagers said them."
+  ],
+  "speak": "Speak for 60 seconds: describe a place that you know at night, only through sounds. Then introduce two people by the way they walk. Use 'within living memory' and 'dark as the grave'."
+ },
+ {
+  "id": "li-165",
+  "day": 83,
+  "title": "Nate Bargatze: too lazy to run",
+  "accent": "en-US",
+  "level": "B2",
+  "kind": "comedy",
+  "mins": 8.3,
+  "media": {
+   "type": "youtube",
+   "yt": "aWplHLXwQWc",
+   "start": 0,
+   "end": 498
+  },
+  "source": {
+   "name": "Just For Laughs (Nate Bargatze)",
+   "page": "https://www.youtube.com/watch?v=aWplHLXwQWc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "work out",
+    "meaning": "exercise in a gym",
+    "ur": "ورزش کرنا"
+   },
+   {
+    "w": "ottoman",
+    "meaning": "a low soft seat for the feet",
+    "ur": "پاؤں رکھنے کا نرم اسٹول"
+   },
+   {
+    "w": "get cut",
+    "meaning": "American sport: not be chosen for the team",
+    "ur": "ٹیم سے نکال دیا جانا"
+   },
+   {
+    "w": "umpire / ump",
+    "meaning": "the official who controls a baseball match",
+    "ur": "امپائر"
+   },
+   {
+    "w": "strike out",
+    "meaning": "baseball: fail to hit three balls. Implied elsewhere: fail completely.",
+    "ur": "آؤٹ ہونا، ناکام ہونا"
+   },
+   {
+    "w": "get away with",
+    "meaning": "do something wrong and not be punished",
+    "ur": "بچ نکلنا"
+   },
+   {
+    "w": "put a stop to",
+    "meaning": "make something end",
+    "ur": "روک دینا"
+   },
+   {
+    "w": "sobering",
+    "meaning": "making you suddenly serious (or less drunk)",
+    "ur": "ہوش اڑا دینے والا"
+   },
+   {
+    "w": "ride it out",
+    "meaning": "wait until a difficult time passes",
+    "ur": "وقت گزرنے کا انتظار کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What picture of himself does the comedian build?",
+    "options": [
+     "A slow, lazy and slightly foolish man",
+     "A great athlete",
+     "An angry husband"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did he learn from the baseball story?",
+    "options": [
+     "Always listen to the coach",
+     "Baseball is too dangerous",
+     "If you look sure of yourself, people let you do strange things"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why would he be useless as a time traveller?",
+    "options": [
+     "He is afraid of flying",
+     "He cannot explain how anything modern works",
+     "Nobody would like his clothes"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which city does he live?",
+    "answers": [
+     "Nashville"
+    ]
+   },
+   {
+    "q": "How far did the football player run?",
+    "answers": [
+     "100 yards",
+     "a hundred yards",
+     "one hundred yards",
+     "100"
+    ]
+   },
+   {
+    "q": "For which team did he play after the school refused him?",
+    "answers": [
+     "his church",
+     "the church",
+     "a church team",
+     "church"
+    ]
+   },
+   {
+    "q": "How old was he in the baseball story?",
+    "answers": [
+     "13",
+     "thirteen"
+    ]
+   },
+   {
+    "q": "Whom did his wife see on the lake?",
+    "answers": [
+     "her ex-boyfriend",
+     "ex-boyfriend",
+     "an ex-boyfriend",
+     "her ex"
+    ]
+   },
+   {
+    "q": "Where did he take his little daughter?",
+    "answers": [
+     "Disney World",
+     "to Disney World",
+     "Disney"
+    ]
+   },
+   {
+    "q": "Who saw him in the hotel corridor?",
+    "answers": [
+     "a cleaning lady",
+     "the cleaning lady",
+     "a cleaner",
+     "the cleaner"
+    ]
+   }
+  ],
+  "dictation": [
+   "He asks about the gym but never uses it.",
+   "Nobody tried to stop him because he looked so confident.",
+   "The parents were cheering, although it did not count.",
+   "She will not remember the trip, but she enjoyed it.",
+   "He could not prove that he came from the future."
+  ],
+  "shadow": [
+   "I realized how lazy I was.",
+   "I bet you can't make it.",
+   "You can go now.",
+   "Are you having fun?",
+   "This happens to the best of us, right?",
+   "It's pretty obvious.",
+   "I don't know how they're doing it."
+  ],
+  "summary": "A quiet comedian from Tennessee tells a festival audience in Montreal how little he achieves. He could not cross his living room before a sportsman crossed a whole field. As a boy he once ran round every base with total confidence, only to learn that the play had not even begun. He explains marriage through a strange afternoon on a lake, and defends taking a small child on an expensive holiday. A bad night in a hotel leaves him in the corridor without any clothes. Finally he imagines travelling to the past and discovers that he would teach people nothing. He never raises his voice, and the calm makes each story worse.",
+  "accent_notes": [
+   "The clearer half of the day: slow, relaxed Tennessee English. The speed is easy; the difficulty is hearing where the joke is.",
+   "Southern vowels stretch: 'time', 'like', 'my' become 'tahm', 'lahk', 'mah'. 'Get' can sound like 'git', and 'pen' like 'pin'.",
+   "Endings drop: 'goin'', 'standin'', 'somethin''. 'I'm going to' becomes 'I'ma' or 'I'm gonna'.",
+   "The tune stays flat even in disaster. In deadpan comedy the missing emotion is the signal. Compare it with a shouting comedian.",
+   "'He's like' and 'I was like' introduce speech or a thought, not a comparison: 'He was like, you can go now.'",
+   "Baseball facts for the main story: after four bad throws ('balls') the hitter may walk to first base. He ran after three. Mild adult content: drinking and a naked man in a hotel."
+  ],
+  "speak": "Speak for 60 seconds: tell a story in which you were completely confident and completely wrong. Keep your voice calm until the end. Use 'I was like' and 'get away with'."
+ },
+ {
+  "id": "li-166",
+  "day": 83,
+  "title": "Tyson Fury: the sauna and the dark cloud",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 7.0,
+  "media": {
+   "type": "youtube",
+   "yt": "LLHn85BnJ5E",
+   "start": 0,
+   "end": 422
+  },
+  "source": {
+   "name": "This Morning (ITV, Tyson Fury, November 2019)",
+   "page": "https://www.youtube.com/watch?v=LLHn85BnJ5E",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "plagued by",
+    "meaning": "suffering again and again from",
+    "ur": "مسلسل پریشانی میں مبتلا"
+   },
+   {
+    "w": "bare-knuckle fighter",
+    "meaning": "a boxer without gloves",
+    "ur": "بغیر دستانوں کے لڑنے والا"
+   },
+   {
+    "w": "put someone off",
+    "meaning": "make someone not want to do something",
+    "ur": "کسی کا دل اچاٹ کرنا"
+   },
+   {
+    "w": "a gym rat",
+    "meaning": "informal: someone who is always in the gym",
+    "ur": "ہر وقت جم میں رہنے والا"
+   },
+   {
+    "w": "do a runner",
+    "meaning": "British slang: run away suddenly",
+    "ur": "بھاگ کھڑا ہونا"
+   },
+   {
+    "w": "bean pole",
+    "meaning": "Implied: a very tall, thin person",
+    "ur": "لمبا پتلا آدمی"
+   },
+   {
+    "w": "growth spurt",
+    "meaning": "a time when a child grows quickly",
+    "ur": "تیزی سے قد بڑھنا"
+   },
+   {
+    "w": "mind games",
+    "meaning": "tricks that make an opponent feel weak",
+    "ur": "نفسیاتی چالیں"
+   },
+   {
+    "w": "bottle something up",
+    "meaning": "Literal: keep in a bottle. Implied: hide a strong feeling for a long time.",
+    "ur": "جذبات دبا کر رکھنا"
+   },
+   {
+    "w": "subdued",
+    "meaning": "quiet and rather sad",
+    "ur": "بجھا بجھا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why does he tell the story of the sauna?",
+    "options": [
+     "It made him ill for months",
+     "It was a holiday with friends",
+     "It was a contest of the mind that he won years before the fight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did his father want for him?",
+    "options": [
+     "A life away from boxing",
+     "A career in music",
+     "A boxing title at any price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was becoming champion a kind of disaster?",
+    "options": [
+     "He lost all his money",
+     "The goal that held him together was gone",
+     "His family was angry"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many of his father's ribs did he break?",
+    "answers": [
+     "three",
+     "3",
+     "three ribs"
+    ]
+   },
+   {
+    "q": "How old was he when that happened?",
+    "answers": [
+     "14",
+     "fourteen"
+    ]
+   },
+   {
+    "q": "How tall was he at fifteen? (complete: six foot ____)",
+    "answers": [
+     "six",
+     "6",
+     "six inches",
+     "6 inches"
+    ]
+   },
+   {
+    "q": "What job does his first opponent do now?",
+    "answers": [
+     "music teacher",
+     "a music teacher",
+     "drummer",
+     "he teaches music"
+    ]
+   },
+   {
+    "q": "Which famous champion was in the sauna?",
+    "answers": [
+     "Klitschko",
+     "Wladimir Klitschko",
+     "Vladimir Klitschko"
+    ]
+   },
+   {
+    "q": "For how many minutes did the two men sit there altogether?",
+    "answers": [
+     "40",
+     "forty",
+     "40 minutes"
+    ]
+   },
+   {
+    "q": "How many years later did they fight?",
+    "answers": [
+     "seven",
+     "7",
+     "seven years"
+    ]
+   }
+  ],
+  "dictation": [
+   "His father tried to keep him away from the sport.",
+   "The first opponent on his list ran away.",
+   "He refused to be the first to leave.",
+   "The other man had already lost in his mind.",
+   "He was afraid of winning because there would be nothing left to want."
+  ],
+  "shadow": [
+   "I was always around it.",
+   "I'm not going to punch you, Dad.",
+   "I hope he gets out soon.",
+   "I'm not getting out.",
+   "It was one of the hardest things I ever did.",
+   "I wouldn't have a goal any more.",
+   "That's correct."
+  ],
+  "summary": "A giant boxing champion talks on daytime television about his life story. The first half is funny. As a teenager he proved his strength on his own father, frightened one opponent into disappearing, and receives a kind video greeting from another. Then comes his favourite memory: a hot room full of fighters, where he and the reigning champion silently compete to see who will leave first. He nearly faints, but he wins the battle that matters. Slowly the mood changes. He had carried sadness since childhood and hidden it behind training. When his dream came true, there was nothing left to chase, and the feeling he had been avoiding caught up with him.",
+  "accent_notes": [
+   "The hard half of the day: rapid, soft-spoken Manchester English, with the family background of the Irish Traveller community.",
+   "Northern vowels: 'done', 'one', 'love', 'nothing' use the vowel of 'book'; 'bath', 'last', 'glass' have a short A.",
+   "He runs clauses together with 'and I was like', 'and all that sort of stuff'. Wait for the short sentence at the end: it carries the point.",
+   "'Got him' and 'That's correct' are said quietly. In British sports talk, lowering the voice shows more certainty than raising it.",
+   "The presenters finish his sentences ('Yeah', 'Oh wow'). These noises mean 'go on', not 'stop'.",
+   "Upsetting content: depression and addiction. We stop before he describes a suicide attempt, which follows directly in the video. If these thoughts are familiar to you, please talk to someone you trust or to a doctor or helpline."
+  ],
+  "speak": "Speak for 60 seconds: what happens to people after they reach a big goal? Give advice to someone who feels empty after a success. Use 'bottle it up' and 'have something to aim for'."
+ },
+ {
+  "id": "li-167",
+  "day": 84,
+  "title": "Carrot in a box: a game of bluff",
+  "accent": "en-GB",
+  "level": "B2",
+  "kind": "comedy",
+  "mins": 4.4,
+  "media": {
+   "type": "youtube",
+   "yt": "0UGuPvrsG3E",
+   "start": 0,
+   "end": 263
+  },
+  "source": {
+   "name": "E4 (8 Out of 10 Cats Does Countdown: Jimmy Carr, Sean Lock, Jon Richardson)",
+   "page": "https://www.youtube.com/watch?v=0UGuPvrsG3E",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "bluff",
+    "meaning": "pretend, in order to make others believe something false",
+    "ur": "دھوکا دینا، چال چلنا"
+   },
+   {
+    "w": "the aim of the game",
+    "meaning": "what you must do to win",
+    "ur": "کھیل کا مقصد"
+   },
+   {
+    "w": "convince",
+    "meaning": "make someone believe or do something",
+    "ur": "قائل کرنا"
+   },
+   {
+    "w": "swap",
+    "meaning": "exchange one thing for another",
+    "ur": "ادلا بدلی کرنا"
+   },
+   {
+    "w": "quandary",
+    "meaning": "a situation in which it is hard to decide",
+    "ur": "مخمصہ"
+   },
+   {
+    "w": "a flaw",
+    "meaning": "a weakness or mistake in a plan",
+    "ur": "خامی"
+   },
+   {
+    "w": "reveal",
+    "meaning": "show what was hidden",
+    "ur": "ظاہر کرنا"
+   },
+   {
+    "w": "conundrum",
+    "meaning": "a puzzle; here: the last word puzzle in the programme",
+    "ur": "پہیلی"
+   },
+   {
+    "w": "level with someone",
+    "meaning": "informal: tell someone the honest truth",
+    "ur": "کسی سے سچ سچ کہنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What makes the game so funny?",
+    "options": [
+     "The carrot is made of gold",
+     "Grown men treat a silly contest as something serious",
+     "Nobody is allowed to speak"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Sean do after he looks into his box?",
+    "options": [
+     "He acts as if he has the carrot and is delighted",
+     "He admits that it is empty",
+     "He leaves the studio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Jon decide?",
+    "options": [
+     "To keep his own box",
+     "To stop the game",
+     "To take Sean's box"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What colour is Jon's box?",
+    "answers": [
+     "red"
+    ]
+   },
+   {
+    "q": "What colour is Sean's box?",
+    "answers": [
+     "gold"
+    ]
+   },
+   {
+    "q": "How many carrots are there?",
+    "answers": [
+     "one",
+     "1"
+    ]
+   },
+   {
+    "q": "Who may look inside his box at the beginning?",
+    "answers": [
+     "Sean",
+     "Sean Lock"
+    ]
+   },
+   {
+    "q": "What holiday does Sean say the others are ruining?",
+    "answers": [
+     "Christmas"
+    ]
+   },
+   {
+    "q": "How many times have they played this game before?",
+    "answers": [
+     "never",
+     "none",
+     "zero",
+     "0"
+    ]
+   },
+   {
+    "q": "What would the host call Sean if his box is empty? (complete: 'You are a ____')",
+    "answers": [
+     "genius"
+    ]
+   }
+  ],
+  "dictation": [
+   "The winner is the person with the carrot at the end.",
+   "Only one of them can look inside.",
+   "He seems very sure that the carrot is there.",
+   "Nobody can force him to swap.",
+   "The host admits that he does not know how it ends."
+  ],
+  "shadow": [
+   "It's an incredible game.",
+   "Stop ruining Christmas.",
+   "I can't wait to win this carrot.",
+   "It's a game of bluff.",
+   "Do you want to swap or not?",
+   "I'll keep this.",
+   "It's the nature of the game."
+  ],
+  "summary": "On a comedy version of a word and number quiz, two comedians play the simplest game in the world with two boxes and one vegetable. The older man looks into his own box and must then persuade his rival to do the right thing for him. He shushes everyone, demands respect, and looks as excited as a child. The younger man is known for being careful and anxious, so he suffers beautifully: every choice seems like a trap. The host, who is supposed to explain the rules, loses control and laughs until he cannot speak. When the boxes are finally opened, a brilliant piece of acting is rewarded, and the audience roars.",
+  "accent_notes": [
+   "The clearer half of the day: short sentences, lots of repetition, southern and northern British voices. Watch the faces as well.",
+   "Listen to false sincerity. Sean's praise ('It's a brilliant game') is said in a tense whisper. He is acting a man who takes this seriously, and that is the joke.",
+   "The word 'definitely' is a clue. When someone in a game says 'the box that's definitely got a carrot', the certainty itself is suspicious.",
+   "Jon is from Lancaster in northern England: 'one', 'come', 'much' have a deep vowel. T is lost in 'got a carrot', 'not', 'that'.",
+   "'I'm going to level with you, fellas' announces honesty, and usually bad news. 'I must have been on holiday that week' is ironic: he means 'nobody has ever heard of this game'.",
+   "One strong swear word when the box is opened."
+  ],
+  "speak": "Speak for 60 seconds: explain the rules of a simple game that you know. Then say how you would bluff. Use 'the aim of the game is' and 'you have to convince'."
+ },
+ {
+  "id": "li-168",
+  "day": 84,
+  "title": "IELTS section 4: a very bad day in Sarajevo",
+  "accent": "en-AU",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 9.6,
+  "media": {
+   "type": "youtube",
+   "yt": "6snYQFcyiyg",
+   "start": 64,
+   "end": 640
+  },
+  "source": {
+   "name": "Gresham College (Sir Christopher Clark)",
+   "page": "https://www.youtube.com/watch?v=6snYQFcyiyg",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "heir apparent",
+    "meaning": "the person who will certainly be the next ruler",
+    "ur": "ولی عہد"
+   },
+   {
+    "w": "assassinate",
+    "meaning": "kill an important person for political reasons",
+    "ur": "سیاسی قتل کرنا"
+   },
+   {
+    "w": "lineage",
+    "meaning": "formal: the family line",
+    "ur": "حسب نسب"
+   },
+   {
+    "w": "a red-letter day",
+    "meaning": "a specially important day (once printed in red)",
+    "ur": "یادگار، اہم دن"
+   },
+   {
+    "w": "entourage",
+    "meaning": "the people who travel with an important person",
+    "ur": "ہمراہی عملہ"
+   },
+   {
+    "w": "adorned with",
+    "meaning": "formal: decorated with",
+    "ur": "سے سجا ہوا"
+   },
+   {
+    "w": "periphery",
+    "meaning": "the outer edge",
+    "ur": "کنارہ، حاشیہ"
+   },
+   {
+    "w": "maimed",
+    "meaning": "badly and permanently injured",
+    "ur": "اپاہج، شدید زخمی"
+   },
+   {
+    "w": "unenviable",
+    "meaning": "that nobody would want. Implied: extremely unpleasant.",
+    "ur": "ناخوشگوار، جس کی کوئی خواہش نہ کرے"
+   },
+   {
+    "w": "woefully inadequate",
+    "meaning": "so far from good enough that it is embarrassing",
+    "ur": "افسوس ناک حد تک ناکافی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "How does the historian begin the story of a world war?",
+    "options": [
+     "With one couple's journey through one city on one day",
+     "With a list of army sizes",
+     "With his own childhood"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the wife so pleased to sit beside her husband?",
+    "options": [
+     "She loved driving",
+     "At court in Vienna she was not allowed to",
+     "She was afraid of trains"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Archduke's reaction to the first attack?",
+    "options": [
+     "He left the city immediately",
+     "He asked for a doctor",
+     "He was irritated and refused to change the plan"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes. Date: 28 ____ 1914",
+    "answers": [
+     "June"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). For the couple this day was also their ____.",
+    "answers": [
+     "wedding anniversary",
+     "anniversary"
+    ]
+   },
+   {
+    "q": "What decorated the men's hats? (NO MORE THAN THREE WORDS)",
+    "answers": [
+     "ostrich feathers",
+     "green ostrich feathers",
+     "feathers"
+    ]
+   },
+   {
+    "q": "Which new country appears on the second map? (ONE WORD)",
+    "answers": [
+     "Albania"
+    ]
+   },
+   {
+    "q": "Complete the notes. Young men who came to attack him: ____",
+    "answers": [
+     "7",
+     "seven"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). The attacker broke the cap of the bomb against a ____.",
+    "answers": [
+     "lamp post",
+     "lamppost",
+     "lamp-post"
+    ]
+   },
+   {
+    "q": "Under which car did the bomb explode? (number)",
+    "answers": [
+     "three",
+     "3",
+     "the third",
+     "third",
+     "number three",
+     "car number three"
+    ]
+   }
+  ],
+  "dictation": [
+   "The photograph was taken a couple of days earlier.",
+   "The border was only a few minutes from the capital.",
+   "The driver heard a bang and drove faster.",
+   "He did not like advice, and he did not like security.",
+   "The mayor was too nervous to change his speech."
+  ],
+  "shadow": [
+   "That's one reason why.",
+   "Take my word for it.",
+   "I'll come back to that in a moment.",
+   "It's going terribly badly.",
+   "Shouldn't we be leaving?",
+   "Don't be ridiculous.",
+   "He was having none of it."
+  ],
+  "summary": "An Australian historian takes a London audience back to the summer morning when the old Europe began to fall apart. He starts with small human details: a loving marriage that the royal court refused to respect, silly hats, a private celebration. Two maps show how recent wars had moved the borders of the region, and how close two enemies had become. Then the motorcade enters the city, where a group of teenagers and young men is waiting. The first attempt fails. Any careful person would go home, but the visitor is stubborn and dislikes being told what to do. At the city hall a terrified mayor has to welcome him with cheerful words that no longer fit.",
+  "accent_notes": [
+   "IELTS section 4 at its hardest: a rich academic lecture with humour. Take notes on dates, reasons ('that's one reason why') and causes.",
+   "A cultivated Australian accent, close to British. Hear the longer, wider vowels in 'day', 'say', 'they' and the final R missing in 'car', 'feather', 'number'.",
+   "Dry understatement: the couple 'are about to have... a very bad day'. The audience knows that they will be murdered, so the small phrase is dark humour.",
+   "The mock-medical joke: he says that the Archduke had a syndrome whose technical name is 'grumpy old man'. The serious word comes first, and the ordinary one is the surprise.",
+   "He repairs sentences as he speaks: 'to assassinate the couple, or not to assassinate the couple, important distinction'. Follow the second version.",
+   "Names in the captions are badly wrong: 'chabin noich' is Čabrinović, 'Saro' is Sarajevo, 'zofi hotk' is Sophie Chotek. The subject is a real murder, but our part stops before it."
+  ],
+  "speak": "Speak for 60 seconds: tell the story of an important day in your country's history. Begin with one small human detail, not with a date. Use 'a red-letter day' and 'I'll come back to that'."
  }
 ]

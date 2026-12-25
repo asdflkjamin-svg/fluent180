@@ -1,0 +1,836 @@
+[
+ {
+  "id": "cu-291",
+  "kind": "reference",
+  "title": "Pulp Fiction and the word “Tarantino”",
+  "what": "A crime film told out of order, where killers chat about burgers before doing something terrible. “Very Tarantino” means stylish, talkative and suddenly violent. The “Royale with Cheese” talk is about small differences between countries.",
+  "origin": "Quentin Tarantino’s film from 1994. The confused John Travolta GIF, where he looks around an empty room, is from it too.",
+  "lines": [
+   "They call it a Royale with Cheese.",
+   "It’s very Tarantino.",
+   "Say “what” again. I dare you."
+  ],
+  "use": "People mention the burger talk when they compare foods abroad, and post the Travolta GIF when they cannot find something or somebody.",
+  "react": "If you know it: “It’s the little differences.” If not: “I only know the lost-looking man from the GIF. Is the film very violent?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پلپ فکشن کی باتیں مشہور ہیں؛ “very Tarantino” یعنی سٹائل، لمبے مکالمے اور اچانک تشدد۔"
+ },
+ {
+  "id": "cu-292",
+  "kind": "reference",
+  "title": "The Shawshank Redemption: “Get busy living”",
+  "what": "A quiet film about hope and friendship in prison. It is the safe answer to “What’s your favourite film?” and nobody will argue. “Get busy living, or get busy dying” means: stop waiting and choose your life.",
+  "origin": "Released in 1994 from a Stephen King story. It did badly in cinemas, then became loved on television and has long been at the top of IMDb’s user list.",
+  "lines": [
+   "Get busy living, or get busy dying.",
+   "How have you not seen Shawshank?",
+   "It’s a perfect film.",
+   "I cry every time."
+  ],
+  "use": "It comes up in “favourite film” talks. “Crawling through the tunnel” jokes describe finally escaping a bad job or an exam season.",
+  "react": "“It’s on my list, and please don’t tell me if he gets out.” If you have seen it: “The last ten minutes make the whole film.”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "امید اور دوستی کی فلم؛ “Get busy living” یعنی انتظار چھوڑو اور جینا شروع کرو۔"
+ },
+ {
+  "id": "cu-293",
+  "kind": "reference",
+  "title": "“The first rule of Fight Club”",
+  "what": "“The first rule of Fight Club is: you do not talk about Fight Club.” People change the last words to joke about anything secret, or about people who cannot stop talking about their hobby.",
+  "origin": "From the 1999 film with Brad Pitt and Edward Norton, based on Chuck Palahniuk’s novel of 1996.",
+  "lines": [
+   "The first rule of Book Club is…",
+   "First rule of the surprise party: no group chat.",
+   "You do not talk about Fight Club."
+  ],
+  "use": "Useful for small secrets among friends. The twist at the end is famous, so do not reveal it even now.",
+  "react": "“Understood. I saw nothing.” If you do not know it: “What’s the second rule?” The real second rule is the same as the first, so this gets a laugh.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“The first rule of…” سے راز کی بات پر مذاق ہوتا ہے؛ دوسرا اصول بھی وہی ہے: بات نہ کرو۔"
+ },
+ {
+  "id": "cu-294",
+  "kind": "reference",
+  "title": "Forrest Gump: chocolates and “Run, Forrest!”",
+  "what": "A kind, simple man walks by accident through the big events of American history. “Life was like a box of chocolates” means you cannot know what is coming. “Run, Forrest, run!” is shouted at anyone running.",
+  "origin": "The 1994 film with Tom Hanks, from a novel by Winston Groom.",
+  "lines": [
+   "Run, Forrest, run!",
+   "Life is like a box of chocolates.",
+   "I’m not a smart man.",
+   "And just like that…"
+  ],
+  "use": "If you jog past friends, somebody may shout it. It is affectionate and very old; no clever answer is needed.",
+  "react": "Keep running and wave: “I just felt like running!” That is his own line. If you do not know it: “Who’s Forrest, and is he faster than me?”",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دوڑتے ہوئے کوئی “Run, Forrest, run!” کہے تو یہ فلم کا پیار بھرا مذاق ہے، طنز نہیں۔"
+ },
+ {
+  "id": "cu-295",
+  "kind": "reference",
+  "title": "“It’s like Inception”: things inside things",
+  "what": "In the film, thieves enter dreams inside dreams. So people call anything with layers “Inception”: a photo of a photo, a meeting about a meeting. It often comes with a deep “BRAAAM” sound.",
+  "origin": "Christopher Nolan’s film from 2010. The word “inception” really means “beginning”, so the everyday joke gives it a new sense.",
+  "lines": [
+   "It’s a meeting about meetings. Inception.",
+   "We need to go deeper.",
+   "Was it all a dream?",
+   "The spinning top at the end!"
+  ],
+  "use": "For example: a video call where someone shares a screen that shows the same call. In formal writing keep the real meaning: “since its inception”.",
+  "react": "“How many levels down are we?” If you have not seen it: “I know the joke but not the film. Will I need a diagram?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کسی چیز کے اندر وہی چیز ہو تو “Inception” کہتے ہیں؛ رسمی انگریزی میں لفظ کا مطلب صرف “آغاز” ہے۔"
+ },
+ {
+  "id": "cu-296",
+  "kind": "reference",
+  "title": "Interstellar: crying at space and time",
+  "what": "A father leaves to save humanity, and time runs slower near a black hole, so his children grow old without him. Online, “this will cost us 51 years” is said about any small choice that wastes time.",
+  "origin": "Christopher Nolan’s 2014 film. The physicist Kip Thorne advised on the black hole, and a cinema re-release for its tenth birthday sold out many IMAX shows.",
+  "lines": [
+   "This little manoeuvre’s gonna cost us 51 years.",
+   "That docking scene!",
+   "The soundtrack alone makes me cry.",
+   "Don’t let me leave, Murph."
+  ],
+  "use": "Many men in their twenties name it as the film that made them cry. The organ music is popular for studying.",
+  "react": "“The video messages scene destroyed me.” If not seen: “Should I watch it on the biggest screen I can find?” Fans will happily say yes.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "انٹرسٹیلر باپ اور بچوں کے وقت بچھڑنے کی کہانی ہے؛ “cost us 51 years” وقت ضائع ہونے پر کہتے ہیں۔"
+ },
+ {
+  "id": "cu-297",
+  "kind": "reference",
+  "title": "Back to the Future: 88 miles per hour",
+  "what": "A teenager travels to the past in a car, a DeLorean, and nearly stops his parents from meeting. People use it when they talk about old technology or changing the past. “Great Scott!” is the scientist’s cry of surprise.",
+  "origin": "The first film came out in 1985. The second one showed 21 October 2015 as the future, so the internet celebrated that date.",
+  "lines": [
+   "Great Scott!",
+   "Where we’re going, we don’t need roads.",
+   "Still waiting for my hoverboard.",
+   "If I had a DeLorean…"
+  ],
+  "use": "“Where’s my hoverboard?” is a friendly complaint that the real future is boring.",
+  "react": "“If you had one trip, past or future?” It works with or without the film. If needed: “I know the car, not the story.”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ٹائم مشین والی گاڑی کی فلم؛ “Where’s my hoverboard?” یعنی مستقبل اتنا دلچسپ نہیں نکلا۔"
+ },
+ {
+  "id": "cu-298",
+  "kind": "reference",
+  "title": "Spielberg lines: a bigger boat and “Life finds a way”",
+  "what": "“You’re gonna need a bigger boat” = the problem is much larger than you planned for. “Life finds a way” = nature or people escape control. “So preoccupied with whether they could, they didn’t stop to think if they should” is quoted about new technology.",
+  "origin": "Steven Spielberg’s Jaws (1975) and Jurassic Park (1993). The boat line was improvised by the actor Roy Scheider.",
+  "lines": [
+   "We’re gonna need a bigger boat.",
+   "Life, uh, finds a way.",
+   "They never asked if they should.",
+   "Clever girl."
+  ],
+  "use": "All fine at work: the boat line suits a project that keeps growing; “could versus should” appears in nearly every AI debate.",
+  "react": "“Definitely a bigger boat.” If you miss it: “Is that from the shark one or the dinosaur one?” You will be right half the time.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Bigger boat” یعنی مسئلہ اندازے سے بڑا ہے؛ “could… should” والی بات آج کل AI پر دہرائی جاتی ہے۔"
+ },
+ {
+  "id": "cu-299",
+  "kind": "reference",
+  "title": "The Terminator: “I’ll be back” and Skynet",
+  "what": "“I’ll be back” is said in a deep Austrian accent when somebody leaves the room for a minute. “Skynet” is the computer system that attacks humans, so it is a nickname for any AI that seems too clever.",
+  "origin": "Arnold Schwarzenegger’s robot in James Cameron’s film of 1984. “Hasta la vista, baby” is from the sequel of 1991.",
+  "lines": [
+   "I’ll be back.",
+   "This is how Skynet starts.",
+   "Hasta la vista, baby.",
+   "I always say please to the chatbot, just in case."
+  ],
+  "use": "Saying “please” to an AI “so that it spares me later” is a very common modern version of the joke.",
+  "react": "“Tell Skynet I was always polite.” If you do not know it: “Is that the evil computer? We should probably unplug the printer.”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Skynet” انسانوں پر حملہ کرنے والا فلمی کمپیوٹر ہے؛ AI زیادہ ہوشیار لگے تو یہ مذاق ہوتا ہے۔"
+ },
+ {
+  "id": "cu-300",
+  "kind": "reference",
+  "title": "The Dark Knight: “Why so serious?”",
+  "what": "Batman’s enemy the Joker creates chaos for its own sake. Quotes used in ordinary life: “Some men just want to watch the world burn” for people who cause trouble on purpose, and “You either die a hero, or you live long enough to see yourself become the villain” for fallen favourites.",
+  "origin": "Christopher Nolan’s 2008 film; Heath Ledger won an Oscar for the role after his death.",
+  "lines": [
+   "Why so serious?",
+   "Some men just want to watch the world burn.",
+   "…long enough to become the villain.",
+   "I’m Batman."
+  ],
+  "use": "“Become the villain” is used lightly: a flatmate who hated loud music now plays the drums. Posting Joker quotes as life advice is seen as teenage.",
+  "react": "“And here we go.” If you have not seen it: “I’ve heard Ledger is incredible. Do I need to see the first film before it?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "جوکر کے جملے عام ہیں؛ “watch the world burn” ان لوگوں پر جو جان بوجھ کر فساد کرتے ہیں۔"
+ },
+ {
+  "id": "cu-301",
+  "kind": "reference",
+  "title": "James Bond: “shaken, not stirred”",
+  "what": "The British spy with perfect suits, gadgets and a number: 007. People copy the way he says his name, “Bond. James Bond.” “A Bond villain” is a rich person with a strange, dramatic plan.",
+  "origin": "Ian Fleming’s novels from 1953 and films since 1962. On 16 November 2026 Robert Pattinson was announced as the next Bond, with Denis Villeneuve directing; no release date was given.",
+  "lines": [
+   "The name’s Bond.",
+   "Shaken, not stirred.",
+   "He lives like a Bond villain.",
+   "Who’s your favourite Bond?"
+  ],
+  "use": "“Who should play Bond?” was a national hobby in Britain for years. Now people argue whether Pattinson fits.",
+  "react": "“Craig for me, but I’m curious about Pattinson.” If you do not follow it: “Which one should I start with?” Casino Royale is a popular answer.",
+  "status": "current",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "نومبر ۲۰۲۶ میں رابرٹ پیٹنسن نئے بانڈ بنے؛ “Who’s your favourite Bond?” آسان گفتگو شروع کرتا ہے۔"
+ },
+ {
+  "id": "cu-302",
+  "kind": "reference",
+  "title": "Christmas films: Home Alone, Elf and the Die Hard argument",
+  "what": "Every December people rewatch the same films. In Home Alone a boy defends his house from burglars. In Elf a huge man raised by elves goes to New York. “Is Die Hard a Christmas film?” is a yearly joke argument with no answer.",
+  "origin": "Die Hard is from 1988, Home Alone from 1990 and Elf from 2003. Die Hard is an action film that happens at a Christmas party.",
+  "lines": [
+   "Die Hard is a Christmas film, end of discussion.",
+   "Keep the change, ya filthy animal.",
+   "It’s not Christmas until I’ve seen Elf.",
+   "Kevin!"
+  ],
+  "use": "A safe December topic at work, also if you do not celebrate Christmas.",
+  "react": "“I’m neutral on Die Hard, but I’d like to hear both sides.” If you have seen none: “Which one should be my first? I’m starting from zero.”",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دسمبر میں یہ بحث ہر سال ہوتی ہے کہ Die Hard کرسمس فلم ہے یا نہیں؛ مذاق ہے، سنجیدہ نہ لیں۔"
+ },
+ {
+  "id": "cu-303",
+  "kind": "reference",
+  "title": "“It’s like Groundhog Day”",
+  "what": "In the film a man wakes up on the same day again and again. So “It’s Groundhog Day” means: the same boring or annoying thing keeps repeating, like identical meetings every Monday.",
+  "origin": "The 1993 comedy with Bill Murray. The real Groundhog Day is 2 February, when an animal in Pennsylvania “predicts” how long winter will last.",
+  "lines": [
+   "It’s like Groundhog Day in here.",
+   "Didn’t we have this meeting last week?",
+   "Same day, different coffee."
+  ],
+  "use": "Accepted everywhere, including news and politics: “another Groundhog Day in the talks”. It was used a lot about lockdown.",
+  "react": "“At least the coffee is different this time.” If you do not know it: “Groundhog Day? Is that the film where the day repeats?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Groundhog Day” یعنی وہی بور کن دن یا کام بار بار؛ دفتر اور خبروں میں عام ہے۔"
+ },
+ {
+  "id": "cu-304",
+  "kind": "reference",
+  "title": "The Truman Show: “Is my life a TV show?”",
+  "what": "A man slowly discovers that his whole town is a television studio and his friends are actors. People mention it when too many strange coincidences happen, or when someone’s life is filmed too much, such as the children of family vloggers.",
+  "origin": "The 1998 film with Jim Carrey, made before reality television and social media took over.",
+  "lines": [
+   "I feel like I’m in The Truman Show.",
+   "Where are the cameras?",
+   "Good afternoon, good evening and good night!",
+   "It predicted influencers."
+  ],
+  "use": "Good for talking about privacy. As a joke: the same red car passes you three times.",
+  "react": "“The writers are getting lazy this season.” This line works for any strange coincidence. If unknown: “Is that the one where his life is fake?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ایسا لگے کہ زندگی کوئی ڈرامہ ہے اور سب اداکار ہیں تو “Truman Show” کہتے ہیں۔"
+ },
+ {
+  "id": "cu-305",
+  "kind": "reference",
+  "title": "Squid Game, Parasite and the Korean wave",
+  "what": "Korean stories about money and class became world hits. In Squid Game, poor people play children’s games for a huge prize, and losers die. In Parasite, a poor family enters a rich house. “It’s like Squid Game” = a cruel competition.",
+  "origin": "Parasite (2019) was the first film not in English to win the Best Picture Oscar. Squid Game ran on Netflix from September 2021 to June 2025.",
+  "lines": [
+   "This job interview is Squid Game.",
+   "Red light, green light!",
+   "You have to watch it with subtitles, not dubbed.",
+   "It’s really about class."
+  ],
+  "use": "Good topics: subtitles against dubbing, and why stories of rich and poor travel so well.",
+  "react": "“The doll still scares me.” If you have not seen them: “Is it too violent for me, or worth it?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سخت مقابلے کو “It’s Squid Game” کہتے ہیں؛ یہ کورین کہانیاں امیر غریب کے فرق پر ہیں۔"
+ },
+ {
+  "id": "cu-306",
+  "kind": "reference",
+  "title": "American Psycho and the business card scene",
+  "what": "A rich banker is polite, perfect and possibly a murderer. In one scene, men in suits become sick with envy over nearly identical business cards. The film laughs at empty status; some online fans miss that and admire him as a “sigma male”.",
+  "origin": "The 2000 film with Christian Bale, from Bret Easton Ellis’s novel of 1991, directed by Mary Harron.",
+  "lines": [
+   "Let’s see Paul Allen’s card.",
+   "I have to return some videotapes.",
+   "Look at that subtle off-white colouring.",
+   "Very nice."
+  ],
+  "use": "“Let’s see Paul Allen’s…” compares anything: laptops, lunchboxes, CVs. “I have to return some videotapes” is a silly excuse for leaving.",
+  "react": "“Impressive. Very nice.” Say it slowly and coldly. If you do not know it: “Are we competing over business cards now?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "یہ فلم کھوکھلی نمائش کا مذاق اڑاتی ہے؛ “Let’s see Paul Allen’s…” چیزوں کے موازنے پر کہتے ہیں۔"
+ },
+ {
+  "id": "cu-307",
+  "kind": "reference",
+  "title": "The Devil Wears Prada: “That’s all”",
+  "what": "Miranda Priestly is a frightening fashion editor who never raises her voice. “That’s all” dismisses people coldly. The “blue sweater” speech explains that even people who do not care about fashion wear what fashion people chose for them.",
+  "origin": "The 2006 film with Meryl Streep and Anne Hathaway; The Devil Wears Prada 2 opened in May 2026 with the same stars.",
+  "lines": [
+   "That’s all.",
+   "Florals? For spring? Groundbreaking.",
+   "My boss is a real Miranda Priestly.",
+   "By all means, move at a glacial pace."
+  ],
+  "use": "“Groundbreaking”, said flatly, is sarcasm for a very unoriginal idea. People now also debate whether Miranda was just a strict boss.",
+  "react": "“Florals? For spring?” answers itself: say “Groundbreaking.” If you do not know it: “Is she the scary boss? I’ve met a few.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Groundbreaking” سپاٹ لہجے میں کہیں تو طنز ہے: بالکل پرانا خیال؛ “That’s all” سرد باس کا جملہ ہے۔"
+ },
+ {
+  "id": "cu-308",
+  "kind": "reference",
+  "title": "Disney everyone grew up with",
+  "what": "Lines from childhood used as adult jokes. “Hakuna Matata” = no worries. “Let it go” = stop holding on to something, usually sung. “Circle of life” = things begin and end, said about dead plants and old phones.",
+  "origin": "The Lion King (1994), based loosely on Hamlet, and Frozen (2013). “Hakuna matata” is a Swahili phrase for “there are no problems”.",
+  "lines": [
+   "Hakuna Matata!",
+   "Let it go, let it go…",
+   "Everything the light touches.",
+   "It’s the circle of life."
+  ],
+  "use": "“Everything the light touches” is a comic way to show somebody your messy flat or small desk.",
+  "react": "“It means no worries!” If you did not grow up with these: “I had different cartoons as a child. Which one should I catch up on?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Let it go” اور “Hakuna Matata” بچپن کی فلموں کے جملے ہیں، بڑے بھی ہر جگہ مذاق میں کہتے ہیں۔"
+ },
+ {
+  "id": "cu-309",
+  "kind": "reference",
+  "title": "Pixar films that make adults cry",
+  "what": "Pixar makes family animation that hits adults harder than children. People warn each other about the first ten minutes of Up. “Core memory”, from Inside Out, means a moment you will keep forever.",
+  "origin": "Toy Story (1995) was the first full-length computer-animated film. Up is from 2009, Inside Out 2015, Coco 2017. Toy Story 5 opened in June 2026.",
+  "lines": [
+   "New core memory unlocked.",
+   "To infinity and beyond!",
+   "I was fine until the first ten minutes of Up.",
+   "You’ve got a friend in me."
+  ],
+  "use": "“Core memory” is used in photo captions after trips and dinners, sometimes ironically about something embarrassing.",
+  "react": "“Coco got me. I had to pretend it was allergies.” If you have not seen them: “Which one will make me cry least?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Core memory” یعنی ہمیشہ یاد رہنے والا لمحہ؛ یہ Pixar کی فلم Inside Out سے آیا ہے۔"
+ },
+ {
+  "id": "cu-310",
+  "kind": "reference",
+  "title": "SpongeBob: the internet’s picture book",
+  "what": "A cheerful sponge lives in a pineapple under the sea. Adults born after 1990 quote it constantly, and there is a SpongeBob picture for every mood: tired, mocking, ready to leave. “Mocking SpongeBob” is written lIkE tHiS to imitate someone foolishly.",
+  "origin": "An American cartoon that began in 1999. In 2026 a background fish from a 1999 episode became one of the year’s biggest memes.",
+  "lines": [
+   "I’m ready!",
+   "Is mayonnaise an instrument?",
+   "A few moments later…",
+   "Aight, imma head out."
+  ],
+  "use": "“A few moments later”, in a French accent, is used in videos to show time passing after a bad decision.",
+  "react": "“There’s a SpongeBob for everything.” If you did not watch it: “I only know him from memes. Is the cartoon really that good?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سپنج بوب کی ہر موڈ کی تصویر موجود ہے؛ lIkE tHiS لکھنا کسی کی نقل اتار کر مذاق اڑانا ہے۔"
+ },
+ {
+  "id": "cu-311",
+  "kind": "reference",
+  "title": "Two Avatars: blue people and the last airbender",
+  "what": "Say which Avatar you mean. One is James Cameron’s film series about tall blue people on the planet Pandora. The other is a cartoon about a boy, Aang, who controls air, water, earth and fire. Fans of the cartoon feel strongly about it.",
+  "origin": "Cameron’s first film (2009) is the highest-earning film ever; the third, Fire and Ash, came in December 2025. The cartoon The Last Airbender ran from 2005 to 2008.",
+  "lines": [
+   "The blue one or the cartoon?",
+   "Everything changed when the Fire Nation attacked.",
+   "My cabbages!",
+   "Nobody remembers a single character’s name."
+  ],
+  "use": "A common joke says the blue films earn billions but nobody can quote them. “Everything changed when…” introduces any disaster.",
+  "react": "“Wait, blue people or bending?” This question alone shows you know both. If neither: “Which one is worth my weekend?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "Avatar دو ہیں: نیلے لوگوں کی فلم اور Aang والا کارٹون؛ پہلے پوچھیں “Which one?”"
+ },
+ {
+  "id": "cu-312",
+  "kind": "reference",
+  "title": "Anime 1: Dragon Ball, Naruto and One Piece",
+  "what": "“Anime” is Japanese animation, watched by adults too. These three long adventures are the starting point. “Over 9000” = an enormous amount. A “filler” episode adds nothing to the story. “The Naruto run” is running with the arms stretched behind you.",
+  "origin": "The One Piece manga started in 1997 and is still going. “It’s over 9000!” is from an English version of Dragon Ball Z and became a meme in 2006.",
+  "lines": [
+   "It’s over 9000!",
+   "Is that episode filler?",
+   "How many episodes?!",
+   "Believe it!"
+  ],
+  "use": "“My week was a filler episode” = nothing important happened. Fans enjoy being asked where to begin.",
+  "react": "“I watched Dragon Ball after school.” If not: “I know nothing about anime. Give me one that isn’t a thousand episodes long.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Filler episode” یعنی ایسا وقت جس میں کچھ خاص نہ ہو؛ “over 9000” یعنی بے حد زیادہ۔"
+ },
+ {
+  "id": "cu-313",
+  "kind": "reference",
+  "title": "Anime 2: Death Note, Attack on Titan and “sub or dub?”",
+  "what": "Shorter, darker series that people recommend to beginners. “Sub or dub?” asks whether you watch with subtitles or English voices; some fans are snobbish about subtitles. “Peak” means excellent: “This is peak fiction.”",
+  "origin": "Death Note’s anime is from 2006 and Attack on Titan ran from 2013 to 2023. A Demon Slayer film, Infinity Castle, broke records for anime in cinemas in 2025.",
+  "lines": [
+   "Sub or dub?",
+   "It’s peak.",
+   "Trust me, watch three episodes first.",
+   "I’ll take a potato chip… and eat it!"
+  ],
+  "use": "The “three-episode rule” = give a series three episodes before you quit. “Weeb” is a teasing name for an anime fan; let fans use it about themselves.",
+  "react": "“Sub, so I practise reading fast.” If new: “Three episodes, then I’ll tell you honestly.” That promise pleases every fan.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Sub or dub?” یعنی سب ٹائٹل یا انگریزی آواز؛ “peak” کا مطلب ہے لاجواب۔"
+ },
+ {
+  "id": "cu-314",
+  "kind": "reference",
+  "title": "Stranger Things and its goodbye",
+  "what": "Children in a small American town in the 1980s fight monsters from a dark copy of the world, “the Upside Down”. It made Kate Bush’s old song “Running Up That Hill” a hit again. “The Upside Down” now means a world where everything is wrong.",
+  "origin": "Netflix, July 2016 to 31 December 2025. After the finale some fans believed in “Conformity Gate”, a theory that a secret real ending was coming. It did not come.",
+  "lines": [
+   "We’ve entered the Upside Down.",
+   "Friends don’t lie.",
+   "Did you like the ending?",
+   "They’re all thirty now!"
+  ],
+  "use": "People joke that the actors grew up faster than their characters. Asking about the ending starts a long talk.",
+  "react": "“I liked the friends more than the monsters.” If you have not watched: “No spoilers, please. Is the first season enough?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Upside Down” یعنی الٹی دنیا؛ آخری قسط دسمبر ۲۰۲۵ میں آئی اور اختتام پر بحث ہوتی رہی۔"
+ },
+ {
+  "id": "cu-315",
+  "kind": "reference",
+  "title": "The Sopranos, The Wire and “prestige TV”",
+  "what": "“Prestige TV” means serious, expensive series made with the care of films. The Sopranos is about a mafia boss who sees a therapist. The Wire shows how police, schools and politics fail a city. Saying “The Wire is the best show ever” is a stereotype of a certain kind of man.",
+  "origin": "Both were on the American channel HBO: The Sopranos 1999–2007, The Wire 2002–2008.",
+  "lines": [
+   "Have you seen The Wire?",
+   "It gets good in season two.",
+   "The ending just cut to black.",
+   "It’s all in the game."
+  ],
+  "use": "If somebody recommends them, they are offering friendship. The sudden black screen at the end of The Sopranos is still debated.",
+  "react": "“Everyone tells me to watch The Wire. One day I’ll obey.” If you have seen one: “I needed subtitles for the first season.”",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Prestige TV” یعنی فلم جیسی سنجیدہ سیریز؛ The Wire کی تعریف کرنا خود ایک مشہور مذاق ہے۔"
+ },
+ {
+  "id": "cu-316",
+  "kind": "reference",
+  "title": "Seinfeld: the “show about nothing”",
+  "what": "Four selfish friends in New York argue about tiny social rules: how long to wait for a table, how soon to call. It gave English many expressions. “Yada yada yada” = and so on, skipping details. “A close talker” stands too near.",
+  "origin": "American sitcom, 1989–1998. “Regifting”, giving away a present you received, became widely known because of it.",
+  "lines": [
+   "No soup for you!",
+   "Yada yada yada.",
+   "He’s a close talker.",
+   "It’s like a Seinfeld episode."
+  ],
+  "use": "Americans over thirty say “That’s a Seinfeld episode” when a tiny social problem becomes huge.",
+  "react": "“And then, yada yada, I missed the bus.” If you do not know it: “I’ve heard it’s about nothing. Is that a good thing?”",
+  "status": "classic",
+  "region": "US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Yada yada” یعنی وغیرہ وغیرہ؛ “It’s a Seinfeld episode” چھوٹی بات کے بڑے مسئلے بننے پر کہتے ہیں۔"
+ },
+ {
+  "id": "cu-317",
+  "kind": "reference",
+  "title": "Peaky Blinders: “By order of…”",
+  "what": "A criminal family in Birmingham after the First World War, with flat caps, slow walking and sharp haircuts. “By order of the Peaky Blinders” is a dramatic way to give a small order, such as asking someone to wash up.",
+  "origin": "BBC series, 2013–2022, very loosely based on a real gang. A film, The Immortal Man, followed in 2026.",
+  "lines": [
+   "By order of the Peaky Blinders.",
+   "No fighting!",
+   "He’s got the Peaky haircut.",
+   "Is that the accent or are you ill?"
+  ],
+  "use": "It is a big reason why the world knows the Birmingham (“Brummie”) accent. Real Brummies say the accent in the series is not always right.",
+  "react": "“Yes, Tommy.” If you do not know it: “Is that the one with the caps? I’d need subtitles.” Many British people also use them.",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“By order of the Peaky Blinders” چھوٹے حکم کو ڈرامائی بنانے کا مذاق ہے؛ کہانی برمنگھم کی ہے۔"
+ },
+ {
+  "id": "cu-318",
+  "kind": "reference",
+  "title": "Succession: rich people being awful",
+  "what": "Four adult children fight to take over their father’s media company. It is famous for clever insults and for showing that money does not make people free. “A Succession situation” = a family fighting over a business or inheritance.",
+  "origin": "HBO, 2018–2023, created by the British writer Jesse Armstrong, who also co-created Peep Show.",
+  "lines": [
+   "You are not serious people.",
+   "It’s giving Succession.",
+   "Quiet luxury.",
+   "Who’s getting the company?"
+  ],
+  "use": "The series made “quiet luxury” popular in 2023: very expensive clothes with no visible logo. “You are not serious people” is quoted at useless meetings.",
+  "react": "“Every family has a small Succession, just with less money.” If you have not seen it: “Do I need to like the characters?” Nobody does.",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "خاندان کاروبار پر لڑے تو “It’s like Succession”؛ “quiet luxury” یعنی مہنگے مگر بغیر لوگو کے کپڑے۔"
+ },
+ {
+  "id": "cu-319",
+  "kind": "reference",
+  "title": "Severance: your “innie” and your “outie”",
+  "what": "Office workers have an operation that splits their memory: the “innie” knows only work, the “outie” knows only home. People use the words for their work self and private self. It feels funny because it is nearly true.",
+  "origin": "An Apple TV series that began in February 2022; the second season came in January 2025.",
+  "lines": [
+   "My innie can deal with that on Monday.",
+   "My outie doesn’t check email.",
+   "The work is mysterious and important.",
+   "Praise Kier."
+  ],
+  "use": "Good with colleagues of your age. “The work is mysterious and important” is a joke about tasks nobody can explain.",
+  "react": "“My outie is delighted, my innie is crying.” If not seen: “Is that the office one with the memory thing? I want that operation.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Innie” دفتر والا میں اور “outie” گھر والا میں؛ کام اور نجی زندگی کے فرق پر مذاق۔"
+ },
+ {
+  "id": "cu-320",
+  "kind": "reference",
+  "title": "The Bear: “Yes, chef!”",
+  "what": "A talented cook takes over his family’s chaotic sandwich shop in Chicago. Kitchen words entered normal life: “Yes, chef” = understood, at once; “Behind!” = I am walking behind you; “Heard” = I got the message.",
+  "origin": "American series that began in June 2022. The words are real restaurant language and much older than the show.",
+  "lines": [
+   "Yes, chef!",
+   "Behind!",
+   "Heard.",
+   "Hands!",
+   "I’m stressed just watching it."
+  ],
+  "use": "Friends say these while cooking together. People also joke that it wins comedy prizes although it feels like an anxiety attack.",
+  "react": "When a friend gives cooking orders: “Yes, chef.” If you do not know the series: “Do we all have to shout, or only the chef?”",
+  "status": "current",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کھانا پکاتے ہوئے “Yes, chef” یعنی ٹھیک ہے، ابھی؛ “Behind!” یعنی میں آپ کے پیچھے سے گزر رہا ہوں۔"
+ },
+ {
+  "id": "cu-321",
+  "kind": "reference",
+  "title": "Adolescence: the series parents talked about",
+  "what": "A thirteen-year-old boy is arrested for killing a girl from his school. Each of the four episodes is one long shot without cuts. It asked how boys learn hatred of women online, and made “incel” and “manosphere” words that parents and politicians had to learn.",
+  "origin": "A British Netflix drama from March 2025. Owen Cooper, aged fifteen, became the youngest male actor to win an Emmy.",
+  "lines": [
+   "Have you seen Adolescence?",
+   "It’s all one shot.",
+   "I had to sit in silence afterwards.",
+   "Do you know what your kids watch?"
+  ],
+  "use": "Bring it up in serious talks about boys, phones and schools. It is heavy, so do not joke about it.",
+  "react": "“It’s hard to watch, but the last episode is brilliant.” If you have not seen it: “I’ve heard it’s painful. What did it get right?”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "چار قسطوں کا برطانوی ڈرامہ؛ لڑکوں، موبائل اور آن لائن نفرت پر سنجیدہ بحث اسی سے شروع ہوئی۔"
+ },
+ {
+  "id": "cu-322",
+  "kind": "reference",
+  "title": "Doctor Who: bigger on the inside",
+  "what": "“The Doctor” is a time traveller who gets a new body, and a new actor, when badly hurt. The time machine is the TARDIS, a blue police box that is small outside and huge inside. “Like the TARDIS” is said about small flats with surprising space.",
+  "origin": "BBC series that began in November 1963, stopped in 1989 and returned in 2005. The metal enemies are the Daleks.",
+  "lines": [
+   "It’s like the TARDIS in here!",
+   "Exterminate!",
+   "Who’s your Doctor?",
+   "Bigger on the inside."
+  ],
+  "use": "“Who’s your Doctor?” means the actor you grew up with. British people use the TARDIS comparison even if they never watched it.",
+  "react": "About a bag that holds everything: “It’s a TARDIS.” If you do not know it: “The blue box? I know the box, not the Doctor.”",
+  "status": "classic",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "باہر سے چھوٹی مگر اندر سے بڑی جگہ کو برطانوی لوگ “like the TARDIS” کہتے ہیں۔"
+ },
+ {
+  "id": "cu-323",
+  "kind": "reference",
+  "title": "South Park, Family Guy and Rick and Morty",
+  "what": "Adult cartoons that make fun of everything. South Park mocks this week’s news with rude children. Family Guy jumps to random jokes (“cutaways”). In Rick and Morty a drunk scientist drags his grandson through space.",
+  "origin": "South Park started in 1997, Family Guy in 1999 and Rick and Morty in 2013. South Park episodes can be made in about a week, so they are very current.",
+  "lines": [
+   "Oh my God, they killed Kenny!",
+   "South Park did an episode on it.",
+   "That’s a cutaway gag.",
+   "It’s not for kids."
+  ],
+  "use": "Quote them with friends only, because the humour is often offensive on purpose. There is an old joke that some Rick and Morty fans think they are geniuses for liking it.",
+  "react": "“I like the clips more than whole episodes.” If it is not for you: “Not really my humour, but I get why people like it.”",
+  "status": "current",
+  "region": "US, global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "یہ بڑوں کے کارٹون ہیں اور جان بوجھ کر بدتمیز؛ دفتر میں ان کے جملے نہ دہرائیں۔"
+ },
+ {
+  "id": "cu-324",
+  "kind": "reference",
+  "title": "Star Trek: “Beam me up”",
+  "what": "Explorers travel in a starship, mostly solving problems by talking. “Beam me up, Scotty” = get me out of here. A “red shirt” is a character who exists only to die. “Live long and prosper” goes with a hand sign: a V between the middle and ring fingers.",
+  "origin": "American television from 1966. The exact words “Beam me up, Scotty” were never said in the original series.",
+  "lines": [
+   "Beam me up, Scotty.",
+   "Live long and prosper.",
+   "He’s such a red shirt.",
+   "Boldly go where no one has gone before."
+  ],
+  "use": "Do not mix it with Star Wars (the Force, lightsabers); fans of both will correct you, usually happily.",
+  "react": "Make the V sign and say “Live long and prosper.” If you are lost: “Trek is the talking one and Wars is the fighting one, right?”",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Beam me up” یعنی مجھے یہاں سے نکالو؛ Star Trek اور Star Wars کو آپس میں نہ ملائیں۔"
+ },
+ {
+  "id": "cu-325",
+  "kind": "reference",
+  "title": "Twilight and The Hunger Games: teen worlds",
+  "what": "Two book series that shaped people now in their late twenties. Twilight: a girl loves a vampire, and fans were “Team Edward” or “Team Jacob”. The Hunger Games: teenagers fight to death on television. “I volunteer as tribute!” = I will do the unpleasant task.",
+  "origin": "Twilight films: 2008–2012. The first Hunger Games book was 2008 and the first film 2012.",
+  "lines": [
+   "I volunteer as tribute!",
+   "May the odds be ever in your favour.",
+   "Team Edward or Team Jacob?",
+   "It’s so bad it’s good."
+  ],
+  "use": "“May the odds…” is said before exams and ticket sales. “Team X” now works for any choice between two people.",
+  "react": "When nobody wants to call the plumber: “Fine, I volunteer as tribute.” If unknown: “I missed the vampire years. Which team wins?”",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“I volunteer as tribute!” یعنی یہ ناپسند کام میں کر لوں گا؛ امتحان سے پہلے “May the odds…” کہتے ہیں۔"
+ },
+ {
+  "id": "cu-326",
+  "kind": "reference",
+  "title": "Fast & Furious: it’s all about family",
+  "what": "Films about street racing that became wilder each time, until a car went to space. Vin Diesel’s character talks about “family” so often that it became a joke: nothing is stronger than family.",
+  "origin": "The series started in 2001. The family meme exploded in summer 2021 with the ninth film. Paul Walker, one of the stars, died in 2013, and the farewell song “See You Again” is still played at goodbyes.",
+  "lines": [
+   "I don’t have friends. I got family.",
+   "Nothing is stronger than family.",
+   "It’s about family.",
+   "They drove a car into space!"
+  ],
+  "use": "Say “family” in a deep, serious voice when friends share food or help you move house.",
+  "react": "“Family.” One word, slow and deep, is the full joke. If you do not know it: “Do I need to watch all of them to understand?” No.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "فلم میں “family” اتنی بار آتا ہے کہ مذاق بن گیا؛ بھاری آواز میں بس “Family” کہہ دیں۔"
+ },
+ {
+  "id": "cu-327",
+  "kind": "reference",
+  "title": "British rom-coms: Notting Hill and Love Actually",
+  "what": "Romantic comedies where shy, wealthy Londoners say sorry a lot and then run to an airport. “Just a girl, standing in front of a boy” is copied for jokes. The man with the cards at the door is parodied every Christmas.",
+  "origin": "Written by Richard Curtis: Four Weddings and a Funeral (1994), Notting Hill (1999), Love Actually (2003).",
+  "lines": [
+   "I’m just a girl, standing in front of a salad…",
+   "To me, you are perfect.",
+   "It’s a comfort film.",
+   "Actually, that scene is creepy."
+  ],
+  "use": "Today people enjoy them and criticise them at once: all that rain, white London and strange behaviour at work.",
+  "react": "“I’m just a man, standing in front of a deadline, asking for more time.” If you have not seen them: “Is London really like that?”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Just a girl, standing in front of a boy” کو بدل کر ہر چیز پر مذاق ہوتا ہے، جیسے ڈیڈ لائن پر۔"
+ },
+ {
+  "id": "cu-328",
+  "kind": "topic",
+  "title": "True crime: relaxing with murder",
+  "what": "Podcasts and documentaries about real crimes are popular, especially with women, who may listen while cooking. People also question it: the victims were real, and their families are still alive. “It’s always the husband” is the standard line.",
+  "origin": "The podcast Serial (2014) made the form huge; Netflix series such as Making a Murderer (2015) followed.",
+  "lines": [
+   "It’s always the husband.",
+   "I fall asleep to true crime.",
+   "Did he do it, though?",
+   "That poor family."
+  ],
+  "use": "Ask which case someone is following, but avoid jokes about real victims. If a friend was affected by violence, drop the topic.",
+  "react": "“I’d never sleep again. How do you relax to that?” If you like it too: “I’m hooked, but I feel slightly guilty about it.”",
+  "status": "current",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "اصلی جرائم کی کہانیاں لوگ شوق سے سنتے ہیں؛ متاثرین حقیقی ہیں، اس لیے ان پر مذاق نہ کریں۔"
+ }
+]
