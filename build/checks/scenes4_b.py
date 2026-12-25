@@ -113,7 +113,7 @@ Have you had a teacher or a boss who said ‘just fold it in’?""",
 "Explain a dish from your home to a beginner who takes every word literally. Your partner keeps asking ‘But what does that mean?’ Use four cooking verbs."),
 
 scene(74, "Father Ted (Channel 4, 1995–98)", "sitcom", "Small… far away", "en-IE", "MMiKyfd6hA0", "Channel 4 Entertainment",
-"Three Catholic priests have been sent to live on Craggy Island, a poor little place off the west of Ireland, because each has done something embarrassing. In this clip they are on holiday in a caravan in the rain. Father Ted is teaching young Father Dougal a hard lesson with two toy cows. The accents are soft Irish ones, from Dublin and nearby. (Clean.)",
+"Three Catholic priests have been sent to live on Craggy Island, a poor little place off the west of Ireland, because each has done something embarrassing. In this clip they are on holiday in a caravan in the rain. Father Ted is teaching young Father Dougal a hard lesson with two toy cows. The accents are soft Irish ones, and Ted’s is from Dublin. (Clean.)",
 """Ted | Okay, one last time. | I will explain it once more, and never again. | He has clearly been explaining for hours. | ‘One last time’ = finally, once more. A sentence with no verb.
 Ted | These are small, but the ones out there are far away. | The toys are little; the real cows only look little. | He speaks very slowly, as to a small child. | ‘The ones’ replaces ‘the cows’. Listen to the Irish ‘r’ in ‘far’: it is clearly pronounced.
 Ted | Small. Far away. | Two different ideas. | Patience is dying in two words. | The pause and the pointing hand are the joke. This is the line that everyone copies.
@@ -135,7 +135,7 @@ How would you explain ‘far away’ without using distance words?""",
 
 scene(75, "Steel Magnolias (1989)", "film", "A very bad mood for forty years", "en-US", "BXloUAxs2wI", "Movieclips",
 "A beauty salon in a small Louisiana town, where a group of women meet to talk, fight and look after each other. Young Shelby tells rich, bad-tempered Ouiser (say ‘Weezer’) that an old boyfriend has asked about her. This is the Deep South accent: long, slow vowels, ‘my’ close to ‘mah’, and music in every sentence. (Clean; one or two rude words about husbands and children.)",
-"""Ouiser | Now there’s a blast from the past. | I have not heard that name for many years. | A flash of real interest, quickly hidden. | ‘A blast from the past’ = something that suddenly brings back old times. It rhymes, so it is easy to remember.
+"""One of the women | Now there’s a blast from the past. | We have not heard that name for many years. | The whole salon is interested at once. | ‘A blast from the past’ = something that suddenly brings back old times. It rhymes, so it is easy to remember.
 Ouiser | He had the longest nose hair in the free world. | He had very long hair in his nose. | She attacks his nose so that nobody will ask about her heart. | ‘In the free world’ is a big political phrase, used for something tiny: comic exaggeration.
 Ouiser | Does this story have a point? | Why are you telling me this? | Impatient; and she wants to hear more. | Rude from a stranger, funny from a friend. Softer: ‘So where is this going?’
 Shelby | He just remembers you fondly, I think. | He has warm memories of you. | She is matchmaking, gently. | ‘Fondly’ = with affection. Southern politeness: soft voice, ‘just’, ‘I think’.
@@ -156,7 +156,7 @@ How does a Southern speaker say ‘I’, ‘my’ and ‘mind’? Copy three wor
 "Play a bad-tempered but lovable older relative. A niece asks about an old friend. Use ‘a blast from the past’, ‘Does this story have a point?’ and ‘I’m not about to…’, with slow Southern vowels."),
 
 scene(76, "Blackadder Goes Forth (BBC, 1989)", "sitcom", "We’re your firing squad", "en-GB", "3WHSkbM9zAU", "BBC Comedy Greats",
-"The First World War. Captain Blackadder has been sentenced to death for eating the general’s pet pigeon. The night before, some cheerful soldiers visit his cell. It takes him a moment to find out who they are. He speaks upper-class English; the corporal speaks the working-class English of south-east England. (Dark humour about an execution. No strong swearing.)",
+"The First World War. Captain Blackadder has been sentenced to death for shooting the general’s favourite pigeon. The night before, some cheerful soldiers visit his cell. It takes him a moment to find out who they are. He speaks upper-class English; the corporal speaks the working-class English of south-east England. (Dark humour about an execution. No strong swearing.)",
 """Blackadder | My diary’s pretty empty this week. | I have nothing to do. | A man who will die in the morning talks like a busy manager. | ‘Diary’ (UK) = calendar (US). ‘Pretty’ = quite.
 The jailer | There’s a few chaps out here would like a bit of a chinwag. | Some men want to talk to you. | He makes a terrible visit sound cosy. | ‘Chinwag’ = friendly chat (old British slang). ‘There’s a few’ and the missing ‘who’ are normal in informal speech.
 Blackadder | Nice of you to drop by. And what do you do? | Thank you for coming. What is your job? | He sounds like a member of the royal family meeting the public. | ‘(It’s) nice of you to + verb’. ‘Drop by’ = visit for a short time.
