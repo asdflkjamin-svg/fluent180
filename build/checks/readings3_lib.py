@@ -50,6 +50,7 @@ def build(folder, target, order):
     out, problems = [], 0
     for n, x in enumerate(items, 43):
         text = two.piece(folder, x["ebook"], x["text"]) if x["ebook"] else x["text"].strip()
+        text = re.sub(r"\[…\]\n\n\[…\] ", "[…]\n\n", text)
         src = ({"name": "Project Gutenberg", "page": f"https://www.gutenberg.org/ebooks/{x['ebook']}", "licence": "public domain"}
                if x["ebook"] else {"name": "Fluent 180", "licence": "about"})
         item = {"id": f"rd-{n:03}", "title": x["title"], "author": x["author"], "work": x["work"], "level": x["level"],
