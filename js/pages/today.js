@@ -8,7 +8,9 @@ const INFO = {
 
 /** What a block contains: {start: address or null when empty, text, links: [[label, address]]} */
 async function contents(b) {
-  const title = async (loader, id) => (await data.find(loader, id))?.title || id;
+  // The day file carries the titles of what it links to; the big content files load only as a fallback.
+  const known = (await todayPlan())?.titles || {};
+  const title = async (loader, id) => known[id] || (await data.find(loader, id))?.title || id;
   const links = [];
   switch (b.id) {
     case 'review': {

@@ -175,6 +175,14 @@ def main():
     for old in (DATA / "days").glob("*.json"):
         old.unlink()
     written = []
+    # Titles of everything a day links to travel with the day, so Today opens without loading the big content files.
+    names = {x["id"]: x.get("title") for f in ("grammar", "listening", "scenes", "culture", "pron", "social", "readings", "writing")
+             for x in read(f + ".json") if x.get("title")}
+
+    def titles(blocks):
+        ids = [v for b in blocks for k in ("unit", "scene", "pron", "social", "reading", "task") if (v := b.get(k))]
+        ids += [v for b in blocks for k in ("lessons", "culture") for v in b.get(k, [])]
+        return {i: names[i] for i in ids if i in names}
 
     def block(name, mins, pool=None, **items):
         b = {"id": name, "mins": mins, **{k: v for k, v in items.items() if v}}
@@ -210,7 +218,7 @@ def main():
                 blocks.append({"id": "test", "kind": test, "mins": 70 if level else 40})
             week = (n - 1) // 7 + 1
             write(DATA / "days" / f"{n:03}.json",
-                  {"n": n, "week": week, "theme": THEMES[(week - 1) % len(THEMES)], "accent": accent, "blocks": blocks})
+                  {"n": n, "week": week, "theme": THEMES[(week - 1) % len(THEMES)], "accent": accent, "blocks": blocks, "titles": titles(blocks)})
             written.append(n)
 
     write(DATA / "word-index.json", [
