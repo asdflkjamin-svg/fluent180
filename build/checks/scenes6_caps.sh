@@ -1,0 +1,3 @@
+# captions for many clips, 6 at a time, one text file each: bash scenes6_caps.sh DIR ID...
+d="$1"; shift; i=0
+for v in "$@"; do i=$((i+1)); py scene_captions.py "$d" "$v" > "$d/$v.txt" 2>&1 & [ $((i%6)) = 0 ] && wait; done; wait
