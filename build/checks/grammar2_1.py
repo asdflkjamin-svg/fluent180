@@ -123,7 +123,7 @@ Neither my wife nor I eat meat.""",
 F | Neither of them didn't call me. | Neither of them called me. // They didn't call me, either of them. | Neither is already negative.
 F | Both my sister and my cousin is teachers. | Both my sister and my cousin are teachers. | Both … and takes a plural verb.
 F | I don't like neither of them. | I don't like either of them. // I like neither of them. | One negative is enough: not … either.
-G | One word :: Tea or coffee? ___ is fine; I really don't mind. | Either // Both | Either gives the choice to the other person.
+G | One word :: Tea or coffee? ___ is fine; I really don't mind. | Either | Either gives the choice to the other person.
 G | One word :: Neither the driver ___ the passengers were hurt. | nor | Neither goes with nor.
 G | One word :: There were cars parked on ___ sides of the road. | both | Sides is plural, so both.
 G | One word :: There were three hotels, but ___ of them had a room. | none | With three, use none, not neither.
@@ -191,7 +191,7 @@ F | He entered into the room. | He entered the room. // He {went/came/walked} in
 F | Please return back my book. | Please return my book. // Please give {me back my book/my book back/me my book back}. | Return already means give back.
 F | Although he is rich, but he isn't happy. | Although he is rich, he isn't happy. // He is rich, but he isn't happy. | One joining word is enough.
 F | This phone is more better than that one. | This phone is {/much /far /a lot }better than that one. | Better is already a comparative.
-G | One word, or a dash for nothing :: Could you explain it ___ me? | to | Explain something to a person.
+G | One word :: Could you explain it ___ me? | to | Explain something to a person.
 G | One word :: We had a long discussion ___ money. | about // on | The verb takes nothing, but the noun takes about.
 G | One word :: Have you had an answer ___ your email? | to | Answer an email, but an answer to an email.
 T | Use the verb “contact” :: Get in touch with the office. | Contact the office. | Contact takes no with.

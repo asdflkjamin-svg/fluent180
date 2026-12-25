@@ -11,6 +11,8 @@ for (const u of JSON.parse(read('data/staging/grammar-2.json'))) u.drills.forEac
   const at = `${u.id} drill ${i}:`;
   if (d.type === 'say') return;
   if (d.type === 'choose') { if (new Set(d.options.map(normalise)).size < d.options.length) say(at, 'options look the same', d.options); return; }
+  if (d.type === 'gap' && !/_{3}/.test(quoted(d.prompt))) say(at, 'the gap is not in the first quotation', d.prompt);
+  if (d.type === 'fix' && !quoted(d.prompt)) say(at, 'no quoted sentence', d.prompt);
   if (d.type !== 'gap' && quoted(d.prompt) && accepts(d, quoted(d.prompt))) say(at, 'the prompt sentence is accepted', d.prompt);
   for (const a of d.answers) if (!accepts(d, a)) say(at, 'answer refused', a);
 });

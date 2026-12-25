@@ -14,7 +14,7 @@ import more_build as mb  # noqa: E402
 import validate  # noqa: E402
 
 FIRST = 501
-mb.IRREGULAR.update(arise="arose", creep="crept", forsake="forsook", foresee="foresaw", overload="overloaded", swarm="swarm", thrust="thrust", undercut="undercut")
+mb.IRREGULAR.update({"far-fetched": "far-fetched"}, arise="arose", creep="crept", forsake="forsook", foresee="foresaw", overload="overloaded", swarm="swarm", thrust="thrust", undercut="undercut")
 
 
 def main():
