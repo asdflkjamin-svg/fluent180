@@ -1,5 +1,6 @@
 """List LibriVox sections (4-14 min) read by anyone whose catalogue name matches, for listed titles; see listening3_librivox.py."""
 import json, subprocess, sys, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 sys.stdout.reconfigure(encoding="utf-8")
 pat = sys.argv[1].lower().split(",")
 for t in sys.argv[2:]:

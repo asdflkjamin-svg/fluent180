@@ -15,7 +15,7 @@ import more_build as mb  # noqa: E402
 import validate  # noqa: E402
 
 FIRST = 1001
-mb.IRREGULAR.update(feed="fed", underpin="underpinned", stalk="stalk", foresee="foresaw")
+mb.IRREGULAR.update({"ill-advised": "ill-advised", "short-sighted": "short-sighted", "level-headed": "level-headed", "laid-back": "laid-back"}, feed="fed", fling="flung", spring="sprang", weep="wept", underpin="underpinned", stalk="stalk", foresee="foresaw")
 
 
 def main():
