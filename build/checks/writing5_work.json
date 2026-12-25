@@ -1,0 +1,1761 @@
+[
+ {
+  "id": "wr-139",
+  "kind": "ielts-2",
+  "title": "Is all change progress?",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nIt is often assumed that the world is steadily getting better. Others point out that many changes which are called progress have made life worse.\n\nTo what extent do you agree that change and progress are the same thing?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Define the two words first. Change is a fact; progress is a judgement.",
+   "Decide your degree of agreement. “To a very limited extent” is a clear answer and an interesting one.",
+   "Body 1: concede real progress, and say how we know (a measure that nearly everyone accepts).",
+   "Body 2: changes that helped some people and harmed others. Ask, “Progress for whom?”",
+   "Body 3 or conclusion: give a test that tells the two apart. This turns an opinion into an argument."
+  ],
+  "phrases": [
+   "“It is tempting to assume that …” — introduces a view you are about to question; polite, slightly superior.",
+   "“… by almost any measure …” — strong but still hedged; shows you know there are exceptions.",
+   "“… a value judgement” — an opinion about good and bad and not a fact; academic, neutral.",
+   "“… at whose expense …” — asks who paid; critical, sharp.",
+   "“… is not self-evident” — needs an argument; cool and scholarly.",
+   "“… a mixed blessing” — good and bad at once; idiomatic, a little worn, still useful.",
+   "“… be mistaken for …” — is wrongly taken to be; quietly corrects other people.",
+   "“… the burden of proof lies with …” — they must prove it, not we; borrowed from law, firm.",
+   "“… in retrospect …” — looking back from now; thoughtful and formal."
+  ],
+  "model": "It is tempting to assume that whatever comes later must be better, if only because we tend to compare our own age with the worst features of the past. I would argue, however, that change and progress overlap only in part, and that the difference between them deserves more attention than it receives.\n\nSome changes undeniably merit the name of progress. Fewer children die in infancy than a century ago, smallpox has disappeared, and far more people can read. What makes these cases convincing is that hardly anybody, in any culture, would wish to reverse them. By almost any measure, then, medicine and basic education have moved in one direction, and it would be perverse to deny it.\n\nMuch else that is sold to us as progress looks less certain once we ask at whose expense it was achieved. When a motorway replaces a neighbourhood, commuters gain twenty minutes and families lose a street in which their children could play. A phone that reaches us anywhere is a mixed blessing for the employee who is now never truly at home. None of this shows that such changes were mistakes. It does show that “progress” is a value judgement, and that it is generally made by those who benefited.\n\nA sensible test, it seems to me, is whether a change would still be welcomed by the people who bear its costs, and whether it can be corrected if it proves harmful. Vaccines pass both parts of this test. The draining of wetlands, which was greeted as an improvement at the time and in retrospect increased flooding, fails them. The burden of proof should therefore lie with those who wish to replace something that works, not with those who ask questions.\n\nIn short, I agree only to a limited extent. Change is what happens to a society; progress is what it can afterwards justify to all of its members.",
+  "checklist": [
+   "I defined both words, directly or through examples.",
+   "My degree of agreement is the same in the introduction and the conclusion.",
+   "I conceded something real and did not take it back later.",
+   "Every example does a job: it proves one point and is then left alone.",
+   "I hedged claims about people (“tend to”, “generally”) but not my own position."
+  ],
+  "traps": [
+   "“The world is progressing day by day.” → “Conditions have improved steadily in many countries.” “Day by day” is a translation of “din ba din” and sounds like a school speech.",
+   "“There are many advancements in medical.” → “There have been many advances in medicine.” “Medical” is an adjective.",
+   "“Changes which are done in name of progress …” → “Changes made in the name of progress …”",
+   "“It has both merits and demerits.” → “It has clear benefits and some serious costs.” “Demerits” is correct but dated in this sense.",
+   "“According to me, …” → “In my view, …” or simply “I would argue that …”. “According to” is only for other people.",
+   "“We cannot deny from this fact.” → “We cannot deny this fact.”"
+  ]
+ },
+ {
+  "id": "wr-140",
+  "kind": "ielts-1-academic",
+  "title": "Three charts, one story",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe line graph, the pie chart and the table below, all given here as figures, show household electricity use in the country of Aldora, what the electricity was used for in 2024, and how many homes owned three machines.\n\nAverage use per household (kilowatt-hours a year)\nYear: 1994 | 2004 | 2014 | 2024\nUse: 3,200 | 4,100 | 3,900 | 4,600\n\nWhat it was used for, 2024 (%)\nHeating and cooling: 38\nCharging vehicles: 21\nWater heating: 16\nKitchen and laundry: 15\nLighting: 4\nOther: 6\n\nHomes that owned the machine (%)\nMachine: 2014 | 2024\nAir conditioner: 24 | 57\nElectric car: 1 | 26\nSolar panels: 6 | 31\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "Three charts do not need three equal paragraphs. Look for the link: what people own explains what they use.",
+   "Paraphrase the task in one sentence.",
+   "Overview: use rose overall, with one dip; heating, cooling and cars take most of it; ownership has jumped.",
+   "Body 1: the line graph with its turning points.",
+   "Body 2: the pie chart and the table together, since cooling and cars appear in both.",
+   "Do not claim that one thing caused another. Say “coincided with”."
+  ],
+  "phrases": [
+   "“… rose by more than two fifths” — an exact fraction in words; varied and confident.",
+   "“… dipped slightly” — went down a little and for a short time; light and precise.",
+   "“… before climbing to …” — joins two movements in one sentence; economical.",
+   "“… accounted for …” — made up a share; standard for pie charts.",
+   "“… by contrast” — marks a clear difference; use it once or twice only.",
+   "“… coincided with …” — happened at the same time; careful, claims no cause.",
+   "“… a negligible proportion” — almost nothing; more formal than “very small”.",
+   "“… more than doubled” — clear, strong and accurate for 24 to 57.",
+   "“… the remaining …” — covers small items quickly; saves words."
+  ],
+  "model": "The figures illustrate how much electricity the average household in Aldora consumed between 1994 and 2024, how this was divided among different purposes in the final year, and what proportion of homes possessed three types of equipment.\n\nOverall, consumption increased considerably over the three decades despite a brief fall. In 2024, heating, cooling and vehicle charging together were responsible for well over half of all use, while ownership of all three machines had grown sharply since 2014.\n\nIn 1994 a typical home used 3,200 kilowatt-hours a year. This rose to 4,100 in 2004 and dipped slightly to 3,900 in 2014, before climbing to a peak of 4,600, more than two fifths above the original level.\n\nThe most recent rise coincided with a rapid spread of air conditioners and electric cars. The former were found in 57 per cent of homes in 2024, more than double the figure for 2014, and heating and cooling accounted for 38 per cent of consumption. Electric cars, owned by a negligible 1 per cent of households in 2014, had reached 26 per cent, and charging them took up 21 per cent of the electricity used. Water heating required 16 per cent, whereas lighting needed only 4 per cent. Meanwhile, the figure for solar panels rose from 6 to 31 per cent.",
+  "checklist": [
+   "My overview covers all three sources in two sentences.",
+   "I connected the charts at least once and did not describe them one after another.",
+   "I wrote “coincided with” and not “because of”.",
+   "I checked every calculation: 3,200 to 4,600 is a rise of about 44 per cent.",
+   "I mentioned the dip in 2014."
+  ],
+  "traps": [
+   "“The usage of electricity was increased.” → “Electricity use increased.” The verb needs no passive here, and “use” is better than “usage”.",
+   "“It increased from 3,200 till 4,600.” → “It increased from 3,200 to 4,600.”",
+   "“57% homes had air conditioner.” → “57 per cent of homes had an air conditioner.”",
+   "“The least amount was used by lighting.” → “Lighting used the smallest amount.”",
+   "“Electric cars reached to 26%.” → “Ownership of electric cars reached 26 per cent.” No “to” after “reach”.",
+   "“As compare to 2014 …” → “Compared with 2014, …”"
+  ]
+ },
+ {
+  "id": "wr-141",
+  "kind": "ielts-2",
+  "title": "Can we love the work and not the artist?",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nWhen a famous artist, writer or musician is found to have behaved very badly, some people believe that their work should no longer be shown or sold. Others say that the work should be judged separately from the person who made it.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "An abstract question with strong feelings in it. Stay cool: the examiner marks balance of thought.",
+   "Do not name living people and accuse them. “A celebrated painter” is enough.",
+   "Body 1: the case for removal. Money and honour go to the person; victims are watching.",
+   "Body 2: the case for separation. The work belongs to its audience; no one's life would pass the test.",
+   "Body 3: a distinction that nobody has offered: is the person alive and still profiting? Does the work itself carry the harm?"
+  ],
+  "phrases": [
+   "“… hold … to account” — make somebody answer for what they did; serious, moral.",
+   "“… turn a blind eye to …” — choose not to see; accuses the person of cowardice.",
+   "“… in good conscience” — without feeling guilty; formal, personal.",
+   "“… the test few of us would pass” — admits human weakness; modest, persuasive.",
+   "“… is beside the point” — does not matter here; brisk, can sound impatient.",
+   "“… draw a distinction between … and …” — separates two cases; the move of a careful thinker.",
+   "“… posthumously” — after death; precise and formal.",
+   "“… condone …” — accept bad behaviour as if it were all right; usually negative: “This is not to condone”.",
+   "“… stand on its own merits” — be judged only for its quality; fair-minded."
+  ],
+  "model": "Few discoveries are as unpleasant as learning that a song one has loved for years was written by a cruel person. Some would respond by removing the work from public view, while others insist that the two must be kept apart. I believe that both sides have part of the truth, and that the decisive question is who still profits.\n\nThose who favour removal argue that art is never sold alone. Every ticket and every prize brings its maker money, status and influence, which in some cases are precisely what made the wrongdoing possible. To go on applauding is to turn a blind eye, and it tells the victims that talent buys forgiveness. A gallery that would dismiss a guard for such behaviour cannot, in good conscience, throw a party for a painter.\n\nDefenders of separation reply that a poem does not become worse because of what we find out about the poet. Once published, it belongs to those who read it at funerals and weddings. Moreover, if a blameless life were required, the museums would be almost empty; it is a test few of us would pass. There is also the matter of who would do the judging, since moral fashions change and a banned book is not easily restored.\n\nIt seems to me that we should draw a distinction between the living and the dead. While an artist can still benefit, refusing to pay or honour him is not censorship but an ordinary choice, and a reasonable one. After his death this argument weakens. The work can then stand on its own merits, provided that the facts are told beside it, on the wall or in the introduction, and not politely forgotten. This is not to condone anything. It is to trust adults with the whole story.\n\nIn conclusion, neither silence nor destruction serves us well. We may stop rewarding the person and yet keep the work, with its label.",
+  "checklist": [
+   "I explained both views as their supporters would explain them.",
+   "My own opinion is more than “it depends”: it gives a rule.",
+   "I named no living person in connection with a crime.",
+   "I used “condone”, “excuse” and “forgive” with their different meanings.",
+   "My last sentence says something new without opening a new argument."
+  ],
+  "traps": [
+   "“We should boycott from his films.” → “We should boycott his films.” No preposition.",
+   "“An artist who has done bad works …” → “An artist who has done terrible things …” “Works” means paintings or books here, so the sentence says that he paints badly.",
+   "“His personal life is his own matter.” → “His private life is his own business.”",
+   "“This gives a wrong message to the society.” → “This sends the wrong message.” Verb “send”; no “the” before “society”.",
+   "“Art should be separate with the artist.” → “Art should be separated from the artist.”",
+   "“Peoples have different opinions.” → “People have different opinions.”"
+  ]
+ },
+ {
+  "id": "wr-142",
+  "kind": "summary",
+  "title": "An executive summary for somebody with ninety seconds",
+  "prompt": "You work for Meridian Clinics, a company with nine health centres. You have written a thirty-page report about missed appointments. The board will read only the first page. Write the executive summary (200–260 words) from these notes.\n\nNotes\n18% of appointments missed last year (industry average 11%); cost about £410,000\nSurvey of 1,200 patients who missed: 46% forgot, 27% could not get through by phone to cancel, 12% transport, 15% other\nTrial at two clinics, 12 weeks: text two days before + link to cancel. Missed: 19% down to 9%\nTrial also: a £10 charge at one other clinic. Missed 17% down to 13%; complaints tripled; some elderly patients stopped booking\nReminder system for all nine: £38,000 first year, then £21,000 a year\nRisk: 8% of patients have no mobile (offer calls)\nNeed decision by 30 June to start in September",
+  "mins": 40,
+  "min_words": 200,
+  "plan": [
+   "The board wants four answers: What is wrong? What works? What does it cost? What must we decide?",
+   "Put the recommendation in the first three lines. It is not a detective story.",
+   "Choose the figures that carry the decision and leave the others in the report.",
+   "Deal with the tempting alternative (the charge) in one or two sentences.",
+   "End with the decision, the amount and the date."
+  ],
+  "phrases": [
+   "“This report recommends that …” — puts the decision first; confident, impersonal.",
+   "“… well above the industry average of …” — shows size by comparison; cool, stronger than “very high”.",
+   "“The main causes are practical rather than …” — removes blame; fair and useful.",
+   "“In a twelve-week trial, …” — evidence before opinion; reassuring.",
+   "“… more than halved …” — strong and exact; check that it is true.",
+   "“… is not recommended, because …” — closes a door politely, with the reason attached.",
+   "“… would pay for itself within …” — speaks the language of money; persuasive for a board.",
+   "“The board is asked to approve …” — the standard formula for a decision; respectful and direct."
+  ],
+  "model": "Executive summary\n\nThis report recommends that Meridian introduce text-message reminders, with a link for cancelling, at all nine clinics from September.\n\nThe problem. Last year patients missed 18 per cent of their appointments, well above the industry average of 11 per cent. This cost the company about £410,000.\n\nThe causes. A survey of 1,200 patients who had missed an appointment suggests that these are practical rather than a matter of attitude. Almost half had simply forgotten, and more than a quarter had tried to cancel but could not get through by telephone.\n\nWhat works. In a twelve-week trial at two clinics, a reminder sent two days before the appointment more than halved the rate, from 19 to 9 per cent. At a third clinic a £10 charge was tested instead. It is not recommended, because the improvement was smaller (17 to 13 per cent), complaints tripled, and some elderly patients stopped making appointments at all.\n\nCost. The system would cost £38,000 in its first year and £21,000 a year after that. If the results of the trial were repeated in every clinic, it would pay for itself within a few months.\n\nMain risk. About 8 per cent of patients have no mobile phone. They would receive a call from reception, which the costs above do not yet include.\n\nDecision required. The board is asked to approve a first-year budget of £38,000 by 30 June, so that staff can be trained before a September start.",
+  "checklist": [
+   "A reader who stops after the first sentence knows what I recommend.",
+   "Every figure is copied correctly, and no figure is there only because I had it.",
+   "I said what the costs do not include. Hiding it would be found out.",
+   "Nothing is in the summary that is not in the report.",
+   "The last lines contain a verb, an amount and a date."
+  ],
+  "traps": [
+   "“This report is regarding to missed appointments.” → “This report examines missed appointments.” “Regarding” takes no “to”; a real verb is better still.",
+   "“It is recommended to the board that they should kindly approve.” → “The board is asked to approve …” “Kindly” sounds impatient in British business English.",
+   "“The patients forgot about their appointment due to which cost increased.” → “Patients forgot their appointments, which increased costs.”",
+   "“We did a survey from 1,200 patients.” → “We surveyed 1,200 patients.”",
+   "“The trial gave 50% decrement.” → “The trial halved the rate.” “Decrement” is for engineers.",
+   "“Revert back by 30 June.” → “Please reply by 30 June.” “Revert” means go back to an earlier state."
+  ]
+ },
+ {
+  "id": "wr-143",
+  "kind": "ielts-2",
+  "title": "Nothing to hide",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nGovernments and companies now collect enormous amounts of information about ordinary people. Some argue that those who have done nothing wrong have nothing to fear from this.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "The statement is a slogan. Take it apart word by word: “wrong”, “nothing”, “fear”.",
+   "State your position with its limit: disagree, although some collection is necessary.",
+   "Body 1: grant the strongest case (crime, disease, traffic) honestly.",
+   "Body 2: why innocent people have reasons. Mistakes; future rules; dignity.",
+   "Body 3: what would make it acceptable. Purpose, limits, a right to see and correct."
+  ],
+  "phrases": [
+   "“… rests on the assumption that …” — shows what a claim secretly needs; analytical, calm.",
+   "“… misses the point” — is about the wrong thing; firm, slightly sharp.",
+   "“It is one thing to …; it is quite another to …” — separates the harmless from the harmful; elegant, persuasive.",
+   "“… fall into the wrong hands” — reach dangerous people; a set phrase, natural.",
+   "“… behave differently when watched” — plain words for a deep idea; clear.",
+   "“… presumed innocent” — not guilty until proved; legal, dignified.",
+   "“… safeguards” — rules that protect; formal, positive.",
+   "“… the onus is on … to …” — it is their duty; formal and firm.",
+   "“… by the same token” — for the same reason; smooth link, educated."
+  ],
+  "model": "“If you have nothing to hide, you have nothing to fear” is a comforting sentence, and it is usually spoken by somebody holding a file. I largely disagree with it. The collection of some personal data is plainly necessary, but the slogan misunderstands both what privacy is for and how information is actually misused.\n\nThere is, to be fair, a serious case for collection. Doctors cannot follow an epidemic without records, and tax could hardly be fair if nobody knew what anybody earned. Most citizens accept this, and rightly so. The question is not whether data should ever be gathered, but whether the innocent have any reason to object.\n\nThey have several. The slogan rests on the assumption that records are accurate and that those who hold them are both honest and careful. In reality names are confused, databases are stolen, and people have been refused loans because of somebody else's debts. It also assumes that the rules will never change, although what is legal today, such as a religious meeting or a political joke, may be treated as suspicious by the next government. Above all, it misses the point. We close the bathroom door not because we are committing a crime but because dignity requires a door. People behave differently when watched: they ask fewer questions, and they take fewer risks.\n\nIt is one thing, therefore, to give a hospital the facts that it needs, and quite another to let a shop, an insurer and a ministry exchange them. The onus should be on the collector to say what is being kept, why, and for how long, and individuals should be able to see their own record and correct it. By the same token, whoever breaks these rules ought to face a penalty that hurts.\n\nIn conclusion, having done nothing wrong is a good reason to be left alone, and a poor reason to be watched.",
+  "checklist": [
+   "I answered “to what extent”, and my introduction already contains the limit.",
+   "I treated the other side's best example and not its weakest.",
+   "I explained why privacy matters and did not only repeat that it is “a basic right”.",
+   "At least one example is ordinary enough to happen to my reader.",
+   "My conclusion can be quoted by itself."
+  ],
+  "traps": [
+   "“Government should not interfere in our privacy.” → “The government should not invade our privacy.” The verb that goes with “privacy” is “invade”.",
+   "“Our datas are being stolen.” → “Our data is being stolen.” “Are” is also possible; “datas” is not.",
+   "“If someone has not done any crime …” → “If someone has not committed a crime …”",
+   "“Companies sell our informations.” → “Companies sell our information.” No plural, ever.",
+   "“They can misuse of it.” → “They can misuse it.” But the noun: “the misuse of data”.",
+   "“A person having nothing to hide should not be afraid from this.” → “… should not be afraid of this.”"
+  ]
+ },
+ {
+  "id": "wr-144",
+  "kind": "email",
+  "title": "Tell your director that the plan will fail",
+  "prompt": "You are a team leader at a software company. Your director, Helen Marsh, has announced to clients that the new product will be ready on 1 October. Nobody asked your team. You know that this is impossible: security testing alone takes six weeks, and it cannot start before 15 September. Helen is experienced, proud and under pressure from her own boss.\n\nWrite an email to her (170–230 words). Tell her the truth early, make it easy for her to change course, and offer choices.",
+  "mins": 30,
+  "min_words": 170,
+  "plan": [
+   "She has made a public promise. Your job is to protect her from it, not to show that you were right.",
+   "Ask for ten minutes, but give the facts in the email too. She must not be surprised in a corridor.",
+   "First paragraph: the news in one plain sentence.",
+   "Then the reason in dates, not adjectives. Dates cannot be offended.",
+   "Then two or three options, with your recommendation.",
+   "End with an offer that lightens her load."
+  ],
+  "phrases": [
+   "“I wanted you to hear this from me early.” — loyal and calm; signals bad news without drama.",
+   "“I don't think we can … safely.” — “safely” moves the problem from your team to the risk; diplomatic.",
+   "“The sticking point is …” — the one thing that stops us; natural, not accusing.",
+   "“As I see it, we have three options.” — moves quickly from problem to choice; confident and modest.",
+   "“My recommendation would be …” — “would” softens; still a clear answer.",
+   "“… a smaller first release” — a positive name for “not everything”; professional.",
+   "“I appreciate that this is awkward, given …” — recognises her position; tactful, not servile.",
+   "“I'm happy to draft …” — takes work from her hands; the most welcome phrase in any office.",
+   "“Could we find ten minutes today?” — urgent and still polite."
+  ],
+  "model": "Subject: 1 October release: a problem, and three ways round it\n\nHi Helen,\n\nI wanted you to hear this from me early, while there is still room to act. I don't think we can release the full product safely on 1 October.\n\nThe sticking point is security testing. It takes six weeks and can't begin until the payment section is finished on 15 September, which brings us to the end of October. I have looked for ways to shorten it, and I wouldn't be comfortable with any of them: this is the part that handles clients' card details.\n\nAs I see it, we have three options:\n\n1. A smaller first release on 1 October, without payments, and the rest in early November.\n2. The full product on 3 November.\n3. An outside testing team. This would cost about £14,000 and might save two weeks, so we would still miss the date.\n\nMy recommendation would be the first. Clients would see something real on the day they were promised it, and we would lose very little.\n\nI appreciate that this is awkward, given that the date has been announced. I'm happy to draft a short note to clients for you to look at, and to join any calls where technical questions may come up.\n\nCould we find ten minutes today or tomorrow morning?\n\nBest wishes,\nImran",
+  "checklist": [
+   "The bad news is in the first three lines.",
+   "I never wrote “as you know”, “unfortunately you” or “nobody asked us”.",
+   "Every option is real, and I would be able to carry out any of them.",
+   "I checked the dates: six weeks from 15 September is 27 October.",
+   "If this email were forwarded to her boss, neither of us would be embarrassed."
+  ],
+  "traps": [
+   "“It is to inform you that the deadline is not possible.” → “I don't think we can meet the deadline.”",
+   "“You should have asked us before committing.” → “The date has been announced, so here is how we might deal with it.” The first is true, and it ends the conversation.",
+   "“Kindly do the needful.” → “Could you let me know which option you prefer?” Unknown outside South Asia.",
+   "“I have a doubt about the schedule.” → “I have a concern about the schedule.” “Doubt” does not mean “question” here.",
+   "“We can not able to finish.” → “We won't be able to finish.”",
+   "“Respected Madam,” → “Dear Helen,” or “Hi Helen,” as the office does."
+  ]
+ },
+ {
+  "id": "wr-145",
+  "kind": "ielts-1-academic",
+  "title": "Demand, supply and two futures",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe line graph, given here as a table, shows how much water the country of Sorrel used and how much was available between 2000 and 2020, with projections to 2050 under two plans (in billions of litres a day).\n\nYear: 2000 | 2010 | 2020 | 2035 (projected) | 2050 (projected)\nWater available: 15.0 | 14.6 | 14.0 | 13.1 | 12.0\nUse, if nothing changes: 10.2 | 11.8 | 13.1 | 15.0 | 17.2\nUse, if the saving plan is adopted: 10.2 | 11.8 | 13.1 | 12.4 | 11.5\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "Two tenses live in one chart: past for 2000–2020, future or “is projected to” afterwards.",
+   "Find the crossing point. Where does use pass supply? That is the story.",
+   "Overview: supply is shrinking; without action there will be a large shortage; with the plan, use would stay just below supply.",
+   "Body 1: the past, and the narrowing gap (4.8 down to 0.9).",
+   "Body 2: the two futures compared at 2035 and 2050, with one calculation."
+  ],
+  "phrases": [
+   "“… is projected to …” — a forecast made by somebody else; neutral, exact.",
+   "“… narrowed from … to …” — of a gap; precise and natural.",
+   "“… would overtake supply” — “would” because it depends on a condition; correct and careful.",
+   "“Under the first scenario, …” — labels one possible future; academic.",
+   "“… a shortfall of …” — the amount missing; better than “less water”.",
+   "“… remain just within …” — nearly at the limit; quietly dramatic.",
+   "“… reverse this trend” — turn it round; one clear verb.",
+   "“… over the same period” — keeps two lines together; safe and useful."
+  ],
+  "model": "The graph compares the amount of water available in Sorrel with the amount used from 2000 to 2020, and presents two projections for the years up to 2050.\n\nOverall, the supply of water has been shrinking while use has grown. If no action is taken, demand is projected to exceed supply well before 2035, whereas under the saving plan it would remain just within the available limit.\n\nIn 2000 the country had 15 billion litres a day at its disposal and needed only 10.2 billion. Over the following twenty years supply declined slightly to 14 billion, and use climbed to 13.1 billion, so that the gap between them narrowed from 4.8 billion litres to less than one billion.\n\nThe amount available is expected to go on falling, to 13.1 billion in 2035 and 12 billion in 2050. Under the first scenario, use would reach 15 billion litres by 2035 and 17.2 billion by the end of the period, leaving a daily shortfall of over 5 billion. The saving plan, by contrast, would reverse the trend: consumption would drop to 12.4 billion and then to 11.5 billion. Even so, the margin of safety in 2050 would be only half a billion litres.",
+  "checklist": [
+   "I used past tenses only up to 2020 and “is projected to” or “would” after it.",
+   "My overview mentions both futures.",
+   "I gave the size of the gap at least twice, calculated correctly.",
+   "I did not say that the plan will save the country. The graph does not know.",
+   "I wrote “billion litres”, not “billions litres”."
+  ],
+  "traps": [
+   "“In 2050, the use will reaches 17.2.” → “By 2050, use is projected to reach 17.2 billion litres.”",
+   "“15 billions of litres water” → “15 billion litres of water”",
+   "“The gap became less.” → “The gap narrowed.”",
+   "“If the plan will be adopted, …” → “If the plan is adopted, …” No “will” after “if”.",
+   "“It is predicted that it would decreased.” → “It is predicted to decrease.”",
+   "“From 2000 till 2020 the supply is falling.” → “Between 2000 and 2020 supply fell.”"
+  ]
+ },
+ {
+  "id": "wr-146",
+  "kind": "ielts-2",
+  "title": "Growing richer, feeling no better",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nIn many countries, average incomes have risen over the past fifty years, but surveys suggest that people are not much happier.\n\nWhy might this be the case? Should governments try to increase people's happiness?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "A two-part question: one “why”, one “should”. Give each its own half.",
+   "Body 1: two causes, explained and not only named. Comparison with others; what money cannot buy once basics are met.",
+   "Body 2: “should”: limit it. Governments cannot make people happy, but can remove common causes of misery.",
+   "Give one danger: a state that decides what your happiness is.",
+   "Conclusion: both answers in one or two sentences."
+  ],
+  "phrases": [
+   "“… beyond a certain point …” — admits that money matters at first; careful, wise.",
+   "“… relative rather than absolute” — depends on comparison; academic pair, very useful.",
+   "“… take for granted” — stop noticing; everyday, exact.",
+   "“… in the pursuit of …” — while chasing; formal, slightly critical.",
+   "“… is no substitute for …” — cannot replace; firm, elegant.",
+   "“… is not the business of the state” — not its job; strong political phrase.",
+   "“… the conditions in which …” — moves from happiness to what allows it; clever step.",
+   "“… alleviate …” — make pain lighter; formal; “alleviate misery”, not “alleviate problems away”.",
+   "“… a modest aim, but …” — lowers and defends the claim; persuasive."
+  ],
+  "model": "Ask people whether they would like a higher salary, and nearly all will say yes; ask whether the last rise changed their lives, and many will hesitate. This gap can be explained, I think, by the way in which human beings adapt and compare. As for governments, they should not try to manufacture happiness, although they can do a good deal to reduce misery.\n\nThe first reason is that wealth is judged in relative rather than absolute terms. A family that buys its first car is delighted until every house in the street has two. If everybody's income rises together, nobody moves up, and the pleasure of comparison is lost. The second is that we soon take new comforts for granted. Beyond a certain point, what matters most is time, health and company, and these are often the very things given up in the pursuit of higher pay. A larger flat is no substitute for a friend who lives an hour away and is always working.\n\nWhether this should concern the state is more difficult. Happiness itself is not its business: people differ about what a good life is, and a ministry that claimed to know would soon be telling citizens how to spend their evenings. It would also be convenient for a government that had failed to raise wages to announce that money is unimportant. The causes of misery, on the other hand, are fairly well known and much the same everywhere. Untreated depression, insecure housing, long journeys to work and loneliness in old age can all be alleviated by ordinary policies. This is a modest aim, but it is one that can be measured and corrected.\n\nIn conclusion, incomes have grown faster than contentment because we compare and adapt. Governments cannot give people happiness, but they can improve the conditions in which it has a chance.",
+  "checklist": [
+   "Each question has its own paragraph or two, and the conclusion answers both.",
+   "I explained how each cause works, with “because” or “until”.",
+   "I limited “should”: what governments can do, and what they must not.",
+   "I did not write that “money can't buy happiness”. The examiner has read it before.",
+   "I used “happy”, “content” and “satisfied” with care."
+  ],
+  "traps": [
+   "“People are not happy from their lives.” → “People are not happy with their lives.”",
+   "“The incomes of the people have been raised up.” → “Incomes have risen.”",
+   "“Money is not everything but it is something.” → “Money matters, but only up to a point.” The first is a proverb and earns nothing.",
+   "“Government should provide happiness to the peoples.” → “Governments should create the conditions in which people can be happy.”",
+   "“They run behind money.” → “They chase money.” or “They are always after money.” “Run behind” is a translation of “peeche bhagna”.",
+   "“Life has become very hectic and tensions are there.” → “Life has become more stressful.” “Tension” in this sense is South Asian usage."
+  ]
+ },
+ {
+  "id": "wr-147",
+  "kind": "ielts-1-general",
+  "title": "Say no to a friend who wants a loan",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nA close friend has written to ask whether you could lend them a large sum of money to start a business. You have decided not to do it.\n\nWrite a letter to your friend. In your letter\n\n• thank them for trusting you\n• explain why you cannot lend the money\n• suggest another way in which you could help\n\nBegin your letter as follows: Dear …,",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "The danger is a yes that turns out to be a no in the third paragraph. Say it early and kindly.",
+   "One reason is enough. Four reasons sound like an excuse.",
+   "Do not judge the business unless you are asked.",
+   "Make a real offer: time, a skill, an introduction, with a day.",
+   "Close on the friendship, not on the money."
+  ],
+  "phrases": [
+   "“It can't have been an easy thing to ask.” — sees the friend's courage; warm, tactful.",
+   "“I'd rather tell you straight than keep you waiting.” — honest and considerate; prepares for “no”.",
+   "“I'm afraid I can't.” — short, final and gentle; “afraid” is not fear here.",
+   "“It's a rule I've made with myself.” — puts the reason in you and not in them; kind.",
+   "“… not worth risking what we have” — values friendship over money; sincere.",
+   "“What I can do is …” — turns a no into an offer; natural and useful.",
+   "“I'd love to be of some use.” — humble, friendly.",
+   "“None of this changes how much I'm rooting for you.” — support in spite of the no; informal, affectionate."
+  ],
+  "model": "Dear Sana,\n\nThank you for your letter. It can't have been an easy thing to ask, and I'm touched that you thought of me.\n\nI'd rather tell you straight than keep you waiting: I'm afraid I can't lend you the money. We are saving for my mother's operation this winter, and what is left has to stay where I can reach it. To be honest, I'd have hesitated even in an easier year. I once lent money to my cousin, and we spent two years being polite to each other. You matter to me far too much to risk that.\n\nWhat I can do is give you my time. I've done the accounts for two small firms, and I'd happily sit down with your figures and turn them into something a bank will take seriously. There is also a woman at my office, Nadia Hussain, who opened a bakery four years ago with a loan from a small-business fund. She says she would be glad to talk to you. Shall I put you in touch?\n\nI could come over on Sunday afternoon with my laptop and a cake, if that suits you. The idea itself sounds lovely, and none of this changes how much I'm rooting for you.\n\nWith love,\nHira",
+  "checklist": [
+   "The word “can't” is in my first or second paragraph.",
+   "I gave one reason and did not apologise more than once.",
+   "My offer has a name, a day or a task in it.",
+   "All three bullet points are covered, in a friendly voice.",
+   "My friend could read it twice and not feel small."
+  ],
+  "traps": [
+   "“Please don't mind it, but I cannot give you the money.” → “I hope you'll understand, but I'm afraid I can't lend you the money.” “Don't mind” is a translation of “bura na manna”.",
+   "“You asked me to borrow you some money.” → “You asked me to lend you some money.” I lend; you borrow.",
+   "“I am having some financial problems.” → “Money is tight at the moment.” Natural between friends.",
+   "“I will surely help you in any other matter.” → “If there's anything else I can do, just say.”",
+   "“I am sorry from the core of my heart.” → “I'm really sorry.”",
+   "“Yours sincerely, your friend” → “Love,” or “All the best,”"
+  ]
+ },
+ {
+  "id": "wr-148",
+  "kind": "post",
+  "title": "A public apology that does not make it worse",
+  "prompt": "You run Fern & Fig, a small café. Last Saturday a member of staff asked a mother with a disabled child to leave because he was “disturbing other guests”. The mother wrote about it online, and four thousand people have shared it. It really happened. You have already phoned her and she has accepted that you will write publicly.\n\nWrite the public statement (150–210 words). Then add one line in brackets: what you deliberately left out, and why.",
+  "mins": 30,
+  "min_words": 150,
+  "plan": [
+   "People will read it looking for the word “if”. Do not give it to them.",
+   "Say what happened in plain words, including the ugly part.",
+   "Say sorry to a person, for an act. Not “for any offence caused”.",
+   "Say what you have done and what you will do, with dates.",
+   "Do not mention your charity work, your good intentions or how hard the week has been for you.",
+   "Protect the child's name and the employee's."
+  ],
+  "phrases": [
+   "“This should not have happened.” — plain and complete; no excuse attached.",
+   "“We asked a mother and her son to leave.” — “we”, active verb; takes responsibility.",
+   "“He was doing nothing wrong.” — clears the child; the sentence people wait for.",
+   "“That was our failure, not hers.” — protects the employee and owns the fault; generous, firm.",
+   "“I have apologised to her in person, and I do so again here.” — private first, then public; the right order.",
+   "“From Monday, …” — a date proves that the promise is real.",
+   "“We are not asking anybody to stop being angry.” — accepts the reaction; disarming if true.",
+   "“… hold us to it” — invites the public to check; brave, idiomatic."
+  ],
+  "model": "On Saturday afternoon we asked a mother and her son to leave our café because of the noise he was making. He is a disabled child who was enjoying his lunch. He was doing nothing wrong, and neither was she.\n\nThis should not have happened. I have apologised to his mother on the phone, and I do so again here, in front of the people who read about it: I am sorry that we hurt you and your son, and that you had to carry him out past a full room.\n\nThe person who spoke to them had never been told by us what to do when one guest complains about another. That was our failure, not hers.\n\nWe will close on Monday morning so that all of us, including me, can be trained by the Northgate Disability Network. From Tuesday there will be a sign by the door that says children, and all the sounds they make, are welcome. If a customer objects, we will offer to move the customer.\n\nWe are not asking anybody to stop being angry. Come and see whether we have changed, and hold us to it.\n\nMarta Lindqvist, owner\n\n(I left out the free lunch that we offered the family. If I mention it, the apology turns into an advertisement.)",
+  "checklist": [
+   "The words “if”, “any” and “unfortunately” are not near the word “sorry”.",
+   "I named the act and did not call it “an incident”.",
+   "There is nothing in it that would help anyone find the child or the employee.",
+   "I made only promises that I can keep by the date I gave.",
+   "I read it aloud as if I were the mother."
+  ],
+  "traps": [
+   "“We apologise if anyone's feelings were hurt.” → “We are sorry that we hurt you.” “If” says that perhaps nothing happened.",
+   "“An unfortunate incident was happened.” → “We made a serious mistake.” “Happen” has no passive.",
+   "“We regret for the inconvenience.” → “We are sorry for what we did.” Inconvenience is for late trains.",
+   "“The matter has been resolved.” → “We have done three things since Saturday.”",
+   "“We are a family business who loves everyone.” → “From Tuesday, children are welcome, and so are the sounds they make.” Replace a claim about yourself with an action."
+  ]
+ },
+ {
+  "id": "wr-149",
+  "kind": "ielts-2",
+  "title": "Is it ever right to break the law?",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people believe that citizens must always obey the law. Others think that it is acceptable to break a law which is clearly unjust.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "A classic question of political philosophy. You do not need names, but one historical example helps.",
+   "Body 1: why obedience matters even for bad laws. Shared rules; who decides what is unjust?",
+   "Body 2: why some laws have deserved to be broken. The law has protected great wrongs.",
+   "Body 3: your conditions. Openly, peacefully, as a last resort, accepting the penalty.",
+   "Avoid heroic language. The cooler the prose, the stronger the case."
+  ],
+  "phrases": [
+   "“… the rule of law” — everybody is under the same laws; formal, positive. Not “the rules of law”.",
+   "“… take the law into one's own hands” — punish or act without the authorities; disapproving.",
+   "“… a law unto himself” — someone who ignores all rules; critical idiom.",
+   "“… as a last resort” — when everything else has failed; reasonable, cautious.",
+   "“… on grounds of conscience” — for moral reasons; dignified.",
+   "“… set a dangerous precedent” — makes later wrongs easier; serious, a little worn.",
+   "“… legitimate” — lawful or morally acceptable; say which one you mean.",
+   "“… it does not follow that …” — stops a false conclusion; logical, crisp.",
+   "“… bear the consequences” — accept what comes; strong, honourable."
+  ],
+  "model": "Whether a citizen owes obedience to a law that he believes to be wrong is one of the oldest questions in politics. There are strong reasons for a habit of obedience, but I would argue that a peaceful refusal can occasionally be justified, on strict conditions.\n\nThe case for obeying all laws begins with a simple observation: nearly everybody considers some law unjust. One person objects to taxes, another to speed limits. If each were free to follow only the rules that he approved of, the strong and the selfish would be the first to profit, and the rule of law, which mainly protects the weak, would be gone. In a democracy, moreover, there are other ways to act. Bad laws can be criticised, challenged in court and repealed.\n\nIt does not follow, however, that whatever is legal is right. Slavery was legal, and so, in many countries, was the exclusion of women and of whole races from public life. Those who were excluded had no vote with which to change the law. People who sat in forbidden seats, or who made salt from the sea when it was a crime to do so, broke the law openly, and few would now say that they ought to have waited.\n\nWhat distinguished such people from ordinary offenders was the manner of their disobedience. They acted as a last resort, without violence and in full view, and they were prepared to bear the consequences. These conditions seem to me essential. Somebody who breaks a rule secretly and to his own advantage is not protesting against the law; he merely wishes to be an exception to it.\n\nIn conclusion, the law deserves our obedience in almost every case, precisely because it is shared. Where it denies some people any share in it, a public and peaceful refusal may be the highest form of respect for what law is supposed to be.",
+  "checklist": [
+   "I explained the first view fully although I do not entirely agree with it.",
+   "My examples can be recognised without a paragraph of history.",
+   "My opinion includes conditions, so nobody can say that I support crime.",
+   "I used “obey”, “break” and “repeal” with “a law” as their object.",
+   "I used “just” and “fair” and noticed that they are not quite the same."
+  ],
+  "traps": [
+   "“We should follow the law and order.” → “We should obey the law.” “Law and order” is a state of public safety, not something you follow.",
+   "“He broke the law of traffic.” → “He broke a traffic law.”",
+   "“Some laws are cruel to the people so they must be break.” → “Some laws are so cruel that they ought to be broken.”",
+   "“Everyone must obey to the rules.” → “Everyone must obey the rules.” No “to”.",
+   "“It will create chaos in the society.” → “It would lead to chaos.” An imagined result takes “would”.",
+   "“Gandhi and others great leaders …” → “Gandhi and other great leaders …”"
+  ]
+ },
+ {
+  "id": "wr-150",
+  "kind": "summary",
+  "title": "One paragraph of a literature review",
+  "prompt": "You are writing a dissertation on this question: does reading on paper help students to understand more than reading on a screen? Write one paragraph (170–230 words) that brings these studies together. They are invented for practice.\n\nOsei (2016): 90 students, paper group scored 9% higher on long texts\nLindgren and Rao (2018): 210 students, no difference for texts under 500 words\nMatsuda (2020): review of 34 studies; advantage for paper, small, larger when time was limited\nFarrell (2021): screen readers read faster and overestimated how much they had understood\nBello et al. (2023): 160 students trained for four weeks in active reading on screen; the difference disappeared; tested straight after reading; all were reading in their first language\n\nFinish with the gap that your own study will fill.",
+  "mins": 40,
+  "min_words": 170,
+  "plan": [
+   "A review is a conversation between studies, not a queue. Group them by what they say.",
+   "Sentence 1: the overall finding, with its weakness.",
+   "Then: where they agree; where the result changes (length, time); one explanation (Farrell).",
+   "Then the study that complicates everything (Bello).",
+   "Last sentence or two: the gap. “However, … has not yet been examined.”",
+   "Put the idea first and the name in brackets, except when the person matters."
+  ],
+  "phrases": [
+   "“The evidence points to …, although …” — gives the trend and its limit together; ideal opening.",
+   "“… appears to depend on …” — hedged cause; safe and scholarly.",
+   "“… consistent with this, …” — shows agreement between studies; neutral.",
+   "“… no such difference was found when …” — reports the exception precisely.",
+   "“One possible explanation is offered by …” — introduces a reason without swearing to it.",
+   "“… complicates this picture” — adds a problem; elegant, very common in good reviews.",
+   "“… suggest(s) that …” — the standard careful verb; never “proves”.",
+   "“What remains unclear is …” — opens the gap; confident and modest.",
+   "“… et al.” — and others; three or more authors."
+  ],
+  "model": "The evidence points to a small advantage for paper over screens, although it appears to depend on what is read and how. In a review of 34 studies, Matsuda (2020) found that students generally understood printed texts slightly better, and that the difference grew when time was limited. Length also seems to matter. Readers of long texts scored 9 per cent higher on paper (Osei, 2016), whereas no such difference was found for passages of fewer than 500 words (Lindgren & Rao, 2018). One possible explanation is offered by Farrell (2021), who observed that those reading on screen not only read faster but also overestimated how much they had understood. This would suggest that the medium itself is less important than the habits it encourages. Consistent with this view, Bello et al. (2023) reported that the gap disappeared once students had been trained for four weeks in active reading on screen. Their study, however, tested comprehension only immediately after reading, and its participants were all reading in their first language. What remains unclear is whether such training has a lasting effect, and whether it helps those who study in a second language, for whom reading is already slower and more demanding. The present study addresses this question by following a group of Urdu-speaking undergraduates over one semester.",
+  "checklist": [
+   "The first sentence would make sense if the rest were lost.",
+   "At least two studies appear in the same sentence.",
+   "I used three or more reporting verbs and none of them is “said”.",
+   "“Proves” does not appear.",
+   "The gap grows out of the last study and is not added like a poster on a wall."
+  ],
+  "traps": [
+   "“Osei told that paper is better.” → “Osei (2016) found that paper was more effective.” “Tell” needs a person after it.",
+   "“According to the Farrell, …” → “According to Farrell (2021), …” No article before a surname.",
+   "“Many researches have been done.” → “Much research has been done.” or “Many studies have been carried out.”",
+   "“The study was conducted on 90 number of students.” → “The study involved 90 students.”",
+   "“Matsuda in his study in 2020 he says …” → “Matsuda (2020) argues …” One subject is enough, and an unknown author is not always “he”.",
+   "“There is no any difference.” → “There is no difference.”"
+  ]
+ },
+ {
+  "id": "wr-151",
+  "kind": "ielts-1-academic",
+  "title": "From an egg the size of a pinhead to a silk shirt",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe diagram, described here in words, shows the life of the silkworm and the production of silk cloth.\n\nPart A: the life cycle\nStage 1: A moth lays about 400 eggs\nStage 2: The eggs hatch after 10 days\nStage 3: The larvae (silkworms) eat mulberry leaves for 4–6 weeks\nStage 4: Each worm spins a cocoon from one thread, 600–900 metres long (3–8 days)\nStage 5a (a few cocoons): The moth comes out after 16 days and the cycle begins again\nStage 5b (most cocoons): go to Part B\n\nPart B: production\nStage 6: Cocoons are selected and boiled in water\nStage 7: The threads are unwound\nStage 8: Threads of several cocoons are twisted together\nStage 9: The thread is dyed\nStage 10: The thread is woven into cloth\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "Two processes joined at one point. Say so in the overview; it is the feature that most candidates miss.",
+   "Choose voices: nature acts (active), people act on things (passive).",
+   "Overview: a natural cycle, then a line of production; most cocoons leave the cycle.",
+   "Body 1: the cycle with its times.",
+   "Body 2: production in order. Vary the linkers and combine short stages."
+  ],
+  "phrases": [
+   "“… hatch” — come out of an egg; exact, and no passive.",
+   "“… branches into two” — a process divides; neat, visual.",
+   "“… a small number are set aside for …” — kept for a purpose; natural passive.",
+   "“… the cycle begins anew” — starts again; slightly literary, short.",
+   "“… destined for …” — going to; formal, a little dramatic.",
+   "“Once this has been done, …” — next step after completion; safe and fluent.",
+   "“… at which point …” — exactly then; joins two events elegantly.",
+   "“… is then woven into …” — “weave, wove, woven”; the correct preposition is “into”.",
+   "“… up to 900 metres in length” — gives the maximum; precise."
+  ],
+  "model": "The diagram illustrates two connected processes: the life cycle of the silkworm and the stages by which its cocoon is turned into cloth.\n\nOverall, the first process is a natural cycle, while the second is a sequence carried out by people. The two are linked at the cocoon stage, where a small number of cocoons are kept for breeding and the majority are sent for production.\n\nThe cycle begins when a moth lays roughly 400 eggs, which hatch after ten days. The larvae feed on mulberry leaves for four to six weeks, at which point each of them spins a cocoon out of a single thread between 600 and 900 metres long. This takes from three to eight days. From here the process branches into two. If a cocoon is left undisturbed, a moth emerges after sixteen days and the cycle begins anew.\n\nMost cocoons, however, are destined for production. Once they have been selected, they are boiled in water, and their threads are unwound. As one thread would presumably be too thin to use, those of several cocoons are twisted together. Finally, the thread is dyed before being woven into silk cloth.",
+  "checklist": [
+   "My overview says that one part is a cycle and the other a line.",
+   "I used the active voice for the insect and the passive for the factory.",
+   "All the numbers have units, and none is missing.",
+   "I did not explain things that the diagram does not show, or I marked a guess with “presumably”.",
+   "I used at least four different ways of moving to the next step."
+  ],
+  "traps": [
+   "“The eggs are hatched after 10 days.” → “The eggs hatch after ten days.”",
+   "“Than the thread is dyed.” → “Then the thread is dyed.” “Than” compares; “then” means next.",
+   "“The worm eats leaves since 4–6 weeks.” → “The worm eats leaves for four to six weeks.”",
+   "“The thread is weaved in cloth.” → “The thread is woven into cloth.”",
+   "“After boil the cocoons, …” → “After the cocoons have been boiled, …”",
+   "“Silk is made by silkworm, it is insect.” → “Silk is made by the silkworm, which is an insect.” Two sentences cannot be joined by a comma."
+  ]
+ },
+ {
+  "id": "wr-152",
+  "kind": "story",
+  "title": "A scholarship statement that sounds like one person",
+  "prompt": "You are applying for the Hartwell Scholarship for a master's degree in water engineering. The form asks:\n\n“Tell us why this course matters to you, what you have done so far, and what you will do with it. (250–330 words)”\n\nNotes: you grew up in a town where the tap ran for two hours a day; engineering degree; two years at a small firm repairing village pumps; one project failed because nobody had asked the women who fetched the water; plan: return and work on low-cost supply for small towns.",
+  "mins": 50,
+  "min_words": 250,
+  "plan": [
+   "The committee will read two hundred of these. Give them one scene that nobody else has.",
+   "Open inside the scene, not with “Since my childhood”.",
+   "Middle: the failure. It shows judgement better than a list of prizes.",
+   "Then the course: name something exact that you cannot learn at work.",
+   "End with a plan small enough to be believed."
+  ],
+  "phrases": [
+   "“I grew up by the clock of a tap.” — a concrete opening; memorable, slightly poetic.",
+   "“What we had not done was ask.” — admits a mistake cleanly; mature.",
+   "“I have thought about … ever since.” — shows that a lesson stayed; sincere.",
+   "“What I lack is …” — says why you need the course; honest and purposeful.",
+   "“… in particular, the module on …” — proof that you have read the course page.",
+   "“I do not expect to … What I can do is …” — modest and firm; more believable than big dreams.",
+   "“… within two years of graduating” — gives the plan a date.",
+   "“… put … to work” — use something for a real purpose; energetic."
+  ],
+  "model": "I grew up by the clock of a tap. In our town the water came from six to eight in the morning, and whoever overslept washed in what the others had left. I learnt to carry two buckets without spilling long before I learnt what pressure was.\n\nI studied civil engineering, partly in order to understand that tap, and then spent two years with a small firm that repaired village pumps. In my first spring there we built a new pump in a village of three hundred people. It was well designed, and I had done the calculations myself. Four months later it was standing dry and unused. We had put it beside the mosque, on the best ground, and had never thought it necessary to discuss this with anybody but the elders. The women, who fetched the water, would not stand there in front of the men. What we had not done was ask. We moved it eighty metres, and it has been running ever since.\n\nI have thought about those eighty metres more than about anything I was taught at university. I now know how to repair a system, and I have begun to understand how one is accepted. What I lack is the ability to plan one: to predict demand, to model losses in a network and to find out what a small town can really afford. The Hartwell programme teaches exactly this, in particular through its module on low-cost supply and its term with a working utility, which I have not found elsewhere.\n\nI do not expect to solve my country's water problem. What I can do is return to the district office for small towns, which has four engineers for eleven towns, and within two years of graduating produce a supply plan for one of them, made together with the people who carry the buckets. If it works, there are ten more.",
+  "checklist": [
+   "My first sentence could not have been written by any other applicant.",
+   "I told a failure and what changed because of it, without punishing myself.",
+   "I named something exact about the course.",
+   "My plan has a place, a size and a time.",
+   "I removed “passionate”, “since childhood” and “humanity”."
+  ],
+  "traps": [
+   "“Since my childhood I was having a passion for engineering.” → “I grew up by the clock of a tap.” If you must: “I have been interested in engineering since childhood.”",
+   "“I belong to a middle class family.” → “My father drove a school bus.” A fact says more, and “belong to” is a South Asian formula.",
+   "“I want to serve my nation.” → “I plan to work for the district water office.”",
+   "“I did my graduation in 2022.” → “I graduated in 2022.” or “I completed my degree in 2022.”",
+   "“Your esteemed university …” → “The Hartwell programme …” Praise without content wastes a line.",
+   "“This scholarship will be a great honour for me.” → “The scholarship would allow me to …” “Would”: they have not chosen you yet."
+  ]
+ },
+ {
+  "id": "wr-153",
+  "kind": "ielts-2",
+  "title": "What do we owe people who are not yet born?",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people argue that governments should give the interests of future generations the same weight as those of people living today.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Abstract and unusual: do not turn it into “save the environment”. Use three fields: climate, debt, culture or research.",
+   "Clarify “the same weight”. It is a strong phrase; you may accept a duty and reject equality.",
+   "Body 1: why the unborn matter: they cannot vote, and they will pay.",
+   "Body 2: why not equal: we cannot know their needs; the poor of today also exist.",
+   "Body 3: a workable principle: leave no damage which cannot be undone."
+  ],
+  "phrases": [
+   "“… the unborn” — people of the future; brief and serious.",
+   "“… foot the bill” — pay for what others enjoyed; informal-neutral, vivid.",
+   "“… in the name of …” — using it as a reason or an excuse; critical.",
+   "“… irreversible” — cannot be undone; the key word of the argument.",
+   "“… weigh … against …” — compare in importance; exact.",
+   "“… a voice in …” — influence over a decision; “They have no voice in it”.",
+   "“… it would be a strange kind of justice that …” — polite, cutting; excellent for one use.",
+   "“… at the very least …” — the minimum we must do; firm.",
+   "“… keep … options open” — not decide for others; natural."
+  ],
+  "model": "Nobody alive today has met the people of 2120, and yet hardly a decision is made about energy, cities or debt which will not reach them. I agree that governments have a real duty to them. That their interests should count exactly as much as ours, however, is a claim I find neither practical nor entirely just.\n\nThe case for taking the unborn seriously rests on a simple imbalance. They will foot the bill for our choices without having had a voice in them. A minister who borrows heavily to cut taxes this year will be praised by voters, while those who must repay the loan are still at school or not yet born. Left to itself, therefore, politics will always favour the present, and some deliberate correction is needed.\n\nEqual weight, on the other hand, raises two difficulties. The first is ignorance. A government of 1900, planning carefully for its great-grandchildren, might have built stables for a million horses. The second is moral. The future will contain far more people than the present, and if each of them counted fully, almost any sacrifice could be demanded of those living now. It would be a strange kind of justice that let a village go without a clinic in the name of citizens who may well be richer than we are.\n\nA more reasonable principle, in my view, is to avoid whatever is irreversible. Money can be earned again, and most laws can be repealed, but an extinct species or a poisoned aquifer cannot be returned with an apology. At the very least, then, any project with permanent effects should have to be justified in public by reference to those who will live with it. In this way we keep their options open and do not pretend to know what they will choose.\n\nTo sum up, I agree with the duty but not with the equation. We owe the future not everything we have, but a world in which it can still decide for itself.",
+  "checklist": [
+   "I discussed “the same weight” and not only “the future”.",
+   "I used at least two fields besides climate.",
+   "My objection is moral as well as practical.",
+   "I offered a principle that a government could really apply.",
+   "My conclusion shows exactly how far I agree."
+  ],
+  "traps": [
+   "“We should think for our coming generations.” → “We should think about future generations.” “Coming generations” is a translation of “aane wali naslein”; “think about”, not “for”.",
+   "“The government must take steps.” → “The government should set a limit on …” “Take steps” says nothing until you name them.",
+   "“They will suffer due to our mistakes made by us.” → “They will suffer because of our mistakes.”",
+   "“If we will not save water, they will die from thirst.” → “If we do not save water, they may go short of it.” No “will” after “if”; and hedge.",
+   "“Equal importance should be given to both of them equally.” → “Both should be given equal importance.”",
+   "“It is need of the hour.” → “This is urgent.” The phrase is a cliché, and even so it needs “the”."
+  ]
+ },
+ {
+  "id": "wr-154",
+  "kind": "post",
+  "title": "An op-ed that starts a fight politely",
+  "prompt": "Write an opinion article (300–400 words) for a newspaper. Choose one thing which nearly everybody praises and argue against it, or against the way we do it: open-plan offices, homework, weddings for five hundred guests, “networking”, productivity tips, motivational speakers.\n\nYour reader is intelligent, busy and inclined to disagree.",
+  "mins": 50,
+  "min_words": 300,
+  "plan": [
+   "Pick a target that can defend itself, and argue against the habit, not against the people.",
+   "Open with a scene or a fact. The claim comes by the end of the second paragraph.",
+   "Say what is good about the thing before the reader does.",
+   "Give two arguments, one human and one practical, each with a detail.",
+   "Offer something better. End with a sentence that can be read aloud."
+  ],
+  "phrases": [
+   "“Let me say at once that …” — clears away a misunderstanding; frank, friendly.",
+   "“I have nothing against …” — prepares for “but”; everyone hears it coming, so be quick.",
+   "“Somewhere along the way, …” — describes a slow change without blaming; conversational.",
+   "“… and yet …” — the shortest turn in English; strong at the start of a paragraph.",
+   "“… nobody dares to say so” — makes the reader an accomplice; use only if it is plausible.",
+   "“The usual defence is that …” — states the other side fairly; good manners.",
+   "“… out of all proportion to …” — far too much compared with; formal, indignant.",
+   "“What if we simply …?” — offers a change as a harmless question; persuasive.",
+   "“… would survive” — humorous understatement: the thing would not be missed much."
+  ],
+  "model": "Four hundred and eighty guests, and I knew eleven of them\n\nAt my cousin's wedding last winter I shook hands for two hours and forty minutes. I was related to the bride, and by the end I could not have told you what colour she was wearing. There were four hundred and eighty of us. She told me afterwards that she had not eaten, had not sat down, and had been introduced to her father's dentist.\n\nLet me say at once that I have nothing against weddings. A family that never gathers is hardly a family, and I would not wish on anyone the ceremony of six people and a sandwich that some of my friends call elegant. And yet somewhere along the way we stopped inviting people whom we love and began to invite people who would notice if we did not.\n\nThe usual defence is that it is only one day. It is not. For many households it is four years of saving or six of debt, out of all proportion to anything else they will ever buy, apart from a house, which they now cannot. I have met a clerk who sold a motorbike to pay for lights. The lights were hired. He walks to work.\n\nIt is also said that people would talk. Of course they would. They talk now. They discuss the rice, the delay and the groom's uncle, and then they drive home and complain of the traffic. No one in history has avoided criticism by adding a second dessert.\n\nWhat if we simply changed the question? Instead of asking, “Whom must we invite?”, the couple might ask, “Whom would we ring at three in the morning?” For most of us the answer would fit into one large garden. Those guests could be fed well, spoken to and remembered. The money that remained could be given to the two people who need it most, and who have just promised to share everything.\n\nAs for the other four hundred, send them a photograph. The dentist, I feel sure, would survive.",
+  "checklist": [
+   "My claim appears before the third paragraph.",
+   "I was fair to the other side in at least one full sentence.",
+   "Each argument has a detail that can be seen or counted.",
+   "I attacked a custom and no real person could recognise himself.",
+   "My last line makes the reader smile or think, and I did not explain it."
+  ],
+  "traps": [
+   "“Now a days marriages have become very expensive.” → “Weddings have become ruinously expensive.” “Nowadays” is one word; the party is a wedding, the years after it are a marriage.",
+   "“People do show off.” → “People show off.” The extra “do” is only for contradiction.",
+   "“They waste lots of money on useless things and rituals etc.” → “I have met a clerk who sold a motorbike to pay for lights.” One case beats “etc.”",
+   "“We should boycott such functions.” → “We could invite fewer people.” A “function” in this sense is South Asian; say “event” or “party”.",
+   "“In a nutshell, it is a bad thing.” → End on an image. → “The dentist would survive.”",
+   "“Log kya kahenge is our main problem.” → “We are ruled by three words: what will people say?” Translate it, and it becomes a gift to the reader."
+  ]
+ },
+ {
+  "id": "wr-155",
+  "kind": "ielts-1-academic",
+  "title": "The island, three times",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe three maps, described here in words, show Pellow Island in 1970, in 2000 and as planned for 2035.\n\nPlace: 1970 | 2000 | 2035 (planned)\nNorth coast: beach, no buildings | hotel with 200 rooms | hotel removed; beach and dunes restored\nCentre: forest | half forest, half golf course | forest; walking paths\nWest: fishing village, 40 houses | village, 90 houses, shops | village, 90 houses, a school\nSouth: small wooden jetty | large harbour for ferries | harbour with electric ferries only\nEast: farmland | airstrip | solar farm and vegetable gardens\nRoads: one path from village to jetty | ring road round the island | ring road for bicycles and buses\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "Three moments, so look for a shape: untouched, developed, partly returned.",
+   "Overview: that shape in two sentences, plus what stays (the village in the west, the harbour in the south).",
+   "Organise by change and not by compass: first 1970–2000, then the plan.",
+   "Tenses: past simple for 2000 compared with 1970; “is to be”, “will” for 2035.",
+   "Compare 2035 with 1970: some things come back, others do not."
+  ],
+  "phrases": [
+   "“… give way to …” — be replaced by; elegant, very useful for maps.",
+   "“… sprang up” — was built quickly; lively, a little critical.",
+   "“… more than double in size” — for 40 to 90 houses; accurate.",
+   "“… is to be demolished” — official plan; formal and exact.",
+   "“… be restored to its former state” — brought back; positive.",
+   "“… in its place” — exactly there; saves a whole clause.",
+   "“… largely unspoilt” — still natural; positive and slightly romantic.",
+   "“… the only feature to …” — a strong comparison in few words.",
+   "“… be reserved for …” — kept for one use; tidy."
+  ],
+  "model": "The maps show how Pellow Island changed between 1970 and 2000 and how it is expected to look in 2035.\n\nOverall, a quiet and largely unspoilt island was heavily developed for tourism in the first period, and the plan would reverse much of this, returning the north and the centre to nature. The village in the west is the only settlement in all three maps.\n\nIn 1970 there was little on the island apart from forty houses, linked by a path to a wooden jetty in the south. By 2000 a hotel with 200 rooms had been built on the northern beach, and half of the central forest had given way to a golf course. An airstrip had replaced the farmland in the east, and the jetty had become a harbour. The village had more than doubled in size, and a road ran round the whole island.\n\nAccording to the plan, the hotel is to be demolished and the beach and dunes restored. The forest will again cover the centre, now with walking paths. In the east, a solar farm and vegetable gardens will take the place of the airstrip. The harbour and the ring road will remain, reserved for electric ferries and for bicycles and buses respectively. The village is to gain a school.",
+  "checklist": [
+   "My overview describes a movement over three dates.",
+   "I used “had been built”, “is to be” and “will” in the right periods.",
+   "I said what stays as well as what changes.",
+   "I used compass words correctly: in the north, to the north of, northern.",
+   "I compared the plan with 1970 at least once, even in one word such as “again”."
+  ],
+  "traps": [
+   "“In the north of island there is a hotel in 2000.” → “By 2000, a hotel had been built in the north of the island.”",
+   "“The forest was cutted down.” → “Half of the forest was cut down.” “Cut” does not change.",
+   "“The hotel will be remove.” → “The hotel will be removed.”",
+   "“The village will remain same.” → “The village will remain the same size.” “Same” always takes “the”.",
+   "“They made a road around whole island.” → “A road was built round the whole island.”",
+   "“Electric ferries and buses will use harbour and road respectively.” → “The harbour and the road will be used by electric ferries and buses respectively.” Keep the order of the two lists the same."
+  ]
+ },
+ {
+  "id": "wr-156",
+  "kind": "message",
+  "title": "Make peace between two friends without taking sides",
+  "prompt": "Your friends Zain and Ollie run a food stall together. They have stopped speaking: Zain thinks that Ollie does none of the paperwork, and Ollie thinks that Zain criticises everything in front of customers. Both have complained to you. You are in a group chat with the two of them.\n\nWrite one message to the group (110–170 words) that brings them to the same table. Then write one private line to each of them.",
+  "mins": 25,
+  "min_words": 110,
+  "plan": [
+   "You are the bridge and not the judge. The word “right” must not appear.",
+   "Say openly that both have talked to you, or each will think that he is the only one.",
+   "Name what they share (the stall, the years) before the quarrel.",
+   "Do not repeat either complaint in the group. Say “each of you has something to say”.",
+   "Suggest one time, one place and one rule. Food helps."
+  ],
+  "phrases": [
+   "“I'm not taking sides.” — says it plainly; then your message must prove it.",
+   "“You've both talked to me, separately.” — open cards; prevents suspicion.",
+   "“I'd hate to see …” — shows care without a threat; warm.",
+   "“… hear each other out” — listen to the end; exactly what they need.",
+   "“… clear the air” — remove bad feeling by talking; friendly, natural.",
+   "“No phones, no audience.” — a rule as a joke; light and firm.",
+   "“If it's a terrible idea, tell me.” — leaves a door open; lowers the pressure.",
+   "“Go easy on him.” — be gentle; private, affectionate."
+  ],
+  "model": "To the group\n\nHi both. This is a slightly awkward message, so I'll be quick. You've both talked to me about the stall, separately, and I'd rather say so here than pretend I know nothing.\n\nI'm not taking sides. I just think each of you has something to say that the other one hasn't heard properly, and I'm a rotten postman. You two built that thing out of a broken trolley and a borrowed gas bottle. I'd hate to see it go under because nobody wanted to talk first.\n\nSo: my place, Sunday at seven. I'll make biryani and then I'll go for a very long walk. One rule: each of you gets ten minutes without being interrupted. After that you can shout.\n\nIf it's a terrible idea, tell me. If it's only an uncomfortable one, bring drinks.\n\nPrivately, to Zain\n\nThanks for coming on Sunday. One small thing: start with what you need, not with what he did.\n\nPrivately, to Ollie\n\nGlad you're in. If the paperwork comes up, don't defend it straight away. Ask him what it's been like.",
+  "checklist": [
+   "Both could read all three messages and neither would feel betrayed.",
+   "I did not say who began.",
+   "There is one clear proposal with a day and an hour.",
+   "My private lines ask each of them for something small.",
+   "I sounded like a friend, not like a therapist or a headmaster."
+  ],
+  "traps": [
+   "“You both are fighting like kids.” → “This is an awkward message, so I'll be quick.” An insult to two people is still an insult.",
+   "“Zain told me that you don't do any work.” → “You've both talked to me.” Never carry the exact words across.",
+   "“Please compromise with each other.” → “Could you hear each other out?” “Compromise” in Urdu-English often means “put up with it”; in English it means that both give something up.",
+   "“Let's sit together and sort out the matter.” → “Let's sit down and sort it out.”",
+   "“I request you to end this fight.” → “I'd hate to see it go under.” A request is for offices.",
+   "“Don't take tension.” → “Don't worry about it.” or “Go easy on yourself.”"
+  ]
+ },
+ {
+  "id": "wr-157",
+  "kind": "ielts-2",
+  "title": "Loyal to a country, or to the world?",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nIn an age of global problems, some people think that loyalty to one's own country is out of date and even harmful. Others believe that it is still necessary for a healthy society.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Avoid two traps: a patriotic speech, and a sneer at patriots.",
+   "Body 1: the case against. Problems cross borders; loyalty is easily turned into hatred.",
+   "Body 2: the case for. People pay taxes and look after strangers because they feel “we”.",
+   "Body 3: your view: loyalty is a ladder and not a wall; what matters is whether criticism is allowed.",
+   "Use one example of cooperation and one of trust."
+  ],
+  "phrases": [
+   "“… transcend national borders” — go beyond them; formal, common in good essays.",
+   "“… breed resentment” — slowly produce anger; negative, strong.",
+   "“… a sense of belonging” — feeling part of something; warm, standard.",
+   "“… whip up …” — excite bad feelings on purpose: “whip up hatred”; disapproving.",
+   "“… fellow citizens” — others who share your country; formal, friendly.",
+   "“… blind loyalty” — loyalty that asks no questions; critical.",
+   "“… not mutually exclusive” — both possible at once; academic; do not overuse.",
+   "“… a stepping stone to …” — helps you reach the next thing; positive.",
+   "“… cast doubt on …” — make less certain; careful."
+  ],
+  "model": "A virus needs no passport, and neither does polluted air. It is easy to see why some people regard national loyalty as a relic, and equally easy to see why others think that a society without it would come apart. In my opinion loyalty to a country is still valuable, provided that it is of the kind that can bear criticism.\n\nThose who reject it point first to the nature of our problems. Climate, disease and the behaviour of giant companies transcend national borders, and a government which thinks only of its own voters will always be tempted to let somebody else pay. They also remind us how readily such feelings can be abused. It takes a skilful speaker very little time to turn love of one's home into fear of the neighbours, and many wars have been sold in this way.\n\nOn the other side it is argued that care does not begin with humanity in general. People accept taxes, serve on juries and give blood for strangers partly because those strangers are felt to be “ours”. This sense of belonging seems to be what makes a health service or a pension possible, and no global organisation has yet managed to replace it. Someone who claims to love the whole world, but cannot name anybody in his street, casts some doubt on his own sincerity.\n\nI believe that the two are not mutually exclusive. We learn loyalty in a family without concluding that other families are enemies, and a country can be a similar stepping stone to wider concerns. The real danger lies in blind loyalty. A citizen who is ashamed when his country behaves badly loves it no less than the one who waves a flag, and is a good deal more useful to it.\n\nIn conclusion, national loyalty becomes harmful when it is used as a wall. Used as a school in caring for people whom we have never met, it is something the world can hardly do without.",
+  "checklist": [
+   "Neither side would say, “That is not what we think.”",
+   "I made “loyalty” more precise before I judged it.",
+   "I avoided naming my own country as the best or the worst.",
+   "My examples come from ordinary life as well as from politics.",
+   "I used “patriotism” and “nationalism” and know the difference in tone."
+  ],
+  "traps": [
+   "“We should be loyal with our country.” → “We should be loyal to our country.”",
+   "“I am proud on my country.” → “I am proud of my country.” But “take pride in”.",
+   "“Whole world is a global village now.” → “Problems now cross every border.” “Global village” has been retired by examiners.",
+   "“Patriotism is in our blood.” → “Patriotism is learnt early.” The first belongs in a speech.",
+   "“Every countries are facing this.” → “Every country is facing this.”",
+   "“Nationalism should be finish.” → “Nationalism should be resisted.” Say what you mean by the word first."
+  ]
+ },
+ {
+  "id": "wr-158",
+  "kind": "email",
+  "title": "A letter of recommendation people believe",
+  "prompt": "Your former trainee, Mahnoor Siddiqui, has applied for a place on a hospital management course, and has asked you for a reference. You supervised her for eighteen months in the appointments office of a hospital. She is quiet and careful; she once found that patients with the same name were being mixed up, and designed a simple check which the whole hospital now uses. Her weakness: she used to avoid speaking in meetings; it has improved.\n\nWrite the letter (220–290 words) to Dr Ellen Prior, course director.",
+  "mins": 40,
+  "min_words": 220,
+  "plan": [
+   "Say who you are, how long you have known her and in what role, in one paragraph.",
+   "One story, told properly, is worth more than ten adjectives.",
+   "Mention a weakness that has improved. It makes the praise credible.",
+   "Compare her with others you have supervised: “among the best three of …”.",
+   "End with a clear level: recommend, strongly recommend, without reservation. British letters run cooler than American ones."
+  ],
+  "phrases": [
+   "“I am writing in support of …” — the standard opening; formal, neutral.",
+   "“… in my capacity as …” — in which role you knew her; official.",
+   "“What sets her apart is …” — names the special quality; strong praise.",
+   "“… at her own initiative” — nobody told her to; admired by employers.",
+   "“It would be fair to say that …” — introduces an honest criticism; balanced.",
+   "“… has grown in confidence” — turns a weakness into a direction; kind.",
+   "“… of the twenty or so trainees I have supervised, …” — gives a scale; convincing.",
+   "“I recommend her without reservation.” — the highest level; do not use it for everybody.",
+   "“… should you need any further information” — formal inversion for “if you need”; polite close."
+  ],
+  "model": "Dear Dr Prior,\n\nMahnoor Siddiqui\n\nI am writing in support of Mahnoor Siddiqui's application for your course in hospital management. I supervised her for eighteen months, in my capacity as head of the appointments office at Riverside Hospital, and saw her work daily.\n\nWhat sets her apart is that she notices things. In her fourth month she realised that three patients who shared a name had been sent one another's letters. No harm had been done, and most people would have corrected the letters and gone home. Mahnoor went back through a year of records, found eleven similar cases, and, at her own initiative, designed a check that takes a receptionist about five seconds. We tested it for a month. It is now used in every department, and I am not aware of a single such error since.\n\nShe is quiet, and it would be fair to say that when she came to us she avoided speaking in meetings. We discussed this openly. In the past year she has presented her own figures to the hospital's managers on several occasions, clearly and without notes, and has answered some rather sharp questions with good humour. She has grown in confidence without becoming any less careful.\n\nOf the twenty or so trainees I have supervised, I would place her among the best three. She will not be the loudest member of your group, but I should be surprised if the others were not asking for her opinion by the second month.\n\nI recommend her without reservation. Please contact me should you need any further information.\n\nYours sincerely,\n\nFarah Aziz\nHead of Appointments, Riverside Hospital",
+  "checklist": [
+   "I told one event with numbers and a result.",
+   "I named a real weakness and what became of it.",
+   "Every adjective I kept is proved somewhere in the letter.",
+   "My level of recommendation is clear.",
+   "I had her permission to mention what I mentioned."
+  ],
+  "traps": [
+   "“She is a very hardworking, punctual, honest and dedicated girl.” → “She went back through a year of records.” Four adjectives, no evidence; and she is a colleague, not a girl.",
+   "“She did job with us since 18 months.” → “She worked with us for eighteen months.”",
+   "“I know her from last two years.” → “I have known her for two years.”",
+   "“She bears a good moral character.” → “I trust her completely.” The first is a formula of South Asian certificates and sounds odd elsewhere.",
+   "“I wish her best of luck for her future endeavours.” → “I recommend her without reservation.” The first is what people write when they have nothing to say.",
+   "“To whom it may concern,” → “Dear Dr Prior,” when you know the name."
+  ]
+ },
+ {
+  "id": "wr-159",
+  "kind": "post",
+  "title": "A thread that changes one mind",
+  "prompt": "Write a thread of 8–10 numbered posts (each under 50 words, 260–360 words altogether) which persuades people to do one small thing: learn basic first aid, call an old relative, read a contract before signing, get their blood pressure checked, or something of your own.\n\nIt must not frighten, insult or preach.",
+  "mins": 35,
+  "min_words": 260,
+  "plan": [
+   "Decide on one action that takes less than an hour. A thread cannot sell a new life.",
+   "Post 1 must make a stranger stop: a small true surprise, not “A THREAD”.",
+   "Give the reader's excuse before he does, and answer it kindly.",
+   "Alternate: fact, story, joke, instruction. One idea in each post.",
+   "Last post: the action again, as easy as possible, and an invitation to report back."
+  ],
+  "phrases": [
+   "“You will probably never need this.” — a surprising opening for a persuader; disarming.",
+   "“Here's the thing:” — announces the point; spoken, friendly.",
+   "“I used to think … I was wrong.” — invites readers to change by doing it first; modest.",
+   "“You don't have to …” — removes the fear of effort; kind.",
+   "“That's it. That's the whole …” — celebrates how easy it is; very online, still current.",
+   "“… and it costs nothing” — removes the last excuse; plain.",
+   "“If you do one thing today, …” — a focused call to action; a little worn, still works.",
+   "“Tell me how it went.” — turns a reader into a participant; warm."
+  ],
+  "model": "1/ My grandmother has a phone that she holds with both hands, like a bird. Last month I found out that she checks every evening whether the volume is on. In case somebody rings.\n\n2/ I ring her now. I used to think that I was too busy. I had, that same week, watched four hours of a man restoring an axe.\n\n3/ Here's the thing: old people rarely say “You never call.” They say “You must be so busy.” It means the same, and it is much worse.\n\n4/ “But I don't know what to talk about.” You don't have to. Ask one of these: What did you eat today? Who used to live in that house? What was I like when I was five?\n\n5/ The third one works every time. I was, apparently, a biter.\n\n6/ It needn't be long. Mine take about nine minutes. I ring while I'm waiting for the rice, so when the rice is done, so are we. She knows about the rice. She approves.\n\n7/ You'll hear some stories twice. Try asking a new question about the old story. I'd heard about the flood of '73 eleven times before I asked, “What did you save first?” It was a sewing machine. She had carried it on her head.\n\n8/ I'm not telling you this because one day it will be too late. You know that already. I'm telling you because it turns out to be the funniest nine minutes of my day.\n\n9/ So: one person, one call, before you go to bed tonight. No speech. Just “I was thinking of you. What did you eat?”\n\n10/ Tell me how it went. Bonus points if you were a biter too.",
+  "checklist": [
+   "Post 1 works alone, and no word in it is in capital letters.",
+   "I asked for one action with a time.",
+   "I answered at least one excuse without mocking it.",
+   "I left out the threat, or named it and put it aside.",
+   "Every post is under fifty words. I counted."
+  ],
+  "traps": [
+   "“Please must call your parents.” → “Ring them tonight.” “Please must” is not English; an imperative with a time is.",
+   "“Our elders are our precious assets.” → “She checks every evening whether the volume is on.” An asset is for accountants.",
+   "“You people don't have time for your family.” → “I used to think that I was too busy.” Begin with yourself. “You people” is rude in English.",
+   "“Do share it maximum.” → “Pass it on, if it helps.”",
+   "“She was very much happy.” → “She was so happy.”",
+   "“Kindly like and follow.” → “Tell me how it went.”"
+  ]
+ },
+ {
+  "id": "wr-160",
+  "kind": "ielts-2",
+  "title": "The right to offend",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people think that a free society must allow opinions which others find deeply offensive. Others believe that such opinions should be banned.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Separate three things that people mix: offence, insult and danger.",
+   "Body 1: for freedom. New truths have always offended; who would hold the scissors?",
+   "Body 2: for limits. Words can silence people and prepare violence.",
+   "Body 3: your line: not how angry people are, but what the words are likely to cause.",
+   "Do not use a real religious or political quarrel as an example. It heats the page and proves little."
+  ],
+  "phrases": [
+   "“… take offence at …” — feel insulted by; “take”, not “feel”; neutral.",
+   "“… incite violence” — urge others to do it; legal and precise.",
+   "“… the marketplace of ideas” — ideas compete freely; a famous metaphor, slightly worn.",
+   "“… a chilling effect” — people stop speaking from fear; journalistic, strong.",
+   "“… be drowned out” — not heard because of louder voices; vivid.",
+   "“… draw the line at …” — accept no further; idiomatic and firm.",
+   "“… in the eye of the beholder” — depends on who looks; idiom, elegant.",
+   "“… subject to …” — limited by: “free, subject to the law”; formal.",
+   "“… counter … with …” — answer by means of; active, positive."
+  ],
+  "model": "Almost every idea that we now consider obvious, from the movement of the earth to the education of girls, was once found deeply offensive by respectable people. That is the strongest argument for freedom of speech, but it is not the only thing to be said. I would defend the right to offend, while drawing the line at speech which is likely to lead to harm.\n\nThose who oppose bans begin with the question of who would impose them. Offence is in the eye of the beholder: there is hardly a joke, a painting or a scientific claim to which nobody objects. A law against it therefore gives great power to those in office and to those who complain most loudly. It also has a chilling effect, since teachers and journalists will avoid whole subjects in order to be safe. And an ugly opinion does not disappear because it has been forbidden. It moves to places where nobody can answer it.\n\nSupporters of limits reply that this picture is too comfortable. In the marketplace of ideas not everybody can afford a stall. When members of a small community are insulted daily, they tend to fall silent and withdraw from public life, so that the freedom of some is paid for with the silence of others. History suggests, moreover, that attacks on people have often been preceded by months of words which made the attacks seem natural.\n\nI find this second point serious, and it shows where the line should be. What matters is not how angry the listeners are but what the speech is likely to cause. To call a belief foolish is to offend; to tell a crowd where the believers live is to incite violence, and it deserves no protection. Everything on the near side of that line should be countered with argument, ridicule or a closed door, but not with the police.\n\nIn conclusion, no one has a right never to be offended, but everyone has a right to be safe.",
+  "checklist": [
+   "I separated offence from danger, and my opinion depends on that.",
+   "I treated both sides as intelligent.",
+   "I avoided an example which would make the reader argue about the example.",
+   "I used “offend”, “offence”, “offensive” correctly.",
+   "My final sentence is balanced and short."
+  ],
+  "traps": [
+   "“People get offensive when you criticise them.” → “People take offence when you criticise them.” “Offensive” means that they insult you.",
+   "“They hurt the sentiments of others.” → “They offend others.” “Hurt the sentiments” is standard in South Asia and rare elsewhere.",
+   "“Freedom of speech should be in limit.” → “Freedom of speech should have limits.”",
+   "“Nobody has right to abuse others.” → “Nobody has the right to insult others.” “Abuse” in English is wider and worse than “gaali dena”.",
+   "“It creates hatredness.” → “It creates hatred.”",
+   "“One should think before speaking anything.” → “One should think before speaking.”"
+  ]
+ },
+ {
+  "id": "wr-161",
+  "kind": "ielts-1-academic",
+  "title": "Two countries, four ages, two questions",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nThe two tables below show the percentage of people in four age groups in Marland and Teshra who used the internet every day in 2024, and the percentage who trusted most of the news that they read there.\n\nUsed the internet daily (%)\nAge: Marland | Teshra\n16–29: 98 | 91\n30–44: 96 | 74\n45–59: 88 | 46\n60 and over: 71 | 17\n\nTrusted most online news (%)\nAge: Marland | Teshra\n16–29: 24 | 58\n30–44: 31 | 61\n45–59: 38 | 55\n60 and over: 47 | 52\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "There are sixteen numbers and no time. Compare in three directions: age, country, question.",
+   "Overview: use falls with age in both countries, much faster in Teshra; trust is higher in Teshra, and in Marland it rises with age.",
+   "Body 1: use. Give the extremes and the gap at each end (7 points, 54 points).",
+   "Body 2: trust. The pattern in Marland; the absence of a clear one in Teshra.",
+   "End with the crossing idea: in Marland the heaviest users trust least."
+  ],
+  "phrases": [
+   "“… decline steadily with age” — a pattern in four words; clear.",
+   "“… the gap between the two countries widened from … to …” — here across ages, not years; precise.",
+   "“… virtually all” — almost 100 per cent; slightly stronger than “nearly all”.",
+   "“… as few as 17 per cent” — shows surprise at a low figure; careful, a light comment.",
+   "“… the reverse was true of …” — turns the pattern round; elegant.",
+   "“… no clear pattern emerges” — honest and academic.",
+   "“… percentage points” — difference between two percentages; correct term.",
+   "“… roughly half” — sensible rounding for 46 or 52."
+  ],
+  "model": "The tables compare Marland and Teshra in terms of how many people in different age groups went online every day in 2024 and how many of them had confidence in the news they found there.\n\nOverall, daily use declined with age in both countries, but far more sharply in Teshra. Trust, on the other hand, was higher in Teshra in every age group, and in Marland it was lowest among those who used the internet most.\n\nVirtually all of the youngest people were online daily: 98 per cent in Marland and 91 per cent in Teshra. The gap between the two countries, only seven percentage points at this age, widened with each older group. Among people aged 60 and over it reached 54 points, since 71 per cent of Marland's older residents used the internet every day, compared with as few as 17 per cent in Teshra.\n\nAs regards news, the proportion of people in Marland who trusted most of it rose steadily from 24 per cent of the youngest group to 47 per cent of the oldest. In Teshra no such pattern emerges. Between roughly half and three fifths of every group expressed confidence, with the highest figure, 61 per cent, among those aged 30 to 44.",
+  "checklist": [
+   "I compared by age and by country, and did not list the sixteen figures.",
+   "I wrote “percentage points” for a difference.",
+   "I did not say that anything rose “over time”, because there is only one year.",
+   "My overview contains the surprise about trust.",
+   "I used “among”, “of” and “in” correctly with groups."
+  ],
+  "traps": [
+   "“The people of age 16–29 uses …” → “People aged 16 to 29 use …”",
+   "“98% youngsters” → “98 per cent of young people”. “Youngsters” sounds like an uncle.",
+   "“It decreased with 54%.” → “It was 54 percentage points lower.”",
+   "“Older peoples trust more on news.” → “Older people trust the news more.” No “on”.",
+   "“In Teshra the trust is more than Marland.” → “Trust is higher in Teshra than in Marland.” Compare a place with a place.",
+   "“The both tables shows …” → “Both tables show …”"
+  ]
+ },
+ {
+  "id": "wr-162",
+  "kind": "summary",
+  "title": "A proposal your boss can say yes to",
+  "prompt": "You work in the office of a language school with forty staff. Rubbish and unused food are thrown away every day, and people complain that nobody talks to anybody outside their own department. You want to start a shared lunch every Wednesday: the school pays £60 a week for ingredients, and two people from different departments cook each time.\n\nWrite a proposal (240–310 words) to the director, Mr Paul Renner, with headings.",
+  "mins": 45,
+  "min_words": 240,
+  "plan": [
+   "A proposal answers a problem that the reader already has. Find his, not yours.",
+   "Headings: Aim, The problem, What I propose, Cost, Possible objections, Next step.",
+   "Ask for a trial and not for ever. Eight weeks is easy to accept.",
+   "Say how you will know whether it has worked.",
+   "End with something so small that saying yes is easier than saying no."
+  ],
+  "phrases": [
+   "“This proposal sets out …” — formal opening; tells the reader what is coming.",
+   "“At present, …” — describes the situation without blaming.",
+   "“I propose a trial of …” — lowers the risk; the magic word is “trial”.",
+   "“… at a cost of …” — clear and honest about money.",
+   "“Some staff may feel that …” — raises the objection first; fair.",
+   "“Nobody would be obliged to …” — protects freedom; calming.",
+   "“Success would be measured by …” — sounds serious because it is.",
+   "“If you are happy with this in principle, …” — asks for a small yes; polite, clever."
+  ],
+  "model": "Proposal: a shared Wednesday lunch\n\nAim\nThis proposal sets out a simple way to help staff from different departments get to know each other and, at the same time, to throw away less food.\n\nThe problem\nIn the staff survey in March, “I don't know who to ask” was the most common complaint. At present, teachers eat upstairs, office staff eat at their desks and the technical team eats out. Questions which could be settled in a minute are sent by email instead. Meanwhile, the kitchen bin is filled daily with food that people have brought and forgotten.\n\nWhat I propose\nI propose a trial of eight weeks. Every Wednesday at one o'clock, two volunteers from different departments would cook one large, simple dish, with a vegetarian version, for anyone who has put their name down by Monday. Those who eat wash up. Lessons would not be affected, since no class is held between one and two.\n\nCost\nIngredients would come to about £60 a week, or £480 for the whole trial. No equipment is needed.\n\nPossible objections\nSome staff may feel that lunch is their only free hour. Nobody would be obliged to come, and nobody would be asked why they had not. Allergies would be listed on the sign-up sheet, and I have a food hygiene certificate and would check the kitchen each week.\n\nHow we would know\nSuccess would be measured by two things: whether at least fifteen people come in the final fortnight, and whether the same question in the next survey gets a better answer. If not, we stop.\n\nNext step\nIf you are happy with this in principle, I could announce it at Friday's meeting and cook the first lunch myself. I need only a yes and £60.",
+  "checklist": [
+   "The first problem named is one that the director has.",
+   "I gave the total cost and not only the weekly one.",
+   "I raised at least two objections before he could.",
+   "There is a date on which the idea can die quietly.",
+   "The last sentence asks for one thing."
+  ],
+  "traps": [
+   "“I want to purpose an idea.” → “I'd like to propose an idea.” The verb is “propose”, and the noun “proposal”.",
+   "“It will be very beneficial for the all staff.” → “It would help staff from different departments to get to know each other.”",
+   "“The cost will be 60£ per week.” → “The cost would be £60 a week.”",
+   "“Staffs are not talking with each others.” → “Staff rarely talk to each other.” “Staff” has no plural -s here.",
+   "“You are requested to approve it at the earliest.” → “If you are happy with this in principle, I could start next week.”",
+   "“We will make food in turn wise.” → “We would take turns to cook.”"
+  ]
+ },
+ {
+  "id": "wr-163",
+  "kind": "ielts-2",
+  "title": "Is failure a good teacher?",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nFailure is often described as the best teacher. However, many people never recover from it.\n\nWhy do some people learn from failure while others are damaged by it? What can schools do to help young people deal with failure?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Two questions: a “why” with two groups in it, and a “what can … do”.",
+   "Do not begin with Edison and his thousand light bulbs. Everybody does.",
+   "Body 1: why the difference. Cost of the failure (money, family), and how it is explained to us.",
+   "Body 2: what schools can do: small, frequent, cheap failures; second attempts; teachers who admit their own.",
+   "Conclude by correcting the proverb: failure does not teach, people do."
+  ],
+  "phrases": [
+   "“… a comforting cliché” — a phrase that is pleasant and empty; critical.",
+   "“… can afford to …” — has enough money or safety; points at inequality without shouting.",
+   "“… a safety net” — something that catches you; common metaphor, clear.",
+   "“… be written off” — be judged useless; strong, idiomatic.",
+   "“… a verdict on …” — a final judgement; serious.",
+   "“… low stakes” — little to lose; modern, very useful in education.",
+   "“… resilience” — the ability to recover; fashionable word, use once.",
+   "“… bounce back” — recover quickly; informal but accepted.",
+   "“… with hindsight” — looking back; careful."
+  ],
+  "model": "“Failure is the best teacher” is usually said by people who are now successful, and we hear less from the pupils who left that teacher's class for good. Whether a failure instructs or injures us depends, I believe, mainly on what it costs and on how it is explained. Schools can influence both.\n\nThe first difference is a material one. A young man whose shop closes, and who can go back to his parents' house, has a safety net; he can afford to be philosophical. Another, who has borrowed from the whole family, loses his savings, his standing and perhaps his marriage together. It is hardly surprising that only one of them speaks later of a valuable lesson. The second difference lies in interpretation. If a child is told that the method was wrong, he will look for a better one. If he hears that he is simply not clever, the result becomes a verdict on the person, and there is nothing to be learnt from it but shame.\n\nIt follows that schools should make failure cheap, frequent and ordinary. In many systems a pupil meets it only once, in a final examination that decides his future, which is rather like learning to swim in a storm. Short tests with low stakes, essays that may be rewritten for a better mark, and projects in science that are graded for reasoning and not for results would all teach the habit of a second attempt. Teachers could also speak of their own mistakes. A mathematics teacher who says, “I got this wrong for a year, and here is why,” does more for a class than any poster about resilience.\n\nIn conclusion, people are harmed by failure when it is expensive and when they are told that it defines them. Schools cannot remove it from life, but they can let pupils practise it while the price is still low.",
+  "checklist": [
+   "Both groups of people, those who learn and those who suffer, are explained.",
+   "I offered at least two measures that a school could begin next term.",
+   "My example is not a famous inventor.",
+   "I used “fail” as a verb and “failure” as a noun, and “fail an exam” without “in”.",
+   "The conclusion answers both questions."
+  ],
+  "traps": [
+   "“Failure is the key of success.” → “Failure can lead to success.” The proverb is worn out, and it is “the key to”.",
+   "“He failed in the exam.” → “He failed the exam.”",
+   "“Students lose their heart.” → “Students lose heart.” “Lose your heart” means fall in love.",
+   "“They become demotivate.” → “They become demotivated.”",
+   "“Schools should do counselling of students.” → “Schools should offer counselling.”",
+   "“Parents taunt their children.” → “Parents criticise their children.” “Taunt” is to mock cruelly, stronger than the Urdu use of the word."
+  ]
+ },
+ {
+  "id": "wr-164",
+  "kind": "story",
+  "title": "A reflective essay: I was wrong about that",
+  "prompt": "Write a reflective essay (350–450 words) with the title “I was wrong about that”. Choose something small enough to be true: a neighbour, a food, a kind of music, a subject at school, silence.\n\nShow what you believed, what happened, and what has changed. Do not finish with a moral in capital letters.",
+  "mins": 60,
+  "min_words": 350,
+  "plan": [
+   "Choose a small error. Big ones turn into speeches.",
+   "Paragraph 1: the belief, with the confidence that you had then.",
+   "The turn: one scene with place, weather, an object, a line of speech.",
+   "Reflection: why had you wanted to believe it? This question is the heart of the essay.",
+   "Ending: an action or a picture. Let the reader find the lesson."
+  ],
+  "phrases": [
+   "“For years I was quite certain that …” — sets up the fall; self-mocking.",
+   "“I had a theory about …” — dresses a prejudice as science; ironic.",
+   "“It had not occurred to me that …” — admits blindness; formal, honest.",
+   "“… as if …” — opens the way to an image or a doubt.",
+   "“What I had taken for … was …” — corrects a mistake in one sentence; elegant.",
+   "“It suited me to think so.” — admits the motive; brave and short.",
+   "“I still don't … But …” — limits the change; truthful.",
+   "“These days …” — moves quietly into the present; soft ending."
+  ],
+  "model": "I was wrong about that\n\nFor years I was quite certain that my father disliked music. He never sang. When my sister practised, he shut the door of his room, not loudly, but every time. If a song came on in the car he would reach out, without a word, and turn it off. I had a theory about him, as one has at fifteen: he was a practical man, an engineer of drains, and there was a part missing.\n\nI built a good deal on this theory. It explained why he had not come to the school concert. It explained why I told him so little. I was the musical one, you see, and he could not be expected to understand.\n\nThe winter after I left home, the heating failed in my parents' house, and I came back for a weekend to help him carry the old boiler out. We stopped to rest in the garage. There was a tape recorder on the shelf, one of the flat grey kind, and only for something to do I pressed the button. A man was singing, badly recorded, an old ghazal, with a crowd murmuring behind him. My father put down his end of the boiler.\n\n“That's your uncle,” he said.\n\nHe had two uncles in his stories. This was not one of them. This was his elder brother, who used to sing at weddings in three districts, and who died at twenty-six. My father had been in the next bed. He told me this looking at the boiler. Then he said, “I can't have it on when I'm driving,” and we picked up the thing and went on.\n\nWhat I had taken for a missing part was a part that he could not touch. I have asked myself since why it had not occurred to me to ask. The answer is not flattering. It suited me to think so. If he was made of wood, then I was not neglecting him; I was only being different.\n\nI still don't know much about it. He is not a man who likes a subject to be opened twice. But last spring I had the tape copied, and cleaned a little, and left it on the shelf without saying anything. In June my mother mentioned that he had begun to spend his Sunday mornings in the garage. He was sorting screws, she said.\n\nThese days, when I ring, I ask him how the screws are getting on. “Slowly,” he says. “There are a great many of them.”",
+  "checklist": [
+   "The mistake is stated in the first paragraph and believed at the time.",
+   "There is one scene with an object in it.",
+   "I asked why I had wanted to believe it.",
+   "No sentence begins “This taught me that …”.",
+   "The last lines show the change and do not announce it."
+  ],
+  "traps": [
+   "“From that day I realised that we should never judge anyone.” → “These days I ask him how the screws are getting on.” The reader has understood.",
+   "“My father was very strict nature.” → “My father was very strict.” or “… had a strict nature.”",
+   "“He was not used to listen music.” → “He was not used to listening to music.”",
+   "“He got expired at 26.” → “He died at twenty-six.” Milk expires; people die.",
+   "“I was used to think that …” → “I used to think that …” Two different patterns.",
+   "“I felt myself guilty.” → “I felt guilty.”"
+  ]
+ },
+ {
+  "id": "wr-165",
+  "kind": "ielts-1-general",
+  "title": "The neighbour's father and the open door",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nYour neighbour's elderly father lives with them. While your neighbour is at work, he has several times walked out of the house and seemed not to know where he was. Your neighbour does not know this.\n\nWrite a letter to your neighbour. In your letter\n\n• describe what has happened\n• explain why you are worried\n• offer some help\n\nBegin your letter as follows: Dear …,",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "This letter can be read as “You are not looking after your father”. Every line must prevent that.",
+   "Begin with affection for the father. It must be real and exact.",
+   "Facts: when, where, what he said. No medical words; you are not a doctor.",
+   "Say that you kept him safe, before the reader has to ask.",
+   "Offer two things that are easy to accept, and leave the decision with them."
+  ],
+  "phrases": [
+   "“I hope you won't mind my writing.” — a soft beginning; note the formal “my”.",
+   "“I thought you would want to know.” — gives a reason that respects them.",
+   "“He didn't seem quite himself.” — kind way to say confused; delicate, natural.",
+   "“There was no harm done.” — calms at once.",
+   "“It may well be nothing.” — reduces alarm and still leaves the door open.",
+   "“You are both wonderful with him.” — removes the accusation; must come from the heart.",
+   "“… keep an eye on him” — watch gently; friendly, everyday.",
+   "“Please don't feel you have to …” — leaves them free; tactful."
+  ],
+  "model": "Dear Rosalind,\n\nI hope you won't mind my writing. I wanted to catch you alone, and there is always somebody at the gate.\n\nAs you know, I'm very fond of your father. He has been teaching me about roses since we moved in. Over the past fortnight, though, I have met him three times in Mill Lane in the middle of the morning, once in his slippers. On Tuesday he asked me whether the school bus had gone. He didn't seem quite himself, and when I suggested walking home together he was not sure which house was his. There was no harm done. We had a cup of tea at mine, and he was his usual charming self by eleven.\n\nIt may well be nothing, but I thought you would want to know. The lorries for the new estate come down the lane rather fast, and I should hate him to meet one on a bad day.\n\nI'm at home until two every weekday, and I would honestly enjoy the company. Perhaps he could come over for his coffee at ten. I could also keep a spare key, or ring you at work if I ever see him setting off. Please don't feel you have to decide anything now.\n\nYou are both wonderful with him, and it shows.\n\nWith love,\nMeera",
+  "checklist": [
+   "A tired daughter could read this at midnight without feeling accused.",
+   "I gave days, a place and a detail, and no diagnosis.",
+   "I said that he was safe before I said that I was worried.",
+   "My offer is something I would really like to do.",
+   "All three points are covered in a natural order."
+  ],
+  "traps": [
+   "“Your father has lost his mind.” → “He didn't seem quite himself.”",
+   "“You should not leave him alone.” → “I'm at home until two every weekday.” An offer says it without blame.",
+   "“He was roaming here and there.” → “I met him in Mill Lane.” “Roaming” sounds like an animal.",
+   "“I am worried for him.” → “I'm worried about him.”",
+   "“He was not knowing his home.” → “He was not sure which house was his.” “Know” is not used in the continuous.",
+   "“Don't take it otherwise.” → “I hope you won't mind my writing.” A South Asian formula, not understood in Britain."
+  ]
+ },
+ {
+  "id": "wr-166",
+  "kind": "post",
+  "title": "Satire: an official announcement",
+  "prompt": "Write a short satirical piece (230–320 words) in the voice of an official announcement, a product launch or a company email. Your target is a habit and not a person: endless meetings, forms, phone queues, wellness emails at overworked offices, apps for everything.\n\nNever say that you are joking.",
+  "mins": 45,
+  "min_words": 230,
+  "plan": [
+   "Choose the voice first: calm, positive, slightly tired. The calmer it is, the funnier.",
+   "Take the real habit and move it two steps further, not ten.",
+   "Keep to the grammar of the form: headings, bullet points, “we are excited”.",
+   "Hide the pain in small details: a number, a time, a form's name.",
+   "Let the last line do the damage. Then stop."
+  ],
+  "phrases": [
+   "“We are excited to announce …” — corporate joy; the excitement is the joke.",
+   "“Following feedback, …” — pretends to have listened; dry.",
+   "“… at no extra charge” — presents something bad as a gift; ironic.",
+   "“For your convenience, …” — always introduces an inconvenience; British readers will laugh.",
+   "“… going forward” — from now on; office jargon, slightly disliked.",
+   "“Please note that …” — comes before the real bad news; cold.",
+   "“… in line with our values” — justifies anything; satirical by itself.",
+   "“If you experience …, please …” — help-desk voice; lets the absurd in quietly.",
+   "“We thank you for your patience.” — assumes a patience that nobody has offered."
+  ],
+  "model": "Subject: Introducing the Meeting About Meetings\n\nDear all,\n\nFollowing feedback that there are too many meetings, we are excited to announce a weekly meeting at which this will be discussed.\n\nThe Meeting About Meetings (MAM) will take place every Monday from nine to eleven. To make the best use of everyone's time, there will be a short preparatory meeting on Friday afternoon. Those unable to attend either may join the catch-up session, which will be held during lunch, at no extra charge.\n\nWhat to expect\n\n• A warm welcome (20 minutes)\n• Each person says how they are, in one word (45 minutes)\n• Review of the actions from last week, and why they are still actions\n• Any other business, which will be moved to a separate meeting\n\nWe know that wellbeing matters. For this reason chairs have been removed, and at half past ten we will breathe together. Please breathe normally until then.\n\nIn line with our values, MAM will be completely open. If you feel that you do not need to be there, simply fill in Form 11b (Request Not To Attend) and present it, in person, at the meeting.\n\nPlease note that work should not be brought into the room. Some colleagues have been seen finishing things. We understand the temptation, but it is discouraging for others.\n\nAfter six weeks we will send out a survey of forty questions to find out whether MAM has reduced the number of meetings. Early signs are positive: in our trial, nobody had time for any others.\n\nIf you experience silence, a clear diary or a sudden feeling of purpose, please speak to your manager, who is in a meeting.\n\nWe thank you for your patience going forward, and look forward to seeing you on Monday, and on Friday, and at lunch.\n\nWarmest regards,\n\nThe Time-Saving Team",
+  "checklist": [
+   "Nobody in the piece knows that it is funny.",
+   "My target is a habit, and the weakest person in the office could laugh too.",
+   "Every absurd thing grows out of a real one.",
+   "I used the form's own phrases at least five times.",
+   "The final joke is the smallest in length."
+  ],
+  "traps": [
+   "“This is a sarcastic article on meetings.” → Begin with “Subject:” and say nothing. → A joke that is announced is over.",
+   "“Boss is such an idiot that …” → “… please speak to your manager, who is in a meeting.” Attack the habit; let the fact do the insulting.",
+   "“We are excited for announce …” → “We are excited to announce …”",
+   "“Meeting will be held on Monday at 9 to 11.” → “The meeting will be held on Monday from nine to eleven.”",
+   "“Everybody have to attend.” → “Everybody has to attend.”",
+   "“Hahaha!!!” → A full stop. In satire, a straight face is the punctuation."
+  ]
+ },
+ {
+  "id": "wr-167",
+  "kind": "summary",
+  "title": "Instructions that nobody has to read twice",
+  "prompt": "You work for a company that makes the Pebble, a small smoke alarm which sends a message to your phone. The present instructions are eleven pages long, and most calls to the help desk are about the same three things.\n\nWrite one page of product documentation (230–300 words): setting up, testing, and what to do when it beeps. Your reader is standing on a chair, holding the alarm.",
+  "mins": 40,
+  "min_words": 230,
+  "plan": [
+   "Picture the reader: one hand free, a little nervous, no wish to learn about technology.",
+   "Number the steps. One action in each, and the verb comes first.",
+   "Put a warning before the step that it belongs to, never after.",
+   "Say what the reader will see or hear, so that he knows it has worked.",
+   "Call each part by one name only. If it is “the button” once, it is “the button” always."
+  ],
+  "phrases": [
+   "“Before you start, …” — what is needed; saves climbing down.",
+   "“Press and hold … for five seconds.” — exact and physical; no “please”.",
+   "“You will hear …” — tells the reader that all is well.",
+   "“Do not …” — for danger only; if everything is forbidden, nothing is.",
+   "“If …, … .” — condition first, action second; the order in which people need it.",
+   "“This is normal.” — three words that save a phone call.",
+   "“Make sure that …” — a check; friendlier than “Ensure”.",
+   "“… until it clicks” — an instruction for the ear; excellent for hands.",
+   "“Still stuck? Call …” — informal, human close."
+  ],
+  "model": "Pebble smoke alarm: quick guide\n\nIf there is smoke or fire now, leave the building and call the fire service. Do not stop to read this.\n\nBefore you start\n\nYou need your phone, a screwdriver and about ten minutes. Choose a place in the middle of the ceiling, at least 30 cm from any wall or light. Do not fit the alarm in a kitchen or bathroom, where steam will set it off.\n\nSetting up\n\n1. Pull out the yellow tab. The light turns blue.\n2. On your phone, open the Pebble app and tap “Add alarm”.\n3. Hold the phone next to the alarm until the light turns green.\n4. Screw the base to the ceiling.\n5. Place the alarm on the base and turn it to the right until it clicks.\n\nTesting (once a month)\n\nTell the people in the house first. The sound is very loud.\n\n1. Press and hold the button for five seconds.\n2. You will hear three loud beeps, and a message will appear on your phone within a minute.\n3. If you hear the beeps but get no message, check that your phone is connected to the internet. The alarm itself is working.\n\nWhen it beeps\n\n• One short beep every minute: the battery is low. Replace it within seven days. This is normal after about two years.\n• Two beeps and an orange light: there is dust inside. Turn the alarm to the left, take it down and clean it with a dry brush. Do not use water.\n• A continuous loud sound: treat this as a real fire, even if you can see no smoke. Get everybody out first and look for the reason later.\n\nStill stuck? Call 0800 555 0142, day or night. A person will answer.",
+  "checklist": [
+   "Every step begins with a verb and holds one action.",
+   "Danger is at the top and at the moment when it matters.",
+   "After each important step the reader knows what he should see or hear.",
+   "I used one word for one thing: button, base, light.",
+   "Somebody who has never seen the Pebble followed my text without asking me anything."
+  ],
+  "traps": [
+   "“Kindly press the button.” → “Press the button.” Politeness in instructions costs time.",
+   "“The button should be pressed by the user.” → “Press the button.”",
+   "“Press button till 5 seconds.” → “Press and hold the button for five seconds.”",
+   "“Off the alarm.” → “Turn off the alarm.” “Off” and “on” are not verbs.",
+   "“After doing cleaning, fix it again.” → “When it is clean, put it back.” “Fix” first means “repair”.",
+   "“In case if there is a smoke, …” → “If there is smoke, …” One conditional word, and no article."
+  ]
+ },
+ {
+  "id": "wr-168",
+  "kind": "story",
+  "title": "A speech for people who did not come first",
+  "prompt": "You have been asked to speak for three minutes at the prize-giving of your old school. The headteacher has added quietly: “Most of them won't be getting a prize.”\n\nWrite the speech (330–430 words). It is for the ones who are clapping.",
+  "mins": 50,
+  "min_words": 330,
+  "plan": [
+   "Speak to the hall and not to the prize-winners. Congratulate them quickly and warmly, then turn.",
+   "First thirty seconds: a laugh at your own cost.",
+   "One story, told in the past tense, with one object that people will remember.",
+   "Use short sentences. The ear cannot go back and read again.",
+   "Repeat one line two or three times. Stop while they still want more."
+  ],
+  "phrases": [
+   "“I'll be brief.” — always welcome, and it must be true.",
+   "“… and quite right too.” — hearty agreement; British, warm.",
+   "“I'd like a word with the rest of you.” — turns to the forgotten; intimate, slightly cheeky.",
+   "“Let me tell you about …” — begins a story; the room relaxes.",
+   "“Nobody clapped.” — a short sentence as a drum; simple, strong.",
+   "“That's not on any list.” — values what schools do not measure.",
+   "“I'm not saying that … . I'm saying …” — corrects a misunderstanding by ear; rhythmic.",
+   "“So here is what I'd ask of you.” — signals the end; polite challenge.",
+   "“Thank you for clapping.” — an ending that turns the evening round."
+  ],
+  "model": "Good evening, everybody. I'll be brief. I sat in that hall for seven of these evenings, in row M, and I remember what I thought of the speakers.\n\nTo those who have won a prize tonight: well done. You worked for it, and we are proud of you, and quite right too. Now would you forgive me if I turned my chair round a little? I'd like a word with the rest of you.\n\nIn seven years I won nothing here. No, I tell a lie. In my second year I was given a certificate for attendance, and there was a mistake in my name.\n\nLet me tell you about a boy in row M called Danish. He was not good at anything that this school had a cup for. But when somebody was sitting alone, Danish would sit down next to them, get out a packet of peanuts and say, “Do you want the big ones or the small ones?” That was all. He did it to me on my third day. I had been thinking of never coming back. I took the small ones.\n\nNobody clapped. There is no cup for peanuts.\n\nLast year my mother was in hospital, on a bad night, in a corridor full of frightened people. A nurse was going down the line of chairs, sitting with each of them for a minute. I couldn't hear what he was saying. I didn't need to. I knew the way he sat down.\n\nIt was Danish, of course. He runs that ward now. That's not on any list in this building, and I think perhaps it should be.\n\nI'm not saying that prizes don't matter. They do, and they're shiny. I'm saying that they are given for the things that are easy to count. Some of you are kind, and some are funny at the right moment. Some of you got here every day from a house where that was not easy. We don't have a cup for it. We couldn't make one big enough.\n\nSo here is what I'd ask of you. When you go home tonight, don't tell yourself that you came second, or thirtieth. Ask yourself who took your peanuts.\n\nAnd to the winners: look along your row before you leave. Somebody has been clapping for you all evening, and their hands hurt.\n\nI said that I'd be brief. Thank you for listening. And thank you, row M, for clapping.",
+  "checklist": [
+   "I read it aloud with a clock: under three and a half minutes.",
+   "The laugh comes early, and it is at my expense.",
+   "There is one object that people will mention on the way home.",
+   "I respected the winners and did not call prizes worthless.",
+   "The last line returns to the beginning."
+  ],
+  "traps": [
+   "“Respected principal, honourable teachers and my dear fellows, …” → “Good evening, everybody.” The long greeting is correct in Pakistan and heavy in English.",
+   "“Today I am going to throw some light on failure.” → “Let me tell you about a boy in row M.”",
+   "“Failures are the pillars of success.” → “There is no cup for peanuts.” Make your own proverb.",
+   "“He helped to everyone.” → “He helped everyone.” No “to”.",
+   "“Last but not the least, …” → “And to the winners: …” It is “last but not least”, and a cliché even so.",
+   "“Thank you for listening me.” → “Thank you for listening.” or “… for listening to me.”"
+  ]
+ },
+ {
+  "id": "wr-169",
+  "kind": "ielts-1-general",
+  "title": "Take back a resignation",
+  "prompt": "You should spend about 20 minutes on this task. Write at least 150 words.\n\nTwo weeks ago, after a disagreement, you resigned from your job in an angry email. You now regret this. Your manager has not yet found a replacement.\n\nWrite a letter to your manager. In your letter\n\n• explain why you resigned\n• say why you have changed your mind\n• suggest how you could work together in future\n\nBegin your letter as follows: Dear …,",
+  "mins": 20,
+  "min_words": 150,
+  "plan": [
+   "Tone: sorry for the manner, clear about the reason, not on your knees.",
+   "Say what you want in the first paragraph: to withdraw the resignation.",
+   "Explain without reopening the quarrel. One sentence about your part; none about theirs.",
+   "Give a professional reason to keep you, and not only your rent.",
+   "Suggest one change which would have prevented the whole thing. Leave the decision with them."
+  ],
+  "phrases": [
+   "“I am writing to ask whether you would consider …” — formal, humble, clear.",
+   "“… in the heat of the moment” — while angry; explains and does not excuse.",
+   "“I stand by …, but not by …” — keeps the point and drops the manner; dignified.",
+   "“… on reflection” — after calm thought; mature.",
+   "“I would entirely understand if …” — accepts a no; takes the pressure off.",
+   "“… raise it with you directly” — speak to you about it in person; professional.",
+   "“… put … behind us” — stop thinking about it; hopeful, idiomatic.",
+   "“Whatever you decide, …” — a graceful last step."
+  ],
+  "model": "Dear Ms Calloway,\n\nI am writing to ask whether you would consider letting me withdraw the resignation that I sent you on 4 March.\n\nI wrote that email within an hour of learning that the Harrow project had been given to another team, after I had spent four months on it. I was disappointed, and I still think that I should have been told in person. I stand by that point, but not by the way in which I made it. It was written in the heat of the moment, and it was unfair to you and to colleagues who had nothing to do with it. I apologise.\n\nOn reflection, I realise that one bad afternoon had made me forget five good years. I enjoy this work, I know our clients well, and I would like to see the spring programme through.\n\nIf you were willing to have me back, I would suggest a short meeting each month at which changes to projects could be discussed before they are announced. For my part, I will raise any problem with you directly, and never again by email after six o'clock.\n\nI would entirely understand if you had already made other plans. Whatever you decide, I shall make sure that everything is handed over properly.\n\nYours sincerely,\nKamran Yusuf",
+  "checklist": [
+   "My request is in the first sentence.",
+   "I apologised for something exact.",
+   "I kept one fair point, and kept it short.",
+   "I did not mention my rent, my children or my nerves.",
+   "The manager can say yes without losing face, and no without feeling cruel."
+  ],
+  "traps": [
+   "“I want to take my resignation back.” → “I would like to withdraw my resignation.”",
+   "“I was in anger so I wrote it.” → “I wrote it in anger.” or “… in the heat of the moment.”",
+   "“Please forgive my mistake, I shall be very thankful to you.” → “I apologise for the way in which I wrote.” The first is a school application.",
+   "“I gave resignation on 4 March.” → “I resigned on 4 March.” or “I handed in my resignation …”",
+   "“You also did wrong with me.” → “I still think that I should have been told in person.”",
+   "“Kindly give me one more chance.” → “I would be grateful if you would consider it.”"
+  ]
+ },
+ {
+  "id": "wr-170",
+  "kind": "story",
+  "title": "A personal essay for an application",
+  "prompt": "A university asks applicants to a master's course in any subject:\n\n“Tell us about something you do that nobody asked you to do. (300–400 words)”\n\nWrite the essay. It must be about one ordinary habit and show, without saying so, how you think.",
+  "mins": 60,
+  "min_words": 300,
+  "plan": [
+   "This is a test of attention. The habit matters less than the way in which you look at it.",
+   "Avoid charity unless you really do it when no one is looking.",
+   "Begin with the habit in action. Give its rules; people with habits have rules.",
+   "Let it grow: how it started, what you noticed, a question that it left you with.",
+   "Connect to study in two sentences at most. Never say “This shows that I am curious”."
+  ],
+  "phrases": [
+   "“Nobody asked me to.” — answers the question at once; dry.",
+   "“It began as …” — moves to the past smoothly.",
+   "“The rules are simple:” — playful precision; draws the reader in.",
+   "“… for no particular reason” — modest, and it makes us look for one.",
+   "“What interests me is …” — turns a habit into a question; academic seed.",
+   "“I have a list of … . It is not useful.” — humour through honesty.",
+   "“I had assumed …, but …” — shows a mind changing; the best evidence there is.",
+   "“… which is, I suppose, why …” — connects gently to the course; “I suppose” keeps it light."
+  ],
+  "model": "I collect wrong signs. Nobody asked me to.\n\nIt began as a joke. In my second year a notice appeared on the door of our laundry: “Do not leave your clothes here or you will be removed.” I took a photograph and sent it to a friend. A week later I saw one at a bus station: “Beware of the stairs. They are steps.” Now I have three hundred and twelve, in four languages, and rules. The rules are simple: I must have found it myself, it must have been put up in earnest, and I may not laugh until I have worked out what the writer wanted.\n\nIt is the last rule that has kept me at it. I had assumed that wrong signs were written by people with poor English, but very few of them can be explained by grammar alone. The man at the laundry had no trouble with the passive; he was angry, he was thinking of the students and not of the clothes, and the sentence followed his eyes. “They are steps” was written, I am fairly sure, by somebody who had watched people fall on them for years and no longer believed in the word “beware”. A bad sign is usually an exact record of what a tired person was looking at.\n\nSo I began to write down, under each photograph, not the mistake but the moment. Where was he standing? What had just happened? To whom does he think he is speaking? I have a list of forty-one signs that begin with “Dear customers” and end in rage. It is not useful. Sometimes I read it on the train.\n\nTwice I have offered to correct one. The first owner was delighted. The second, a woman who sells keys, considered my version for some time and said, “Yes. But yours sounds as if nobody is here.” She was right. I put hers in a frame.\n\nI have spent four years learning how a sentence ought to be built, and I am grateful for them. What interests me now is how it is built by someone who is in a hurry, holding a marker pen, with a queue behind him. That is, I suppose, why I am applying to study language, and why it may take me a while to reach your office. There are a great many doors on the way.",
+  "checklist": [
+   "The first two sentences answer the question.",
+   "The habit has rules, a history and one surprise.",
+   "I showed a moment in which I was wrong or somebody was wiser.",
+   "The words “curious”, “passionate” and “unique” are absent.",
+   "Only somebody who has done it could have written this."
+  ],
+  "traps": [
+   "“My hobby is collection of signs.” → “I collect wrong signs.” A verb is alive.",
+   "“It is my hobby since four years.” → “I have been doing it for four years.”",
+   "“This thing shows my curious nature.” → Delete it. → The three hundred and twelve photographs have said so.",
+   "“I am very much fond of languages.” → “I am very fond of languages.”",
+   "“I used to do it on daily basis.” → “I do it every day.” “Used to” means that you have stopped; and it is “on a daily basis”.",
+   "“Peoples write wrong English on boards.” → “People put up signs in a hurry.”"
+  ]
+ },
+ {
+  "id": "wr-171",
+  "kind": "ielts-2",
+  "title": "Too much information, too little understanding",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nPeople today have access to more information than any previous generation. However, some argue that they understand the world less well.\n\nWhat are the reasons for this? Is it a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Careful with the second question: “it” is the gap between information and understanding. Say that you know.",
+   "Body 1: reasons. Speed; fragments without a frame; the feeling of knowing (we can look it up).",
+   "Body 2: evaluate. Mostly negative, for judgement and for politics; one real gain.",
+   "Show, with one example, the difference between a fact and an understanding of it.",
+   "End on what would close the gap, in one sentence."
+  ],
+  "phrases": [
+   "“… at their fingertips” — very easy to reach; idiomatic, a bit worn.",
+   "“… mistake … for …” — wrongly think that one thing is another; precise.",
+   "“… out of context” — without what surrounds it; standard, necessary here.",
+   "“… skim” — read quickly on the surface; exact verb.",
+   "“… a frame of reference” — ideas that help you to place new facts; academic.",
+   "“… an illusion of knowledge” — feeling that you know; well-known phrase in psychology.",
+   "“… on balance” — after weighing both sides; signals judgement.",
+   "“… at the click of a button” — instantly; dated, avoid more than once.",
+   "“… hold a view lightly” — be ready to change it; elegant, wise."
+  ],
+  "model": "A schoolchild with a phone can find the population of any city in four seconds, which would have astonished a scholar of 1900. It does not follow that the child knows why the city is there. This gap between having facts and understanding them has, in my opinion, clear causes, and on balance it is a worrying development.\n\nThe main reason is the form in which information now reaches us. It comes in fragments, out of context and at great speed: a war, a recipe and a quarrel between actors within the same minute. Understanding, however, needs a frame of reference into which new facts can be fitted, and frames are built slowly, by reading whole books, by listening to teachers and by being bored. A second reason is that access itself deceives us. Since any answer can be looked up, we mistake what is on the phone for what is in the head. This illusion of knowledge removes the discomfort which used to make people ask a second question.\n\nThere is, admittedly, one great advantage. People who were once kept away from knowledge, by poverty, distance or law, can now teach themselves almost anything, and some do so brilliantly. For citizens in general, though, the consequences seem to me mainly harmful. Those who have met a hundred headlines about a subject tend to hold their opinions more firmly, not more lightly, than those who have met none. Such voters are easily led, because a confident person rarely checks. In private life too, a patient who has read thirty warnings and understood none of them is more frightened than informed.\n\nIn conclusion, we understand less because facts arrive too fast and too easily to be connected, and the result is a public that is certain rather than wise. The remedy is not less information but more time spent with one piece of it.",
+  "checklist": [
+   "I showed that I understood “it” in the second question.",
+   "Each reason explains how the gap arises and does not only complain about phones.",
+   "I conceded a real benefit, and it did not weaken my answer.",
+   "I used “information” and “knowledge” as uncountable nouns throughout.",
+   "I wrote “on balance” only after I had balanced something."
+  ],
+  "traps": [
+   "“Nowadays peoples have many informations.” → “People today have a great deal of information.”",
+   "“Social media is spreading fake news like fire.” → “False stories spread quickly online.”",
+   "“They just see headings of news.” → “They see only the headlines.”",
+   "“It is lacking in depth knowledge.” → “It lacks depth.” “Lack” as a verb takes a direct object.",
+   "“Internet is boon as well as curse.” → “The internet has brought both benefits and dangers.” The first is a school debate, without its articles.",
+   "“We should cross check the news.” → “We should check the source.”"
+  ]
+ },
+ {
+  "id": "wr-172",
+  "kind": "story",
+  "title": "Creative non-fiction: a place at a certain hour",
+  "prompt": "Write a piece of creative non-fiction (350–450 words): a real place, known to you, at one particular hour. Everything in it must be true, or true to memory, and it must be as carefully made as a story.\n\nDo not explain why the place matters.",
+  "mins": 60,
+  "min_words": 350,
+  "plan": [
+   "Choose an hour and stay in it. Ten minutes are enough.",
+   "Collect before you write: five sounds, three smells, two things that people said.",
+   "Use verbs that move. Take out half of the adjectives.",
+   "Give one person a gesture and a sentence. Let him be interesting without a biography.",
+   "End on something seen or heard. If you explain, you have written a postcard."
+  ],
+  "phrases": [
+   "“By five to four …” — fixes the hour; quiet authority.",
+   "“Somebody has …” — present perfect for traces of people; intimate.",
+   "“… the way you would …” — an everyday comparison; warmer than “like a”.",
+   "“… without looking up” — a gesture that tells a character.",
+   "“It smells of …” — simple, direct; list two things that do not belong together.",
+   "“For a moment nothing …” — makes a silence in the text.",
+   "“… as it does every …” — shows habit and time passing; gentle.",
+   "“… or so he says.” — a doubt with affection; humorous."
+  ],
+  "model": "Platform two, before the train\n\nBy five to four the station has decided to be awake. The bulb over platform two, which flickers all night, stops flickering, as it does every morning, for no reason that the electrician has been able to find.\n\nIt smells of diesel and cardamom. The tea man, whose name is Yaqoob and who is called Doctor, has been here since two. He pours from the height of his own shoulder into a glass that he does not look at. There are nine of us on the platform and he has made nine teas. Nobody has ordered.\n\nOn the bench there is a family with a fridge. The fridge stands among them, wrapped in a quilt, the way you would wrap a grandmother. A girl of about six has her ear against it. “It's asleep,” she informs me.\n\nThe dogs know the timetable better than the board does. At four minutes to, they get up, all three, walk to the far end and lie down again where the last carriage will stop. The last carriage is where the cook throws out the bones. The board says that the train is on time. The board has said this since 1998.\n\n“From Karachi,” says Doctor, without looking up, and I listen, and there is nothing. A tap. A man clearing his throat as if he were going to make a speech, and not making it. The porter, asleep on his own trolley, with his red scarf over his face and one hand on the brake.\n\nThen the rails begin. It isn't a sound yet. It is more as if somebody very far away had put a finger on the other end of the line. The girl takes her ear from the fridge and lays it on the iron pillar and opens her mouth.\n\nEveryone stands up and picks up what is theirs. My aunt used to say that you can tell what people are running from by what they lift first. A man in a good coat lifts a cage with a cloth over it. The mother lifts the girl. The father looks at the fridge, and at the footbridge, and at the fridge.\n\nThe porter's hand comes off the brake. He hasn't moved the scarf. “Four hundred,” he says from under it.\n\n“Two,” says the father.\n\nFor a moment nothing happens. The light comes round the bend, one light, white, and turns all our glasses the same colour. The dogs sit up.\n\n“Three,” says Doctor, and pours.",
+  "checklist": [
+   "The piece stays in one place and within a few minutes.",
+   "I counted my adjectives and cut some of them.",
+   "There is speech, and it sounds like speech.",
+   "I never wrote “I will always remember this place”.",
+   "Everything in it happened, or I remember it as if it had."
+  ],
+  "traps": [
+   "“The scene was mesmerising and heart-touching.” → “The dogs sit up.” Give the thing, not its effect. And it is “touching”, not “heart-touching”.",
+   "“There was pin drop silence.” → “I listen, and there is nothing.” “Pin-drop silence” is mostly South Asian.",
+   "“A cool breeze was blowing and birds were chirping.” → “It smells of diesel and cardamom.” The first belongs to every school essay.",
+   "“The people were rushing here and there.” → “Everyone stands up and picks up what is theirs.”",
+   "“He was making tea from last 20 years.” → “He had been making tea for twenty years.”",
+   "“Suddenly train came.” → “The light comes round the bend.”"
+  ]
+ },
+ {
+  "id": "wr-173",
+  "kind": "story",
+  "title": "A short story that is nearly all talk",
+  "prompt": "Write a short story (380–500 words) in which two people talk and one of them does not say what is really the matter. At least two thirds of it must be dialogue, in natural modern speech: contractions, unfinished sentences, answers that do not answer.\n\nFirst line: “You've moved the chairs.”",
+  "mins": 70,
+  "min_words": 380,
+  "plan": [
+   "Decide what is not being said before you write a word. Never write it down in the story.",
+   "Give both people something to do with their hands.",
+   "Real talk is crooked: people repeat, avoid, change the subject, answer with a question.",
+   "Use “said” or nothing. No “he exclaimed angrily”.",
+   "Punctuation: a new line for each speaker; the comma goes inside the quotation marks."
+  ],
+  "phrases": [
+   "“You've moved the chairs.” — an observation which is really a complaint; everyday, loaded.",
+   "“I'm only saying.” — takes back nothing; mildly aggressive, very British.",
+   "“Did I? I must have.” — avoids; the speaker is buying time.",
+   "“It's fine.” — it is not; the most famous lie in English.",
+   "“Anyway.” — closes a subject; one word, often sad.",
+   "“You don't have to …” — means “please do” or “please don't”; the tone decides.",
+   "“No, no, go on.” — polite permission that costs something.",
+   "“Since when do you …?” — surprise with suspicion; informal.",
+   "“I was going to say.” — claims that one was not hiding it; useful excuse."
+  ],
+  "model": "“You've moved the chairs.”\n\n“Have I? Oh. Yes. More light.”\n\nLeila put her bag on the one by the window and sat on the other one. Her brother was drying a cup. He had been drying it since he opened the door.\n\n“It's nice,” she said. “It's a bit like a waiting room.”\n\n“Tea?”\n\n“You've only got two chairs, Haris.”\n\n“There's two of us.”\n\n“There were four.”\n\n“One was wobbly.” He held the cup up to the light and began on the inside. “How's work?”\n\n“Work's fine. What happened to the other one?”\n\n“What other one?”\n\n“Four, take away a wobbly one.”\n\n“I lent it to downstairs. They had people.” He filled the kettle. It took a long time, for a kettle. “You look tired.”\n\n“I've been on a train for three hours. You said you'd meet me.”\n\n“I said I'd try.”\n\n“You said, ‘I'll be under the clock.’ I stood under the clock.”\n\n“I had a thing.”\n\n“What thing?”\n\n“Just a thing. It ran over. Do you still take sugar?”\n\n“Since when do I take sugar?”\n\n“I don't know. People start.”\n\nShe got up to help and he moved, not much, about the width of a cupboard door. So she stood there and read the front of the fridge instead. There was a magnet shaped like a pineapple. There was nothing under it.\n\n“Where's Mina's rota gone?” she said.\n\n“She knows it by heart.”\n\n“Is she on nights?”\n\n“She's …” The kettle clicked. “Yeah. No. It changes.”\n\n“I brought her those biscuits. The ginger ones.”\n\n“She'll like that.”\n\n“Will she be back before I go?”\n\n“When are you going?”\n\n“Sunday, Haris. I told you. I've told you about four times.”\n\n“Then I don't know,” he said. “Sunday. I'm not sure. You could leave them.”\n\nHe put the tea in front of her, in the good cup, the dry one, and sat down on the edge of the other chair as if it belonged to somebody. Outside a van was reversing. They both listened to it with great attention.\n\n“It's got a lot more light,” said Leila after a while.\n\n“That's what I thought.”\n\n“You could put a plant there.”\n\n“I'd kill it.”\n\n“You wouldn't. You just have to remember that it's there.”\n\nHe laughed, more or less. Then he looked into his tea for a bit, and she looked at the four small dents in the carpet, over by the wall, where a table had been.\n\n“Shall I stay till Tuesday?” she said.\n\n“You've got work.”\n\n“I've got loads of holiday.”\n\n“You don't have to do that.”\n\n“I'm only saying. I'd quite like a rest.”\n\n“There's only the sofa.”\n\n“I like the sofa.”\n\nHe turned the cup round until the handle pointed at her, and then he turned it back.\n\n“It's a good sofa,” he said.\n\n“Well, then.”\n\n“Anyway.” He got up. “I'll see if downstairs are finished with that chair.”",
+  "checklist": [
+   "The unsaid thing is clear to a careful reader, and no one in the story says it.",
+   "I used “said”, or nothing, nearly every time.",
+   "Both people do small things with objects.",
+   "At least three answers do not answer the question.",
+   "Read aloud by two people, it sounds like two people."
+  ],
+  "traps": [
+   "“She has left me!” he cried sadly. → “She's …” The kettle clicked. “Yeah. No. It changes.” Let him fail to say it.",
+   "“Where is your wife Mina gone?” → “Where's Mina's rota gone?” People do not explain to each other what both know.",
+   "“I am not knowing.” → “I don't know.”",
+   "“Yes, I will do so.” → “Yeah, all right.” Speech needs contractions, or everybody sounds like a judge.",
+   "“Will you take tea?” → “Tea?” or “Do you want a tea?”",
+   "Hello, he said. → “Hello,” he said. Quotation marks, and the comma inside them."
+  ]
+ },
+ {
+  "id": "wr-174",
+  "kind": "ielts-2",
+  "title": "Saying sorry for your great-grandfathers",
+  "prompt": "You should spend about 40 minutes on this task. Write at least 250 words.\n\nSome governments have officially apologised for wrongs that their countries committed long ago. Critics say that people alive today cannot apologise for what others did.\n\nDo you think that such apologies are justified? What, if anything, should follow them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Two questions. The second (“what should follow”) is where most answers grow thin, so plan it first.",
+   "State the critics' point fairly: guilt cannot be inherited.",
+   "Answer it with a distinction: guilt belongs to persons, responsibility to institutions that still exist.",
+   "What should follow: truth in schoolbooks, opened archives, practical repair where harm continues.",
+   "Name no particular quarrel between two countries."
+  ],
+  "phrases": [
+   "“… guilt cannot be inherited” — states the critics' principle in four words; strong.",
+   "“… on behalf of …” — as the representative of; the key phrase of the question.",
+   "“… an empty gesture” — an act that changes nothing; critical.",
+   "“… acknowledge” — admit openly that something is true; more formal than “admit”, and more dignified.",
+   "“… outlive” — last longer than; exact for institutions.",
+   "“… come to terms with …” — accept something painful; serious, sympathetic.",
+   "“… make amends” — do something to repair a wrong; warm, slightly old.",
+   "“… words come cheap” — it is easy to talk; idiomatic, sceptical.",
+   "“… open old wounds” — bring back pain; common metaphor, usually a warning."
+  ],
+  "model": "When a prime minister apologises for something that happened before he was born, some citizens are moved and others are irritated. I believe that such apologies can be justified, though only when they are made in the name of an institution and are followed by something more solid than applause.\n\nThe critics have a respectable principle on their side: guilt cannot be inherited. A nurse of thirty has not stolen anybody's land, and to tell her that she has will produce resentment rather than reflection. But this misreads what is being said. A state is not a crowd of individuals. It outlives them, and it goes on collecting debts, honouring treaties and celebrating victories which are centuries old. If it can be proud of what it did in 1800, it can also be ashamed. The apology is offered on behalf of that continuing body, and nobody is asked to confess to a crime of his own.\n\nWhat should follow is, however, the more important matter, since words come cheap. The first step is truth. Archives should be opened, and what they contain should be taught in schools, so that the next generation learns the facts from its own teachers and not from an angry neighbour. The second is to make amends wherever the harm is still at work. If a community is poor today because its land was taken, the return of land, or money for schools and clinics, is not charity but a late payment. Where nobody living is affected, a memorial and an honest page in a textbook may well be enough.\n\nThere remains a risk of opening old wounds. In my experience, though, it is usually those who caused a wound who describe it as old.\n\nIn conclusion, a government may rightly apologise for the past because it is the same institution that acted then. Unless truth and repair come after it, the apology is only an empty gesture with good lighting.",
+  "checklist": [
+   "I answered “What, if anything, …” with at least two concrete steps.",
+   "I separated guilt from responsibility and kept the two words apart to the end.",
+   "I was fair to people who dislike such apologies.",
+   "I named no country, so nobody will argue with my example.",
+   "My last sentence contains one image and no slogan."
+  ],
+  "traps": [
+   "“The government should say sorry from them.” → “The government should apologise to them.” Apologise to a person, for an act.",
+   "“We are not responsible of our forefathers' mistakes.” → “We are not responsible for our ancestors' mistakes.”",
+   "“They did cruelty on people.” → “They treated people cruelly.”",
+   "“It will heal the wounds of nation.” → “It may help a nation to come to terms with its past.” Hedge, and keep the article.",
+   "“They should give them compensations.” → “They should compensate them.” or “… pay compensation.” Uncountable here.",
+   "“What has happened has happened.” → “The past cannot be changed, but its effects can.” The first is “jo hua so hua”, and it ends an argument instead of making one."
+  ]
+ },
+ {
+  "id": "wr-175",
+  "kind": "ielts-2",
+  "title": "Mock paper 1: fish, and machines that decide",
+  "prompt": "A full IELTS Academic Writing paper. Set a timer for 60 minutes and do both tasks without a break, a dictionary or a phone. Task 2 carries twice as many marks as Task 1.\n\nWRITING TASK 1\n\nYou should spend about 20 minutes on this task. Write at least 150 words.\n\nThe bar chart and the pie charts below, given here as figures, show how much fish was produced in the country of Orrin between 1990 and 2020, with a projection for 2035, and where the fish was sold in 1990 and 2020.\n\nFish produced (thousands of tonnes)\nYear: 1990 | 2005 | 2020 | 2035 (projected)\nCaught at sea: 420 | 380 | 290 | 280\nFarmed: 30 | 140 | 310 | 450\n\nWhere the fish was sold (%)\nPlace: 1990 | 2020\nWithin Orrin: 72 | 41\nNeighbouring countries: 23 | 24\nRest of the world: 5 | 35\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)\n\nWRITING TASK 2\n\nYou should spend about 40 minutes on this task. Write at least 250 words.\n\nComputers are increasingly used to decide who receives a loan, a job interview or a place at a university.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 60,
+  "min_words": 400,
+  "plan": [
+   "Minutes 0–3: read both tasks. Your mind will work on Task 2 while you write Task 1.",
+   "Minutes 3–20: Task 1. Overview: farmed fish overtakes caught fish; exports overtake home sales.",
+   "Compute the totals (450, 520, 600, 730). They are not given, and they show skill.",
+   "Minutes 20–25: plan Task 2. “Outweigh” needs a verdict: say which side is heavier, and on what condition.",
+   "Minutes 25–55: write it. Speed and consistency on one side; copied prejudice and no one to ask on the other.",
+   "Minutes 55–60: check articles, plural -s, third person -s. Nothing else."
+  ],
+  "phrases": [
+   "“… overtook …” — passed; the exact verb for two lines that cross.",
+   "“… level off” — stop changing much; good for 290 to 280.",
+   "“… a fifteenfold increase” — very large growth; formal; check the calculation.",
+   "“… at the expense of …” — one gains while another loses; careful, slightly critical.",
+   "“… outweigh …” — be more important than; repeat it in your verdict.",
+   "“… reproduce the prejudices of …” — copy unfairness; precise, serious.",
+   "“… an appeal” — a request to have a decision looked at again; legal, useful.",
+   "“… accountable” — having to explain oneself; “responsible” is weaker.",
+   "“… provided that …” — sets the condition for your opinion; formal."
+  ],
+  "model": "TASK 1\n\nThe charts show the quantity of fish caught and farmed in Orrin from 1990 to 2020, with a forecast for 2035, and compare its markets in 1990 and 2020.\n\nOverall, total production rose, entirely because of farming, which overtook fishing at sea by 2020 and is expected to extend its lead. Over the same thirty years Orrin changed from a country that ate most of its fish into one that sold most of it abroad.\n\nIn 1990 boats brought in 420,000 tonnes, while farms produced only 30,000. The catch then fell to 380,000 tonnes in 2005 and 290,000 in 2020, whereas farmed fish increased roughly tenfold to 310,000. Total output therefore grew from 450,000 to 600,000 tonnes. By 2035 farms are projected to supply 450,000 tonnes, and the catch is likely to level off at about 280,000.\n\nAs for sales, nearly three quarters of the fish was sold at home in 1990, but only 41 per cent in 2020. The share going to neighbouring countries hardly changed, at just under a quarter. The main growth was in more distant markets, whose share rose from a mere 5 per cent to 35 per cent.\n\nTASK 2\n\nA growing number of people have been refused a loan or an interview by something that cannot be asked why. The use of computers in such decisions brings real benefits, but as it is commonly practised today I believe that the drawbacks are greater, chiefly because nobody can be held to account.\n\nThe advantages should not be dismissed. A program can read ten thousand applications in a minute, and it applies the same rules at nine in the morning as at five in the afternoon, which can hardly be said of a tired official. It does not recognise its cousin among the candidates. In countries where jobs are often given to friends, this alone would be a considerable improvement, and small borrowers whom no bank manager had time to see may at last receive an answer.\n\nThese benefits, however, depend on what the machine has learnt, and it has learnt from us. If a company has hired mostly men for twenty years, a system trained on its records will conclude that men are what it wants. It thus reproduces the prejudices of the past, and does so with an appearance of science that makes them harder to challenge. The second objection is more basic still. A person who has been unfairly rejected by a manager can complain, explain an unusual year or appeal to somebody higher. An applicant rejected by a program is often told only that “the system” has decided, and even those who run it may be unable to say on what grounds.\n\nIt is this last point which tips the balance for me. An error that can be corrected is a nuisance; one that cannot be seen is an injustice. The disadvantages would shrink considerably if every refusal had to come with a reason in plain words, and with the right to have it reviewed by a human being.\n\nIn conclusion, computers may be excellent advisers, provided that a person who can be named makes the decision. At present this is too often not the case, and so the dangers outweigh the convenience.",
+  "checklist": [
+   "I stopped Task 1 after twenty minutes even though it was not perfect.",
+   "Task 1 has an overview with both charts in it.",
+   "Task 2 contains the word “outweigh” or a clear equivalent in the conclusion.",
+   "I left five minutes for checking, and I used them for grammar only.",
+   "I counted: at least 150 and 250 words."
+  ],
+  "traps": [
+   "“The fishes caught in sea were 420.” → “420,000 tonnes of fish were caught at sea.” Units, and “fish” without -es.",
+   "“Farmed fish crossed the caught fish.” → “Farmed fish overtook the catch from the sea.”",
+   "“Its share was increased till 35%.” → “Its share increased to 35 per cent.”",
+   "“Advantages are more than disadvantages.” → “The advantages outweigh the disadvantages.”",
+   "“The computers are not having emotions.” → “Computers have no emotions.”",
+   "“They reject the people without telling reason.” → “They reject people without giving a reason.”"
+  ]
+ },
+ {
+  "id": "wr-176",
+  "kind": "ielts-2",
+  "title": "Mock paper 2: olive oil, and knowing more about less",
+  "prompt": "A full IELTS Academic Writing paper. Set a timer for 60 minutes and do both tasks without a break, a dictionary or a phone. Task 2 carries twice as many marks as Task 1.\n\nWRITING TASK 1\n\nYou should spend about 20 minutes on this task. Write at least 150 words.\n\nThe diagram, described here in words, shows how olive oil is produced and how the waste is used.\n\nStage 1: Olives are picked by hand or shaken from the trees by machine (November)\nStage 2: Transported to the mill within 24 hours\nStage 3: Leaves and stones from the ground are removed; olives are washed\nStage 4: Crushed whole into a paste\nStage 5: The paste is stirred slowly for 30–40 minutes at a maximum of 27 °C\nStage 6: A spinning machine separates it into (a) oil, (b) water, (c) solid waste\nStage 7: Oil is stored in steel tanks away from light, then bottled in dark glass\nStage 8a: Water is cleaned and used on the fields\nStage 8b: Solid waste is dried; burnt to heat the mill, or fed to animals\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)\n\nWRITING TASK 2\n\nYou should spend about 40 minutes on this task. Write at least 250 words.\n\nIn many fields, people now need to specialise at an early age and know a great deal about a very small area.\n\nWhat are the causes of this trend? Is it a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 60,
+  "min_words": 400,
+  "plan": [
+   "Minutes 0–3: read both. Mark in the process the point at which it branches (stage 6).",
+   "Task 1 overview: one line of stages, three products, almost nothing wasted.",
+   "Mainly passive; join short stages so that you do not write “then” eight times.",
+   "Task 2: “causes” (knowledge has grown; employers buy ready skills) and then a verdict.",
+   "Make the verdict interesting: good for the field, risky for the person and for problems that lie between fields.",
+   "Last five minutes: check “a/the” in the process. This is where strong writers lose marks."
+  ],
+  "phrases": [
+   "“… no more than …” — gives a maximum elegantly.",
+   "“… is separated into …” — correct pair of verb and preposition.",
+   "“… by-products” — things made in addition to the main one; technical, exact.",
+   "“… goes to waste” — is thrown away unused; idiomatic.",
+   "“… know more and more about less and less” — an old joke about experts; use it lightly.",
+   "“… at the cutting edge” — in the most advanced position; a little worn.",
+   "“… fall between two fields” — belong to neither; clear image.",
+   "“… narrow” — of a person's knowledge: limited; mildly critical.",
+   "“… a grounding in …” — basic, solid knowledge of; positive, British."
+  ],
+  "model": "TASK 1\n\nThe diagram illustrates the production of olive oil, from the harvest to the bottle, and shows what happens to the materials that are left over.\n\nOverall, the process is linear until the paste is separated, at which point it divides into three. The oil is stored and bottled, while both by-products are put to use, so that almost nothing goes to waste.\n\nIn November the olives are either picked by hand or shaken from the trees by machine, and they must reach the mill within twenty-four hours. There, any leaves and stones that have been gathered with them are removed, and the fruit is washed. The olives are then crushed whole into a paste, which is stirred slowly for thirty to forty minutes at no more than 27 °C.\n\nNext, a spinning machine separates the paste into oil, water and solid waste. The oil is kept in steel tanks, protected from light, before being bottled in dark glass. Meanwhile, the water is cleaned and returned to the fields. The solid matter is dried, after which it either serves as fuel to heat the mill or is fed to animals.\n\nTASK 2\n\nTwo hundred years ago one person could be a doctor, a botanist and a respectable poet. Today a surgeon may spend an entire career on the left knee. This narrowing has understandable causes, and although it has brought great benefits, I consider it on the whole a worrying trend when it begins too early.\n\nThe principal cause is the growth of knowledge itself. So much is published in every branch of science that nobody can follow more than a small part, and those who wish to discover something new have to go a long way down one road before they reach its end. Economic pressure works in the same direction. Employers prefer applicants who can be useful on the first day, universities compete by offering ever more precise degrees, and parents, anxious about fees, push their children to choose at sixteen what they will do at sixty.\n\nThe gains are plain to anyone who has needed an operation. I would much rather be treated by somebody who has repaired four thousand knees than by a cultivated amateur. Nevertheless, there are two costs. The first is borne by the individual. A person who has learnt only one thing is in a weak position if a machine learns it too, and few of us know at sixteen what we shall find interesting later. The second concerns society. The hardest problems of our time, such as ageing, migration or the climate, fall between fields, and they are badly served by experts who cannot understand one another's vocabulary.\n\nThe remedy is a matter of timing rather than of principle. If every student received a solid grounding in science, history and at least one foreign language before narrowing down, specialisation would rest on something. Several universities already work in this way, and their graduates do not seem to suffer from it.\n\nTo conclude, we specialise because knowledge has expanded and because the market rewards it. This is welcome in the operating theatre but harmful in the classroom, where the doors are closed too soon.",
+  "checklist": [
+   "Task 1 names the point where the process divides.",
+   "Task 1 contains no opinion about olive oil, however delicious.",
+   "Task 2 gives causes before it gives a judgement.",
+   "“Positive or negative” is answered in the introduction and again at the end.",
+   "I used “specialise in” and “a specialist in” correctly."
+  ],
+  "traps": [
+   "“Firstly the olives are pluck.” → “First, the olives are picked.” Regular passive; and flowers are plucked, fruit is picked.",
+   "“Then it is crush, then it is stir, then …” → “It is crushed and then stirred, after which …”",
+   "“The wastage is used as fuel.” → “The waste is used as fuel.” “Wastage” is the amount lost.",
+   "“He is specialist of heart.” → “He is a heart specialist.”",
+   "“Students are forced for choosing early.” → “Students are forced to choose early.”",
+   "“They have no any knowledge of other fields.” → “They have no knowledge of other fields.”"
+  ]
+ },
+ {
+  "id": "wr-177",
+  "kind": "ielts-2",
+  "title": "Mock paper 3: the hospital site, and buildings that make us sad",
+  "prompt": "A full IELTS Academic Writing paper. Set a timer for 60 minutes and do both tasks without a break, a dictionary or a phone. Task 2 carries twice as many marks as Task 1.\n\nWRITING TASK 1\n\nYou should spend about 20 minutes on this task. Write at least 150 words.\n\nThe two plans, described here in words, show the site of Westmere Hospital in 1995 and today.\n\nPlace: 1995 | today\nNorth: open field | new children's wing, with a playground on its roof\nCentre: main building, 3 floors | main building, 6 floors\nEast: nurses' houses (20) | car park on 4 levels; the houses were demolished\nSouth: main entrance and car park | main entrance; garden with a pond; bus stop\nWest: laundry and kitchen, separate buildings | laboratory; kitchen now in the basement of the main building\nEmergency entrance: beside the main entrance | on the west side, with its own road\nLinks between buildings: outdoor paths | covered glass corridors\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)\n\nWRITING TASK 2\n\nYou should spend about 40 minutes on this task. Write at least 250 words.\n\nSome people think that public buildings such as schools, hospitals and offices should be designed to be as cheap and practical as possible. Others believe that it is important for them to be beautiful.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 60,
+  "min_words": 400,
+  "plan": [
+   "Task 1: group the changes by meaning (more room for patients, traffic, comfort) and not by compass alone.",
+   "Overview: larger, more specialised, easier to move about; only the main building stays in its place.",
+   "“Today” takes the present or present perfect; 1995 takes the past.",
+   "Task 2: practical and beautiful may not be opposites. That is your third paragraph.",
+   "Take the cheap side seriously: public money, waiting lists.",
+   "Example: something small. Light, a window, a tree outside a ward."
+  ],
+  "phrases": [
+   "“… has doubled in height” — short, exact.",
+   "“… make way for …” — be removed so that something else can be built; natural for plans.",
+   "“… has been relocated to …” — moved; formal.",
+   "“… serve its purpose” — work as intended; neutral praise.",
+   "“… a false economy” — saving that costs more in the end; perfect British phrase here.",
+   "“… taxpayers' money” — reminds us who pays; political.",
+   "“… at little extra cost” — answers the money argument quickly.",
+   "“… soulless” — without character; strong and critical, of places.",
+   "“… lift the spirits” — make people feel better; warm, slightly literary."
+  ],
+  "model": "TASK 1\n\nThe plans show how the site of Westmere Hospital has been altered since 1995.\n\nOverall, the hospital has grown considerably and become more specialised, and access for vehicles has been completely reorganised. The main building in the centre is the only one which still stands where it did, and even this has doubled in height, from three floors to six.\n\nThe greatest addition is a children's wing with a playground on its roof, built on what used to be an open field in the north. On the western side, the separate laundry and kitchen have made way for a laboratory, the kitchen having been relocated to the basement of the main building.\n\nThere have also been major changes to the way in which people arrive. In 1995 cars were parked in the south, near the main entrance, and emergency patients came in beside it. The emergency entrance is now on the west side and has its own road, while a car park on four levels has replaced the twenty nurses' houses in the east. This has freed the southern area for a bus stop and a garden with a pond. Finally, the outdoor paths between the buildings have given way to covered glass corridors.\n\nTASK 2\n\nMost of us were born in a public building, educated in another and will wait for bad news in a third. Whether such places should be beautiful or merely cheap is therefore less trivial than it sounds. In my view beauty is worth paying for, although it costs much less than its opponents suppose.\n\nThe argument for economy is a moral one and deserves respect. These buildings are paid for with taxpayers' money, and there is never enough. A minister who orders a marble hall while patients wait eight months for an operation has his priorities wrong. A school, on this view, serves its purpose if the roof is sound and the rooms are warm, and nobody has yet failed mathematics because of an ugly corridor.\n\nThose on the other side doubt that last claim. People spend years in these places, often at the most difficult moments of their lives, and it seems likely that they are affected by what they see. Teachers will confirm that children treat a well-made room with more care than a soulless one. There is also a question of respect. A grey box with small windows tells those who have to use it, who are frequently the poor, what the state thinks of them, while the wealthy choose their own surroundings.\n\nI agree with this second group, chiefly because the choice between useful and beautiful is usually a false one. What lifts the spirits in a hospital is seldom marble. It is daylight, quiet, a tree outside the window, and proportions to which somebody has given thought, all of which can be had at little extra cost if they are planned from the beginning. The truly cheap building, on the other hand, is often a false economy: it is disliked, neglected and pulled down after thirty years.\n\nIn conclusion, public money should not be spent on luxury, but ugliness is not a saving. A building which people are glad to enter is part of the service which it provides.",
+  "checklist": [
+   "Task 1 says what has stayed as well as what has changed.",
+   "I used the present perfect with “since 1995” and the past simple with “in 1995”.",
+   "In Task 2 the view that I reject is still respectable after I have finished with it.",
+   "My example is something that my reader has seen.",
+   "I did not use “beautiful” more than four times."
+  ],
+  "traps": [
+   "“The hospital has been changed a lot in 1995.” → “The hospital has changed a great deal since 1995.”",
+   "“The houses were demolish and parking was made.” → “The houses were demolished and replaced by a car park.” A “parking” is not a noun for a place.",
+   "“At the north of hospital” → “In the north of the site” or “to the north of the hospital”.",
+   "“Beautifulness of buildings” → “The beauty of buildings”",
+   "“Government should spend on it money.” → “The government should spend money on it.”",
+   "“Good environment gives good effect on patients.” → “Pleasant surroundings have a good effect on patients.”"
+  ]
+ },
+ {
+  "id": "wr-178",
+  "kind": "ielts-2",
+  "title": "Mock paper 4: leaving home, and enough growth",
+  "prompt": "A full IELTS Academic Writing paper. Set a timer for 60 minutes and do both tasks without a break, a dictionary or a phone. Task 2 carries twice as many marks as Task 1.\n\nWRITING TASK 1\n\nYou should spend about 20 minutes on this task. Write at least 150 words.\n\nThe table and the bar chart below, given here as figures, show the average age at which young people in four countries left their parents' home in 2000 and 2020, and the main reasons for leaving in 2020.\n\nAverage age on leaving home\nCountry: 2000 | 2020\nDalmere: 20.1 | 21.4\nFenland: 23.0 | 26.2\nOstria: 27.4 | 30.1\nTamsin: 25.8 | 24.3\n\nMain reason for leaving, 2020 (%)\nCountry: study | work | marriage or partner | other\nDalmere: 52 | 27 | 13 | 8\nFenland: 24 | 41 | 28 | 7\nOstria: 8 | 25 | 59 | 8\nTamsin: 33 | 46 | 14 | 7\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\n(The information is invented for practice.)\n\nWRITING TASK 2\n\nYou should spend about 40 minutes on this task. Write at least 250 words.\n\nEconomic growth has long been the main goal of most governments. Some people now argue that rich countries already have enough and should aim at something else.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 60,
+  "min_words": 400,
+  "plan": [
+   "Task 1: find the odd one out first. Tamsin is the only country where people left earlier.",
+   "Connect the two charts: where people leave late, marriage is the reason; where early, study.",
+   "Do not write “because”. Write “was also the country where”.",
+   "Task 2: “rich countries” limits the question. Use it; a poor country is another matter.",
+   "Agree in part: growth is a means. Say what the aim should be, and how one would measure it.",
+   "Beware of a list of everything that is wrong with the modern world."
+  ],
+  "phrases": [
+   "“… bucked the trend” — went the other way; lively, still acceptable in a report.",
+   "“… by more than three years” — an exact difference; better than “a lot”.",
+   "“… cited …” — gave as a reason; formal, the best verb for surveys.",
+   "“… a means to an end” — useful only for something else; the centre of the essay.",
+   "“… an end in itself” — valued for its own sake; its partner.",
+   "“… at any price” — whatever it costs; critical.",
+   "“… stagnate” — stop developing; negative, economic.",
+   "“… it is no coincidence that …” — suggests a link; use only when you can defend it.",
+   "“… a yardstick” — a standard for measuring; short, concrete."
+  ],
+  "model": "TASK 1\n\nThe table compares the average age at which young people moved out of their parents' home in four countries in 2000 and 2020, while the bar chart shows why they did so in the latter year.\n\nOverall, young people tended to leave home later in 2020 than in 2000, Tamsin being the sole exception. The reasons varied greatly, with study, work and marriage each playing the leading part in at least one country.\n\nIn both years people in Dalmere were the first to go, at 20.1 and 21.4, and those in Ostria the last, at 27.4 and 30.1. The sharpest rise occurred in Fenland, where the figure went up by more than three years to 26.2. Tamsin, by contrast, bucked the trend: the average there fell from 25.8 to 24.3.\n\nStudy was the main reason in Dalmere, cited by just over half of young people, but it was mentioned by only 8 per cent in Ostria. There, 59 per cent had left in order to marry or live with a partner, more than twice the proportion in any other country. In Fenland and Tamsin work was the most common reason, at 41 and 46 per cent respectively. Other motives accounted for no more than 8 per cent anywhere.\n\nTASK 2\n\nFor most of the last century a government that could announce growth of three per cent needed to announce little else. The idea that wealthy nations might stop chasing this figure is attractive, and I agree with it in part: growth should no longer be the goal, but it would be unwise to treat it as an enemy.\n\nIt is no coincidence that growth became so important. It paid for schools, sewers and hospitals, and it allowed the poor to gain without anything being taken from the rich, which kept many societies peaceful. When economies stagnate, it is seldom the comfortable who suffer first. Young people cannot find work, and voters begin to look for someone to blame. For poor countries, moreover, the debate hardly arises. A family without electricity does not need less.\n\nIn a rich country, however, the figure tells us remarkably little. It rises when a forest is sold, when more people are treated for stress and when traffic burns more fuel, and it takes no notice of a daughter who looks after her father. Growth is a means to an end, and once basic needs have been met it is reasonable to ask which end. If a country becomes two per cent richer while its rivers die and its citizens have less time for one another, it is not clear what has been won.\n\nWhat I would propose, therefore, is not an economy that shrinks but a different yardstick. Governments could be judged each year on a handful of results which people can feel, such as healthy years of life, affordable housing, clean air and free time. Some of these would require growth, in clean energy or in medicine for instance, and others would require us to give it up. In either case it would have to justify itself.\n\nIn short, rich countries should stop pursuing growth at any price, and start asking of each proposal what it is for. More is a good answer only to those who do not have enough.",
+  "checklist": [
+   "Task 1 mentions the exception in the overview.",
+   "I did not explain why people in Ostria marry late. The chart does not say.",
+   "In Task 2 I used the words “rich countries” in my argument.",
+   "I said what should replace growth and how it could be measured.",
+   "I used “economic” (of the economy) and “economical” (not wasteful) correctly."
+  ],
+  "traps": [
+   "“In Ostria people leaves home at the age of 30.1 years old.” → “In Ostria people left home at 30.1 on average.”",
+   "“The most highest age was in Ostria.” → “The highest age was in Ostria.”",
+   "“Tamsin is only country which decreased.” → “Tamsin was the only country in which the age fell.” The age fell; the country did not.",
+   "“Growth of economy is necessary for country.” → “Economic growth is necessary for a country.”",
+   "“Rich are getting richer and poor are getting poorer.” → “The gap between rich and poor has widened.” If you keep the first, it needs “the” twice, and evidence.",
+   "“The government should focus to people's health.” → “The government should focus on people's health.”"
+  ]
+ },
+ {
+  "id": "wr-179",
+  "kind": "ielts-2",
+  "title": "Mock paper 5 (General Training): a word with the teacher, and owning nothing",
+  "prompt": "A full IELTS General Training Writing paper. Set a timer for 60 minutes and do both tasks without a break, a dictionary or a phone. Task 2 carries twice as many marks as Task 1.\n\nWRITING TASK 1\n\nYou should spend about 20 minutes on this task. Write at least 150 words.\n\nYour ten-year-old child has a new teacher, who is popular with the class. However, your child has become afraid of making mistakes, because the teacher reads out the lowest marks in front of everyone.\n\nWrite a letter to the teacher. In your letter\n\n• say what your child likes about the class\n• describe the problem\n• suggest what might be done\n\nBegin your letter as follows: Dear …,\n\nWRITING TASK 2\n\nYou should spend about 40 minutes on this task. Write at least 250 words.\n\nMany people now rent, borrow or subscribe to things such as music, clothes, cars and tools which earlier generations would have bought.\n\nWhy is this happening? Is it a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 60,
+  "min_words": 400,
+  "plan": [
+   "Letter: the teacher will see your child tomorrow morning. Every sentence should make that easier.",
+   "Begin with real praise. One detail, not “you are a great teacher”.",
+   "Describe the effect on the child, not the fault of the teacher. “She has begun to …”.",
+   "Suggest, and leave the method to the professional.",
+   "Essay: causes (small homes, low prices per month, waste) and then a verdict with a condition.",
+   "Think of who loses: the person who pays for thirty years and owns nothing at the end."
+  ],
+  "phrases": [
+   "“She talks about … at every meal.” — praise with evidence; delightful to receive.",
+   "“I wonder whether you are aware that …” — raises a problem and assumes innocence; delicate.",
+   "“I'm sure that this is not the intention.” — separates the act from the person; tactful.",
+   "“Might it be possible to …?” — the softest way to suggest; very polite.",
+   "“… happy to be guided by you” — respects the expert; humble, not weak.",
+   "“… for a fraction of the price” — much cheaper; natural.",
+   "“… add up” — become a large sum little by little; everyday, exact.",
+   "“… at the mercy of …” — powerless before; strong and critical.",
+   "“… have something to show for it” — own a result after paying; idiomatic, excellent here."
+  ],
+  "model": "TASK 1\n\nDear Mr Alderton,\n\nI am the mother of Zoya in Class 5. I wanted to tell you first how much she enjoys your lessons. She talks about the volcano project at every meal, and her little brother can now explain what lava is, whether we wish it or not.\n\nThere is one thing which I would like to raise with you. I wonder whether you are aware how strongly some of the children feel when the lowest marks in a test are read aloud. I'm sure that the intention is to encourage them. Zoya, however, has begun to rub out her answers until there is a hole in the paper, and last Sunday evening she asked me if she could be ill. Her own mark had been read out on the Friday. She used to be a child who guessed cheerfully and was often wrong.\n\nMight it be possible to give the marks privately, or to read out an interesting mistake without a name? She learns a great deal from mistakes once she has stopped being frightened of them. You know the class far better than I do, though, and I am happy to be guided by you.\n\nI could come in any day after three, if you would prefer to talk. Thank you for all that you do for them.\n\nYours sincerely,\nAmna Farooq\n\nTASK 2\n\nMy father owned four hundred records, two drills and a car that spent most of its life asleep in the street. I own none of these things, and I use all of them. The move from buying to borrowing has several causes, and I regard it as a welcome change, as long as we notice what we are giving up.\n\nThe most obvious reason is money. A monthly payment feels small, and for a fraction of the price of one album a listener can now hear almost everything that has ever been recorded. Homes, particularly in cities, have become smaller as well, and nobody wants to give up half a cupboard to a drill that is used for eleven minutes a year. Finally, technology has removed the trouble. To borrow a car once meant asking a brother-in-law; now it takes a phone and half a minute.\n\nIn many ways this is progress. If ten families share one ladder, nine ladders need not be made, stored and thrown away. People with little money can wear a good suit to an interview, or try an instrument before they decide that they are not musical. We may also become a little less inclined to judge one another by our possessions.\n\nThere is, however, a less pleasant side. Small payments add up, and somebody who has subscribed to everything for thirty years may have nothing to show for it. He is also at the mercy of the company, which can raise the price or remove a film overnight. A shelf of books never did that. With clothes and tools this hardly matters, but with a home it matters very much, since those who rent all their lives often have no security when they are old.\n\nOn balance, then, I believe that the trend is positive for things that we use rarely, and negative for those on which our lives depend. A sensible rule might be to borrow the ladder and to buy the roof.",
+  "checklist": [
+   "The letter could be read aloud in the staff room without shame on either side.",
+   "I used the word “you” with care: never “you should”, never “you must”.",
+   "All three bullet points are in the letter.",
+   "The essay answers “why” and “positive or negative”.",
+   "I kept fifteen minutes less for the letter than for the essay."
+  ],
+  "traps": [
+   "“Respected Sir, with due respect it is stated that …” → “Dear Mr Alderton, I am the mother of Zoya in Class 5.” The first belongs to an application in Pakistan, not to a letter in Britain.",
+   "“You are insulting the children.” → “Some of the children feel it strongly when marks are read aloud.”",
+   "“She is feeling fear from tests.” → “She has become afraid of tests.”",
+   "“Kindly look into the matter.” → “Might it be possible to give the marks privately?”",
+   "“People are taking things on rent.” → “People are renting things.” “Take on rent” is a translation of “kiraye par lena”.",
+   "“It is cheap in price.” → “It is cheap.” or “The price is low.”"
+  ]
+ },
+ {
+  "id": "wr-180",
+  "kind": "ielts-2",
+  "title": "Mock paper 6 (General Training): stepping down, and talking to strangers",
+  "prompt": "A full IELTS General Training Writing paper. Set a timer for 60 minutes and do both tasks without a break, a dictionary or a phone. Task 2 carries twice as many marks as Task 1.\n\nWRITING TASK 1\n\nYou should spend about 20 minutes on this task. Write at least 150 words.\n\nFor six years you have organised a weekly evening meal for elderly people in your area. You can no longer continue, and nobody else has offered. The other volunteers do not know yet.\n\nWrite a letter to the volunteers. In your letter\n\n• tell them of your decision and the reason\n• say what the work has meant to you\n• explain what needs to happen next\n\nBegin your letter as follows: Dear all,\n\nWRITING TASK 2\n\nYou should spend about 40 minutes on this task. Write at least 250 words.\n\nIn many cities, people hardly ever speak to strangers, even to those whom they see every day.\n\nWhat are the reasons for this? Does it matter?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "mins": 60,
+  "min_words": 400,
+  "plan": [
+   "Letter: give the news in the first paragraph, with a date. Rumour is faster than post.",
+   "One honest reason. No long medical history.",
+   "Say what it meant with one evening, one person, one dish.",
+   "“What needs to happen next”: tasks, a date, a meeting. A leaver should leave a handle.",
+   "Essay: “Does it matter?” is a real question. “Yes, but less than … / more than …” is a real answer.",
+   "Finish the course as you began it: short sentences where it counts, and five minutes for the articles."
+  ],
+  "phrases": [
+   "“I wanted you all to hear this at the same time.” — fair and considerate; prevents hurt feelings.",
+   "“I have decided to step down as …” — give up a position; dignified, neutral.",
+   "“… at the end of …” — a clear limit; kind because it is clear.",
+   "“I'll be honest: …” — friendly signal of a personal truth.",
+   "“It would be a great pity if …” — urges without giving orders; British.",
+   "“… take over” — start doing what somebody else did; the phrase that the letter needs.",
+   "“… keep themselves to themselves” — do not mix with others; idiomatic, neutral.",
+   "“… nodding acquaintance” — someone whom you greet but do not know; charming, exact.",
+   "“… the odd …” — an occasional: “the odd word about the weather”; informal, very British."
+  ],
+  "model": "TASK 1\n\nDear all,\n\nI wanted you all to hear this at the same time and from me. I have decided to step down as organiser of the Thursday suppers at the end of March.\n\nThe reason is simple. My daughter is having twins in Leeds, and she has asked me to come. I'll be honest: I have also reached the age at which the big pan seems heavier every week.\n\nThese six years have been among the happiest of my life. I came because I had too many evenings. I stayed because of people like Mr Whitlock, who for a whole winter said nothing but “Is there any more?”, and who then, one night in February, stood up and sang. I still don't know what we put in that soup.\n\nIt would be a great pity if it stopped, and it needn't. What has to be done each week takes about five hours: ordering the food on Monday, the list of drivers on Wednesday and the keys on Thursday. It would be far better shared among three than carried by one. I have written everything down, including how to talk to the oven.\n\nCould we meet on Thursday, 6 February, after the washing-up, to see who might take over what? I'll be there until the end of March to help.\n\nWith love and thanks,\nBridget\n\nTASK 2\n\nThere is a man whom I have met at the same bus stop on perhaps nine hundred mornings. I know his umbrella and his cough, and I do not know his name. Such silence is common in cities, and it has good reasons. I think that it matters all the same, more than we generally admit.\n\nThe first reason is simply numbers. In a village one greets everybody because one meets twelve people; anyone who tried it in a railway station would never reach the train. Keeping oneself to oneself is thus a form of politeness, a way of giving others a little room where there is none. The second is caution. We have been taught since childhood that a stranger who speaks to us wants money, or worse, and women in particular have reasons for being careful. To these an entirely new cause has been added. Anybody who feels awkward can now look at a phone, and a person looking at a phone has shut the door.\n\nDoes it matter? In one sense it does not. Nobody needs nine hundred friends, and the freedom to be left alone is precisely what brings many people to the city. But small exchanges do something that close friendships cannot. The odd word about the weather tells us that we are visible, which for someone who lives alone may be the only such sign in the day. It also builds a kind of trust. Neighbours who have a nodding acquaintance will notice when the curtains stay closed, and people who have joked with somebody of another background are rather harder to frighten with stories about him.\n\nI would not wish for a law or a campaign. What is needed is only that one of the two should begin, and that it need lead to nothing.\n\nIn conclusion, we are silent out of politeness, fear and habit, and we lose by it something small that holds larger things together. Tomorrow I intend to ask about the umbrella.",
+  "checklist": [
+   "Both texts were finished within sixty minutes, with no help.",
+   "The letter tells the volunteers what to do, on which day, and who will help.",
+   "The essay answers “Does it matter?” with a reasoned yes or no.",
+   "I compared this paper with my first essay in the course and marked three things that have changed.",
+   "I put the pen down and told somebody about it. In English."
+  ],
+  "traps": [
+   "“I am leaving this work due to some personal problems.” → “My daughter is having twins, and she has asked me to come.” The first makes everybody guess.",
+   "“I will miss you people a lot.” → “I'll miss you all.” “You people” sounds hostile in English.",
+   "“Someone must have to do it.” → “Somebody will have to do it.”",
+   "“People do not talk with unknown persons.” → “People do not talk to strangers.”",
+   "“They remain busy in their mobiles.” → “They are busy on their phones.”",
+   "“In cities nobody has time for no one.” → “In cities nobody has time for anyone.” One negative is enough."
+  ]
+ }
+]

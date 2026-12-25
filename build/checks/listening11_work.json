@@ -1,0 +1,3353 @@
+[
+ {
+  "id": "li-281",
+  "day": 141,
+  "title": "Medicine lecture: the Friendship Bench of Zimbabwe",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 5.0,
+  "media": {
+   "type": "youtube",
+   "yt": "Cprp_EjVtwA",
+   "start": 430,
+   "end": 733
+  },
+  "source": {
+   "name": "TED (Dixon Chibanda, Why I train grandmothers to treat depression, 2018)",
+   "page": "https://www.youtube.com/watch?v=Cprp_EjVtwA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "soul-searching",
+    "meaning": "long, honest thinking about your own purpose or mistakes",
+    "ur": "خود احتسابی، اپنے دل کو ٹٹولنا"
+   },
+   {
+    "w": "it dawned on me",
+    "meaning": "I suddenly understood",
+    "ur": "مجھ پر اچانک واضح ہوا"
+   },
+   {
+    "w": "in search of greener pastures",
+    "meaning": "Literal: looking for fields with better grass. Implied: leaving home for a better job or life.",
+    "ur": "بہتر مواقع کی تلاش میں"
+   },
+   {
+    "w": "evidence-based",
+    "meaning": "supported by proper research, not only by opinion",
+    "ur": "تحقیق سے ثابت شدہ"
+   },
+   {
+    "w": "empathy",
+    "meaning": "the ability to feel what another person feels",
+    "ur": "ہمدردی، دوسرے کا درد محسوس کرنا"
+   },
+   {
+    "w": "a clinical trial",
+    "meaning": "a controlled test of a treatment on real patients",
+    "ur": "طبی آزمائش"
+   },
+   {
+    "w": "symptom-free",
+    "meaning": "with no signs of the illness left",
+    "ur": "علامات سے پاک"
+   },
+   {
+    "w": "the treatment gap",
+    "meaning": "the difference between the number who need care and the number who get it",
+    "ur": "علاج کی ضرورت اور فراہمی کا فرق"
+   },
+   {
+    "w": "in awe",
+    "meaning": "full of wonder and respect",
+    "ur": "حیرت اور احترام میں مبتلا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the speaker's main claim?",
+    "options": [
+     "Hospitals should employ only psychiatrists",
+     "Trained older women can deliver effective mental health care",
+     "Mobile phones are a cause of depression"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he choose this group?",
+    "options": [
+     "They live in every community and tend to stay there",
+     "They had all worked as nurses",
+     "They asked the government for work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he finish?",
+    "options": [
+     "With an appeal for money",
+     "With a warning about old age",
+     "With a tribute to one of the first women in the project"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (ONE WORD). The training is based on cognitive behavioural ____.",
+    "answers": [
+     "therapy"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). The first group of women began in ____.",
+    "answers": [
+     "2006"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). The service now works in more than ____ communities.",
+    "answers": [
+     "70",
+     "seventy"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). People treated in the last year: more than ____.",
+    "answers": [
+     "30,000",
+     "30000",
+     "thirty thousand"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). Patients were still well ____ after treatment.",
+    "answers": [
+     "six months",
+     "6 months"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). In 2050 there will be ____ billion people aged 65 and above.",
+    "answers": [
+     "1.5",
+     "one point five",
+     "one and a half"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). The idea has spread to Malawi, New York and the island of ____.",
+    "answers": [
+     "Zanzibar"
+    ]
+   }
+  ],
+  "dictation": [
+   "He looked for a new role as a doctor.",
+   "The women learn to listen and to show empathy.",
+   "A phone in the pocket supports the work on the bench.",
+   "The results appeared in an American medical journal.",
+   "The project hopes to reach every major city."
+  ],
+  "shadow": [
+   "Yes, grandmothers.",
+   "grandmothers are in every community.",
+   "And they don't leave their communities",
+   "You know, mobile phone technology.",
+   "Imagine if we could create a global network",
+   "She didn't show up.",
+   "May her soul rest in peace."
+  ],
+  "summary": "A psychiatrist from Harare explains how he stopped waiting for patients to reach his clinic. He looked instead for people whom neighbours already trusted, and he found them among the oldest women of each district. They are taught a simple form of talking treatment and offer it on a wooden seat outdoors. A careful comparison showed that their patients did better than those who saw ordinary doctors. He now imagines the same system across the world, since the number of older people is growing fast. The final minutes return to one woman, much loved, who worked on the project until the end of her life.",
+  "accent_notes": [
+   "The clearer half of the day. Dixon Chibanda is Zimbabwean; his English is slow and even, with a long pause before each important phrase.",
+   "Weak syllables keep a fuller vowel than in Britain: 'com-mu-ni-ty', 'de-pres-sion' and 'psy-chi-a-trist' have almost equal beats, as in many languages of southern Africa.",
+   "The R after a vowel is not pronounced in 'grandmothers', 'supported' and 'there'. The final S stays clear, which helps you to hear plurals.",
+   "Listen for the pause used as a joke: 'a greener pasture called... heaven'. The same phrase returns at the end, and the second time it is sad.",
+   "Numbers come inside long sentences: 'more than 30,000', '1.5 billion', '257th'. Write the figure first and the noun second.",
+   "Content note: the talk concerns depression and mentions suicidal thoughts. The full talk, before this clip, describes the death of a patient."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Ordinary people with short training should treat depression.' Give your view, two reasons, one serious danger and your answer to it. Use 'evidence-based' and 'the treatment gap'."
+ },
+ {
+  "id": "li-282",
+  "day": 141,
+  "title": "Podcast: bringing dead enzymes back to life",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "podcast",
+  "mins": 6.2,
+  "media": {
+   "type": "youtube",
+   "yt": "72ugdkB7oQ4",
+   "start": 104,
+   "end": 475
+  },
+  "source": {
+   "name": "StarTalk (Neil deGrasse Tyson with Betül Kaçar, May 2026)",
+   "page": "https://www.youtube.com/watch?v=72ugdkB7oQ4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "pedigree",
+    "meaning": "Literal: the family history of an animal. Here: excellent qualifications.",
+    "ur": "شجرہ؛ یہاں اعلیٰ علمی پس منظر"
+   },
+   {
+    "w": "an eon",
+    "meaning": "an extremely long period of time",
+    "ur": "قرن، زمانۂ دراز"
+   },
+   {
+    "w": "an enzyme",
+    "meaning": "a protein that makes a chemical reaction in the body faster",
+    "ur": "خامرہ، انزائم"
+   },
+   {
+    "w": "resurrect",
+    "meaning": "bring back to life",
+    "ur": "دوبارہ زندہ کرنا"
+   },
+   {
+    "w": "preeminent",
+    "meaning": "more important than all the others",
+    "ur": "سب سے ممتاز"
+   },
+   {
+    "w": "the gut",
+    "meaning": "the stomach and intestines; a 'gut feeling' is an instinct",
+    "ur": "آنتیں؛ اندرونی احساس"
+   },
+   {
+    "w": "a vessel",
+    "meaning": "a container that carries something",
+    "ur": "برتن، ظرف"
+   },
+   {
+    "w": "replay the tape",
+    "meaning": "Literal: play a recording again. Implied: see how the past happened.",
+    "ur": "ماضی کو دوبارہ چلا کر دیکھنا"
+   },
+   {
+    "w": "overwrite",
+    "meaning": "replace old data by writing new data on top of it",
+    "ur": "پرانی چیز پر نئی لکھ دینا"
+   },
+   {
+    "w": "extinct",
+    "meaning": "no longer existing anywhere alive",
+    "ur": "ناپید، معدوم"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the guest study?",
+    "options": [
+     "The first steps of life after it had begun",
+     "How to protect people from bacteria",
+     "The search for dinosaurs under forests"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What role do the two hosts play?",
+    "options": [
+     "They argue that her research is useless",
+     "They interrupt with jokes and then return to serious questions",
+     "They read questions sent in by listeners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is her problem hard?",
+    "options": [
+     "Bacteria cannot be kept in a laboratory",
+     "The early planet had no rocks",
+     "Living things rewrite their own history"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which department is she a professor?",
+    "answers": [
+     "bacteriology",
+     "the department of bacteriology"
+    ]
+   },
+   {
+    "q": "What could we not do without bacteria? Give one thing.",
+    "answers": [
+     "breathe",
+     "digest our food",
+     "digest food",
+     "breathe or digest our food"
+    ]
+   },
+   {
+    "q": "Which film does one host mention when he hears about her work?",
+    "answers": [
+     "Jurassic Park"
+    ]
+   },
+   {
+    "q": "What disappears together with her footsteps in her example?",
+    "answers": [
+     "snow",
+     "the snow",
+     "the snow melts"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The hosts call the human body a ____ for microbes to do their work.",
+    "answers": [
+     "vessel",
+     "vessels",
+     "hostage"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). Few rocks remain to tell the story of the first ____ billion years.",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Her team forces a microbe to speak an ancient ____.",
+    "answers": [
+     "dialect"
+    ]
+   }
+  ],
+  "dictation": [
+   "The host needed several attempts to say her name.",
+   "Her laboratory studies how early life survived.",
+   "Marks in snow vanish, but marks in rock can last.",
+   "To a geologist, half a billion years is a short time.",
+   "She rebuilds lost genes and puts them in a living cell."
+  ],
+  "shadow": [
+   "Thanks for having me.",
+   "I live with that fact every day.",
+   "So, let's get that straight.",
+   "What does that even mean?",
+   "wrong place for you.",
+   "How do you replay the tape?",
+   "I like making things in the lab."
+  ],
+  "summary": "A famous astronomer and a comedian welcome a Turkish scientist, and the first minutes are mostly teasing: her job title, her lack of friends, and the danger of creating something that attacks its maker. Under the laughter there is a clear explanation. She is not asking how life started but how it managed to continue. Stones keep old evidence, while living cells constantly replace theirs, so the oldest chapters are lost. Few suitable stones remain in any case. Her answer is to work backwards from modern genes, rebuild versions that vanished long ago, and place them inside a tiny organism to see how they behave.",
+  "accent_notes": [
+   "The harder half of the day: three voices overlap. Neil deGrasse Tyson has a deep, slow New York voice, the comedian is fast, and Betül Kaçar is Turkish with many years in the United States.",
+   "From Turkish: TH may be close to T or D in 'this' and 'the', V and W come near to each other in 'overwrites' and 'work', and stress is even across 'or-ga-nism'.",
+   "Her small words can disappear or change: 'we have a very few rocks', 'in the end of the day'. Keep listening for the nouns; they are always clear.",
+   "Listening habit: when jokes interrupt, hold her last idea in your head. She often returns with 'the whole point is' or 'as I mentioned'.",
+   "The hosts talk in half-sentences and repeat words for effect: 'would we even be?'. It is a pun on 'to be'; the grammar is broken on purpose.",
+   "Mild jokes about the body and one light reference to Jesus. The song line about who runs the world is by Beyoncé."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Scientists should never bring extinct life back.' Decide whether you agree, answer the 'Jurassic Park' fear, and say who should decide. Use 'extinct', 'resurrect' and 'the whole point is'."
+ },
+ {
+  "id": "li-283",
+  "day": 142,
+  "title": "Law lecture: what a caring state should do after a death",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 7.1,
+  "media": {
+   "type": "youtube",
+   "yt": "5uXQG7yFDaA",
+   "start": 230,
+   "end": 655
+  },
+  "source": {
+   "name": "Gresham College (Leslie Thomas QC, Does the State Really Care When It Kills You?, October 2020)",
+   "page": "https://www.youtube.com/watch?v=5uXQG7yFDaA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "the bereaved / loved ones",
+    "meaning": "the family and friends of a person who has died",
+    "ur": "لواحقین"
+   },
+   {
+    "w": "systemic failures",
+    "meaning": "faults in the whole system, not in one person",
+    "ur": "نظام کی مجموعی خامیاں"
+   },
+   {
+    "w": "held to account",
+    "meaning": "forced to explain and accept responsibility",
+    "ur": "جواب دہ ٹھہرایا جانا"
+   },
+   {
+    "w": "a repressive regime",
+    "meaning": "a government that controls people by force",
+    "ur": "جابر حکومت"
+   },
+   {
+    "w": "leave no stone unturned",
+    "meaning": "Literal: look under every stone. Implied: search everywhere possible.",
+    "ur": "کوئی کسر نہ چھوڑنا"
+   },
+   {
+    "w": "equality of arms",
+    "meaning": "a legal principle: both sides must have a fair chance to present their case",
+    "ur": "فریقین کے لیے برابر قانونی مواقع"
+   },
+   {
+    "w": "collude",
+    "meaning": "work together secretly to deceive",
+    "ur": "ملی بھگت کرنا"
+   },
+   {
+    "w": "disclosure",
+    "meaning": "giving the other side the documents that matter",
+    "ur": "دستاویزات ظاہر کرنا"
+   },
+   {
+    "w": "anonymity",
+    "meaning": "keeping your name secret",
+    "ur": "گمنامی"
+   },
+   {
+    "w": "character assassination",
+    "meaning": "deliberately destroying a person's good name",
+    "ur": "کردار کشی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the purpose of this section?",
+    "options": [
+     "To describe one police trial in detail",
+     "To compare the salaries of lawyers",
+     "To list the duties of a state that values life"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why, in his view, do investigations matter?",
+    "options": [
+     "They are cheaper than court cases",
+     "Without them there is no real democracy",
+     "They help the police to recruit officers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens in the last part of the clip?",
+    "options": [
+     "He imagines how the government would reply",
+     "He answers a question from the public",
+     "He gives the history of his own family"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (ONE WORD). First: the investigation must be ____, so that memories do not fade.",
+    "answers": [
+     "timely"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Second: officials must follow all reasonable lines of ____.",
+    "answers": [
+     "inquiry",
+     "enquiry"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Third: the family needs ____ who are independent, competent and paid for.",
+    "answers": [
+     "lawyers"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Fourth: agents must not get their ____ straight.",
+    "answers": [
+     "stories"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Sixth: the state must not hold back ____ that makes it look bad.",
+    "answers": [
+     "evidence"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). Eighth: agents should not seek ____ without a real safety reason.",
+    "answers": [
+     "anonymity"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Tenth: the state must treat the dead with ____.",
+    "answers": [
+     "respect"
+    ]
+   }
+  ],
+  "dictation": [
+   "Families want to know why it happened and who was to blame.",
+   "The state should punish those who are responsible.",
+   "Officers must be questioned separately.",
+   "Public bodies should offer relevant facts without being asked.",
+   "The government would say that it already cares."
+  ],
+  "shadow": [
+   "whose fault was it",
+   "memories do not fade",
+   "leave no stone unturned",
+   "to get their stories straight",
+   "tell the truth",
+   "take responsibility and face the consequences",
+   "the state does care"
+  ],
+  "summary": "A London barrister who represents families asks what we have a right to expect when officials cause a death. He begins with the questions that relatives always ask, then gives practical reasons: punishment, compensation and safer systems. Countries that never look into such cases, he argues, show us what a society without freedom looks like. The centre of the lecture is a numbered list of duties, from speed and thoroughness to openness and dignity for the victim. Each item says what should happen and then what should not. He ends by speaking as his opponent, a government that insists its procedures are already fair.",
+  "accent_notes": [
+   "The clearer half of the day. Leslie Thomas is a Black British barrister from London, and he speaks slowly for a listening public, with strong pauses.",
+   "British features: no R in 'lawyers', 'power' and 'our'; the long 'ah' in 'ask'; and a soft or missing T at the end of 'what' and 'state' before a consonant.",
+   "The framework is the grammar. 'We'd expect' and 'we would not expect' begin nearly every item. The 'd' is almost silent, so the first word is often only 'we'.",
+   "He numbers his points. When you hear 'fourth' or 'sixth', move to a new line in your notes, even if you missed the last one.",
+   "He changes voice to play the state: 'they would say'. This is reported opinion, not his own view. Do not mix the two in an exam.",
+   "Upsetting content: deaths caused by the police, and murders of journalists. The minutes before the clip describe the killing of George Floyd."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'An organisation can never investigate itself fairly.' Take a side, use one example from public life, and answer the strongest objection. Use 'held to account', 'collude' and 'leave no stone unturned'."
+ },
+ {
+  "id": "li-284",
+  "day": 142,
+  "title": "Debate: can shopping be ethical?",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 5.9,
+  "media": {
+   "type": "youtube",
+   "yt": "z06-ziQeTkU",
+   "start": 344,
+   "end": 696
+  },
+  "source": {
+   "name": "Oxford Union (Israr Khan, Ethical Capitalism debate, opposition, 2022)",
+   "page": "https://www.youtube.com/watch?v=z06-ziQeTkU",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "the proposition / the opposition",
+    "meaning": "the side that supports the motion / the side that is against it",
+    "ur": "قرارداد کے حامی / مخالف"
+   },
+   {
+    "w": "ethical consumption",
+    "meaning": "buying in a way that does not harm people or nature",
+    "ur": "اخلاقی خریداری"
+   },
+   {
+    "w": "staggering",
+    "meaning": "so large that it shocks you",
+    "ur": "حیران کن"
+   },
+   {
+    "w": "uplift",
+    "meaning": "raise people to a better position",
+    "ur": "اوپر اٹھانا، حالت بہتر کرنا"
+   },
+   {
+    "w": "shackles",
+    "meaning": "Literal: chains on the hands or feet. Implied: anything that takes away freedom.",
+    "ur": "بیڑیاں"
+   },
+   {
+    "w": "hold your horses",
+    "meaning": "informal: wait; do not hurry",
+    "ur": "ذرا ٹھہریے"
+   },
+   {
+    "w": "deplorable",
+    "meaning": "extremely bad and shameful",
+    "ur": "قابلِ مذمت"
+   },
+   {
+    "w": "enforcement mechanisms",
+    "meaning": "the ways in which a law is made to work",
+    "ur": "قانون نافذ کرنے کا نظام"
+   },
+   {
+    "w": "a sound bite",
+    "meaning": "a short sentence made to be repeated in the news",
+    "ur": "مختصر دلکش جملہ"
+   },
+   {
+    "w": "emotive language",
+    "meaning": "words chosen to make people feel, not think",
+    "ur": "جذباتی زبان"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does he try to prove?",
+    "options": [
+     "That all factories in Asia are safe",
+     "That shoppers can do good inside a market economy",
+     "That shops should close at weekends"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he deal with bad factory conditions?",
+    "options": [
+     "He says that the reports are false",
+     "He asks the audience to stop buying clothes",
+     "He admits that they exist and blames weak government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does he use the audience?",
+    "options": [
+     "He asks questions that make them part of his evidence",
+     "He invites them to speak for the other side",
+     "He tells them to leave before the vote"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (ONE WORD). His first argument is about reducing ____.",
+    "answers": [
+     "poverty"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). Online interest in sustainable goods rose by ____ per cent in five years.",
+    "answers": [
+     "71",
+     "seventy-one",
+     "seventy one"
+    ]
+   },
+   {
+    "q": "From which shop did he buy his own clothes?",
+    "answers": [
+     "Primark"
+    ]
+   },
+   {
+    "q": "What percentage of garment workers in Bangladesh are women, according to him?",
+    "answers": [
+     "80",
+     "80%",
+     "80 per cent",
+     "eighty per cent"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). In his home province, ____ per cent of people are poor.",
+    "answers": [
+     "40",
+     "forty"
+    ]
+   },
+   {
+    "q": "What would he do if a big brand opened a factory there?",
+    "answers": [
+     "dance on one foot",
+     "he would dance on one foot",
+     "dance",
+     "be dancing on one foot"
+    ]
+   },
+   {
+    "q": "Which fruit from Mexico does he mention?",
+    "answers": [
+     "avocado",
+     "the avocado",
+     "avocados"
+    ]
+   }
+  ],
+  "dictation": [
+   "Shoppers now expect companies to behave well.",
+   "A wage can give a young woman control over her life.",
+   "He refuses the interruption and continues.",
+   "Weak rules, he says, are the real cause of the abuse.",
+   "Britain also had child workers in the past."
+  ],
+  "shadow": [
+   "let's see who over here has purchased clothes",
+   "hold your horses",
+   "this is my time today",
+   "this is just one example",
+   "I don't disagree",
+   "yes you can",
+   "I urge you to oppose this motion"
+  ],
+  "summary": "A graduate student from a poor region of Pakistan defends the idea that customers can shop responsibly without overthrowing the economic system. He begins by asking who in the hall wears cheap fashion and confesses that he does. Those purchases, he says, have given women in South Asia regular pay and a choice about marriage. When a listener tries to break in, he refuses with a smile. He then accepts that some companies abuse people, but he moves the blame to governments that write weak laws, and he reminds the British that their own children once worked. The last minute is a string of quick questions.",
+  "accent_notes": [
+   "The harder half of the day: the hall echoes, the audience reacts, and Israr Khan is quick. He is from Pakistan, so many sounds will be familiar to you.",
+   "South Asian features: W and V are one sound in 'vulnerable' and 'women', T and D are made with the tongue curled back in 'products', and P has little breath in 'poverty'.",
+   "Grammar shaped by speed: 'consumptions', 'consumers expects'. Understand it, but do not copy it.",
+   "Rebuttal move: 'the opposition will argue... I don't disagree... but these cases stem from...'. He grants a small point in order to win a larger one. (He says 'opposition' but means the other side.)",
+   "Signposts: 'moving to my first argument', 'now', 'remember that', 'the proposition tonight will use'. He attacks their speeches before they are given.",
+   "The automatic captions write 'government workers' for 'garment workers'. Trust the topic, not the caption. The figures are his own claims."
+  ],
+  "speak": "Speak for 90 seconds as the next speaker for the other side. Grant one of Khan's points, then attack it: 'It is true that..., but...'. End with 'I urge you to support this motion'."
+ },
+ {
+  "id": "li-285",
+  "day": 143,
+  "title": "Practical: how to question a patient (Florence Nightingale)",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "audiobook",
+  "mins": 6.7,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/notes_on_nursing_1005_librivox/notesonnursing_13_nightingale_64kb.mp3",
+   "start": 14,
+   "end": 418
+  },
+  "source": {
+   "name": "LibriVox (Florence Nightingale, Notes on Nursing, 1859; read by Cori Samuel)",
+   "page": "https://librivox.org/notes-on-nursing-by-florence-nightingale/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "a medical attendant",
+    "meaning": "old-fashioned: the doctor who treats the patient",
+    "ur": "معالج"
+   },
+   {
+    "w": "a casual visitor",
+    "meaning": "a person who comes only now and then",
+    "ur": "کبھی کبھار آنے والا"
+   },
+   {
+    "w": "ludicrous",
+    "meaning": "so foolish that you could laugh",
+    "ur": "مضحکہ خیز"
+   },
+   {
+    "w": "amiability",
+    "meaning": "a friendly wish to please",
+    "ur": "خوش اخلاقی"
+   },
+   {
+    "w": "languor",
+    "meaning": "tiredness and lack of energy",
+    "ur": "سستی، نقاہت"
+   },
+   {
+    "w": "a leading question",
+    "meaning": "a question that suggests its own answer",
+    "ur": "ایسا سوال جو جواب بھی سجھا دے"
+   },
+   {
+    "w": "doze",
+    "meaning": "sleep lightly for a short time",
+    "ur": "اونگھنا"
+   },
+   {
+    "w": "taken aback",
+    "meaning": "surprised and unable to answer well",
+    "ur": "ہکا بکا"
+   },
+   {
+    "w": "elicit",
+    "meaning": "get information from someone by skilful questions",
+    "ur": "سوالوں سے معلومات نکلوانا"
+   },
+   {
+    "w": "cross-examination",
+    "meaning": "hard questions put to a witness by the other side's lawyer",
+    "ur": "جرح"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the main lesson for nurses?",
+    "options": [
+     "Observe exactly and ask precise questions",
+     "Always believe the relatives",
+     "Let patients sleep as long as possible"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is wrong with 'Has he had a good night?'",
+    "options": [
+     "It is impolite to ask at night",
+     "Only a doctor may ask it",
+     "The same answer can hide very different facts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does she describe a famous trial?",
+    "options": [
+     "To prove that nurses use poison",
+     "To show that experts can also be trapped by a bad question",
+     "To praise the nine doctors"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (ONE WORD). The questioner should want facts, not ____.",
+    "answers": [
+     "opinions"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). A nurse must learn what to observe and ____ to observe.",
+    "answers": [
+     "how"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). The weak patient cannot stand for ____.",
+    "answers": [
+     "five seconds",
+     "5 seconds"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN THREE WORDS). Better question: how many ____ has the patient had?",
+    "answers": [
+     "hours' sleep",
+     "hours sleep",
+     "hours of sleep"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). ____ of the nine doctors answered 'No' at once.",
+    "answers": [
+     "eight",
+     "8"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Lies are rarer in answer to ____ questions.",
+    "answers": [
+     "precise"
+    ]
+   }
+  ],
+  "dictation": [
+   "What you want are facts, not opinions",
+   "I cannot tell how he was when I was not with him.",
+   "The shyness of patients is seldom allowed for.",
+   "Leading questions always collect inaccurate information.",
+   "none of them had ever seen a case of the kind of poisoning supposed."
+  ],
+  "shadow": [
+   "There is no more silly or universal question",
+   "Certainly not of the casual visitor",
+   "how to observe",
+   "How can I know?",
+   "Has he had a good night?",
+   "Another does not think he has a bad night",
+   "Put your finger where you be bad."
+  ],
+  "transcript": "There is no more silly or universal question scarcely asked than this, \"Is he better?\" Ask it of the medical attendant, if you please. But of whom else, if you wish for a real answer to your question, would you ask? Certainly not of the casual visitor; certainly not of the nurse, while the nurse's observation is so little exercised as it is now. What you want are facts, not opinions--for who can have any opinion of any value as to whether the patient is better or worse, excepting the constant medical attendant, or the really observing nurse?\n\nThe most important practical lesson that can be given to nurses is to teach them what to observe--how to observe--what symptoms indicate improvement--what the reverse--which are of importance--which are of none--which are the evidence of neglect--and of what kind of neglect.\n\nAll this is what ought to make part, and an essential part, of the training of every nurse. At present how few there are, either professional or unprofessional, who really know at all whether any sick person they may be with is better or worse.\n\nThe vagueness and looseness of the information one receives in answer to that much abused question, \"Is he better?\" would be ludicrous, if it were not painful. The only sensible answer (in the present state of knowledge about sickness) would be \"How can I know? I cannot tell how he was when I was not with him.\"\n\nI can record but a very few specimens of the answers which I have heard made by friends and nurses, and accepted by physicians and surgeons at the very bed-side of the patient, who could have contradicted every word, but did not--sometimes from amiability, often from shyness, oftenest from languor!\n\n\"How often have the bowels acted, nurse?\" \"Once, sir.\" This generally means that the utensil has been emptied once, it having been used perhaps seven or eight times.\n\n\"Do you think the patient is much weaker than he was six weeks ago?\" \"Oh no, sir; you know it is very long since he has been up and dressed, and he can get across the room now.\" This means that the nurse has not observed that whereas six weeks ago he sat up and occupied himself in bed, he now lies still doing nothing; that, although he can \"get across the room,\" he cannot stand for five seconds.\n\nAnother patient who is eating well, recovering steadily, although slowly, from fever, but cannot walk or stand, is represented to the doctor as making no progress at all.\n\nQuestions, too, as asked now (but too generally) of or about patients, would obtain no information at all about them, even if the person asked of had every information to give. The question is generally a leading question; and it is singular that people never think what must be the answer to this question before they ask it: for instance, \"Has he had a good night?\" Now, one patient will think he has a bad night if he has not slept ten hours without waking. Another does not think he has a bad night if he has had intervals of dozing occasionally. The same answer has actually been given as regarded two patients--one who had been entirely sleepless for five times twenty-four hours, and died of it, and another who had not slept the sleep of a regular night, without waking. Why cannot the question be asked, How many hours' sleep has ---- had? and at what hours of the night? \"I have never closed my eyes all night,\" an answer as frequently made when the speaker has had several hours' sleep as when he has had none, would then be less often said. Lies, intentional and unintentional, are much seldomer told in answer to precise than to leading questions. Another frequent error is to inquire whether one cause remains, and not whether the effect which may be produced by a great many different causes, not inquired after, remains. As when it is asked, whether there was noise in the street last night; and if there were not, the patient is reported, without more ado, to have had a good night. Patients are completely taken aback by these kinds of leading questions, and give only the exact amount of information asked for, even when they know it to be completely misleading. The shyness of patients is seldom allowed for.\n\nHow few there are who, by five or six pointed questions, can elicit the whole case, and get accurately to know and to be able to report where the patient is.\n\nI knew a very clever physician, of large dispensary and hospital practice, who invariably began his examination of each patient with \"Put your finger where you be bad.\" That man would never waste his time with collecting inaccurate information from nurse or patient. Leading questions always collect inaccurate information.\n\nAt a recent celebrated trial, the following leading question was put successively to nine distinguished medical men. \"Can you attribute these symptoms to anything else but poison?\" And out of the nine, eight answered \"No!\" without any qualification whatever. It appeared, upon cross-examination:--1. That none of them had ever seen a case of the kind of poisoning supposed. 2. That none of them had ever seen a case of the kind of disease to which the death, if not to poison, was attributable. 3. That none of them were even aware of the main fact of the disease and condition to which the death was attributable.\n\nSurely nothing stronger can be adduced to prove what use leading questions are of, and what they lead to.\n\nI had rather not say how many instances I have known, where, owing to this system of leading questions, the patient has died, and the attendants have been actually unaware of the principal feature of the case.",
+  "summary": "The founder of modern nursing attacks the most common question at any bedside. Nobody can answer it, she says, unless they have watched the sick person closely, and few people have been taught to do so. She gives short comic scenes in which a nurse reports something true but misleading. Then she turns to the form of the question itself. If it already contains the answer, a person who hardly slept and one who woke only briefly will say the same words. Even respected doctors in court have fallen into the trap. Bad information of this kind, she warns, has cost lives.",
+  "accent_notes": [
+   "The clearer half of the day. Cori Samuel describes the accent as standard English with a touch of the Thames Estuary, in the south-east. The pace is steady.",
+   "Features of the south-east: no R in 'nurse' and 'observer', the long 'ah' in 'asked' and 'answer', and an L close to W at the end of 'medical' and 'universal'.",
+   "The text is a training manual of 1859. Sentences are long, but each has one hinge word: 'but', 'excepting', 'for'. Wait for the hinge.",
+   "Voices inside the reading: she lifts the tone for a question and the nurse's reply, 'Once, sir'. In the famous doctor's line, 'Put your finger where you be bad', the grammar is country dialect.",
+   "'Seldomer' and 'five times twenty-four hours' are old forms of 'more rarely' and 'five days and nights'.",
+   "Content note: illness and death are described plainly."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'The way a question is asked matters more than the honesty of the person who answers.' Use an example from a clinic, a job interview or a police case. Use 'a leading question' and 'elicit'."
+ },
+ {
+  "id": "li-286",
+  "day": 143,
+  "title": "Podcast: the afterlife as a South Asian visa office",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "podcast",
+  "mins": 7.3,
+  "media": {
+   "type": "youtube",
+   "yt": "k1Cp_Pajfvc",
+   "start": 17,
+   "end": 455
+  },
+  "source": {
+   "name": "Penguin Random House India, The Penguin Podcast (Shehan Karunatilaka, March 2023)",
+   "page": "https://www.youtube.com/watch?v=k1Cp_Pajfvc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "the long list / the shortlist",
+    "meaning": "the first and the final group chosen for a prize",
+    "ur": "ابتدائی اور حتمی فہرست"
+   },
+   {
+    "w": "implode",
+    "meaning": "collapse suddenly from inside",
+    "ur": "اندر سے ڈھے جانا"
+   },
+   {
+    "w": "surreal",
+    "meaning": "strange, like a dream",
+    "ur": "خواب جیسا، عجیب"
+   },
+   {
+    "w": "relentless",
+    "meaning": "never stopping",
+    "ur": "مسلسل، بے رحم"
+   },
+   {
+    "w": "bizarre",
+    "meaning": "very strange",
+    "ur": "انوکھا"
+   },
+   {
+    "w": "jubilation",
+    "meaning": "great public joy",
+    "ur": "جشن، خوشی"
+   },
+   {
+    "w": "a sceptic (skeptic)",
+    "meaning": "a person who doubts until there is proof",
+    "ur": "شک کرنے والا"
+   },
+   {
+    "w": "a conceit",
+    "meaning": "Here: the clever central idea of a book. It can also mean too much pride.",
+    "ur": "مرکزی تخیل"
+   },
+   {
+    "w": "the realm",
+    "meaning": "a kingdom or a world of its own",
+    "ur": "عالم، سلطنت"
+   },
+   {
+    "w": "put my own spin on it",
+    "meaning": "give an old idea my own style",
+    "ur": "اپنے انداز میں پیش کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What do we learn about the success of the book?",
+    "options": [
+     "It was planned by a large company",
+     "It happened before he had finished writing",
+     "It came while his country was in deep trouble"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does he feel about ghosts?",
+    "options": [
+     "He doubts them but refuses to be certain",
+     "He has seen several in his home",
+     "He thinks that the question is offensive"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he imagine the next world as an office?",
+    "options": [
+     "He used to work in a visa section",
+     "It was funny and also seemed to explain real life",
+     "A religious teacher described it to him"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which month and year was the first version published?",
+    "answers": [
+     "January 2020",
+     "Jan 2020"
+    ]
+   },
+   {
+    "q": "What word does he use for how large the edits became?",
+    "answers": [
+     "surgery"
+    ]
+   },
+   {
+    "q": "For how long was his wife in the queue for petrol?",
+    "answers": [
+     "four days",
+     "4 days"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). The book is being translated into ____ languages.",
+    "answers": [
+     "26",
+     "twenty-six",
+     "twenty six"
+    ]
+   },
+   {
+    "q": "What sporting win does he compare the prize to?",
+    "answers": [
+     "the Asia Cup",
+     "the cricket team won the Asia Cup",
+     "cricket"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The next world in his story was not peaceful; it was a place of ____.",
+    "answers": [
+     "chaos"
+    ]
+   },
+   {
+    "q": "What are the dead waiting to have stamped?",
+    "answers": [
+     "their visa",
+     "a visa",
+     "visas",
+     "their visas"
+    ]
+   }
+  ],
+  "dictation": [
+   "The book returned with a new title and a new cover.",
+   "Getting petrol felt like a greater success.",
+   "He was happy simply to be on the shortlist.",
+   "Young readers began to ask about the years of violence.",
+   "The dead man must solve his own murder."
+  ],
+  "shadow": [
+   "lots of ups and downs",
+   "and then everything changed",
+   "be part of this circus",
+   "no one knows anything",
+   "I've never seen a ghost",
+   "it was a place of chaos",
+   "it's not original idea"
+  ],
+  "summary": "The winner of a famous British prize for fiction visits his Indian publisher and tells how it happened. The novel first appeared under another name, was rewritten for years, and then found the world's attention in the same weeks when his island had no fuel and crowds had driven out the president. He speaks lightly about standing in lines and flying to London. The second half turns to the strange setting of the story. He read religious ideas and short fiction about death, and then replaced heaven with something that every citizen of the region knows: long corridors, missing papers and bored officials.",
+  "accent_notes": [
+   "The harder half of the day: a quick, casual conversation. Shehan Karunatilaka is Sri Lankan and has lived in several countries; the host is Indian.",
+   "Sri Lankan English is even and light: 'cri-sis', 'por-trayed' and 'bu-reau-cra-cy' have many clear syllables, and T and D are close to those of Urdu.",
+   "He leaves sentences unfinished and restarts: 'and I— so I read, and I— one book'. Ignore the false starts and wait for the noun.",
+   "The most common words are fillers: 'yeah', 'and yeah', 'so', 'obviously'. They mark the start of a new event, so use them like full stops.",
+   "Dry humour: 'remember that one?' about the pandemic, and 'not that I made this stuff up' about the war. The voice does not change for a joke.",
+   "The captions are poor: 'petrol Q' is a queue. The conversation mentions war and killings, but without detail. 'Killing field' means a place of mass murder."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Humour is the best way to write about a national tragedy.' Give one reason for, one against and your conclusion. Use 'surreal' and 'put my own spin on it'."
+ },
+ {
+  "id": "li-287",
+  "day": 144,
+  "title": "Economics lecture: why some nations are 63 times richer",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 8.3,
+  "media": {
+   "type": "youtube",
+   "yt": "RmVL30sS2yU",
+   "start": 259,
+   "end": 756
+  },
+  "source": {
+   "name": "Nobel Prize (Daron Acemoglu, prize lecture in economic sciences, Stockholm, December 2024)",
+   "page": "https://www.youtube.com/watch?v=RmVL30sS2yU",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "delve in",
+    "meaning": "start to examine something deeply",
+    "ur": "گہرائی میں جانا"
+   },
+   {
+    "w": "a coup",
+    "meaning": "a sudden, illegal seizure of power, often by the army",
+    "ur": "فوجی بغاوت، تختہ الٹنا"
+   },
+   {
+    "w": "stagnation",
+    "meaning": "a long time with no growth",
+    "ur": "جمود"
+   },
+   {
+    "w": "extractive institutions",
+    "meaning": "rules that let a small group take wealth from the rest",
+    "ur": "استحصالی ادارے"
+   },
+   {
+    "w": "tilt the playing field",
+    "meaning": "Literal: make a sports field slope. Implied: make the conditions unfair.",
+    "ur": "میدان ایک فریق کے حق میں جھکانا"
+   },
+   {
+    "w": "in the parlance of",
+    "meaning": "in the special language of a group",
+    "ur": "کی اصطلاح میں"
+   },
+   {
+    "w": "endogenous / exogenous",
+    "meaning": "caused from inside the system / coming from outside it",
+    "ur": "داخلی / خارجی"
+   },
+   {
+    "w": "a quagmire",
+    "meaning": "Literal: soft wet ground. Implied: a problem that is hard to escape.",
+    "ur": "دلدل، الجھن"
+   },
+   {
+    "w": "de jure / de facto",
+    "meaning": "Latin: by law / in reality",
+    "ur": "قانوناً / عملاً"
+   },
+   {
+    "w": "indigenous",
+    "meaning": "belonging to a place from the beginning",
+    "ur": "مقامی، اصل باشندے"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the central question of the lecture?",
+    "options": [
+     "Whether hot countries should trade more",
+     "Whether the rules of a society decide how rich it becomes",
+     "Whether Turkey should join Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does he turn to colonial history?",
+    "options": [
+     "It works like a natural experiment with many different results",
+     "It proves that climate decides everything",
+     "It is the only period with written records"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he say about power?",
+    "options": [
+     "Only voting matters",
+     "It never changes after independence",
+     "Written law and real strength both matter"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (A NUMBER). The ____ richest countries are about 63 times as rich as the poorest group.",
+    "answers": [
+     "12",
+     "twelve"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). During his youth there were ____ at the gates of his school.",
+    "answers": [
+     "soldiers"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). The world map of institutions uses an index of the rule of ____.",
+    "answers": [
+     "law"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Correlation is not ____.",
+    "answers": [
+     "causation"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). An old theory, the ____ hypothesis, said that hot places produce tyranny.",
+    "answers": [
+     "geography"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). European colonial history was an ideal ____ for the research.",
+    "answers": [
+     "lab",
+     "laboratory"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Institutions are ____, but they also change.",
+    "answers": [
+     "persistent"
+    ]
+   }
+  ],
+  "dictation": [
+   "As a teenager he saw huge differences between countries.",
+   "Rich states may simply be able to pay for better rules.",
+   "Inclusive rules share power and opportunity widely.",
+   "What is written in the law is only half of politics.",
+   "Europeans settled in some places and ruled others from a distance."
+  ],
+  "shadow": [
+   "that's a staggering gap",
+   "just to have a label",
+   "correlation of course is not causation",
+   "these ideas go back a long time",
+   "you need context and you need theory",
+   "institutions are persistent but they also change"
+  ],
+  "summary": "The Turkish-born economist explains the work that won him a share of the Nobel Prize. He remembers a childhood under military rule, when he began to connect politics with empty pockets. Some societies, he says, are organised for the benefit of a few and others for the many, and the second kind are wealthier. But which causes which? An eighteenth-century French thinker blamed the weather. The speaker wanted better evidence, so he and two partners studied places that Europeans had taken over, because these began differently and ended differently. The final part describes a chain that runs from early settlement through old rules to present income.",
+  "accent_notes": [
+   "The clearer half of the day, although the ideas are dense. Daron Acemoglu grew up in Istanbul in an Armenian family and has long worked in the United States.",
+   "From Turkish: R is a light tap in 'resources', W can sound like V in 'power' and 'wealth', and the TH of 'the' and 'theory' is short and close to D or T.",
+   "Stress is flatter than in native English, so grammar words and long nouns have the same weight: 'the dis-tri-bu-tion of po-li-ti-cal po-wer'. Listen for the repeated noun.",
+   "Signposts of an academic lecture: 'broadly speaking', 'just to have a label', 'so how can we cut through', 'the heart of our theory is'. Each one tells you what to write down.",
+   "He speaks to slides you cannot always see: 'the red arrow there', 'link B'. In a listening test, let these go and keep the logic.",
+   "The captions write 'Montes' for Montesquieu and 'jur' for 'de jure'. The old idea about climate is offensive today; he quotes it in order to reject it."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'My country is poor (or rich) because of its institutions, not its geography or culture.' Give one example of an extractive or inclusive rule, and admit one weakness in your argument. Use 'broadly speaking' and 'tilt the playing field'."
+ },
+ {
+  "id": "li-288",
+  "day": 144,
+  "title": "Debate: should we stop glorifying champions?",
+  "accent": "en-scotland",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 6.6,
+  "media": {
+   "type": "youtube",
+   "yt": "1xohrV5pheM",
+   "start": 328,
+   "end": 722
+  },
+  "source": {
+   "name": "World Schools Debating Championships 2024, grand final, Serbia (Scotland, first proposition speech)",
+   "page": "https://www.youtube.com/watch?v=1xohrV5pheM",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "glorify",
+    "meaning": "present someone as greater than they are",
+    "ur": "حد سے بڑھا کر پیش کرنا"
+   },
+   {
+    "w": "the counterfactual",
+    "meaning": "debating term: what the world would be like without the thing you oppose",
+    "ur": "متبادل صورتِ حال"
+   },
+   {
+    "w": "a set-up",
+    "meaning": "debating term: the definitions given at the start",
+    "ur": "بحث کی ابتدائی تعریفیں"
+   },
+   {
+    "w": "demonise",
+    "meaning": "describe a person or group as evil",
+    "ur": "شیطان بنا کر پیش کرنا"
+   },
+   {
+    "w": "the lottery of birth",
+    "meaning": "the idea that where and to whom you are born is pure luck",
+    "ur": "پیدائش کی قسمت"
+   },
+   {
+    "w": "have a vested interest in",
+    "meaning": "gain personally from something, so your advice may not be fair",
+    "ur": "ذاتی مفاد ہونا"
+   },
+   {
+    "w": "tempered by",
+    "meaning": "made weaker by",
+    "ur": "سے کم کیا ہوا"
+   },
+   {
+    "w": "dope",
+    "meaning": "take forbidden drugs in sport",
+    "ur": "ممنوعہ ادویات لینا"
+   },
+   {
+    "w": "the burden",
+    "meaning": "the thing that a side has to prove or do",
+    "ur": "ذمہ داری، ثابت کرنے کا بوجھ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the team against?",
+    "options": [
+     "Treating winners as naturally superior people",
+     "Holding competitions of any kind",
+     "Paying professional athletes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does praise for winners harm other people, in this speech?",
+    "options": [
+     "It takes money from schools",
+     "It makes them compare themselves and hide their joy",
+     "It makes sport boring to watch"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What would the team praise instead?",
+    "options": [
+     "Natural talent",
+     "Rich families who support sport",
+     "Effort, whatever the result"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (ONE WORD). Glorification means a mass media ____ on people at the top.",
+    "answers": [
+     "focus"
+    ]
+   },
+   {
+    "q": "Which sport is mentioned with 'the big three'?",
+    "answers": [
+     "tennis"
+    ]
+   },
+   {
+    "q": "What did the American football star sell, according to the speaker?",
+    "answers": [
+     "supplements",
+     "a programme of supplements"
+    ]
+   },
+   {
+    "q": "What is concealed when we watch a gymnast lift a trophy?",
+    "answers": [
+     "her mental trauma",
+     "years of mental trauma",
+     "mental trauma",
+     "the hardships",
+     "her suffering"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). After the point about isolation come ____ impacts.",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "Which athlete is used as an example of physical advantage?",
+    "answers": [
+     "Michael Phelps",
+     "Phelps",
+     "the swimmer Michael Phelps"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Her second argument concerns abuse of power and ____.",
+    "answers": [
+     "accountability"
+    ]
+   }
+  ],
+  "dictation": [
+   "The first task is to define what a champion is.",
+   "Success at the top usually begins with privilege.",
+   "Constant comparison takes away satisfaction.",
+   "Some people stop trying, and others try far too hard.",
+   "She accepts one question before the second argument."
+  ],
+  "shadow": [
+   "what does glorification look like",
+   "that is what we are opposing",
+   "Champions exist everywhere",
+   "maybe you just stop trying",
+   "I'll take that point"
+  ],
+  "summary": "The opening speaker of a world final for school teams argues, a few metres from the trophy, that society should stop worshipping winners. The first two minutes define the terms and describe the alternative, in which hard work gets the attention. Then comes the main argument. Stories about the best performers hide luck, money and suffering, so ordinary people blame themselves and feel alone. Some give up; others damage their health. An opponent stands to say that everybody knows how rare champions are. The reply is quick and local: look at whom you are all watching tonight. The speaker then moves on to power.",
+  "accent_notes": [
+   "The harder half of the day: a young Scottish speaker at high speed, about 230 words a minute, in a large hall. The speaker was of school age, so no name is given here.",
+   "Scottish features: R is pronounced everywhere ('first', 'world', 'worker'), the vowel in 'who' and 'do' is short and far forward, and 'success' and 'trophy' have short pure vowels.",
+   "Structure is spoken aloud: 'three things: A... B... and C', 'first argument then', 'the thesis of this claim is', 'impacts then, threefold'. Write only the headings on first listening.",
+   "'Notice' and 'that is to say' introduce an explanation. 'On the comparative' means: now I shall weigh their world against ours.",
+   "The point of information comes near the end. Listen for the change of voice and room sound, then for the reply 'yes, but', which accepts the fact and denies its importance.",
+   "'Panel' is the group of judges. Famous athletes are used as examples; the claims about them are part of the argument. Mental distress and doping are mentioned."
+  ],
+  "speak": "Speak for 90 seconds as the first opposition speaker: 'We are proud to celebrate champions.' Define your terms, give one argument and answer the claim that winners make others feel like failures. Use 'notice that' and 'that is to say'."
+ },
+ {
+  "id": "li-289",
+  "day": 145,
+  "title": "Question time with a Nobel Prize winner: bad advice and brave patients",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 8.2,
+  "media": {
+   "type": "youtube",
+   "yt": "JgHwxKCkxJ8",
+   "start": 2295,
+   "end": 2785
+  },
+  "source": {
+   "name": "Museum of Science, Boston (Shinya Yamanaka, questions from the audience, 2024)",
+   "page": "https://www.youtube.com/watch?v=JgHwxKCkxJ8",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a mentor",
+    "meaning": "an experienced person who guides you",
+    "ur": "رہنما، استاد"
+   },
+   {
+    "w": "a postdoc",
+    "meaning": "a researcher who has just finished a PhD",
+    "ur": "پی ایچ ڈی کے بعد کا محقق"
+   },
+   {
+    "w": "iPS cells",
+    "meaning": "ordinary body cells turned back into cells that can become anything",
+    "ur": "ایسے خلیے جو کسی بھی قسم میں بدل سکیں"
+   },
+   {
+    "w": "talk someone out of something",
+    "meaning": "persuade a person not to do it",
+    "ur": "کسی کو باز رکھنا"
+   },
+   {
+    "w": "easier said than done",
+    "meaning": "simple to suggest but difficult to do",
+    "ur": "کہنا آسان، کرنا مشکل"
+   },
+   {
+    "w": "narrow down",
+    "meaning": "reduce a list to the few that matter",
+    "ur": "فہرست مختصر کرنا"
+   },
+   {
+    "w": "an intractable disease",
+    "meaning": "an illness that is very hard to treat",
+    "ur": "لاعلاج یا ضدی بیماری"
+   },
+   {
+    "w": "moving",
+    "meaning": "causing strong feeling, often sadness mixed with respect",
+    "ur": "دل کو چھو لینے والا"
+   },
+   {
+    "w": "asking for a friend",
+    "meaning": "a joke said when the question is really about yourself",
+    "ur": "مذاق: 'دوست کے لیے پوچھ رہا ہوں'"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What kind of event is this?",
+    "options": [
+     "A scientist is interviewed for a job",
+     "A doctor examines several patients",
+     "A scientist answers questions that the public has sent in"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he say about taking risks?",
+    "options": [
+     "He thinks that only old scientists should do it",
+     "He believes in it but finds it hard to allow in his students",
+     "He regrets the risks that he took"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What keeps him going today?",
+    "options": [
+     "The kindness of the sick and their families",
+     "The money from private companies",
+     "The wish for a second prize"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "What did his mentors encourage him to follow?",
+    "answers": [
+     "unexpected results",
+     "his unexpected results",
+     "the unexpected result",
+     "an unexpected result"
+    ]
+   },
+   {
+    "q": "What did many colleagues say about the famous project?",
+    "answers": [
+     "it was too risky",
+     "too risky",
+     "to stop it",
+     "it is too risky"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). The team began with ____ candidate factors.",
+    "answers": [
+     "24",
+     "twenty-four"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). In the end only ____ factors were essential.",
+    "answers": [
+     "four",
+     "4"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). It is easier to stay motivated when you work as a ____.",
+    "answers": [
+     "team",
+     "group"
+    ]
+   },
+   {
+    "q": "Who pays for most research in Japan?",
+    "answers": [
+     "the government",
+     "the Japanese government",
+     "government"
+    ]
+   },
+   {
+    "q": "How many applications are in clinical trials?",
+    "answers": [
+     "more than 10",
+     "more than ten",
+     "over 10",
+     "over ten"
+    ]
+   }
+  ],
+  "dictation": [
+   "His teachers told him to continue with the strange result.",
+   "His colleague removed one factor each time.",
+   "Science brings failure almost every day.",
+   "Sick children tell him to look after himself.",
+   "Private money is more common in America."
+  ],
+  "shadow": [
+   "that was the best advice",
+   "it's much easier said than done",
+   "Here's a good question",
+   "once again uh science is full of failure",
+   "they are amazing",
+   "that's the biggest hope right now",
+   "I'm asking for a friend"
+  ],
+  "summary": "A Japanese medical researcher replies to questions chosen by a host. He thanks the teachers who told him not to ignore a surprise in his data, and he smiles about friends who begged him to give up. Now that he leads young people, he admits, he behaves like those friends. The best story is about a clever test: his partner left out one ingredient each time instead of trying every mixture. Later he becomes serious and describes ill children who worry more about his health than their own. The session finishes with laughter, when someone wants to know whether the same method might give people their hair back.",
+  "accent_notes": [
+   "The clearer half of the day. Shinya Yamanaka is from Osaka and worked in San Francisco; he is slow, careful and honest about hesitation.",
+   "From Japanese: L and R come close together in 'colleagues' and 'clinical', TH becomes S or Z in 'think' and 'this', and a small vowel may follow a final consonant.",
+   "'Uh' appears in almost every sentence. It marks a search for the next word, so use the time to predict it: 'the funding is very... different'.",
+   "Missing plural S and small words: 'in each cases', 'they often tells us'. The numbers and nouns carry the meaning.",
+   "Humour with a flat voice: 'very important for me and probably for you' about baldness. Both men have little hair.",
+   "Content note: seriously ill children are mentioned kindly."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'A good teacher should let students make expensive mistakes.' Give one reason, one limit, and an example from your own studies or work. Use 'easier said than done' and 'talk someone out of'."
+ },
+ {
+  "id": "li-291",
+  "day": 146,
+  "title": "Physics lecture: Einstein's man in the chest",
+  "accent": "en-US",
+  "level": "C1",
+  "kind": "audiobook",
+  "mins": 6.5,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/relativity_librivox/relativity_18-20_einstein_64kb.mp3",
+   "start": 712,
+   "end": 1103
+  },
+  "source": {
+   "name": "LibriVox (Albert Einstein, Relativity: The Special and General Theory, section 20; read by Laurie Anne Walden)",
+   "page": "https://librivox.org/relativity-by-albert-einstein/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "appreciable",
+    "meaning": "large enough to matter",
+    "ur": "قابلِ لحاظ"
+   },
+   {
+    "w": "a reference body",
+    "meaning": "the object from which all movement is measured",
+    "ur": "حوالے کا جسم"
+   },
+   {
+    "w": "spacious",
+    "meaning": "with a lot of room inside",
+    "ur": "کشادہ"
+   },
+   {
+    "w": "immaterial",
+    "meaning": "not important here",
+    "ur": "غیر اہم"
+   },
+   {
+    "w": "uniformly accelerated",
+    "meaning": "getting faster by the same amount every second",
+    "ur": "یکساں اسراع کے ساتھ"
+   },
+   {
+    "w": "suspended",
+    "meaning": "hanging from something above",
+    "ur": "لٹکا ہوا"
+   },
+   {
+    "w": "err",
+    "meaning": "formal: make a mistake",
+    "ur": "غلطی کرنا"
+   },
+   {
+    "w": "inertial mass",
+    "meaning": "how strongly a body resists being moved",
+    "ur": "جمودی کمیت"
+   },
+   {
+    "w": "gravitational mass",
+    "meaning": "how strongly a body is pulled by gravity",
+    "ur": "ثقلی کمیت"
+   },
+   {
+    "w": "a postulate",
+    "meaning": "a statement accepted as the basis of a theory",
+    "ur": "مفروضہ، بنیادی اصول"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the point of the imaginary story?",
+    "options": [
+     "Being pulled upwards and standing in gravity feel the same",
+     "Ropes behave differently in space",
+     "Nobody can live without gravity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the author think of the man's conclusion?",
+    "options": [
+     "It is a silly mistake",
+     "It can be proved wrong with a second rope",
+     "It is reasonable and breaks no known law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What warning comes near the end?",
+    "options": [
+     "The experiment is dangerous",
+     "Not every gravitational field can be removed by choosing another viewpoint",
+     "The theory applies only to trains"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (ONE WORD). The observer ties himself to the floor with ____.",
+    "answers": [
+     "strings",
+     "string"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). A rope is fixed to a ____ on the lid.",
+    "answers": [
+     "hook"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). He feels the pressure of the floor through his ____.",
+    "answers": [
+     "legs"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). All objects that he drops fall with the same ____.",
+    "answers": [
+     "acceleration"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). He decides that the chest is suspended at ____ in a gravitational field.",
+    "answers": [
+     "rest"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). To the observer outside, the tension depends on the ____ of the body.",
+    "answers": [
+     "inertial mass"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). It is impossible to make the whole gravitational field of the ____ vanish.",
+    "answers": [
+     "earth"
+    ]
+   }
+  ],
+  "dictation": [
+   "Gravitation naturally does not exist for this observer.",
+   "But how does the man in the chest regard the Process?",
+   "Ought we to smile at the man and say that he errs in his conclusion?",
+   "Thus we have obtained a physical interpretation of this law.",
+   "This is by no means true for all gravitational fields"
+  ],
+  "shadow": [
+   "We imagine a large portion of empty space",
+   "what kind of a being is immaterial to us",
+   "He is then standing in the chest",
+   "he discovers the hook in the middle of the lid",
+   "I do not believe we ought to",
+   "The suspended body experiences a downward force",
+   "we must rather admit"
+  ],
+  "transcript": "We imagine a large portion of empty space, so far removed from stars and other appreciable masses, that we have before us approximately the conditions required by the fundamental law of Galilei. It is then possible to choose a Galileian reference-body for this part of space (world), relative to which points at rest remain at rest and points in motion continue permanently in uniform rectilinear motion. As reference-body let us imagine a spacious chest resembling a room with an observer inside who is equipped with apparatus. Gravitation naturally does not exist for this observer. He must fasten himself with strings to the floor, otherwise the slightest impact against the floor will cause him to rise slowly towards the ceiling of the room.\n\nTo the middle of the lid of the chest is fixed externally a hook with rope attached, and now a “being” (what kind of a being is immaterial to us) begins pulling at this with a constant force. The chest together with the observer then begin to move “upwards” with a uniformly accelerated motion. In course of time their velocity will reach unheard-of values—provided that we are viewing all this from another reference-body which is not being pulled with a rope.\n\nBut how does the man in the chest regard the Process? The acceleration of the chest will be transmitted to him by the reaction of the floor of the chest. He must therefore take up this pressure by means of his legs if he does not wish to be laid out full length on the floor. He is then standing in the chest in exactly the same way as anyone stands in a room of a house on our earth. If he releases a body which he previously had in his hand, the acceleration of the chest will no longer be transmitted to this body, and for this reason the body will approach the floor of the chest with an accelerated relative motion. The observer will further convince himself that the acceleration of the body towards the floor of the chest is always of the same magnitude, whatever kind of body he may happen to use for the experiment.\n\nRelying on his knowledge of the gravitational field (as it was discussed in the preceding section), the man in the chest will thus come to the conclusion that he and the chest are in a gravitational field which is constant with regard to time. Of course he will be puzzled for a moment as to why the chest does not fall in this gravitational field. Just then, however, he discovers the hook in the middle of the lid of the chest and the rope which is attached to it, and he consequently comes to the conclusion that the chest is suspended at rest in the gravitational field.\n\nOught we to smile at the man and say that he errs in his conclusion? I do not believe we ought to if we wish to remain consistent; we must rather admit that his mode of grasping the situation violates neither reason nor known mechanical laws. Even though it is being accelerated with respect to the “Galileian space” first considered, we can nevertheless regard the chest as being at rest. We have thus good grounds for extending the principle of relativity to include bodies of reference which are accelerated with respect to each other, and as a result we have gained a powerful argument for a generalised postulate of relativity.\n\nWe must note carefully that the possibility of this mode of interpretation rests on the fundamental property of the gravitational field of giving all bodies the same acceleration, or, what comes to the same thing, on the law of the equality of inertial and gravitational mass. If this natural law did not exist, the man in the accelerated chest would not be able to interpret the behaviour of the bodies around him on the supposition of a gravitational field, and he would not be justified on the grounds of experience in supposing his reference-body to be “at rest.”\n\nSuppose that the man in the chest fixes a rope to the inner side of the lid, and that he attaches a body to the free end of the rope. The result of this will be to stretch the rope so that it will hang “vertically” downwards. If we ask for an opinion of the cause of tension in the rope, the man in the chest will say: “The suspended body experiences a downward force in the gravitational field, and this is neutralised by the tension of the rope; what determines the magnitude of the tension of the rope is the gravitational mass of the suspended body.” On the other hand, an observer who is poised freely in space will interpret the condition of things thus: “The rope must perforce take part in the accelerated motion of the chest, and it transmits this motion to the body attached to it. The tension of the rope is just large enough to effect the acceleration of the body. That which determines the magnitude of the tension of the rope is the inertial mass of the body.” Guided by this example, we see that our extension of the principle of relativity implies the necessity of the law of the equality of inertial and gravitational mass. Thus we have obtained a physical interpretation of this law.\n\nFrom our consideration of the accelerated chest we see that a general theory of relativity must yield important results on the laws of gravitation. In point of fact, the systematic pursuit of the general idea of relativity has supplied the laws satisfied by the gravitational field. Before proceeding farther, however, I must warn the reader against a misconception suggested by these considerations. A gravitational field exists for the man in the chest, despite the fact that there was no such field for the co-ordinate system first chosen. Now we might easily suppose that the existence of a gravitational field is always only an apparent one. We might also think that, regardless of the kind of gravitational field which may be present, we could always choose another reference-body such that no gravitational field exists with reference to it. This is by no means true for all gravitational fields, but only for those of quite special form. It is, for instance, impossible to choose a body of reference such that, as judged from it, the gravitational field of the earth (in its entirety) vanishes.",
+  "summary": "A famous scientist asks readers to picture a closed room far from any star, with a person floating inside. When something outside begins to drag the room along faster and faster, the person's feet press on the boards and every dropped object hurries downwards. Quite sensibly, the person decides that the room is hanging still above a planet. The author refuses to laugh. Both descriptions work, he says, and they work only because heavy and light things always fall alike. A second experiment with a hanging object makes the point again. He then adds a careful limit: a trick of this kind cannot remove the pull of a real planet completely.",
+  "accent_notes": [
+   "The clearer half of the day. LibriVox's accents list places Laurie Anne Walden in the Carolinas, in the American South. The reading is careful, so the southern colour is light.",
+   "American features: R is always heard in 'observer', 'floor' and 'chest first'; T between vowels becomes a soft D in 'matter' and 'gravitational'; 'body' has an open 'ah'.",
+   "In the South, the vowel in 'I', 'time' and 'magnitude' may be longer and flatter than in the North.",
+   "The sentences are translated from German, so conditions come first: 'If this natural law did not exist, the man would not be able to...'. Hold the 'if' until the second half.",
+   "Same event, two voices: 'the man in the chest will say...', 'on the other hand, an observer... will interpret'. Draw two columns.",
+   "'With reference to', 'with respect to' and 'relative to' all mean 'measured from'."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Two people can see the same event differently and both be right.' Use the man in the chest and one example from ordinary life, then say where this idea stops being true. Use 'on the other hand' and 'by no means'."
+ },
+ {
+  "id": "li-292",
+  "day": 146,
+  "title": "Question time with Linus Torvalds: blunt by choice",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 7.6,
+  "media": {
+   "type": "youtube",
+   "yt": "MShbP3OpASA",
+   "start": 1824,
+   "end": 2279
+  },
+  "source": {
+   "name": "Aalto University, Finland (Aalto Talk with Linus Torvalds, June 2012)",
+   "page": "https://www.youtube.com/watch?v=MShbP3OpASA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "open source",
+    "meaning": "software whose code anybody may read and change",
+    "ur": "کھلا ماخذ (سافٹ ویئر)"
+   },
+   {
+    "w": "the kernel",
+    "meaning": "the central part of an operating system",
+    "ur": "آپریٹنگ سسٹم کا مرکزی حصہ"
+   },
+   {
+    "w": "a licence",
+    "meaning": "a legal permission with conditions",
+    "ur": "اجازت نامہ"
+   },
+   {
+    "w": "legalese",
+    "meaning": "difficult language used by lawyers",
+    "ur": "پیچیدہ قانونی زبان"
+   },
+   {
+    "w": "a grey area",
+    "meaning": "a matter where the rules are not clear",
+    "ur": "مبہم معاملہ"
+   },
+   {
+    "w": "two orders of magnitude",
+    "meaning": "about a hundred times",
+    "ur": "تقریباً سو گنا"
+   },
+   {
+    "w": "at half-mast",
+    "meaning": "(of a flag) lowered as a sign of mourning",
+    "ur": "سوگ میں سرنگوں پرچم"
+   },
+   {
+    "w": "blunt",
+    "meaning": "saying what you think without softening it",
+    "ur": "منہ پھٹ، صاف گو"
+   },
+   {
+    "w": "string someone along",
+    "meaning": "let a person keep a false hope",
+    "ur": "جھوٹی امید میں رکھنا"
+   },
+   {
+    "w": "tone it down",
+    "meaning": "make your words less strong",
+    "ur": "لہجہ نرم کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does he say about the legal rules that he chose?",
+    "options": [
+     "He regrets them deeply",
+     "He has never read them",
+     "He would choose them again, though they are imperfect"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What would happen to the project without him?",
+    "options": [
+     "Other people could continue the work",
+     "It would stop within a week",
+     "A company would buy it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he defend his strong language?",
+    "options": [
+     "Everybody at his school spoke like that",
+     "Early honesty prevents worse pain later",
+     "He says that it was a mistake"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which country is the first speaker's company?",
+    "answers": [
+     "Portugal"
+    ]
+   },
+   {
+    "q": "What did his first licence forbid?",
+    "answers": [
+     "charging money",
+     "charging money for it",
+     "to charge money",
+     "charge money for it"
+    ]
+   },
+   {
+    "q": "How many people usually work on an open source project?",
+    "answers": [
+     "three",
+     "3",
+     "roughly three",
+     "three people"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). About ____ people send changes for each release.",
+    "answers": [
+     "1,000",
+     "1000",
+     "a thousand",
+     "one thousand"
+    ]
+   },
+   {
+    "q": "How often is there a release?",
+    "answers": [
+     "every three months",
+     "every 3 months",
+     "three months"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). At least ____ people can do his job.",
+    "answers": [
+     "four",
+     "4"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). He says that his rudeness is partly personality and partly a conscious ____.",
+    "answers": [
+     "choice"
+    ]
+   }
+  ],
+  "dictation": [
+   "A man from an open source company asks about patents.",
+   "He asked people in the hall to raise their hands.",
+   "He tells a few colleagues when he goes on holiday.",
+   "One listener asks how he feels about his influence.",
+   "It is healthier to refuse early than to be polite for months."
+  ],
+  "shadow": [
+   "Can you speak a little louder?",
+   "That's for sure.",
+   "but I can't think of them either",
+   "So, show of hands",
+   "You're in charge.",
+   "I refuse to then let that mean",
+   "this is horrible",
+   "I'm not making excuses for that"
+  ],
+  "summary": "The creator of a famous operating system answers students in the country where he grew up. The first question, about law, brings a surprise: he admires a document but not the man most connected with it. The second asks whether the work could survive his absence. He tests the audience first, showing how small most volunteer groups are, and then jokes that they might lower a flag for him and carry on. The third questioner wonders whether he enjoys the power of his opinions. He says that he will not hide his feelings, because people who receive a late refusal suffer more than those who hear a rude one early.",
+  "accent_notes": [
+   "The harder half of the day. Linus Torvalds is from Finland's Swedish-speaking minority and has lived for years in the United States, so an American surface covers a Nordic rhythm.",
+   "From Swedish and Finnish: a level melody, crisp consonants, S for Z at the ends of words such as 'is' and 'hands', and very clear vowels.",
+   "He speaks in self-corrections: 'I mean, there may be... I mean, there were'. The last version is the one to keep.",
+   "The questioners are far from the microphone and have other accents, Portuguese and South Asian or African among them. Use the keywords 'patent', 'good hands' and 'influence', then check them against the reply.",
+   "British understatement is absent. 'Quite frankly', 'that's their problem' and 'screw that' (mildly rude) are direct on purpose.",
+   "Content note: near the end he mentions that a developer whose work he refused was said to be suicidal. He treats it briefly and coolly, and you may disagree with him."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'It is kinder to be blunt than to be polite.' Compare a workplace in Pakistan or another country you know with the culture described here, and answer the danger that he mentions. Use 'string someone along' and 'tone it down'."
+ },
+ {
+  "id": "li-293",
+  "day": 147,
+  "title": "Case discussion: would you shut down the mine?",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 9.9,
+  "media": {
+   "type": "youtube",
+   "yt": "p7iwXvBnbIE",
+   "start": 3,
+   "end": 597
+  },
+  "source": {
+   "name": "Harvard Business School (Take a Seat in the Harvard MBA Case Classroom, November 2020)",
+   "page": "https://www.youtube.com/watch?v=p7iwXvBnbIE",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "put yourself in someone's shoes",
+    "meaning": "imagine that you are in another person's position",
+    "ur": "خود کو کسی کی جگہ رکھنا"
+   },
+   {
+    "w": "a fatality",
+    "meaning": "a death in an accident or war",
+    "ur": "حادثاتی موت"
+   },
+   {
+    "w": "business as usual",
+    "meaning": "continuing normally in spite of a problem",
+    "ur": "معمول کے مطابق کام"
+   },
+   {
+    "w": "a bold stroke",
+    "meaning": "one brave, sudden action that changes everything",
+    "ur": "جرأت مندانہ قدم"
+   },
+   {
+    "w": "a stand",
+    "meaning": "a public, firm position",
+    "ur": "مضبوط مؤقف"
+   },
+   {
+    "w": "humility",
+    "meaning": "knowing that you do not know everything",
+    "ur": "عاجزی"
+   },
+   {
+    "w": "qualms",
+    "meaning": "worries about whether something is right",
+    "ur": "ہچکچاہٹ، تردد"
+   },
+   {
+    "w": "a stakeholder",
+    "meaning": "anybody who is affected by a company's decisions",
+    "ur": "متعلقہ فریق"
+   },
+   {
+    "w": "best practices",
+    "meaning": "the methods accepted as the best in an industry",
+    "ur": "بہترین مروجہ طریقے"
+   },
+   {
+    "w": "ambiguity",
+    "meaning": "a state in which the facts are not clear",
+    "ur": "ابہام"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What are the students doing?",
+    "options": [
+     "Listening to a history of South Africa",
+     "Deciding as if they were the head of a mining company",
+     "Taking a written examination"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the professor work?",
+    "options": [
+     "By pressing people to take a side and answer each other",
+     "By explaining the correct solution first",
+     "By reading from the textbook"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do several students say outside the discussion?",
+    "options": [
+     "The lessons are too slow",
+     "They would prefer to work alone",
+     "Hearing other views has changed the way they think"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (A NUMBER). The company has ____ employees.",
+    "answers": [
+     "162,000",
+     "162000"
+    ]
+   },
+   {
+    "q": "What does the first student want to do before deciding?",
+    "answers": [
+     "a detailed investigation",
+     "investigate",
+     "carry out an investigation",
+     "an investigation",
+     "do a detailed investigation"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). One student compares the professor to the leader of an ____.",
+    "answers": [
+     "orchestra"
+    ]
+   },
+   {
+    "q": "Complete the notes (TWO WORDS). A sudden closure of the mine is called a ____.",
+    "answers": [
+     "bold stroke"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). The section has 94 people from ____ countries.",
+    "answers": [
+     "27",
+     "twenty-seven"
+    ]
+   },
+   {
+    "q": "When the hands go up, what do most students choose?",
+    "answers": [
+     "not to shut down",
+     "not shutting down",
+     "to keep the mine open",
+     "keep it open",
+     "not to shut it down"
+    ]
+   },
+   {
+    "q": "What did one student work in before this course?",
+    "answers": [
+     "architecture and consulting",
+     "architecture",
+     "consulting"
+    ]
+   }
+  ],
+  "dictation": [
+   "Another miner has died, only four months after she took the job.",
+   "One side wants to stop work and send a strong signal.",
+   "The other side wants to improve the culture first.",
+   "A student says that the deaths are linked to race.",
+   "The real manager once sat in the same seats."
+  ],
+  "shadow": [
+   "What are you going to do?",
+   "People are dying.",
+   "Who wants to get in on this?",
+   "I think we need to shut it down.",
+   "To me, this is about culture.",
+   "Can she do this?",
+   "This is what we do."
+  ],
+  "summary": "Cameras follow one class at an American business school. The group must act as a new chief executive who learns that another worker has been killed underground. The first volunteer asks for more facts, and the teacher will not let him hide behind them. Opinions divide: close everything at once, or change habits step by step. The talk widens to language, race and the people whose interests matter. Between these scenes, students explain in private why such arguments help them to listen, to accept criticism and to act without perfect knowledge. At the end the teacher reveals what the real leader achieved for workers.",
+  "accent_notes": [
+   "The clearer half of the day, but there is no single accent: a dozen students from many countries speak for a few seconds each. This is real meeting practice.",
+   "The professor's style: short, stressed questions with the voice falling at the end. 'Are you going to shut down or not shut down?' Rapid repetition is pressure, not anger.",
+   "Two kinds of sound alternate. In the classroom there is echo and overlap; in the interviews the voice is close and slow. Re-focus at every change.",
+   "Meeting phrases to collect: 'Who wants to get in on this?', 'Those of you who disagree say what?', 'So you're saying...'.",
+   "American fillers and hedges: 'like', 'kind of', 'sort of'. In 'they kind of direct the music', the verb is 'direct'.",
+   "It is also an advertisement for the school, so the praise is one-sided. Deaths at work and racism are discussed."
+  ],
+  "speak": "Speak for 90 seconds as the chief executive: will you close the mine, yes or no? Give your decision in the first sentence, two reasons, the group that will be angriest, and what you will say to it. Use 'business as usual' and 'stakeholders'."
+ },
+ {
+  "id": "li-294",
+  "day": 147,
+  "title": "Debate: would the world be better with weaker nation states?",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 7.3,
+  "media": {
+   "type": "youtube",
+   "yt": "ZKM0ISiAX7o",
+   "start": 156,
+   "end": 597
+  },
+  "source": {
+   "name": "Livemedia (World Universities Debating Championship, Thessaloniki, January 2016: ESL final, opening government)",
+   "page": "https://www.youtube.com/watch?v=ZKM0ISiAX7o",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "opening government",
+    "meaning": "debating term: the first team that supports the motion",
+    "ur": "حمایت کرنے والی پہلی ٹیم"
+   },
+   {
+    "w": "the status quo",
+    "meaning": "the situation as it is now",
+    "ur": "موجودہ صورتِ حال"
+   },
+   {
+    "w": "self-determination",
+    "meaning": "the right to decide your own future or identity",
+    "ur": "حقِ خود ارادیت"
+   },
+   {
+    "w": "interdependence",
+    "meaning": "the state of needing one another",
+    "ur": "باہمی انحصار"
+   },
+   {
+    "w": "substantive",
+    "meaning": "debating term: a main argument, not a definition",
+    "ur": "اصل دلیل"
+   },
+   {
+    "w": "a disincentive",
+    "meaning": "something that makes you less willing to act",
+    "ur": "حوصلہ شکنی کرنے والی بات"
+   },
+   {
+    "w": "hamper",
+    "meaning": "make progress difficult",
+    "ur": "رکاوٹ ڈالنا"
+   },
+   {
+    "w": "exploitation",
+    "meaning": "treating workers unfairly in order to gain from them",
+    "ur": "استحصال"
+   },
+   {
+    "w": "bow down to",
+    "meaning": "Literal: bend low before a king. Implied: accept another's power.",
+    "ur": "کسی کے آگے جھکنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the team want?",
+    "options": [
+     "A world in which governments have less power over people and trade",
+     "One government for the whole planet",
+     "Stronger borders for poor countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the speaker organise the case?",
+    "options": [
+     "Three stories about one family",
+     "A picture of the new world, definitions, then arguments",
+     "A list of answers to the other team"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is said about powerful states?",
+    "options": [
+     "They are kinder than small ones",
+     "They no longer exist",
+     "They force their own model on others"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (ONE WORD). In the new world, free trade is not led by ____ countries.",
+    "answers": [
+     "dominant"
+    ]
+   },
+   {
+    "q": "Which country is linked with the TPP?",
+    "answers": [
+     "the United States",
+     "United States",
+     "the US",
+     "America"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). The speaker promises ____ main points.",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "What will the final point be about?",
+    "answers": [
+     "peace"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The first argument is about how individuals define their own ____.",
+    "answers": [
+     "identity",
+     "self-identity"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Rich states set up ____ companies that use cheap labour abroad.",
+    "answers": [
+     "outsourcing"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Without nation states there would be no fixed ____ of what a government should look like.",
+    "answers": [
+     "standard",
+     "standardisation",
+     "standardization"
+    ]
+   }
+  ],
+  "dictation": [
+   "The speaker first describes the world that the team imagines.",
+   "An opponent asks how weak states could protect their industry.",
+   "The reply admits that the idea is hypothetical.",
+   "Two more questions are refused politely.",
+   "The last example is about spreading democracy by force."
+  ],
+  "shadow": [
+   "that is the future that we envision",
+   "before that yeah sir",
+   "how in the world are you going to make that happen",
+   "in the current status quo",
+   "no thank you",
+   "we are very proud to propose"
+  ],
+  "summary": "In a world final for students whose first language is not English, a young Indonesian opens the case for a planet where governments matter less. The first part paints the result: money and workers cross borders easily, and no giant writes the rules for everybody. An opponent quickly asks how small countries could then protect themselves, and gets a rather weak reply. The speaker goes on to argue that officials decide what a good citizen should believe, that rich powers use poor ones as cheap factories, and that big countries export their own system. The promised argument about peace never receives much time, which is a useful lesson in planning.",
+  "accent_notes": [
+   "The harder half of the day: a fast speaker, a large hall and a microphone that cuts out. The motion is about the decline of the nation state.",
+   "From Indonesian: final consonant groups are lost ('state' and 'states', 'develop' and 'developed' sound alike), P and F may be exchanged, and TH becomes T or D.",
+   "Stress falls near the end of each word group and the beat is even. Do not wait for English stress; count syllables instead.",
+   "Two phrases are pure rhythm: 'ladies and gentlemen' and 'most likely'. Together they appear dozens of times. Delete them in your mind and the argument appears.",
+   "Signposts: 'number one', 'secondly', 'what do we mean by', 'in comparison', 'comparatively', 'we are very proud to propose' (the traditional ending).",
+   "Points of information: 'yeah, sir' accepts one, 'no, thank you' refuses. Notice how the first reply only repeats the claim; a stronger answer would explain how."
+  ],
+  "speak": "Speak for 90 seconds as the first opposition speaker: defend the nation state. Begin by showing the weak place in this speech, then give one argument about protecting poor workers. Use 'in the status quo' and 'comparatively'."
+ },
+ {
+  "id": "li-295",
+  "day": 148,
+  "title": "Computer science lecture: why C++ was invented",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 9.2,
+  "media": {
+   "type": "youtube",
+   "yt": "69edOm889V4",
+   "start": 41,
+   "end": 595
+  },
+  "source": {
+   "name": "Computer History Museum (Bjarne Stroustrup, The Design of C++)",
+   "page": "https://www.youtube.com/watch?v=69edOm889V4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "in its own right",
+    "meaning": "for itself, not because of something else",
+    "ur": "اپنی ذات میں"
+   },
+   {
+    "w": "a distributed system",
+    "meaning": "many computers working together as one",
+    "ur": "تقسیم شدہ کمپیوٹر نظام"
+   },
+   {
+    "w": "a simulator",
+    "meaning": "a program that imitates a real system",
+    "ur": "نقل کرنے والا پروگرام"
+   },
+   {
+    "w": "debug",
+    "meaning": "find and remove mistakes in a program",
+    "ur": "پروگرام کی غلطیاں نکالنا"
+   },
+   {
+    "w": "type checking",
+    "meaning": "a test that each piece of data is used correctly",
+    "ur": "ڈیٹا کی قسم کی جانچ"
+   },
+   {
+    "w": "counterproductive",
+    "meaning": "having the opposite effect to the one you want",
+    "ur": "الٹا نقصان دہ"
+   },
+   {
+    "w": "a snag",
+    "meaning": "a small hidden problem",
+    "ur": "اڑچن"
+   },
+   {
+    "w": "a mainframe",
+    "meaning": "a very large, powerful computer shared by many people",
+    "ur": "بڑا مرکزی کمپیوٹر"
+   },
+   {
+    "w": "feasible",
+    "meaning": "possible in practice",
+    "ur": "قابلِ عمل"
+   },
+   {
+    "w": "port",
+    "meaning": "Here: move a program to another kind of computer",
+    "ur": "دوسری مشین پر منتقل کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is a programming language for, in his view?",
+    "options": [
+     "To be beautiful in itself",
+     "To replace mathematics",
+     "To solve the problems of its time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did his work at Cambridge teach him?",
+    "options": [
+     "Computers would never be fast enough",
+     "One tool helped him to think and another ran quickly, but none did both",
+     "He should give up his research"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did he do later at Bell Labs?",
+    "options": [
+     "He joined the good points of two older languages",
+     "He bought his own computer",
+     "He finished his PhD on hair loss"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (A NUMBER). The talk has ____ main parts.",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). At Cambridge he wrote a ____ to study distributed systems.",
+    "answers": [
+     "simulator"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). He found the strict rules of ____ unhelpful.",
+    "answers": [
+     "Pascal"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). The program was using up the computing ____ of his department.",
+    "answers": [
+     "budget"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). A computer of his own would have cost several ____ pounds.",
+    "answers": [
+     "million"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS AND/OR A NUMBER). Cheaper hardware would take at least ____ to arrive.",
+    "answers": [
+     "8 years",
+     "eight years"
+    ]
+   },
+   {
+    "q": "Complete the notes (THREE WORDS). The new language was first called ____.",
+    "answers": [
+     "C with classes"
+    ]
+   }
+  ],
+  "dictation": [
+   "He was pleasantly surprised by the first language.",
+   "The rules that it checked were his own rules.",
+   "Without a faster program he might lose his degree.",
+   "The old machine was too badly supported for the chemists.",
+   "He wanted a tool that was easy to move between computers."
+  ],
+  "shadow": [
+   "The talk has three main parts.",
+   "I ran into one major snag",
+   "I certainly didn't have that kind of money",
+   "my job was was not to",
+   "debugging it was hard",
+   "I lost sort of half of my hair",
+   "The simulator ran fast"
+  ],
+  "summary": "A Danish computer scientist explains where his famous creation came from. As a young researcher in England he needed a model of many machines working together. The first tool he tried, from Norway, organised his ideas beautifully, but it was so slow that it was eating the money of his whole department. He considered buying a machine, waiting for prices to drop and repairing the tool, and rejected each plan. In the end he rewrote everything in a primitive language and suffered for it. The results came quickly, however, and the experience gave him a wish list that he carried to a laboratory in America.",
+  "accent_notes": [
+   "The clearer half of the day. Bjarne Stroustrup is from Aarhus in Denmark; he is unhurried, with many pauses in the middle of phrases.",
+   "From Danish: soft, swallowed consonants inside words such as 'provided' and 'needed', V for W at times, and vowels made far back. Endings may almost disappear.",
+   "Pauses fall in strange places: 'my job was... was not to... invent languages'. Do not close the sentence in your mind until the voice falls.",
+   "Dry understatement: 'rather extraordinary' means terribly slow, 'wasn't quite feasible' means impossible, and 'rather painful' means awful.",
+   "Lecture plan: 'first... next... and finally' in the first two minutes. After it, 'the difference between X and Y was' announces the key contrast.",
+   "Names to know: Simula, Pascal, BCPL and C are programming languages. You need no technical knowledge to follow the story."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Good tools are made by people who suffered with bad ones.' Use the story of C++ and one tool or app from your own life, then give one example against the claim. Use 'counterproductive' and 'in its own right'."
+ },
+ {
+  "id": "li-297",
+  "day": 149,
+  "title": "Question time with an engineer: submarines, aliens and snow in the dish",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 6.8,
+  "media": {
+   "type": "youtube",
+   "yt": "iBq4RvSjktA",
+   "start": 598,
+   "end": 1004
+  },
+  "source": {
+   "name": "The Royal Institution (Danielle George, questions after The ABC of Smart Machines, May 2018)",
+   "page": "https://www.youtube.com/watch?v=iBq4RvSjktA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "undersea / subsea",
+    "meaning": "below the surface of the sea",
+    "ur": "زیرِ سمندر"
+   },
+   {
+    "w": "tethered",
+    "meaning": "tied to something by a cable or rope",
+    "ur": "تار یا رسی سے بندھا ہوا"
+   },
+   {
+    "w": "an umbilical cord",
+    "meaning": "the tube joining a baby to its mother; here, a cable that feeds a machine",
+    "ur": "نال؛ یہاں رابطے کی تار"
+   },
+   {
+    "w": "extraterrestrial",
+    "meaning": "from outside the earth",
+    "ur": "خلائی، زمین سے باہر کا"
+   },
+   {
+    "w": "a number cruncher",
+    "meaning": "informal: a machine that does huge calculations",
+    "ur": "بڑے حساب کرنے والی مشین"
+   },
+   {
+    "w": "a qubit",
+    "meaning": "the smallest unit of information in a quantum computer",
+    "ur": "کوانٹم بِٹ"
+   },
+   {
+    "w": "scale up",
+    "meaning": "make something bigger while keeping it working",
+    "ur": "بڑے پیمانے پر لانا"
+   },
+   {
+    "w": "attenuation",
+    "meaning": "the loss of strength in a signal",
+    "ur": "سگنل کی کمزوری"
+   },
+   {
+    "w": "prone to",
+    "meaning": "likely to suffer from",
+    "ur": "کا شکار ہونے والا"
+   },
+   {
+    "w": "correlate",
+    "meaning": "compare sets of data to find the connection",
+    "ur": "باہم ربط دیکھنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is happening in this clip?",
+    "options": [
+     "Members of the public question an expert on radio telescopes",
+     "Engineers are interviewed after an accident",
+     "A teacher gives an examination"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does she react to the question about aliens?",
+    "options": [
+     "She refuses to discuss it",
+     "She says that contact has been made",
+     "She takes it seriously and adds a joke"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is her general view of the problems?",
+    "options": [
+     "They were solved long ago",
+     "Most are possible to solve but very demanding",
+     "They are too expensive to try"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "What does the first questioner ask about tracking?",
+    "answers": [
+     "submarines",
+     "submarine tracking",
+     "a submarine"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Unlike her equipment, undersea systems are not wireless and not ____.",
+    "answers": [
+     "cooled"
+    ]
+   },
+   {
+    "q": "What kind of computer might solve the problem of big data?",
+    "answers": [
+     "a quantum computer",
+     "quantum",
+     "quantum computers",
+     "quantum computing"
+    ]
+   },
+   {
+    "q": "How wide is the big telescope that filled with snow?",
+    "answers": [
+     "76 metres",
+     "76 meters",
+     "seventy-six metres",
+     "76"
+    ]
+   },
+   {
+    "q": "How did the engineers get the snow out?",
+    "answers": [
+     "they tipped the dish",
+     "tipped the dish",
+     "by tipping the dish",
+     "they tipped it to the horizon",
+     "tilted the dish"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). One observatory stands ____ metres above sea level.",
+    "answers": [
+     "5,000",
+     "5000",
+     "five thousand"
+    ]
+   },
+   {
+    "q": "Complete the note (TWO WORDS). Linked telescopes must all observe the same thing at the ____.",
+    "answers": [
+     "same time"
+    ]
+   }
+  ],
+  "dictation": [
+   "Water makes it very hard to send a signal to a ship.",
+   "Looking for life is a goal, but not one of the first ten.",
+   "Dust and snow both reduce the signal.",
+   "She remembers a winter about fifteen years earlier.",
+   "Pictures from several kinds of telescope can be joined together."
+  ],
+  "shadow": [
+   "it does completely change it",
+   "sorry to ask quite an obvious question",
+   "quite possibly",
+   "do you mean me personally",
+   "it had snowed a lot one year",
+   "there's no reason you can't do that"
+  ],
+  "summary": "After a lecture in London, an engineer from the north of England answers whatever the public throws at her. Could her methods follow boats under the waves? Might they catch messages from another civilisation, or are we the ones being watched? She treats every question politely, says honestly when a subject is not her field, and keeps returning to the practical side. Her favourite memory concerns a giant white bowl that had filled up in bad weather, and the simple, spectacular way of emptying it. The final question is the most ambitious, about joining machines in orbit, and her answer turns on perfect timing.",
+  "accent_notes": [
+   "The clearer half of the day is her voice; the questions are the hard part, since they come from the back of an old theatre without a good microphone.",
+   "Danielle George is from Newcastle. Listen for north-eastern vowels: 'much' and 'number' near 'moonch' and 'noomber', a short A in 'fast' and 'path', and long pure vowels in 'snow' and 'know'.",
+   "The melody often rises at the end of a statement. It is an invitation to follow, not a question.",
+   "Her fillers are 'sort of' and 'so so'. She says 'sort of' before a technical word, so the important noun comes next.",
+   "Repair a missed question from the first line of the answer: 'yeah, it does completely change it', 'yes, I mean, they're hoping that...'.",
+   "The captions are wrong in places: 'the Louisville telescope' is the Lovell Telescope near Manchester, and SETI is the search for life beyond the earth."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Public money should not be spent on searching for aliens.' Take a side, use one fact from the clip and answer the other side's best point. Use 'having said that' and 'there's no reason why'."
+ },
+ {
+  "id": "li-298",
+  "day": 149,
+  "title": "Podcast: BamBam, Eric Nam and twenty songs in one week",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "podcast",
+  "mins": 7.6,
+  "media": {
+   "type": "youtube",
+   "yt": "SHc4i_NpGqc",
+   "start": 24,
+   "end": 480
+  },
+  "source": {
+   "name": "DIVE Studios (Daebak Show with Eric Nam; guest BamBam of GOT7, April 2023)",
+   "page": "https://www.youtube.com/watch?v=SHc4i_NpGqc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a man of many talents",
+    "meaning": "a person who is good at several things",
+    "ur": "کئی صلاحیتوں کا مالک"
+   },
+   {
+    "w": "make your debut",
+    "meaning": "appear in public as a performer for the first time",
+    "ur": "پہلی بار سامنے آنا"
+   },
+   {
+    "w": "go solo",
+    "meaning": "start to work alone, not in a group",
+    "ur": "اکیلے کام شروع کرنا"
+   },
+   {
+    "w": "work your butt off",
+    "meaning": "informal, slightly rude: work extremely hard",
+    "ur": "جان توڑ محنت کرنا"
+   },
+   {
+    "w": "get compensated",
+    "meaning": "receive money for your work or loss",
+    "ur": "معاوضہ ملنا"
+   },
+   {
+    "w": "stay humble",
+    "meaning": "not become proud",
+    "ur": "عاجز رہنا"
+   },
+   {
+    "w": "a full-length album",
+    "meaning": "a record with ten or more songs",
+    "ur": "مکمل البم"
+   },
+   {
+    "w": "I'm not gonna lie",
+    "meaning": "informal: I admit honestly",
+    "ur": "سچ کہوں تو"
+   },
+   {
+    "w": "time out",
+    "meaning": "Literal: a pause in a game. Here: stop, I must ask about that.",
+    "ur": "ذرا رکو"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the relationship between the two men?",
+    "options": [
+     "A teacher and a former pupil",
+     "Two strangers at a concert",
+     "Old friends in the same business"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the guest feel about his success?",
+    "options": [
+     "Grateful, but always worried",
+     "Bored and ready to stop",
+     "Angry with his fans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What advice does the host give?",
+    "options": [
+     "Think only about the numbers",
+     "Judge the work by whether making it was good",
+     "Leave music for television"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which year did the guest first perform with his group?",
+    "answers": [
+     "2014"
+    ]
+   },
+   {
+    "q": "Where does the host keep a place besides Korea and Los Angeles?",
+    "answers": [
+     "Atlanta",
+     "in Atlanta",
+     "with his parents in Atlanta"
+    ]
+   },
+   {
+    "q": "What does the host see everywhere at the Thai airport?",
+    "answers": [
+     "BamBam's face",
+     "the guest's face",
+     "his face",
+     "his friend's face"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). His first solo song reached ____ million views.",
+    "answers": [
+     "70",
+     "seventy"
+    ]
+   },
+   {
+    "q": "For which basketball team did he travel to America?",
+    "answers": [
+     "Golden State Warriors",
+     "the Golden State Warriors",
+     "the Warriors"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). In one week he made almost ____ short songs.",
+    "answers": [
+     "20",
+     "twenty"
+    ]
+   },
+   {
+    "q": "What is the correct name of the album?",
+    "answers": [
+     "Sour and Sweet",
+     "Sour & Sweet"
+    ]
+   }
+  ],
+  "dictation": [
+   "They have known each other for about ten years.",
+   "He changed his company and began to work alone.",
+   "Being seen on every wall in Bangkok makes him grateful.",
+   "He took the sounds home and finished the words there.",
+   "People in America say the two words in the other order."
+  ],
+  "shadow": [
+   "I can't promise that",
+   "thanks for coming man",
+   "I haven't seen you in so long",
+   "you look younger",
+   "I'm not gonna lie",
+   "I feel hopeless",
+   "it was a really long"
+  ],
+  "summary": "A Korean-American presenter welcomes a Thai pop star whom he has known since the star was a teenager. The start is all noise and teasing: a forgotten entrance, a haircut, a message that was never answered. Then they talk shop. The guest left a big company, and to his surprise the new life has gone well, with more work and more money. Even so he doubts himself every day. The host replies that nobody controls the public's reaction, only the joy of the work. The last part describes a rushed week in a rented house full of producers, followed by months of patient finishing.",
+  "accent_notes": [
+   "The harder half of the day: two friends talk over each other with laughter, sound effects and unfinished sentences. Eric Nam is American, from Atlanta; BamBam is Thai and learned much of his English at work.",
+   "From Thai: final consonants are cut short ('album', 'first', 'project'), L and R can be exchanged, V becomes W, and past endings vanish: 'I move', 'I stop LA', 'I borrow'.",
+   "Use time words, not verbs, to place events: 'last year', 'before', 'right now', 'after work'.",
+   "'You know', 'like' and 'yeah yeah yeah' fill the gaps. Eric's 'uh-huh' and 'right' mean only 'I'm listening'.",
+   "Friendly teasing sounds like complaint: 'You never text me!' 'Yes, I did!'. The laughter tells you the meaning.",
+   "The captions are poor: 'the tear back show' is the Daebak Show, and 'fake producers' is probably another word. 'Daebak' is Korean for 'awesome'."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Artists should not care how many views they get.' Use the guest's fears and the host's advice, then say what you would do. Use 'I'm not gonna lie' once and 'as long as' once."
+ },
+ {
+  "id": "li-299",
+  "day": 150,
+  "title": "Philosophy lecture: dirty tricks for winning an argument",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "audiobook",
+  "mins": 8.7,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/controversy_1011_librivox/controversy_06_schopenhauer_64kb.mp3",
+   "start": 26,
+   "end": 548
+  },
+  "source": {
+   "name": "LibriVox (Arthur Schopenhauer, The Art of Controversy, tricks 31 to 37; read by Carl Manchester)",
+   "page": "https://librivox.org/the-art-of-controversy-or-the-art-of-being-right-by-arthur-schopenhauer/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "incompetent",
+    "meaning": "Here: without enough knowledge to judge",
+    "ur": "نااہل، ناواقف"
+   },
+   {
+    "w": "insinuate",
+    "meaning": "suggest something unpleasant without saying it directly",
+    "ur": "اشارتاً الزام دینا"
+   },
+   {
+    "w": "a bystander",
+    "meaning": "a person who watches but does not take part",
+    "ur": "تماشائی"
+   },
+   {
+    "w": "malicious",
+    "meaning": "intended to hurt",
+    "ur": "بدنیتی پر مبنی"
+   },
+   {
+    "w": "odious",
+    "meaning": "extremely unpleasant; hateful",
+    "ur": "نفرت انگیز"
+   },
+   {
+    "w": "a sophism",
+    "meaning": "a clever argument that is false",
+    "ur": "مغالطہ"
+   },
+   {
+    "w": "evade",
+    "meaning": "avoid answering or meeting something",
+    "ur": "ٹال دینا"
+   },
+   {
+    "w": "prejudicial to",
+    "meaning": "harmful to",
+    "ur": "کے لیے نقصان دہ"
+   },
+   {
+    "w": "bombast",
+    "meaning": "big, empty words",
+    "ur": "لفاظی، کھوکھلی بڑی باتیں"
+   },
+   {
+    "w": "an advocate",
+    "meaning": "a lawyer who speaks in court",
+    "ur": "وکیل"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the author doing?",
+    "options": [
+     "Teaching children to be polite",
+     "Listing unfair methods and sometimes a defence against them",
+     "Describing a famous trial in Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which method does he call stronger than all the others?",
+    "options": [
+     "Showing people that an idea will harm their own interests",
+     "Speaking a foreign language",
+     "Asking for more time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is his tone?",
+    "options": [
+     "Cheerful and innocent",
+     "Frightened of his opponents",
+     "Ironic: he explains tricks that he clearly despises"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (ONE WORD). Trick 31: pretend to be an incompetent ____.",
+    "answers": [
+     "judge"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). It is a trick that a professor may try on a ____.",
+    "answers": [
+     "student"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Trick 32: put the idea into some hateful ____.",
+    "answers": [
+     "category"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Trick 33: 'It's all very well in theory, but it won't do in ____.'",
+    "answers": [
+     "practice"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). Trick 34: silence or a counter-question shows a ____.",
+    "answers": [
+     "weak spot"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Trick 35: work on his will by motive, not on his ____ by argument.",
+    "answers": [
+     "intellect"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). Trick 37: if he chooses a ____, refute it and claim the whole victory.",
+    "answers": [
+     "faulty proof"
+    ]
+   }
+  ],
+  "dictation": [
+   "In this way you parry his attack.",
+   "there is a mistake in the theory",
+   "half an ounce of will is more effective than a hundredweight of insight and intelligence",
+   "he will let it drop like a hot potato",
+   "a man generally supposes that there must be some meaning in words"
+  ],
+  "shadow": [
+   "What you now say passes my poor powers of comprehension",
+   "it may be all very true, but I can't understand it",
+   "Oh, I have heard that before",
+   "what is right in theory must work in practice",
+   "You have, as it were, reduced him to silence.",
+   "you will see what he will say",
+   "you have won the day"
+  ],
+  "transcript": "If you know that you have no reply to the arguments which your opponent advances, you may, by a fine stroke of irony, declare yourself to be an incompetent judge: \"What you now say passes my poor powers of comprehension; it may be all very true, but I can't understand it, and I refrain from any expression of opinion on it.\" In this way you insinuate to the bystanders, with whom you are in good repute, that what your opponent says is nonsense. Thus, when Kant's Kritik appeared, or, rather, when it began to make a noise in the world, many professors of the old eclectic school declared that they failed to understand it, in the belief that their failure settled the business. But when the adherents of the new school proved to them that they were quite right, and had really failed to understand it, they were in a very bad humour.\n\nThis is a trick which may be used only when you are quite sure that the audience thinks much better of you than of your opponent. A professor, for instance may try it on a student.\n\nStrictly, it is a case of the preceding trick: it is a particularly malicious assertion of one's own authority, instead of giving reasons. The counter-trick is to say: \"I beg your pardon; but, with your penetrating intellect, it must be very easy for you to understand anything; and it can only be my poor statement of the matter that is at fault\"; and then go on to rub it into him until he understands it nolens volens, and sees for himself that it was really his own fault alone. In this way you parry his attack. With the greatest politeness he wanted to insinuate that you were talking nonsense; and you, with equal courtesy, prove to him that he is a fool.\n\n32.\n\nIf you are confronted with an assertion, there is a short way of getting rid of it, or, at any rate, of throwing suspicion on it, by putting it into some odious category; even though the connection is only apparent, or else of a loose character. You can say, for instance, \"That is Manichaeism,\" or \"It is Arianism,\" or \"Pelagianism,\" or \"Idealism,\" or \"Spinozism,\" or \"Pantheism,\" or \"Brownianism,\" or \"Naturalism,\" or \"Atheism,\" or \"Rationalism,\" \"Spiritualism,\" \"Mysticism,\" and so on. In making an objection of this kind, you take it for granted (1) that the assertion in question is identical with, or is at least contained in, the category cited--that is to say, you cry out, \"Oh, I have heard that before\"; and (2) that the system referred to has been entirely refuted, and does not contain a word of truth.\n\n33.\n\n\"That's all very well in theory, but it won't do in practice.\" In this sophism you admit the premisses but deny the conclusion, in contradiction with a well-known rule of logic. The assertion is based upon an impossibility: what is right in theory must work in practice; and if it does not, there is a mistake in the theory; something has been overlooked and not allowed for; and, consequently, what is wrong in practice is wrong in theory too.\n\n34.\n\nWhen you state a question or an argument, and your opponent gives you no direct answer or reply, but evades it by a counter-question or an indirect answer, or some assertion which has no bearing on the matter, and, generally, tries to turn the subject, it is a sure sign that you have touched a weak spot, sometimes without knowing it. You have, as it were, reduced him to silence. You must, therefore, urge the point all the more, and not let your opponent evade it, even when you do not know where the weakness which you have hit upon really lies.\n\n35.\n\nThere is another trick which, as soon as it is practicable, makes all others unnecessary. Instead of working on your opponent's intellect by argument, work on his will by motive; and he, and also the audience if they have similar interests, will at once be won over to your opinion, even though you got it out of a lunatic asylum; for, as a general rule, half an ounce of will is more effective than a hundredweight of insight and intelligence. This, it is true, can be done only under peculiar circumstances. If you succeed in making your opponent feel that his opinion, should it prove true, will be distinctly prejudicial to his interest, he will let it drop like a hot potato, and feel that it was very imprudent to take it up.\n\nA clergyman, for instance, is defending some philosophical dogma; you make him sensible of the fact that it is in immediate contradiction with one of the fundamental doctrines of his Church, and he abandons it.\n\nA landed proprietor maintains that the use of machinery in agricultural operations, as practised in England, is an excellent institution, since an engine does the work of many men. You give him to understand that it will not be very long before carriages are also worked by steam, and that the value of his large stud will be greatly depreciated; and you will see what he will say.\n\nIn such cases every man feels how thoughtless it is to sanction a law unjust to himself--quam temere in nosmet legem sancimus iniquam! Nor is it otherwise if the bystanders, but not your opponent, belong to the same sect, guild, industry, club, etc., as yourself. Let his thesis be never so true, as soon as you hint that it is prejudicial to the common interests of the said society, all the bystanders will find that your opponent's arguments, however excellent they be, are weak and contemptible; and that yours, on the other hand, though they were random conjecture, are correct and to the point; you will have a chorus of loud approval on your side, and your opponent will be driven out of the field with ignominy. Nay, the bystanders will believe, as a rule, that they have agreed with you out of pure conviction. For what is not to our interest mostly seems absurd to us; our intellect being no siccum lumen. This trick might be called \"taking the tree by its root\"; its usual name is the argumentum ab utili.\n\n36.\n\nYou may also puzzle and bewilder your opponent by mere bombast; and the trick is possible, because a man generally supposes that there must be some meaning in words:\n\nGewöhnlich glaubt der Mensch, wenn er nur Worte hört, Es müsse sich dabei doch auch was denken lassen.\n\nIf he is secretly conscious of his own weakness, and accustomed to hear much that he does not understand, and to make as though he did, you can easily impose upon him by some serious fooling that sounds very deep or learned, and deprives him of hearing, sight, and thought; and by giving out that it is the most indisputable proof of what you assert. It is a well-known fact that in recent times some philosophers have practised this trick on the whole of the public with the most brilliant success. But since present examples are odious, we may refer to The Vicar of Wakefield for an old one.\n\n37.\n\nShould your opponent be in the right, but, luckily for your contention, choose a faulty proof, you can easily manage to refute it, and then claim that you have thus refuted his whole position. This is a trick which ought to be one of the first; it is, at bottom, an expedient by which an argumentum ad hominem is put forward as an argumentum ad rem. If no accurate proof occurs to him or to the bystanders, you have won the day. For example, if a man advances the ontological argument by way of proving God's existence, you can get the best of him, for the ontological argument may easily be refuted. This is the way in which bad advocates lose a good case, by trying to justify it by an authority which does not fit it, when no fitting one occurs to them.",
+  "summary": "With a straight face, a nineteenth-century German thinker teaches readers how to win when they are wrong. Pretend not to understand, he says, so that listeners think your rival is talking nonsense. Attach an ugly label to the idea. Admit that it sounds good but claim that it fails in life. If the rival avoids a point, press harder there, because it hurts. Best of all, show the listeners that the truth would cost them money. Failing that, use grand words that mean nothing, or beat one bad proof and announce that the whole case has fallen. Some tricks come with an equally polite reply.",
+  "accent_notes": [
+   "The clearer half of the day. LibriVox's accents list describes Carl Manchester's voice as slightly northern English and slightly Welsh.",
+   "Northern traces: a short A in 'answer', 'class' and 'last' at times, and a rounder U in 'some' and 'trust'. The R after a vowel is silent.",
+   "Each trick is a set of instructions: the condition first ('If you are confronted with...'), then the action, then the reason. Listen for 'thus', 'hence' and 'for'.",
+   "Sarcastic voices are hidden in the text. Listen for the over-polite tone in 'with your penetrating intellect, it must be very easy for you'.",
+   "Latin and German appear without warning ('nolens volens' means whether he likes it or not). Let them pass; the English around them gives the sense.",
+   "The author uses 'lunatic asylum' and a religious example in the manner of his time. The numbers 31 to 37 are read aloud, so they are safe places to restart."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Politicians use trick 35 more than any other.' Explain the trick in your own words, give an example without naming a private person, and say how listeners can protect themselves. Use 'insinuate' and 'evade'."
+ },
+ {
+  "id": "li-300",
+  "day": 150,
+  "title": "Debate: an opposition speech on leaving the European Union",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 8.7,
+  "media": {
+   "type": "youtube",
+   "yt": "xG12wRojcHY",
+   "start": 251,
+   "end": 772
+  },
+  "source": {
+   "name": "Oxford Union (Nikolay Koshikov, EU debate, opposition, June 2016)",
+   "page": "https://www.youtube.com/watch?v=xG12wRojcHY",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a Brexiteer",
+    "meaning": "a person who wanted Britain to leave the EU",
+    "ur": "بریگزٹ کا حامی"
+   },
+   {
+    "w": "jeopardise",
+    "meaning": "put something valuable in danger",
+    "ur": "خطرے میں ڈالنا"
+   },
+   {
+    "w": "red tape",
+    "meaning": "too many official rules and forms",
+    "ur": "سرخ فیتہ، دفتری رکاوٹیں"
+   },
+   {
+    "w": "empty rhetoric",
+    "meaning": "fine words with no substance",
+    "ur": "کھوکھلی خطابت"
+   },
+   {
+    "w": "an armchair expert",
+    "meaning": "a person who gives opinions without real experience",
+    "ur": "گھر بیٹھا ماہر"
+   },
+   {
+    "w": "a concession",
+    "meaning": "something you give up to reach an agreement",
+    "ur": "رعایت"
+   },
+   {
+    "w": "adhere to",
+    "meaning": "obey a rule or keep to a promise",
+    "ur": "پابندی کرنا"
+   },
+   {
+    "w": "bite the bullet",
+    "meaning": "Literal: bite metal during pain. Implied: do something unpleasant bravely.",
+    "ur": "کڑوا گھونٹ پینا"
+   },
+   {
+    "w": "have your cake and eat it",
+    "meaning": "enjoy two things that cannot go together",
+    "ur": "دونوں ہاتھوں میں لڈو رکھنا"
+   },
+   {
+    "w": "a spectre",
+    "meaning": "Literal: a ghost. Implied: a fear of something bad.",
+    "ur": "بھوت؛ خوف کا سایہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the speaker want the audience to do?",
+    "options": [
+     "Vote to remain in the EU",
+     "Vote to leave the EU",
+     "Refuse to vote at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he attack the other side in the middle of the speech?",
+    "options": [
+     "He laughs at its accent",
+     "He takes each foreign model that it likes and rejects it",
+     "He says that it has no supporters"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens after the first interruption?",
+    "options": [
+     "The debate is stopped",
+     "The speaker leaves the hall",
+     "An officer explains the rules of the house"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (A NUMBER). According to the Treasury, by 2030 the economy would be ____ per cent smaller.",
+    "answers": [
+     "6",
+     "six"
+    ]
+   },
+   {
+    "q": "What would Britain fully control again, in his joke?",
+    "answers": [
+     "fishing rights",
+     "fishing",
+     "its fishing rights"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). One British minister even praises the example of ____.",
+    "answers": [
+     "Albania"
+    ]
+   },
+   {
+    "q": "What percentage of Norwegians opposed membership, according to the interrupter?",
+    "answers": [
+     "79",
+     "79%",
+     "79 per cent",
+     "seventy-nine"
+    ]
+   },
+   {
+    "q": "How many British citizens live in continental Europe, in the speech?",
+    "answers": [
+     "2 million",
+     "two million"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). In Singapore, ____ per cent of the people are expatriates and foreigners.",
+    "answers": [
+     "40",
+     "forty"
+    ]
+   },
+   {
+    "q": "What nationality does he mention at the end?",
+    "answers": [
+     "Russian"
+    ]
+   }
+  ],
+  "dictation": [
+   "In the seventies it was the other party that was divided.",
+   "He says that leaving means less food for the poor.",
+   "The visitor should have waited until the speaker gave way.",
+   "Britain is much bigger than its capital.",
+   "He ends with a choice between two lists of leaders."
+  ],
+  "shadow": [
+   "Let's be honest though",
+   "empty rhetoric cannot create jobs",
+   "None of them work.",
+   "Unfortunately, I'm running out of time",
+   "Please rise and state your point.",
+   "But suppose we bite the bullet",
+   "I know the right answer"
+  ],
+  "summary": "Two weeks before a historic British vote, a student officer of the society speaks for staying in Europe. He starts with irony, since the two big parties have changed places since the seventies. A long list of dangers follows, from prices to peace in Ireland. Then he examines the futures offered by his rivals, a new one from each leader, and finds a fault in every example. Somebody shouts out a figure about Norway, the room applauds, and the president must explain when a listener may speak. Undisturbed, he attacks the dream of a rich island state, praises what Britain did for its eastern neighbours, and ends with names.",
+  "accent_notes": [
+   "The harder half of the day: a long written speech, read fast, with noise from the hall. Nikolay Koshikov says that he is Russian; most of his accent is southern British, learned young.",
+   "Small Russian traces: articles that slip ('of EU regulation'), a firm R in places, and W and V close together in 'would vote'. The rhythm is otherwise that of an Oxford debater.",
+   "Rhetorical moves: the irony at the start, the list of authorities (banks, unions, lawyers), the pattern of one leader and one failed model, and the final pair of lists.",
+   "'After all, that wouldn't be the first time he's done it' is an accusation made as a joke. Listen for the laugh to be sure.",
+   "Rules you can hear: 'point of information' is a question to the speaker, who may refuse it; 'point of order' is a complaint to the president about the rules.",
+   "The speech is from June 2016. It is one side of a debate, and its figures are claims of that time; the country voted to leave."
+  ],
+  "speak": "Speak for 90 seconds against this speaker, or for him, but use his method: take two foreign models that people praise and show why each one would or would not work in your own country. Use 'bite the bullet' and 'suppose we...'."
+ },
+ {
+  "id": "li-308",
+  "day": 154,
+  "title": "Question time with Slavoj Žižek: are we trapped in our own point of view?",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 6.9,
+  "media": {
+   "type": "youtube",
+   "yt": "545x4EldHlg",
+   "start": 2402,
+   "end": 2815
+  },
+  "source": {
+   "name": "Oxford Union (Slavoj Žižek, address and questions, uploaded January 2019)",
+   "page": "https://www.youtube.com/watch?v=545x4EldHlg",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a Platonist",
+    "meaning": "a follower of the Greek philosopher Plato",
+    "ur": "افلاطون کا پیرو"
+   },
+   {
+    "w": "analytic philosophy",
+    "meaning": "the style common in Britain and America: logic, language, small clear problems",
+    "ur": "تجزیاتی فلسفہ"
+   },
+   {
+    "w": "continental philosophy",
+    "meaning": "the style linked with Germany and France: history, society, experience",
+    "ur": "یورپی (براعظمی) فلسفہ"
+   },
+   {
+    "w": "the burden falls on",
+    "meaning": "it is the duty of",
+    "ur": "ذمہ داری ... پر آتی ہے"
+   },
+   {
+    "w": "simplistic",
+    "meaning": "too simple to be fair",
+    "ur": "حد سے زیادہ سادہ"
+   },
+   {
+    "w": "transcendental",
+    "meaning": "about the conditions that make knowledge possible",
+    "ur": "علم کی ممکنہ شرائط سے متعلق"
+   },
+   {
+    "w": "circular",
+    "meaning": "using the conclusion as part of the proof",
+    "ur": "دائروی (دلیل)"
+   },
+   {
+    "w": "a presupposition",
+    "meaning": "something accepted before the discussion begins",
+    "ur": "پیشگی مفروضہ"
+   },
+   {
+    "w": "a paradigm",
+    "meaning": "the model of thinking shared by a whole period",
+    "ur": "فکری نمونہ"
+   },
+   {
+    "w": "the horizon",
+    "meaning": "Literal: the line where sky meets land. Here: the limit of what we can think.",
+    "ur": "افق؛ حدِ فکر"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the member of the audience want him to defend?",
+    "options": [
+     "His right to speak at Oxford",
+     "The value of one tradition of philosophy",
+     "The politics of South Africa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he answer?",
+    "options": [
+     "He refuses to compare them",
+     "He says that science has replaced philosophy",
+     "He praises and criticises both traditions, then names a deeper problem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the deeper problem?",
+    "options": [
+     "Describing the world as it is, when we always see it from somewhere",
+     "Finding money for research",
+     "Translating old books correctly"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "In Plato's late works, what happens apart from one man talking?",
+    "answers": [
+     "the other man agrees every ten minutes",
+     "the other guy agrees",
+     "someone says yes every ten minutes",
+     "the other person just agrees"
+    ]
+   },
+   {
+    "q": "What colour is worn by the person who gets the microphone?",
+    "answers": [
+     "blue",
+     "dark blue"
+    ]
+   },
+   {
+    "q": "Where is that person from?",
+    "answers": [
+     "South Africa"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). The gap is between ____ and the transcendental approach.",
+    "answers": [
+     "realism"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). In every epoch, opposite sides share some ____.",
+    "answers": [
+     "presuppositions"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Foucault would call evolution part of a modern scientific ____.",
+    "answers": [
+     "paradigm"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). For radical Marxists the last horizon is ____.",
+    "answers": [
+     "social practice",
+     "practice"
+    ]
+   }
+  ],
+  "dictation": [
+   "He jokes that a dialogue can be one person talking.",
+   "He admires many analytic thinkers.",
+   "Some continental writers do not take science seriously.",
+   "Science cannot fully explain the rules of its own method.",
+   "Even enemies share the ideas of their time."
+  ],
+  "shadow": [
+   "I'm all for a dialogue with you",
+   "this is a moment of anxiety",
+   "don't be afraid",
+   "the way it is",
+   "to put it in very simplistic terms",
+   "from where you are speaking"
+  ],
+  "summary": "Before taking questions, the Slovene philosopher teases the hall with a comparison between his own habits and those of an ancient Greek. The first question comes from an admirer who is tired of defending European thought in a university that prefers logic. The reply starts generously towards both camps and then climbs quickly. One way of thinking claims to report facts as they stand. Another says that each report depends on the frame of the person who makes it. He plays the part of a French historian of ideas who, asked about the soul or evolution, will only describe the age in which the question makes sense.",
+  "accent_notes": [
+   "The hardest clip of the fortnight. Slavoj Žižek is Slovene, and speaks fast, with sniffs, loose gestures and sentences that restart three times.",
+   "From Slovene: a rolled R in 'reality' and 'circular', a strong hissing S, V for W in 'way' and 'world', D or Z for TH, and missing or added articles.",
+   "His connecting phrase is 'and so on and so on'. It means: the list is finished, here comes the next idea. Rest there.",
+   "Listening habit: follow the frame, not the names. 'On the one hand... then we have... the idea is... for example... so what I'm saying is'.",
+   "The question is hard to hear because the voice is far from the microphone. Take three words, 'analytical', 'burden', 'continental', and build the rest.",
+   "The captions fail on names: Kripke, Habermas, Foucault and his word 'episteme'. He also jokes about choosing speakers fairly; some may find it rude. The clip ends in the middle of his answer."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Nobody can describe the world without a point of view.' Use one example from news or history and one from science, then answer a person who says that facts are facts. Use 'to put it simply' and 'a presupposition'."
+ }
+]
