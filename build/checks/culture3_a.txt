@@ -102,14 +102,6 @@ u Accepted everywhere, including news and politics: "another Groundhog Day in th
 r "At least the coffee is different this time." If you do not know it: "Groundhog Day? Is that the film where the day repeats?"
 t "Groundhog Day" یعنی وہی بور کن دن یا کام بار بار؛ دفتر اور خبروں میں عام ہے۔
 
-# reference | The Truman Show: "Is my life a TV show?" | classic | global
-w A man slowly discovers that his whole town is a television studio and his friends are actors. People mention it when too many strange coincidences happen, or when someone's life is filmed too much, such as the children of family vloggers.
-o The 1998 film with Jim Carrey, made before reality television and social media took over.
-l I feel like I'm in The Truman Show. | Where are the cameras? | Good afternoon, good evening and good night! | It predicted influencers.
-u Good for talking about privacy. As a joke: the same red car passes you three times.
-r "The writers are getting lazy this season." This line works for any strange coincidence. If unknown: "Is that the one where his life is fake?"
-t ایسا لگے کہ زندگی کوئی ڈرامہ ہے اور سب اداکار ہیں تو "Truman Show" کہتے ہیں۔
-
 # reference | Squid Game, Parasite and the Korean wave | current | global
 w Korean stories about money and class became world hits. In Squid Game, poor people play children's games for a huge prize, and losers die. In Parasite, a poor family enters a rich house. "It's like Squid Game" = a cruel competition.
 o Parasite (2019) was the first film not in English to win the Best Picture Oscar. Squid Game ran on Netflix from September 2021 to June 2025.
@@ -117,14 +109,6 @@ l This job interview is Squid Game. | Red light, green light! | You have to watc
 u Good topics: subtitles against dubbing, and why stories of rich and poor travel so well.
 r "The doll still scares me." If you have not seen them: "Is it too violent for me, or worth it?"
 t سخت مقابلے کو "It's Squid Game" کہتے ہیں؛ یہ کورین کہانیاں امیر غریب کے فرق پر ہیں۔
-
-# reference | American Psycho and the business card scene | classic | global
-w A rich banker is polite, perfect and possibly a murderer. In one scene, men in suits become sick with envy over nearly identical business cards. The film laughs at empty status; some online fans miss that and admire him as a "sigma male".
-o The 2000 film with Christian Bale, from Bret Easton Ellis's novel of 1991, directed by Mary Harron.
-l Let's see Paul Allen's card. | I have to return some videotapes. | Look at that subtle off-white colouring. | Very nice.
-u "Let's see Paul Allen's…" compares anything: laptops, lunchboxes, CVs. "I have to return some videotapes" is a silly excuse for leaving.
-r "Impressive. Very nice." Say it slowly and coldly. If you do not know it: "Are we competing over business cards now?"
-t یہ فلم کھوکھلی نمائش کا مذاق اڑاتی ہے؛ "Let's see Paul Allen's…" چیزوں کے موازنے پر کہتے ہیں۔
 
 # reference | The Devil Wears Prada: "That's all" | current | global
 w Miranda Priestly is a frightening fashion editor who never raises her voice. "That's all" dismisses people coldly. The "blue sweater" speech explains that even people who do not care about fashion wear what fashion people chose for them.
@@ -158,14 +142,6 @@ u "A few moments later", in a French accent, is used in videos to show time pass
 r "There's a SpongeBob for everything." If you did not watch it: "I only know him from memes. Is the cartoon really that good?"
 t سپنج بوب کی ہر موڈ کی تصویر موجود ہے؛ lIkE tHiS لکھنا کسی کی نقل اتار کر مذاق اڑانا ہے۔
 
-# reference | Two Avatars: blue people and the last airbender | current | global
-w Say which Avatar you mean. One is James Cameron's film series about tall blue people on the planet Pandora. The other is a cartoon about a boy, Aang, who controls air, water, earth and fire. Fans of the cartoon feel strongly about it.
-o Cameron's first film (2009) is the highest-earning film ever; the third, Fire and Ash, came in December 2025. The cartoon The Last Airbender ran from 2005 to 2008.
-l The blue one or the cartoon? | Everything changed when the Fire Nation attacked. | My cabbages! | Nobody remembers a single character's name.
-u A common joke says the blue films earn billions but nobody can quote them. "Everything changed when…" introduces any disaster.
-r "Wait, blue people or bending?" This question alone shows you know both. If neither: "Which one is worth my weekend?"
-t Avatar دو ہیں: نیلے لوگوں کی فلم اور Aang والا کارٹون؛ پہلے پوچھیں "Which one?"
-
 # reference | Anime 1: Dragon Ball, Naruto and One Piece | current | global
 w "Anime" is Japanese animation, watched by adults too. These three long adventures are the starting point. "Over 9000" = an enormous amount. A "filler" episode adds nothing to the story. "The Naruto run" is running with the arms stretched behind you.
 o The One Piece manga started in 1997 and is still going. "It's over 9000!" is from an English version of Dragon Ball Z and became a meme in 2006.
@@ -189,14 +165,6 @@ l We've entered the Upside Down. | Friends don't lie. | Did you like the ending?
 u People joke that the actors grew up faster than their characters. Asking about the ending starts a long talk.
 r "I liked the friends more than the monsters." If you have not watched: "No spoilers, please. Is the first season enough?"
 t "Upside Down" یعنی الٹی دنیا؛ آخری قسط دسمبر ۲۰۲۵ میں آئی اور اختتام پر بحث ہوتی رہی۔
-
-# reference | The Sopranos, The Wire and "prestige TV" | classic | US, global
-w "Prestige TV" means serious, expensive series made with the care of films. The Sopranos is about a mafia boss who sees a therapist. The Wire shows how police, schools and politics fail a city. Saying "The Wire is the best show ever" is a stereotype of a certain kind of man.
-o Both were on the American channel HBO: The Sopranos 1999–2007, The Wire 2002–2008.
-l Have you seen The Wire? | It gets good in season two. | The ending just cut to black. | It's all in the game.
-u If somebody recommends them, they are offering friendship. The sudden black screen at the end of The Sopranos is still debated.
-r "Everyone tells me to watch The Wire. One day I'll obey." If you have seen one: "I needed subtitles for the first season."
-t "Prestige TV" یعنی فلم جیسی سنجیدہ سیریز؛ The Wire کی تعریف کرنا خود ایک مشہور مذاق ہے۔
 
 # reference | Seinfeld: the "show about nothing" | classic | US
 w Four selfish friends in New York argue about tiny social rules: how long to wait for a table, how soon to call. It gave English many expressions. "Yada yada yada" = and so on, skipping details. "A close talker" stands too near.
@@ -240,7 +208,7 @@ t کھانا پکاتے ہوئے "Yes, chef" یعنی ٹھیک ہے، ابھی؛
 
 # reference | Adolescence: the series parents talked about | classic | UK, global
 w A thirteen-year-old boy is arrested for killing a girl from his school. Each of the four episodes is one long shot without cuts. It asked how boys learn hatred of women online, and made "incel" and "manosphere" words that parents and politicians had to learn.
-o A British Netflix drama from March 2025. Owen Cooper, aged fifteen, became the youngest male actor to win an Emmy.
+o A British Netflix drama from March 2025. Owen Cooper, aged fifteen, became the youngest male actor to win a Primetime Emmy.
 l Have you seen Adolescence? | It's all one shot. | I had to sit in silence afterwards. | Do you know what your kids watch?
 u Bring it up in serious talks about boys, phones and schools. It is heavy, so do not joke about it.
 r "It's hard to watch, but the last episode is brilliant." If you have not seen it: "I've heard it's painful. What did it get right?"
@@ -253,14 +221,6 @@ l It's like the TARDIS in here! | Exterminate! | Who's your Doctor? | Bigger on 
 u "Who's your Doctor?" means the actor you grew up with. British people use the TARDIS comparison even if they never watched it.
 r About a bag that holds everything: "It's a TARDIS." If you do not know it: "The blue box? I know the box, not the Doctor."
 t باہر سے چھوٹی مگر اندر سے بڑی جگہ کو برطانوی لوگ "like the TARDIS" کہتے ہیں۔
-
-# reference | South Park, Family Guy and Rick and Morty | current | US, global | !work
-w Adult cartoons that make fun of everything. South Park mocks this week's news with rude children. Family Guy jumps to random jokes ("cutaways"). In Rick and Morty a drunk scientist drags his grandson through space.
-o South Park started in 1997, Family Guy in 1999 and Rick and Morty in 2013. South Park episodes can be made in about a week, so they are very current.
-l Oh my God, they killed Kenny! | South Park did an episode on it. | That's a cutaway gag. | It's not for kids.
-u Quote them with friends only, because the humour is often offensive on purpose. There is an old joke that some Rick and Morty fans think they are geniuses for liking it.
-r "I like the clips more than whole episodes." If it is not for you: "Not really my humour, but I get why people like it."
-t یہ بڑوں کے کارٹون ہیں اور جان بوجھ کر بدتمیز؛ دفتر میں ان کے جملے نہ دہرائیں۔
 
 # reference | Star Trek: "Beam me up" | classic | US, global
 w Explorers travel in a starship, mostly solving problems by talking. "Beam me up, Scotty" = get me out of here. A "red shirt" is a character who exists only to die. "Live long and prosper" goes with a hand sign: a V between the middle and ring fingers.
@@ -277,14 +237,6 @@ l I volunteer as tribute! | May the odds be ever in your favour. | Team Edward o
 u "May the odds…" is said before exams and ticket sales. "Team X" now works for any choice between two people.
 r When nobody wants to call the plumber: "Fine, I volunteer as tribute." If unknown: "I missed the vampire years. Which team wins?"
 t "I volunteer as tribute!" یعنی یہ ناپسند کام میں کر لوں گا؛ امتحان سے پہلے "May the odds…" کہتے ہیں۔
-
-# reference | Fast & Furious: it's all about family | classic | global
-w Films about street racing that became wilder each time, until a car went to space. Vin Diesel's character talks about "family" so often that it became a joke: nothing is stronger than family.
-o The series started in 2001. The family meme exploded in summer 2021 with the ninth film. Paul Walker, one of the stars, died in 2013, and the farewell song "See You Again" is still played at goodbyes.
-l I don't have friends. I got family. | Nothing is stronger than family. | It's about family. | They drove a car into space!
-u Say "family" in a deep, serious voice when friends share food or help you move house.
-r "Family." One word, slow and deep, is the full joke. If you do not know it: "Do I need to watch all of them to understand?" No.
-t فلم میں "family" اتنی بار آتا ہے کہ مذاق بن گیا؛ بھاری آواز میں بس "Family" کہہ دیں۔
 
 # reference | British rom-coms: Notting Hill and Love Actually | classic | UK, global
 w Romantic comedies where shy, wealthy Londoners say sorry a lot and then run to an airport. "Just a girl, standing in front of a boy" is copied for jokes. The man with the cards at the door is parodied every Christmas.

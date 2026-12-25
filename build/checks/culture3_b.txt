@@ -46,14 +46,6 @@ u "Knees weak, arms are heavy" is quoted before an exam or interview. "I stan" n
 r Before your presentation: "Palms are sweaty." A friend will finish it. If you do not know it: "Why is everyone talking about spaghetti?"
 t "Stan" یعنی پکا مداح، اسی گلوکار کے گانے سے آیا؛ "Mom's spaghetti" گھبراہٹ پر مذاق ہے۔
 
-# reference | Beyoncé, the Beyhive and "Who run the world?" | current | US, global
-w A singer treated almost like royalty: "Queen Bey". Her fans, the Beyhive, attack critics with bee emojis. She releases albums without warning, so "doing a Beyoncé" can mean a surprise release. "You have the same 24 hours as Beyoncé" was serious advice; now it is a joke, because she has staff.
-o First famous with Destiny's Child in the late 1990s; Lemonade came in 2016 and Cowboy Carter, a country album, in 2024.
-l Who run the world? Girls! | I woke up like this. | The Beyhive is coming for you. | Same 24 hours as Beyoncé.
-u "I woke up like this" is said with obvious irony when one looks terrible, or very well prepared.
-r "She has the same 24 hours, but not the same laundry." If you know little: "I respect her, mostly out of fear of the fans."
-t "Same 24 hours as Beyoncé" پہلے نصیحت تھی، اب طنز ہے کیونکہ ان کے پاس پورا عملہ ہے۔
-
 # reference | UK rap, grime and drill | current | UK
 w Grime is fast, angry London music at about 140 beats a minute. British rap is slower and more personal. Drill is darker and is often blamed for violence, which others call unfair. Much London slang ("mandem", "peak", "wagwan") travels through these songs and has Caribbean roots.
 o Grime grew in East London around 2002. Stormzy headlined Glastonbury in 2019; Dave, Skepta, Little Simz and Central Cee are other big names.
@@ -70,14 +62,6 @@ u Do not call fans "crazy girls": they are of all ages and include many men. Boy
 r "I don't know the members yet. Who's your bias, and why?" A fan will be happy for twenty minutes.
 t "Bias" یعنی گروپ میں پسندیدہ رکن اور "comeback" یعنی نیا گانا؛ مداحوں کو پاگل نہ کہیں۔
 
-# reference | "It's not a phase, Mom": emo and rock kids | classic | US, UK
-w Emo music mixes loud guitars and very sad words. In the 2000s its fans wore black, with a long fringe over one eye. "It's not a phase, Mom!" is what they told parents; adults now say it with a smile about their old style.
-o My Chemical Romance's The Black Parade is from 2006. One piano note, G, at the start of its title song is enough to make a whole room scream.
-l It's not a phase, Mom! | I was such an emo kid. | *one piano note plays* | When I was a young boy…
-u People in their thirties enjoy sharing embarrassing photos of this time. "When We Were Young" is a festival for that nostalgia.
-r "Please tell me you have photos." If you had none of this: "My rebel phase was listening to Junoon too loudly."
-t "It's not a phase" وہ جملہ ہے جو نوجوان والدین سے کہتے تھے؛ اب بڑے ہو کر خود پر ہنستے ہیں۔
-
 # reference | Nirvana T-shirts and "name three songs" | classic | US, global
 w Band T-shirts are now fashion, so many people wear them without knowing the music. "Name three songs" is the rude test that fans give, often to women. The phrase is now quoted to laugh at such gatekeeping: acting as if only "real" fans are allowed.
 o Nirvana made grunge famous in 1991 with "Smells Like Teen Spirit". The singer, Kurt Cobain, died in 1994 at 27, like Jimi Hendrix, Janis Joplin and Amy Winehouse: "the 27 Club".
@@ -93,14 +77,6 @@ l Jolene, Jolene, Jolene, Jolene! | Everything except country. | I'm in my count
 u "I like everything except country" was a standard answer about music taste. Many now hear a class insult in it.
 r "I didn't expect to like it, but the stories are good." About Dolly: "Everybody seemed to love her, on every side."
 t "Everything except country" کہنے میں طبقاتی حقارت سنائی دیتی ہے؛ ڈولی پارٹن کو تقریباً سب پسند کرتے تھے۔
-
-# topic | Electronic music: "wait for the drop" | current | UK, Europe, US
-w House, techno, and drum and bass are dance music made with machines. The "drop" is the moment when the beat returns hard after a quiet build-up. "Rave" is a long dance party. In ordinary talk, "wait for the drop" builds excitement for anything.
-o House began in Chicago and techno in Detroit in the 1980s; Britain's illegal raves around 1989 made the culture famous.
-l Wait for the drop. | It's not techno, it's house. | Who's on the decks? | My ears are still ringing.
-u People at such events may use drugs; you can say no without explaining. Foam earplugs are normal, not strange.
-r "I can't tell house from techno yet. What should I listen for?" For the party: "I'm only here for the dancing."
-t "The drop" وہ لمحہ ہے جب دھن خاموشی کے بعد زور سے لوٹتی ہے؛ پارٹی میں منع کرنا بالکل ٹھیک ہے۔
 
 # reference | One Direction, Zayn and growing up a fan | classic | UK, global
 w A boy band made on a television talent show, and the great teenage love of women now in their twenties. Zayn Malik, from Bradford, has a Pakistani father, so he meant a lot to many British Pakistanis. "Zayn leaving" is remembered as a small tragedy.
@@ -136,7 +112,7 @@ t "A bit of everything" سے بات ختم ہو جاتی ہے؛ ایک اندا�
 
 # rule | Concert manners and the ticket fight | current | UK, US
 w Buying tickets is a battle: online queues, codes, high fees and "dynamic pricing", where the price rises with demand. At the show, people dislike constant filming, talking through quiet songs and pushing to the front late.
-o Anger peaked with Taylor Swift's 2022 sale in the US and Oasis's in the UK in 2024. In 2025 the UK said it would ban resale above the original price.
+o Anger peaked with Taylor Swift's 2022 sale in the US and Oasis's in the UK in 2024. In November 2025 the UK government promised to ban resale above the original price; in December 2026 the law was still being prepared.
 l I'm number 40,000 in the queue. | Down in front! | They played all the deep cuts. | Who's the support act?
 u "Support act" (UK) or "opener" (US) plays first. "Deep cuts" are lesser-known songs. "Encore" is the extra song at the end.
 r To a talking neighbour: "Sorry, could you keep it down for this one?" To a friend who lost tickets: "Gutted for you. Any luck with resale?"

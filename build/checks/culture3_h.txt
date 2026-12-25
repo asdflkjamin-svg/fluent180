@@ -1,0 +1,127 @@
+# rule | The 1:1: your regular meeting with your manager | current | UK, US
+w A "one-to-one" (UK) or "one-on-one" (US) is a private talk every week or two. It is your meeting, not an inspection: you bring topics. Good ones: a problem you need help with, what comes next, and how you are doing. "Nothing from me" every week looks uninterested.
+o Common in tech and office companies, and spread by American management books such as High Output Management (1983).
+l What's on your mind? | Can I run something by you? | How am I doing so far? | What should I focus on next?
+u "Can I run something by you?" = may I tell you an idea and hear your opinion? Keep a small list during the week.
+r To "How are things?": "Mostly good. One thing I'd like your help with is the report." Then ask: "Is there anything I should do differently?"
+t یہ آپ کی میٹنگ ہے، تفتیش نہیں؛ ہر بار ایک سوال یا مسئلہ ساتھ لائیں، "Nothing from me" نہ کہیں۔
+
+# humour | Office jargon, part two: "low-hanging fruit" | current | US, UK
+w "Low-hanging fruit" = the easy tasks. "Deep dive" = detailed study. "Move the needle" = make a real difference. "Get your ducks in a row" = be organised. "Boil the ocean" = try to do too much. People use them seriously by day and laugh at them in the evening.
+o Mostly American business language. "Buzzword bingo", a game of secretly ticking these phrases in meetings, dates from the 1990s.
+l Let's start with the low-hanging fruit. | We need to move the needle. | Can we park that? | Let's unpack that.
+u "Can we park that?" = stop discussing it now, and often for ever. Understand these phrases, but plain words make a better impression.
+r Sincerely: "So the easy ones first, right?" Jokingly, after three in one sentence: "Bingo."
+t "Low-hanging fruit" آسان کام، "park that" یعنی ابھی رہنے دیں، اکثر ہمیشہ کے لیے؛ سادہ لفظ بہتر لگتے ہیں۔
+
+# rule | Feedback: finding the real message | current | UK, US
+w Criticism is often wrapped in praise: the "feedback sandwich". "Really good start. You might want to look at the structure. Great energy!" The middle is the message. "You might want to…" usually means "Please do this". American praise is stronger, so "awesome" may mean only "fine".
+o Managers are trained to protect motivation. Dutch, German and Israeli colleagues are often much more direct.
+l You might want to… | One thing to consider… | It's nearly there. | Have you thought about…?
+u Ask one clarifying question: "Which part should I change first?" Do not explain for five minutes why you did it that way.
+r "Thanks, that's useful. So the main thing is the structure?" Repeating the main point proves that you heard it.
+t اصل پیغام تعریفوں کے بیچ میں ہوتا ہے؛ "You might want to…" کا مطلب ہے، براہِ کرم یہ ضرور کریں۔
+
+# rule | Networking and the "coffee chat" | current | US, UK
+w Asking a stranger for fifteen minutes about their job is normal, not shameless. You ask for advice, never directly for a job. If it goes well, they may offer help themselves. Prepare three questions, watch the time, and send thanks the same day.
+o Many jobs are filled through contacts. Career offices at universities teach this openly.
+l Could I ask you a few questions about your work? | How did you get into it? | Would you be open to a quick chat? | Is there anyone else I should talk to?
+u Send three or four lines: who you are, why them, how long, a choice of times. Half will not answer; this is not personal.
+r "I'm a student from Lahore interested in data work. Could I ask for fifteen minutes of advice?" At the end: "What would you do in my place?"
+t نوکری نہیں، مشورہ مانگیں؛ پندرہ منٹ کی درخواست عام بات ہے، جواب نہ آئے تو دل پر نہ لیں۔
+
+# rule | Interviews: "Tell me about yourself" | classic | UK, US
+w It is not a request for your life story, family or age. Give ninety seconds: what you do now, one relevant success, why this job. For "Tell me about a time when…", use STAR: situation, task, action, result. Speak about "I", not only "we".
+o "Behavioural" questions became standard because past behaviour is thought to predict future behaviour.
+l Walk me through your CV. | Tell me about a time you failed. | What's your biggest weakness? | Do you have any questions for us?
+u "I'm a perfectionist" is a weakness everybody jokes about. Name a real, small one and what you do about it. Always have two questions ready.
+r "I'm finishing a computing degree, I built a booking app for my uncle's shop, and I'd like to do that on a bigger scale." To the last: "What does a good first three months look like?"
+t خاندان اور عمر نہ بتائیں؛ نوے سیکنڈ میں: ابھی کیا کرتے ہیں، ایک کامیابی، یہ نوکری کیوں؛ اور "I" کہیں، صرف "we" نہیں۔
+
+# topic | Talking about salary | current | US, UK
+w Friends of the same age talk about pay more openly than their parents did, but still carefully. In interviews, say a range, not "as you wish". "Competitive salary" in an advert usually means that they do not want to say. Negotiating politely is expected.
+o Several US states and the EU now require pay information in many job adverts. Younger workers share pay on sites such as Glassdoor.
+l What are your salary expectations? | Is there any flexibility on that? | The going rate is about… | They lowballed me.
+u "Lowball" = offer far too little. With a friend: "Do you mind if I ask what range that's in?" is accepted; "How much do you earn?" is still blunt.
+r "Based on what I've seen, I'm looking for 32 to 36 thousand. Is that in your range?" If a stranger asks: "Enough to complain about."
+t انٹرویو میں "As you wish" نہ کہیں، ایک رینج بتائیں؛ "Is there any flexibility?" شائستہ بھاؤ تاؤ ہے۔
+
+# rule | Owning a mistake at work | current | UK, US
+w Say it early, before others discover it. Four steps: what happened, the effect, what you have already done, what you need. Hiding it is far worse than making it. Long apologies waste time; solutions calm people.
+o Many companies try to have a "blameless" culture, where people study the system and not the guilty person. It does not work everywhere.
+l I've made a mistake and I want to flag it. | That's on me. | Here's how I'm fixing it. | We've all been there.
+u "That's on me" = it is my responsibility. "Flag" = to point out a problem. Do not blame a colleague, even if part of it was theirs.
+r "I sent the client the old file. I've already sent the right one and apologised. Is there anything else I should do?"
+t غلطی چھپائیں نہیں، جلدی بتائیں: کیا ہوا، اثر کیا ہے، کیا ٹھیک کر دیا؛ "That's on me" ذمہ داری ماننا ہے۔
+
+# rule | Pushing back on a deadline | current | UK, US
+w Saying "Yes, sir" and then being late is worse than an honest warning. "Pushing back" means disagreeing politely. Show the choice: "I can do A by Friday, or A and B by Tuesday. Which is better?" It is seen as professional, not lazy.
+o Managers there usually expect to be told the truth about time; silence is understood as "everything is fine".
+l That's going to be tight. | What's the priority here? | I don't have capacity this week. | Something's got to give.
+u "It's a bit tight" from a British colleague may mean "impossible". "ASAP" is vague, so ask for a day.
+r "I'd love to help. If I take this on, the report moves to Monday. Is that OK?" If it is really urgent: "When do you need it at the latest?"
+t "Yes" کہہ کر دیر کرنے سے بہتر ہے انتخاب دیں: "A by Friday, or both by Tuesday?"؛ یہ سستی نہیں، پیشہ ورانہ بات ہے۔
+
+# rule | Calling in sick and being "out of office" | current | UK, US
+w One short message before work starts is enough. You need not describe your stomach. "OOO" = out of office. "Annual leave" (UK) or "PTO", paid time off (US), is yours to use: a good team does not expect answers while you are away. Working with a fever impresses nobody.
+o British full-time workers have at least 5.6 weeks of paid holiday by law; the US has no national legal minimum, so attitudes differ.
+l I'm not well, so I won't be in today. | Feel better! | I'm OOO until the 12th. | Who's covering for you?
+u "Pulling a sickie" = pretending to be ill, British slang. A "mental health day" is accepted in some places; "I'm not well" covers it everywhere.
+r "Morning. I'm not well and won't be in today. Sam has the files for the 2 p.m. call." To a sick colleague: "Rest! We've got this."
+t بیماری کی تفصیل ضروری نہیں؛ "I'm not well, I won't be in today" کافی ہے، چھٹی پر جواب دینا لازم نہیں۔
+
+# rule | Hybrid work and video-call manners | current | UK, US
+w Many offices ask for two or three days a week in person. On calls: mute when you are not speaking, say your name in a large group, and look at the camera when greeting people. Camera on is polite in small meetings; ask in big ones.
+o Normal since 2020. "RTO" = return to office, a frequent argument. "Coffee badging" = coming in briefly just to be seen.
+l You're on mute. | Can everyone see my screen? | You go. No, you go. | Let's give people a minute to join.
+u The minute before the meeting starts is for small talk: weather, weekend, someone's cat. Silence with your camera on feels strange.
+r When two people speak together: "Sorry, you go first." If your internet dies: "I'm back, sorry. You were saying something about the budget?"
+t میٹنگ سے پہلے کا ایک منٹ ہلکی گپ کا ہے؛ ایک ساتھ بول پڑیں تو کہیں "Sorry, you go first."
+
+# rule | Leaving a job, and the words for losing one | current | UK, US
+w If you leave: tell your manager first, in person, then write a short letter with your notice period. Do not insult anyone on the way out ("Don't burn bridges"). Losing a job because it no longer exists is "being made redundant" (UK) or "laid off" (US). "Fired" or "sacked" suggests your fault.
+o Companies prefer soft words: "restructuring", "letting people go", "rightsizing".
+l I'm handing in my notice. | I've been made redundant. | They let me go. | Onwards and upwards!
+u Never say "Were you fired?" If a friend was laid off, do not begin with advice. Offer a contact, a coffee or a CV check.
+r "I'm so sorry, that's their loss. Do you want to moan or make a plan?" To a manager: "I wanted to tell you first: I've accepted another offer."
+t "Made redundant" یا "laid off" میں آپ کا قصور نہیں، "fired" میں قصور کا اشارہ ہے؛ دوست سے "fired?" نہ پوچھیں۔
+
+# rule | Working with a supervisor (thesis or dissertation) | current | UK, US
+w A supervisor guides, but does not manage your days. If you say nothing, they think that all is well. You write the agenda, send pages two days before the meeting, and afterwards email a short summary of what you agreed. Disagreeing with a reason is respected.
+o Independence is part of what is being marked. This surprises students who are used to clear instructions from a teacher.
+l I'm a bit stuck on the method. | Could I get your thoughts on this? | So I'll do X by the 14th. | Would you recommend any reading?
+u "Interesting direction" may mean "Are you sure?" Never ask a PhD student "When will you finish?" It is the most feared question.
+r "I've got two options for the method, and I prefer the first because it's simpler. What do you think?" When lost: "Could you point me to one good example?"
+t آپ خاموش رہیں گے تو سپروائزر سمجھیں گے سب ٹھیک ہے؛ ایجنڈا آپ لکھیں، اختلاف دلیل کے ساتھ کریں۔
+
+# rule | Office hours and emailing a professor | current | US, UK
+w "Office hours" are fixed times when a teacher sits waiting for students. You may come with a small question; you are not disturbing them. In an email: subject with the course code, one clear question, what you tried, your name. "Respected Sir" sounds foreign; "Dear Dr Khan" is right.
+o Many students, above all those first in their family at university, wrongly believe that office hours are the teacher's private time.
+l Is now a good time? | I'm in your Tuesday class. | I got as far as this. | What would a better answer look like?
+u Address: "Dear Professor/Dr + surname" first; if they sign "Anna", you may write "Dear Anna". Do not use "Sir/Madam" or "Miss".
+r "Hi, I'm in your Tuesday class. I understood the first half, but I got lost at this step. Could you explain it once more?"
+t "Office hours" آپ ہی کے لیے ہیں، تنگ کرنا نہیں؛ ای میل میں "Respected Sir" نہیں، "Dear Dr Khan" لکھیں۔
+
+# rule | Plagiarism, collusion and AI rules | current | UK, US, global
+w Plagiarism = using words or ideas without saying whose they are, also with small changes, also from your own old essay. Collusion = writing together when the work should be individual. AI rules differ by course: some allow planning, some allow nothing. "Everybody does it" is no defence.
+o Universities check with software such as Turnitin, but AI detectors make mistakes, so keep your drafts and notes as proof of your work.
+l Is this open to AI use? | You need a citation there. | I put it in my own words. | Do you have your drafts?
+u Helping a friend by sending your finished essay can bring trouble to both. Explaining the idea aloud is safe.
+r To a friend: "I can't send you mine, but I'll go through the question with you." To a teacher: "Is it OK to use AI to check my grammar? I'd like to be sure."
+t دوست کو مکمل مضمون بھیجنا دونوں کو پھنسا سکتا ہے؛ خیال زبانی سمجھائیں، AI کی اجازت پہلے پوچھیں، مسودے سنبھالیں۔
+
+# topic | Internships, grad schemes and "experience required" | current | UK, US
+w An internship is a short job for learning, usually in summer; "work placement" is a British word for a similar thing. A "grad scheme" (UK) is a one- or two-year training job for new graduates. Applications open very early, often in September for the next year. Unpaid internships are criticised.
+o "Entry-level, three years' experience required" is the standard joke about job adverts.
+l Have you got anything lined up for summer? | I've applied to about sixty. | I got ghosted by HR. | It's who you know.
+u Rejection is discussed openly among students, so you can admit yours. As an intern: ask questions, write things down, and learn names.
+r "Forty applications, three replies and one interview. I'm calling it a success." To a friend: "Send me the job advert and I'll read your letter."
+t "Grad scheme" نئے گریجویٹس کی تربیتی نوکری ہے، درخواستیں ستمبر میں کھل جاتی ہیں؛ انکار پر کھل کر ہنسنا عام بات ہے۔
+
+# topic | Freshers' Week and making friends early | current | UK
+w The first week of British university: fairs, free pizza, too many names. Everybody is nervous and looking for friends, so doors are open, really: people leave their room door open. Later, circles close. Much of it includes alcohol, but societies also hold sober events.
+o American colleges have "orientation week". "Freshers' flu" is the cold that everyone catches from meeting so many people.
+l What are you studying? | Where's home for you? | Which halls are you in? | I've got freshers' flu.
+u The same three questions repeat a hundred times; have a more interesting fourth. Join two societies: one for something you know, one for something new.
+r "Economics, Lahore, and room 12. Do you want to find the free food?" If you hate loud nights: "I'll skip the club, but I'm in for breakfast."
+t پہلے ہفتے میں سب دوست ڈھونڈ رہے ہوتے ہیں، کمرے کا دروازہ کھلا رکھیں؛ دو سوسائٹیز میں ضرور شامل ہوں۔

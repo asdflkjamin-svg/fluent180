@@ -6,14 +6,6 @@ u The blue shell, from Mario Kart, attacks whoever is in first place. People say
 r "I'm dangerous at Mario Kart." If you never played: "Hand me a controller and expect nothing." Parties love a beginner.
 t "Your princess is in another castle" یعنی محنت کے بعد بھی انعام کہیں اور نکلا؛ Zelda لڑکی ہے، ہیرو Link ہے۔
 
-# reference | The Sims and "removing the pool ladder" | classic | global
-w A game where you control small people's lives: homes, jobs, love. Players famously did cruel experiments, such as removing the ladder from a swimming pool. People now say "I need to check my needs, like a Sim" when they forget to eat or sleep.
-o First released in 2000. The invented language is Simlish, and the money cheat "rosebud" or "motherlode" is widely remembered.
-l Sul sul! | I just built houses for hours. | Motherlode. | My social need is in the red.
-u Typing "motherlode" as a comment means "I wish money came this easily". Popular equally with women and men.
-r "I spent ten hours choosing a kitchen." If you never played: "Were you kind to them, or a pool-ladder person?"
-t لوگ خود کو Sim کہہ کر کہتے ہیں "My energy is in the red" یعنی بہت تھک گیا ہوں۔
-
 # reference | Call of Duty and the old voice chat | current | global | !work
 w A shooting game series that nearly every young man has tried. "COD lobbies" were online rooms where strangers insulted each other's mothers. "You wouldn't survive a 2009 lobby" is a joke claiming that people were tougher then.
 o Modern Warfare 2 (2009) is the version people are nostalgic about. The insults were often racist and sexist, and moderation is stricter now.
@@ -21,14 +13,6 @@ l You wouldn't last in an MW2 lobby. | One more game. | Camper! | He's cracked a
 u A "camper" hides in one place and waits. "Cracked" = extremely skilled. Do not copy the old insults: they were never harmless.
 r "I survived worse in my cousins' house." If you do not play: "I'm the one who shoots the wall."
 t "Cracked" یعنی انتہائی ماہر، "camper" جو چھپ کر انتظار کرے؛ پرانی گالیاں نقل نہ کریں۔
-
-# reference | Skyrim: "Hey you, you're finally awake" | classic | global
-w A huge fantasy game that has been sold again on nearly every machine. It starts with you waking as a prisoner on a cart. The line became a meme: a person faints, and then wakes in Skyrim. "Arrow to the knee" explains why someone gave up an adventurous life.
-o Released on 11 November 2011 by Bethesda.
-l Hey you, you're finally awake. | I used to be an adventurer like you… | Then I took an arrow in the knee. | It just works.
-u The "arrow" joke was so overused in 2011–2012 that using it now is a joke about old jokes. The "finally awake" one is still alive.
-r When a friend falls asleep on the sofa: "Hey you, you're finally awake." If unknown: "Why does everybody wake up in a cart?"
-t سوئے ہوئے دوست کے جاگنے پر "Hey you, you're finally awake" ایک مشہور گیم کا جملہ ہے۔
 
 # topic | Cosy games: Animal Crossing and Stardew Valley | current | global
 w Games without pressure: you plant vegetables, decorate, fish and talk to neighbours. "Cosy gaming" is a hobby name now, often with a blanket and tea. People say "I want to live in Stardew" when they are tired of office life.
@@ -46,14 +30,6 @@ u If you are invited, a beginner is fine and nobody expects acting. It is also e
 r "I've never played, but I'd love to try. Do I need to prepare anything?" After good luck: "I rolled a nat 20 today."
 t "Nat 20" یعنی مکمل کامیابی، "nat 1" یعنی مکمل ناکامی؛ یہ کھیل انگریزی بولنے کی زبردست مشق ہے۔
 
-# topic | Console wars, PC people and "I'll wait for the sale" | current | global
-w Fans used to fight over PlayStation and Xbox; now many are tired of it. PC players joke that they belong to the "master race", then spend an hour fixing settings. Steam is the main PC shop, and buying games you never play is a shared weakness: "the backlog".
-o Steam opened in 2003 and its summer and winter sales are small holidays. The word "exclusive" means a game for one machine only.
-l Are you on PC or console? | My backlog is out of control. | I'll wait for the sale. | Does it run on my potato?
-u A "potato" is a weak computer. Avoid the phrase "master race" yourself: it comes from Nazi language and lands badly outside gaming.
-r "Console, because I want to sit down and press one button." If you have neither: "I play on my phone, so please be kind."
-t "Backlog" یعنی خریدی ہوئی مگر نہ کھیلی گیمز، "potato" یعنی کمزور کمپیوٹر۔
-
 # topic | Esports: people who watch others play | current | global
 w Professional gaming, with teams, coaches and full stadiums. The big names are League of Legends, Counter-Strike, Dota 2 and Valorant. "The meta" is the best strategy at the moment; people use it for real life: "The meta is to arrive at nine."
 o South Korea made it a serious career around 2000. Faker, a Korean League player, is treated as its Messi; his team won the world title in 2023, 2024 and 2025.
@@ -62,17 +38,9 @@ u "Nerf" = make weaker, "buff" = make stronger: "They nerfed the portions at tha
 r "Watching sport makes sense to me, so why not this?" With pride: "Pakistan has a Tekken star, Arslan Ash. Look him up."
 t "Nerf" یعنی کمزور کر دینا، "meta" یعنی سب سے مؤثر طریقہ؛ پاکستان کے ارسلان ایش ٹیکن کے عالمی ستارے ہیں۔
 
-# topic | The indie game everyone recommends | current | global
-w "Indie" games come from small teams, and fans defend them against giant companies. Two recent stars: Hollow Knight: Silksong, joked about for years because it never came, and Clair Obscur: Expedition 33, a French story about loss that people call "art".
-o Both came out in 2025: Expedition 33 in April and Silksong in September. Expedition 33 won Game of the Year that December.
-l For those who come after. | Silksong is real! | It's basically a playable painting. | Made by, like, thirty people.
-u A good subject if you like stories more than shooting. "It's an indie" usually signals "support the little guy".
-r "I heard it makes people cry. In a good way?" If you prefer simple ones: "Give me something I can finish in one weekend."
-t "Indie" یعنی چھوٹی ٹیم کی گیم؛ شوقین لوگ انہیں بڑی کمپنیوں سے زیادہ دل سے سراہتے ہیں۔
-
 # topic | The chess boom: "that's a blunder" | current | global
 w Chess became cool among young people through streamers, fast online games and one series. "Blunder" = a terrible mistake, "brilliant move" = a clever one, and people label real life with these words and their "!!" and "??" signs.
-o Growth started in 2020 with lockdowns and The Queen's Gambit on Netflix. Big names: Magnus Carlsen, Hikaru Nakamura and Gukesh, world champion at 18 in December 2024.
+o Growth started in 2020 with lockdowns and The Queen's Gambit on Netflix. Big names: Magnus Carlsen, Hikaru Nakamura, Gukesh (world champion at 18 in December 2024) and Javokhir Sindarov, who beat him for the title in 2026.
 l Texting your ex? Blunder. | What's your rating? | I just hung my queen. | He's playing 4D chess.
 u "4D chess" = a plan so clever that nobody understands it; usually said with doubt or sarcasm.
 r "I'm about 700, so be gentle." If you do not play: "I know how the horse moves, and that's where it ends."
@@ -142,14 +110,6 @@ u Do not "ship" real friends in front of them: it can embarrass both. "Lore" abo
 r "Okay, some personal lore: I once got lost at my own cousin's wedding." If you miss a word: "What does 'canon' mean here?"
 t "Lore" یعنی ماضی کی کہانیاں، "ship" یعنی دو لوگوں کا جوڑا چاہنا؛ اصلی دوستوں پر سامنے نہ کہیں۔
 
-# reference | 4chan, anons and where memes are born | classic | global | !work
-w An anonymous forum with almost no rules. Many early memes started there, and so did harassment campaigns and extremist jokes. Saying "that's from 4chan" is often a warning. "Anon" is what unnamed users are called.
-o Started in 2003 by Christopher Poole, who was fifteen. Lolcats and Rickrolling spread from it.
-l Anon is right. | That joke came from 4chan. | I don't go there. | Is this a dog whistle?
-u A "dog whistle" is a phrase with a hidden, usually racist meaning. If a meme seems strange and popular with angry accounts, look it up before you share it.
-r "I'd rather not touch anything from there." Or, if a friend posts something odd: "Do you know where that one comes from?"
-t "Dog whistle" یعنی چھپا ہوا نفرت بھرا اشارہ؛ عجیب میم شیئر کرنے سے پہلے مطلب ضرور دیکھ لیں۔
-
 # meme | Doge: "much wow" and Cheems | classic | global
 w A Shiba Inu dog with a side look and broken English in colourful letters: "such photo, very wow". It inspired Dogecoin, a joke currency that became real money. A second dog, Cheems, adds an "m" to words: "cheemsburger".
 o The photo of the dog Kabosu, from Japan, was taken in 2010 and became a meme in 2013. She died in May 2024 at the age of 18.
@@ -182,14 +142,6 @@ u The game: search "Florida Man" plus your birthday and read the headline aloud.
 r "Mine involves a lizard and a drive-through. Yours?" If you do not know it: "Is it one man? He must be exhausted."
 t "Florida Man" اور اپنی سالگرہ لکھ کر سرچ کریں، عجیب خبر نکلے گی؛ یہ پارٹی کا کھیل ہے۔
 
-# meme | Harambe and jokes about grief for a gorilla | classic | US, global
-w A gorilla shot in a zoo after a child fell into his space. Real sadness turned into an ironic flood of tributes. People still say "Everything went wrong after Harambe", as if his death broke the timeline.
-o Cincinnati Zoo, 28 May 2016. It is the classic example of a meme that is serious and not serious at the same time.
-l RIP Harambe. | We've been in the wrong timeline since 2016. | Never forget. | Gone but not forgotten.
-u "The wrong timeline" or "the darkest timeline" is said after strange news. "The darkest timeline" comes from the sitcom Community.
-r "The timeline has been strange ever since." If you do not know it: "Wait, is this a real gorilla?" Yes, and the story is quite sad.
-t "Wrong timeline" یعنی دنیا غلط راستے پر چلی گئی؛ گوریلا ہرامبے کی موت پر آدھا مذاق، آدھا دکھ ہے۔
-
 # meme | "They're the same picture" and "Is this a pigeon?" | classic | global
 w Two easy pictures to recognise. "Corporate needs you to find the differences. They're the same picture" says that two things are really equal. "Is this a pigeon?", a man pointing at a butterfly, shows someone naming a thing completely wrongly.
 o The first is Pam in the American version of The Office. The second is from a 1990s Japanese cartoon and became popular in 2018.
@@ -213,14 +165,6 @@ l That video lives in my head rent free. | Show me the receipts. | Caught in 4K!
 u "Receipts" is now used even in newspapers. "Rent free" can praise a scene or mock a person who is obsessed with a rival.
 r Caught eating the last biscuit: "No comment until I speak to my lawyer." To a wild claim: "Do we have receipts?"
 t "Rent free" یعنی بات دماغ سے نکلتی نہیں، "receipts" یعنی ثبوت، "caught in 4K" یعنی رنگے ہاتھوں پکڑے گئے۔
-
-# meme | Cursed images and "delete this" | classic | global
-w A "cursed" image makes you uncomfortable without a clear reason: a sink full of milk, shoes on a fish. A "blessed" image is the opposite, warm and pure. Friends reply with pretend horror.
-o Named by a Tumblr blog in 2015 and spread through Twitter in 2016.
-l That's cursed. | I hate this, thank you. | Delete this. | What a cursed sentence.
-u Also for food (ketchup on biryani) and ideas. "I hate this, thank you" is praise: the picture succeeded.
-r Send your own: "I'll raise you biryani with ketchup." If a friend sends something horrible: "Why would you make me see this?"
-t "Cursed" یعنی عجیب اور بے چین کرنے والی چیز، جیسے بریانی پر کیچپ؛ "I hate this, thank you" تعریف ہے۔
 
 # texting | Big feelings, small events: "I'm deceased" | current | global
 w Online English exaggerates on purpose. "I'm dead", "I'm crying", "screaming, throwing up" all mean "this is funny or exciting". "Literally shaking" is about a sandwich. The bigger the words and the smaller the event, the clearer the joke.
