@@ -1,0 +1,1413 @@
+[
+ {
+  "id": "li-225",
+  "day": 113,
+  "title": "Practical: travelling to the UK with an eVisa",
+  "accent": "en-GB",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 4.0,
+  "media": {
+   "type": "youtube",
+   "yt": "A0XwgFenWQY",
+   "start": 0,
+   "end": 238
+  },
+  "source": {
+   "name": "Home Office, UK government (How to Travel With Your eVisa, June 2026)",
+   "page": "https://www.youtube.com/watch?v=A0XwgFenWQY",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "an eVisa",
+    "meaning": "a visa that exists only as an online record, not as a sticker or card",
+    "ur": "آن لائن ویزا، برقی اجازت نامہ"
+   },
+   {
+    "w": "a carrier",
+    "meaning": "Literal: something that carries. Here: an airline, train or ferry company.",
+    "ur": "مسافر لے جانے والی کمپنی"
+   },
+   {
+    "w": "deny someone boarding",
+    "meaning": "refuse to let a passenger get on",
+    "ur": "جہاز پر سوار ہونے سے روک دینا"
+   },
+   {
+    "w": "conditions apply",
+    "meaning": "Literal: there are rules. Implied: read them, because your permission has limits.",
+    "ur": "شرائط لاگو ہونا"
+   },
+   {
+    "w": "eligible",
+    "meaning": "having the right to do or get something",
+    "ur": "اہل"
+   },
+   {
+    "w": "straightforward",
+    "meaning": "simple; official English often uses it to calm you",
+    "ur": "سیدھا سادہ، آسان"
+   },
+   {
+    "w": "transit through",
+    "meaning": "pass through a country on the way to another one",
+    "ur": "کسی ملک سے گزرتے ہوئے جانا"
+   },
+   {
+    "w": "a share code",
+    "meaning": "a short code that lets another person check your status online",
+    "ur": "تصدیق کے لیے دیا جانے والا کوڈ"
+   },
+   {
+    "w": "up to date",
+    "meaning": "current and correct",
+    "ur": "تازہ ترین، درست"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the main message?",
+    "options": [
+     "Make sure your online record matches the passport you travel with",
+     "Print your visa before you leave home",
+     "Travel only with a British airline"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is the video for?",
+    "options": [
+     "British citizens who go on holiday",
+     "Staff who work at an airport",
+     "People who have an eVisa or will get one"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens at check-in?",
+    "options": [
+     "You fill in a new application",
+     "The company's system asks the Home Office about you",
+     "An officer interviews you"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (TWO WORDS). Your online account is called a UKVI ____. (one word is enough)",
+    "answers": [
+     "account",
+     "UKVI account"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). If you have two passports, add ____ eligible documents to the account.",
+    "answers": [
+     "all",
+     "both"
+    ]
+   },
+   {
+    "q": "Complete the note (TWO WORDS). Get a ____ in advance, in case an official asks for it.",
+    "answers": [
+     "share code",
+     "a share code"
+    ]
+   },
+   {
+    "q": "What three kinds of rule should you check for other countries on your route?",
+    "answers": [
+     "entry, exit and transit",
+     "entry, exit and transit visa requirements",
+     "entry exit transit"
+    ]
+   },
+   {
+    "q": "What do you usually show the officer at the UK border?",
+    "answers": [
+     "your passport or travel document",
+     "passport",
+     "your passport",
+     "passport or travel document"
+    ]
+   },
+   {
+    "q": "What may a carrier do if your details are wrong?",
+    "answers": [
+     "deny you boarding",
+     "refuse boarding",
+     "stop you boarding",
+     "not let you board"
+    ]
+   }
+  ],
+  "dictation": [
+   "Check your record before you book, not at the airport.",
+   "The passport in your hand must be the one in your account.",
+   "Corrections take time, so do not leave them until the last day.",
+   "The airline can see your immigration status automatically.",
+   "Some countries want a visa even if you only change planes there."
+  ],
+  "shadow": [
+   "This video is for you.",
+   "Check your details are up to date.",
+   "Plan ahead and get a share code.",
+   "Your carrier or a border official may ask for it.",
+   "You will experience delays or difficulties.",
+   "A carrier may deny you boarding."
+  ],
+  "summary": "This government film explains how people with permission to be in Britain should travel now that the paper proof has gone. The status is kept online, and transport companies can see it when a passenger checks in. The advice is mostly about preparation: open your account, compare every detail, and connect the document that you will really carry. Somebody with two passports should register both. Rules in other countries on the route also need attention. At the frontier itself little changes, because the ordinary document is normally enough. The warning comes twice: if the record is old or wrong, you may be left behind at the airport.",
+  "accent_notes": [
+   "The easy half of the day: a neutral southern British announcer reading a script. There are no fillers, so every word is information.",
+   "Listen for silent R: 'border', 'carrier', 'carry on' and 'your' have an R sound only before a vowel, as in 'your eVisa'.",
+   "Official English prefers formal verbs: 'present your passport' (show), 'experience delays' (be late), 'deny you boarding' (not let you on). Translate them into plain words as you listen.",
+   "The voice rises slightly after each condition ('If you do not have a valid eVisa...') and falls on the result. The result is the part you need.",
+   "The advice was correct when the film was made (June 2026). For a real journey, check GOV.UK again."
+  ],
+  "speak": "Speak for 60 seconds: tell a friend who is flying to Britain what to check. Use 'make sure', 'up to date', 'in case' and 'or you may be refused'."
+ },
+ {
+  "id": "li-226",
+  "day": 113,
+  "title": "Shaggy, a fried egg and the best advice from James Brown",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 6.2,
+  "media": {
+   "type": "youtube",
+   "yt": "pGxhOGj-R1s",
+   "start": 0,
+   "end": 372
+  },
+  "source": {
+   "name": "Larry King (If You Only Knew: Shaggy, November 2019)",
+   "page": "https://www.youtube.com/watch?v=pGxhOGj-R1s",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "scrambled eggs",
+    "meaning": "eggs mixed and stirred while they cook",
+    "ur": "پھینٹ کر پکائے ہوئے انڈے"
+   },
+   {
+    "w": "herring",
+    "meaning": "a small sea fish, often salted or smoked",
+    "ur": "ہیرنگ مچھلی"
+   },
+   {
+    "w": "out of my comfort zone",
+    "meaning": "Literal: outside a comfortable area. Implied: doing something new that frightens me a little.",
+    "ur": "اپنے آرام کے دائرے سے باہر"
+   },
+   {
+    "w": "have hits under your belt",
+    "meaning": "Implied: already have successes behind you",
+    "ur": "پہلے سے کئی کامیابیاں حاصل ہونا"
+   },
+   {
+    "w": "freaked out",
+    "meaning": "informal: frightened or confused",
+    "ur": "گھبرایا ہوا"
+   },
+   {
+    "w": "mad serious",
+    "meaning": "slang: extremely serious; 'mad' means 'very'",
+    "ur": "انتہائی سنجیدہ"
+   },
+   {
+    "w": "take a liking to someone",
+    "meaning": "start to like someone",
+    "ur": "کسی کو پسند کرنے لگنا"
+   },
+   {
+    "w": "longevity",
+    "meaning": "Literal: long life. Here: a long career.",
+    "ur": "طویل عمر، دیرپا کامیابی"
+   },
+   {
+    "w": "live vicariously",
+    "meaning": "feel excitement through other people's lives, not your own",
+    "ur": "دوسروں کی زندگی کے ذریعے لطف لینا"
+   },
+   {
+    "w": "an underachiever",
+    "meaning": "a person who does less well than they could",
+    "ur": "صلاحیت سے کم کامیاب شخص"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What kind of conversation is this?",
+    "options": [
+     "A serious debate about politics",
+     "A lesson about Jamaican cooking",
+     "A quick question game that opens into longer stories"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does Shaggy tell the James Brown story?",
+    "options": [
+     "It gave him an idea that has kept him going ever since",
+     "It was the reason he stopped touring",
+     "It shows that James Brown disliked him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he think of social media?",
+    "options": [
+     "The best thing in modern life",
+     "Useful as a tool, but harmful to people without confidence",
+     "Something that only artists need"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Whose album was the first that Shaggy bought?",
+    "answers": [
+     "Jimmy Cliff",
+     "Jimmy Cliff's"
+    ]
+   },
+   {
+    "q": "What is his secret talent?",
+    "answers": [
+     "frying an egg",
+     "he can fry an egg",
+     "cooking eggs",
+     "fry an egg",
+     "eggs"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). He adds a little red ____ for a smoky taste.",
+    "answers": [
+     "herring"
+    ]
+   },
+   {
+    "q": "Which luxury can he not live without?",
+    "answers": [
+     "a first-class seat",
+     "first-class flights",
+     "first class",
+     "his first-class seat",
+     "flying first class"
+    ]
+   },
+   {
+    "q": "In which city was the tour with James Brown?",
+    "answers": [
+     "Antwerp"
+    ]
+   },
+   {
+    "q": "How did James Brown open the dressing-room door?",
+    "answers": [
+     "he kicked it",
+     "with his foot",
+     "kicked it",
+     "by kicking it"
+    ]
+   },
+   {
+    "q": "What, according to James Brown, can nobody take away from you?",
+    "answers": [
+     "your talent",
+     "talent"
+    ]
+   }
+  ],
+  "dictation": [
+   "He speaks about a simple egg as if it were a work of art.",
+   "The show was live, so he could not hide a mistake.",
+   "The older star watched him every night from a chair beside the stage.",
+   "He expected an angry speech and received a gift.",
+   "People who feel small sometimes pull others down."
+  ],
+  "shadow": [
+   "I could fry a really good egg.",
+   "I am out of my comfort zone.",
+   "He kicked my dressing-room door open.",
+   "Sit down right there.",
+   "Let me tell you something.",
+   "As long as you got your talent, you a rich man.",
+   "We make things harder than it is."
+  ],
+  "summary": "The famous reggae singer answers short personal questions, and almost every small answer grows. He describes breakfast with great passion, admits that a new stage role scares him, and confesses that he now needs comfort when he flies. The heart of the talk is a memory from Belgium. An American legend used to sit and study him during his part of the concert, and one evening he burst into the singer's room with a huge bodyguard. The young man feared trouble. Instead he heard that money, house and love can all disappear, but not the gift he was born with. He ends with a plea for kindness and a warning about phones.",
+  "accent_notes": [
+   "The hard half of the day. Shaggy was born in Kingston and has lived in New York for many years, so you hear a light Jamaican voice inside American English. On stage he uses a much deeper Jamaican sound.",
+   "Listen to TH in his quick speech: 'the', 'they' and 'them' come close to D, and 'with' may lose its last sound.",
+   "The verb 'be' disappears when he acts James Brown: 'you the truth', 'you a rich man', 'is you good'. That is a Black American style he is copying, not a mistake to correct.",
+   "'Bro', 'mad serious', 'a James Brown beatdown' (a beating) are friendly street words. They fit a chat, not an exam.",
+   "Larry King's voice is old New York: low, dry and very short, 'And you travel a lot?' He interrupts to keep the game moving.",
+   "James Brown's words mention smoking drugs, and the older star says 'your woman' as if she were property. Notice it, and do not copy it."
+  ],
+  "speak": "Speak for 60 seconds: tell the story of the best advice you ever got. Set the scene, act the voice, and finish with 'I live by that to this day'."
+ },
+ {
+  "id": "li-227",
+  "day": 114,
+  "title": "Zlatan Ibrahimović: who are you when the game stops?",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 5.8,
+  "media": {
+   "type": "youtube",
+   "yt": "jin8YPsWczU",
+   "start": 44,
+   "end": 390
+  },
+  "source": {
+   "name": "#ABtalks (Anas Bukhash with Zlatan Ibrahimović, April 2024)",
+   "page": "https://www.youtube.com/watch?v=jin8YPsWczU",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "ego",
+    "meaning": "a person's opinion of their own importance",
+    "ur": "انا"
+   },
+   {
+    "w": "let it go",
+    "meaning": "Literal: open your hand. Implied: stop holding on to something in your mind.",
+    "ur": "جانے دو، چھوڑ دو"
+   },
+   {
+    "w": "start a new chapter",
+    "meaning": "Literal: a new part of a book. Implied: a new period of life.",
+    "ur": "زندگی کا نیا باب شروع کرنا"
+   },
+   {
+    "w": "an offer I couldn't refuse",
+    "meaning": "a very good offer; a joke from the film The Godfather, where it is a threat",
+    "ur": "ایسی پیشکش جسے ٹھکرایا نہ جا سکے"
+   },
+   {
+    "w": "associate X with Y",
+    "meaning": "connect two things in your mind",
+    "ur": "جوڑنا، وابستہ کرنا"
+   },
+   {
+    "w": "status",
+    "meaning": "your position in society",
+    "ur": "حیثیت، مقام"
+   },
+   {
+    "w": "a shortcut",
+    "meaning": "Literal: a quicker road. Here: special treatment, no waiting.",
+    "ur": "مختصر راستہ، خصوصی رعایت"
+   },
+   {
+    "w": "a no man's land",
+    "meaning": "Literal: empty ground between two armies. Implied: a place where you belong to neither side.",
+    "ur": "بیچ کا خالی علاقہ، نہ اِدھر نہ اُدھر"
+   },
+   {
+    "w": "arrogance",
+    "meaning": "thinking that you are better than others",
+    "ur": "تکبر، غرور"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the main question of this part?",
+    "options": [
+     "Which club was the best to play for?",
+     "Does your value disappear when your career ends?",
+     "How can young players earn more money?"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Zlatan stop playing?",
+    "options": [
+     "He wanted to stay healthy enough for life with his sons",
+     "His club asked him to leave",
+     "He had lost interest in football"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he feel about being liked?",
+    "options": [
+     "He wants the whole world to love him",
+     "He is afraid of his fans",
+     "Only the opinion of the people near him matters"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many months ago had he stopped playing?",
+    "answers": [
+     "8",
+     "eight"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). He had problems with one of his ____.",
+    "answers": [
+     "knees",
+     "knee"
+    ]
+   },
+   {
+    "q": "Which club does he work with now?",
+    "answers": [
+     "AC Milan",
+     "Milan"
+    ]
+   },
+   {
+    "q": "Which other footballer does the host mention?",
+    "answers": [
+     "Thierry Henry",
+     "Henry"
+    ]
+   },
+   {
+    "q": "Complete the note (a number). Most players finish at 30 or 35, but he played until he was ____.",
+    "answers": [
+     "41",
+     "forty-one"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Many players leave school early without a ____.",
+    "answers": [
+     "diploma"
+    ]
+   },
+   {
+    "q": "Complete his answer (TWO WORDS). 'I will learn from the ____.' (one word is enough)",
+    "answers": [
+     "mistakes",
+     "the mistakes"
+    ]
+   }
+  ],
+  "dictation": [
+   "He believes that he is still the best, but he chose his family.",
+   "Some men feel invisible on the day they retire.",
+   "He says that fame did not change the person inside.",
+   "Players start to work very young, so many have no other plan.",
+   "People know the footballer, but not the man."
+  ],
+  "shadow": [
+   "How are you really doing?",
+   "Life is treating me good.",
+   "It's okay. Let it go.",
+   "I'm still the same guy.",
+   "I'm still alive, trust me.",
+   "I am Zlatan.",
+   "I will learn from the mistakes."
+  ],
+  "summary": "A thoughtful host from the Gulf welcomes a football legend who has recently finished playing. The guest admits that stopping was hard for somebody with such a high opinion of himself, but he preferred a healthy body and time with his boys. The host brings an idea from another retired star, who felt that a part of him had died. The guest disagrees. He says that he never confused the job with the person, so nothing was lost. He does understand the panic of others, who leave school early, live with special treatment and then suddenly become ordinary. His rule is short: stay yourself, and care about your own people.",
+  "accent_notes": [
+   "The clearer half of the day, with two non-native accents. Zlatan grew up in Malmö, Sweden, in a Bosnian and Croatian family; Anas Bukhash comes from Dubai.",
+   "Zlatan uses short, equal sentences with a stop after each: 'Life is good. Life is treating me good.' The rhythm carries the confidence.",
+   "Swedish habits: 'I choose to stop' for 'chose', and 'life is treating me good' for 'well'. The meaning is always clear, so do not lose time on the grammar.",
+   "The host's Gulf English is soft and quick, with American vowels. Listen for his long, friendly questions, where the real question comes at the very end.",
+   "'So', 'let's be honest', 'I have to say' are signals: the important opinion comes next.",
+   "Speaking about himself by name ('I am Zlatan') is his public joke as well as a serious answer."
+  ],
+  "speak": "Speak for 60 seconds: who are you without your job or your studies? Use 'I'm still the same person', 'let's be honest' and 'a new chapter'."
+ },
+ {
+  "id": "li-228",
+  "day": 114,
+  "title": "British fishermen meet their first seafood boil",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 6.0,
+  "media": {
+   "type": "youtube",
+   "yt": "ETzmoFmTiyw",
+   "start": 50,
+   "end": 412
+  },
+  "source": {
+   "name": "JOLLY (Josh Carrott and Ollie Kendal, Eastbourne, October 2026)",
+   "page": "https://www.youtube.com/watch?v=ETzmoFmTiyw",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a mussel",
+    "meaning": "a sea animal in a black shell; it sounds like 'muscle', and the hosts play with that",
+    "ur": "سیپی، مسل"
+   },
+   {
+    "w": "the biceps",
+    "meaning": "the large muscle in the upper arm",
+    "ur": "بازو کا پٹھا"
+   },
+   {
+    "w": "a life hack",
+    "meaning": "informal: a clever trick that makes daily life easier",
+    "ur": "آسانی پیدا کرنے والی ترکیب"
+   },
+   {
+    "w": "top tier",
+    "meaning": "slang: among the very best",
+    "ur": "اعلیٰ ترین درجے کا"
+   },
+   {
+    "w": "I can't lie / not gonna lie",
+    "meaning": "Literal: I am honest. Implied: here comes a strong opinion.",
+    "ur": "سچ کہوں تو"
+   },
+   {
+    "w": "not a patch on",
+    "meaning": "British: not nearly as good as",
+    "ur": "کے مقابلے میں کچھ بھی نہیں"
+   },
+   {
+    "w": "get stuck in",
+    "meaning": "British: start eating or working with energy",
+    "ur": "جُٹ جانا، شروع ہو جانا"
+   },
+   {
+    "w": "overpowering",
+    "meaning": "too strong",
+    "ur": "حد سے زیادہ تیز"
+   },
+   {
+    "w": "have a snap to it",
+    "meaning": "make a small breaking sound when you bite it",
+    "ur": "کاٹنے پر کڑک آواز آنا"
+   },
+   {
+    "w": "divine",
+    "meaning": "Literal: of God. Here: extremely good.",
+    "ur": "لاجواب، نہایت عمدہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the central joke of the video?",
+    "options": [
+     "Men who catch seafood for a living have never tasted most of it",
+     "The fishermen refuse to eat anything",
+     "The hosts have caught the food themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do the fishermen's feelings develop?",
+    "options": [
+     "From excitement to disappointment",
+     "From doubt about the look to real enthusiasm",
+     "They stay bored from beginning to end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How expert are the hosts?",
+    "options": [
+     "They are trained chefs from Louisiana",
+     "They have worked on boats for years",
+     "They learned the method from another guest a few minutes earlier"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (TWO WORDS). To pull out the meat, use an empty mussel ____. (one word is enough)",
+    "answers": [
+     "shell",
+     "mussel shell"
+    ]
+   },
+   {
+    "q": "What do the hosts compare the shells to?",
+    "answers": [
+     "chopsticks",
+     "oceanic chopsticks"
+    ]
+   },
+   {
+    "q": "Which seasoning is in the sauce?",
+    "answers": [
+     "Cajun",
+     "Cajun seasoning",
+     "Cajun spice"
+    ]
+   },
+   {
+    "q": "Which American state besides Texas is famous for a crawfish boil?",
+    "answers": [
+     "Louisiana"
+    ]
+   },
+   {
+    "q": "Which tool helps with the spiky crab legs?",
+    "answers": [
+     "scissors",
+     "the scissors"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). First you cut off the ____ of the crab leg.",
+    "answers": [
+     "knuckles",
+     "knuckle"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Biting the sausage is like biting into an ____.",
+    "answers": [
+     "apple"
+    ]
+   }
+  ],
+  "dictation": [
+   "The bag looked like rubbish until they opened it.",
+   "He had sold hundreds of them but had never eaten one.",
+   "You break the leg at the joint and pull the meat out slowly.",
+   "The flavour is gentle and not too fishy.",
+   "Good food can be messy, and that is part of the fun."
+  ],
+  "shadow": [
+   "You've never tried king crab?",
+   "Where do we start?",
+   "Look at that bad boy.",
+   "Is that all you get?",
+   "That's part of the fun.",
+   "It's not like a rubber boot.",
+   "You can really taste the Cajun as well."
+  ],
+  "summary": "Two cheerful presenters visit the Sussex coast with a big bag of American food for the people who should know it best. The surprise is that these men spend their lives at sea and yet several kinds of shellfish are completely new to them. Everybody talks at the same time while they pull off heads, break legs and search for tiny pieces of meat. The hosts pretend to be teachers, although they learned the trick only minutes before, and they make a joke out of nearly every bite. By the time the sausage arrives, the visitors are dipping, laughing and asking for more, and nobody minds dirty fingers.",
+  "accent_notes": [
+   "The hard half of the day: four people, mouths full, all speaking together. Hosts Josh and Ollie have educated southern voices; the fishermen have relaxed Sussex coast speech.",
+   "Listen for the missing H and T: 'in there' is squeezed to 'innere', 'got to' is 'gotta', and 'a little bit of' loses its T sounds.",
+   "Tags ask for agreement, not information: 'It's spiky, isn't it?', 'That tastes good, doesn't it?', 'They look evil, don't they?'",
+   "British praise by understatement: 'That's different', 'pretty good', 'It's the nicest sausage I've had in a while'. The last one is very high praise.",
+   "'Bad boy' about a crab is admiring slang for something big and impressive.",
+   "The puns depend on sound: 'mussel' and 'muscle' are pronounced the same, so 'the biceps of the sea' follows. The meal mixes shellfish and sausage; nobody says what meat is in it."
+  ],
+  "speak": "Speak for 60 seconds: describe a dish that visitors fear and then love. Say how to eat it with your hands. Use 'it looks a bit odd, but', 'get stuck in' and 'not gonna lie'."
+ },
+ {
+  "id": "li-229",
+  "day": 115,
+  "title": "Stromae answers his fans: Brussels, backwards slang and jealousy",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 6.8,
+  "media": {
+   "type": "youtube",
+   "yt": "LvePLkNnlq0",
+   "start": 0,
+   "end": 410
+  },
+  "source": {
+   "name": "Fuse (Stromae, Ask About Me, May 2022)",
+   "page": "https://www.youtube.com/watch?v=LvePLkNnlq0",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a boarding school",
+    "meaning": "a school where pupils also sleep",
+    "ur": "اقامتی اسکول"
+   },
+   {
+    "w": "a neighbourhood",
+    "meaning": "one area of a town, with the people in it",
+    "ur": "محلہ"
+   },
+   {
+    "w": "a suburb",
+    "meaning": "an area of homes at the edge of a city",
+    "ur": "مضافاتی علاقہ"
+   },
+   {
+    "w": "an anagram",
+    "meaning": "a word made from the letters of another word",
+    "ur": "حروف کی ترتیب بدل کر بنا لفظ"
+   },
+   {
+    "w": "slang",
+    "meaning": "very informal words used by one group",
+    "ur": "عوامی بولی"
+   },
+   {
+    "w": "multitude",
+    "meaning": "a very large number; the title of his album",
+    "ur": "کثرت، ہجوم"
+   },
+   {
+    "w": "a hater",
+    "meaning": "slang: a person who always criticises others from jealousy",
+    "ur": "جلنے والا، نفرت کرنے والا"
+   },
+   {
+    "w": "a mood board",
+    "meaning": "pictures and colours collected to plan a style",
+    "ur": "خیالات کی تصویری تختی"
+   },
+   {
+    "w": "a bow tie",
+    "meaning": "a tie in the shape of a butterfly",
+    "ur": "بو ٹائی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is this clip?",
+    "options": [
+     "An advertisement for a city in Belgium",
+     "A lesson on how to write songs",
+     "Short honest answers to common questions about a singer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does his childhood seem to have given him?",
+    "options": [
+     "A dislike of rich people",
+     "Practice at moving between different worlds",
+     "A wish to leave music"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he write songs again?",
+    "options": [
+     "Envy of other artists told him that it was time",
+     "His record company forced him",
+     "He needed money for his family"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which year was he born?",
+    "answers": [
+     "1985"
+    ]
+   },
+   {
+    "q": "Where did he grow up?",
+    "answers": [
+     "Brussels",
+     "in Brussels",
+     "Brussels, Belgium"
+    ]
+   },
+   {
+    "q": "How old was he when the family moved to the suburbs?",
+    "answers": [
+     "19",
+     "nineteen"
+    ]
+   },
+   {
+    "q": "Which two people does he ask for advice?",
+    "answers": [
+     "his wife and his brother",
+     "wife and brother",
+     "his brother and his wife"
+    ]
+   },
+   {
+    "q": "What kind of place did he work in before music?",
+    "answers": [
+     "a fast-food restaurant",
+     "fast food",
+     "fast food restaurant"
+    ]
+   },
+   {
+    "q": "His stage name is made from which word?",
+    "answers": [
+     "maestro",
+     "Maestro"
+    ]
+   },
+   {
+    "q": "In which city did he especially enjoy a concert?",
+    "answers": [
+     "Montreal",
+     "Montréal"
+    ]
+   }
+  ],
+  "dictation": [
+   "He knew poor streets and rich classrooms.",
+   "In Belgium the language changes a few kilometres from the capital.",
+   "Young people in France turn words around to make slang.",
+   "He takes ideas from Japan, Ethiopia and South America.",
+   "Playing at home is harder because his family judges him."
+  ],
+  "shadow": [
+   "Definitely not single.",
+   "It doesn't mean anything for you.",
+   "I was lucky to have success.",
+   "To be honest, I ask my wife and my brother.",
+   "I was a little bit jealous of other artists.",
+   "Maybe it's time to write your own songs.",
+   "That's a difficult question."
+  ],
+  "summary": "A Belgian star reads the questions that strangers type about him and answers with dry charm. He is married and has a small son. He describes a childhood spent between a mixed, modest district and a school for wealthier children, and later a town where people spoke another language. Then he explains his artistic name: friends cut a grand Italian title in two and exchanged the halves, a game that is common in French street talk. His wife designs his clothes, and his music borrows from every continent. The most honest moment concerns envy. When he noticed that he was criticising other singers, he knew that he should return to work.",
+  "accent_notes": [
+   "The clearer half of the day: slow Belgian French English, with a pause ('uh', 'yeah') before each fact.",
+   "H is unstable for French speakers: listen to 'here', 'home', 'hair' and 'how', and check whether you hear the H.",
+   "TH often moves to Z, S or D: 'the', 'that', 'this'. The R is made at the back of the mouth.",
+   "French words hide in the English: 'it's my mother language' (mother tongue), 'I had the chance to' (I was lucky enough to), 'I ask... for advice'.",
+   "Stress falls near the end of words and groups: 'Bel-GIUM', 'in-spi-ra-TION'. Predict the word from its beginning.",
+   "The French backwards slang is called verlan. His example: 'fou' (crazy) becomes 'ouf'."
+  ],
+  "speak": "Speak for 60 seconds: answer three questions that people always ask about you. Use 'to be honest', 'I had the chance to' and one thing that you were jealous of."
+ },
+ {
+  "id": "li-230",
+  "day": 115,
+  "title": "Lateral: he broke the record, so why only bronze?",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "podcast",
+  "mins": 5.7,
+  "media": {
+   "type": "youtube",
+   "yt": "HHrt7Kj11Qc",
+   "start": 5,
+   "end": 345
+  },
+  "source": {
+   "name": "Lateral with Tom Scott (Matt Parker, Bill Sunderland and Dani Siller, October 2022)",
+   "page": "https://www.youtube.com/watch?v=HHrt7Kj11Qc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "surpass",
+    "meaning": "do better than",
+    "ur": "سبقت لے جانا، آگے نکلنا"
+   },
+   {
+    "w": "doping",
+    "meaning": "taking illegal drugs to win in sport",
+    "ur": "کھیل میں ممنوعہ ادویات کا استعمال"
+   },
+   {
+    "w": "yes, and",
+    "meaning": "the rule of improvised comedy: accept your partner's idea and add to it",
+    "ur": "ساتھی کی بات مان کر آگے بڑھانا"
+   },
+   {
+    "w": "a pentathlon",
+    "meaning": "a competition of five sports",
+    "ur": "پانچ کھیلوں کا مقابلہ"
+   },
+   {
+    "w": "that tracks",
+    "meaning": "slang: that makes sense",
+    "ur": "بات سمجھ میں آتی ہے"
+   },
+   {
+    "w": "a technicality",
+    "meaning": "a small detail in the rules that decides the result",
+    "ur": "قانونی باریکی"
+   },
+   {
+    "w": "put your weight behind",
+    "meaning": "Literal: push with your body. Implied: support one idea strongly.",
+    "ur": "پوری حمایت کرنا"
+   },
+   {
+    "w": "nail it",
+    "meaning": "Literal: fix with a nail. Implied: get it exactly right.",
+    "ur": "بالکل صحیح کر دینا"
+   },
+   {
+    "w": "a klaxon",
+    "meaning": "a loud horn; on the British quiz QI it sounds for an obvious wrong answer",
+    "ur": "بھونپو، سائرن"
+   },
+   {
+    "w": "as you do",
+    "meaning": "British irony: said after something very unusual, as if it were normal",
+    "ur": "جیسے یہ عام سی بات ہو"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the puzzle?",
+    "options": [
+     "Why a jumper was sent home for cheating",
+     "How a world-record jump earned only third place",
+     "Which athlete jumped the furthest in history"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the true explanation?",
+    "options": [
+     "The wind was too strong",
+     "There were no gold medals that year",
+     "The jump was one part of a five-sport event"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do the players work?",
+    "options": [
+     "They mix silly jokes with real logic until one idea wins",
+     "They search for the answer online",
+     "They argue angrily about sport"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (a number). The Games took place in ____.",
+    "answers": [
+     "1924"
+    ]
+   },
+   {
+    "q": "Complete the note (a number). The jump measured ____ metres.",
+    "answers": [
+     "7.76"
+    ]
+   },
+   {
+    "q": "Which insects do they joke about attaching to the athletes?",
+    "answers": [
+     "bees"
+    ]
+   },
+   {
+    "q": "Whose first guess was that bronze was the highest medal?",
+    "answers": [
+     "Dani",
+     "Dani's",
+     "Dani Siller"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). There was a separate long jump event, but he did not ____ for it.",
+    "answers": [
+     "qualify"
+    ]
+   },
+   {
+    "q": "What was his last profession?",
+    "answers": [
+     "dentist",
+     "a dentist",
+     "he became a dentist"
+    ]
+   },
+   {
+    "q": "In which city did he do this work?",
+    "answers": [
+     "Washington"
+    ]
+   }
+  ],
+  "dictation": [
+   "The best jumper in the world went home with the lowest medal.",
+   "One player suggests that his rivals never came down again.",
+   "The host asks each guest to support one theory.",
+   "He was excellent at one sport and only good at the others.",
+   "The question sounds impossible until you change your assumption."
+  ],
+  "shadow": [
+   "I'll give you that again.",
+   "No, it's not that.",
+   "I think this is a very reasonable thought.",
+   "The other two competitors never landed.",
+   "You saw me coming.",
+   "You are absolutely right.",
+   "As you do."
+  ],
+  "summary": "Four friends try to solve a sporting riddle from a century ago. An American jumped further than anybody had before, and still two men finished above him. The guests first enjoy themselves with robots, insects and rivals who fly off into space. Slowly three serious theories appear: a strange rule, an unusual wind, or a contest in which jumping was only one part. The host, who knows the answer, teases them by saying that one of the three is correct and making each person vote. The simple theory wins. The final facts are the funniest: he had not even been chosen for the single event, and his later life was just as varied.",
+  "accent_notes": [
+   "The hard half of the day: four voices, three of them Australian. Matt Parker (from Perth), Bill Sunderland and Dani Siller; Tom Scott, the host, is English.",
+   "Compare 'no'. In the Australian voices it slides through several vowels, close to 'naoi'; Tom's is shorter.",
+   "Dropped beginnings are everywhere: ''cause', ''em', 'gonna'. 'I'm supposed to yes-and these suggestions' turns a phrase into a verb.",
+   "They speak over each other. Hold on to the host: when he speaks slowly, that is the information; when three people laugh, relax.",
+   "In-jokes: the 'klaxons' belong to another quiz show, so the host mentions 'legal and copyright reasons'.",
+   "'Casually broke the world record' and 'as you do' are irony. The flat voice is the sign."
+  ],
+  "speak": "Speak for 60 seconds: give a friend a puzzle with a surprising answer, and act two wrong guesses. Use 'that tracks', 'I reckon' and 'you've nailed it'."
+ },
+ {
+  "id": "li-231",
+  "day": 116,
+  "title": "Practical: a hearing at the Tenancy Tribunal in New Zealand",
+  "accent": "en-NZ",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 4.7,
+  "media": {
+   "type": "youtube",
+   "yt": "3yEXE1de1n4",
+   "start": 3,
+   "end": 286
+  },
+  "source": {
+   "name": "Ministry of Business, Innovation and Employment, New Zealand (Jenny Robson, Principal Adjudicator, November 2022)",
+   "page": "https://www.youtube.com/watch?v=3yEXE1de1n4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a tenant / a landlord",
+    "meaning": "a person who rents a home / the person who owns it",
+    "ur": "کرایہ دار / مالک مکان"
+   },
+   {
+    "w": "a dispute",
+    "meaning": "an argument, especially a legal one",
+    "ur": "تنازع"
+   },
+   {
+    "w": "mediation",
+    "meaning": "a meeting where a neutral person helps two sides to agree",
+    "ur": "ثالثی، مصالحت"
+   },
+   {
+    "w": "a tribunal",
+    "meaning": "a simple kind of court for one subject",
+    "ur": "ٹریبونل، خصوصی عدالت"
+   },
+   {
+    "w": "a hearing",
+    "meaning": "Literal: the ability to hear. Here: a legal meeting where both sides speak.",
+    "ur": "سماعت"
+   },
+   {
+    "w": "lodge an application",
+    "meaning": "formal: send it officially",
+    "ur": "درخواست جمع کرانا"
+   },
+   {
+    "w": "a witness",
+    "meaning": "a person who saw something and says so formally",
+    "ur": "گواہ"
+   },
+   {
+    "w": "an adjudicator",
+    "meaning": "the person who listens and decides",
+    "ur": "فیصلہ کرنے والا، منصف"
+   },
+   {
+    "w": "an issue pops up",
+    "meaning": "Implied: a problem appears suddenly; friendly, not legal, language",
+    "ur": "اچانک مسئلہ سامنے آنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the speaker's purpose?",
+    "options": [
+     "To explain a legal process so that ordinary people can manage it",
+     "To sell advice to landlords",
+     "To complain about bad tenants"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What should you try first?",
+    "options": [
+     "Calling the police",
+     "Moving out of the house",
+     "Talking to the other person"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is the tribunal different from a normal court?",
+    "options": [
+     "Only lawyers may speak",
+     "It is less formal, and you can speak for yourself",
+     "The decision is only advice"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Give one way to hold the hearing besides a court.",
+    "answers": [
+     "by phone",
+     "over the phone",
+     "online",
+     "online video meeting",
+     "by video",
+     "phone",
+     "video meeting"
+    ]
+   },
+   {
+    "q": "Complete the note (TWO WORDS). When the date is fixed, you receive a notice of ____. (one word is enough)",
+    "answers": [
+     "hearing",
+     "a hearing"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). A claim of your own against the other side is called a ____ application.",
+    "answers": [
+     "cross"
+    ]
+   },
+   {
+    "q": "Name one service that you must ask for early.",
+    "answers": [
+     "an interpreter",
+     "interpreter",
+     "a witness",
+     "a representative",
+     "calling a witness"
+    ]
+   },
+   {
+    "q": "Who may come with you to help you feel calm?",
+    "answers": [
+     "a support person",
+     "support person"
+    ]
+   },
+   {
+    "q": "Who speaks first at the hearing?",
+    "answers": [
+     "the applicant",
+     "applicant",
+     "the person who applied"
+    ]
+   },
+   {
+    "q": "What is the decision called?",
+    "answers": [
+     "a tribunal order",
+     "tribunal order",
+     "an order"
+    ]
+   }
+  ],
+  "dictation": [
+   "Keep your messages and photos, because they may be evidence.",
+   "Send a copy of your documents before the day of the hearing.",
+   "Write down the main points so that you do not forget them.",
+   "The two sides sit on either side of the room.",
+   "Both people must obey the final decision."
+  ],
+  "shadow": [
+   "There are several ways a tenancy issue can be solved.",
+   "Evidence is important.",
+   "Being prepared gives you the best chance.",
+   "Both the landlord and tenant will tell their story.",
+   "Here's what a typical tribunal room looks like.",
+   "Remember, this is only one option.",
+   "As soon as an issue pops up, try talking."
+  ],
+  "summary": "A senior official explains what happens when a person who rents a home and the owner cannot agree. Conversation comes first, then a meeting with a neutral helper, and only after that a formal session. She describes how to prepare: collect emails, texts, recordings and people who can support your story, and send copies in good time. Anyone who needs language help should say so quickly. The room is simple, with the decision-maker at the end and the two sides facing each other's stories in turn. Short, organised speech is best. The result has legal force, but she closes by repeating that an early chat often makes all this unnecessary.",
+  "accent_notes": [
+   "The clearer half of the day: a careful New Zealand professional who reads a script. She opens with the Māori greeting 'Kia ora' (hello, good health).",
+   "The short E moves towards I: 'evidence', 'tenant', 'text' and 'help' can sound like 'ividence', 'tinnant', 'tixt', 'hilp'.",
+   "The short I moves the other way, to a weak 'uh': 'with', 'issue', 'witness', 'it'.",
+   "R is silent at the end of words: 'hearing' keeps it, but 'order', 'matter' and 'later' do not.",
+   "Listen for the calm legal verbs 'may', 'must', 'will need to'. 'May' gives permission; 'must' gives no choice.",
+   "The rules are those of New Zealand in 2022. In another country the order is similar, but the names and time limits differ."
+  ],
+  "speak": "Speak for 60 seconds as a tenant with a broken heater. Explain the facts, your evidence and what you want. Use 'as you can see from', 'I contacted my landlord on' and 'I would like'."
+ },
+ {
+  "id": "li-232",
+  "day": 116,
+  "title": "A hundred dollars in Lagos",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 6.6,
+  "media": {
+   "type": "youtube",
+   "yt": "OXIrIjQMB5c",
+   "start": 0,
+   "end": 396
+  },
+  "source": {
+   "name": "Tayo Aina (What Can $100 Get in Lagos, Nigeria?, March 2023)",
+   "page": "https://www.youtube.com/watch?v=OXIrIjQMB5c",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "cost of living",
+    "meaning": "the money needed for normal life in a place",
+    "ur": "رہن سہن کا خرچ"
+   },
+   {
+    "w": "comparable to",
+    "meaning": "similar to; about the same as",
+    "ur": "کے برابر، کے مشابہ"
+   },
+   {
+    "w": "bubbling nightlife",
+    "meaning": "Literal: with bubbles. Implied: evenings full of energy.",
+    "ur": "رونق بھری رات کی زندگی"
+   },
+   {
+    "w": "a hub",
+    "meaning": "Literal: the centre of a wheel. Here: the centre of an activity.",
+    "ur": "مرکز"
+   },
+   {
+    "w": "back in the day",
+    "meaning": "informal: in the past",
+    "ur": "پرانے وقتوں میں"
+   },
+   {
+    "w": "a rickshaw / keke",
+    "meaning": "a small three-wheeled taxi; 'keke' is the Nigerian name",
+    "ur": "رکشہ"
+   },
+   {
+    "w": "spooky",
+    "meaning": "strange and a little frightening",
+    "ur": "ڈراؤنا"
+   },
+   {
+    "w": "be assassinated",
+    "meaning": "be murdered for political reasons",
+    "ur": "سیاسی قتل ہونا"
+   },
+   {
+    "w": "a sniper",
+    "meaning": "a person who shoots from a hidden place",
+    "ur": "چھپ کر نشانہ لگانے والا"
+   },
+   {
+    "w": "jollof rice",
+    "meaning": "West African rice cooked with tomato and pepper",
+    "ur": "جولوف چاول، مغربی افریقی پلاؤ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the idea of the video?",
+    "options": [
+     "To show why nobody should visit Lagos",
+     "To compare hotels in two African cities",
+     "To show that a costly city can be fun on a small budget"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the presenter do with the prison?",
+    "options": [
+     "He walks through it, because it is now a park",
+     "He meets people who work there now as guards",
+     "He refuses to go inside"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the mood of the museum visit?",
+    "options": [
+     "Bored from start to finish",
+     "Interested, with a dark moment beside a car",
+     "Angry about the price"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (a number). Lagos is number ____ of 227 on the list of expensive cities.",
+    "answers": [
+     "55",
+     "55th",
+     "fifty-five"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The city is divided into the mainland and the ____.",
+    "answers": [
+     "island"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The old prison is now called ____ Park.",
+    "answers": [
+     "Freedom"
+    ]
+   },
+   {
+    "q": "What colour are the famous buses?",
+    "answers": [
+     "yellow"
+    ]
+   },
+   {
+    "q": "He compares these buses with the cabs of which city?",
+    "answers": [
+     "New York"
+    ]
+   },
+   {
+    "q": "What can you still see in the president's car?",
+    "answers": [
+     "bullet holes",
+     "the bullet holes",
+     "holes from bullets"
+    ]
+   },
+   {
+    "q": "What mark out of ten does he give the film?",
+    "answers": [
+     "8",
+     "eight",
+     "eight out of ten",
+     "8 out of 10"
+    ]
+   }
+  ],
+  "dictation": [
+   "Walking is the cheapest way to understand a city.",
+   "The cells of the prison have become small shops.",
+   "At night the park fills with music.",
+   "Traffic is part of every day in Lagos.",
+   "The museum keeps masks, crowns and a car with a terrible story."
+  ],
+  "shadow": [
+   "I'm going to be exploring Lagos.",
+   "What's your experience like being so far?",
+   "The traffic is a lot.",
+   "This is one of the hardest places to shoot in Nigeria.",
+   "Anywhere you see a yellow bus, you know that you're in Lagos.",
+   "I was getting hungry and it was time to eat."
+  ],
+  "summary": "A Nigerian film-maker sets himself a small challenge in the city that he calls home. With a limited amount of cash he wants to prove that visitors can enjoy themselves even though the place is expensive. He goes on foot first, then by three-wheeler. A former jail has turned into a green space with music. In the national museum he looks at royal objects and ceremonial masks, and he stops at the vehicle in which a head of state was shot. After such heavy history he wants something lighter, so there is a film and a large plate of local food. His friends add short opinions along the way.",
+  "accent_notes": [
+   "The hard half of the day: quick Lagos English, recorded partly in streets with traffic and music.",
+   "Nigerian rhythm gives nearly every syllable a full beat: 'pre-si-dent', 'po-pu-lar', 'cul-ture'. Weak vowels are stronger than in Britain.",
+   "TH often becomes T or D: 'this', 'the', 'three', 'both'. Final consonants can be cut: 'first', 'most', 'used'.",
+   "'The traffic is a lot', 'most favourite' and 'this is what the cell used to be like' are normal in Lagos speech. In an exam, say 'There is a lot of traffic'.",
+   "He has two voices: a slower voice-over recorded later, and fast live talk to the camera. When the background noise starts, switch to listening for key nouns.",
+   "The clip describes a political murder in 1976. No violence is shown in words beyond the bullet holes."
+  ],
+  "speak": "Speak for 60 seconds: plan a cheap, happy day for a visitor to your city. Use 'back in the day', 'the first stop is' and 'eight out of ten'."
+ }
+]

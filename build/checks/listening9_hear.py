@@ -15,7 +15,7 @@ from faster_whisper import WhisperModel
 out = Path(sys.argv[1])
 out.mkdir(parents=True, exist_ok=True)
 try:
-    model = WhisperModel("large-v3", device="cpu", compute_type="int8", cpu_threads=8, local_files_only=True)
+    model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=6, local_files_only=True)
     list(model.transcribe(__import__("numpy").zeros(16000, dtype="float32"))[0])
 except Exception as e:
     print("GPU not usable:", str(e)[:120], "- using small.en on the processor")
