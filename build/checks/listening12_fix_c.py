@@ -1,0 +1,25 @@
+"""Corrections to listening12_c.py after comparing it with the captions."""
+from pathlib import Path
+p = Path(__file__).parent / "listening12_c.py"; t = p.read_text(encoding="utf8")
+def r(a, b):
+    global t
+    assert t.count(a) == 1, (t.count(a), a); t = t.replace(a, b)
+r('("What is the smallest number of seconds after which the song had won him? (number)", "ten", "10", "5", "five")', '("Within the first how many seconds did the song win the second singer? (number)", "ten", "10")')
+r(" That taste for risk made him say yes at once.", " That taste for risk made him say yes.")
+r("As a child in a strict church family he knew little of this music, and later he fell for a strange artist in dark clothes who refused to be cheerful.", "A child of a strict church family, he later admired a strange artist in dark clothes who refused to be cheerful.")
+r("many people on sofas, with Irish", "many people in one conversation, with Irish")
+r('yt("vBODU-3T3QM", 0, 246)', 'yt("vBODU-3T3QM", 0, 251)')
+r("place you on a hold'", "place you on a quick silent hold'")
+r("because the jokes work equally well in Lahore.", "because the jokes work in Lahore too.")
+r("a handsome neighbour, a large piece of land and a guilty heart", "a handsome lover, a large piece of land and a guilty heart")
+r(" The piece describes suicide and a possible murder, in a quiet voice and without details.", " Suicide and a possible murder are described without details.")
+r("The judges have eaten this dish all their lives.", "One of the judges has eaten this dish all his life.")
+r("In what form will Keith's dish be pressed?", "In what form will one of the dishes be pressed?")
+r("'I'm black, so I'm qualified' is a joke about family tradition, said by the man himself.", "'I'm qualified to judge macaroni because, frankly, I'm black' is a joke about family tradition, said by the man himself.")
+r('"Every time the answer to \'Am I good?\' seems to be yes"', '"He always believes that his character is a good one"')
+r(" It is excellent training for short, quick exchanges.", "")
+r("several pairs and accents, British and others, change without warning.", "several players and accents change without warning.")
+r("He told his father something that he had never said before.", "He decided to ring his father as well.")
+r("He is young, proud of his first plane ticket, and suddenly in a storm. A calm foreign passenger keeps everyone quiet with scientific words until he too loses hope.", "He is young, proud of his plane ticket, and suddenly in rough air. A calm foreign passenger comforts everyone until he too loses hope.")
+r(" Anyone with an unemotional parent will laugh, and perhaps feel a small pain.", " Anyone with an unemotional parent will laugh.")
+p.write_text(t, encoding="utf8", newline="\n")

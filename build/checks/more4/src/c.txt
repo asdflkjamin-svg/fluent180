@@ -1,0 +1,455 @@
+@curt|kɜːt|KURT|C1|neutral|negative
+1adjective|F|rudely short in speech|Using so few words that it seems rude.|روکھا اور مختصر|I got a curt reply: "Not today."|shop owner turning his back on a customer with one raised hand
+i It points at length: two words where ten were expected. Texts and emails sound curt easily; a full stop after "Fine." can be enough.
+f curtly|adverb|He nodded curtly and left.
+f curtness|noun|The curtness of her message worried me.
+c a curt reply; a curt nod; a curt email; a curt refusal; rather curt
+p be curt WITH someone
+t Not "short" in size: "a curt man" is impatient, not small. Do not mix it up with "court" or "curtsy".
+h Latin curtus = cut short. The message has been trimmed too much.
+a Do you find one-word replies from friends curt, or just efficient?
+y brusque=whole manner is impatient; terse=few words, not always rude; blunt=honest and direct
+o polite; expansive; gracious
+
+@epithet|ˈep.ɪ.θet|EP-ih-thet|C2|formal|mixed
+1noun|F|descriptive phrase attached to a person|An adjective or phrase used to describe a person or thing, often with their name.|لقب، صفاتی نام|Alexander earned the epithet "the Great" before he was thirty.|young ancient king on horseback leading an army across a plain
+1noun|F|insulting name|An offensive word used about a person or group.|گالی، توہین آمیز لقب|Fans shouted racial epithets and were banned for life.|shocked footballer covering his ears before a shouting, angry crowd
+i In literature lessons it is neutral or grand; in news reports "epithet" is a polite cover for an insult that the paper will not print.
+f epithetic|adjective (rare)|Homer's style is richly epithetic.
+c a racial epithet; earn the epithet; hurl epithets; a flattering epithet; the epithet "the Great"
+p the epithet "..."; hurl epithets AT someone
+t Not "epitaph" (words on a grave) and not "epigraph" (quotation at the start of a book).
+h Greek epi (on) + tithenai (to put): a name put on top of a name.
+a What epithet would your friends add to your name?
+y nickname=informal, used instead of a name; title=official; slur=only the insulting kind
+o real name; compliment
+k The emperor liked the epithet "the Just", but the poor used epithets that no historian dared to write down.
+
+@ennui|ɒnˈwiː|on-WEE|C2|literary|negative
+1noun|F|bored tiredness with life|A feeling of being bored, tired and dissatisfied because nothing interests you.|اکتاہٹ، بیزاری|Rich and idle, he suffered from a permanent ennui.|elegant young man staring blankly from a sofa in a luxurious room
+i Boredom in expensive clothes. It suggests someone with enough money and time to be bored, so it is often used with irony: "teenage ennui".
+f annoy|verb|His constant sighing annoys me.
+c a sense of ennui; teenage ennui; suffer from ennui; existential ennui; relieve the ennui
+p ennui (uncountable); a sense OF ennui
+t French pronunciation: on-WEE, not "en-you-eye". For a dull lesson, say "boredom".
+h French ennui, from Latin in odio, in hatred: "annoy" is the same word in work clothes.
+a Is ennui a problem of the rich, or can anyone feel it?
+y boredom=everyday, usually temporary; listlessness=no energy; apathy=not caring about anything
+o enthusiasm; excitement; zest
+
+@fray|freɪ|FRAY|C1|neutral|mixed
+1verb|L|(cloth) come apart at the edge|If cloth or rope frays, its threads become loose at the edge.|کنارے سے ادھڑنا|The cuffs of his only jacket had begun to fray.|close view of a worn jacket cuff with loose hanging threads
+1verb|F|(nerves, tempers) become strained|To become weaker under pressure, especially of nerves, tempers or relationships.|کمزور پڑنا، جواب دے جانا (اعصاب)|Tempers began to fray after six hours in the queue.|hot, tired people arguing in a long airport line with luggage
+1noun|F|fight, argument or competition (the fray)|"The fray": a lively fight, argument or competition.|معرکہ، مقابلہ|Two more companies have entered the fray.|businesspeople in suits rolling up sleeves to join a tug of war
+i "Join the fray" makes politics or business sound like a cheerful battle. "Above the fray" praises a person who stays calmly outside a quarrel.
+f frayed|adjective|She plugged in a lamp with a frayed cable.
+c enter the fray; join the fray; above the fray; tempers fray; frayed nerves; fray at the edges
+p tempers / nerves fray; enter / join THE fray
+t The noun needs "the" and is singular. Two different words share the spelling: cloth-fray and fight-fray.
+h The verb is from Latin fricare, to rub, like "friction". The noun is short for "affray", a public fight.
+a What makes your temper fray most quickly?
+y unravel=come apart completely; wear out=become useless with use; battle=stronger and more general than the noun
+o mend; hold together; truce
+k With frayed sleeves and fraying nerves, the young lawyer entered the fray.
+
+@emissary|ˈem.ɪ.sər.i|EM-ih-suh-ree|C2|formal|neutral
+1noun|L|person sent with a message|Someone sent by a leader or government to deliver a message or hold talks.|ایلچی، قاصد|The king sent an emissary to ask for peace.|messenger on horseback holding a sealed letter at enemy castle gates
+i Diplomatic, often secret. In jokes it raises small errands to royal level: "I come as an emissary from the kitchen."
+f emit|verb|The machine emits a low sound.
+f emission|noun|Carbon emissions rose again.
+c a special emissary; a secret emissary; send an emissary; an emissary of peace; a personal emissary
+p an emissary OF / FROM someone TO someone
+t Not "emergency" and not "missionary" (religious). An ambassador lives there; an emissary goes for one task.
+h Latin e (out) + mittere (to send), as in "mission" and "missile": someone sent out.
+a If you could send an emissary to any world leader, what message would they carry?
+y envoy=official diplomat, very close; ambassador=permanent post; messenger=simply carries the message
+o recipient; host
+
+@gamut|ˈɡæm.ət|GAM-ut|C1|neutral|neutral
+1noun|F|complete range|The complete range of something, from one end to the other.|پورا دائرہ، ہر قسم|Her face ran the gamut from terror to joy.|actress making four different faces, fear, anger, surprise and joy, in mirrors
+i Expressive and a little literary: it makes the reader imagine every step between two ends. Reviewers love it for actors and menus.
+f gamuts|noun (plural, technical)|Screens and printers have different colour gamuts.
+c run the gamut; the whole gamut; the full gamut of emotions; run the gamut from; cover the gamut
+p run THE gamut OF something; run the gamut FROM a TO b
+t Not "run the gauntlet" (go through an attack or criticism). Always "the gamut".
+h From medieval music: gamma + ut, the name of the lowest note, and later the whole scale.
+a What day of your life ran the whole gamut of emotions?
+y range=plain and neutral; spectrum=like colours, often opinions; scope=how much is covered
+o single point; fraction
+
+@gratuitous|ɡrəˈtjuː.ɪ.təs|gruh-TYOO-ih-tus|C1|formal|negative
+1adjective|F|unnecessary and offensive|Done without any good reason and likely to upset people.|بلاوجہ، ناحق|The film is full of gratuitous violence.|couple in a cinema looking away from red light on the screen
+i A film critic's favourite. It does not object to violence or insults as such, but says that they serve no purpose here.
+f gratuitously|adverb|He was gratuitously rude to the driver.
+f gratuity|noun|A ten per cent gratuity is added to the bill.
+c gratuitous violence; gratuitous nudity; a gratuitous insult; gratuitous cruelty; entirely gratuitous
+p gratuitous + noun of bad behaviour
+t It does not normally mean "free of charge" today, although "gratis" does; and it has nothing to do with "gratitude" in modern use.
+h Latin gratuitus = given freely. From "given for nothing" it became "done for nothing", without a reason.
+a Which film or series is spoilt by gratuitous violence?
+y unnecessary=plain, no moral charge; unprovoked=nobody caused the attack; needless=could have been avoided, sad
+o justified; necessary; provoked
+
+@suave|swɑːv|SWAHV|C1|neutral|mixed
+1adjective|F|smooth and charming (of a man)|Polite, confident and attractive in a smooth way that may not be sincere.|خوش وضع، چرب زبان|A suave salesman showed us the most expensive car first.|well-dressed smiling salesman opening the door of a gleaming sports car
+i Think of James Bond at a party. A compliment with a drop of suspicion: is there anything under the smoothness?
+f suavely|adverb|He suavely kissed her hand.
+f suavity|noun|He had the suavity of an old film star.
+c a suave manner; suave and sophisticated; a suave salesman; look suave; suave charm
+p be / look suave; a suave + man / manner
+t One syllable: SWAHV, not "soo-AYV". It is used almost only of men.
+h Latin suavis = sweet, pleasant.
+a Which actor do you think of as truly suave?
+y debonair=stylish and cheerful, older word; charming=for anyone, warmer; slick=too smooth, not to be trusted
+o awkward; gauche; rough
+
+@garbled|ˈɡɑː.bəld|GAR-buld|C1|neutral|negative
+1adjective|F|confused and hard to understand|Not clear and very difficult to understand, often with parts missing or mixed up.|گڈمڈ، بے ربط|He left a garbled message about a train and a goat.|man shouting into a phone beside a noisy train and a goat
+i It blames the transmission: a bad line, panic or careless copying. The original message may have been perfectly sensible.
+f garble|verb|The recording garbled half of her words.
+c a garbled message; a garbled account; a garbled version; garbled nonsense; come out garbled
+p a garbled + message / account; come out garbled
+t Not "gobbled" (eaten fast) and not "gargled" (washed the throat).
+h From Arabic gharbala, to sift (compare غربال, a sieve, in literary Urdu), through Italian: once to sort spices, later to pick out and mix up facts.
+a What misunderstanding was caused by a garbled voice message?
+y muddled=confused thinking or order; incoherent=no logical connection; distorted=changed from the true form
+o clear; coherent; intelligible
+
+@exult|ɪɡˈzʌlt|ig-ZULT|C2|literary|positive
+1verb|F|feel and show triumphant joy|To feel and show great happiness, especially because of a success.|خوشی سے جھومنا، فخر کرنا|The whole street exulted in the team's victory.|crowd dancing on a street with flags and drums after victory
+i Triumph is the key. It can turn slightly ugly when someone exults over a beaten rival.
+f exultant|adjective|An exultant crowd carried him home.
+f exultation|noun|She gave a shout of exultation.
+c exult in victory; exult at the news; exult over a rival; an exultant smile; openly exult
+p exult IN / AT something; exult OVER a defeated person
+t Not "exalt" (praise or raise high) and not "insult". The x sounds like gz.
+h Latin exsultare = to leap up, from salire (to jump), as in "somersault" by a different road.
+a What victory made your whole neighbourhood exult?
+y rejoice=joy in general, religious colour; gloat=enjoy another's failure, unpleasant; celebrate=do something to mark it
+o mourn; lament; despair
+
+@fiat|ˈfiː.æt|FEE-at|C2|formal|negative
+1noun|F|order from authority|An official order given by someone with power, without asking others.|فرمان، حکم نامہ|The new timetable was introduced by fiat, without any discussion.|manager pinning a paper to a wall as surprised staff look on
+i "By fiat" complains that nobody was consulted. "Fiat money" is a neutral term: money with value only because the state says so.
+f fiat money|noun|Unlike gold coins, fiat money has no value of its own.
+c by fiat; government fiat; rule by fiat; an executive fiat; fiat money
+p do something BY fiat (no article)
+t Nothing to do with the Italian car, which is an acronym. Do not write "by a fiat".
+h Latin fiat = "let it be done", as in Genesis: fiat lux, let there be light. Compare Urdu and Arabic کُن.
+a Should a head teacher ever change the rules by fiat?
+y decree=formal public order; edict=old or royal order; diktat=harsh order imposed on the weak
+o consultation; consensus; request
+
+@gaunt|ɡɔːnt|GAWNT|C1|neutral|negative
+1adjective|L|very thin from illness or hunger|Very thin, with bones showing, because of illness, hunger or worry.|سوکھا ہوا، لاغر|After the fever his face was gaunt and grey.|thin man with hollow cheeks and dark eyes by a window
+1adjective|F|bare and unfriendly (of a building)|(of a place) bare, grim and unattractive.|ویران، بے رونق (عمارت)|A gaunt grey castle stood above the lake.|bare grey castle on a treeless hill under heavy dark clouds
+i It tells a story of suffering and gives sympathy; "skinny" gives none. For places it creates gothic, cold weather in one word.
+f gauntness|noun|The gauntness of his cheeks frightened her.
+c a gaunt face; gaunt cheeks; look gaunt; tall and gaunt; a gaunt figure
+p look gaunt; a gaunt + face / figure / building
+t Rhymes with "haunt". It is never a compliment, not even for models.
+h Middle English; its origin is uncertain. "Gaunt" and "haunt" rhyme: a gaunt man in a haunted house.
+a What can make a person look gaunt in just a few weeks?
+y emaciated=medical and more extreme; haggard=tired and worried face; skinny=informal, simply too thin
+o plump; healthy; welcoming
+k The gaunt monk opened the door of a gaunt stone monastery.
+
+@incendiary|ɪnˈsen.di.ər.i|in-SEN-dee-uh-ree|C2|formal|negative
+1adjective|F|likely to cause anger or violence|Likely to make people very angry or violent.|اشتعال انگیز|His incendiary speech was followed by three nights of riots.|speaker with a raised fist before a furious crowd holding torches
+1adjective|L|designed to start fires|(of a bomb or device) made to cause a fire.|آگ لگانے والا|Incendiary bombs destroyed the wooden houses of the old city.|wooden houses burning at night while people pass buckets of water
+i It says that words can work like matches. Used of comments, posts and headlines when someone should have known better.
+f incendiary|noun|The planes dropped incendiaries on the docks.
+c an incendiary speech; incendiary remarks; incendiary rhetoric; an incendiary device; an incendiary bomb
+p an incendiary + remark / speech / device
+t Not "in-sen-DI-ary". Do not confuse it with "incentive" (reward) or "incidental" (minor).
+h Latin incendium = a fire, from the same root as "incense", which you burn, and "incensed", burning with anger.
+a Should social media companies remove incendiary posts within an hour?
+y inflammatory=very close, slightly more common of speech; provocative=wants a reaction, may be playful; explosive=likely to cause great trouble, news
+o calming; conciliatory; soothing
+k His incendiary words did as much damage as any incendiary bomb.
+
+@sheepish|ˈʃiː.pɪʃ|SHEE-pish|C1|neutral|neutral
+1adjective|F|embarrassed because you did something silly|Slightly ashamed or embarrassed because you know that you have done something foolish.|شرمندہ سا، جھینپا ہوا|With a sheepish grin, he admitted that he had eaten the last piece.|boy with cream on his face grinning beside an empty cake plate
+i Small sins only: forgotten birthdays, eaten cakes. It makes the person likeable, because they know they were silly.
+f sheepishly|adverb|"I locked the keys inside," he said sheepishly.
+f sheepishness|noun|His sheepishness made us forgive him.
+c a sheepish grin; a sheepish smile; look sheepish; feel sheepish; rather sheepish
+p look / feel sheepish ABOUT something
+t Not "following others like a sheep": for that say "sheep-like". Never use it for serious guilt.
+h Sheep + -ish: head down, eyes sideways, shy as a sheep.
+a When did you last have to give someone a sheepish smile?
+y embarrassed=general; ashamed=serious moral feeling; shamefaced=stronger and more literary than sheepish
+o brazen; proud; unashamed
+
+@glacial|ˈɡleɪ.ʃəl|GLAY-shul|C1|neutral|negative
+1adjective|L|connected with glaciers|Made or left by a glacier, or relating to ice.|برفانی، گلیشیئر کا|The lake is a glacial blue from melted ice.|bright blue mountain lake below a white glacier with a lone hiker
+1adjective|F|extremely slow|Moving or changing extremely slowly.|نہایت سست|Progress on the new road has been glacial.|lone worker laying one brick on a long empty unfinished road
+1adjective|F|very cold in manner|Very unfriendly.|سرد مہر|She gave him a glacial stare.|woman in white giving an icy stare to a late guest
+i "At a glacial pace" is a favourite complaint about courts and governments. A glacial look freezes conversation without a word.
+f glacially|adverb|The case moved glacially through the courts.
+f glacier|noun|The glacier has lost a kilometre of ice.
+c a glacial pace; glacial lakes; a glacial stare; glacial progress; glacial silence
+p at a glacial pace; a glacial + stare / silence
+t British also GLAY-see-ul. Do not mix up "glazier" (a person who fits window glass).
+h French glace, Latin glacies = ice. Pakistan has over seven thousand glaciers, so the literal sense is close to home.
+a What changes at a glacial pace in your country?
+y sluggish=slow and heavy, traffic or economy; icy=cold manner or roads; frosty=slightly unfriendly
+o rapid; warm; friendly
+k Under the glacial lake, after a glacial wait at the office, we met a guard with a glacial smile.
+
+@filibuster|ˈfɪl.ɪ.bʌs.tər|FIL-ih-bus-tur|C2|technical|negative
+1noun|F|very long speech to block a vote|A very long speech made in a parliament to delay or prevent a vote.|قانون سازی روکنے کی طویل تقریر|The senator's filibuster lasted fifteen hours.|exhausted politician speaking at a lectern at night among sleeping colleagues
+1verb|F|delay a vote by long speaking|To delay a decision by speaking for a very long time.|طویل تقریر سے فیصلہ روکنا|My uncle filibusters every family meeting until we give up.|uncle talking with raised finger while relatives yawn round a dinner table
+i Best known from the United States Senate. Outside politics it is a clever joke about someone who talks until the others surrender.
+f filibusterer|noun|The filibusterer read recipes aloud.
+c launch a filibuster; end a filibuster; threaten to filibuster; filibuster a bill; break the filibuster
+p a filibuster AGAINST a bill; filibuster SOMETHING
+t It is not simply a long speech: the aim must be to block something.
+h Spanish filibustero, from Dutch vrijbuiter = pirate, "freebooter": the speaker takes the debate prisoner.
+a Is a filibuster a clever use of the rules or an abuse of them?
+y obstruction=general, any blocking; stalling=informal, any delay; delaying tactic=neutral, wider
+o debate; fast-track; compromise
+k The opposition began a filibuster, and one man filibustered until sunrise by reading out poetry.
+
+@heady|ˈhed.i|HED-ee|C2|literary|positive
+1adjective|F|very exciting|Exciting in a way that makes you feel that anything is possible.|سرشار کر دینے والا|Those were the heady days after independence.|cheering crowds with flags filling a sunlit street from side to side
+1adjective|L|strong and affecting the senses|(of a smell or drink) strong and making you feel slightly dizzy.|تیز، نشہ آور (خوشبو)|The heady scent of jasmine filled the courtyard.|woman with closed eyes smelling white jasmine in an evening courtyard
+i It usually looks back: "the heady days of..." admits that the excitement did not last, or was a little unwise.
+f headiness|noun|I still remember the headiness of that first win.
+c the heady days of; a heady mixture; a heady scent; heady optimism; heady stuff
+p the heady days OF something; a heady mix OF a AND b
+t Not "intelligent" (that is "brainy") and not connected with a headache.
+h Head + -y: something that goes to your head.
+a What were the heady days of your own life?
+y exhilarating=physical excitement, sport or speed; intoxicating=stronger, power or love; thrilling=general
+o sobering; dull; depressing
+k In the heady early days of their marriage, the heady smell of roses was in every room.
+
+@flabbergasted|ˈflæb.ə.ɡɑːs.tɪd|FLAB-uh-gah-stid|C1|informal|neutral
+1adjective|F|extremely surprised|So surprised that you do not know what to say.|ہکا بکا، دنگ|I was flabbergasted when they offered me the job.|young woman with open mouth and hand on heart reading a letter
+i Comic by its sound alone. It is friendly exaggeration, so avoid it for tragic news.
+f flabbergast|verb|The price flabbergasted us.
+c absolutely flabbergasted; completely flabbergasted; flabbergasted by; look flabbergasted; I'm flabbergasted
+p be flabbergasted BY / AT something; flabbergasted THAT ...
+t It is already extreme: say "absolutely flabbergasted", not "very flabbergasted". American: -gas-tid with a short a.
+h First recorded in 1772 as fashionable slang; perhaps "flabby" + "aghast".
+a What piece of news left you absolutely flabbergasted?
+y astonished=neutral, good in writing; stunned=may be good or terrible news; gobsmacked=British slang, stronger still
+o unsurprised; unimpressed; indifferent
+
+@litmus test|ˈlɪt.məs ˌtest|LIT-mus test|C1|neutral|neutral
+1noun|F|one test that shows the truth|A single fact or event that shows clearly what someone or something is really like.|کسوٹی، فیصلہ کن امتحان|How a man treats waiters is a litmus test of his character.|businessman smiling kindly at a waiter who has spilled water
+1noun|L|chemical test for acid|A test with special paper that turns red in acid and blue in alkali.|تیزاب جانچنے کا ٹیسٹ|A litmus test showed that the lemon juice was acid.|gloved hand dipping a paper strip turning red in a glass
+i Journalists use it for elections and policies: one small case that decides what we should think of the whole.
+f litmus paper|noun|The teacher gave each of us a strip of litmus paper.
+c a litmus test for; a litmus test of character; the ultimate litmus test; serve as a litmus test; pass the litmus test
+p a litmus test OF / FOR something
+t It gives a clear yes or no, so do not use it for a long exam. Not "litmus testing" in general talk.
+h Old Norse litr (dye) + mosi (moss): the dye comes from lichens, moss-like plants.
+a What is your litmus test for a true friend?
+y acid test=very close, first used of gold; touchstone=standard used for judging; benchmark=measured level for comparison
+o guesswork; assumption
+k We did a litmus test in chemistry, but sharing the equipment was the real litmus test of our friendship.
+
+@ilk|ɪlk|ILK|C1|neutral|negative
+1noun|F|type or kind (of people)|A type of person or thing, usually one that you do not respect.|قماش، قسم|Gossip writers and their ilk have ruined his career.|photographers with long lenses crowding round a man shielding his face
+i There is usually a sniff in it: "politicians of his ilk". It groups people together and dismisses them in three letters.
+f ilk|noun|I have no time for people of that ilk.
+c of that ilk; and his ilk; and their ilk; people of his ilk; others of the same ilk
+p of that / his / the same ilk; X AND (their) ilk
+t Always with a possessive or "that" or "the same"; not "an ilk of dog". Usually singular.
+h Old English ilca = same. In Scotland "Moncreiffe of that Ilk" means "of the place of the same name".
+a Which group of people and their ilk annoy you most online?
+y sort=everyday, neutral or negative; kind=neutral; breed=type with a strong character, may be admiring
+o opposite; exception
+
+@deadpan|ˈded.pæn|DED-pan|C1|neutral|positive
+1adjective|F|joking with a serious face|Pretending to be serious while saying something funny.|سنجیدہ چہرے کے ساتھ مزاح|His deadpan humour confuses people from other countries.|serious-faced comedian on stage while the audience cries with laughter
+1verb|F|say something funny seriously|To say something funny in a serious voice.|سنجیدگی سے مذاق کہنا|"I only cry on weekdays," she deadpanned.|straight-faced woman speaking at dinner while friends burst out laughing
+i The key to British humour. Nothing in the voice tells you that it is a joke, so watch the words: if they are impossible, smile.
+f deadpan|adverb|He said it completely deadpan.
+c deadpan humour; a deadpan expression; a deadpan delivery; a deadpan voice; completely deadpan
+p a deadpan + delivery / face; say something deadpan; "...", he deadpanned
+t It is about delivery, not about "dead" jokes. A deadpan person is not a sad person.
+h 1920s American slang: dead (without movement) + pan (face).
+a Who is the best deadpan joker that you know?
+y dry=humour in the words, understated; straight-faced=not smiling, any situation; poker-faced=hiding your feelings, not for fun
+o expressive; animated; giggling
+k Known for her deadpan style, the lawyer deadpanned that she loved paying taxes.
+
+@impediment|ɪmˈped.ɪ.mənt|im-PED-ih-munt|C1|formal|negative
+1noun|F|something that blocks progress|A fact or situation that makes progress difficult or impossible.|رکاوٹ|Lack of electricity is a serious impediment to growth.|tailor sitting in the dark beside silent sewing machines and a candle
+1noun|L|physical problem in speaking (speech impediment)|A physical difficulty that makes it hard to speak normally.|لکنت، بولنے میں دقت|A childhood speech impediment did not stop him from becoming an actor.|boy practising speech with a kind therapist in front of a mirror
+i Formal and calm. In the traditional English wedding service the priest asks whether anyone knows of any "just impediment", a line that films enjoy.
+f impede|verb|Heavy snow impeded the rescue.
+c an impediment to progress; a speech impediment; a major impediment; remove an impediment; a legal impediment
+p an impediment TO something / + -ing
+t "Impediment TO", not "of" or "for". It hinders, but does not always stop completely.
+h Latin impedire = to tie the feet, from pes, pedis (foot), as in "pedal".
+a What is the biggest impediment to your English at the moment?
+y obstacle=general, can be physical; hindrance=slows you, person or thing; barrier=separates or keeps out
+o help; aid; catalyst
+k His speech impediment was never an impediment to his career in politics.
+
+@ideologue|ˈaɪ.di.ə.lɒɡ|EYE-dee-uh-log|C2|formal|negative
+1noun|F|person with rigid political beliefs|Someone who follows a set of political ideas so strictly that they will not consider facts or other views.|کٹر نظریاتی شخص|The minister was an ideologue who never read the figures.|official with folded arms turning away from a table of data charts
+i The opposite of "pragmatist" in political writing. It accuses a person of loving the theory more than the people.
+f ideology|noun|He gave up his old ideology.
+f ideological|adjective|Their differences are ideological, not personal.
+c a rigid ideologue; a left-wing ideologue; a party ideologue; the regime's chief ideologue; ideologues on both sides
+p an ideologue OF a movement; a right-wing ideologue
+t Not "idealist" (a person with high hopes, usually kind). An ideologue is stiff rather than dreamy.
+h French idéologue, a mocking term that Napoleon used for theorists who annoyed him.
+a Is it better to be led by an ideologue or by someone without firm beliefs?
+y zealot=burning enthusiasm, also religious; dogmatist=sure of being right, any subject; extremist=views or actions far from normal
+o pragmatist; realist; moderate
+
+@infallible|ɪnˈfæl.ə.bəl|in-FAL-uh-bul|C1|formal|positive
+1adjective|F|never wrong|Never making mistakes.|خطا سے پاک|Doctors are not infallible, so ask for a second opinion.|two doctors disagreeing over an x-ray while a patient watches anxiously
+1adjective|F|always working|Always successful; certain to work.|تیر بہدف، یقینی|My grandmother has an infallible cure for a cough.|grandmother stirring honey into ginger tea for a coughing child
+i Mostly used in the negative ("nobody is infallible") or as a joke. Claiming that you are infallible sounds arrogant. In Catholic teaching it is a technical term about the Pope.
+f infallibility|noun|He believes in his own infallibility.
+f fallible|adjective|Memory is highly fallible.
+c not infallible; an infallible method; an infallible guide; infallible judgement; almost infallible
+p nobody is infallible; an infallible + method / remedy
+t Two l's and -ible, not -able. It is about error, not about falling down.
+h Latin in (not) + fallere (to deceive), as in "false" and "fallacy": it cannot deceive.
+a What is your infallible method for falling asleep?
+y foolproof=so simple that nobody can go wrong; unerring=literary, aim or instinct; reliable=usually works, weaker
+o fallible; unreliable; flawed
+k She is not infallible, but her recipe for biryani is.
+
+@flummoxed|ˈflʌm.əkst|FLUM-ukst|C1|informal|neutral
+1adjective|F|completely confused|So confused that you do not know what to do or say.|سٹپٹایا ہوا، چکرایا ہوا|I was flummoxed by the last question in the exam.|student scratching his head with a pencil in a silent exam hall
+i Light and humorous, mostly British. You can say it about yourself without losing face: it makes confusion charming.
+f flummox|verb|The new ticket machine flummoxes everybody.
+c completely flummoxed; flummoxed by a question; look flummoxed; utterly flummoxed; leave someone flummoxed
+p be flummoxed BY something
+t Two m's, one x. Too playful for a formal report: use "puzzled" there.
+h Appeared in the 1830s, probably from an English dialect word for making a mess; Dickens used it in The Pickwick Papers.
+a Which everyday machine leaves you flummoxed?
+y baffled=slightly more serious, a mystery; stumped=informal, cannot find the answer; perplexed=formal and worried
+o clear; enlightened; certain
+
+@misnomer|ˌmɪsˈnəʊ.mər|mis-NOH-mur|C1|formal|neutral
+1noun|F|wrong or unsuitable name|A name that does not suit what it refers to, or gives a wrong idea of it.|غلط نام، نامناسب نام|"Friendly fire" is a misnomer, because it kills.|tall thin man smiling as friends call him over by nickname
+i The speaker enjoys being exact. "That's a bit of a misnomer" corrects language, not a person, so it is a polite correction.
+f nomenclature|noun|The nomenclature of plants is in Latin.
+c something of a misnomer; a bit of a misnomer; a complete misnomer; rather a misnomer; the name is a misnomer
+p X IS a misnomer; something OF a misnomer
+t It is not a spelling mistake or a false belief. "It's a misnomer that..." for "a false belief that..." is wrong: say "misconception".
+h Old French mesnommer = to name wrongly; mis + nom (name).
+a Which place name in your country is a misnomer?
+y misconception=wrong idea, not wrong name; malapropism=funny wrong word for another; nickname=informal name, may suit well
+o apt name; exact term
+
+@wry|raɪ|RY|C1|neutral|positive
+1adjective|F|quietly amused at something bad|Showing that you find a bad or disappointing situation slightly funny.|تلخ مزاح والا، طنزیہ مسکراہٹ|"Lovely weather," he said with a wry smile, soaked to the skin.|soaked man under a broken umbrella giving a crooked half smile
+i Humour of people who expect trouble. One corner of the mouth goes up. It is praise in book reviews: "a wry look at marriage".
+f wryly|adverb|She wryly described her cooking as experimental.
+f wryness|noun|I like the wryness of his essays.
+c a wry smile; wry humour; a wry comment; a wry look at; a wry grin
+p a wry + smile / remark / humour (before the noun)
+t The w is silent. Not "rye" (a grain, same sound). It is softer than sarcasm.
+h Old English wrigian = to turn, twist, like "wrist" and "wriggle": a twisted smile.
+a What disappointment can you now remember with a wry smile?
+y ironic=says the opposite, wider; sardonic=darker, mocking; dry=serious delivery of humour
+o earnest; humourless; sincere
+
+@inordinate|ɪˈnɔː.dɪ.nət|ih-NOR-dih-nut|C2|formal|negative
+1adjective|F|much more than is reasonable|Much more than you would expect or than is reasonable.|حد سے زیادہ، غیر معمولی|She spends an inordinate amount of time on her hair.|woman styling hair before a mirror while a taxi driver waits outside
+i A complaint that keeps its manners. "An inordinate amount of" is the frame to copy; it sounds educated and slightly amused.
+f inordinately|adverb|He is inordinately proud of his moustache.
+c an inordinate amount of; an inordinate number of; inordinate delay; inordinate pride; an inordinate length of time
+p an inordinate amount / number OF something; inordinately + adjective
+t Not "inordinary" and not "ordinary". Uncountable nouns take "amount", countable ones "number".
+h Latin in (not) + ordinatus (set in order): out of all order.
+a On what do you spend an inordinate amount of time?
+y excessive=plain, too much; disproportionate=too much compared with something; exorbitant=prices only
+o moderate; reasonable; modest
+
+@intelligentsia|ɪnˌtel.ɪˈdʒent.si.ə|in-tel-ih-JENT-see-uh|C2|formal|neutral
+1noun|F|educated people interested in ideas|The educated people in a society who are interested in ideas, art and politics.|دانشور طبقہ|The city's intelligentsia met every evening at the Pak Tea House.|writers arguing over tea and cigarettes at small tables under slow fans
+i It treats thinkers as a class. Admiring in histories, sour in populist speeches, where it means "people who think they are better than us".
+f intelligent|adjective|She asked an intelligent question.
+c the urban intelligentsia; the liberal intelligentsia; members of the intelligentsia; the left-wing intelligentsia; popular among the intelligentsia
+p THE intelligentsia (singular or plural verb in British English)
+t Always with "the", and never for one person: not "he is an intelligentsia". Say "an intellectual".
+h Russian intelligentsiya, from Polish and Latin; it entered English in the early 1900s.
+a Does the intelligentsia still have influence in your country?
+y intellectuals=individual people, plain plural; literati=book and arts people; elite=power or money, not only ideas
+o the masses; philistines
+
+@interject|ˌɪn.təˈdʒekt|in-tur-JEKT|C1|formal|neutral
+1verb|F|interrupt with a remark|To say something suddenly while someone else is speaking.|بات کاٹ کر کہنا، لقمہ دینا|"But that's not true!" she interjected.|woman half rising with raised finger while a colleague is speaking
+i Useful in meetings: "If I could just interject here..." is a polite way to do an impolite thing.
+f interjection|noun|"Ouch" is an interjection.
+c interject a comment; interject a question; if I may interject; interject angrily; interject a note of humour
+p interject THAT ...; interject SOMETHING (INTO a conversation)
+t Not "inject" (with a needle) or "object" (disagree), though you may interject to object.
+h Latin inter (between) + jacere (to throw): to throw a remark between other people's.
+a How do you interject politely when someone will not stop talking?
+y interrupt=stop the speaker, may be rude; butt in=informal, rude; chime in=informal, usually to agree
+o listen; keep quiet; hold back
+
+@non sequitur|ˌnɒn ˈsek.wɪ.tər|non SEK-wih-tur|C2|formal|negative
+1noun|F|statement that does not follow|A remark or conclusion that does not follow logically from what was said before.|بے ربط بات، غیر منطقی نتیجہ|"I love Paris, so taxes are too high" is a non sequitur.|puzzled dinner guests staring at a man who points at a fish
+i Names a hole in the logic. In argument it is a clean hit; in comedy it is a technique: the sudden, beautiful leap to nowhere.
+f sequence|noun|Put the pictures in the right sequence.
+c a complete non sequitur; a bizarre non sequitur; answer with a non sequitur; a logical non sequitur; it's a non sequitur
+p THAT'S a non sequitur; a non sequitur FROM someone
+t Two words, no hyphen; plural "non sequiturs". A false statement is not automatically a non sequitur: the link must be missing.
+h Latin non sequitur = "it does not follow", from sequi (to follow), as in "sequel".
+a Can you invent a funny non sequitur about cricket?
+y fallacy=any error in reasoning; irrelevance=not connected with the subject; digression=leaving the subject for a while
+o logical conclusion; inference
+
+@baffled|ˈbæf.əld|BAF-uld|B2|neutral|neutral
+1adjective|F|unable to understand|Completely unable to understand or explain something.|حیران، سمجھنے سے قاصر|Doctors were baffled by her sudden recovery.|doctors frowning at charts beside a smiling patient sitting up in bed
+i Headline language: police, doctors and scientists are always "baffled". It suggests a real mystery, not a lack of intelligence.
+f baffle|verb|His decision baffles me.
+f baffling|adjective|It was a baffling crime.
+c completely baffled; police are baffled; baffled by; look baffled; a baffled expression
+p be baffled BY / AT something; baffled AS TO why
+t Not "buffeted" or "bluffed". The person is baffled; the thing is baffling.
+h Origin uncertain; in the 1500s it meant to disgrace a knight in public.
+a What modern trend leaves you completely baffled?
+y puzzled=milder, still thinking; bewildered=lost among too many things; mystified=as if by magic
+o enlightened; certain; clear
+
+@interloper|ˈɪn.tə.ləʊ.pər|IN-tur-loh-pur|C2|formal|negative
+1noun|F|person who is not wanted in a place|Someone who goes where they do not belong or are not wanted.|بن بلایا، مداخلت کار|At his ex-wife's wedding he felt like an interloper.|lonely man in a grey coat standing behind a happy wedding party
+i It shows a border between "us" and an outsider. People often use it of themselves: "I felt like an interloper."
+f interlope|verb (rare)|He did not wish to interlope.
+c feel like an interloper; an unwelcome interloper; treat as an interloper; a foreign interloper; an interloper in
+p feel like an interloper (AMONG / IN a group)
+t Not "antelope"! An interloper need not be a criminal: he is simply not welcome.
+h Inter (between) + Dutch loopen (to run): once a trader who ran between the licensed merchants.
+a Where have you felt like an interloper?
+y intruder=enters illegally, danger; gatecrasher=enters a party uninvited; outsider=does not belong, neutral
+o insider; guest; member
+
+@tongue-in-cheek|ˌtʌŋ.ɪnˈtʃiːk|tung-in-CHEEK|C1|neutral|positive
+1adjective|F|not meant seriously|Intended as a joke, although it may sound serious.|مذاق میں کہا گیا، غیر سنجیدہ|He wrote a tongue-in-cheek guide to losing at chess.|writer grinning at his desk beside a toppled chess king
+i The joke pretends to be serious. People add it after trouble: "It was tongue-in-cheek!" means "Please do not be offended."
+f tongue in cheek|adverb|She said, tongue in cheek, that she was the queen.
+c a tongue-in-cheek remark; a tongue-in-cheek advert; purely tongue-in-cheek; slightly tongue-in-cheek; a tongue-in-cheek tribute
+p a tongue-in-cheek + noun; say something (with your) tongue in cheek
+t Hyphens before a noun, none after the verb. It has nothing to do with being cheeky or rude.
+h Pushing the tongue into the cheek was once a sign of private mockery, and it also helps to stop a smile.
+a Have you ever sent a tongue-in-cheek message that was taken seriously?
+y ironic=meaning differs from the surface, can be bitter; facetious=joking at the wrong time; playful=openly fun
+o earnest; serious; sincere
+
+@interminable|ɪnˈtɜː.mɪ.nə.bəl|in-TUR-mih-nuh-bul|C1|neutral|negative
+1adjective|F|boringly endless|Continuing for so long that you become bored and annoyed.|نہ ختم ہونے والا، طویل اور بیزار کن|After an interminable speech, dinner was finally served.|hungry wedding guests slumped at tables while a man keeps speaking
+i Not truly endless, only felt as endless: the word shows the sufferer's impatience.
+f interminably|adverb|The meeting dragged on interminably.
+f terminate|verb|The company terminated his contract.
+c an interminable wait; an interminable speech; an interminable journey; seemingly interminable; interminable delays
+p an interminable + noun of time or talk
+t Never positive: a lovely long holiday is not interminable. Stress TUR.
+h Latin in (not) + terminus (end): no end station.
+a What is the most interminable event that you have ever attended?
+y endless=neutral, can be good: endless love; incessant=never pausing, noise or rain; long-winded=of speech or speakers only
+o brief; fleeting; short

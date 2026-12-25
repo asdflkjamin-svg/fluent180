@@ -1,0 +1,25 @@
+"""Corrections to listening12_b.py after comparing it with the captions."""
+from pathlib import Path
+p = Path(__file__).parent / "listening12_b.py"; t = p.read_text(encoding="utf8")
+def r(a, b):
+    global t
+    assert t.count(a) == 1, (t.count(a), a); t = t.replace(a, b)
+r("Her or his script is written for newcomers, so hard words are explained.", "The script is written for newcomers and moves in clear steps.")
+r("'budget it', 'starting out', 'city' near 'ciddy'", "'city' near 'ciddy', 'later' near 'lader'")
+r("ask each other questions from cards.", "answer playful questions.")
+r("a phone scene that had to be repeated until her legs hurt", "a phone scene with a hop that was filmed more than twenty times")
+r(" Clips from the film interrupt the talk, so ask yourself each time: actor or character?", " Film clips interrupt, so ask each time: actor or character?")
+r(" Nobody is punished by a court, but nobody quite escapes either.", " Nobody goes to court, but nobody quite escapes.")
+r("He knew the names of her brothers and sisters.", "He seemed to know everything about her family.")
+r(" She believes that it was magic. You may think of a skilled cheat. The fear is the same.", " She believes that it was magic; you may think of a skilled cheat.")
+r("The younger actor grew up partly in the Middle East and had played", "The younger actor has roots in the Middle East and had played")
+r('"Who doesn\'t want...",', '"I fell in love with it.",')
+r('("a yard", "Jamaican: home, Jamaica itself", "گھر، جمیکا")', '("my gut\'s telling me", "Implied: I feel it without proof", "دل کہتا ہے")')
+r("Four friends from London, stars of a hugely popular channel, try", "Friends from London, stars of a hugely popular channel, try")
+r("When a passenger faints, a door breaks or somebody walks onto the line, he is the person who arrives with a police officer beside him.", "When a passenger faints, a small fire starts or somebody walks onto the line, he arrives with a police officer.")
+r("but doctors need space", "but paramedics need space")
+r(" He knows that he sounds hard at work. Afterwards he sits down with his team and talks.", " He can sound hard at work, but afterwards he talks with his team.")
+r("one man in a quiet place, with London in his voice.", "one man answers questions to the camera, with light music under his voice.")
+r("London features to listen for: T as a catch in the throat in 'fitted' or 'that'", "London features to listen for: T as a catch in the throat in 'that' or 'sitting'")
+r(" The facts are real, the science is not, and the teasing is the real content.", " The facts are real, but the teasing is the content.")
+p.write_text(t, encoding="utf8", newline="\n")

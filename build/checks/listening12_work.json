@@ -1,0 +1,4714 @@
+[
+ {
+  "id": "li-309",
+  "day": 155,
+  "title": "Practical: filling in a British tax return for the self-employed",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 3.9,
+  "media": {
+   "type": "youtube",
+   "yt": "W8pnh19fHIQ",
+   "start": 0,
+   "end": 233
+  },
+  "source": {
+   "name": "HMRC, the UK tax authority (Your self-employed tax return, November 2026)",
+   "page": "https://www.youtube.com/watch?v=W8pnh19fHIQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "self-employed",
+    "meaning": "working for yourself, not for an employer",
+    "ur": "خود روزگار"
+   },
+   {
+    "w": "a tax return",
+    "meaning": "the form on which you report your income to the state",
+    "ur": "ٹیکس گوشوارہ"
+   },
+   {
+    "w": "turnover",
+    "meaning": "all the money that a business takes in before costs",
+    "ur": "کل کاروباری آمدن"
+   },
+   {
+    "w": "a threshold",
+    "meaning": "literal: a doorstep. Here: the level at which a rule starts",
+    "ur": "حد"
+   },
+   {
+    "w": "an allowance",
+    "meaning": "an amount that you may earn without paying tax on it",
+    "ur": "چھوٹ، رعایتی رقم"
+   },
+   {
+    "w": "deduct",
+    "meaning": "take away from a total",
+    "ur": "منہا کرنا"
+   },
+   {
+    "w": "invoice",
+    "meaning": "send a written request for payment",
+    "ur": "بل بھیجنا"
+   },
+   {
+    "w": "bring a loss forward",
+    "meaning": "use a loss from an earlier year to reduce this year's tax",
+    "ur": "پچھلا نقصان آگے لانا"
+   },
+   {
+    "w": "gross pay",
+    "meaning": "pay before tax is taken off",
+    "ur": "کٹوتی سے پہلے کی تنخواہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Who is this video for?",
+    "options": [
+     "People who work for themselves and report their income online",
+     "Employees whose company pays the tax",
+     "Tourists who want money back"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the first two questions decide?",
+    "options": [
+     "Whether you must pay a fine",
+     "Which bank you should use",
+     "Whether you see the short or the long version of the section"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the speaker's style?",
+    "options": [
+     "A personal story",
+     "Calm step-by-step instructions",
+     "A sales talk"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Above what income must you say yes to self-employment? (pounds)",
+    "answers": [
+     "1,000",
+     "£1,000",
+     "1000",
+     "a thousand",
+     "one thousand"
+    ]
+   },
+   {
+    "q": "Which date is recommended for the end of the accounting year?",
+    "answers": [
+     "5 April",
+     "5th of April",
+     "the 5th of April",
+     "April 5",
+     "fifth of April"
+    ]
+   },
+   {
+    "q": "On which page do you enter the name of the business? (number)",
+    "answers": [
+     "two",
+     "2",
+     "page two"
+    ]
+   },
+   {
+    "q": "If you use cash basis, for what can you claim on page five? (two words)",
+    "answers": [
+     "business cars"
+    ]
+   },
+   {
+    "q": "Which page is for class four national insurance? (number)",
+    "answers": [
+     "nine",
+     "9",
+     "page nine"
+    ]
+   },
+   {
+    "q": "What should you do with the box if you are not in the construction scheme? Leave it ... (one word)",
+    "answers": [
+     "blank",
+     "empty"
+    ]
+   }
+  ],
+  "dictation": [
+   "You may have to say yes even when you earned very little.",
+   "Answer no twice, and you will see an easier form.",
+   "Tell them if the business opened or closed during the year.",
+   "You cannot claim the allowance and your costs together.",
+   "Check the summary page before you send anything."
+  ],
+  "shadow": [
+   "There are two questions on this first page.",
+   "If you answer yes, you need to tell us about this income.",
+   "You'll need to tick anything on this list that applies to you.",
+   "Enter your turnover.",
+   "If you're not in the scheme, leave this box blank.",
+   "You'll see a summary page so you can check everything."
+  ],
+  "summary": "The tax office walks a freelancer through one part of its online form. First you say whether you worked for yourself and whether you earned more than a small limit. Two questions then send you to a short version or a detailed one. The pages then follow in order: the business and its dates, the way you count money, what came in and what went out. You may choose a fixed tax-free amount or list your real costs, but not both. Later pages deal with losses, the building trade and national insurance. A final screen lets you look at everything once more. It is dry, but every noun matters.",
+  "accent_notes": [
+   "The clearer half of the day: a clear recorded voice in standard British English, reading a prepared text about one page of the form at a time.",
+   "In this kind of English R is silent before a consonant or a pause: 'turnover', 'forward', 'year'. It returns before a vowel, as in 'number of'.",
+   "Official verbs are short commands: 'select', 'choose', 'enter', 'leave this box blank'. That is normal for instructions and not rude.",
+   "Numbers are said in the British way: 'the fifth of April', 'a thousand pounds'. Write them down as you hear them.",
+   "'You may need to answer yes, even if ...': 'may need to' is a polite 'sometimes must'. The rules are for November 2026; for a real return, read gov.uk."
+  ],
+  "speak": "Speak for 60 seconds: explain to a friend how to fill in an official form in your country, page by page. Use 'if it's no to both' and 'leave this box blank'."
+ },
+ {
+  "id": "li-310",
+  "day": 155,
+  "title": "Pass It On: five cooks, one plate of fish and chips",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "l3Q7kV2XbMQ",
+   "start": 0,
+   "end": 330
+  },
+  "source": {
+   "name": "Sorted Food (Pass It On, series 2, June 2020)",
+   "page": "https://www.youtube.com/watch?v=l3Q7kV2XbMQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "go blank",
+    "meaning": "Implied: suddenly be unable to remember anything",
+    "ur": "ذہن بالکل خالی ہو جانا"
+   },
+   {
+    "w": "game on",
+    "meaning": "informal: the contest begins, and I am ready",
+    "ur": "مقابلہ شروع!"
+   },
+   {
+    "w": "a relay",
+    "meaning": "a race in which each person does one part",
+    "ur": "باری باری والی دوڑ"
+   },
+   {
+    "w": "dice",
+    "meaning": "cut into small cubes",
+    "ur": "چھوٹے ٹکڑوں میں کاٹنا"
+   },
+   {
+    "w": "whilst",
+    "meaning": "British, a little formal: while",
+    "ur": "جبکہ، دوران"
+   },
+   {
+    "w": "-ish",
+    "meaning": "informal ending: about, approximately",
+    "ur": "تقریباً"
+   },
+   {
+    "w": "pané",
+    "meaning": "from French: covered in flour, egg and breadcrumbs before frying",
+    "ur": "بریڈ کرمز لگا کر تلنا"
+   },
+   {
+    "w": "a drama queen",
+    "meaning": "informal: someone who makes a small problem seem terrible",
+    "ur": "بات کا بتنگڑ بنانے والا"
+   },
+   {
+    "w": "a step too far",
+    "meaning": "Implied: one change more than people can accept",
+    "ur": "حد سے آگے کا قدم"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What makes this challenge difficult?",
+    "options": [
+     "They must cook with their eyes closed",
+     "They have only one potato",
+     "Each cook continues a dish that others began, and only the first one is told what it is"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is Barry unhappy?",
+    "options": [
+     "He cannot taste one ingredient, and he disagrees with the choice of fish",
+     "He arrived too late to cook",
+     "He wanted to be the judge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Janice's role?",
+    "options": [
+     "She cooks the second part",
+     "She gives orders and teases the cooks from outside the picture",
+     "She is a customer who complains"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Whose songs must they remember? (name)",
+    "answers": [
+     "Elton John"
+    ]
+   },
+   {
+    "q": "How many seconds do they have to write?",
+    "answers": [
+     "30",
+     "thirty",
+     "30 seconds"
+    ]
+   },
+   {
+    "q": "How many minutes does each cook get?",
+    "answers": [
+     "ten",
+     "10",
+     "10 minutes"
+    ]
+   },
+   {
+    "q": "Which fish does James choose?",
+    "answers": [
+     "salmon"
+    ]
+   },
+   {
+    "q": "Which fruit is Barry allergic to?",
+    "answers": [
+     "pineapple"
+    ]
+   },
+   {
+    "q": "What score does James give himself? (number)",
+    "answers": [
+     "seven",
+     "7",
+     "a seven"
+    ]
+   },
+   {
+    "q": "At about what temperature is the first frying? (number)",
+    "answers": [
+     "130",
+     "130 degrees",
+     "about 130"
+    ]
+   }
+  ],
+  "dictation": [
+   "The first cook tries to leave a clear plan for the others.",
+   "One of them is allergic to the sauce.",
+   "He is afraid that his friend will start again from nothing.",
+   "A white fish would have been the safe choice.",
+   "It was supposed to be a relaxing day in the kitchen."
+  ],
+  "shadow": [
+   "This should be really obvious!",
+   "I've literally gone blank.",
+   "I feel like this is pretty obvious.",
+   "This wasn't supposed to be stressful!",
+   "I'm done, I'm done, I'm done!",
+   "I can't taste this because I am allergic to pineapple.",
+   "I'm gonna cry."
+  ],
+  "summary": "Five friends who run a food channel play a cooking relay. The order depends on a silly memory game, which goes badly for nearly everyone. The first cook alone hears the name of the dish: the most British supper there is. Instead of keeping it simple he picks pink fish, curry spices and a fruit sauce, and he worries aloud that the next man will throw his work away. The next man arrives, finds a sauce that could make him ill and a fish that he dislikes, and falls apart. Meanwhile a dry voice from off camera makes fun of everybody. Nothing serious is at stake, and that is why the panic is so enjoyable.",
+  "accent_notes": [
+   "The hard half of the day: young southern English voices, music, shouting and jokes that run over each other in the first ninety seconds. Swear words are bleeped.",
+   "'Gonna', 'wanna', 'kinda' are everywhere: 'I'm gonna go with breadcrumbs', 'you're kinda getting a bit of depth'. Train these before you train the nouns.",
+   "T disappears or becomes a catch in the throat: 'what have we got' near 'wha' have we go'', 'a little bit of' near 'a li'l bi' of'.",
+   "'I feel like' and 'I think' soften every order: 'I think I'm gonna leave that'. '-ish' and '-y' make words vague: '150-ish', 'a ketchupy type thing'.",
+   "Janice uses dry sarcasm with a flat voice: 'whilst being a terrible friend', 'What a guy'. Implied: the opposite of praise."
+  ],
+  "speak": "Speak for 60 seconds: explain a traditional dish from your home, then one modern change that would be 'a step too far'. Use '-ish' and 'I feel like'."
+ },
+ {
+  "id": "li-311",
+  "day": 156,
+  "title": "The Barmecide Feast: a dinner with no food (a West Midlands reader)",
+  "accent": "en-GB",
+  "level": "B2",
+  "kind": "audiobook",
+  "mins": 4.9,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/fifty_famous_stories_ver2_0809_librivox/50famousstoriesretold_41_baldwin_64kb.mp3",
+   "start": 0,
+   "end": 292
+  },
+  "source": {
+   "name": "LibriVox (read by Joe Pilsbury; James Baldwin, Fifty Famous Stories Retold)",
+   "page": "https://librivox.org/fifty-famous-stories-retold-version-2-by-james-baldwin/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "rags",
+    "meaning": "very old, torn clothes",
+    "ur": "چیتھڑے"
+   },
+   {
+    "w": "scraps",
+    "meaning": "small pieces of food left after a meal",
+    "ur": "بچا کھچا کھانا"
+   },
+   {
+    "w": "have a light heart",
+    "meaning": "Implied: be cheerful and free from worry",
+    "ur": "بے فکر، خوش دل ہونا"
+   },
+   {
+    "w": "as he was bidden",
+    "meaning": "old: as he was told to do",
+    "ur": "جیسا حکم ملا"
+   },
+   {
+    "w": "make a pretense of",
+    "meaning": "act as if something is real (British spelling: pretence)",
+    "ur": "دکھاوا کرنا"
+   },
+   {
+    "w": "carve a roast",
+    "meaning": "cut cooked meat into pieces for guests",
+    "ur": "بھنا گوشت کاٹنا"
+   },
+   {
+    "w": "sweetmeats",
+    "meaning": "old word: sweets, sugar candy",
+    "ur": "مٹھائیاں"
+   },
+   {
+    "w": "in earnest",
+    "meaning": "seriously, for real",
+    "ur": "سنجیدگی سے، واقعی"
+   },
+   {
+    "w": "your wits are quick",
+    "meaning": "Implied: you think fast and cleverly",
+    "ur": "تم حاضر دماغ ہو"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is strange about the dinner?",
+    "options": [
+     "The food is poisoned",
+     "Host and guest act as if there were food, but there is none",
+     "The guest must pay for it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the host like his guest?",
+    "options": [
+     "He plays along with good humour",
+     "He eats very little",
+     "He brings a present"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the story end?",
+    "options": [
+     "The poor man steals a plate",
+     "The rich man loses his house",
+     "The poor man gets a real meal and a job"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "For how many days had the poor man had no bread?",
+    "answers": [
+     "two",
+     "2",
+     "two days"
+    ]
+   },
+   {
+    "q": "What colour was the old man's beard?",
+    "answers": [
+     "white"
+    ]
+   },
+   {
+    "q": "Which bird does the host order? (one word)",
+    "answers": [
+     "goose",
+     "roast goose",
+     "a goose"
+    ]
+   },
+   {
+    "q": "What does the guest refuse to drink?",
+    "answers": [
+     "wine"
+    ]
+   },
+   {
+    "q": "How does the host call the servants at the end? He claps his ... (one word)",
+    "answers": [
+     "hands"
+    ]
+   },
+   {
+    "q": "What must the poor man manage at last? (one word)",
+    "answers": [
+     "house",
+     "the house",
+     "his house"
+    ]
+   }
+  ],
+  "dictation": [
+   "He had a light heart, and was as happy as a king.",
+   "He will not send you away hungry.",
+   "Schacabac had not expected to be treated so kindly.",
+   "You cannot please me better.",
+   "Your wits are quick, and you are ready always to make the best of everything."
+  ],
+  "shadow": [
+   "Come in and talk with our master.",
+   "Say not a word",
+   "Come and wash with me",
+   "Help yourself, my good friend.",
+   "You see, sir, I lose no time.",
+   "Your table is full of good things.",
+   "I have long wished to find a man like you"
+  ],
+  "transcript": "There was once a rich old man who was called the Barmecide. He lived in a beautiful palace in the midst of flowery gardens. He had everything that heart could wish.\n\nIn the same land there was a poor man whose name was Schacabac. His clothing was rags, and his food was the scraps which other people had thrown away. But he had a light heart, and was as happy as a king.\n\nOnce when Schacabac had not had anything to eat for a long time, he thought that he would go and ask the Barmecide to help him.\n\nThe servant at the door said, \"Come in and talk with our master. He will not send you away hungry.\"\n\nSchacabac went in, and passed through many beautiful rooms, looking for the Barmecide. At last he came to a grand hall where there were soft carpets on the floor, and fine pictures on the walls, and pleasant couches to lie down upon.\n\nAt the upper end of the room he saw a noble man with a long white beard. It was the Barmecide; and poor Schacabac bowed low before him, as was the custom in that country.\n\nThe Barmecide spoke very kindly, and asked what was wanted.\n\nSchacabac told him about all his troubles, and said that it was now two days since he had tasted bread.\n\n\"Is it possible?\" said the Barmecide. \"You must be almost dead with hunger; and here I have plenty and to spare!\"\n\nThen he turned and called, \"Ho, boy! Bring in the water to wash our hands, and then order the cook to hurry the supper.\"\n\nSchacabac had not expected to be treated so kindly. He began to thank the rich man.\n\n\"Say not a word,\" said the Barmecide, \"but let us get ready for the feast.\"\n\nThen the rich man began to rub his hands as though some one was pouring water on them. \"Come and wash with me,\" he said.\n\nSchacabac saw no boy, nor basin, nor water. But he thought that he ought to do as he was bidden; and so, like the Barmecide, he made a pretense of washing.\n\n\"Come now,\" said the Barmecide, \"let us have supper.\"\n\nHe sat down, as if to a table, and pretended to be carving a roast. Then he said, \"Help yourself, my good friend. You said you were hungry: so, now, don't be afraid of the food.\"\n\nSchacabac thought that he understood the joke, and he made pretense of taking food, and passing it to his mouth. Then he began to chew, and said, \"You see, sir, I lose no time.\"\n\n\"Boy,\" said the old man, \"bring on the roast goose.--Now, my good friend, try this choice piece from the breast. And here are sweet sauce, honey, raisins, green peas, and dry figs. Help yourself, and remember that other good things are coming.\"\n\nSchacabac was almost dead with hunger, but he was too polite not to do as he was bidden.\n\n\"Come,\" said the Barmecide, \"have another piece of the roast lamb. Did you ever eat anything so delicious?\"\n\n\"Never in my life,\" said Schacabac. \"Your table is full of good things.\"\n\n\"Then eat heartily,\" said the Barmecide. \"You cannot please me better.\"\n\nAfter this came the dessert. The Barmecide spoke of sweetmeats and fruits; and Schacabac made believe that he was eating them.\n\n\"Now is there anything else that you would like?\" asked the host.\n\n\"Ah, no!\" said poor Schacabac. \"I have indeed had great plenty.\"\n\n\"Let us drink, then,\" said the Barmecide. \"Boy, bring on the wine!\"\n\n\"Excuse me, my lord,\" said Schacabac, \"I will drink no wine, for it is forbidden.\"\n\nThe Barmecide seized him by the hand. \"I have long wished to find a man like you,\" he said. \"But come, now we will sup in earnest.\"\n\nHe clapped his hands. Servants came, and he ordered supper. Soon they sat down to a table loaded with the very dishes of which they had pretended to eat.\n\nPoor Schacabac had never had so good a meal in all his life. When they had finished, and the table had been cleared away, the Barmecide said,--\n\n\"I have found you to be a man of good understanding. Your wits are quick, and you are ready always to make the best of everything. Come and live with me, and manage my house.\"\n\nAnd so Schacabac lived with the Barmecide many years, and never again knew what it was to be hungry.",
+  "summary": "This old tale from the Thousand and One Nights gave English a phrase: a 'Barmecide feast' is a generous promise with nothing behind it. A ragged man who has not eaten asks a famous rich lord for help. The lord welcomes him warmly, calls for water, meat, sauces and fruit, and invites him to begin, but the bowls and plates exist only in words. The guest could feel insulted. Instead he chews the air, praises the cooking and even refuses an invisible drink for religious reasons. His patience is a test, and he passes it. The language is simple, but the lesson about good humour under pressure is still useful.",
+  "accent_notes": [
+   "The clearer half of the day. The reader lists the English West Midlands as his home in the LibriVox accents table. The story begins within the first half minute, after a short introduction.",
+   "Compare him with a London newsreader: listen to the vowel in 'come', 'hungry' and 'supper', which in the Midlands is often closer to the vowel of 'put'.",
+   "R is not pronounced in 'servant', 'master' and 'supper'. The name Schacabac is said in the reader's own way, so do not worry about it.",
+   "He reads a little differently from the printed book in a few places, for example 'hurry up the supper' for 'hurry the supper'. If your ear catches this, it is working well.",
+   "Old polite commands have the verb first: 'Say not a word' = 'Don't say a word'. You will meet this in Shakespeare, never at the office."
+  ],
+  "speak": "Speak for 60 seconds: tell about a time when somebody promised you much and gave you little. Use 'a Barmecide feast' and 'make the best of it'."
+ },
+ {
+  "id": "li-312",
+  "day": 156,
+  "title": "Lewis Capaldi goes home: 'I would just like to not be dead'",
+  "accent": "en-scotland",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 4.7,
+  "media": {
+   "type": "youtube",
+   "yt": "kDLmZT5gErA",
+   "start": 0,
+   "end": 283
+  },
+  "source": {
+   "name": "Lewis Capaldi, official channel (Becoming Lewis Capaldi, June 2019)",
+   "page": "https://www.youtube.com/watch?v=kDLmZT5gErA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "dismembered limbs",
+    "meaning": "arms and legs cut from a body (a dark joke here)",
+    "ur": "کٹے ہوئے اعضا"
+   },
+   {
+    "w": "a plaque",
+    "meaning": "a small metal or stone sign on a wall in memory of a famous person",
+    "ur": "یادگاری تختی"
+   },
+   {
+    "w": "back to the scene of the crime",
+    "meaning": "Implied, joking: back to the place where it all began",
+    "ur": "جائے واردات پر واپسی"
+   },
+   {
+    "w": "disingenuous",
+    "meaning": "formal: not honest while pretending to be",
+    "ur": "ریاکار، غیر مخلص"
+   },
+   {
+    "w": "smell something a mile off",
+    "meaning": "Implied: notice it at once",
+    "ur": "دور ہی سے بھانپ لینا"
+   },
+   {
+    "w": "the prodigal son returns",
+    "meaning": "from the Bible; joking: someone comes home after a long time",
+    "ur": "بھٹکا ہوا بیٹا لوٹ آیا"
+   },
+   {
+    "w": "cut your teeth",
+    "meaning": "Implied: get your first experience",
+    "ur": "ابتدائی تجربہ حاصل کرنا"
+   },
+   {
+    "w": "get ideas above your station",
+    "meaning": "British: think that you are better than your social position",
+    "ur": "اپنی اوقات بھولنا"
+   },
+   {
+    "w": "smash expectations",
+    "meaning": "informal: do much better than anyone expected",
+    "ur": "توقعات سے کہیں بڑھ کر کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is this film?",
+    "options": [
+     "A tour of his home town full of jokes about himself",
+     "A lesson about writing songs",
+     "A serious report about crime"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he say about success?",
+    "options": [
+     "It has made him lonely and angry",
+     "It has made him busier, but not a different person",
+     "It has made him move to London"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is behind his jokes about fame?",
+    "options": [
+     "Anger at his parents",
+     "A wish to stop singing",
+     "A Scottish habit of not taking yourself too seriously"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "How old was he when he kissed a girl outside the pub? (number)",
+    "answers": [
+     "12",
+     "twelve"
+    ]
+   },
+   {
+    "q": "Which film series did he watch in his bedroom without a break? (title)",
+    "answers": [
+     "Lord of the Rings",
+     "The Lord of the Rings"
+    ]
+   },
+   {
+    "q": "What is the name of the place where he began to play? The ... (one word)",
+    "answers": [
+     "Grange"
+    ]
+   },
+   {
+    "q": "With which singer did he tour? (name)",
+    "answers": [
+     "Sam Smith"
+    ]
+   },
+   {
+    "q": "Which food has been named after him?",
+    "answers": [
+     "pizza",
+     "a pizza"
+    ]
+   },
+   {
+    "q": "In how many years would he not mind being dead? (number)",
+    "answers": [
+     "60",
+     "sixty",
+     "60 years"
+    ]
+   }
+  ],
+  "dictation": [
+   "He imagines a monument in front of his house.",
+   "He hid in his room for days and never opened a window.",
+   "The owners of the bar always supported him.",
+   "Some people ask for a photo without saying please.",
+   "He has already done far better than he expected."
+  ],
+  "shadow": [
+   "This is my journey.",
+   "I was in here for days.",
+   "It was disgusting.",
+   "Good to be back.",
+   "It's just a pizza.",
+   "No big deal.",
+   "I just would like to not be dead."
+  ],
+  "summary": "A young singer with one enormous hit returns to the small town between Glasgow and Edinburgh where he grew up, and he makes fun of every rule of the celebrity documentary. He points at houses and invents terrible stories, shows a notebook full of 'heartbreak', and pretends to expect a statue. Then the camera follows him to a bar where the local crowd first heard him and to a takeaway which has honoured him in its menu. Between the jokes there are honest lines: people notice a fake quickly, work has only made him busier, and in Scotland nobody lets you become too proud. He has few grand plans. He only wants to be alive and making music.",
+  "accent_notes": [
+   "The hard half of the day: fast, dry West Lothian speech with music under it. There are rude jokes about the body and a joke about murder. Nothing violent is shown.",
+   "Every R is heard: 'girl', 'floorboards', 'born', 'Lord of the Rings'. In 'girl' and 'world' there may be almost two syllables.",
+   "T between vowels is often a catch in the throat: 'bottom' near 'bo'om', 'getting hot' near 'ge'in ho''. This is the sound that hides words from you.",
+   "Vowels are short and pure: 'home', 'no' and 'show' have one steady O, not the English 'oh-oo'. 'Good' and 'too' can sound close to each other.",
+   "'If you will', 'no big deal', 'a couple of times': he plays the modest star. The flat voice is the joke, even in a pretend insult such as 'get lost'."
+  ],
+  "speak": "Speak for 60 seconds: you are famous and a camera crew visits your street. Show three places, with one false story. Use 'cut my teeth' and 'no big deal'."
+ },
+ {
+  "id": "li-313",
+  "day": 157,
+  "title": "Practical: moving your money when you live in Dubai",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 5.2,
+  "media": {
+   "type": "youtube",
+   "yt": "E0E5vxQ5uCI",
+   "start": 0,
+   "end": 311
+  },
+  "source": {
+   "name": "Wise, official company channel (Wise launches in the UAE, December 2026)",
+   "page": "https://www.youtube.com/watch?v=E0E5vxQ5uCI",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "launch",
+    "meaning": "start selling or offering something new",
+    "ur": "متعارف کرانا"
+   },
+   {
+    "w": "convert",
+    "meaning": "change from one form or currency to another",
+    "ur": "تبدیل کرنا"
+   },
+   {
+    "w": "a recipient",
+    "meaning": "the person who receives something",
+    "ur": "وصول کنندہ"
+   },
+   {
+    "w": "the mid-market rate",
+    "meaning": "the exchange rate halfway between the buying and the selling price",
+    "ur": "درمیانی شرحِ مبادلہ"
+   },
+   {
+    "w": "upfront costs",
+    "meaning": "money that you must pay at the beginning",
+    "ur": "پیشگی اخراجات"
+   },
+   {
+    "w": "a deposit",
+    "meaning": "money paid as a guarantee, for example to a landlord",
+    "ur": "زرِ ضمانت"
+   },
+   {
+    "w": "an intermediary bank",
+    "meaning": "a bank in the middle that passes the money on",
+    "ur": "درمیانی بینک"
+   },
+   {
+    "w": "charge a fee",
+    "meaning": "ask for payment for a service",
+    "ur": "فیس وصول کرنا"
+   },
+   {
+    "w": "effortlessly",
+    "meaning": "very easily",
+    "ur": "بآسانی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the news?",
+    "options": [
+     "The company is closing in Dubai",
+     "Cash will no longer be accepted",
+     "Personal accounts can now be opened in the Emirates"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the speaker advise before you confirm a transfer?",
+    "options": [
+     "Call the bank",
+     "Look at the rate, the fee and the amount that arrives",
+     "Wait until the weekend"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What kind of video is it?",
+    "options": [
+     "Useful instructions that are also advertising",
+     "Independent advice from a consumer group",
+     "A complaint by a customer"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "What is the presenter's name?",
+    "answers": [
+     "Ali"
+    ]
+   },
+   {
+    "q": "Up to how many dirhams can you send in one transfer?",
+    "answers": [
+     "1 million",
+     "one million",
+     "a million",
+     "1,000,000"
+    ]
+   },
+   {
+    "q": "Which document should you have ready? (two words)",
+    "answers": [
+     "Emirates ID",
+     "an Emirates ID"
+    ]
+   },
+   {
+    "q": "How many pounds are sent in the example?",
+    "answers": [
+     "500",
+     "five hundred",
+     "500 pounds"
+    ]
+   },
+   {
+    "q": "In how many currencies can you receive payments?",
+    "answers": [
+     "15",
+     "fifteen"
+    ]
+   },
+   {
+    "q": "Which currency does he use as an example of a Swift payment to the UK details? The Japanese ... (one word)",
+    "answers": [
+     "yen"
+    ]
+   }
+  ],
+  "dictation": [
+   "The new accounts are for private customers, not for companies.",
+   "The details of the person you pay are saved for next time.",
+   "You can see what the exchange will cost before you agree.",
+   "A new home often means a year's rent at once.",
+   "Banks in the middle may take a part of the money."
+  ],
+  "shadow": [
+   "We've got some big news.",
+   "Let's start with getting set up.",
+   "Tap send.",
+   "This is the bit to look at before you confirm.",
+   "You choose how much to convert and when.",
+   "Let's take a look.",
+   "Those are the main things to know."
+  ],
+  "summary": "Many people in Dubai earn in one currency and have a life in another: parents abroad, an old flat, a loan. In this explainer a money transfer firm introduces its app to residents of the Emirates. The presenter lists three uses, then shows them: sending money to a relative, keeping several currencies side by side, and getting account numbers so that others can pay you. He repeats one good habit, which is to compare the rate and the charge before you press the last button. He also mentions the shock of a first rent payment. Remember who is speaking. The steps are clear and practical, but the company naturally does not tell you when a rival would be cheaper.",
+  "accent_notes": [
+   "The clearer half of the day: a scripted, international style of English, made for viewers from many countries. The speaker does not say where he is from, so listen for clues yourself.",
+   "Each step begins with a signal: 'first off', 'second', 'next', 'now'. Follow the signals and you can miss a few nouns without danger.",
+   "Money words are read in pairs: 'exchange rate', 'transfer fee', 'account details'. The first noun is stressed.",
+   "'Say you're sending money ...' and 'say they need exactly 500 pounds': 'say' here means 'let us imagine'. 'The bit to look at' = the part to look at. 'AED' is the code for the dirham.",
+   "This is advertising. Prices, limits and rules are those of December 2026. Check them, and compare, before you use any service."
+  ],
+  "speak": "Speak for 60 seconds: explain to a new arrival how to send money home safely from your country. Use 'say you need' and 'before you confirm'."
+ },
+ {
+  "id": "li-314",
+  "day": 157,
+  "title": "Talking in my real accent: a Newfoundlander stops pretending",
+  "accent": "en-CA",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "snz-n3QuoVg",
+   "start": 0,
+   "end": 330
+  },
+  "source": {
+   "name": "MattShea, creator's own channel (Talking in my REAL Accent, February 2020)",
+   "page": "https://www.youtube.com/watch?v=snz-n3QuoVg",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "Newfie",
+    "meaning": "a Newfoundlander; friendly among themselves, but some find it insulting, so say 'Newfoundlander'",
+    "ur": "نیوفاؤنڈ لینڈ کا باشندہ (احتیاط سے)"
+   },
+   {
+    "w": "b'y",
+    "meaning": "Newfoundland: 'boy', used for any friend, like 'mate'",
+    "ur": "یار"
+   },
+   {
+    "w": "mudder, fodder",
+    "meaning": "Newfoundland pronunciation of 'mother' and 'father'",
+    "ur": "ماں، باپ (مقامی تلفظ)"
+   },
+   {
+    "w": "cover something up",
+    "meaning": "hide it",
+    "ur": "چھپانا"
+   },
+   {
+    "w": "I'm shook",
+    "meaning": "internet slang: I am shocked",
+    "ur": "میں ہکا بکا ہوں"
+   },
+   {
+    "w": "shoot the breeze",
+    "meaning": "informal: talk about nothing important (he uses a ruder last word)",
+    "ur": "گپ شپ کرنا"
+   },
+   {
+    "w": "the mainland",
+    "meaning": "Here: the rest of Canada, not the island",
+    "ur": "بڑا خشکی کا علاقہ"
+   },
+   {
+    "w": "cathartic",
+    "meaning": "giving relief by letting out feelings",
+    "ur": "دل ہلکا کرنے والا"
+   },
+   {
+    "w": "a moose",
+    "meaning": "a very large deer of the north",
+    "ur": "موز، بڑا بارہ سنگھا"
+   },
+   {
+    "w": "humongous",
+    "meaning": "informal: extremely large",
+    "ur": "بہت ہی بڑا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why has he never spoken like this in his videos?",
+    "options": [
+     "His parents did not allow it",
+     "He thought that people would not understand him",
+     "He had forgotten how"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he explain the dialect?",
+    "options": [
+     "By reading a poem",
+     "By asking a professor",
+     "With rules and examples, and little respect for textbooks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does he feel about speaking this way to a camera?",
+    "options": [
+     "Strange, and he moves in and out of it",
+     "Very proud and sure",
+     "Bored"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which two letters together does he say they do not need?",
+    "answers": [
+     "TH",
+     "th",
+     "t h"
+    ]
+   },
+   {
+    "q": "Which letter do they add to verbs? (one letter)",
+    "answers": [
+     "S",
+     "s"
+    ]
+   },
+   {
+    "q": "What does he say instead of 'my'? (one word)",
+    "answers": [
+     "me"
+    ]
+   },
+   {
+    "q": "Which website does he open for help?",
+    "answers": [
+     "Wikipedia"
+    ]
+   },
+   {
+    "q": "With whom did he hunt moose when he was a child? (one word)",
+    "answers": [
+     "father",
+     "his father",
+     "fodder",
+     "dad"
+    ]
+   },
+   {
+    "q": "What do the road signs count? Moose ... (one word)",
+    "answers": [
+     "accidents"
+    ]
+   }
+  ],
+  "dictation": [
+   "At home with his family the accent becomes much stronger.",
+   "He has never heard one of the famous sayings in real life.",
+   "He asked his viewers to send questions first.",
+   "A big animal on a dark road can kill a driver.",
+   "He believes that eating a wild animal is kinder than eating a farm animal."
+  ],
+  "shadow": [
+   "I don't even know where to get started.",
+   "That's just how it is.",
+   "I'm not really sure why.",
+   "What's happening?",
+   "This is really weird, isn't it?",
+   "They taste pretty good.",
+   "That's a fact."
+  ],
+  "summary": "A gaming YouTuber from an island on Canada's east coast has hidden his home accent for years. Today he lets it out. He explains, half seriously, how people there drop certain sounds, put endings on the 'wrong' verbs and call each other 'boy'. When the technical words on a web page become too much for him, he gives up and tells jokes. Then he reads questions from viewers in the same voice, and even a gloomy poetic comment sounds cheerful. The best moments are the honest ones: he feels himself slipping between two ways of speaking, and he describes the relief of going home, where nobody needs a translation.",
+  "accent_notes": [
+   "The hard half of the day: one of the strongest dialects in Canada, at full speed, with some swearing. He says himself that he slips between two voices.",
+   "TH becomes T or D: 'one, two, tree', 'dat ting over dere'. Its roots are in south-east Ireland and the south-west of England, so it can sound Irish to you.",
+   "Verbs take S with every person: 'I loves it', 'we says', 'I wants to'. It is a rule of the dialect, not carelessness. Do not copy it in an exam.",
+   "'Me car', 'me mudder': 'me' for 'my'. Some people there also drop or add H, he says: 'going 'ome', 'an hoffer'.",
+   "'Eh?', 'right?', 'or whatever' and 'you know' hold the talk together. When you lose him, wait for the next 'honestly', which starts a new point."
+  ],
+  "speak": "Speak for 60 seconds: how does your own speech change between home and work? Give two examples. Use 'cover it up' and 'that's just how it is'."
+ },
+ {
+  "id": "li-315",
+  "day": 158,
+  "title": "Luke Humphries: the champion who asked for help",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "LQV2XvH8noo",
+   "start": 0,
+   "end": 331
+  },
+  "source": {
+   "name": "Samaritans, the UK listening charity (Luke Humphries on anxiety and darts, September 2026)",
+   "page": "https://www.youtube.com/watch?v=LQV2XvH8noo",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "anxiety",
+    "meaning": "strong worry or fear that may come without a clear reason",
+    "ur": "بے چینی، اضطراب"
+   },
+   {
+    "w": "frown upon",
+    "meaning": "disapprove of",
+    "ur": "ناپسند کرنا"
+   },
+   {
+    "w": "a weight lifted off your shoulders",
+    "meaning": "Implied: relief from a worry",
+    "ur": "کندھوں سے بوجھ اترنا"
+   },
+   {
+    "w": "spiral",
+    "meaning": "Implied: get worse and worse in your thoughts",
+    "ur": "بگڑتے چلے جانا"
+   },
+   {
+    "w": "pay dividends",
+    "meaning": "literal: pay money to owners of shares. Implied: bring good results later",
+    "ur": "بعد میں فائدہ دینا"
+   },
+   {
+    "w": "put on a good front",
+    "meaning": "hide your real feelings and look fine",
+    "ur": "بظاہر ٹھیک نظر آنا"
+   },
+   {
+    "w": "behind closed doors",
+    "meaning": "Implied: in private, where nobody sees",
+    "ur": "بند دروازوں کے پیچھے"
+   },
+   {
+    "w": "take its toll",
+    "meaning": "cause slow damage",
+    "ur": "برا اثر ڈالنا"
+   },
+   {
+    "w": "a trigger",
+    "meaning": "literal: part of a gun. Here: something that starts a bad feeling",
+    "ur": "محرک، سبب"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is his main advice?",
+    "options": [
+     "Tell someone and see a doctor",
+     "Train harder and think less",
+     "Leave the sport early"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What surprised him after he spoke in public?",
+    "options": [
+     "Nobody noticed",
+     "His family was angry",
+     "Other players told him that they had the same problem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When does the anxiety come now?",
+    "options": [
+     "Only on the stage",
+     "At random quiet moments, less in front of crowds",
+     "Every morning"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which sport does he play?",
+    "answers": [
+     "darts"
+    ]
+   },
+   {
+    "q": "How long ago did he open up about his problem? (number of years)",
+    "answers": [
+     "six",
+     "6",
+     "six years"
+    ]
+   },
+   {
+    "q": "Where might he be alone when the feeling comes? In the ... (one word)",
+    "answers": [
+     "car"
+    ]
+   },
+   {
+    "q": "Whom did he tell first? His mum and ... (one word)",
+    "answers": [
+     "dad"
+    ]
+   },
+   {
+    "q": "How many players came to speak to him, at most? (number)",
+    "answers": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "What, in his words, may stop people from being honest? (one word)",
+    "answers": [
+     "pride",
+     "the pride"
+    ]
+   }
+  ],
+  "dictation": [
+   "Ten years ago men did not like to show weakness.",
+   "He nearly gave up his career because of the stress.",
+   "Some players look fine and suffer in private.",
+   "Worries in the mind can make the body ill.",
+   "It is hard to treat this problem by yourself."
+  ],
+  "shadow": [
+   "There's a lot of pressure on you.",
+   "I know how to deal with it better.",
+   "The first step is to be open and honest.",
+   "It was the best choice I ever made.",
+   "Look, you're not alone.",
+   "You will not get better without help.",
+   "Look where I am now."
+  ],
+  "summary": "A world champion at darts sits down with a charity that answers the phone for people in despair. He does not speak like an expert. He simply describes what happened: a young professional with no guarantee of an income, a fear without a reason, and a moment when he almost stopped. Saying it aloud changed everything. His parents listened, a doctor explained, and players whom he had thought strong came to him quietly with the same story. The feeling still visits him, sometimes when he is driving alone, but he knows what it is. He ends with a simple thought: more people struggle than admit it, and admitting it is a kind of strength.",
+  "accent_notes": [
+   "The clearer half of the day: relaxed south-east English from Berkshire. The subject is mental health, and there is one mention of suicide near the end. If you need to talk, look for a helpline in your own country.",
+   "'You know' appears in almost every sentence. It gives him time and asks for sympathy. Do not translate it; use it as a breath.",
+   "'Them moments' for 'those moments', 'much more easier' and 'so much more freer' are everyday spoken grammar in the south-east. Understand them, but write 'much easier'.",
+   "TH in 'with' or 'think' may be close to F or V, and T in 'better' or 'started' may be a catch in the throat.",
+   "He repeats a small word while he thinks: 'that that that feeling', 'mine, mine's really good'. Good listeners delete the first copy."
+  ],
+  "speak": "Speak for 60 seconds: what would you say to a friend who hides a problem? Use 'you're not alone' and 'a weight lifted off your shoulders'."
+ },
+ {
+  "id": "li-316",
+  "day": 158,
+  "title": "Irish people try Canadian poutine: ten words for 'drunk'",
+  "accent": "en-IE",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 6.1,
+  "media": {
+   "type": "youtube",
+   "yt": "Vn36GOcP29c",
+   "start": 0,
+   "end": 366
+  },
+  "source": {
+   "name": "The TRY Channel, creators' own channel (Irish People Try REAL Canadian Poutine, August 2018)",
+   "page": "https://www.youtube.com/watch?v=Vn36GOcP29c",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "poutine",
+    "meaning": "a Canadian dish: chips, cheese curds and brown sauce ('poo-TEEN')",
+    "ur": "پوٹین، کینیڈین پکوان"
+   },
+   {
+    "w": "cheese curds",
+    "meaning": "small soft pieces of new cheese",
+    "ur": "پنیر کے تازہ ٹکڑے"
+   },
+   {
+    "w": "carbs",
+    "meaning": "short for carbohydrates: bread, potatoes, pasta",
+    "ur": "نشاستہ دار غذا"
+   },
+   {
+    "w": "locked, flutered, steamboats",
+    "meaning": "Irish slang (steamboats also Scottish): very drunk",
+    "ur": "نشے میں دھت (آئرش بول چال)"
+   },
+   {
+    "w": "a chipper",
+    "meaning": "Irish: a shop that sells fish and chips",
+    "ur": "چپس کی دکان"
+   },
+   {
+    "w": "a dog's dinner",
+    "meaning": "Implied: something messy and ugly",
+    "ur": "بے ڈھنگا، بکھرا ہوا"
+   },
+   {
+    "w": "unreal",
+    "meaning": "Irish slang: fantastic",
+    "ur": "لاجواب"
+   },
+   {
+    "w": "not mad about",
+    "meaning": "Implied: I do not like it very much",
+    "ur": "خاص پسند نہیں"
+   },
+   {
+    "w": "gross someone out",
+    "meaning": "slang: disgust someone",
+    "ur": "گھن دلانا"
+   },
+   {
+    "w": "a connoisseur",
+    "meaning": "an expert in food, drink or art (here a joke)",
+    "ur": "ماہر، قدر شناس"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is their first problem with the dish?",
+    "options": [
+     "It is too expensive",
+     "It is served cold",
+     "It looks unpleasant, although it tastes good"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When, in their opinion, is this food perfect?",
+    "options": [
+     "Late at night after drinking",
+     "At a wedding",
+     "Before sport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which version do they like best?",
+    "options": [
+     "The one with taco sauce",
+     "The one with pulled pork",
+     "The plain one"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "What do the cheese curds look like to one of them? Scrambled ... (one word)",
+    "answers": [
+     "egg",
+     "eggs"
+    ]
+   },
+   {
+    "q": "At what time of night would one of them like to eat it? (number)",
+    "answers": [
+     "4",
+     "four",
+     "4 a.m."
+    ]
+   },
+   {
+    "q": "Which meat is in the second dish? Chicken ... (one word)",
+    "answers": [
+     "chorizo"
+    ]
+   },
+   {
+    "q": "Which sauce gives the third dish a new kick? (one word)",
+    "answers": [
+     "barbecue",
+     "BBQ"
+    ]
+   },
+   {
+    "q": "How many points out of ten does the third dish get?",
+    "answers": [
+     "ten",
+     "10"
+    ]
+   },
+   {
+    "q": "What is missing from the last dish, so that one asks if it is still poutine? (one word)",
+    "answers": [
+     "gravy"
+    ]
+   }
+  ],
+  "dictation": [
+   "It tastes much better than it looks.",
+   "One of them has eaten no bread or potatoes for a month.",
+   "She makes her gravy from a packet.",
+   "He usually does not like this sauce, but today he does.",
+   "They are so full that they will not need dinner."
+  ],
+  "shadow": [
+   "I've never tried it.",
+   "It looks wrong.",
+   "Oh it smells so good",
+   "It's exactly what you want",
+   "I could do without the cheese curd.",
+   "I'm a taco chip connoisseur.",
+   "It's not very aesthetically pleasing.",
+   "No need for dinner now."
+  ],
+  "summary": "Pairs of Irish friends sit at a table and are served four versions of Canada's famous dish of chips and cheese. The first look is not promising, and they compare it to eggs, vegetables and worse. Then they taste it, and the insults turn into love. The most Irish part is the question of when such food belongs in your life: after a long night out, when you are too drunk to notice the sauce on your face. The third plate is the winner and receives full marks. By the fourth they are full, worried about their hearts and still eating. Almost every sentence contains an idiom, an exaggeration or a word that is in no textbook.",
+  "accent_notes": [
+   "The hard half of the day: several pairs of friends, cut together so that the voices change every few seconds. There is swearing, much talk about being drunk, and pork in one dish.",
+   "TH is often a T or D: 'dis', 'ting', 'dat's'. T between vowels or at the end may be very soft, near SH or S: 'what', 'eat it'.",
+   "R is always strong: 'chorizo', 'burrito', 'barbecue', 'garlic'. 'Wee garlic up your nose': 'wee' = small, a word of the north of Ireland and Scotland.",
+   "They praise by insult and exaggeration: 'a dog's dinner, but it's unreal', 'the dirty love child of a burrito and a chipper'.",
+   "'Like' stands anywhere: 'like you're gone', 'like, what is it?'. 'Pissed' is 'drunk' here, but 'angry' in the US."
+  ],
+  "speak": "Speak for 60 seconds: try a strange foreign dish and give it a mark. Use 'it looks like a dog's dinner, but' and 'I could do without'."
+ },
+ {
+  "id": "li-317",
+  "day": 159,
+  "title": "Luisito's first video in English: street food in Mexico City",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "vlog",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "HfSYzWvuGQ4",
+   "start": 0,
+   "end": 330
+  },
+  "source": {
+   "name": "Luisito On English, creator's own channel (Trying Authentic Mexican Food, June 2018)",
+   "page": "https://www.youtube.com/watch?v=HfSYzWvuGQ4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "you name it",
+    "meaning": "Implied: everything you can think of",
+    "ur": "جو نام لو، موجود ہے"
+   },
+   {
+    "w": "have a blast",
+    "meaning": "informal: enjoy yourself very much",
+    "ur": "خوب مزہ کرنا"
+   },
+   {
+    "w": "save the big bucks",
+    "meaning": "informal: save a lot of money (a joke here)",
+    "ur": "بڑی رقم بچانا"
+   },
+   {
+    "w": "keep it on the low",
+    "meaning": "slang, usually 'on the low': quietly. He uses it for 'only a little'",
+    "ur": "دھیما رکھنا"
+   },
+   {
+    "w": "deep-fry",
+    "meaning": "cook in a lot of hot oil",
+    "ur": "گہرے تیل میں تلنا"
+   },
+   {
+    "w": "raw",
+    "meaning": "not cooked (sounds like 'roar' without R)",
+    "ur": "کچا"
+   },
+   {
+    "w": "a grasshopper",
+    "meaning": "a jumping insect",
+    "ur": "ٹڈا"
+   },
+   {
+    "w": "a frying pan",
+    "meaning": "a flat pan for cooking in oil",
+    "ur": "فرائنگ پین"
+   },
+   {
+    "w": "gummy worms",
+    "meaning": "soft sweets in the shape of worms",
+    "ur": "کیڑوں کی شکل کی نرم ٹافیاں"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why does he show a taco with two tortillas?",
+    "options": [
+     "It is a mistake of the cook",
+     "It is a sign of a good, heavy taco",
+     "It is a food for children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he advise foreigners?",
+    "options": [
+     "Eat things that are fried or well cooked",
+     "Drink a lot of water from the tap",
+     "Avoid the whole city centre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he speak to the camera?",
+    "options": [
+     "Like a teacher with a list",
+     "Like a shy guest",
+     "Like an excited friend, with funny pictures in words"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What is new for him in this video? His first video in ... (one word)",
+    "answers": [
+     "English"
+    ]
+   },
+   {
+    "q": "How many pesos does the first taco cost?",
+    "answers": [
+     "17",
+     "seventeen",
+     "17 pesos"
+    ]
+   },
+   {
+    "q": "How many of these tacos fill you up? (number)",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "What should visitors not put in the taco? Raw ... (one word)",
+    "answers": [
+     "vegetables"
+    ]
+   },
+   {
+    "q": "Which insect does he buy?",
+    "answers": [
+     "grasshopper",
+     "grasshoppers",
+     "a grasshopper"
+    ]
+   },
+   {
+    "q": "How many pieces of garlic does he take? (number)",
+    "answers": [
+     "one",
+     "1"
+    ]
+   }
+  ],
+  "dictation": [
+   "He thinks that most foreigners have eaten the wrong kind.",
+   "The sauce may be too strong for him tomorrow.",
+   "He has eaten these vegetables since he was a child.",
+   "They fry tiny fish and roll them in chilli.",
+   "The owner lets him fill his own bag."
+  ],
+  "shadow": [
+   "Let's give it a try.",
+   "I hope you guys enjoy it.",
+   "It smells amazing.",
+   "That's less than a dollar.",
+   "Let me give you some advice.",
+   "And you eat them, the whole thing.",
+   "Anything can happen."
+  ],
+  "summary": "One of the biggest video makers in the Spanish-speaking world tries something brave: he records in his second language. He leads his viewers through the pavements of the capital and explains what makes a proper taco, why it has a double base, and why a stranger's stomach should be careful with uncooked leaves. He finds small salty fish and crunchy insects, and he fills a paper bag with a mixture that would shock any mother. His grammar is not always perfect and nobody cares, because the rhythm, the jokes and the comparisons do the work. An angel, an elephant and a school lunch box all appear in his descriptions. He is a good model for you.",
+  "accent_notes": [
+   "The clearer half of the day: Mexican English, lively but with clean word endings. There is one joke about an upset stomach.",
+   "Vowels are pure and short, and 'it' may be close to 'eat', 'chip' close to 'cheap'. Spanish names keep their Spanish sound: 'placero', 'chapulines'.",
+   "The R is a quick tap and stays in every word, a little like Urdu ر: 'very', 'street', 'fried'.",
+   "V may be near B, as in 'very' or 'have'. An E can appear before S plus a consonant: 'estreet', 'espicy'.",
+   "'I mean' and 'you guys' are his fillers. 'Fish of salty water' is translated Spanish; English says 'saltwater fish'."
+  ],
+  "speak": "Speak for 60 seconds: show a visitor one street food of your city. Say the price, the taste and one warning. Use 'you name it' and 'let me give you some advice'."
+ },
+ {
+  "id": "li-318",
+  "day": 159,
+  "title": "Hibachi wars: six friends, two grills and no plan",
+  "accent": "en-US",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "KVqfXxhhY0g",
+   "start": 0,
+   "end": 330
+  },
+  "source": {
+   "name": "AMP, creators' own channel (AMP Hibachi Wars, September 2025)",
+   "page": "https://www.youtube.com/watch?v=KVqfXxhhY0g",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "hibachi",
+    "meaning": "in the US: a meal cooked on a hot plate in front of you, with tricks",
+    "ur": "سامنے پکایا جانے والا جاپانی کھانا"
+   },
+   {
+    "w": "go head-to-head",
+    "meaning": "compete directly",
+    "ur": "آمنے سامنے مقابلہ کرنا"
+   },
+   {
+    "w": "bro",
+    "meaning": "slang: brother, used for any friend",
+    "ur": "بھائی، یار"
+   },
+   {
+    "w": "good looking",
+    "meaning": "New York slang (from 'good looking out'): thanks",
+    "ur": "شکریہ (نیویارک کی بولی)"
+   },
+   {
+    "w": "you feel me?",
+    "meaning": "slang: do you understand and agree?",
+    "ur": "سمجھ رہے ہو نا؟"
+   },
+   {
+    "w": "glaze someone",
+    "meaning": "literal: cover with a shiny layer. Slang: praise someone far too much",
+    "ur": "حد سے زیادہ تعریف کرنا"
+   },
+   {
+    "w": "respectfully, though",
+    "meaning": "slang: 'no offence'; softens a rude remark",
+    "ur": "معذرت کے ساتھ"
+   },
+   {
+    "w": "tag someone in",
+    "meaning": "from wrestling: touch the next person so that they take over",
+    "ur": "ہاتھ لگا کر باری دینا"
+   },
+   {
+    "w": "shut up",
+    "meaning": "rude: be quiet",
+    "ur": "چپ کرو (بدتمیزی)"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the contest?",
+    "options": [
+     "Teams learn from chefs and then cook in a relay",
+     "Friends sell food in the street",
+     "Chefs judge a beauty show"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do they first try to make teams?",
+    "options": [
+     "By age",
+     "By who is the most handsome",
+     "By cooking experience"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the mood?",
+    "options": [
+     "A silent and serious test",
+     "A real fight about money",
+     "Loud teasing in which nobody is really angry"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many people are in each team? (number)",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "How many steps does the meal have? (number)",
+    "answers": [
+     "six",
+     "6"
+    ]
+   },
+   {
+    "q": "Which shape do they build on the grill to make a flame? A ... (one word)",
+    "answers": [
+     "volcano",
+     "mountain"
+    ]
+   },
+   {
+    "q": "What is thrown for them to catch in the mouth? (one word)",
+    "answers": [
+     "steak",
+     "meat"
+    ]
+   },
+   {
+    "q": "How many minutes does each member get on the grill?",
+    "answers": [
+     "two",
+     "2",
+     "2 minutes"
+    ]
+   },
+   {
+    "q": "What does the big head help him catch? The ... (one word)",
+    "answers": [
+     "egg"
+    ]
+   }
+  ],
+  "dictation": [
+   "Professional chefs teach them before the race.",
+   "He says that a larger head is an advantage.",
+   "One man keeps eating while the others are ready.",
+   "The next cook continues where the last one stopped.",
+   "He wants only a little pepper on the food."
+  ],
+  "shadow": [
+   "Let's balance it out.",
+   "Who want to get on my team?",
+   "I got a big head.",
+   "When will it be ready?",
+   "What's the strategy?",
+   "I'm so sorry.",
+   "You feel me?",
+   "I ain't no chef though."
+  ],
+  "summary": "A group of famous young American streamers learn a style of cooking in which the cook is also an entertainer. First come the lessons: oil, butter, garlic, a little volcano with a flame, and pieces of food that fly through the air towards open mouths. Then the race begins. Everybody shouts advice, nobody listens, and somebody is still busy with his plate when the clock starts. It is almost pure noise, and that is the point of this lesson. The words are simple and repeated many times, but they come from four mouths at once and in the grammar of young Black America. Follow one voice, usually the man at the grill, and let the others go.",
+  "accent_notes": [
+   "The hard half of the day: six men at once, a hot kitchen and music. There is constant swearing, partly removed, and some sexual jokes. Skip it if you prefer clean language.",
+   "This is African American English, with its own rules. 'Is' and 'are' can be dropped: 'We doing this', 'Who want to get on my team?'. It is not a mistake.",
+   "'Ain't' covers 'am not', 'isn't' and 'didn't': 'I ain't no chef though'. Two negatives make one strong negative.",
+   "'Know what I'm saying?' shrinks to 'yamsayin?'. 'Though' at the end of a sentence means 'but': 'Not too much though'. 'Respectfully, though' became a joke, so they repeat it.",
+   "Understand this English and respect it, but do not imitate it as a costume. Among friends, 'bro' and 'my bad' are safe."
+  ],
+  "speak": "Speak for 60 seconds as a sports commentator: describe three friends who cook badly against the clock. Use 'head-to-head' and 'tag him in'."
+ },
+ {
+  "id": "li-319",
+  "day": 160,
+  "title": "Practical: finding a flat in Canada before you land",
+  "accent": "en-CA",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 6.5,
+  "media": {
+   "type": "youtube",
+   "yt": "WGDiOoYPljo",
+   "start": 0,
+   "end": 387
+  },
+  "source": {
+   "name": "Moving2Canada, advice company for newcomers (How to Find a Rental in Canada Before You Land, August 2026)",
+   "page": "https://www.youtube.com/watch?v=WGDiOoYPljo",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a rental",
+    "meaning": "North American: a flat or house that you rent",
+    "ur": "کرائے کا گھر"
+   },
+   {
+    "w": "a lease",
+    "meaning": "a written rental agreement",
+    "ur": "کرایہ نامہ"
+   },
+   {
+    "w": "cut it close",
+    "meaning": "Implied: leave yourself almost no time (UK: cut it fine)",
+    "ur": "بالکل آخری وقت تک چھوڑنا"
+   },
+   {
+    "w": "utilities",
+    "meaning": "electricity, water, heating and so on",
+    "ur": "بجلی، پانی وغیرہ کے بل"
+   },
+   {
+    "w": "tenant insurance",
+    "meaning": "insurance for your things and for damage you cause in a rented home",
+    "ur": "کرایہ دار کا بیمہ"
+   },
+   {
+    "w": "a co-signer",
+    "meaning": "a person who promises to pay if you cannot",
+    "ur": "ضامن"
+   },
+   {
+    "w": "a pay stub",
+    "meaning": "North American: the paper that shows your wages (UK: payslip)",
+    "ur": "تنخواہ کی پرچی"
+   },
+   {
+    "w": "a red flag",
+    "meaning": "Implied: a sign of danger",
+    "ur": "خطرے کی علامت"
+   },
+   {
+    "w": "low-key",
+    "meaning": "slang: a little, quietly; 'low-key plug' = a small hidden advert",
+    "ur": "ہلکا سا، چپکے سے"
+   },
+   {
+    "w": "lock something in",
+    "meaning": "make a choice final",
+    "ur": "پکا کر لینا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "When should you try to secure the flat?",
+    "options": [
+     "A year before arrival",
+     "Only after you have a car",
+     "Some weeks before arrival, not many months"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a special problem for newcomers?",
+    "options": [
+     "They may not rent alone",
+     "They have no record of borrowing in Canada",
+     "They must buy furniture first"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the last part warn about?",
+    "options": [
+     "Fake offers and pressure to pay early",
+     "Cold weather",
+     "Noisy neighbours"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How long should you give yourself for research? About two ... (one word)",
+    "answers": [
+     "months"
+    ]
+   },
+   {
+    "q": "How many weeks before arrival does the window for a rental open, at most? (number)",
+    "answers": [
+     "eight",
+     "8"
+    ]
+   },
+   {
+    "q": "What is the highest share of gross income that housing should cost? (per cent)",
+    "answers": [
+     "35",
+     "35%",
+     "thirty-five"
+    ]
+   },
+   {
+    "q": "What should you do with the photos to check them? A reverse image ... (one word)",
+    "answers": [
+     "search"
+    ]
+   },
+   {
+    "q": "What short text can introduce you to the landlord? A cover ... (one word)",
+    "answers": [
+     "letter"
+    ]
+   },
+   {
+    "q": "What should you never do before signing? Send ... (one word)",
+    "answers": [
+     "money"
+    ]
+   }
+  ],
+  "dictation": [
+   "Some people book a short stay first and look around later.",
+   "Heating and internet may not be part of the rent.",
+   "The rights of a tenant are different in each province.",
+   "Ask people who already live there.",
+   "Pictures that do not match are a warning."
+  ],
+  "shadow": [
+   "This video is for you.",
+   "You're cutting it close.",
+   "It's a great place to start.",
+   "It's easy to get caught up in just the apartment.",
+   "What you can expect.",
+   "A little research upfront can save you from major headaches later.",
+   "Thanks for watching and I'll see you in the next one."
+  ],
+  "summary": "An organisation that helps immigrants explains how to look for a home in a country that you have never seen. The speaker goes through six topics: when to begin, whether to stay somewhere for a few weeks first, how much you can afford, which part of town suits your daily life, which papers to collect at home, and how to avoid being cheated. The most useful point is about trust. A landlord cannot check a stranger's past, so references, a job offer and a friendly letter must do the work. The video is paid for by a listings website, and it says so. The advice still holds if you use another site. Listen for the order of the topics.",
+  "accent_notes": [
+   "The clearer half of the day: a relaxed, friendly North American presenter, quick but neat. The script is written for newcomers and moves in clear steps.",
+   "R is always heard: 'landlord', 'before', 'research'. T between vowels is a soft D: 'city' near 'ciddy', 'later' near 'lader'.",
+   "'Going to' and 'want to' become 'gonna' and 'wanna': 'you also don't wanna wait last minute'.",
+   "'That said ...' means 'but'. 'Anyway ...' closes a side remark. 'Last but not least' announces the final point.",
+   "Part of this is advertising: 'our partner for today's video'. Prices and rules are those of August 2026, so check them with the province."
+  ],
+  "speak": "Speak for 60 seconds: advise a newcomer who wants to rent in your city. Use 'a red flag' and 'don't cut it close'."
+ },
+ {
+  "id": "li-320",
+  "day": 160,
+  "title": "The Cliff Booth roundtable: film stars teasing each other",
+  "accent": "en-US",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 6.7,
+  "media": {
+   "type": "youtube",
+   "yt": "0h05gKl6Xhk",
+   "start": 4,
+   "end": 408
+  },
+  "source": {
+   "name": "Still Watching Netflix, official channel (The Further Mis-Adventures of Cliff Booth cast roundtable, December 2026)",
+   "page": "https://www.youtube.com/watch?v=0h05gKl6Xhk",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a stuntman",
+    "meaning": "a person who does dangerous actions in place of an actor",
+    "ur": "خطرناک مناظر کرنے والا"
+   },
+   {
+    "w": "scooch",
+    "meaning": "informal: move a little while sitting",
+    "ur": "ذرا کھسکنا"
+   },
+   {
+    "w": "dispose of a body",
+    "meaning": "get rid of a dead body (a joke question)",
+    "ur": "لاش ٹھکانے لگانا"
+   },
+   {
+    "w": "dead weight",
+    "meaning": "something heavy that does not help to carry itself",
+    "ur": "بے جان بوجھ"
+   },
+   {
+    "w": "savvy",
+    "meaning": "informal: clever about the real world",
+    "ur": "سمجھ دار، ہوشیار"
+   },
+   {
+    "w": "a film within a film",
+    "meaning": "a story in which characters make or watch another film",
+    "ur": "فلم کے اندر فلم"
+   },
+   {
+    "w": "the secret sauce",
+    "meaning": "Implied: the special thing that makes something succeed",
+    "ur": "کامیابی کا راز"
+   },
+   {
+    "w": "defiance",
+    "meaning": "open refusal to obey",
+    "ur": "سرکشی"
+   },
+   {
+    "w": "put it there, pal",
+    "meaning": "informal, old: shake my hand, friend",
+    "ur": "ہاتھ ملاؤ دوست"
+   },
+   {
+    "w": "the real deal",
+    "meaning": "informal: genuine, truly good",
+    "ur": "اصلی چیز"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What are the actors doing?",
+    "options": [
+     "Reading a new script",
+     "Answering playful questions about how the film was made",
+     "Arguing about their pay"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did one actor's character keep his rings on?",
+    "options": [
+     "Because they were stuck",
+     "Because they were a wedding gift",
+     "As a sign of pride after disrespect"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a 'tagger' in their story?",
+    "options": [
+     "An actor who really hits the stunt people",
+     "A person who writes on walls",
+     "A fan who follows stars"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How much cash must be taken out on Sunday, in the film clip? (dollars)",
+    "answers": [
+     "125,000",
+     "125000",
+     "a hundred and twenty-five thousand",
+     "one hundred and twenty-five thousand"
+    ]
+   },
+   {
+    "q": "How many times was the hop on the chair filmed? (number)",
+    "answers": [
+     "23",
+     "twenty-three"
+    ]
+   },
+   {
+    "q": "What was wet when an actress fell? (one word)",
+    "answers": [
+     "road",
+     "the road"
+    ]
+   },
+   {
+    "q": "In which decade is the film set? (number)",
+    "answers": [
+     "70s",
+     "the 70s",
+     "1970s",
+     "seventies",
+     "the seventies"
+    ]
+   },
+   {
+    "q": "Which prize is Scotty trying to win each time, as a joke?",
+    "answers": [
+     "Emmy",
+     "an Emmy"
+    ]
+   },
+   {
+    "q": "What did they do to the printed film to make it look old? They ... it. (one word)",
+    "answers": [
+     "scratched"
+    ]
+   }
+  ],
+  "dictation": [
+   "A small accident stayed in the film because it was funny.",
+   "They would choose her because she can keep a secret.",
+   "The director asks for the same movement again and again.",
+   "The clothes and cars bring back the sound of that time.",
+   "He stopped listening and invented his own version of the man."
+  ],
+  "shadow": [
+   "Shall we begin?",
+   "What are we doing?",
+   "I am scooching!",
+   "I'm a perfectionist.",
+   "She'll never tell.",
+   "So, what's the secret sauce?",
+   "I'll take it from here, brother.",
+   "Nice to meet you, Charlie."
+  ],
+  "summary": "The actors of a big film sit around a table and answer playful questions. The answers are short, half serious and full of private jokes. One remembers a phone scene with a hop that was filmed more than twenty times, another a real fall on a wet street. They agree on who would be the best partner in crime, and they praise the noise and the colours of the period. The more thoughtful moments come in between: why a former athlete refuses to remove his jewellery, how the picture was damaged on purpose to seem old, and what happens when a proud star hits a stunt worker for real. Film clips interrupt, so ask each time: actor or character?",
+  "accent_notes": [
+   "The hard half of the day: many voices, film clips cut into the talk, and strong swearing, with sexual jokes about a pimp character. Skip it if you prefer clean language.",
+   "Clips and talk are mixed. The film voices are louder and more formal: 'Put it there, pal'. The table voices overlap and laugh.",
+   "One speaker uses African American English: 'Everybody know the secret sauce', 'You going to respect the rings', 'Nah'. The missing S and 'are' follow rules.",
+   "'Like', 'you know', 'sort of' and 'whatever' fill nearly every sentence: 'that's like the dangerous thing about David'. Remove them and the message is short.",
+   "'I was like' and 'she'll be like' introduce speech or a feeling. It is the normal way to tell a story in America now."
+  ],
+  "speak": "Speak for 60 seconds: which friend would you trust in a crisis, and why? Use 'savvy' and 'she'll be like'."
+ },
+ {
+  "id": "li-321",
+  "day": 161,
+  "title": "Selling cattle on the range: the steer that came round again (Texas)",
+  "accent": "en-US",
+  "level": "C1",
+  "kind": "audiobook",
+  "mins": 7.2,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/cowboy_life_on_the_sidetrack_1806_librivox/cowboylife_07_benton_64kb.mp3",
+   "start": 0,
+   "end": 430
+  },
+  "source": {
+   "name": "LibriVox (read by Bill Mosley; Frank Benton, Cowboy Life on the Sidetrack)",
+   "page": "https://librivox.org/cowboy-life-on-the-sidetrack-by-frank-benton/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "a herd",
+    "meaning": "a group of cattle",
+    "ur": "ریوڑ"
+   },
+   {
+    "w": "a foreman",
+    "meaning": "the man in charge of other workers",
+    "ur": "نگران، سرکردہ"
+   },
+   {
+    "w": "at $25 a head",
+    "meaning": "25 dollars for each animal",
+    "ur": "فی جانور"
+   },
+   {
+    "w": "a canyon",
+    "meaning": "a deep narrow valley",
+    "ur": "گہری تنگ گھاٹی"
+   },
+   {
+    "w": "tally",
+    "meaning": "count and write down",
+    "ur": "گنتی کرنا"
+   },
+   {
+    "w": "a critter",
+    "meaning": "US country word: an animal",
+    "ur": "جانور (دیہاتی امریکی)"
+   },
+   {
+    "w": "a steer",
+    "meaning": "a male of the cattle family raised for meat",
+    "ur": "بیل"
+   },
+   {
+    "w": "have a game leg",
+    "meaning": "old: have a bad leg",
+    "ur": "لنگڑا ہونا"
+   },
+   {
+    "w": "a reprobate",
+    "meaning": "a bad, shameless person (a joke about an animal)",
+    "ur": "بدمعاش"
+   },
+   {
+    "w": "in a trance",
+    "meaning": "as if asleep with open eyes",
+    "ur": "بے خودی کی حالت میں"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the trick?",
+    "options": [
+     "The same animals are driven round a hill and counted again and again",
+     "The cattle are painted another colour",
+     "The money is false"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What nearly gives the trick away?",
+    "options": [
+     "A cowboy who talks too much",
+     "A letter from the bank",
+     "One old lame animal that is easy to recognise"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Senator's dream show?",
+    "options": [
+     "His love of travel",
+     "His bad conscience about the fraud",
+     "His fear of the dark"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "What was the price for each animal, in dollars?",
+    "answers": [
+     "25",
+     "$25",
+     "twenty-five"
+    ]
+   },
+   {
+    "q": "About how many cattle did the Senator really have?",
+    "answers": [
+     "1000",
+     "1,000",
+     "a thousand",
+     "one thousand"
+    ]
+   },
+   {
+    "q": "How many miles had every animal walked that day?",
+    "answers": [
+     "30",
+     "thirty",
+     "thirty miles"
+    ]
+   },
+   {
+    "q": "What colour was the old steer?",
+    "answers": [
+     "yellow"
+    ]
+   },
+   {
+    "q": "What did the cowboys call him? Old ... (one word)",
+    "answers": [
+     "Buck"
+    ]
+   },
+   {
+    "q": "How long after that night was he found dead? A ... (one word)",
+    "answers": [
+     "week",
+     "week afterwards"
+    ]
+   }
+  ],
+  "dictation": [
+   "Dorsey finally agreed to this, but said the cattle would have to be gathered first.",
+   "The herd was hardly out of sight before the second bunch came stringing along.",
+   "Every critter had traveled thirty miles that day",
+   "he appeared over a little rise and slowly limped by again.",
+   "in the bright moonlight they could see old Buck painfully limping along"
+  ],
+  "shadow": [
+   "they counted the cattle as the herd strung along by them.",
+   "And thus the good work went on all day long",
+   "In one of the herds was an old yellow steer.",
+   "old Buck came by again, looking like he was in a trance",
+   "He insisted on saddling up",
+   "stopping now and then to rest."
+  ],
+  "transcript": "Then old Packsaddle Jack got to telling about Senator Dorsey, of Star Route fame, selling a little herd of cattle he had in northern New Mexico. He said the Senator had got hold of some eyeglass Englishmen, and representing to them that he had a large herd of cattle in northern New Mexico, finally made a sale at $25 a head all round for the cattle. The Englishmen, however, insisted on counting the herd and wouldn't take the Senator's books for them. Dorsey finally agreed to this, but said the cattle would have to be gathered first. The Senator then went to his foreman, Jack Hill, and asked Jack if he knew of a place where they could drive the cattle around a hill where they wouldn't have to travel too far getting around and have a good place to count them on one side. Jack selected a little round mountain with a canyon on one side of it, where he stationed the Englishmen and their bookkeepers and Senator Dorsey. The Senator had about 1,000 cattle, and Jack and the cowboys separated them into two bunches out in the hills, a couple of miles from the party of Englishmen and out of sight. Keeping the two herds about a mile apart, they now drove the first herd into the canyon, which ran around the edge of the bluff, and on the bank of the canyon sat the Senator with the Englishmen, and they counted the cattle as the herd strung along by them. The herd was hardly out of sight before the second bunch came stringing along. Two or three cowboys, though, had met the first herd, and, getting behind them, galloped them around back of the mountain and had them coming down the canyon past the Englishmen again, and they were counted the second time. And they were hardly out of sight before the second division was around the mountain and coming along to be tallied some more. And thus the good work went on all day long, the Senator and the Englishmen only having a few minutes to snatch a bite to eat and tap fresh bottles.\n\nThe foreman told the English party at noon that they was holding an enormous herd back in the hills yet from which they were cutting off these small bunches of 500 and bringing them along to be tallied. But along about 3 o'clock in the afternoon the cattle began to get thirsty and footsore. Every critter had traveled thirty miles that day, and lots of them began to drop out and lay down. In one of the herds was an old yellow steer. He was bobtailed, lophorned and had a game leg, and for the fifteenth time he limped by the crowd that was counting. Milord screwed his eyeglass a little tighter into his eye, and says, \"There is more bloody, blarsted, lophorned, bobtailed, yellow, crippled brutes than anything else, don't you know.\" Milord's dogrobber speaks up, and says, \"But, me lord, there's no hanimal like 'im hin the hither 'erd.\"\n\nThe Senator overheard this interesting conversation, and taking the foreman aside, told him when they got that herd on the other side of the mountain again to cut out that old yellow reprobate, and not let him come by again. So Jack cut him out and run him off aways in the mountains. But old yellow had got trained to going around that mountain, and the herd wasn't any more than tallied again till here come old Buck, as the cowboys called him, limping along behind down the canyon, the Englishmen staring at him with open mouths, and Senator Dorsey looking at old Jack Hill in a reproachful, grieved kind of way. The cowboys ran old Buck off still farther next time, but half an hour afterwards he appeared over a little rise and slowly limped by again.\n\nThe Senator now announced that there was only one herd more to count and signaled to Jack to ride around and stop the cowboys from bringing the bunches around any more, which they done. But as the party broke up and started for the ranch, old Buck came by again, looking like he was in a trance, and painfully limped down the canyon. That night the cowboys said the Senator was groaning in his sleep in a frightful way, and when one of them woke him up and asked if he was sick, he told them, while big drops of cold sweat was dropping off his face, that he'd had a terrible nightmare. He thought he was yoked up with a yellow, bobtailed, lophorned, lame steer and was being dragged by the animal through a canyon and around a mountain day after day in a hot, broiling sun, while crowds of witless Englishmen and jibbering cowboys were looking on. He insisted on saddling up and going back through the moonlight to the mountain and see if old Buck was still there. When they arrived, after waiting awhile, they heard something coming down the canyon, and in the bright moonlight they could see old Buck painfully limping along, stopping now and then to rest.\n\nA cowboy reported finding old Buck dead on his well-worn trail a week afterwards. But no one ever rides that way moonlight nights now, as so many cowboys have a tradition that old Buck's ghost still limps down the canyon moonlight nights.",
+  "summary": "Around a fire on a cattle train a cowboy tells how a politician sold more animals than he owned. The buyers, rich men from England, sensibly want to count for themselves. So the workers drive two groups in a circle around a small mountain, and the visitors happily write down the same cows all day. The plan is perfect except for one tired, ugly, limping animal which has learnt the way and will not stop. He walks past even when he is chased off, even when the show is over, and finally in the Senator's sleep. The story starts as a joke about business and ends as a ghost story. Nobody goes to court, but nobody quite escapes.",
+  "accent_notes": [
+   "The clearer half of the day: a slow storytelling voice. The LibriVox accents table lists the reader's home as Central Texas.",
+   "Listen for long, relaxed vowels: in much of Texas 'ride', 'side' and 'time' move towards 'rahd', 'sahd', 'tahm'. Every R is strong: 'herd', 'far', 'first'.",
+   "Country grammar is part of the voice: 'they was holding', 'lay down', 'which they done', 'big drops of cold sweat was dropping'. Do not correct it, and do not write it.",
+   "The Englishman is a parody: 'no hanimal like 'im' drops H where it belongs and adds it where it does not. 'Blarsted' is 'blasted', a mild old swear word.",
+   "The reader changes a few small words, for example 'till there came' for the printed 'till here come'. Notice them as a listening test. The text laughs at the English and at the poor animal; that is the humour of about 1900."
+  ],
+  "speak": "Speak for 60 seconds: tell a story about a clever trick that failed because of one small detail. Use 'give the game away' and 'come round again'."
+ },
+ {
+  "id": "li-322",
+  "day": 161,
+  "title": "Storytime: the stranger who knew everything (Warri, Nigeria)",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 7.0,
+  "media": {
+   "type": "youtube",
+   "yt": "dNRLjzhL5gg",
+   "start": 55,
+   "end": 475
+  },
+  "source": {
+   "name": "SisiYemmieTV, creator's own channel (Storytime, January 2017)",
+   "page": "https://www.youtube.com/watch?v=dNRLjzhL5gg",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "juju",
+    "meaning": "West African: magic, charms, supernatural power",
+    "ur": "جادو ٹونا"
+   },
+   {
+    "w": "jazz",
+    "meaning": "Nigerian slang here: magic, the same as juju (not the music)",
+    "ur": "جادو (نائجیرین بول چال)"
+   },
+   {
+    "w": "gist",
+    "meaning": "Nigerian: news, a story, a chat; also a verb",
+    "ur": "گپ، قصہ"
+   },
+   {
+    "w": "diabolical",
+    "meaning": "of the devil, very evil",
+    "ur": "شیطانی"
+   },
+   {
+    "w": "dumbfounded",
+    "meaning": "so surprised that you cannot speak",
+    "ur": "ہکا بکا"
+   },
+   {
+    "w": "mesmerise",
+    "meaning": "hold someone's attention as if by magic",
+    "ur": "مسحور کرنا"
+   },
+   {
+    "w": "alert",
+    "meaning": "awake and watching for danger",
+    "ur": "چوکنا"
+   },
+   {
+    "w": "petrified",
+    "meaning": "literal: turned to stone. Implied: terrified",
+    "ur": "خوف سے پتھر ہو جانا"
+   },
+   {
+    "w": "spit, spat",
+    "meaning": "throw water from the mouth; the past is 'spat'",
+    "ur": "تھوکنا"
+   },
+   {
+    "w": "a scar",
+    "meaning": "a mark left on the skin by an old wound",
+    "ur": "زخم کا نشان"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the stranger want in the end?",
+    "options": [
+     "Directions to the market",
+     "A place to sleep",
+     "Money from her father's room"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does he win her attention?",
+    "options": [
+     "He tells her facts about her life and does a frightening trick",
+     "He offers her sweets",
+     "He says he is a policeman"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What saves her?",
+    "options": [
+     "She fights with him",
+     "She goes home, stays there and asks for help",
+     "Her mother follows her"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "About how old was she?",
+    "answers": [
+     "15",
+     "fifteen",
+     "about 15"
+    ]
+   },
+   {
+    "q": "Which insect did she love to catch? (English word)",
+    "answers": [
+     "grasshopper",
+     "grasshoppers"
+    ]
+   },
+   {
+    "q": "What was her mother's job at that time?",
+    "answers": [
+     "tailor",
+     "a tailor"
+    ]
+   },
+   {
+    "q": "What did he ask her to do into her hand? (one word)",
+    "answers": [
+     "spit"
+    ]
+   },
+   {
+    "q": "Whom had she told before this video? Her ... (one word)",
+    "answers": [
+     "sister"
+    ]
+   },
+   {
+    "q": "What did she lock downstairs and upstairs? The ... (one word)",
+    "answers": [
+     "door",
+     "doors"
+    ]
+   }
+  ],
+  "dictation": [
+   "Her parents still do not know this story.",
+   "She took the back road because it was more interesting.",
+   "He seemed to know everything about her family.",
+   "He told her not to greet anybody on the way.",
+   "There was no money in the room, and she knew it."
+  ],
+  "shadow": [
+   "Let's get into this story time.",
+   "Don't talk to strangers.",
+   "I am naturally curious.",
+   "Open your hand.",
+   "I was so scared.",
+   "I need to be alert.",
+   "There's no money in this house.",
+   "What will I do?"
+  ],
+  "summary": "A Nigerian food blogger tells her followers something that she hid from her family for years. As a schoolgirl she left the main street to hunt insects and met a man who seemed to know her whole history. He then showed her something with her own hand that she cannot explain even today, and he sent her home for cash with a threat of death. The interesting part is what happens in her head. Half of her believes him completely, while the other half keeps working and sees a thief. She locks every door and begs a relative to hold her if she begins to act strangely. She believes that it was magic; you may think of a skilled cheat.",
+  "accent_notes": [
+   "The hard half of the day: fast Nigerian English with Pidgin and acted voices. The story has a threat of death and the fear of a child, but no violence.",
+   "TH becomes T or D: 'dat time', 'anyting', 'de road'. 'Father' is near 'fada'. Vowels are full, so small words are as strong as big ones.",
+   "Words are doubled for effect: 'corner corner' = by the side paths, 'walk, walk, walked'. 'This man just started telling me': 'just' shows surprise.",
+   "Local grammar: 'instead of me to pass the main road' = instead of taking it. 'Something will not bite you' after 'you can't' = without being bitten.",
+   "'Sha', 'ah' and 'oh' colour the sentence, and 'ehn' keeps your attention. She jokes with church words too: her channel is a 'ministry'."
+  ],
+  "speak": "Speak for 60 seconds: tell a true story in which a stranger frightened or surprised you. Use 'I was dumbfounded' and 'my head was still thinking'."
+ },
+ {
+  "id": "li-323",
+  "day": 162,
+  "title": "Assassin's Creed Mirage: the voices of Basim and Roshan",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "nW2YsEfZ72s",
+   "start": 0,
+   "end": 330
+  },
+  "source": {
+   "name": "Assassin's Creed (Ubisoft), official channel (Meet the Actors Behind Basim and Roshan, October 2023)",
+   "page": "https://www.youtube.com/watch?v=nW2YsEfZ72s",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "be familiar with",
+    "meaning": "know something fairly well",
+    "ur": "واقف ہونا"
+   },
+   {
+    "w": "read for a part",
+    "meaning": "act a test scene to win a role",
+    "ur": "کردار کے لیے آزمائشی اداکاری"
+   },
+   {
+    "w": "heart-warming",
+    "meaning": "causing happy, tender feelings",
+    "ur": "دل کو چھو لینے والا"
+   },
+   {
+    "w": "deer in the headlights",
+    "meaning": "Implied: someone frozen with surprise or fear",
+    "ur": "گھبرا کر ساکت ہو جانا"
+   },
+   {
+    "w": "depict",
+    "meaning": "show or describe in art",
+    "ur": "تصویر کشی کرنا"
+   },
+   {
+    "w": "a guiding light",
+    "meaning": "Implied: a person who shows others the way",
+    "ur": "مشعلِ راہ"
+   },
+   {
+    "w": "cocksure",
+    "meaning": "too confident in an annoying way",
+    "ur": "حد سے زیادہ پُراعتماد"
+   },
+   {
+    "w": "a smirk",
+    "meaning": "a proud little smile",
+    "ur": "طنزیہ مسکراہٹ"
+   },
+   {
+    "w": "a register",
+    "meaning": "Here: the height and quality of a voice",
+    "ur": "آواز کا سُر"
+   },
+   {
+    "w": "a tweak",
+    "meaning": "informal: a small change to improve something",
+    "ur": "معمولی ردوبدل"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What did the writer want most for the young hero?",
+    "options": [
+     "A frightening voice",
+     "Kindness and light",
+     "A famous face"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the actress proud of her role?",
+    "options": [
+     "It is a brave woman who defends justice",
+     "It was easy work",
+     "It made her young again"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the actor's own idea?",
+    "options": [
+     "To play the game live",
+     "To speak Arabic only",
+     "To let the voice change as the hero grows"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What does Lee call himself? A big ... (one word)",
+    "answers": [
+     "gamer"
+    ]
+   },
+   {
+    "q": "In which game had the public already met Basim? (one word)",
+    "answers": [
+     "Valhalla"
+    ]
+   },
+   {
+    "q": "In which century does the game take place? (number)",
+    "answers": [
+     "9th",
+     "ninth",
+     "9"
+    ]
+   },
+   {
+    "q": "In which city?",
+    "answers": [
+     "Baghdad"
+    ]
+   },
+   {
+    "q": "Which part of his face do they joke about?",
+    "answers": [
+     "eyes",
+     "his eyes",
+     "the eyes"
+    ]
+   },
+   {
+    "q": "What was the young Basim at the beginning of the story? A ... (one word)",
+    "answers": [
+     "thief"
+    ]
+   }
+  ],
+  "dictation": [
+   "The first meeting showed how much she had studied the role.",
+   "An older woman is rarely the leader of a story.",
+   "He did not like the sound of his own work.",
+   "Pain in the story makes the voice deeper.",
+   "Good actors ask many questions.",
+   "Small details make a character real."
+  ],
+  "shadow": [
+   "I'm a big gamer.",
+   "I fell in love with it.",
+   "Kindness is the right word.",
+   "It's an amazing story.",
+   "Your voice changes, right?",
+   "What makes the character is the details."
+  ],
+  "summary": "Two actors and a writer from a game studio talk about a story set in old Baghdad. The younger actor has roots in the Middle East and had played the series for years, so the part felt personal. The older one, known for her deep voice, answers a simple question with another question: who would refuse such a woman? The writer explains that the hero had a dark future in an earlier game and needed warmth in this one. The most technical part is also the best. As the boy becomes a trained fighter, his breathing, his efforts and the height of his voice all change. Everyone is polite and full of praise, as people are at a launch.",
+  "accent_notes": [
+   "The clearer half of the day: a studio talk with four accents, one at a time. The actor is Lebanese-Canadian, the actress Iranian-American, and the writer has a French accent.",
+   "Shohreh Aghdashloo speaks slowly and gives weight to every word: 'a courageous woman who stands up for justice'. Her R is lightly tapped, and W may be near V.",
+   "Sarah Beaulieu keeps a French melody: the stress moves to the end of a phrase, and H and TH may be soft. 'This kind of details' shows French grammar behind English words.",
+   "Lee Majdoub sounds Canadian: 'I was like, okay. Yeah, 100 per cent'. 'Like' and 'kind of' come every few words.",
+   "'Take a compliment, no problem': Implied, she teases him because he accepts the praise so quickly."
+  ],
+  "speak": "Speak for 60 seconds: how does a person's voice change with age or experience? Use one example and the words 'cocksure' and 'a guiding light'."
+ },
+ {
+  "id": "li-324",
+  "day": 162,
+  "title": "Beta Squad: find the false Jamaican",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 5.7,
+  "media": {
+   "type": "youtube",
+   "yt": "e3Gp5JpYF6M",
+   "start": 0,
+   "end": 342
+  },
+  "source": {
+   "name": "Beta Squad, creators' own channel (6 Jamaicans vs 1 Secret British Person, October 2026)",
+   "page": "https://www.youtube.com/watch?v=e3Gp5JpYF6M",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "an impostor",
+    "meaning": "a person who pretends to be someone else",
+    "ur": "بہروپیا"
+   },
+   {
+    "w": "nab",
+    "meaning": "informal: take or steal quickly",
+    "ur": "اڑا لینا"
+   },
+   {
+    "w": "you lot",
+    "meaning": "British informal: all of you",
+    "ur": "تم سب لوگ"
+   },
+   {
+    "w": "fam",
+    "meaning": "London slang: brother, friend",
+    "ur": "یار، بھائی"
+   },
+   {
+    "w": "big up",
+    "meaning": "Jamaican and London: respect to; praise for",
+    "ur": "سلام، خراجِ تحسین"
+   },
+   {
+    "w": "my gut's telling me",
+    "meaning": "Implied: I feel it without proof",
+    "ur": "دل کہتا ہے"
+   },
+   {
+    "w": "cringe",
+    "meaning": "feel embarrassed for yourself or for another",
+    "ur": "شرم سے سکڑ جانا"
+   },
+   {
+    "w": "throw someone off",
+    "meaning": "Implied: confuse someone or make them doubt",
+    "ur": "شک میں ڈالنا، الجھانا"
+   },
+   {
+    "w": "put on a show",
+    "meaning": "Implied: pretend, act for others",
+    "ur": "ڈراما کرنا"
+   },
+   {
+    "w": "a fit",
+    "meaning": "slang: an outfit, clothes (from 'outfit')",
+    "ur": "لباس"
+   }
+  ],
+  "gist": [
+   {
+    "q": "How does the game work?",
+    "options": [
+     "People who cannot see each other must find one false member by voice",
+     "People guess the price of food",
+     "Teams run a race in Kingston"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the first player's problem?",
+    "options": [
+     "He knows everybody",
+     "He cannot do the accent",
+     "He has lost his shirt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens at the vote?",
+    "options": [
+     "They find the impostor at once",
+     "Nobody votes",
+     "They send out the wrong person"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many real Jamaicans are there? (number)",
+    "answers": [
+     "six",
+     "6"
+    ]
+   },
+   {
+    "q": "What covers their eyes? (one word)",
+    "answers": [
+     "blindfold",
+     "a blindfold",
+     "blindfolds"
+    ]
+   },
+   {
+    "q": "What is the national dish? Ackee and ... (one word)",
+    "answers": [
+     "saltfish"
+    ]
+   },
+   {
+    "q": "From which city does number two say he comes?",
+    "answers": [
+     "Kingston"
+    ]
+   },
+   {
+    "q": "What does number two refuse to give on camera? His ... (one word)",
+    "answers": [
+     "address"
+    ]
+   },
+   {
+    "q": "Which number leaves the game?",
+    "answers": [
+     "three",
+     "3",
+     "number three"
+    ]
+   }
+  ],
+  "dictation": [
+   "If he stays hidden until the end, his team wins.",
+   "They took the idea from another channel.",
+   "He hopes that he will not look foolish.",
+   "They ask about food, streets and family.",
+   "Not the accent but the lack of knowledge makes him doubt."
+  ],
+  "shadow": [
+   "We nabbed you.",
+   "Let's just begin.",
+   "Wish me luck.",
+   "Which part are you from?",
+   "What kind of accent you have, fam?",
+   "Mind your business.",
+   "My gut's telling me number two, yeah.",
+   "Can I change my vote?"
+  ],
+  "summary": "Friends from London, stars of a hugely popular channel, try to hide among real Jamaicans whose eyes are covered. The group can only listen, so the voice is everything. The first to try has a shirt and good will but no accent at all, and a false instruction from a producer adds to the confusion. The players test one another with questions about parishes, dishes and mothers. Then something typical happens: people become so suspicious that a genuine islander is thrown out. For you this is a perfect exercise. You hear two related but different ways of speaking, London street English and Jamaican speech, side by side. Listen to how the speakers themselves judge what sounds true.",
+  "accent_notes": [
+   "The hard half of the day: seven players and three commentators at once. The commentators are in another room, so their jokes cover the answers.",
+   "Jamaican speech: 'me' for 'I', no 'is' or 'did' ('where you from?', 'where you grow up?'), and TH as T or D. 'Boy, me have IBS, you know' is a joke answer about food.",
+   "Young London: 'you lot', 'fam', 'man' and 'bro' in every line, TH as F or D, and a T that disappears. This style grew from Caribbean, African and Asian families in the city.",
+   "One player says openly that he uses his 'British one' for a moment. Many people own two voices, and they switch for the listener.",
+   "'I'm in between minds' mixes 'in two minds' and 'in between'. Implied: I cannot decide. Do not use these accents as a joke yourself."
+  ],
+  "speak": "Speak for 60 seconds: how could you prove by voice alone that you come from your city? Give three test questions. Use 'an impostor' and 'throw someone off'."
+ },
+ {
+  "id": "li-325",
+  "day": 163,
+  "title": "Behind an emergency on the London Underground",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 5.7,
+  "media": {
+   "type": "youtube",
+   "yt": "qB7X1lZJPv4",
+   "start": 0,
+   "end": 340
+  },
+  "source": {
+   "name": "Transport for London, official channel (What really happens when there's an emergency, October 2026)",
+   "page": "https://www.youtube.com/watch?v=qB7X1lZJPv4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "on shift",
+    "meaning": "during your working hours",
+    "ur": "ڈیوٹی پر"
+   },
+   {
+    "w": "blue-light to a place",
+    "meaning": "drive there fast with emergency lights",
+    "ur": "ایمرجنسی بتیوں کے ساتھ پہنچنا"
+   },
+   {
+    "w": "a seizure",
+    "meaning": "a sudden attack in which the body shakes",
+    "ur": "دورہ، مرگی کا جھٹکا"
+   },
+   {
+    "w": "a right-hand man",
+    "meaning": "Implied: the most trusted helper",
+    "ur": "دستِ راست"
+   },
+   {
+    "w": "liaise with",
+    "meaning": "work together and exchange information",
+    "ur": "رابطہ رکھنا"
+   },
+   {
+    "w": "jeopardise",
+    "meaning": "put in danger",
+    "ur": "خطرے میں ڈالنا"
+   },
+   {
+    "w": "a derailment",
+    "meaning": "an accident in which a train leaves the track",
+    "ur": "ٹرین کا پٹڑی سے اترنا"
+   },
+   {
+    "w": "a trespasser",
+    "meaning": "a person in a place where they are not allowed",
+    "ur": "بلا اجازت داخل ہونے والا"
+   },
+   {
+    "w": "a bulge",
+    "meaning": "a part that swells outwards",
+    "ur": "ابھار"
+   },
+   {
+    "w": "a debrief",
+    "meaning": "a talk after an event about what happened",
+    "ur": "کارروائی کے بعد کا جائزہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is his work?",
+    "options": [
+     "Driving a train at night",
+     "Selling tickets",
+     "Going to places where something has gone wrong and leading the response"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What caused the strange swelling in the tunnel?",
+    "options": [
+     "Water from the river",
+     "Too much foam used by builders",
+     "A train that was too large"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he feel about the job?",
+    "options": [
+     "He loves it, though he can seem strict",
+     "He is tired of it",
+     "He wants to be a doctor"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "About how many journeys are made a day? (number, millions)",
+    "answers": [
+     "5 million",
+     "five million",
+     "5",
+     "five"
+    ]
+   },
+   {
+    "q": "Name one case in which a person must not be moved: a back injury or a ... (one word)",
+    "answers": [
+     "seizure"
+    ]
+   },
+   {
+    "q": "What colour do his team wear?",
+    "answers": [
+     "orange"
+    ]
+   },
+   {
+    "q": "Under which river was the tunnel bulging?",
+    "answers": [
+     "Thames",
+     "the Thames",
+     "River Thames"
+    ]
+   },
+   {
+    "q": "For about how many hours did they work down there?",
+    "answers": [
+     "24",
+     "twenty-four",
+     "24 hours"
+    ]
+   },
+   {
+    "q": "What does he say he may be seen as? A little abrupt and ... (one word)",
+    "answers": [
+     "direct"
+    ]
+   }
+  ],
+  "dictation": [
+   "Sick passengers are usually treated better on the platform.",
+   "Every day at work brings a different problem.",
+   "Some people climb down to fetch a thing that they dropped.",
+   "They stopped the trains and began to look for the cause.",
+   "He talks to the staff when the incident is over."
+  ],
+  "shadow": [
+   "What is the weirdest thing you've seen on shift?",
+   "I think I could blow your mind with that one.",
+   "Things do go wrong.",
+   "No day is the same.",
+   "No one understood what it was.",
+   "I absolutely love my job.",
+   "I love problem solving."
+  ],
+  "summary": "A manager in an orange jacket answers questions about the hidden side of a huge railway. When a passenger faints, a small fire starts or somebody walks onto the line, he arrives with a police officer. He explains a common misunderstanding: people think a sick traveller should stay in the carriage, but paramedics need space, so with two exceptions it is better to get off. He speaks seriously about people on the tracks. The best story is about a wall that seemed to be giving way under the river. After a day of worry it had a silly explanation. He can sound hard at work, but afterwards he talks with his team.",
+  "accent_notes": [
+   "The clearer half of the day: one man answers questions to the camera, with light music under his voice. The topic includes people on the tracks and one mention of mental health.",
+   "He speaks in job titles and initials: 'OCTM' said as 'Octum', 'BTP' for the British Transport Police. He explains the first and not all the others. Let them pass.",
+   "'We've gone down', 'we've done our investigations': the present perfect for a finished story is typical of British police and sports talk.",
+   "London features to listen for: T as a catch in the throat in 'that' or 'sitting', L near W at the end of 'tunnel' and 'people'.",
+   "Formal service words hide simple ideas: 'attend an incident' = go there; 'service recovery' = get the trains moving; 'individual' = person."
+  ],
+  "speak": "Speak for 60 seconds: describe a hidden job that keeps your city running. Use 'no day is the same' and 'jeopardise'."
+ },
+ {
+  "id": "li-326",
+  "day": 163,
+  "title": "Mighty Car Mods: a tiny Japanese car against a cheap electric one",
+  "accent": "en-AU",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 5.5,
+  "media": {
+   "type": "youtube",
+   "yt": "hcZLknUGT24",
+   "start": 0,
+   "end": 330
+  },
+  "source": {
+   "name": "Mighty Car Mods, creators' own channel (Can a Kei Car Beat the Cheapest Chinese EV?, October 2026)",
+   "page": "https://www.youtube.com/watch?v=hcZLknUGT24",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "mods",
+    "meaning": "short for modifications: changes made to a car",
+    "ur": "گاڑی میں تبدیلیاں"
+   },
+   {
+    "w": "a kei car",
+    "meaning": "a very small Japanese class of car ('kay')",
+    "ur": "جاپانی چھوٹی گاڑی"
+   },
+   {
+    "w": "adjusted for inflation",
+    "meaning": "with the change in prices taken into account",
+    "ur": "مہنگائی کے حساب سے"
+   },
+   {
+    "w": "the boot",
+    "meaning": "UK and Australia: the luggage space of a car (US: trunk)",
+    "ur": "ڈگی"
+   },
+   {
+    "w": "the bonnet",
+    "meaning": "UK and Australia: the cover of the engine (US: hood)",
+    "ur": "بونٹ"
+   },
+   {
+    "w": "horrific",
+    "meaning": "very bad, shocking",
+    "ur": "ہولناک، بہت برا"
+   },
+   {
+    "w": "I reckon",
+    "meaning": "Australian and British informal: I think",
+    "ur": "میرا خیال ہے"
+   },
+   {
+    "w": "stock",
+    "meaning": "Here: unchanged since it left the factory",
+    "ur": "اصلی حالت میں"
+   },
+   {
+    "w": "spoiler alert",
+    "meaning": "a warning that you will reveal the ending",
+    "ur": "انجام بتانے کی تنبیہ"
+   },
+   {
+    "w": "onslaught",
+    "meaning": "a strong attack or a huge wave of something",
+    "ur": "یلغار"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What are they comparing?",
+    "options": [
+     "Two racing cars",
+     "The cheapest new car in Australia and a used one from Japan at a similar price",
+     "Petrol prices in two countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do they think of normal car reviews?",
+    "options": [
+     "They are the best on the internet",
+     "They are too short",
+     "They are tired of talk about batteries and range"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the contest stand after the first rounds?",
+    "options": [
+     "The Honda leads",
+     "The electric car leads",
+     "They are equal"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How much did their first project car cost when new? (dollars)",
+    "answers": [
+     "11,250",
+     "11250",
+     "$11,250"
+    ]
+   },
+   {
+    "q": "In how many seconds does the electric car reach 100?",
+    "answers": [
+     "11",
+     "eleven",
+     "11 seconds"
+    ]
+   },
+   {
+    "q": "How many of the electric cars are sold in China each month?",
+    "answers": [
+     "55,000",
+     "55000",
+     "fifty-five thousand"
+    ]
+   },
+   {
+    "q": "How big is the boot, in litres? (number)",
+    "answers": [
+     "308"
+    ]
+   },
+   {
+    "q": "In which year was the Honda made?",
+    "answers": [
+     "2017"
+    ]
+   },
+   {
+    "q": "How many points has the electric car at the end of this part? (number)",
+    "answers": [
+     "zero",
+     "0",
+     "none"
+    ]
+   }
+  ],
+  "dictation": [
+   "The first new car they used is much more expensive in today's money.",
+   "He compares the speed of the car to a fridge on the stairs.",
+   "The front looks good, but the side is terrible.",
+   "The design seems to be a mixture of other people's ideas.",
+   "The public voted for the same winner."
+  ],
+  "shadow": [
+   "It's ugly.",
+   "No one cares anymore.",
+   "It's just got a real vibe.",
+   "It's a strange looking car.",
+   "I think the front looks really cool.",
+   "It looks like a little chocolate bar.",
+   "Which one sounds better?"
+  ],
+  "summary": "Two Australian friends who have rebuilt cars on camera for almost twenty years ask a cheeky question. If the least expensive new vehicle in their country is now electric and made in China, could an older little box from Japan be more fun for the same money? They promise races and tests, but they begin with beauty. One of them finds the plastic parts of the newcomer awful and says so in ever wilder comparisons. The other pretends to be the serious reviewer, reading out numbers that his partner does not want to hear. The vote is hardly fair, as both clearly love the old one. The facts are real, but the teasing is the content.",
+  "accent_notes": [
+   "The hard half of the day: fast Australian talk with music and quick cuts. Some jokes are crude: a sex toy, a medical examination.",
+   "Australian vowels move: 'day' leans towards 'die', 'kei car' sounds like 'kay cah', and 'right' leans towards 'roight'. R at the end is silent: 'car', 'power'.",
+   "Numbers and units fly past: '1.3 tonne', '0 to 100 in 11 seconds', '43 kW', '220 k's of range'. 'K's' = kilometres.",
+   "'Nearly nuggety good, but trying too hard': 'nuggety' = small and strong, an Australian word. 'Mad' and 'filthy' are praise here, as in 'mad wheels', 'a filthy turbo'.",
+   "The humour is a comparison with a straight face: 'the performance of a fridge falling down some stairs'. If a sentence sounds impossible, it is a joke."
+  ],
+  "speak": "Speak for 60 seconds: compare two cheap things that you know well, as a funny reviewer. Use 'I reckon' and one absurd comparison."
+ },
+ {
+  "id": "li-327",
+  "day": 164,
+  "title": "Queen Charlotte: four young actors and a rude biscuit tin",
+  "accent": "en-GB",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 5.1,
+  "media": {
+   "type": "youtube",
+   "yt": "aKw2MeIQxoc",
+   "start": 0,
+   "end": 306
+  },
+  "source": {
+   "name": "Still Watching Netflix, official channel (Queen Charlotte cast and the nosy biscuit tin, May 2023)",
+   "page": "https://www.youtube.com/watch?v=aKw2MeIQxoc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "nosy",
+    "meaning": "too interested in other people's business",
+    "ur": "ٹوہ لینے والا"
+   },
+   {
+    "w": "a biscuit tin",
+    "meaning": "British: a metal box for biscuits (US: cookie jar)",
+    "ur": "بسکٹ کا ڈبا"
+   },
+   {
+    "w": "jolly good",
+    "meaning": "old-fashioned British: very good (used as a joke)",
+    "ur": "بہت خوب"
+   },
+   {
+    "w": "suit your fancy",
+    "meaning": "Implied: be what you like (also: take your fancy)",
+    "ur": "دل کو بھانا"
+   },
+   {
+    "w": "dashing",
+    "meaning": "handsome and full of style (of a man, a little old)",
+    "ur": "خوبرو، بانکا"
+   },
+   {
+    "w": "be privy to",
+    "meaning": "formal: be allowed to know something secret",
+    "ur": "راز سے واقف ہونا"
+   },
+   {
+    "w": "fresh produce",
+    "meaning": "fruit and vegetables (stress on PRO)",
+    "ur": "تازہ پھل سبزیاں"
+   },
+   {
+    "w": "march to the beat of your own drum",
+    "meaning": "Implied: live in your own way",
+    "ur": "اپنی مرضی کی راہ پر چلنا"
+   },
+   {
+    "w": "rate it out of ten",
+    "meaning": "give it a mark from 0 to 10",
+    "ur": "دس میں سے نمبر دینا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Who asks the questions?",
+    "options": [
+     "A talking tin with a cheeky voice",
+     "A journalist from New York",
+     "The director of the series"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do they reveal about two of the actors?",
+    "options": [
+     "They are brothers",
+     "They dislike acting",
+     "They share a home, and one is not tidy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the mood?",
+    "options": [
+     "Sad and quiet",
+     "Silly, with much interrupting",
+     "Strict and formal"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which food did Sam once write about on Instagram?",
+    "answers": [
+     "pizza"
+    ]
+   },
+   {
+    "q": "For how many seconds does Corey appear in the other series?",
+    "answers": [
+     "30",
+     "thirty",
+     "30 seconds"
+    ]
+   },
+   {
+    "q": "To which city would India run away?",
+    "answers": [
+     "Amsterdam"
+    ]
+   },
+   {
+    "q": "How many words are allowed in the answer about riding? (number)",
+    "answers": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "What is the secret of life, besides red wine? (one word)",
+    "answers": [
+     "kindness"
+    ]
+   },
+   {
+    "q": "Which loud snack is mentioned?",
+    "answers": [
+     "granola"
+    ]
+   }
+  ],
+  "dictation": [
+   "At first they do not trust the box.",
+   "He would like to be longer in that series.",
+   "One word was missing from his answer.",
+   "Potatoes would be the first plant on his farm.",
+   "They all danced to the same musician at work."
+  ],
+  "shadow": [
+   "Do you trust that?",
+   "Don't like this game.",
+   "Now I'm thinking about pizza.",
+   "Should we leave?",
+   "I'd run away to Amsterdam",
+   "Let go of control.",
+   "It's kindness, isn't it?",
+   "That's not a snack. That's a meal."
+  ],
+  "summary": "To advertise a historical drama, four of its young stars are placed in front of a talking box that knows too much about them. It has read their old posts, it flirts, and it is hungry. The questions jump from pizza to Greek myths, from horses to the meaning of life, and the answers are quick and silly. One actor admits that he loves his own tiny part in another show. A simple question about farming leads to a long confused speech about potatoes, and a flatmate complains about noisy breakfasts. You learn almost nothing about the series. You learn a lot about how young British people tease each other: small insults, sudden politeness and an apology at the end.",
+  "accent_notes": [
+   "The clearer half of the day: young southern British voices, short questions and only light innuendo. The Tin has an acted, silly voice.",
+   "T is often a catch in the throat, and 'I don't know' is one word: 'dunno'. 'Isn't it?' may be close to 'innit'.",
+   "British against American words is a joke here: 'biscuit tin, not cookie jar, 'cause we are Brits'. 'Jolly good' makes fun of old upper-class speech.",
+   "'Bit of' = 'bi' o'': 'I like a bit of R&B, a little bit of neo soul'. It is a modest way to say 'I like it'.",
+   "'Hungies' is baby talk for 'hungry'. 'Full stop, that's the end' means 'there is nothing more to say' (US: 'period')."
+  ],
+  "speak": "Speak for 60 seconds: answer three rude questions from a talking box about your habits. Use 'don't like this game' and 'full stop'."
+ },
+ {
+  "id": "li-328",
+  "day": 164,
+  "title": "Machel Montano and Bunji Garlin: rivals make a song (Trinidad)",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 6.9,
+  "media": {
+   "type": "youtube",
+   "yt": "Grc7sw5YzS4",
+   "start": 0,
+   "end": 415
+  },
+  "source": {
+   "name": "Machel Montano, official artist channel (Buss Head Round Table, part 1, July 2017)",
+   "page": "https://www.youtube.com/watch?v=Grc7sw5YzS4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "soca",
+    "meaning": "fast carnival music from Trinidad and Tobago",
+    "ur": "سوکا، کیریبین موسیقی"
+   },
+   {
+    "w": "rivalry",
+    "meaning": "competition between two people over a long time",
+    "ur": "رقابت"
+   },
+   {
+    "w": "transcend",
+    "meaning": "rise above",
+    "ur": "بالاتر ہو جانا"
+   },
+   {
+    "w": "collaborate",
+    "meaning": "work together on something",
+    "ur": "مل کر کام کرنا"
+   },
+   {
+    "w": "so be it",
+    "meaning": "Implied: I accept it",
+    "ur": "تو یوں ہی سہی"
+   },
+   {
+    "w": "run something by someone",
+    "meaning": "Implied: tell someone your idea to get their opinion",
+    "ur": "کسی کی رائے لینا"
+   },
+   {
+    "w": "backtrack",
+    "meaning": "go back to an earlier point",
+    "ur": "پیچھے لوٹنا"
+   },
+   {
+    "w": "the status quo",
+    "meaning": "the situation as it is now",
+    "ur": "موجودہ صورتِ حال"
+   },
+   {
+    "w": "against the grain",
+    "meaning": "Implied: against what is normal",
+    "ur": "دستور کے خلاف"
+   },
+   {
+    "w": "throw caution to the wind",
+    "meaning": "Implied: take a risk without fear",
+    "ur": "احتیاط بالائے طاق رکھنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why did the two singers meet at first?",
+    "options": [
+     "To plan a tour of Europe",
+     "To settle a legal problem",
+     "To make peace, not only to record a song"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What convinced the second singer?",
+    "options": [
+     "The atmosphere in the first seconds",
+     "The money that was offered",
+     "The name of the producer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he think about musicians in Trinidad?",
+    "options": [
+     "They sing too slowly",
+     "Too many are afraid to be different",
+     "They should leave the islands"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Within the first how many seconds did the song win the second singer? (number)",
+    "answers": [
+     "ten",
+     "10"
+    ]
+   },
+   {
+    "q": "In what kind of religious home did he grow up? (one word)",
+    "answers": [
+     "Pentecostal"
+    ]
+   },
+   {
+    "q": "What is the name of the older singer whom he admires? The Mighty ... (one word)",
+    "answers": [
+     "Shadow"
+    ]
+   },
+   {
+    "q": "In which colour did that singer dress?",
+    "answers": [
+     "black"
+    ]
+   },
+   {
+    "q": "What was often drawn on his clothes? A ... (one word)",
+    "answers": [
+     "skeleton",
+     "skull"
+    ]
+   },
+   {
+    "q": "If there are 100 artists, how many does he say do the same thing? (number)",
+    "answers": [
+     "99",
+     "ninety-nine"
+    ]
+   }
+  ],
+  "dictation": [
+   "They worked quietly behind the scenes for months.",
+   "The song talks about the problems of society today.",
+   "He knew that his partner does not smile easily.",
+   "People expect every song to be happy and bright.",
+   "He would rather start something new than follow the crowd."
+  ],
+  "shadow": [
+   "We trying to share our culture.",
+   "So be it.",
+   "I need to run something by you.",
+   "The rest was basic history",
+   "It just connected with me.",
+   "I just went with it.",
+   "It was against the grain.",
+   "I always like to throw caution to the wind."
+  ],
+  "summary": "For years people in Trinidad enjoyed the competition between two giants of carnival music. Here the two men explain how it ended. The first says that they and their managers talked for months, without any plan for a record. Help for poor children or work against crime would have been enough. Then he heard a tune that seemed to speak about healing. He rang the other man, chose his words carefully and watched his face. The second singer tells it from his side. A child of a strict church family, he later admired a strange artist in dark clothes who refused to be cheerful. That taste for risk made him say yes.",
+  "accent_notes": [
+   "The clearer half of the day, though not easy: two long, thoughtful speeches in Trinidadian English, almost without interruption.",
+   "The melody rises and falls in a sing-song way, and nearly every syllable gets full time: 'to-ge-ther', 'im-por-tant'. TH is often T or D.",
+   "'Is' and 'are' can be left out: 'where we going', 'the music so powerful', 'as far as I concerned'. Past verbs may have no ending: 'I pick up the phone', 'we sit down'.",
+   "Fillers: 'you know', 'right?', 'and thing' (= and so on), 'you know what I mean?'. 'One time' here means 'at once'.",
+   "'Wine and go down the road': to wine is a carnival dance with circling hips. It has nothing to do with the drink."
+  ],
+  "speak": "Speak for 60 seconds: tell how two rivals became partners. Use 'I need to run something by you' and 'against the grain'."
+ },
+ {
+  "id": "li-329",
+  "day": 165,
+  "title": "Practical: what happens when you call the Scottish health line",
+  "accent": "en-scotland",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 3.9,
+  "media": {
+   "type": "youtube",
+   "yt": "D86UP-CP4jw",
+   "start": 0,
+   "end": 231
+  },
+  "source": {
+   "name": "NHS 24, Scotland's health service line (What happens when you call 111, February 2023)",
+   "page": "https://www.youtube.com/watch?v=D86UP-CP4jw",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "an automated option",
+    "meaning": "a choice offered by a recorded voice, 'press one for ...'",
+    "ur": "خودکار انتخاب"
+   },
+   {
+    "w": "a call handler",
+    "meaning": "a person who answers calls in a service centre",
+    "ur": "کال سننے والا اہلکار"
+   },
+   {
+    "w": "be cut off",
+    "meaning": "Here: lose the phone connection",
+    "ur": "لائن کٹ جانا"
+   },
+   {
+    "w": "on hold",
+    "meaning": "waiting on the phone",
+    "ur": "ہولڈ پر"
+   },
+   {
+    "w": "unwell",
+    "meaning": "ill (polite, very common in health services)",
+    "ur": "ناساز، بیمار"
+   },
+   {
+    "w": "a practitioner",
+    "meaning": "a trained professional, mostly in health",
+    "ur": "ماہر، معالج"
+   },
+   {
+    "w": "a GP",
+    "meaning": "British: a family doctor (general practitioner)",
+    "ur": "عام معالج"
+   },
+   {
+    "w": "A&E",
+    "meaning": "British: accident and emergency, the hospital's emergency department",
+    "ur": "ایمرجنسی وارڈ"
+   },
+   {
+    "w": "out of hours",
+    "meaning": "at night, at weekends, when offices are closed",
+    "ur": "دفتری اوقات کے بعد"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the video for?",
+    "options": [
+     "To teach nurses a new computer",
+     "To show callers each step of a call",
+     "To ask for money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the line go silent?",
+    "options": [
+     "The call handler asks a professional for advice",
+     "The call has failed",
+     "The caller must pay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What may happen at the end?",
+    "options": [
+     "A doctor always comes at once",
+     "The caller must write a letter",
+     "Advice for home, or an appointment elsewhere"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which number do you call?",
+    "answers": [
+     "111",
+     "one one one"
+    ]
+   },
+   {
+    "q": "What is the first name of the call handler?",
+    "answers": [
+     "Emma"
+    ]
+   },
+   {
+    "q": "About the contact in how many past days does she ask? (number)",
+    "answers": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "For which member of the family is the example call?",
+    "answers": [
+     "daughter",
+     "a daughter",
+     "the daughter"
+    ]
+   },
+   {
+    "q": "What is the first name of the senior nurse?",
+    "answers": [
+     "Laura"
+    ]
+   },
+   {
+    "q": "Who will phone you back with a time? The local Health ... (one word)",
+    "answers": [
+     "Board"
+    ]
+   }
+  ],
+  "dictation": [
+   "Listen to the whole list before you press a number.",
+   "They check your phone number in case the line breaks.",
+   "She asks if the girl is awake and breathing.",
+   "Even when it is quiet, she can still hear the caller.",
+   "Sometimes it is enough to rest at home and wait for your doctor."
+  ],
+  "shadow": [
+   "Can you briefly tell me the reason for your call today?",
+   "Is it yourself you're calling for?",
+   "Are you with her just now?",
+   "I can hear you at all times.",
+   "If you need anything, please just let me know.",
+   "The line will go quiet."
+  ],
+  "summary": "A public health line shows what is on the other side of a telephone call. First comes the recording, and the caller's choice decides which team will answer. Then a trained worker asks fixed questions. Some may seem strange or slow when you are worried, but they find the most dangerous cases first. The name, address and old medical notes follow, together with a pause while somebody more senior is asked. In the end the caller receives advice, the address of a clinic or a promise that someone will ring. The model conversation is short, but it is a gift for you: these are the exact sentences that you will hear on a real call, spoken in a Scottish voice.",
+  "accent_notes": [
+   "The clearer half of the day: a calm narrator and one acted call, both Scottish and careful. The subject is illness, with a brief mention of mental health.",
+   "Every R is pronounced: 'nurse', 'record', 'yourself', 'daughter'. This makes Scottish English easy for Urdu speakers.",
+   "'Just now' in Scotland means 'at this moment': 'Are you with her just now?'. In England it often means 'a moment ago'.",
+   "'Is it yourself you're calling for?' puts 'yourself' first for politeness. It is common in Scotland and Ireland and simply means 'you'.",
+   "'You're calling' is one short word in these questions, and 'I'm just going to place you on a quick silent hold' softens an order with 'just'. This is information about Scotland in 2023, not medical advice."
+  ],
+  "speak": "Speak for 60 seconds: play both sides of a call to a health line. Use 'the reason for your call' and 'in case you're cut off'."
+ },
+ {
+  "id": "li-330",
+  "day": 165,
+  "title": "Outlander: the cast remember their first day",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 5.3,
+  "media": {
+   "type": "youtube",
+   "yt": "25_fEHaXtXc",
+   "start": 4,
+   "end": 325
+  },
+  "source": {
+   "name": "STARZ, official channel (Outlander Cast Walk Down Memory Lane, December 2025)",
+   "page": "https://www.youtube.com/watch?v=25_fEHaXtXc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a walk down memory lane",
+    "meaning": "Implied: happy talk about the past",
+    "ur": "پرانی یادیں تازہ کرنا"
+   },
+   {
+    "w": "a fitting",
+    "meaning": "a meeting to try on clothes that are being made for you",
+    "ur": "لباس ناپنے کی نشست"
+   },
+   {
+    "w": "a boot camp",
+    "meaning": "literal: first training of soldiers. Implied: a short hard course",
+    "ur": "سخت ابتدائی تربیت"
+   },
+   {
+    "w": "a CV",
+    "meaning": "British: a list of your education and work (US: resume)",
+    "ur": "سی وی"
+   },
+   {
+    "w": "bright eyed and bushy tailed",
+    "meaning": "Implied, joking: fresh, young and full of energy",
+    "ur": "تازہ دم، چاق چوبند"
+   },
+   {
+    "w": "a faux pas",
+    "meaning": "from French ('foh pah'): a social mistake",
+    "ur": "آدابِ محفل کی غلطی"
+   },
+   {
+    "w": "nerve-wracking",
+    "meaning": "making you very nervous",
+    "ur": "اعصاب شکن"
+   },
+   {
+    "w": "pitch black",
+    "meaning": "completely dark",
+    "ur": "گھپ اندھیرا"
+   },
+   {
+    "w": "get it on",
+    "meaning": "slang: have sex",
+    "ur": "جنسی تعلق قائم کرنا (بازاری)"
+   },
+   {
+    "w": "a liability",
+    "meaning": "Here: a person or thing that causes risk",
+    "ur": "خطرے یا بوجھ کا باعث"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What do several of them admit?",
+    "options": [
+     "They lied about how well they could ride",
+     "They had never read the scripts",
+     "They hated the first director"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was one day of filming stopped?",
+    "options": [
+     "An actor was ill",
+     "The wind was too strong and broke a stone of the set",
+     "The horses ran away"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was hard for the youngest actor?",
+    "options": [
+     "He could not find the studio",
+     "He had no costume",
+     "His first scenes were rude and close, with people he did not know"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "On what kind of transport did one actress read her scripts?",
+    "answers": [
+     "plane",
+     "a plane",
+     "airplane"
+    ]
+   },
+   {
+    "q": "Which language did one of them learn at the start?",
+    "answers": [
+     "Gaelic",
+     "Scottish Gaelic"
+    ]
+   },
+   {
+    "q": "How old was the actor who played Young Ian when he began?",
+    "answers": [
+     "18",
+     "eighteen"
+    ]
+   },
+   {
+    "q": "What was the only light in the dark studio? (one word)",
+    "answers": [
+     "candles",
+     "candle",
+     "candlelight"
+    ]
+   },
+   {
+    "q": "Which film does one compare his first visit to the set with? The ... Show (one word)",
+    "answers": [
+     "Truman"
+    ]
+   },
+   {
+    "q": "How did one of them feel after a long flight? Jet ... (one word)",
+    "answers": [
+     "lagged"
+    ]
+   }
+  ],
+  "dictation": [
+   "She read about nurses in the war all the way across the ocean.",
+   "He had written on his CV that he was a good rider.",
+   "The stones were not real, and one of them broke.",
+   "The houses in the town had no rooms behind the doors.",
+   "He did not understand the words that he had to say."
+  ],
+  "shadow": [
+   "It's a long time ago.",
+   "Didn't we all?",
+   "It's like a sign.",
+   "What kind of show is this?",
+   "You must've been a baby.",
+   "I can't forget my first day.",
+   "So let's go with that."
+  ],
+  "summary": "After many years together, the actors of a historical love story sit in one room and compare their beginnings. Memory is not reliable: two of the stars need help from each other to decide which scene came first. The stories are small and human. One person learnt an old language and to ride a horse in a few weeks, another met the team on the day when the weather destroyed the set, and an eighteen-year-old had to shout an insult at a woman he hardly knew. The best joke returns several times. Nearly everybody had promised to be an expert on horseback, and nobody was. The laughter, the corrections and the unfinished sentences show how close they have become.",
+  "accent_notes": [
+   "The hard half of the day: many people in one conversation, with Irish, Scottish, English and American voices. There is swearing and talk about sex scenes.",
+   "They finish each other's sentences: 'When we met the stables.' 'At the stables.' 'That's right.' Follow the story, not the speaker.",
+   "Hesitation is part of the message: 'Um, I, no, is the simple answer', 'I think I was, I think I was rushed'. Wait for the second version; it is the correct one.",
+   "The Scottish and Irish speakers keep their R: 'first', 'horse', 'years'. The English ones lose it: 'hawse', 'yeahs'.",
+   "'Sounds about right', 'Lucky for some', 'Oh, hi': very short dry comments from the side carry most of the humour."
+  ],
+  "speak": "Speak for 60 seconds: remember your first day in a job or school. Use 'nerve-wracking' and 'bright eyed and bushy tailed'."
+ },
+ {
+  "id": "li-331",
+  "day": 166,
+  "title": "Jason Leong: why Chinese ghosts are not scary (Malaysia)",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "comedy",
+  "mins": 4.2,
+  "media": {
+   "type": "youtube",
+   "yt": "vBODU-3T3QM",
+   "start": 0,
+   "end": 251
+  },
+  "source": {
+   "name": "Jason Leong, comedian's own channel (Chinese Ghosts Are Not Scary, March 2025)",
+   "page": "https://www.youtube.com/watch?v=vBODU-3T3QM",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "make a concession",
+    "meaning": "accept one point of the other side",
+    "ur": "رعایت دینا، ایک بات مان لینا"
+   },
+   {
+    "w": "the Hungry Ghost Festival",
+    "meaning": "a Chinese festival when families put out food for the dead",
+    "ur": "بھوکے بھوتوں کا تہوار"
+   },
+   {
+    "w": "mayhem",
+    "meaning": "wild disorder",
+    "ur": "افراتفری"
+   },
+   {
+    "w": "malnourished",
+    "meaning": "weak from lack of good food",
+    "ur": "غذائی قلت کا شکار"
+   },
+   {
+    "w": "seek revenge",
+    "meaning": "try to hurt someone who hurt you",
+    "ur": "بدلہ لینا"
+   },
+   {
+    "w": "on an empty stomach",
+    "meaning": "without having eaten",
+    "ur": "خالی پیٹ"
+   },
+   {
+    "w": "gastric",
+    "meaning": "Malaysian and Singaporean: stomach pain from acidity ('I got gastric')",
+    "ur": "معدے کی تکلیف"
+   },
+   {
+    "w": "char siu",
+    "meaning": "Chinese sweet roast pork",
+    "ur": "چینی بھنا سور کا گوشت"
+   },
+   {
+    "w": "maternal grandfather",
+    "meaning": "your mother's father",
+    "ur": "نانا"
+   },
+   {
+    "w": "dearly departed",
+    "meaning": "formal, polite: dead and loved",
+    "ur": "مرحوم و عزیز"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is his main idea?",
+    "options": [
+     "All ghosts should be feared",
+     "Doctors believe in ghosts",
+     "A ghost that needs food cannot be frightening"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he criticise about the food?",
+    "options": [
+     "It is too expensive",
+     "It is too plain and healthy",
+     "It is too hot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the last line tell us about the grandfather?",
+    "options": [
+     "He loved to gamble",
+     "He was a rich man",
+     "He was a good cook"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How old was he at his first festival?",
+    "answers": [
+     "seven",
+     "7"
+    ]
+   },
+   {
+    "q": "To which place did the family go? (one word)",
+    "answers": [
+     "Penang"
+    ]
+   },
+   {
+    "q": "What meal did the ghost forget in the morning?",
+    "answers": [
+     "breakfast"
+    ]
+   },
+   {
+    "q": "Which building did they burn in paper for him?",
+    "answers": [
+     "bungalow",
+     "a bungalow"
+    ]
+   },
+   {
+    "q": "How many paper maids did they burn? (number)",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "Which make of car did they burn in paper? (one word)",
+    "answers": [
+     "Mercedes",
+     "Mercedes-Benz"
+    ]
+   }
+  ],
+  "dictation": [
+   "As a man of science he does not believe in ghosts.",
+   "Ghosts from other countries can fight and break things.",
+   "The boy thought that it was his duty to finish the plate.",
+   "The family burns paper things so that the dead can use them.",
+   "A man with a kitchen should be able to cook for himself."
+  ],
+  "shadow": [
+   "I don't believe in ghosts, okay?",
+   "We have to feed our ghost.",
+   "I don't understand the logic.",
+   "What are you talking about?",
+   "Don't eat the food!",
+   "But wait a minute.",
+   "He'll probably gamble it all away."
+  ],
+  "summary": "A Malaysian comedian who trained as a doctor examines a tradition with the cold logic of science. If the dead must be fed, they must have a stomach, and if they have a stomach, they can suffer from hunger, low sugar and headaches. How can such a spirit frighten anybody? He imagines a gang of international ghosts on their way to an attack, held up by one friend who has skipped a meal. Then he remembers himself as a child at a table full of food that nobody was allowed to touch. The boy asks one sensible question after another about paper houses, servants and cars. The calm old woman has an answer that ends the discussion.",
+  "accent_notes": [
+   "The clearer half of the day: educated Malaysian English, slow and well built, with pauses for laughter. There is one mild swear word, and pork is mentioned as food.",
+   "In his acted voices he switches to local talk: 'I got gastric, low blood sugar, headache', 'No lah bro, cannot', 'cholesterol very high, later they get heart attack'. No 'is', no 'a', few endings.",
+   "'Lah' at the end of a phrase makes it friendly and final. 'Cannot' alone = 'that is not possible'.",
+   "The rhythm is even: each syllable has nearly the same length, as in Urdu. Final sounds are short: 'food', 'ghost' near 'ghos''.",
+   "He uses very formal English for fun: 'willing to make a concession', 'a fully functioning digestive system'. The gap between the words and the topic is the joke."
+  ],
+  "speak": "Speak for 60 seconds: examine a family custom with strict logic, in a friendly way. Use 'I don't understand the logic' and 'but wait a minute'."
+ },
+ {
+  "id": "li-332",
+  "day": 166,
+  "title": "Kenny Sebastian: a middle-class family in an expensive restaurant (India)",
+  "accent": "en-IN",
+  "level": "C1",
+  "kind": "comedy",
+  "mins": 6.6,
+  "media": {
+   "type": "youtube",
+   "yt": "TZgyeEE2hx4",
+   "start": 1,
+   "end": 397
+  },
+  "source": {
+   "name": "Kenny Sebastian, comedian's own channel (Middle Class Restaurant Problems, July 2015)",
+   "page": "https://www.youtube.com/watch?v=TZgyeEE2hx4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "on the same page",
+    "meaning": "Implied: agreeing or informed equally; here also the real page of the menu",
+    "ur": "ایک ہی بات پر متفق"
+   },
+   {
+    "w": "a privilege",
+    "meaning": "a special advantage",
+    "ur": "اعزاز، خصوصی حق"
+   },
+   {
+    "w": "not give a crap",
+    "meaning": "rude: not care at all",
+    "ur": "ذرا پروا نہ کرنا (بازاری)"
+   },
+   {
+    "w": "pissed off",
+    "meaning": "rude: angry",
+    "ur": "سخت ناراض (بازاری)"
+   },
+   {
+    "w": "gravy",
+    "meaning": "Indian English: a dish with sauce",
+    "ur": "سالن، شوربے والی ڈش"
+   },
+   {
+    "w": "it's on me",
+    "meaning": "Implied: I will pay",
+    "ur": "بل میں دوں گا"
+   },
+   {
+    "w": "parcel this",
+    "meaning": "Indian and Pakistani English: pack it to take home",
+    "ur": "پیک کر دیں"
+   },
+   {
+    "w": "sorted",
+    "meaning": "informal: arranged, solved",
+    "ur": "بندوبست ہو گیا"
+   },
+   {
+    "w": "a blazer",
+    "meaning": "a jacket that is not part of a suit",
+    "ur": "کوٹ، بلیزر"
+   },
+   {
+    "w": "poached eggs",
+    "meaning": "eggs cooked in water without the shell",
+    "ur": "پانی میں پکے انڈے"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the central contrast?",
+    "options": [
+     "Indian and Italian food",
+     "How rich and ordinary people behave in restaurants",
+     "Old and young cooks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do families like his not order dessert?",
+    "options": [
+     "They dislike sweets",
+     "The doctor forbids it",
+     "The same money buys far more ice cream outside"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do rich people like to do?",
+    "options": [
+     "Call the manager and ask for special things",
+     "Wash their own plates",
+     "Eat quickly and leave"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How much is one scoop of ice cream? (rupees)",
+    "answers": [
+     "150",
+     "one hundred and fifty",
+     "a hundred and fifty"
+    ]
+   },
+   {
+    "q": "Which cuisine does his mother love?",
+    "answers": [
+     "Chinese"
+    ]
+   },
+   {
+    "q": "How many gravies do they order on a crazy day? (number)",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "Which extra dish could they not finish?",
+    "answers": [
+     "noodles"
+    ]
+   },
+   {
+    "q": "What colour is the manager's jacket?",
+    "answers": [
+     "black"
+    ]
+   },
+   {
+    "q": "In how many minutes does the manager promise the tea? (number)",
+    "answers": [
+     "15",
+     "fifteen"
+    ]
+   }
+  ],
+  "dictation": [
+   "He invited his parents and wanted to pay himself.",
+   "There are too few menus, and the waiter chooses who may have one.",
+   "In an expensive place somebody asks every minute if you are happy.",
+   "The whole family works as a team to finish the food.",
+   "We know what we want before we leave the house."
+  ],
+  "shadow": [
+   "I took my parents out for a nice dinner",
+   "Are you having a good time?",
+   "We ordered dessert.",
+   "It's on me.",
+   "You don't waste food.",
+   "Tomorrow dinner is sorted.",
+   "I love managers.",
+   "Poor people hate choices"
+  ],
+  "summary": "An Indian comedian takes his parents to a place that they would never choose themselves. His father turns ordering into a school lesson, his mother dares to ask for one dish more. He then compares two worlds. In a cheap place the staff have no time for you, and in a costly one they will not leave you alone. People with little money thank God and go home, while people with a lot want to speak to somebody in charge. He plays every role himself: the lonely waiter, the proud manager, the guest who only wants a coffee. You will probably recognise your own relatives, because the jokes work in Lahore too.",
+  "accent_notes": [
+   "The hard half of the day: quick stage speech with acted voices and laughter over the ends of jokes. There is swearing and an insulting word for disabled people about a jacket, which you should never use.",
+   "South Indian city English: T and D are made with the tongue curled back, close to Urdu ٹ and ڈ, and the rhythm is even. You know this accent; use it to train your speed.",
+   "'No?' and 'na' ask for agreement: 'These rich people, no?'. 'Only' and 'itself' may stress the word before them in Indian English.",
+   "'One fried rice, one noodles, one gravy': numbers with dishes work as in Urdu orders. 'Tomorrow dinner' = tomorrow's dinner.",
+   "The manager voice is a false foreign accent: 'Hi man, I heard you had a problem'. He makes fun of the staff's 'English' for the rich."
+  ],
+  "speak": "Speak for 60 seconds: describe your family in a restaurant, with two different voices. Use 'it's on me' and 'parcel this'."
+ },
+ {
+  "id": "li-333",
+  "day": 167,
+  "title": "A Seventeenth-Century Story: four lines in a church book (a Filipino reader)",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "audiobook",
+  "mins": 6.2,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/notthatitmatters_1208_librivox/notthatitmatters_10_milne_64kb.mp3",
+   "start": 0,
+   "end": 372
+  },
+  "source": {
+   "name": "LibriVox (read by April Gonzales; A. A. Milne, Not That It Matters)",
+   "page": "https://librivox.org/not-that-it-matters-by-a-a-milne/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "a tombstone",
+    "meaning": "a stone on a grave with the name of the dead",
+    "ur": "کتبہ، قبر کا پتھر"
+   },
+   {
+    "w": "a parish register",
+    "meaning": "a church book of births, marriages and deaths",
+    "ur": "گرجے کا اندراجی رجسٹر"
+   },
+   {
+    "w": "till the field",
+    "meaning": "old: prepare the land for growing crops",
+    "ur": "کھیت جوتنا"
+   },
+   {
+    "w": "a cypher",
+    "meaning": "secret writing (also: cipher)",
+    "ur": "خفیہ تحریر"
+   },
+   {
+    "w": "a bachelor",
+    "meaning": "a man who has never married",
+    "ur": "غیر شادی شدہ مرد"
+   },
+   {
+    "w": "unconsecrated ground",
+    "meaning": "land not blessed by the church",
+    "ur": "غیر مقدس زمین"
+   },
+   {
+    "w": "well-to-do",
+    "meaning": "rich, comfortable",
+    "ur": "خوش حال"
+   },
+   {
+    "w": "of no standing",
+    "meaning": "without position in society",
+    "ur": "بے حیثیت"
+   },
+   {
+    "w": "taunt",
+    "meaning": "laugh at someone to make them angry",
+    "ur": "طعنہ دینا"
+   },
+   {
+    "w": "callous",
+    "meaning": "cruel and without feeling",
+    "ur": "سنگ دل"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the writer do with the four entries?",
+    "options": [
+     "He invents a story that could explain them",
+     "He proves a crime with documents",
+     "He corrects their dates"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Robert marry Mary, in this version?",
+    "options": [
+     "For love",
+     "To please her parents",
+     "For her money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How sure is the writer?",
+    "options": [
+     "Completely sure",
+     "Not sure at all; he only wonders",
+     "He says that it is a true police case"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which year did Mary marry John?",
+    "answers": [
+     "1681"
+    ]
+   },
+   {
+    "q": "How long did the marriage last? One ... (one word)",
+    "answers": [
+     "year"
+    ]
+   },
+   {
+    "q": "How many days after her second wedding did Mary die? (number)",
+    "answers": [
+     "one",
+     "1",
+     "a day"
+    ]
+   },
+   {
+    "q": "What was the first husband's first name?",
+    "answers": [
+     "John"
+    ]
+   },
+   {
+    "q": "What was Mary's family name before she married?",
+    "answers": [
+     "Field"
+    ]
+   },
+   {
+    "q": "How many entries are there in the register? (number)",
+    "answers": [
+     "four",
+     "4"
+    ]
+   }
+  ],
+  "dictation": [
+   "There were passions and pains in those lives",
+   "Yet sometimes the key is almost in our hands.",
+   "She was taken by a handsome face.",
+   "I cannot guess, but of this I am certain.",
+   "He was quite callous about it."
+  ],
+  "shadow": [
+   "There were no children of the marriage.",
+   "Well, what is the story?",
+   "But Mary loved Robert Cliff whole-heartedly",
+   "Did she kill her husband?",
+   "Whatever had been done had been worth doing for that.",
+   "Robert had never loved her.",
+   "Is that the story? I wonder."
+  ],
+  "transcript": "There is a story in every name in that first column of The Times--Births, Marriages, and Deaths--down which we glance each morning, but, unless the name is known to us, we do not bother about the stories of other people. They are those not very interesting people, our contemporaries. But in a country churchyard a name on an old tombstone will set us wondering a little. What sort of life came to an end there a hundred years ago?\n\nIn the parish register we shall find the whole history of them; when they were born, when they were married, how many children they had, when they died--a skeleton of their lives which we can clothe with our fancies and make living again. Simple lives, we make them, in that pleasant countryside; \"Man comes and tills the field and lies beneath\"; that is all. Simple work, simple pleasures, and a simple death.\n\nOf course we are wrong. There were passions and pains in those lives; tragedies perhaps. The tombstones and the registers say nothing of them; or, if they say it, it is in a cypher to which we have not the key. Yet sometimes the key is almost in our hands. Here is a story from the register of a village church--four entries only, but they hide a tragedy which with a little imagination we can almost piece together for ourselves.\n\nThe first entry is a marriage. John Meadowes of Littlehaw Manor, bachelor, took Mary Field to wife (both of this parish) on 7th November 1681.\n\nThere were no children of the marriage. Indeed, it only lasted a year. A year later, on 12th November 1682, John died and was buried.\n\nPoor Mary Meadowes was now alone at the Manor. We picture her sitting there in her loneliness, broken-hearted, refusing to be comforted. ...\n\nUntil we come to the third entry. John has only been in his grave a month, but here is the third entry, telling us that on 12th December 1682, Robert Cliff, bachelor, was married to Mary Meadowes, widow. It spoils our picture of her. ...\n\nAnd then the fourth entry. It is the fourth entry which reveals the tragedy, which makes us wonder what is the story hidden away in the parish register of Littlehaw--the mystery of Littlehaw Manor. For here is another death, the death of Mary Cliff, and Mary Cliff died on ... 13th December 1682.\n\nAnd she was buried in unconsecrated ground. For Mary Cliff (we must suppose) had killed herself. She had killed herself on the day after her marriage to her second husband.\n\nWell, what is the story? We shall have to make it up for ourselves. Here is my rendering of it. I have no means of finding out if it is the correct one, but it seems to fit itself within the facts as we know them.\n\nMary Field was the daughter of well-to-do parents, an only child, and the most desirable bride, from the worldly point of view, in the village. No wonder, then, that her parents' choice of a husband for her fell upon the most desirable bridegroom of the village--John Meadowes. The Fields' land adjoined Littlehaw Manor; one day the child of John and Mary would own it all. Let a marriage, then, be arranged.\n\nBut Mary loved Robert Cliff whole-heartedly --Robert, a man of no standing at all. A ridiculous notion, said her parents, but the silly girl would grow out of it. She was taken by a handsome face. Once she was safely wedded to John, she would forget her foolishness. John might not be handsome, but he was a solid, steady fellow; which was more--much more, as it turned out--than could be said for Robert.\n\nSo John and Mary married. But she still loved Robert. ...\n\nDid she kill her husband? Did she and Robert kill him together? Or did she only hasten his death by her neglect of him in some illness? Did she dare him to ride some devil of a horse which she knew he could not master; did she taunt him into some foolhardy feat; or did she deliberately kill him--with or without her lover's aid? I cannot guess, but of this I am certain. His death was on her conscience. Directly or indirectly she was responsible for it --or, at any rate, felt herself responsible for it. But she would not think of it too closely; she had room for only one thought in her mind. She was mistress of Littlehaw Manor now, and free to marry whom she wished. Free, at last, to marry Robert. Whatever had been done had been worth doing for that.\n\nSo she married him. And then--so I read the story--she discovered the truth. Robert had never loved her. He had wanted to marry the rich Miss Field, that was all. Still more, he had wanted to marry the rich Mrs. Meadowes. He was quite callous about it. She might as well know the truth now as later. It would save trouble in the future, if she knew.\n\nSo Mary killed herself. She had murdered John for nothing. Whatever her responsibility for John's death, in the bitterness of that discovery she would call it murder. She had a murder on her conscience for love's sake--and there was no love. What else to do but follow John? ...\n\nIs that the story? I wonder.",
+  "summary": "The author who later created Winnie-the-Pooh looks at a few dry lines in an old village book: a wedding, a funeral, another wedding and another funeral, all within thirteen months. The dates are enough to disturb him. Why would a widow marry again after a month, and die a day later? He builds an answer from an unwanted husband, a handsome lover, a large piece of land and a guilty heart. He never claims that he is right. The pleasure is in watching how a mind fills the gaps between facts. That is also a warning, because the four lines prove nothing about a real woman. Suicide and a possible murder are described without details.",
+  "accent_notes": [
+   "The clearer half of the day, although the text is C1. It mentions suicide and murder. The story begins within the first half minute.",
+   "The reader comes from Cavite in the Philippines, and she describes her English as British with a little American. Vowels are clear, and the rhythm is more even than in London.",
+   "Listen to TH, F and V: many Filipino speakers make them lightly, so 'three' may be near 'tree' and 'of' near 'op'. Check whether she does it.",
+   "She reads names and dates quickly: 'on 12th November 1682', 'Littlehaw Manor'. Write the four dates down, because the whole puzzle depends on them.",
+   "The questions form a series: 'Did she ...? Did she and Robert ...? Or did she ...?' The voice rises each time and falls on the last one."
+  ],
+  "speak": "Speak for 60 seconds: invent a story from three facts in an old document or photograph. Use 'I have no means of finding out' and 'I wonder'."
+ },
+ {
+  "id": "li-334",
+  "day": 167,
+  "title": "The Try Guys: macaroni and cheese without a recipe",
+  "accent": "en-US",
+  "level": "C1",
+  "kind": "vlog",
+  "mins": 5.6,
+  "media": {
+   "type": "youtube",
+   "yt": "DuMVJj6jBpA",
+   "start": 0,
+   "end": 335
+  },
+  "source": {
+   "name": "The Try Guys, creators' own channel (Mac & Cheese Without a Recipe, December 2021)",
+   "page": "https://www.youtube.com/watch?v=DuMVJj6jBpA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "mac and cheese",
+    "meaning": "pasta in cheese sauce, a favourite American dish",
+    "ur": "میکرونی اور پنیر"
+   },
+   {
+    "w": "a side",
+    "meaning": "short for side dish: food served next to the main dish",
+    "ur": "ساتھ کا پکوان"
+   },
+   {
+    "w": "from scratch",
+    "meaning": "Implied: from the very beginning, with raw ingredients",
+    "ur": "بالکل شروع سے"
+   },
+   {
+    "w": "worth its weight in gold",
+    "meaning": "Implied: extremely valuable",
+    "ur": "سونے کے مول"
+   },
+   {
+    "w": "low and slow",
+    "meaning": "barbecue phrase: at low heat for a long time",
+    "ur": "دھیمی آنچ پر دیر تک"
+   },
+   {
+    "w": "a staple",
+    "meaning": "a basic food that people eat all the time",
+    "ur": "بنیادی غذا"
+   },
+   {
+    "w": "bland",
+    "meaning": "without taste",
+    "ur": "پھیکا"
+   },
+   {
+    "w": "right off the bat",
+    "meaning": "from baseball. Implied: immediately",
+    "ur": "فوراً ہی، شروع میں"
+   },
+   {
+    "w": "a target on my back",
+    "meaning": "Implied: everyone wants to beat or criticise me",
+    "ur": "سب کے نشانے پر ہونا"
+   },
+   {
+    "w": "phony",
+    "meaning": "false; he plays on 'macaroni'",
+    "ur": "جعلی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What makes the contest difficult?",
+    "options": [
+     "They have no kitchen",
+     "They must cook for a hundred people",
+     "The cooks have no written instructions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the barbecue chef want?",
+    "options": [
+     "Good seasoning and nothing strange",
+     "A sweet dish",
+     "A low price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the running joke at the end?",
+    "options": [
+     "The colour of the pasta",
+     "The double meaning of 'balls'",
+     "The name of the judge's dog"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many days do they have? (number)",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "With whom did Kevin Bludso work in Texas as a child? His ... (one word)",
+    "answers": [
+     "grandmother",
+     "granny",
+     "grandma"
+    ]
+   },
+   {
+    "q": "In which year did he open his restaurant?",
+    "answers": [
+     "2008",
+     "08",
+     "'08"
+    ]
+   },
+   {
+    "q": "Which fruit goes with the pork belly?",
+    "answers": [
+     "pineapple"
+    ]
+   },
+   {
+    "q": "How many minutes are on the clock for the dough?",
+    "answers": [
+     "30",
+     "thirty"
+    ]
+   },
+   {
+    "q": "In what form will one of the dishes be pressed? A ... (one word)",
+    "answers": [
+     "waffle"
+    ]
+   }
+  ],
+  "dictation": [
+   "He apologises before the programme has really begun.",
+   "One of the judges has eaten this dish all his life.",
+   "In the South it belongs to every Sunday dinner.",
+   "One of them has written a cookbook, so people expect more of him.",
+   "He wants to hide his mistakes in a waffle."
+  ],
+  "shadow": [
+   "My pasta water's not boiling yet!",
+   "It was perfect yesterday!",
+   "Let's have a good time.",
+   "I know his life story, too",
+   "I just saved my life.",
+   "That's hilarious.",
+   "Here's my plan."
+  ],
+  "summary": "Four American friends who are not cooks try to make the nation's favourite comfort food from flour, cheese and hope. The judges are introduced first. Two comedians, a baking star and a famous barbecue master explain why this dish is serious, above all in Black and Southern families. Then each contestant presents an idea that is too clever: one with pork and fruit, one like a Mexican breakfast, one hidden in a waffle iron, and one that depends on a rude joke. The puns never stop. You can hear a real cultural lesson under the noise. The guest from Texas wants the food of his grandmother, well seasoned, and he has little patience for experiments.",
+  "accent_notes": [
+   "The hard half of the day: quick cuts, four hosts, a narrator and bleeped swearing. There is a long sexual joke about 'balls', and one dish uses bull testicles ('Rocky Mountain oysters').",
+   "Big K speaks the African American English of the South and Los Angeles: 'I'ma be on you' = I am going to watch you closely; 'I don't want no bland ass mac and cheese' = a strong 'no'.",
+   "Puns depend on sound: 'mac and sleaze', 'mac and phony', 'huevos mac-cheesos'. If a word sounds wrong, look for the food word behind it.",
+   "The young hosts say 'like', 'really' and 'gonna' in each sentence: 'that's really like cool and normal'. 'I'm gonna' is near 'I'mna'.",
+   "'I'm qualified to judge macaroni because, frankly, I'm black' is a joke about family tradition, said by the man himself. Implied: we grew up with this food."
+  ],
+  "speak": "Speak for 60 seconds: how must your family's most important dish be made, and what is forbidden? Use 'from scratch' and 'bland'."
+ },
+ {
+  "id": "li-335",
+  "day": 168,
+  "title": "Guess who? The Rings of Power cast play a quick game",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 5.2,
+  "media": {
+   "type": "youtube",
+   "yt": "sA9Lb-2i94M",
+   "start": 0,
+   "end": 311
+  },
+  "source": {
+   "name": "Amazon Prime Video UK & IE, official channel (Guess Who with the Rings of Power cast, November 2026)",
+   "page": "https://www.youtube.com/watch?v=sA9Lb-2i94M",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "guess who",
+    "meaning": "a game: ask yes-or-no questions to find a person",
+    "ur": "بوجھو کون"
+   },
+   {
+    "w": "a staff",
+    "meaning": "Here: a long stick carried by a wizard",
+    "ur": "عصا"
+   },
+   {
+    "w": "an elf",
+    "meaning": "in stories: a magical person, often tall and beautiful",
+    "ur": "پری زاد، ایلف"
+   },
+   {
+    "w": "a dwarf",
+    "meaning": "in stories: a short strong person who lives under mountains",
+    "ur": "بونا"
+   },
+   {
+    "w": "a scroll",
+    "meaning": "a long roll of paper with writing",
+    "ur": "طومار"
+   },
+   {
+    "w": "-esque",
+    "meaning": "ending: in the style of; 'human-esque' = like a human",
+    "ur": "کی طرز کا"
+   },
+   {
+    "w": "armour",
+    "meaning": "metal clothing for war",
+    "ur": "زرہ"
+   },
+   {
+    "w": "a hottie",
+    "meaning": "slang: a very attractive person",
+    "ur": "پرکشش شخص (بول چال)"
+   },
+   {
+    "w": "a signature line",
+    "meaning": "the sentence that everyone connects with a character",
+    "ur": "مشہور جملہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "How is the game played?",
+    "options": [
+     "Players draw pictures",
+     "A player asks about a character whose picture only the others may see",
+     "Players sing songs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is one partner 'a nightmare' to play with?",
+    "options": [
+     "He always believes that his character is a good one",
+     "He always leaves early",
+     "He speaks too quietly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What keeps going wrong with the cards?",
+    "options": [
+     "They are wet",
+     "They are lost",
+     "They are held upside down"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which character does Charlie Vickers play?",
+    "answers": [
+     "Sauron"
+    ]
+   },
+   {
+    "q": "Who carries a staff and is the first answer? (name)",
+    "answers": [
+     "Gandalf"
+    ]
+   },
+   {
+    "q": "What does Elrond love, according to the game? (one word)",
+    "answers": [
+     "scrolls",
+     "scroll",
+     "a scroll"
+    ]
+   },
+   {
+    "q": "Who is the married elf in the game? (name)",
+    "answers": [
+     "Galadriel"
+    ]
+   },
+   {
+    "q": "Which prince of the dwarves is guessed? (name)",
+    "answers": [
+     "Durin"
+    ]
+   },
+   {
+    "q": "What does the last monster have, perhaps, according to Tolkien? (one word)",
+    "answers": [
+     "wings"
+    ]
+   }
+  ],
+  "dictation": [
+   "He warns the others that he will need help.",
+   "Somebody has already seen the card by mistake.",
+   "She has a husband, but nobody has seen him for a while.",
+   "He is on the good side, but he has to fight with himself.",
+   "They ask him to say a very famous line."
+  ],
+  "shadow": [
+   "I'm going to need a lot of help.",
+   "Am I tall?",
+   "It's a hard one.",
+   "Not sure about pastry.",
+   "It's upside down.",
+   "How dare you.",
+   "You shall not pass."
+  ],
+  "summary": "Actors from an expensive fantasy series sit in pairs and try to find out who they are. The rules allow only simple questions, and so you hear the same pattern dozens of times: am I tall, am I good, am I evil, do I fight? The fun lies in the answers. A hero is described as mostly good, a wife as sort of married, and nobody can agree whether a certain monster has wings, because the author of the books was not clear. Pictures are held the wrong way round, and one player sees too much. If you do not know the stories, treat the strange names as noise and follow the questions.",
+  "accent_notes": [
+   "The clearer half of the day: short questions and answers, but several players and accents change without warning.",
+   "Charlie Vickers is Australian. 'Scissors, paper, rock' is the usual Australian order; the British say 'rock, paper, scissors' or 'paper, scissors, stone'.",
+   "'Am I' is nearly one syllable, 'my', at speed: 'Am I an elf?' near 'mai an elf?'. Train your ear for this small word.",
+   "Unclear answers are the joke: 'Yes-ish', 'Ultimately, yes', 'Well, it depends', 'sort of human-esque'.",
+   "'I feel like I'm about to throw up': Implied, I am very nervous. 'You shall not pass' is Gandalf's old, formal 'you cannot go through'."
+  ],
+  "speak": "Speak for 60 seconds: play the game alone with a famous person: ask ten yes-or-no questions and answer them. Use '-ish' and 'it depends'."
+ },
+ {
+  "id": "li-336",
+  "day": 168,
+  "title": "Patrick Salvador: a haircut, a plane and a phone call (Uganda)",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "comedy",
+  "mins": 6.3,
+  "media": {
+   "type": "youtube",
+   "yt": "n49mQRfbrXA",
+   "start": 21,
+   "end": 398
+  },
+  "source": {
+   "name": "Churchill Television, official comedy channel, Kenya (Patrick Salvador, January 2023)",
+   "page": "https://www.youtube.com/watch?v=n49mQRfbrXA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a shilling",
+    "meaning": "the money of Kenya, Uganda and Tanzania",
+    "ur": "شلنگ"
+   },
+   {
+    "w": "learn the hard way",
+    "meaning": "Implied: learn through a bad experience",
+    "ur": "ٹھوکر کھا کر سیکھنا"
+   },
+   {
+    "w": "resurface",
+    "meaning": "come back into view",
+    "ur": "دوبارہ ابھرنا"
+   },
+   {
+    "w": "the incumbent",
+    "meaning": "the person who holds an office now",
+    "ur": "موجودہ عہدے دار"
+   },
+   {
+    "w": "an upcoming comedian",
+    "meaning": "East African and others: new but rising (UK: up-and-coming)",
+    "ur": "ابھرتا ہوا مزاح نگار"
+   },
+   {
+    "w": "turbulence",
+    "meaning": "rough movement of a plane in the air",
+    "ur": "جہاز کے جھٹکے"
+   },
+   {
+    "w": "exaggerate",
+    "meaning": "make something sound bigger than it is",
+    "ur": "مبالغہ کرنا"
+   },
+   {
+    "w": "the tarmac",
+    "meaning": "the hard surface of an airport",
+    "ur": "رن وے کی پکی سطح"
+   },
+   {
+    "w": "we are finished",
+    "meaning": "African English: there is no hope for us",
+    "ur": "ہم تو گئے"
+   },
+   {
+    "w": "disembark",
+    "meaning": "formal: get off a plane or ship",
+    "ur": "جہاز سے اترنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why was the haircut a shock?",
+    "options": [
+     "He forgot to change the price into his own money",
+     "The barber cut too much",
+     "He had to wait all day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did he know that the flight was in real danger?",
+    "options": [
+     "When the lights went out",
+     "When the calm foreigner spoke like a local",
+     "When the pilot jumped"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is funny about the call to his father?",
+    "options": [
+     "The father cries loudly",
+     "The father is on the same plane",
+     "The father answers with no feeling at all"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What was the price of one haircut in Kenyan shillings?",
+    "answers": [
+     "1500",
+     "1,500",
+     "fifteen hundred",
+     "one thousand five hundred"
+    ]
+   },
+   {
+    "q": "How many Ugandan shillings are in one Kenyan shilling?",
+    "answers": [
+     "33",
+     "thirty-three"
+    ]
+   },
+   {
+    "q": "Whose hair did he also pay for? His ... (one word)",
+    "answers": [
+     "manager",
+     "manager's"
+    ]
+   },
+   {
+    "q": "How many minutes should the flight have taken?",
+    "answers": [
+     "45",
+     "forty-five"
+    ]
+   },
+   {
+    "q": "Above which city did the plane fly in circles?",
+    "answers": [
+     "Lagos"
+    ]
+   },
+   {
+    "q": "Whom did the girl call? Her ... (one word)",
+    "answers": [
+     "mother",
+     "mum",
+     "mom",
+     "parents"
+    ]
+   }
+  ],
+  "dictation": [
+   "He did the sum in his head only when he was in the car.",
+   "In his country everybody knows the winner before the vote.",
+   "The men there praise a woman in capital letters.",
+   "The pilot began a sentence and never finished it.",
+   "He decided to ring his father as well."
+  ],
+  "shadow": [
+   "I learned the hard way",
+   "Your beauty can save our economy",
+   "I was still an upcoming comedian",
+   "What do you think is happening?",
+   "My brother, I also don't know",
+   "We are finished",
+   "I just called to say that I love you",
+   "I'm aware"
+  ],
+  "summary": "In front of a Kenyan audience a Ugandan comedian begins with money. He agrees to a price that sounds small, and his brain does the sum too late. After a few careful lines about presidents who never change and about Nigerian men who flirt like poets, he comes to his main story. He is young, proud of his plane ticket, and suddenly in rough air. A calm foreign passenger comforts everyone until he too loses hope. The pilot starts announcements and does not end them, a girl says goodbye to her mother, and our hero tries the same with his own father. The two-word reply is perfect. Anyone with an unemotional parent will laugh.",
+  "accent_notes": [
+   "The hard half of the day: Ugandan stage English with acted Nigerian and British voices. There are jokes about nationality, politics and religion, and about fear in a plane. Nobody is hurt.",
+   "L and R can come close or change places in Ugandan speech, and an extra vowel may follow a consonant. Each syllable is nearly equal: 'tur-bu-lence', 'e-co-no-my'.",
+   "The Nigerian voice is deeper and slower, with full vowels: 'My sister, your beauty can save our economy', 'My brother, I also don't know'.",
+   "'I also don't know' = 'I don't know either'. 'He said one five' = 1,500. 'Cutting of hair' = a haircut.",
+   "Timing is everything: he leaves a long gap in the phone call before 'I'm aware'. Do not fill the silence yourself; in English comedy the pause is a sentence."
+  ],
+  "speak": "Speak for 60 seconds: tell a travel story in which everything seemed lost, with a calm ending. Use 'I learned the hard way' and one long pause."
+ }
+]

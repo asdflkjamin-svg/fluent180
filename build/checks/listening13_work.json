@@ -1,0 +1,4279 @@
+[
+ {
+  "id": "li-337",
+  "day": 169,
+  "title": "Breaking news: 'There's our tornado on the ground'",
+  "accent": "en-US",
+  "level": "C1",
+  "kind": "news",
+  "mins": 8.7,
+  "media": {
+   "type": "youtube",
+   "yt": "G3Jyqy7qhsQ",
+   "start": 0,
+   "end": 521
+  },
+  "source": {
+   "name": "James Spann (ABC 33/40 television, Alabama, 16 December 2000)",
+   "page": "https://www.youtube.com/watch?v=G3Jyqy7qhsQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "on the ground",
+    "meaning": "literal. Of a tornado: it has reached the land and is doing damage",
+    "ur": "زمین کو چھو چکا (بگولا)"
+   },
+   {
+    "w": "take cover",
+    "meaning": "go quickly to a place where you are protected",
+    "ur": "پناہ لینا"
+   },
+   {
+    "w": "sizable",
+    "meaning": "quite large",
+    "ur": "خاصا بڑا"
+   },
+   {
+    "w": "I can't stress the urgency",
+    "meaning": "I cannot say strongly enough that you must act now",
+    "ur": "معاملہ انتہائی فوری ہے"
+   },
+   {
+    "w": "pan / tilt / zoom",
+    "meaning": "move a camera sideways / up and down / nearer",
+    "ur": "کیمرا گھمانا، جھکانا، قریب لانا"
+   },
+   {
+    "w": "key me in",
+    "meaning": "television: put the picture of me on top of another picture",
+    "ur": "تصویر پر میرا عکس لگانا"
+   },
+   {
+    "w": "structural damage",
+    "meaning": "damage to the walls, roof or frame of buildings",
+    "ur": "عمارتی ڈھانچے کو نقصان"
+   },
+   {
+    "w": "a spotter",
+    "meaning": "a trained person who watches for storms and reports them",
+    "ur": "طوفان پر نظر رکھنے والا"
+   },
+   {
+    "w": "pelt",
+    "meaning": "hit hard and again and again (rain, stones)",
+    "ur": "زور سے برسنا"
+   },
+   {
+    "w": "fool around",
+    "meaning": "informal: waste time, not be serious",
+    "ur": "وقت ضائع کرنا، مذاق میں لینا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What are the presenters doing at the same time?",
+    "options": [
+     "Interviewing people who have lost their houses",
+     "Describing a storm that ended the day before",
+     "Warning people in danger and directing their own camera operator"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is this broadcast special for the station?",
+    "options": [
+     "It is the first time they have warned anyone",
+     "It is the first time they have caught a live tornado with their tower camera",
+     "It is their last programme"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens to the camera picture near the end?",
+    "options": [
+     "It is lost, so they must use the radar",
+     "It becomes much clearer",
+     "It is moved to a helicopter"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which city is the storm passing? (name)",
+    "answers": [
+     "Tuscaloosa"
+    ]
+   },
+   {
+    "q": "According to the first report, how many miles south of the city is it?",
+    "answers": [
+     "ten",
+     "10",
+     "10 miles",
+     "ten miles"
+    ]
+   },
+   {
+    "q": "Which US highway do they name again and again? (number)",
+    "answers": [
+     "82",
+     "eighty-two",
+     "US 82",
+     "Highway 82"
+    ]
+   },
+   {
+    "q": "Which large supermarket does he use to show the place? (name)",
+    "answers": [
+     "Walmart",
+     "Wal-Mart",
+     "Walmart Supercenter",
+     "the Walmart"
+    ]
+   },
+   {
+    "q": "In which direction is the tornado moving? (one word)",
+    "answers": [
+     "northeast",
+     "north-east",
+     "north east"
+    ]
+   },
+   {
+    "q": "What hits the tower camera just before the picture goes? Sheets of ... (one word)",
+    "answers": [
+     "rain"
+    ]
+   },
+   {
+    "q": "Do they know of any injuries at that point? (yes or no)",
+    "answers": [
+     "no"
+    ]
+   }
+  ],
+  "dictation": [
+   "Go to a safe place now and do not wait to see it yourself.",
+   "He uses roads and shops so that people can find themselves on the map.",
+   "The camera shakes, turns, and then shows nothing at all.",
+   "There is a lot of damage, but nobody knows yet about injuries.",
+   "The same warning is repeated because new viewers join every second."
+  ],
+  "shadow": [
+   "There's our tornado on the ground.",
+   "Take cover immediately if you're watching this.",
+   "Do not wait on this storm.",
+   "That is coming right at you.",
+   "You're looking at a live tornado.",
+   "This is a fairly sizable tornado.",
+   "The worst is over.",
+   "Don't fool around with this."
+  ],
+  "summary": "A television studio in the American South is on the air when one of its own cameras, high on a tower, finds a dark column moving towards the city. For nearly nine minutes the presenters must do three jobs at once: order people to protect themselves, explain where the danger will be next, and shout instructions to a colleague who controls the picture. Nobody has a script. Sentences break, start again and overlap. The weatherman walks in front of the image and points at roads, a shopping centre and housing areas that local people know. Then the storm reaches the tower itself, the screen dies, and only the radar and calm voices are left to guide the viewers.",
+  "accent_notes": [
+   "The hard half of the day: real live television, several people talking over one another. Warning: this storm killed eleven people in the city. No injuries are shown or described.",
+   "Alabama speech: the I sound often loses its second half, so listen to 'right', 'live', 'Skyland' and 'Highway'. They may be near 'raht', 'lahv', 'Skahland' and 'hahway'.",
+   "'Wait on this storm' = wait for it. In standard British English 'wait on' means serve someone at table; in the South it is normal for 'wait for'.",
+   "'You want to be in a safe place' is not about wishes. Implied: you must. American officials soften orders in this way, and then drop the softness: 'go to a safe place immediately'.",
+   "Direction phrases are packed together: 'right down in through here', 'out here', 'coming up in this general direction'. The small words show movement of the hand, not exact positions.",
+   "Two audiences: loud, full sentences are for viewers; short orders such as 'zoom out, please' and 'back to the left' are for the operator. Separate the two and the noise becomes clear."
+  ],
+  "speak": "Speak for two minutes: should television show live pictures of a disaster while people are still in danger? Argue for a clear position, answer the strongest point against you, and use 'I can't stress the urgency' and 'take cover'."
+ },
+ {
+  "id": "li-338",
+  "day": 169,
+  "title": "After the hurricane: 'Everybody lose', a Jamaican village",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "news",
+  "mins": 4.0,
+  "media": {
+   "type": "youtube",
+   "yt": "giVaYKygFDc",
+   "start": 0,
+   "end": 240
+  },
+  "source": {
+   "name": "Television Jamaica (TVJ News, Parottee, St Elizabeth, June 2026)",
+   "page": "https://www.youtube.com/watch?v=giVaYKygFDc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "in limbo",
+    "meaning": "waiting, with nothing decided",
+    "ur": "غیر یقینی حالت میں، لٹکے ہوئے"
+   },
+   {
+    "w": "shore up",
+    "meaning": "literal: support a wall. Here: make stronger",
+    "ur": "مضبوط کرنا، سہارا دینا"
+   },
+   {
+    "w": "wipe off the map",
+    "meaning": "Implied: destroy completely",
+    "ur": "صفحۂ ہستی سے مٹا دینا"
+   },
+   {
+    "w": "a raw deal",
+    "meaning": "informal: unfair treatment, bad luck",
+    "ur": "ناانصافی، برا سلوک"
+   },
+   {
+    "w": "a vendor",
+    "meaning": "a person who sells things, often in the street",
+    "ur": "پھیری والا، دکاندار"
+   },
+   {
+    "w": "credit you",
+    "meaning": "Jamaican and older use: let you take goods now and pay later",
+    "ur": "ادھار دینا"
+   },
+   {
+    "w": "fisherman them",
+    "meaning": "Jamaican: the fishermen ('them' after a noun makes it plural)",
+    "ur": "مچھیرے (جمع)"
+   },
+   {
+    "w": "cave in",
+    "meaning": "fall down or inwards",
+    "ur": "دھنس جانا، گر جانا"
+   },
+   {
+    "w": "fret",
+    "meaning": "worry, be anxious",
+    "ur": "فکر کرنا، پریشان ہونا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the main point of the report?",
+    "options": [
+     "The village has been rebuilt quickly",
+     "Seven months later, people still cannot live or work normally",
+     "The storm did little damage"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why must a fish seller buy fish even in the slow season?",
+    "options": [
+     "Because fish is cheaper then",
+     "Because the law says so",
+     "Otherwise the fishermen may refuse to sell to her at Christmas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why can some families not simply rebuild?",
+    "options": [
+     "They have no money, and some have lost the land itself",
+     "They do not want to return to the sea",
+     "They are waiting for a wedding"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How strong was the hurricane? Category ... (number)",
+    "answers": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "How many freezers of fish did the seller lose?",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "What other business does she have? (two words)",
+    "answers": [
+     "boat tour",
+     "boat tours",
+     "a boat tour",
+     "boat trips"
+    ]
+   },
+   {
+    "q": "How many doors did one resident lose?",
+    "answers": [
+     "five",
+     "5"
+    ]
+   },
+   {
+    "q": "The house of Austin Williams was caught between a pond and what? (two words)",
+    "answers": [
+     "Caribbean Sea",
+     "the Caribbean Sea",
+     "the sea"
+    ]
+   },
+   {
+    "q": "Where is one resident still living, together with a family of four? (two words)",
+    "answers": [
+     "community centre",
+     "community center",
+     "the community centre",
+     "a shelter",
+     "the shelter"
+    ]
+   }
+  ],
+  "dictation": [
+   "Rich people and poor people lost their things in the same night.",
+   "The price of fish went up because the fishermen had to find money again.",
+   "A friend with a working boat takes her customers for her.",
+   "The old house is still standing in salt water.",
+   "Some want to leave, but they have nowhere to go and no money."
+  ],
+  "shadow": [
+   "Everybody lose.",
+   "I lose two freezer of fish.",
+   "When the sale is slow",
+   "I used to do boat tour also.",
+   "The other house is totally destroyed.",
+   "I am fretting"
+  ],
+  "summary": "Newspapers leave a disaster after a week; the people who live there cannot. This short report goes back to a fishing community in the south-west of Jamaica more than half a year after a giant storm. A seller of fish counts what the electricity cut and the wind took from her, and explains how trust works between her and the boats. An older man shows the place where he used to sleep, now part of a lake. Others tell us about broken windows, a fallen floor and nights in a public building. The journalist speaks smooth news English. The villagers answer in their own rich language, and the feeling needs no translation, although the grammar might.",
+  "accent_notes": [
+   "The reporter is the easy half: Jamaican Standard English, clear and even. The villagers mix it with Patois. Listen first for the reporter's sentence, because it tells you what the next speaker will say.",
+   "Verbs do not change for the past: 'Everybody lose', 'the flooring cave in', 'I lose about four windows'. The time comes from the story, not from an -ed ending.",
+   "Plural by 'them': 'the fisherman them' = the fishermen. After a number the S may be absent: 'two freezer of fish', 'a thousand pound'.",
+   "TH becomes T or D: 'the' is near 'di', 'them' near 'dem', 'things' near 'tings'. 'Not going to' may shrink to 'not gonna'.",
+   "The rhythm gives small words more weight than British English does, so 'of' and 'to' are easier to hear, but the end of a word may be missing: 'wind and door' is probably 'window and door'.",
+   "'By the grace of God' and 'only him can cover us' are everyday faith. Implied: no office or company has come to help."
+  ],
+  "speak": "Speak for two minutes: after a storm like this, should the government pay people to move away from the coast, or pay to protect their village? Give two reasons, one objection and your answer to it. Use 'in limbo' and 'a raw deal'."
+ },
+ {
+  "id": "li-339",
+  "day": 170,
+  "title": "Heated interview: Bilawal Bhutto Zardari on war and water",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 9.3,
+  "media": {
+   "type": "youtube",
+   "yt": "cEd6UrkDM5I",
+   "start": 0,
+   "end": 560
+  },
+  "source": {
+   "name": "Sky News (Bilawal Bhutto Zardari, London, June 2025)",
+   "page": "https://www.youtube.com/watch?v=cEd6UrkDM5I",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a stalemate",
+    "meaning": "a situation in which neither side can win or move",
+    "ur": "تعطل، بند گلی"
+   },
+   {
+    "w": "restrained",
+    "meaning": "calm and controlled, not doing too much",
+    "ur": "ضبط سے کام لینے والا"
+   },
+   {
+    "w": "a treaty",
+    "meaning": "a formal agreement between countries",
+    "ur": "معاہدہ"
+   },
+   {
+    "w": "weaponise",
+    "meaning": "use something ordinary as a weapon",
+    "ur": "ہتھیار کے طور پر استعمال کرنا"
+   },
+   {
+    "w": "set a precedent",
+    "meaning": "do something first, so that others may copy it later",
+    "ur": "مثال قائم کرنا"
+   },
+   {
+    "w": "a ceasefire",
+    "meaning": "an agreement to stop shooting",
+    "ur": "جنگ بندی"
+   },
+   {
+    "w": "tenable",
+    "meaning": "that can be defended or continued",
+    "ur": "قابلِ دفاع، قابلِ قبول"
+   },
+   {
+    "w": "hold in abeyance",
+    "meaning": "formal: stop for a time, neither ending nor continuing",
+    "ur": "عارضی طور پر معطل رکھنا"
+   },
+   {
+    "w": "agrarian",
+    "meaning": "depending on farming",
+    "ur": "زرعی"
+   },
+   {
+    "w": "indigenous",
+    "meaning": "Here: from inside that country",
+    "ur": "مقامی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does he say his delegation wants from other countries?",
+    "options": [
+     "Help in bringing both sides to talks",
+     "New weapons for his country",
+     "Permission to end all treaties"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he answer the question about stopping armed groups?",
+    "options": [
+     "He refuses to say anything",
+     "He agrees that nothing has been done",
+     "He says that his country has acted against them, and that this attack was not its work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the presenter do the job?",
+    "options": [
+     "By agreeing with everything",
+     "By asking for specific answers and reminding viewers that the other side is not there",
+     "By reading a speech"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many days did the recent conflict last?",
+    "answers": [
+     "five",
+     "5",
+     "5 days",
+     "five days"
+    ]
+   },
+   {
+    "q": "How many million people, he says, depend on that water?",
+    "answers": [
+     "240",
+     "240 million",
+     "two hundred and forty"
+    ]
+   },
+   {
+    "q": "Since which year has the treaty existed?",
+    "answers": [
+     "1960"
+    ]
+   },
+   {
+    "q": "How long a delay in the water can kill a crop? (two words)",
+    "answers": [
+     "a week",
+     "one week",
+     "a week's delay",
+     "week"
+    ]
+   },
+   {
+    "q": "Which president, in his view, deserves credit for the ceasefire?",
+    "answers": [
+     "Trump",
+     "President Trump",
+     "Donald Trump"
+    ]
+   },
+   {
+    "q": "From the grey list to which colour of list did his country move while he was a minister?",
+    "answers": [
+     "white",
+     "the white list",
+     "white list"
+    ]
+   }
+  ],
+  "dictation": [
+   "The two neighbours are further apart than they have ever been.",
+   "The water has not stopped, but it can be made to arrive late.",
+   "He says that the fighting has ended, but that this is not yet peace.",
+   "The presenter wants to know if more can be done.",
+   "Without talks, any new attack could mean another war."
+  ],
+  "shadow": [
+   "We can't weaponize water.",
+   "We believe there no military solution",
+   "That's not a tenable situation.",
+   "The water hasn't stopped flowing.",
+   "Can more be done though?",
+   "I can't explain why India won't admit the truth.",
+   "What's his name?",
+   "Where did he come from?"
+  ],
+  "summary": "A former foreign minister of Pakistan is on a tour of several capitals after a short war with the country next door. In a London studio he puts his government's case: the fighting has stopped, yet the reasons for it remain, and a shared river system has become part of the quarrel. The presenter is polite but does not let him choose the subject for long. What about the armed groups? What did the American congressman say? Who really made the peace? He answers quickly, corrects a word, and then attacks with a chain of questions of his own. You are hearing one side of a bitter dispute, so listen both to the claims and to how he builds them.",
+  "accent_notes": [
+   "The clearer half of the day, and an accent close to home: educated Pakistani English, shaped by schools abroad and by Oxford. Notice how little he needs to change in order to be fully understood on British television.",
+   "He fills thinking time with 'uh', 'sort of', 'having said that' and 'first of all'. The last two are useful for you in the speaking test; the first two should be used less.",
+   "Listen for T and D made a little further back than in British English, as in 'treaty', 'attack' and 'dialogue', and for W and V in 'water', 'war' and 'violation'.",
+   "The presenter's polite attacks: 'let's just be really specific', 'can more be done, though?'. Implied: you have not answered me.",
+   "The rhetorical chain near the middle: 'What's his name?', 'Where did he come from?', 'which town, which border crossing?' That is a debating method, not a request for information.",
+   "Contested politics: these are one politician's claims about a conflict, not established facts. The presenter says this, too. The clip stops before a question about domestic politics."
+  ],
+  "speak": "Speak for two minutes: can a shared river bring two enemies to the table, or does it always become a weapon? Take a side, give one example, answer one objection. Use 'having said that' and 'set a precedent'."
+ },
+ {
+  "id": "li-340",
+  "day": 170,
+  "title": "Heated debate: who should pay? A tax argument in New Zealand",
+  "accent": "en-NZ",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 9.3,
+  "media": {
+   "type": "youtube",
+   "yt": "NQX1h4RIWa0",
+   "start": 0,
+   "end": 559
+  },
+  "source": {
+   "name": "Newshub Nation, New Zealand (David Seymour and Chlöe Swarbrick, April 2023)",
+   "page": "https://www.youtube.com/watch?v=NQX1h4RIWa0",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "carry the can",
+    "meaning": "informal: take the responsibility or cost for others",
+    "ur": "دوسروں کا بوجھ اٹھانا"
+   },
+   {
+    "w": "a superannuitant",
+    "meaning": "New Zealand: an old person who receives a state pension",
+    "ur": "پنشن یافتہ بزرگ"
+   },
+   {
+    "w": "wealth hoarding",
+    "meaning": "keeping a lot of money without using it",
+    "ur": "دولت جمع کر کے رکھنا"
+   },
+   {
+    "w": "aggrieved",
+    "meaning": "angry because you feel unfairly treated",
+    "ur": "دل میں شکایت رکھنے والا"
+   },
+   {
+    "w": "imputed rent",
+    "meaning": "economics: the rent a house owner would pay to himself, counted as income",
+    "ur": "فرضی کرایہ"
+   },
+   {
+    "w": "capital gains tax",
+    "meaning": "tax on the profit when you sell something for more than you paid",
+    "ur": "سرمائے کے نفع پر ٹیکس"
+   },
+   {
+    "w": "asset rich",
+    "meaning": "owning valuable things, but perhaps with little cash",
+    "ur": "جائیداد والا مگر نقدی کم"
+   },
+   {
+    "w": "be softened up",
+    "meaning": "informal: be prepared slowly for something unpleasant",
+    "ur": "آہستہ آہستہ راضی کیا جانا"
+   },
+   {
+    "w": "nuanced",
+    "meaning": "careful about small differences, not black and white",
+    "ur": "باریک بینی والا"
+   },
+   {
+    "w": "an outlier",
+    "meaning": "a thing very different from the rest of the group",
+    "ur": "سب سے الگ، مستثنیٰ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "On what one point do the two politicians agree?",
+    "options": [
+     "Taxes should be doubled",
+     "The report should be thrown away",
+     "The present system is unfair, but for opposite reasons"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does the man doubt the report?",
+    "options": [
+     "It counts paper increases in value as if they were income",
+     "It was written by his enemies",
+     "It is too short"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the woman want?",
+    "options": [
+     "Lower taxes for the richest",
+     "A small yearly tax on large fortunes, to pay for public needs",
+     "No public services"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "What part of the people, he says, pays no income tax? (two words)",
+    "answers": [
+     "a third",
+     "one third",
+     "third"
+    ]
+   },
+   {
+    "q": "How many families did the study look at?",
+    "answers": [
+     "311",
+     "three hundred and eleven"
+    ]
+   },
+   {
+    "q": "How many billion dollars do these families hold?",
+    "answers": [
+     "85",
+     "eighty-five",
+     "85 billion"
+    ]
+   },
+   {
+    "q": "What was the rate of the wealth tax her party proposed in 2020? (per cent)",
+    "answers": [
+     "1",
+     "one",
+     "1%",
+     "one per cent",
+     "one percent"
+    ]
+   },
+   {
+    "q": "What was a retired couple told they could get? A reverse ... (one word)",
+    "answers": [
+     "mortgage"
+    ]
+   },
+   {
+    "q": "From 18 billion, to how many billion did spending on health rise?",
+    "answers": [
+     "28",
+     "twenty-eight",
+     "28 billion"
+    ]
+   },
+   {
+    "q": "Countries from which part of Europe does she praise? (one word)",
+    "answers": [
+     "Nordic",
+     "the Nordic countries",
+     "Scandinavia"
+    ]
+   }
+  ],
+  "dictation": [
+   "Nurses and teachers seem to pay a higher share than the richest people.",
+   "A house can gain value on paper and lose it again the next year.",
+   "She is careful to say that she is not announcing a new policy.",
+   "He asks what the country has received for the extra money.",
+   "Almost every developed country already has a tax of this kind."
+  ],
+  "shadow": [
+   "Is the tax system fair in this country?",
+   "It's just a matter of political willpower.",
+   "Nobody's doing that.",
+   "It is a good point.",
+   "I'm going to be really clear.",
+   "What are we getting for an extra 10 billion in health care?",
+   "We've tried that.",
+   "It is fundamentally unfair."
+  ],
+  "summary": "Same question, two opposite answers. A New Zealand programme asks two rising politicians whether taxes in their country are just. He speaks for people who earn well and feel that they pay for everybody else, and he takes a new official report apart with examples about ordinary houses. She speaks at great speed and says that the same report proves what citizens have felt for years: money grows for those who already have it, while hospitals and schools go short. Neither shouts. The heat is in the choice of words, in the numbers they pick, and in the way each one calls the other 'selective' without quite saying 'dishonest'. The presenter tries hard to keep the subject simple.",
+  "accent_notes": [
+   "The hard half of the day: fast New Zealand speech with economic vocabulary. First listen only for numbers, then for 'but', 'actually' and 'the other thing', which show where each argument turns.",
+   "The New Zealand short E is high, so 'wealth', 'debt' and 'effective' may sound near 'wilth', 'dibt' and 'iffictive'. The short I is a weak central sound: 'think' is near 'thunk', 'million' near 'mullion'.",
+   "'Fair' and 'fear' can be the same for many New Zealanders. Here 'fair' is the key word of the debate, so the topic helps you.",
+   "She joins clauses with 'and what that means actually' and 'and even more so than that' and hardly stops for breath. Do not look for the end of the sentence; take each idea as it comes.",
+   "Polite weapons: 'I just make the point that', 'I suspect they regret it', 'I would argue'. Implied: you are wrong. 'It is a good point' from the presenter means: now let her answer.",
+   "'Kiwis' are New Zealanders, not birds or fruit. 'IRD' is the tax office, 'the Greens' her party, 'CGT' capital gains tax."
+  ],
+  "speak": "Speak for two minutes on the question of the programme: is it fair that people who own a lot pay more? Give your opinion, one number or example, the best argument of the other side and your reply. Use 'carry the can' and 'an outlier'."
+ },
+ {
+  "id": "li-341",
+  "day": 171,
+  "title": "Inquiry: 'I didn't ask you if you have an answer'",
+  "accent": "en-ZA",
+  "level": "C1",
+  "kind": "news",
+  "mins": 5.6,
+  "media": {
+   "type": "youtube",
+   "yt": "cy4h5mQX1Ag",
+   "start": 0,
+   "end": 335
+  },
+  "source": {
+   "name": "eNCA (Madlanga Commission of Inquiry, South Africa, November 2026)",
+   "page": "https://www.youtube.com/watch?v=cy4h5mQX1Ag",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a commission of inquiry",
+    "meaning": "an official group that investigates a public problem",
+    "ur": "تحقیقاتی کمیشن"
+   },
+   {
+    "w": "a bumpy start",
+    "meaning": "Implied: a beginning with many problems",
+    "ur": "ناہموار آغاز"
+   },
+   {
+    "w": "testimony",
+    "meaning": "what a witness says under oath",
+    "ur": "گواہی"
+   },
+   {
+    "w": "probe",
+    "meaning": "news English: investigate",
+    "ur": "چھان بین کرنا"
+   },
+   {
+    "w": "take an instruction",
+    "meaning": "legal: ask your client what he or she wants you to do",
+    "ur": "موکل سے ہدایت لینا"
+   },
+   {
+    "w": "an affidavit",
+    "meaning": "a written statement that you swear is true",
+    "ur": "حلف نامہ"
+   },
+   {
+    "w": "testify from the bar",
+    "meaning": "legal: a lawyer gives facts which only the witness should give",
+    "ur": "وکیل کا خود گواہی دینے لگنا"
+   },
+   {
+    "w": "under oath",
+    "meaning": "having promised formally to tell the truth",
+    "ur": "حلف کے تحت"
+   },
+   {
+    "w": "for all intents and purposes",
+    "meaning": "in every important way; almost exactly",
+    "ur": "عملی طور پر، ہر لحاظ سے"
+   },
+   {
+    "w": "not take kindly to",
+    "meaning": "be unhappy or angry about",
+    "ur": "برا ماننا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the commissioner want on the first day?",
+    "options": [
+     "A long explanation",
+     "A direct yes or no about evidence",
+     "A break for lunch"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the lawyer told off on the second day?",
+    "options": [
+     "She answers questions that were put to her witness",
+     "She arrives late",
+     "She refuses to speak"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the argument at the end about?",
+    "options": [
+     "Who will pay the bill",
+     "Whether the public may watch",
+     "Whether everybody can stay longer and come back another day"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "On what basis does the lawyer want to treat the matter? 'On a question by ... basis' (one word)",
+    "answers": [
+     "question"
+    ]
+   },
+   {
+    "q": "What does she say she must first take? (one word)",
+    "answers": [
+     "instruction",
+     "an instruction",
+     "instructions"
+    ]
+   },
+   {
+    "q": "According to the witness, who produced the statement? The ... (one word)",
+    "answers": [
+     "prosecutor",
+     "the prosecutor"
+    ]
+   },
+   {
+    "q": "Whose permission does a lawyer need before speaking? The ... (one word)",
+    "answers": [
+     "chair",
+     "the chair",
+     "chairperson",
+     "the chairperson"
+    ]
+   },
+   {
+    "q": "For how many days was the witness meant to speak?",
+    "answers": [
+     "two",
+     "2",
+     "two days"
+    ]
+   },
+   {
+    "q": "Until what time was another person able to sit after all?",
+    "answers": [
+     "6 pm",
+     "6",
+     "six",
+     "six o'clock",
+     "6:00",
+     "6:00 p.m."
+    ]
+   }
+  ],
+  "dictation": [
+   "She wants an answer to her question and nothing else.",
+   "The lawyer says that she cannot be asked this without a warning.",
+   "The witness says one thing and his lawyer says another.",
+   "The paper was signed, so it was part of the agreement.",
+   "She has given her word that she is busy, and she expects to be believed."
+  ],
+  "shadow": [
+   "My question is do you now, sitting there, have evidence",
+   "I must interrupt you.",
+   "Commissioner, please may I finish.",
+   "I didn't ask you if you have an answer.",
+   "That's not my question.",
+   "Is that not correct?",
+   "I'm not available.",
+   "I'm not sitting here making up a story"
+  ],
+  "summary": "Three days in one hearing room, cut down to a few minutes. A public commission in South Africa is questioning a controversial witness, but the most dramatic voices belong to the people around him. A commissioner asks his lawyer for one fact and receives everything except that fact. The next day the lawyer keeps jumping in while her client is being questioned, until she is taught, in front of the cameras, how a hearing works. Finally there is a quarrel about diaries: may the chairman ask people to stay late and return? She feels that her honesty is being doubted; he says, almost gently, that he only made a telephone call. Good manners and real anger share every sentence.",
+  "accent_notes": [
+   "The clearer half? Only in part: the reporter is fluent and steady, the exchanges are fast and broken. Use the reporter's introduction to each scene as your map.",
+   "Two South African accents meet. The lawyer has the features of Afrikaans English: R may be tapped, 'I' in 'finish' and 'witness' is near a weak 'uh', and 'answer' may be near 'awnser'.",
+   "The commissioner, the chairman and the reporter have features of Black South African English: vowels are full and fairly equal in length, so 'evidence' and 'commissioner' have clear syllables, and the short and long I can come close: 'sit' near 'seat'.",
+   "'I must interrupt you' and 'is that not correct?' belong to courts. The first is a polite 'stop'; the second is a tag question that pushes for 'yes'.",
+   "She says 'you can't put me on the spotlight'. The usual phrase is 'on the spot', and she uses it herself later: 'placed on the spot'. Fluent speakers mix idioms under stress.",
+   "This is a real hearing. Nothing that is said in the clip proves that anybody is guilty."
+  ],
+  "speak": "Speak for two minutes: should inquiries and trials be shown live on television? Argue one side, admit one danger, and end with a rule that you would make. Use 'testimony' and 'for all intents and purposes'."
+ },
+ {
+  "id": "li-342",
+  "day": 171,
+  "title": "Courtroom: Susan B. Anthony will not sit down",
+  "accent": "en-US",
+  "level": "B2",
+  "kind": "audiobook",
+  "mins": 7.7,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/trial_susan_b_anthony_mk_1407_librivox/trialofsusanbanthony_09_anonymous_64kb.mp3",
+   "start": 0,
+   "end": 0
+  },
+  "source": {
+   "name": "LibriVox (read by Maria Kasper; The Trial of Susan B. Anthony, 1873)",
+   "page": "https://librivox.org/trial-of-susan-b-anthony-by-anonymous/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "pronounce sentence",
+    "meaning": "say officially in court what the punishment is",
+    "ur": "سزا سنانا"
+   },
+   {
+    "w": "a verdict",
+    "meaning": "the decision of a court: guilty or not guilty",
+    "ur": "فیصلہ"
+   },
+   {
+    "w": "trample under foot",
+    "meaning": "Implied: treat with no respect at all",
+    "ur": "پاؤں تلے روندنا"
+   },
+   {
+    "w": "a subject",
+    "meaning": "Here: a person who is ruled and has no voice, not a citizen",
+    "ur": "رعایا"
+   },
+   {
+    "w": "a peer",
+    "meaning": "a person who is equal to you in law or rank",
+    "ur": "ہم مرتبہ"
+   },
+   {
+    "w": "disfranchised",
+    "meaning": "without the right to vote",
+    "ur": "حقِ رائے دہی سے محروم"
+   },
+   {
+    "w": "a high-handed outrage",
+    "meaning": "a shocking act by someone who uses power without caring",
+    "ur": "زور زبردستی، ظلم"
+   },
+   {
+    "w": "a fugitive",
+    "meaning": "a person who is running away; here, an escaped slave",
+    "ur": "مفرور"
+   },
+   {
+    "w": "leniency",
+    "meaning": "being less hard with a punishment than you could be",
+    "ur": "نرمی، رعایت"
+   },
+   {
+    "w": "stock in trade",
+    "meaning": "literal: the goods of a shop. Here: everything I own",
+    "ur": "کل سرمایہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why has this woman been found guilty?",
+    "options": [
+     "She voted, which only men were allowed to do",
+     "She stole money from a newspaper",
+     "She attacked a judge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the judge keep trying to do?",
+    "options": [
+     "Help her to win",
+     "Make her stop talking",
+     "Send the jury home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does she react to the fine?",
+    "options": [
+     "She thanks the court",
+     "She asks for more time to pay",
+     "She says that she will never pay it"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many hours had her lawyer already spoken?",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "In which month was she arrested?",
+    "answers": [
+     "November"
+    ]
+   },
+   {
+    "q": "Compared with whom would an English commoner have less to complain about? A jury of ... (one word)",
+    "answers": [
+     "lords"
+    ]
+   },
+   {
+    "q": "To which country were the escaped slaves going?",
+    "answers": [
+     "Canada"
+    ]
+   },
+   {
+    "q": "How many dollars must she pay?",
+    "answers": [
+     "100",
+     "one hundred",
+     "a hundred",
+     "one hundred dollars"
+    ]
+   },
+   {
+    "q": "How large is her debt in dollars?",
+    "answers": [
+     "10,000",
+     "10000",
+     "ten thousand",
+     "$10,000"
+    ]
+   },
+   {
+    "q": "What is the name of her newspaper? The ... (one word)",
+    "answers": [
+     "Revolution",
+     "The Revolution"
+    ]
+   }
+  ],
+  "dictation": [
+   "Yes, your honor, I have many things to say",
+   "you have trampled under foot every vital principle of our government",
+   "The Court orders the prisoner to sit down. It will not allow another word.",
+   "simply because that citizen was a woman and not a man",
+   "I shall never pay a dollar of your unjust penalty."
+  ],
+  "shadow": [
+   "The Court cannot allow the prisoner to go on.",
+   "The prisoner must sit down",
+   "not one is my peer",
+   "interpreted by men, administered by men",
+   "I ask not leniency at your hands",
+   "The prisoner will stand up.",
+   "Resistance to tyranny is obedience to God."
+  ],
+  "transcript": "JUDGE HUNT – (Ordering the defendant to stand up), \"Has the prisoner anything to say why sentence shall not be pronounced?\"\n\nMISS ANTHONY – Yes, your honor, I have many things to say; for in your ordered verdict of guilty, you have trampled under foot every vital principle of our government. My natural rights, my civil rights, my political rights, my judicial rights, are all alike ignored. Robbed of the fundamental privilege of citizenship, I am degraded from the status of a citizen to that of a subject; and not only myself individually, but all of my sex, are, by your honor's verdict, doomed to political subjection under this, so-called, form of government.\n\nJUDGE HUNT – The Court cannot listen to a rehearsal of arguments the prisoner's counsel has already consumed three hours in presenting.\n\nMISS ANTHONY – May it please your honor, I am not arguing the question, but simply stating the reasons why sentence cannot, in justice, be pronounced against me. Your denial of my citizen's right to vote, is the denial of my right of consent as one of the governed, the denial of my right of representation as one of the taxed, the denial of my right to a trial by a jury of my peers, as an offender against law, therefore, the denial of my sacred rights to life, liberty, property and – \n\nJUDGE HUNT – The Court cannot allow the prisoner to go on.\n\nMISS ANTHONY – But your honor will not deny me this one and only poor privilege of protest against this high-handed outrage upon my citizen's rights. May it please the Court to remember that since the day of my arrest last November, this is the first time that either myself or any person of my disfranchised class has been allowed a word of defense before judge or jury – \n\nJUDGE HUNT – The prisoner must sit down – the Court cannot allow it.\n\nMISS ANTHONY – All of my prosecutors, from the 8th ward corner grocery politician, who entered the complaint, to the United States Marshal, Commissioner, District Attorney, District Judge, your honor on the bench, not one is my peer, but each and all are my political sovereigns; and had your honor submitted my case to the jury, as was clearly your duty, even then I should have had just cause of protest, for not one of those men was my peer; but, native or foreign born, white or black, rich or poor, educated or ignorant, awake or asleep, sober or drunk, each and every man of them was my political superior; hence, in no sense, my peer. Even, under such circumstances, a commoner of England, tried before a jury of Lords, would have far less cause to complain than should I, a woman, tried before a jury of men. Even my counsel, the Hon. Henry R. Selden, who has argued my cause so ably, so earnestly, so unanswerably before your honor, is my political sovereign. Precisely as no disfranchised person is entitled to sit upon a jury, and no woman is entitled to the franchise, so, none but a regularly admitted lawyer is allowed to practice in the courts, and no woman can gain admission to the bar – hence, jury, judge, counsel, must all be of the superior class.\n\nJUDGE HUNT – The Court must insist – the prisoner has been tried according to the established forms of law.\n\nMISS ANTHONY – Yes, your honor, but by forms of law all made by men, interpreted by men, administered by men, in favor of men, and against women; and hence, your honor's ordered verdict of guilty, against a United States citizen for the exercise of \"that citizen's right to vote,\" simply because that citizen was a woman and not a man. But, yesterday, the same man made forms of law, declared it a crime punishable with $1,000 fine and six months' imprisonment, for you, or me, or any of us, to give a cup of cold water, a crust of bread, or a night's shelter to a panting fugitive as he was tracking his way to Canada. And every man or woman in whose veins coursed a drop of human sympathy violated that wicked law, reckless of consequences, and was justified in so doing. As then, the slaves who got their freedom must take it over, or under, or through the unjust forms of law, precisely so, now, must women, to get their right to a voice in this government, take it; and I have taken mine, and mean to take it at every possible opportunity.\n\nJUDGE HUNT – The Court orders the prisoner to sit down. It will not allow another word.\n\nMISS ANTHONY – When I was brought before your honor for trial, I hoped for a broad and liberal interpretation of the Constitution and its recent amendments, that should declare all United States citizens under its protecting aegis – that should declare equality of rights the national guarantee to all persons born or naturalized in the United States. But failing to get this justice – failing, even, to get a trial by a jury not of my peers – I ask not leniency at your hands – but rather the full rigors of the law.\n\nJUDGE HUNT – The Court must insist – \n\n(Here the prisoner sat down.)\n\nJUDGE HUNT – The prisoner will stand up.\n\n(Here Miss Anthony arose again.)\n\nThe sentence of the Court is that you pay a fine of one hundred dollars and the costs of the prosecution.\n\nMISS ANTHONY – May it please your honor, I shall never pay a dollar of your unjust penalty. All the stock in trade I possess is a $10,000 debt, incurred by publishing my paper – The Revolution – four years ago, the sole object of which was to educate all women to do precisely as I have done, rebel against your man-made, unjust, unconstitutional forms of law, that tax, fine, imprison and hang women, while they deny them the right of representation in the government; and I shall work on with might and main to pay every dollar of that honest debt, but not a penny shall go to this unjust claim. And I shall earnestly and persistently continue to urge all women to the practical recognition of the old revolutionary maxim, that \"Resistance to tyranny is obedience to God.\"\n\nJUDGE HUNT – Madam, the Court will not order you committed until the fine is paid.",
+  "summary": "In 1873 an American judge asks a routine question before he announces a punishment, and he regrets it at once. The person in front of him has been convicted of voting, although the jury never discussed the case. She takes the question seriously. Again and again he orders her to be quiet, and each time she uses the interruption as the first step of a new argument: who made these rules, who applies them, and for whose benefit? When she has finished with the lawyers and politicians, she reminds him of another law, recently dead, which punished people for feeding escaped slaves. He gives her a small fine. Her answer is a refusal, and she never paid.",
+  "accent_notes": [
+   "The clear half of the day, read at a steady speed. Full transcript here. The reader is from Rochester, New York, the very city where Anthony voted, and describes her own accent as 'flat', with the local vowel shift and strong American Rs.",
+   "The Northern Cities vowels: listen to whether short A in 'man', 'sat' or 'taxed' rises towards 'eh-uh', and whether short O in 'honor' and 'not' moves forward towards 'ah'.",
+   "Every R is pronounced: 'court', 'order', 'verdict', 'property', 'governed'. Compare the South African speakers in the other lesson of this day.",
+   "The judge calls himself 'the Court' and calls her 'the prisoner'. Implied: this is not personal, it is the law. She says 'your honor' in almost every sentence, and it becomes less and less respectful.",
+   "Lists of three: 'over, or under, or through', 'made by men, interpreted by men, administered by men'. The voice climbs with each part. Copy that movement.",
+   "Spelling is American: 'honor', 'defense'. 'I ask not leniency' is old grammar for 'I do not ask for leniency'."
+  ],
+  "speak": "Speak for two minutes: is it ever right to break a law because it is unjust? Give a clear answer, the condition that you would set, and one danger. Use a list of three, as she does, and the word 'peer'."
+ },
+ {
+  "id": "li-343",
+  "day": 172,
+  "title": "Punditry: Roy Keane and Jamie Carragher fall out",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 7.1,
+  "media": {
+   "type": "youtube",
+   "yt": "iJTC3oTa-Aw",
+   "start": 0,
+   "end": 428
+  },
+  "source": {
+   "name": "Sky Sports Premier League (Roy Keane, Jamie Carragher and Patrice Evra, January 2020)",
+   "page": "https://www.youtube.com/watch?v=iJTC3oTa-Aw",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "get a tune out of someone",
+    "meaning": "informal: make people perform as well as they can",
+    "ur": "کسی سے بہترین کام لینا"
+   },
+   {
+    "w": "be turned over",
+    "meaning": "football slang: be beaten by a team you should beat",
+    "ur": "کمزور ٹیم سے ہار جانا"
+   },
+   {
+    "w": "best in class",
+    "meaning": "the best of its type",
+    "ur": "اپنے درجے میں بہترین"
+   },
+   {
+    "w": "recruitment",
+    "meaning": "Here: finding and buying players",
+    "ur": "کھلاڑیوں کی خریداری"
+   },
+   {
+    "w": "hit and miss",
+    "meaning": "sometimes good and sometimes bad",
+    "ur": "کبھی ٹھیک کبھی غلط"
+   },
+   {
+    "w": "chop and change",
+    "meaning": "British: keep changing your mind or your people",
+    "ur": "بار بار بدلنا"
+   },
+   {
+    "w": "the benefit of the doubt",
+    "meaning": "believe the good explanation because you cannot be sure",
+    "ur": "شک کا فائدہ"
+   },
+   {
+    "w": "get the sack / sack",
+    "meaning": "British informal: lose your job / dismiss",
+    "ur": "نوکری سے نکالنا"
+   },
+   {
+    "w": "a CV",
+    "meaning": "Here: a record of past jobs and wins",
+    "ur": "کارکردگی کا ریکارڈ"
+   },
+   {
+    "w": "carry-on",
+    "meaning": "Irish and British: silly or annoying behaviour",
+    "ur": "فضول ہنگامہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What are they arguing about?",
+    "options": [
+     "Whether football is too expensive",
+     "Which stadium is better",
+     "Whether the Manchester United manager should get more time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is Keane's main demand?",
+    "options": [
+     "Dismiss the manager tonight",
+     "Be patient with the manager",
+     "Sell all the young players"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On what do nearly all of them agree?",
+    "options": [
+     "The club has bought players badly",
+     "The club has the best manager",
+     "Liverpool have no plan"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many years had Liverpool waited to win the league? (number)",
+    "answers": [
+     "30",
+     "thirty"
+    ]
+   },
+   {
+    "q": "About how much has Manchester United spent in the last years? Close to a ... pounds (one word)",
+    "answers": [
+     "billion",
+     "a billion",
+     "1 billion"
+    ]
+   },
+   {
+    "q": "Which other English club had beaten Liverpool in the FA Cup, in Keane's story?",
+    "answers": [
+     "Wolves",
+     "Wolverhampton",
+     "Wolverhampton Wanderers"
+    ]
+   },
+   {
+    "q": "Which young manager of Chelsea does Keane compare? (surname)",
+    "answers": [
+     "Lampard",
+     "Frank Lampard"
+    ]
+   },
+   {
+    "q": "How long a contract was given to David Moyes? (years)",
+    "answers": [
+     "six",
+     "6",
+     "six years"
+    ]
+   },
+   {
+    "q": "After how many months did he lose the job?",
+    "answers": [
+     "eight",
+     "8",
+     "eight months"
+    ]
+   },
+   {
+    "q": "Which departed striker, says Evra, was not replaced? (surname)",
+    "answers": [
+     "Lukaku",
+     "Romelu Lukaku"
+    ]
+   }
+  ],
+  "dictation": [
+   "One week the fans are happy, and the next week they are disappointed.",
+   "A great manager also needed new players in his second year.",
+   "He says that other managers are trusted because of their past.",
+   "It is never good to buy in a hurry in the middle of the season.",
+   "The damage was done over many years, not in one match."
+  ],
+  "shadow": [
+   "one of the best managers in the world",
+   "Your guess is as good as mine",
+   "Give the man a chance.",
+   "Give him time.",
+   "for me the damage",
+   "that's the real question"
+  ],
+  "summary": "Four former players stand beside a pitch after a big match, and very soon the match itself is forgotten. The home side was once the best in England. Is the present manager the problem, or are the people who buy the players? A Liverpool man says politely that a famous club needs a famous coach. An Irishman who used to be captain there does not accept it: why do others get patience and praise, and this one only doubt? He asks question after question and answers most of them himself. A Frenchman, warm and sad, says that the house was broken years ago. The volume rises, the sentences get shorter, and everybody is still smiling, more or less.",
+  "accent_notes": [
+   "The hard half of the day: three strong accents, all interrupting. Captions fail here again and again, so your ears must do better. Keep one map: Keane = Cork, Carragher = Liverpool (Bootle), Evra = French.",
+   "Keane's Cork English: the voice rises and falls like a song, TH is near T or D ('the ting', 'dat', 'dem'), and T at the end of a word may be a soft hiss: 'that', 'not', 'right'.",
+   "Carragher's Scouse: K at the end can be a scrape in the throat, as in 'look' and 'back'; T between vowels may become R or a hiss: 'got to' near 'gorra'. The pitch is high and fast.",
+   "Evra keeps French vowels and rhythm: 'this' near 'zis' or 'dis', and the stress falls late in the word. His sentences are simple, and his feelings are very clear.",
+   "Football English uses the present perfect and names without titles: 'Moyes', 'Pep', 'Ole'. 'Top four' and 'fourth' matter, because fourth place gave entry to the Champions League.",
+   "'Give the man a chance' repeated five times is not a new argument. In British debate, repetition with a harder voice means: I have finished being polite."
+  ],
+  "speak": "Speak for two minutes: when a team (or a company) fails, who should lose the job first, the manager or the people above? Defend your choice against Keane or Carragher. Use 'the benefit of the doubt' and 'chop and change'."
+ },
+ {
+  "id": "li-344",
+  "day": 172,
+  "title": "Press conference: Martin O'Neill, two days before Christmas",
+  "accent": "en-IE",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 8.1,
+  "media": {
+   "type": "youtube",
+   "yt": "rX62T2zDt7c",
+   "start": 0,
+   "end": 486
+  },
+  "source": {
+   "name": "Celtic FC (Martin O'Neill, media conference, 23 December 2026)",
+   "page": "https://www.youtube.com/watch?v=rX62T2zDt7c",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a confidence lifter",
+    "meaning": "something that makes you believe in yourself more",
+    "ur": "حوصلہ بڑھانے والی چیز"
+   },
+   {
+    "w": "long term",
+    "meaning": "lasting for a long time",
+    "ur": "طویل مدتی"
+   },
+   {
+    "w": "wee",
+    "meaning": "Scottish and Northern Irish: small, little",
+    "ur": "چھوٹا سا، ذرا سا"
+   },
+   {
+    "w": "come roaring back",
+    "meaning": "return strongly after a bad time",
+    "ur": "زور دار واپسی کرنا"
+   },
+   {
+    "w": "intermittent",
+    "meaning": "stopping and starting, not regular",
+    "ur": "وقفے وقفے سے"
+   },
+   {
+    "w": "read into something",
+    "meaning": "find a meaning that is perhaps not there",
+    "ur": "بات کا کچھ اور مطلب نکالنا"
+   },
+   {
+    "w": "a charge",
+    "meaning": "Here: an official claim that he broke a rule",
+    "ur": "الزام"
+   },
+   {
+    "w": "a threshold",
+    "meaning": "literal: the floor of a doorway. Here: the level at which a rule applies",
+    "ur": "حد، دہلیز"
+   },
+   {
+    "w": "formidable",
+    "meaning": "strong and difficult to beat",
+    "ur": "زبردست، سخت حریف"
+   },
+   {
+    "w": "a spring in your step",
+    "meaning": "Implied: looking happy and full of energy",
+    "ur": "چال میں چستی، خوشی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What do the journalists mostly want to know?",
+    "options": [
+     "What he will cook at Christmas",
+     "Who is fit, who may leave and who may play",
+     "Why he became a lawyer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he deal with questions about a player who is not chosen?",
+    "options": [
+     "He says that the player is terrible",
+     "He leaves the room",
+     "He says that he can only pick so many"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is his feeling about the coming match?",
+    "options": [
+     "It will be hard, although the other side has changed",
+     "It is already won",
+     "It should not be played"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "On which day will he look again at the captain's fitness? (two words)",
+    "answers": [
+     "Christmas Day"
+    ]
+   },
+   {
+    "q": "Which rivals does a journalist mention as 'around the corner'?",
+    "answers": [
+     "Rangers"
+    ]
+   },
+   {
+    "q": "In which month might some players leave?",
+    "answers": [
+     "January"
+    ]
+   },
+   {
+    "q": "How many squads in a row, according to the journalist, has one player missed?",
+    "answers": [
+     "six",
+     "6"
+    ]
+   },
+   {
+    "q": "What does he say he is going to do about the charge? ... it (one word)",
+    "answers": [
+     "defend",
+     "defend it"
+    ]
+   },
+   {
+    "q": "Against which team is the next match?",
+    "answers": [
+     "Motherwell"
+    ]
+   },
+   {
+    "q": "What did the midfield player score for the first time? (one word)",
+    "answers": [
+     "goal",
+     "a goal"
+    ]
+   }
+  ],
+  "dictation": [
+   "He wants only one thing for Christmas: more wins.",
+   "The captain is running again, but he has had no contact with other players yet.",
+   "He would love the defender to stay at the club.",
+   "If the squad had twenty-six places, everybody would get a game.",
+   "They managed without the captain as well as they could."
+  ],
+  "shadow": [
+   "Just try and keep winning if we can, yeah.",
+   "It's really as simple as that.",
+   "I can only pick so many players.",
+   "I'm not quite sure",
+   "I'm just going to defend it.",
+   "it'll still be tough for us",
+   "He can only get better."
+  ],
+  "summary": "Two days before Christmas a very experienced manager sits in front of the Glasgow press. He has done this for decades, and it shows. Asked for a present, he says what every manager says. Asked about injuries, he gives a small fact, then a cloud. The journalists try three different doors to the same room: is an expensive player no longer wanted? He shuts each door kindly, once with a joke about how they always look for secret meanings. Only when they mention an official complaint against him does his tone become short. At the end he relaxes and speaks with real warmth about a young midfielder. What he avoids tells us as much as what he says.",
+  "accent_notes": [
+   "The clearer half of the day, if you know the sound: Martin O'Neill comes from Kilrea, County Londonderry. The questions are in Glasgow accents, and they are faster than the answers.",
+   "Northern Irish tune: the voice often goes up at the end of a statement. 'I'd like him to stay at the club' may sound like a question, but it is not one.",
+   "The vowel in 'now', 'down' and 'out' is near 'nigh-ow'. 'Game' and 'day' have a longer, tighter vowel. R is always pronounced: 'January', 'football', 'injured'.",
+   "'At this minute' = at the moment. 'A wee bit more serious' is ordinary here, not childish.",
+   "His escape phrases: 'I genuinely don't know', 'hard to say yet', 'one can never tell for definite'. Implied: I know more, but I will not tell you.",
+   "Journalists' questions often have no question form: 'Feeling in a good spot to continue doing that?' or 'But clearly not not serious then?' (he stumbles). The rising voice is enough."
+  ],
+  "speak": "Speak for two minutes: is it honest for a manager, a minister or a boss to say 'I genuinely don't know' when he knows a little? Argue your case with one example from work. Use 'read into' and 'a wee bit'."
+ },
+ {
+  "id": "li-345",
+  "day": 173,
+  "title": "'By the barest of margins': three voices, one last ball",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 8.8,
+  "media": {
+   "type": "youtube",
+   "yt": "qOO-5bbdz9U",
+   "start": 0,
+   "end": 530
+  },
+  "source": {
+   "name": "ICC (Ian Smith, Nasser Hussain and Ian Bishop on the 2019 World Cup final, July 2020)",
+   "page": "https://www.youtube.com/watch?v=qOO-5bbdz9U",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a super over",
+    "meaning": "cricket: one extra over for each side when a match is tied",
+    "ur": "سپر اوور"
+   },
+   {
+    "w": "by the barest of margins",
+    "meaning": "by the smallest possible difference",
+    "ur": "معمولی ترین فرق سے"
+   },
+   {
+    "w": "nail it",
+    "meaning": "informal: do something perfectly",
+    "ur": "بالکل ٹھیک انداز میں کرنا"
+   },
+   {
+    "w": "a stint",
+    "meaning": "a period of time spent doing a job",
+    "ur": "کام کا وقفہ، باری"
+   },
+   {
+    "w": "fly the flag",
+    "meaning": "Implied: openly support your own country",
+    "ur": "اپنے ملک کی حمایت کرنا"
+   },
+   {
+    "w": "in the balance",
+    "meaning": "Implied: not decided; it can go either way",
+    "ur": "غیر یقینی، ڈانواں ڈول"
+   },
+   {
+    "w": "redemption",
+    "meaning": "making up for a past failure",
+    "ur": "ازالہ، تلافی"
+   },
+   {
+    "w": "seamlessly",
+    "meaning": "smoothly, with no visible problem",
+    "ur": "بغیر کسی رکاوٹ کے"
+   },
+   {
+    "w": "moan",
+    "meaning": "informal British: complain",
+    "ur": "شکایت کرتے رہنا"
+   },
+   {
+    "w": "dignity",
+    "meaning": "calm behaviour that makes people respect you",
+    "ur": "وقار"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the film about?",
+    "options": [
+     "How three commentators lived through the end of a famous final",
+     "How to learn cricket",
+     "Why the rules were changed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the New Zealander say about commentary?",
+    "options": [
+     "The loudest voice should win",
+     "You must support your own team",
+     "It is a combination, not a competition"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do they admire the losing captain?",
+    "options": [
+     "He scored the most runs",
+     "He had reasons to complain and did not",
+     "He left the ground quickly"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many games had been played in the seven weeks?",
+    "answers": [
+     "48",
+     "forty-eight"
+    ]
+   },
+   {
+    "q": "How long is a normal turn at the microphone? About 30 to ... minutes (number)",
+    "answers": [
+     "35",
+     "thirty-five"
+    ]
+   },
+   {
+    "q": "Which job, with a wig, would suit Ian Bishop?",
+    "answers": [
+     "judge",
+     "a judge"
+    ]
+   },
+   {
+    "q": "Which nervous animal is Brendon McCullum compared to?",
+    "answers": [
+     "rabbit",
+     "a rabbit"
+    ]
+   },
+   {
+    "q": "What prize surprised the losing captain? Player of the ... (one word)",
+    "answers": [
+     "tournament"
+    ]
+   },
+   {
+    "q": "Which bowler from a new place fitted into England's team so well? (surname)",
+    "answers": [
+     "Archer",
+     "Jofra Archer"
+    ]
+   },
+   {
+    "q": "How many people had left the ground early, according to Hussain?",
+    "answers": [
+     "none",
+     "nobody",
+     "no one",
+     "zero",
+     "0",
+     "not a single person"
+    ]
+   }
+  ],
+  "dictation": [
+   "Nobody could remember what happens if the extra over is also equal.",
+   "Two commentators stayed silent so that the third could finish the story.",
+   "He is a commentator from New Zealand, not a supporter with a microphone.",
+   "The other side had a little luck that day, but he never complained.",
+   "In the evening he saw people smiling all along the street."
+  ],
+  "shadow": [
+   "You are kidding me!",
+   "You cannot write a script like this.",
+   "He's got it!",
+   "By the barest of all margins",
+   "Agony for New Zealand.",
+   "Commentary is not a competition. It's a combination.",
+   "Not once did he moan about it.",
+   "I don't think that's contestable."
+  ],
+  "summary": "A year after the most dramatic final in the history of one-day cricket, three men who described it on television remember the last hour. After a whole day the two sides were level; after the extra over they were level again. An Englishman recalls the confusion in the commentary box and his respect for a colleague who found the right words. That colleague, a New Zealander, had to announce that his own country had lost, and he explains how he did it without taking sides. A calm voice from Trinidad speaks of the players' private stories. Between the interviews you hear the original shouts, almost swallowed by the crowd. Listen for two kinds of speech: reflection and pure excitement.",
+  "accent_notes": [
+   "The hard half of the day: shouted commentary under crowd noise, then three accents in quiet speech. You know the game, so use that: guess the word from the situation.",
+   "Ian Smith's New Zealand English: 'then' and 'when' move towards 'thin' and 'whin'; 'it' and 'this' move towards 'ut' and 'thus'. In his most famous sentence, listen to 'barest' and 'margins', where the Rs disappear.",
+   "Nasser Hussain, born in Madras and raised in Essex, has a southern English voice: L in 'people' and 'all' is near W, and he adds 'you know' and 'I guess'.",
+   "Ian Bishop's Trinidad English: clear consonants, a musical line, and long words said with care: 'symbolism', 'compartment', 'contestable'. TH in 'that' may be near D.",
+   "Commentators use the present for speed: 'They've got to go', 'He's got it'. Later, in the interviews, everything moves into the past.",
+   "'Bish' and 'Smithy': cricket people shorten every name, and add -y or -ie when they can."
+  ],
+  "speak": "Speak for two minutes: a commentator's own country has just lost a final. Should we hear his disappointment? Argue one side, give an example from cricket, answer an objection. Use 'fly the flag' and 'in the balance'."
+ },
+ {
+  "id": "li-346",
+  "day": 173,
+  "title": "'What being Welsh is all about': after a 73-year wait",
+  "accent": "en-GB",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 7.0,
+  "media": {
+   "type": "youtube",
+   "yt": "rnpo190qpxc",
+   "start": 0,
+   "end": 423
+  },
+  "source": {
+   "name": "ITV Sport (Wales v New Zealand, Cardiff, November 2026)",
+   "page": "https://www.youtube.com/watch?v=rnpo190qpxc",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a near miss",
+    "meaning": "Here: a time when you almost succeeded",
+    "ur": "بال بال رہ جانا"
+   },
+   {
+    "w": "plummet",
+    "meaning": "fall very fast and very far",
+    "ur": "تیزی سے گرنا"
+   },
+   {
+    "w": "in the pits",
+    "meaning": "Implied: in the worst possible situation",
+    "ur": "بدترین حالت میں"
+   },
+   {
+    "w": "crawl your way back",
+    "meaning": "Implied: return slowly and with great effort",
+    "ur": "گھسٹ گھسٹ کر واپس آنا"
+   },
+   {
+    "w": "take your hat off to",
+    "meaning": "Implied: admire openly",
+    "ur": "خراجِ تحسین پیش کرنا"
+   },
+   {
+    "w": "throw in the towel",
+    "meaning": "literal: a boxing sign. Implied: give up",
+    "ur": "ہار مان لینا"
+   },
+   {
+    "w": "a rearguard action",
+    "meaning": "literal: soldiers defending a retreat. Here: hard defence near the end",
+    "ur": "آخری دفاعی کوشش"
+   },
+   {
+    "w": "plaudits",
+    "meaning": "praise",
+    "ur": "داد، تعریف"
+   },
+   {
+    "w": "wet the baby's head",
+    "meaning": "British informal: have a drink to celebrate a birth",
+    "ur": "بچے کی پیدائش کا جشن منانا"
+   },
+   {
+    "w": "a one-off",
+    "meaning": "British: something that happens only once",
+    "ur": "صرف ایک بار ہونے والی بات"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why is the result so important?",
+    "options": [
+     "Wales won the World Cup",
+     "It was the first match in the new stadium",
+     "Wales had not beaten this team since 1953"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the experts praise most?",
+    "options": [
+     "The defence, and the belief of the players",
+     "The weather",
+     "The referee"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do they ask of the public at the end?",
+    "options": [
+     "Stay at home and rest",
+     "Fill the stadium again next week",
+     "Send money to the players"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many defeats against the All Blacks came before this win?",
+    "answers": [
+     "34",
+     "thirty-four"
+    ]
+   },
+   {
+    "q": "How low did Wales fall in the world rankings? (number)",
+    "answers": [
+     "12th",
+     "12",
+     "twelfth"
+    ]
+   },
+   {
+    "q": "About how many supporters came? (number)",
+    "answers": [
+     "55,000",
+     "55000",
+     "fifty-five thousand"
+    ]
+   },
+   {
+    "q": "Which country shocked South Africa in 2015?",
+    "answers": [
+     "Japan"
+    ]
+   },
+   {
+    "q": "What will the player of the match become next week? A ... (one word)",
+    "answers": [
+     "father",
+     "a father",
+     "dad",
+     "a dad"
+    ]
+   },
+   {
+    "q": "Who are the opponents next week?",
+    "answers": [
+     "Australia"
+    ]
+   },
+   {
+    "q": "At what time does the next match begin?",
+    "answers": [
+     "8:10",
+     "ten past eight",
+     "8.10",
+     "ten past 8"
+    ]
+   }
+  ],
+  "dictation": [
+   "Nobody gave them a chance before the match.",
+   "This is not a day for studying the mistakes.",
+   "The visitor from New Zealand says that the winners were exceptional.",
+   "He thanks the crowd for the noise and the energy.",
+   "It will be the first item in the news, not only in the sport."
+  ],
+  "shadow": [
+   "Oh, what an absolute privilege it has been",
+   "Nobody gave Wales a chance pre-match.",
+   "This is not a day for analyzing the game.",
+   "They never threw in the towel, ever.",
+   "It's come from belief.",
+   "Do not let that be a one-off.",
+   "The curse has been broken"
+  ],
+  "summary": "The final whistle has just gone in Cardiff, and nobody in the television studio can sit still. A small rugby nation has beaten the most famous team in the world for the first time in the lives of almost everybody present. Two former captains and heroes of the losing years search for words big enough. A legend from the other side, whose father had played in the last defeat, is generous about it. The best player of the day, who is about to have a child, hardly knows which event is bigger. Between the superlatives there is a quieter story about a team that had fallen a long way, and a request to the public: come back next week.",
+  "accent_notes": [
+   "The clearer half of the day: strong emotion, but professional speakers and much repetition. If you miss a sentence, the next speaker will say it again in other words.",
+   "South Wales English: long, full vowels and a tune that swings up and down. In 'Wales', 'game' and 'today' listen for a purer, longer A, and in 'proud' and 'crowd' for a rounder start.",
+   "R is not pronounced after a vowel ('years', 'performance'), unlike in Scotland and Ireland. TH stays clear.",
+   "Sean Fitzpatrick is the New Zealander: compare his short E in 'patches', 'belief' and 'defensive effort' with the Welsh voices.",
+   "Superlatives stack up: 'absolute privilege', 'out of this world', 'one of the greatest wins of all time'. In British sport such words are allowed for an hour, and then irony returns.",
+   "'You proud to be Welsh?' and 'It's what being Welsh is all about': national feeling is shown through a team. The presenter's 'a day to savor' means a day to enjoy slowly."
+  ],
+  "speak": "Speak for two minutes: is sport a good way for a small nation to feel proud? Argue with one example from your own country and one danger. Use 'throw in the towel' and 'take your hat off to'."
+ },
+ {
+  "id": "li-347",
+  "day": 174,
+  "title": "The Front Bar: Sunil Gavaskar against three Australian comics",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "comedy",
+  "mins": 8.3,
+  "media": {
+   "type": "youtube",
+   "yt": "azjJPvWHeak",
+   "start": 0,
+   "end": 500
+  },
+  "source": {
+   "name": "The Front Bar (Seven Network, Australia, with Sunil Gavaskar, 2024)",
+   "page": "https://www.youtube.com/watch?v=azjJPvWHeak",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "walk amongst us",
+    "meaning": "Implied: be alive among ordinary people (said of a legend)",
+    "ur": "ہمارے درمیان موجود ہونا"
+   },
+   {
+    "w": "a grip",
+    "meaning": "the way you hold a bat",
+    "ur": "پکڑ، گرفت"
+   },
+   {
+    "w": "lob",
+    "meaning": "throw high and slowly",
+    "ur": "اونچی، آہستہ گیند پھینکنا"
+   },
+   {
+    "w": "a bouncer",
+    "meaning": "cricket: a fast ball that rises to the head",
+    "ur": "باؤنسر"
+   },
+   {
+    "w": "rise to the occasion",
+    "meaning": "do well when it matters. Here also a rude double meaning",
+    "ur": "موقعے پر پورا اترنا"
+   },
+   {
+    "w": "on the cusp of",
+    "meaning": "just about to become",
+    "ur": "کے بالکل قریب، دہانے پر"
+   },
+   {
+    "w": "make a fool of yourself",
+    "meaning": "do something that makes people laugh at you",
+    "ur": "اپنا مذاق بنوانا"
+   },
+   {
+    "w": "overrated",
+    "meaning": "not as good as people say",
+    "ur": "ضرورت سے زیادہ سراہا گیا"
+   },
+   {
+    "w": "a duck",
+    "meaning": "cricket: a score of zero",
+    "ur": "صفر پر آؤٹ ہونا"
+   },
+   {
+    "w": "a freebie",
+    "meaning": "informal: something you get for nothing",
+    "ur": "مفت کی چیز"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What kind of programme is it?",
+    "options": [
+     "A serious news interview",
+     "A joking conversation about sport, as if in a pub",
+     "A cricket lesson for children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What makes the guest's stories funny?",
+    "options": [
+     "He laughs at himself and at his famous friends",
+     "He insults the presenters",
+     "He refuses to answer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did he almost lose his cricket family?",
+    "options": [
+     "He ran away from school",
+     "He moved to the West Indies",
+     "He was exchanged with another baby in hospital"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Who threw the first balls to him at home? His ... (one word)",
+    "answers": [
+     "mother",
+     "mum",
+     "his mother"
+    ]
+   },
+   {
+    "q": "Which part of her body did the ball hit? (one word)",
+    "answers": [
+     "nose",
+     "her nose",
+     "the nose"
+    ]
+   },
+   {
+    "q": "How many runs did he score in the 1971 series?",
+    "answers": [
+     "774"
+    ]
+   },
+   {
+    "q": "Which great West Indian dropped easy catches? (surname)",
+    "answers": [
+     "Sobers",
+     "Gary Sobers",
+     "Garfield Sobers"
+    ]
+   },
+   {
+    "q": "Who told him that the score was still zero? (surname)",
+    "answers": [
+     "Richards",
+     "Viv Richards",
+     "Vivian Richards"
+    ]
+   },
+   {
+    "q": "With which very tall bowler did he share a flat? (surname)",
+    "answers": [
+     "Garner",
+     "Joel Garner"
+    ]
+   },
+   {
+    "q": "What did his uncle remember near the baby's ear? A small ... (one word)",
+    "answers": [
+     "hole",
+     "a hole"
+    ]
+   }
+  ],
+  "dictation": [
+   "If you want to be a cricketer, you must be able to bear the pain.",
+   "He was only hoping not to look like a fool.",
+   "Off the field he was a friend; on the field he gave you nothing.",
+   "The tall man drove, and his passenger sat almost behind him.",
+   "He was found in another room, beside the child of a fishing family."
+  ],
+  "shadow": [
+   "It's a terrible grip.",
+   "How did you get started?",
+   "So that was my first lesson",
+   "I didn't want to make a fool of myself",
+   "it didn't give you an inch",
+   "the score is still zero",
+   "We shared a flat."
+  ],
+  "summary": "Three Australian comedians have a television programme that looks like a corner of a pub, and tonight an Indian batting legend takes a seat. They treat him with real respect for about ten seconds. Then they criticise the way he held the bat as a small boy and show an old photograph in which another great player is wearing rather less than he should. The guest is ready for them. In a quiet, exact voice he tells how his mother taught him about pain, how luck helped him in his first series, and what a very tall flatmate said to him in a final. The best story comes last, and it begins on the second day of his life.",
+  "accent_notes": [
+   "The clearer half of the day: the guest speaks slowly and tells whole stories, while the hosts fire short jokes. Follow the guest, then go back for the jokes. There is one mildly rude moment about a photo.",
+   "The hosts' Australian English: 'mate' and 'play' start more open, near 'mite' and 'ply', 'no' has a long glide, and T between vowels is soft: 'photo' near 'phodo'.",
+   "Gavaskar's Indian English (Mumbai): T and D are made with the tongue further back, W and V come close in 'very' and 'West Indies', and each syllable gets its time.",
+   "He quotes West Indian friends with their tune: 'no, man' and 'no freebies for you'. When a speaker changes accent, it is a quotation.",
+   "Deadpan: 'He was very overrated.' 'No doubt about it.' Nobody means it. Australians praise a legend by pretending not to be impressed.",
+   "The pun at the end: 'caught fishing outside the off stump' = he tried to hit a wide ball and was caught. It fits the story about the fisherwoman."
+  ],
+  "speak": "Speak for two minutes: is teasing a famous guest a form of respect or a lack of it? Compare your culture with Australia, give one example and one limit. Use 'rise to the occasion' and 'overrated'."
+ },
+ {
+  "id": "li-348",
+  "day": 174,
+  "title": "QI: Sandi Toksvig's glass eyes, Tom Jones and a goat",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "comedy",
+  "mins": 7.3,
+  "media": {
+   "type": "youtube",
+   "yt": "7WOOzSPxka8",
+   "start": 3,
+   "end": 440
+  },
+  "source": {
+   "name": "QI (BBC panel show, Sandi Toksvig's anecdotes, August 2020)",
+   "page": "https://www.youtube.com/watch?v=7WOOzSPxka8",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "an anecdote",
+    "meaning": "a short funny or interesting true story",
+    "ur": "دلچسپ واقعہ"
+   },
+   {
+    "w": "bloodshot",
+    "meaning": "(of eyes) red because of tiredness or drink",
+    "ur": "سرخ، خون اترا ہوا (آنکھ)"
+   },
+   {
+    "w": "a mantelpiece",
+    "meaning": "the shelf above a fireplace",
+    "ur": "آتش دان کے اوپر کا تختہ"
+   },
+   {
+    "w": "fake the footage",
+    "meaning": "make a film that shows something that did not happen",
+    "ur": "جعلی فلم بنانا"
+   },
+   {
+    "w": "a crook",
+    "meaning": "informal: a dishonest person, a criminal",
+    "ur": "ٹھگ، مجرم"
+   },
+   {
+    "w": "the nick",
+    "meaning": "British slang: prison or a police station",
+    "ur": "جیل، تھانہ"
+   },
+   {
+    "w": "a bloke",
+    "meaning": "British informal: a man",
+    "ur": "آدمی، بندہ"
+   },
+   {
+    "w": "tout de suite",
+    "meaning": "French, used in English: immediately",
+    "ur": "فوراً"
+   },
+   {
+    "w": "a sweatshirt",
+    "meaning": "a warm cotton top for sport",
+    "ur": "سویٹ شرٹ"
+   },
+   {
+    "w": "as chance would have it",
+    "meaning": "by luck, as it happened",
+    "ur": "اتفاق سے"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is this clip?",
+    "options": [
+     "Many very short true stories, with friends interrupting",
+     "One long lecture about space",
+     "A quiz about football rules"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What makes the washing story funny?",
+    "options": [
+     "The machine explodes",
+     "Her son reads the wrong words on the shirt",
+     "The shirt belongs to a singer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do the other panellists react to her famous friends?",
+    "options": [
+     "They leave",
+     "They are angry and serious",
+     "They pretend to be suspicious and amazed"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What colour was grandfather's ordinary glass eye?",
+    "answers": [
+     "blue"
+    ]
+   },
+   {
+    "q": "How old was she on the day of the moon landing?",
+    "answers": [
+     "eleven",
+     "11"
+    ]
+   },
+   {
+    "q": "In which American city was she that day?",
+    "answers": [
+     "Houston"
+    ]
+   },
+   {
+    "q": "Whose hand was she holding? Neil Armstrong's ... (one word)",
+    "answers": [
+     "secretary",
+     "secretary's"
+    ]
+   },
+   {
+    "q": "In which hotel did she meet Tom Jones? (name)",
+    "answers": [
+     "Dorchester",
+     "the Dorchester",
+     "The Dorchester Hotel"
+    ]
+   },
+   {
+    "q": "Which football club was written on the red sweatshirt?",
+    "answers": [
+     "Manchester United",
+     "Man United"
+    ]
+   },
+   {
+    "q": "Which actor challenged her with a bucket of ice?",
+    "answers": [
+     "Daniel Craig"
+    ]
+   }
+  ],
+  "dictation": [
+   "He changed one eye before he went out for the evening.",
+   "The original tapes were wiped to save money.",
+   "Half of the people in the pub were journalists and the other half were criminals.",
+   "He opened the door in a very short dressing gown.",
+   "They did not want to waste the ice, so it was mostly a drink."
+  ],
+  "shadow": [
+   "He was ill.",
+   "I shall be back till they match",
+   "Were you faking the footage?",
+   "I'll hold your hand",
+   "Not easy to tell the difference, to be honest.",
+   "we got on very well",
+   "What does it say on it?",
+   "I don't know why we didn't stay friends."
+  ],
+  "summary": "The host of a clever British quiz has had an unlikely life, and here is seven minutes of it at full speed. A grandfather with a box on the shelf, a child in the control room on the most famous day of the space age, a criminal in a pub who is honest about his crime: each story lasts half a minute and ends with a bang. Before the laugh is over, the comedians beside her have added a joke of their own, usually rude. The difficulty is not her voice, which is beautifully clear. The difficulty is speed of thought. You must see the picture, hear the twist and be ready for the next story without a pause.",
+  "accent_notes": [
+   "The hard half of the day: a clear main voice, but quick cuts between programmes, overlapping jokes and laughter on the key word. Mildly rude language and jokes about bodies.",
+   "Sandi Toksvig was born in Copenhagen and grew up partly in America, but her English is now upper-middle-class southern British. She has said that she copied it from old films. An accent can be a choice.",
+   "She drops to a quiet, flat voice for the twist: 'no, but I owed them one'. British punchlines are often softer than the rest of the story, so listen harder when the voice falls.",
+   "Weak forms: 'he'd take out the false blue one, he'd put in ...' where 'he'd' = he would, for a habit in the past.",
+   "Understatement: 'not easy to tell the difference, to be honest'. Implied: journalists are criminals, too.",
+   "The Julie Andrews joke needs 'My Favorite Things', a song about raindrops and kittens. If a whole room laughs at nothing, suspect a song or a film."
+  ],
+  "speak": "Speak for two minutes: tell three true stories from your life, each in thirty seconds and each with the surprise in the last words. Then say which one British friends would like best, and why. Use 'as chance would have it' and 'to be honest'."
+ },
+ {
+  "id": "li-349",
+  "day": 175,
+  "title": "Susie McCabe: 'If your plate's beige, you'll be beige'",
+  "accent": "en-scotland",
+  "level": "C1",
+  "kind": "comedy",
+  "mins": 6.1,
+  "media": {
+   "type": "youtube",
+   "yt": "xh06K8YYyN8",
+   "start": 0,
+   "end": 366
+  },
+  "source": {
+   "name": "Comedy Central UK (Susie McCabe, Comedy Central Live, August 2024)",
+   "page": "https://www.youtube.com/watch?v=xh06K8YYyN8",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a slimming club",
+    "meaning": "British: a group that meets to lose weight",
+    "ur": "وزن گھٹانے والوں کا کلب"
+   },
+   {
+    "w": "tinned",
+    "meaning": "British: sold in a metal can",
+    "ur": "ڈبہ بند"
+   },
+   {
+    "w": "ornamental",
+    "meaning": "for decoration, not for use",
+    "ur": "سجاوٹی"
+   },
+   {
+    "w": "contemplate",
+    "meaning": "think deeply about",
+    "ur": "سوچ میں ڈوبنا"
+   },
+   {
+    "w": "beige",
+    "meaning": "a pale brown colour. Implied: dull, and here: fried food",
+    "ur": "ہلکا بادامی؛ پھیکا"
+   },
+   {
+    "w": "an apparatus",
+    "meaning": "Here: the equipment in a school gym",
+    "ur": "ورزش کا سامان"
+   },
+   {
+    "w": "a bean bag",
+    "meaning": "a small bag of dried beans used in children's games",
+    "ur": "دانوں سے بھری تھیلی"
+   },
+   {
+    "w": "bark at someone",
+    "meaning": "literal: a dog's sound. Implied: give loud orders",
+    "ur": "کسی پر چلّانا"
+   },
+   {
+    "w": "take someone to your bosom",
+    "meaning": "Implied: treat a person with great affection",
+    "ur": "گلے لگا لینا، اپنا لینا"
+   },
+   {
+    "w": "jumping with",
+    "meaning": "Scottish informal: completely full of",
+    "ur": "سے بھرا ہوا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the comedian's target?",
+    "options": [
+     "Her doctor",
+     "The price of fruit",
+     "The cheerful advice of a slimming club leader"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does she say about school sport when she was young?",
+    "options": [
+     "It made everybody fit",
+     "It was strange and useless",
+     "It was forbidden"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does she feel about the healthy dessert?",
+    "options": [
+     "It could never replace the real thing",
+     "It is the best thing she has eaten",
+     "It is too expensive"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which decade did she grow up? (one word or number)",
+    "answers": [
+     "1980s",
+     "the 1980s",
+     "eighties",
+     "80s",
+     "the eighties"
+    ]
+   },
+   {
+    "q": "What is the name of the woman at the club?",
+    "answers": [
+     "Margaret"
+    ]
+   },
+   {
+    "q": "What does she have besides freckles? High ... (two words)",
+    "answers": [
+     "blood pressure",
+     "high blood pressure"
+    ]
+   },
+   {
+    "q": "How many children were in the games hall?",
+    "answers": [
+     "32",
+     "thirty-two"
+    ]
+   },
+   {
+    "q": "For what job were the ropes useful?",
+    "answers": [
+     "pirate",
+     "a pirate",
+     "pirates"
+    ]
+   },
+   {
+    "q": "What did they put on their heads? (two words)",
+    "answers": [
+     "bean bag",
+     "a bean bag",
+     "bean bags",
+     "beanbag"
+    ]
+   },
+   {
+    "q": "Which chocolate spread does she always have ready? (name)",
+    "answers": [
+     "Nutella"
+    ]
+   }
+  ],
+  "dictation": [
+   "The app told her what a mirror used to tell her.",
+   "It is not the food that hurts, it is the people.",
+   "She believed that fruit was born in a metal can.",
+   "Nobody takes only a small spoon to a big jar.",
+   "The pretend chocolate would only upset her stomach."
+  ],
+  "shadow": [
+   "I'll be honest with you",
+   "That used to be called a mirror.",
+   "It's a pretty depressing situation",
+   "Snacks are the reason that I'm here.",
+   "I don't think it will, Margaret.",
+   "I've got a treat for you",
+   "you're trying to fit your head in the jar",
+   "Hey folks, you've been lovely."
+  ],
+  "summary": "A Glasgow comedian has reached her forties and has done something desperate: she has joined a club for people who want to be thinner. The leader, an energetic older lady, believes in rhymes, sprays and very small spoons. The comedian believes in chocolate. To explain herself she takes us back to her school days, when fruit was something under glass and exercise was a mystery with ropes. Then we return to the class for a recipe. By combining three sad ingredients, she is promised, she will get a famous luxury sweet. Her reply, delivered slowly and without mercy, is the best line of the night. The rhythm is simple: a hopeful idea from Margaret, a pause, and reality.",
+  "accent_notes": [
+   "The hard half of the day: Glasgow speech with a microphone and a laughing hall. One strong swear word, partly bleeped, comes in the first seconds and returns twice.",
+   "The first line begins in the middle of a joke, which comes again at about 1:50: only two ways to get fruit in the 1980s, 'tinned or ornamental'. Enjoy it the second time.",
+   "Glasgow vowels: 'down', 'house', 'about' may be near 'doon', 'hoose', 'aboot'; 'good' and 'food' share one short, forward vowel. R is a quick tap or a soft curl: 'mirror', 'Margaret', 'freckles'.",
+   "T becomes a catch in the throat: 'what', 'eat', 'getting'. L is dark everywhere: 'club', 'lid', 'Nutella'.",
+   "'See when you've got a jar ...' and 'see if your plate's beige': 'see' opens a topic in Scottish speech. It does not mean 'look'.",
+   "Ryvita is a dry rye cracker for people on a diet. 'My house is jumping with Ryvita' is sarcasm. Implied: I have never bought any."
+  ],
+  "speak": "Speak for two minutes: do slogans and clubs help people to live more healthily, or do they only make them feel guilty? Give your view, one funny example and one serious one. Use 'jumping with' or 'contemplate', and end on your best line."
+ },
+ {
+  "id": "li-350",
+  "day": 175,
+  "title": "Sarah Millican buys a house: ice cream, toast and a very posh lady",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "comedy",
+  "mins": 8.1,
+  "media": {
+   "type": "youtube",
+   "yt": "iYxNWsJkuGs",
+   "start": 326,
+   "end": 814
+  },
+  "source": {
+   "name": "Sarah Millican (30 Funny Minutes!, stand-up)",
+   "page": "https://www.youtube.com/watch?v=iYxNWsJkuGs",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a workaholic",
+    "meaning": "a person who cannot stop working",
+    "ur": "کام کا نشئی"
+   },
+   {
+    "w": "smugly",
+    "meaning": "too pleased with yourself",
+    "ur": "خود پر اِتراتے ہوئے"
+   },
+   {
+    "w": "put the world to rights",
+    "meaning": "British: talk about everything that is wrong and how to repair it",
+    "ur": "دنیا جہان کے مسئلوں پر گپ لگانا"
+   },
+   {
+    "w": "flag someone down",
+    "meaning": "make a vehicle stop by waving",
+    "ur": "ہاتھ ہلا کر گاڑی رکوانا"
+   },
+   {
+    "w": "a marquee",
+    "meaning": "British: a very large tent for parties",
+    "ur": "بڑا شامیانہ"
+   },
+   {
+    "w": "posh",
+    "meaning": "British informal: from a high social class",
+    "ur": "اونچے طبقے کا، نستعلیق"
+   },
+   {
+    "w": "knickers",
+    "meaning": "British: women's underpants",
+    "ur": "زنانہ زیرِ جامہ"
+   },
+   {
+    "w": "layman's terms",
+    "meaning": "simple words that are not technical",
+    "ur": "عام فہم زبان"
+   },
+   {
+    "w": "a damp-proof course",
+    "meaning": "a layer in a wall that stops water; here misunderstood as a lesson",
+    "ur": "دیوار میں نمی روکنے والی تہہ"
+   },
+   {
+    "w": "me fella",
+    "meaning": "northern: my boyfriend or husband",
+    "ur": "میرا ساتھی، میرا بندہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why did she decide to buy a house?",
+    "options": [
+     "Her boss told her to",
+     "Her life was only work, and she wanted a home like that of her parents",
+     "She had won some money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the joke about the 'course'?",
+    "options": [
+     "She thinks that it is a meal",
+     "She thinks that it is a race",
+     "She thinks that it is something you study"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the toasting fork not work?",
+    "options": [
+     "She had left the little door of the fire closed",
+     "The bread was old",
+     "The fire was out"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "At what time did she stop work in her old office job?",
+    "answers": [
+     "five",
+     "5",
+     "five o'clock",
+     "5 o'clock"
+    ]
+   },
+   {
+    "q": "In which city did she rent a flat?",
+    "answers": [
+     "Manchester"
+    ]
+   },
+   {
+    "q": "How many years have her parents lived in their house?",
+    "answers": [
+     "47",
+     "forty-seven"
+    ]
+   },
+   {
+    "q": "How many ice creams did her sister bring in?",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "What did her father have in his hands? The ... (one word)",
+    "answers": [
+     "paper",
+     "newspaper",
+     "the paper"
+    ]
+   },
+   {
+    "q": "What does she want to see from her bedroom? A ... (one word)",
+    "answers": [
+     "tree",
+     "a tree"
+    ]
+   },
+   {
+    "q": "What is she wearing at home instead of having warm floors? (one word)",
+    "answers": [
+     "slippers"
+    ]
+   }
+  ],
+  "dictation": [
+   "She missed going upstairs to bed, but now the food is downstairs.",
+   "A grown woman was running after the ice cream van.",
+   "Her father answered the knock as if he were in an office.",
+   "Someone was crying in the bedroom, so he could not show it to her.",
+   "You cannot make toast through a closed door."
+  ],
+  "shadow": [
+   "I was not a workaholic.",
+   "I wanted to settle down.",
+   "Do you want one?",
+   "I cannot take that.",
+   "I've got slippers.",
+   "I haven't got time to go to college.",
+   "I can't get it to work."
+  ],
+  "summary": "A comedian from the north-east of England reads that people who work too much are usually hiding from something. She decides to build a life outside the job and begins with bricks. Before the search we visit her parents, where two adult sisters hear a familiar tune in the street and behave like children, and where a father receives a present in the worst possible room. Then come the houses: one sold by an unhappy couple, one by a lady who is proud of her floors. Every time somebody is grand, she brings the conversation back to laundry, bread or biscuits. The laugh usually sits in her last two or three words, so do not relax too early.",
+  "accent_notes": [
+   "The clearer half? No: both halves of this day are hard. Adult language: she uses 'fuck' very often as a rhythm word, and there is some toilet humour. Understand it; do not copy it. The clip stops before the sexual jokes that follow.",
+   "Sarah Millican comes from South Shields, near Newcastle, so this is Tyneside speech. The tune rises at the end of statements, and 'pet', 'love' and 'flower' are friendly words for strangers.",
+   "Vowels: 'house' and 'out' may be short and tight; 'go', 'home' and 'both' have one long pure O; 'work' and 'first' may move towards 'wohk' and 'fohst'. 'Love', 'up' and 'come' have the vowel of 'put'.",
+   "P, T and K between vowels or at the end get a catch in the throat: 'what', 'bit', 'quite', 'started to'.",
+   "Grammar: 'me fella' = my boyfriend; elsewhere in the show 'us' can mean 'me' ('do us a favour').",
+   "The voice does the acting: high and round for the posh lady, flat and fast for herself. The class contrast is the joke. 'That doesn't impress me, love' is polite only in form."
+  ],
+  "speak": "Speak for two minutes: do houses show social class in your country as they do in Britain? Give your view, two signs of class and one exception. Tell it with a joke at the end, and use 'posh' and 'in layman's terms'."
+ },
+ {
+  "id": "li-351",
+  "day": 176,
+  "title": "Lagos reacts: 'It's a political tsunami'",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "news",
+  "mins": 4.0,
+  "media": {
+   "type": "youtube",
+   "yt": "PGEKqTLnAGQ",
+   "start": 0,
+   "end": 242
+  },
+  "source": {
+   "name": "TVC News Nigeria (Lagos, July 2018)",
+   "page": "https://www.youtube.com/watch?v=PGEKqTLnAGQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a defection",
+    "meaning": "leaving your party for another one",
+    "ur": "پارٹی بدلنا، انحراف"
+   },
+   {
+    "w": "carpet crossing",
+    "meaning": "Nigerian and Indian English: changing party in parliament",
+    "ur": "لوٹا کریسی، وفاداری بدلنا"
+   },
+   {
+    "w": "decamp",
+    "meaning": "Nigerian English: go over to another party",
+    "ur": "دوسری جماعت میں چلے جانا"
+   },
+   {
+    "w": "a chieftain",
+    "meaning": "Nigerian news English: an important party leader",
+    "ur": "پارٹی کا بڑا رہنما"
+   },
+   {
+    "w": "masquerade as",
+    "meaning": "pretend to be",
+    "ur": "کا بھیس بدلنا"
+   },
+   {
+    "w": "show your true colours",
+    "meaning": "Implied: finally show what you are really like",
+    "ur": "اصل رنگ دکھانا"
+   },
+   {
+    "w": "a quagmire",
+    "meaning": "literal: soft wet ground. Implied: a situation that is hard to leave",
+    "ur": "دلدل، مشکل صورتِ حال"
+   },
+   {
+    "w": "cripple",
+    "meaning": "Here: damage something so badly that it cannot work",
+    "ur": "مفلوج کر دینا"
+   },
+   {
+    "w": "watch your back",
+    "meaning": "Implied: be careful, someone may attack you",
+    "ur": "چوکنا رہنا"
+   },
+   {
+    "w": "steadfast",
+    "meaning": "formal: loyal and not changing",
+    "ur": "ثابت قدم"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What has happened?",
+    "options": [
+     "Dozens of lawmakers have left the ruling party",
+     "The president has resigned",
+     "An election has been cancelled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do the party men in Lagos explain it?",
+    "options": [
+     "It was the fault of the newspapers",
+     "They agree with those who left",
+     "Those who left were never loyal and wanted personal gain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the last group of speakers think?",
+    "options": [
+     "It is nothing",
+     "It is a serious danger for the ruling party",
+     "It is good news for farmers"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many senators left the party?",
+    "answers": [
+     "14",
+     "fourteen"
+    ]
+   },
+   {
+    "q": "How many members of the lower house left?",
+    "answers": [
+     "37",
+     "thirty-seven"
+    ]
+   },
+   {
+    "q": "In which year is the next general election?",
+    "answers": [
+     "2019"
+    ]
+   },
+   {
+    "q": "On which day of the week did people hear the news?",
+    "answers": [
+     "Tuesday"
+    ]
+   },
+   {
+    "q": "Whom do the loyal ones support? President ... (surname)",
+    "answers": [
+     "Buhari"
+    ]
+   },
+   {
+    "q": "Which huge wave is used as a picture of the event?",
+    "answers": [
+     "tsunami",
+     "a tsunami",
+     "a political tsunami"
+    ]
+   },
+   {
+    "q": "Whose will can decide now, says one resident? (one word)",
+    "answers": [
+     "God",
+     "God's",
+     "the will of God"
+    ]
+   }
+  ],
+  "dictation": [
+   "It is better to have a few hundred people who agree than a thousand who do not.",
+   "Their actions did not surprise him at all.",
+   "Fighting for the country and fighting for yourself are two different things.",
+   "The government should be careful now.",
+   "It is better to be known for the truth."
+  ],
+  "shadow": [
+   "these are two different",
+   "not surprising to me",
+   "I can assure you",
+   "let us know",
+   "I think it's a political tsunami",
+   "it hardly happens",
+   "to remain steadfast and to remain consistent"
+  ],
+  "summary": "One Tuesday in 2018, Nigerians learn that more than fifty politicians have changed sides overnight. A television reporter goes round Lagos to ask what it means. Men of the party that has lost them shrug: these people were only wearing our shirt, and now we can see who is real. Their chairman says the same in grander language. Citizens outside the party are less relaxed. One compares the event with a natural disaster and tells the government to look behind it; another thinks that big changes rarely come and leaves the result to heaven. The last speaker does not talk about parties at all, but about character. Names and initials fly past, but the argument is as old as politics.",
+  "accent_notes": [
+   "The hard half of the day: street and office sound, party initials and several Nigerian accents, mostly shaped by Yoruba. First learn the letters: APC is the ruling party, PDP and ADC are the parties that people join.",
+   "TH is T or D: 'the truth' near 'de troot', 'that' near 'dat'. H may be added or lost at the start of a word by some Yoruba speakers, so 'actions' and 'hardly' need care.",
+   "Vowels are few and full: 'party', 'back' and 'loyalists' use pure sounds. Stress is spread, so 'interests' can have three strong beats.",
+   "Nigerian political words: 'decamp', 'chieftain', 'carpet crossing', 'dumped'. They are normal in serious newspapers there.",
+   "Elevated style is polite and popular: 'steadfast', 'consistent', 'quagmire'. Implied: I am an educated person speaking about an important matter.",
+   "'You and I know that ...' brings the listener onto the speaker's side before the opinion comes."
+  ],
+  "speak": "Speak for two minutes: should a politician who changes party in the middle of a term lose the seat? Argue for a rule, compare Nigeria with your own country and answer one objection. Use 'show your true colours' and 'watch your back'."
+ },
+ {
+  "id": "li-352",
+  "day": 176,
+  "title": "Brooklyn: 'It's just the way we talk'",
+  "accent": "en-US",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 5.4,
+  "media": {
+   "type": "youtube",
+   "yt": "_3pnHcYuzOQ",
+   "start": 0,
+   "end": 324
+  },
+  "source": {
+   "name": "News 12 New York (Chris Scali, March 2026)",
+   "page": "https://www.youtube.com/watch?v=_3pnHcYuzOQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "go viral",
+    "meaning": "spread very fast on the internet",
+    "ur": "انٹرنیٹ پر تیزی سے پھیلنا"
+   },
+   {
+    "w": "doing cardio",
+    "meaning": "literal: exercise for the heart. Here: a joke, the accent is working very hard",
+    "ur": "دل کی ورزش؛ یہاں مذاق: بہت زور دار"
+   },
+   {
+    "w": "blow up",
+    "meaning": "slang: become famous suddenly",
+    "ur": "اچانک مشہور ہو جانا"
+   },
+   {
+    "w": "easy breezy",
+    "meaning": "informal: very easy, no problem",
+    "ur": "بہت آسان"
+   },
+   {
+    "w": "a fuss",
+    "meaning": "unnecessary excitement or worry",
+    "ur": "بلاوجہ کا ہنگامہ"
+   },
+   {
+    "w": "rapid-fire",
+    "meaning": "asked very quickly, one after another",
+    "ur": "تابڑ توڑ"
+   },
+   {
+    "w": "step it up",
+    "meaning": "informal: do better, try harder",
+    "ur": "بہتر کارکردگی دکھانا"
+   },
+   {
+    "w": "a shout-out",
+    "meaning": "informal: a public greeting or word of praise",
+    "ur": "سرِعام ذکر، شاباش"
+   },
+   {
+    "w": "a Cinderella story",
+    "meaning": "Implied: a surprising success of someone nobody expected",
+    "ur": "غیر متوقع کامیابی کی کہانی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why is this man on the news?",
+    "options": [
+     "He found a lost child",
+     "He opened a restaurant",
+     "People loved the way he spoke in an airport interview"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did he find the airport, in fact?",
+    "options": [
+     "Easy, although he had expected long queues",
+     "Closed",
+     "Dangerous"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What mistake do people make about New Yorkers like him?",
+    "options": [
+     "They think that he is rich",
+     "They think that he has no education",
+     "They think that he is shy"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which part of Brooklyn was he born?",
+    "answers": [
+     "Bensonhurst"
+    ]
+   },
+   {
+    "q": "Where is he on holiday?",
+    "answers": [
+     "the Bahamas",
+     "Bahamas"
+    ]
+   },
+   {
+    "q": "How many hours early did he reach the airport?",
+    "answers": [
+     "four",
+     "4"
+    ]
+   },
+   {
+    "q": "Which college did he go to? (name)",
+    "answers": [
+     "St. John's",
+     "St John's",
+     "Saint John's",
+     "St Johns"
+    ]
+   },
+   {
+    "q": "Which everyday drink shows that somebody is not from New York?",
+    "answers": [
+     "water"
+    ]
+   },
+   {
+    "q": "Which team will his college play tonight?",
+    "answers": [
+     "Duke"
+    ]
+   },
+   {
+    "q": "What does he run on YouTube? A sports ... channel (one word)",
+    "answers": [
+     "analysis",
+     "analytics"
+    ]
+   }
+  ],
+  "dictation": [
+   "His girlfriend wants him to put the phone away.",
+   "The best pizza was years ago, and it is not the same now.",
+   "He hears the way they say one word, and he knows.",
+   "Nothing is so serious that you should forget to live.",
+   "He is nervous about the game, but he has faith."
+  ],
+  "shadow": [
+   "Born and raised.",
+   "I can't argue with her.",
+   "I don't know what the fuss was going about.",
+   "You have to understand.",
+   "I'm perfectly educated.",
+   "That's a good question.",
+   "That drove me crazy.",
+   "Life is too short."
+  ],
+  "summary": "A few words to a reporter at an airport made a young man from Brooklyn famous for a week, and not because of what he said. A local channel finds him on holiday and wants to know everything: his pizza, his bagels, his girlfriend's patience and his secret for a happy life. He is delighted, a little confused, and exactly as loud as people hoped. In the middle of the fun he says something serious. Strangers hear him and decide that he is not clever, although he has a degree. The presenter, who enjoys every vowel, asks him to say one word without his accent, and the result proves that some things cannot be switched off.",
+  "accent_notes": [
+   "The clearer half of the day: one speaker, simple words, a good telephone line. The accent is the subject of the interview, so listen to it as a student.",
+   "Brooklyn AW: 'talk', 'water', 'saw' and 'all' have a high, round vowel, near 'tawk' and 'wawda'. This is the word test at about 3:15.",
+   "R may disappear after a vowel: 'here', 'years', 'over' near 'hee-uh', 'yee-uhs', 'ovuh'. Many younger New Yorkers now keep it.",
+   "TH may be D: 'the', 'they', 'that' near 'da', 'dey', 'dat'. T between vowels is a quick D: 'better', 'water', 'got to'.",
+   "'All right?', 'okay?', 'you know' and 'listen' keep the listener close. They look like questions, but he does not wait for an answer.",
+   "'If anybody bothers you, let me know' is a warm joke about the tough New Yorker of films. Implied: we are friends now."
+  ],
+  "speak": "Speak for two minutes: should people change their accent to be taken seriously at work? Say yes or no, give one reason from this interview and one from your own life, and answer an objection. Use 'step it up' or 'a fuss'."
+ },
+ {
+  "id": "li-353",
+  "day": 177,
+  "title": "Documentary: the night shift that answers America's phone",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "news",
+  "mins": 8.6,
+  "media": {
+   "type": "youtube",
+   "yt": "7MVfAVnUF9Y",
+   "start": 0,
+   "end": 515
+  },
+  "source": {
+   "name": "CNA Insider, Singapore (Insight: outsourcing in India and the Philippines, May 2026)",
+   "page": "https://www.youtube.com/watch?v=7MVfAVnUF9Y",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "outsource",
+    "meaning": "pay another company to do part of your work",
+    "ur": "کام باہر کی کمپنی سے کروانا"
+   },
+   {
+    "w": "in the firing line",
+    "meaning": "Implied: in the position where you will be hurt first",
+    "ur": "نشانے پر، زد میں"
+   },
+   {
+    "w": "job displacement",
+    "meaning": "formal: people losing jobs because something replaces them",
+    "ur": "نوکریوں کا چھن جانا"
+   },
+   {
+    "w": "fear-mongering",
+    "meaning": "making people afraid on purpose",
+    "ur": "خوف پھیلانا"
+   },
+   {
+    "w": "the graveyard shift",
+    "meaning": "work done in the middle of the night",
+    "ur": "رات گئے کی شفٹ"
+   },
+   {
+    "w": "cater to",
+    "meaning": "give a certain group what it needs",
+    "ur": "کی ضرورت پوری کرنا"
+   },
+   {
+    "w": "steal someone's lunch (usually 'eat')",
+    "meaning": "Implied: take the business of someone",
+    "ur": "کسی کا کاروبار چھین لینا"
+   },
+   {
+    "w": "come to a standstill",
+    "meaning": "stop completely",
+    "ur": "بالکل رک جانا"
+   },
+   {
+    "w": "comb through",
+    "meaning": "search very carefully",
+    "ur": "باریک بینی سے چھاننا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the film's main question?",
+    "options": [
+     "Why do people in Asia sleep badly?",
+     "Will machines take the work of millions of office workers in Asia?",
+     "Which country has the best food?"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do these people work at night?",
+    "options": [
+     "Their customers are awake on the other side of the world",
+     "Electricity is cheaper",
+     "Their offices are closed by day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What makes this work easy to give to a machine?",
+    "options": [
+     "It needs strong hands",
+     "It is done outdoors",
+     "It repeats the same steps, so a pattern can be learned"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What is the name of the machine that speaks first?",
+    "answers": [
+     "Lisa"
+    ]
+   },
+   {
+    "q": "At what time does the Filipino worker's day begin?",
+    "answers": [
+     "10 pm",
+     "10:00 p.m.",
+     "ten",
+     "ten p.m.",
+     "10",
+     "ten o'clock"
+    ]
+   },
+   {
+    "q": "How many children can he send to a private school?",
+    "answers": [
+     "four",
+     "4"
+    ]
+   },
+   {
+    "q": "About how many million workers does the industry have in the Philippines?",
+    "answers": [
+     "2",
+     "two",
+     "2 million"
+    ]
+   },
+   {
+    "q": "And in India? (million)",
+    "answers": [
+     "6",
+     "six",
+     "6 million"
+    ]
+   },
+   {
+    "q": "What hot drink helps the Indian workers at midnight?",
+    "answers": [
+     "tea"
+    ]
+   },
+   {
+    "q": "Which computer problem of 1999 made the industry grow? (short name)",
+    "answers": [
+     "Y2K",
+     "the millennium bug",
+     "millennium bug"
+    ]
+   }
+  ],
+  "dictation": [
+   "The voice on the phone is friendly, but it is not a person.",
+   "He eats a heavy meal because his body must stay awake.",
+   "With this job he could buy a house for his family.",
+   "Companies wanted the same work done for less money.",
+   "They know that it is coming, but they have not felt it yet."
+  ],
+  "shadow": [
+   "Let me tell you a story.",
+   "But that promise is broken.",
+   "I work on a graveyard shift.",
+   "It helps me energize my body to be awake.",
+   "That is the usual conversations",
+   "Hot tea at midnight is fuel for these workers.",
+   "but we know that it's coming",
+   "So, people were panicking"
+  ],
+  "summary": "When an American rings about a bank account, the person who answers may be eating dinner at what should be bedtime, in Manila or Bengaluru. This documentary from Singapore follows some of those people through the dark hours. Their job brought new homes, better schools and pride to millions of families. Now a cheerful computer voice, which never needs coffee, can do much of it. Workers, experts and business people from several countries explain how the industry was born from an old fear about dates, why rich companies liked it, and why the qualities that made it successful may destroy it. The narrator asks whether the danger is real. The faces at the desks suggest that they already know.",
+  "accent_notes": [
+   "The clearer half of the day: a trained narrator from Singapore joins four or five kinds of Asian English. Meet each voice as a new accent and write down where the person comes from.",
+   "Filipino English: American R, clear full vowels, P and F sometimes close ('Philippines', 'phone'), and stress on a different syllable now and then. 'Working on a BPO company' = in a BPO company.",
+   "Indian English: a quick, even rhythm, T and D with the tongue curled back, and 'better in for our future opportunities', where the speaker repairs the sentence while talking.",
+   "The narrator uses short news sentences without verbs or with the present tense: '10:00 p.m. Most of the Philippines is ready for bed.' It creates a scene.",
+   "Listen to numbers: '50 to 55%', '2 to 3 million'. Experts say ranges, because the truth is not known.",
+   "The film also uses questions for tension: 'Is this all just fear-mongering?' Implied: perhaps not."
+  ],
+  "speak": "Speak for two minutes: if a machine can do a job, should a company still pay people for it? Take a side, use one fact from the film and one from your own country, and answer the other side. Use 'in the firing line' and 'fear-mongering'."
+ },
+ {
+  "id": "li-354",
+  "day": 177,
+  "title": "Documentary: Belfast, 1980, the last stronghold of punk",
+  "accent": "en-IE",
+  "level": "C1",
+  "kind": "news",
+  "mins": 5.8,
+  "media": {
+   "type": "youtube",
+   "yt": "I8pqqvbpf2Q",
+   "start": 0,
+   "end": 350
+  },
+  "source": {
+   "name": "BBC Archive (Something Else, Belfast, 1980)",
+   "page": "https://www.youtube.com/watch?v=I8pqqvbpf2Q",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "drab",
+    "meaning": "without colour or interest",
+    "ur": "پھیکا، بے رنگ"
+   },
+   {
+    "w": "a sectarian squabble",
+    "meaning": "a noisy quarrel between religious groups",
+    "ur": "فرقہ وارانہ جھگڑا"
+   },
+   {
+    "w": "take its toll",
+    "meaning": "cause slow, serious damage",
+    "ur": "نقصان پہنچانا، اثر دکھانا"
+   },
+   {
+    "w": "resilient",
+    "meaning": "able to recover from hard times",
+    "ur": "سخت جان، حوصلہ مند"
+   },
+   {
+    "w": "stalk",
+    "meaning": "follow or walk quietly like a hunter",
+    "ur": "دبے پاؤں گشت کرنا"
+   },
+   {
+    "w": "a wasteland",
+    "meaning": "literal: empty land. Implied: a place with nothing good in it",
+    "ur": "بنجر، ویران جگہ"
+   },
+   {
+    "w": "graffiti",
+    "meaning": "words or pictures painted on walls",
+    "ur": "دیواروں پر لکھائی"
+   },
+   {
+    "w": "a slogan",
+    "meaning": "a short phrase used by a party or a product",
+    "ur": "نعرہ"
+   },
+   {
+    "w": "a venue",
+    "meaning": "a place where concerts happen",
+    "ur": "تقریب یا کنسرٹ کی جگہ"
+   },
+   {
+    "w": "a stronghold",
+    "meaning": "a place where an idea or a group is very strong",
+    "ur": "گڑھ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What do the first voices, from outside, imagine about the city?",
+    "options": [
+     "Only bombs and fear",
+     "Good weather and shops",
+     "Nothing at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the music do for these teenagers?",
+    "options": [
+     "It makes them rich",
+     "It gives them a place where religion does not matter",
+     "It helps them to join the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How sure are they that it can end the conflict?",
+    "options": [
+     "Completely sure",
+     "They think that it makes things worse",
+     "Not sure: it helps person by person"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which building is shown during the council meeting? (two words)",
+    "answers": [
+     "City Hall",
+     "the City Hall",
+     "Belfast City Hall"
+    ]
+   },
+   {
+    "q": "From which country are the soldiers in the streets? (adjective)",
+    "answers": [
+     "British",
+     "Britain",
+     "UK"
+    ]
+   },
+   {
+    "q": "What kind of wasteland is the city to one speaker? (one word)",
+    "answers": [
+     "political"
+    ]
+   },
+   {
+    "q": "What used to be written on the walls? Political ... (one word)",
+    "answers": [
+     "slogans",
+     "slogan"
+    ]
+   },
+   {
+    "q": "Do they think that there are enough places to play? (yes or no)",
+    "answers": [
+     "no"
+    ]
+   },
+   {
+    "q": "One person will not say one thing about himself. What? His ... (one word)",
+    "answers": [
+     "religion"
+    ]
+   }
+  ],
+  "dictation": [
+   "Outsiders think that nobody can live a normal life there.",
+   "Ordinary people have learned to live with the trouble.",
+   "He wanted to do something different from his brothers and his parents.",
+   "Some of the bands are good, but they do not get what they deserve.",
+   "If it changes one person, it was worth it."
+  ],
+  "shadow": [
+   "I'm just sorry for them.",
+   "in the normal way",
+   "I think it's all right",
+   "it was kind of boring",
+   "that's what really matters",
+   "No, definitely not.",
+   "I won't say what religion",
+   "one person, it's only a tiny particle"
+  ],
+  "summary": "What do you know about a place that you have only seen in the news? This short film, made with young people in the worst years of the Troubles, starts with strangers in other cities who say 'bombs' and 'fear'. Then the camera goes home. A dry, slightly mocking narrator shows us politicians quarrelling and soldiers on every corner, and after that the thing that he really wants to show: noisy concerts in a small bar. Teenagers with coloured hair explain why they come. For some it is just an evening out. For others it is the first room in which nobody asked about their church. They do not promise peace. They only say that something in them has changed.",
+  "accent_notes": [
+   "The hard half of the day: Belfast teenagers in 1980, with music and poor street microphones. The narrator is slow and clear, so let him carry you from scene to scene. The subject is a violent conflict; no violence is shown in detail.",
+   "Belfast vowels: 'now', 'down', 'around' near 'nigh', 'dine', 'arined'; 'boys' may be wide; 'good' and 'do' have a short, forward vowel. R is always strong: 'normal', 'barrier', 'before'.",
+   "The voice rises at the end of statements, so 'I think it's all right' can sound like a question.",
+   "TH between vowels can disappear: 'brothers' near 'brors', 'other' near 'or'. 'You know' and 'like' close a sentence.",
+   "'Aye' = yes. The speaker who will not name his religion says a great deal by refusing. Implied: that question is the problem.",
+   "Irony in the narration: 'a jolly good sectarian squabble', 'their normal business in the normal way'. The pictures show the opposite of the words."
+  ],
+  "speak": "Speak for two minutes: can music, or sport, bring divided people together, or is that only a nice story? Take a side, use one person from the film and one example from South Asia, and answer the cynic. Use 'take its toll' and 'a stronghold'."
+ },
+ {
+  "id": "li-355",
+  "day": 178,
+  "title": "Aliko Dangote: 'It was the most challenging thing in my entire life'",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "interview",
+  "mins": 8.2,
+  "media": {
+   "type": "youtube",
+   "yt": "J81W-fSayhA",
+   "start": 108,
+   "end": 600
+  },
+  "source": {
+   "name": "Al Jazeera English (Talk to Al Jazeera: Aliko Dangote, September 2026)",
+   "page": "https://www.youtube.com/watch?v=J81W-fSayhA",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a refinery",
+    "meaning": "a factory that turns crude oil into petrol and other products",
+    "ur": "تیل صاف کرنے کا کارخانہ"
+   },
+   {
+    "w": "the promised land",
+    "meaning": "from the Bible. Implied: a better future that people dream of",
+    "ur": "خوابوں کی سرزمین"
+   },
+   {
+    "w": "a fuel queue",
+    "meaning": "a line of cars waiting for petrol",
+    "ur": "پٹرول کے لیے قطار"
+   },
+   {
+    "w": "revoke",
+    "meaning": "officially cancel",
+    "ur": "منسوخ کرنا"
+   },
+   {
+    "w": "consummated",
+    "meaning": "formal: completed (of a deal)",
+    "ur": "مکمل شدہ (سودا)"
+   },
+   {
+    "w": "mafia",
+    "meaning": "Here: a secret group that protects its own profits",
+    "ur": "مافیا، مفاد پرست گروہ"
+   },
+   {
+    "w": "lethal",
+    "meaning": "able to kill",
+    "ur": "مہلک"
+   },
+   {
+    "w": "an escrow account",
+    "meaning": "money kept by a third party until a deal is finished",
+    "ur": "امانتی کھاتہ"
+   },
+   {
+    "w": "marshy",
+    "meaning": "soft and wet (of land)",
+    "ur": "دلدلی"
+   },
+   {
+    "w": "a dredger (he says 'dredge')",
+    "meaning": "a ship that lifts sand from the sea floor",
+    "ur": "ریت نکالنے والا جہاز"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why did he want to build it, according to him?",
+    "options": [
+     "To leave the cement business",
+     "Because the government ordered it",
+     "To end fuel shortages and show what Africans can do"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he mean by the 'mafia'?",
+    "options": [
+     "A group from Italy",
+     "People who profit from the old system and fight his project",
+     "His own engineers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did he think of giving up?",
+    "options": [
+     "No, because he had already come too far to go back",
+     "Yes, every week",
+     "Yes, and he did stop for ten years"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Since which year has the country had fuel queues, he says?",
+    "answers": [
+     "1973"
+    ]
+   },
+   {
+    "q": "How many million dollars did his group pay for the old refineries?",
+    "answers": [
+     "750",
+     "750 million"
+    ]
+   },
+   {
+    "q": "Within how many days was the president told that they would work?",
+    "answers": [
+     "90",
+     "ninety",
+     "90 days"
+    ]
+   },
+   {
+    "q": "For how many years was the first site blocked? (number)",
+    "answers": [
+     "3 and a half",
+     "3.5",
+     "three and a half",
+     "3 1/2"
+    ]
+   },
+   {
+    "q": "What percentage of the new land was wet? Over ... per cent (number)",
+    "answers": [
+     "70",
+     "seventy"
+    ]
+   },
+   {
+    "q": "How many million tons of sand did they pump?",
+    "answers": [
+     "65",
+     "sixty-five",
+     "65 million"
+    ]
+   },
+   {
+    "q": "What does he compare the project to crossing? The ... Ocean (one word)",
+    "answers": [
+     "Atlantic"
+    ]
+   }
+  ],
+  "dictation": [
+   "The old factories were promised to work, but they never did.",
+   "They paid interest on money that they could not use.",
+   "The land they were shown was dry; the land they received was not.",
+   "They had to build a road and a port before the factory.",
+   "When he looked back, he saw that he had already gone very far."
+  ],
+  "shadow": [
+   "Why were you going into such a big project?",
+   "How do we really address this issue?",
+   "They have never worked till today.",
+   "They are real mafia.",
+   "It took us 8 months.",
+   "They will sink.",
+   "So, we built that special road."
+  ],
+  "summary": "Africa's richest man sits beside the largest thing he has ever built and explains why it nearly was not built at all. The story starts with drivers waiting for petrol in a country full of oil. He first bought old state plants, paid, and lost them again after a change of president. So he decided to make his own. Then come the obstacles, told as calmly as a shopping list: a governor who said no, borrowed money growing more expensive in the bank, a killing, trees, water and roads that could not carry the machines. The interviewer keeps asking whether he wanted to stop. Remember that he defends his own record; critics accuse him of having too much power.",
+  "accent_notes": [
+   "The hard half of the day: relaxed, unhurried northern Nigerian English, with big numbers and long side stories. A colleague's murder is mentioned briefly.",
+   "Dangote comes from Kano, and Hausa shapes his rhythm: every syllable gets nearly equal weight, and 'the', 'to' and 'of' are not reduced. This helps you with small words, but the key word is less marked.",
+   "TH may be T or D: 'the trees' and 'the' near 'de trees' and 'de'. Final consonants are light: 'build', 'land' and 'paid' may lose the last sound. P and F can come close for some Hausa speakers.",
+   "Nigerian use: 'till today' = even now; 'they are from the same place, not the same family'; 'equipments' with S; 'I'm giving you just few of them' without 'a'.",
+   "He says 'you know' and 'actually' as pauses, and he starts a sentence again when he finds a better one. Wait for the second start.",
+   "Understatement: 'human challenges' covers years of political blocking. Implied: I could say much worse things about certain people."
+  ],
+  "speak": "Speak for two minutes: is it good for a poor country when one very rich man builds what the state could not? Argue for your view with one fact from the interview, one risk and one rule you would make. Use 'revoke' and 'till today' or 'the promised land'."
+ },
+ {
+  "id": "li-356",
+  "day": 178,
+  "title": "Raghuram Rajan on the campus: 'We should have fifty of them'",
+  "accent": "en-IN",
+  "level": "B2",
+  "kind": "interview",
+  "mins": 6.8,
+  "media": {
+   "type": "youtube",
+   "yt": "4bOUqUrbsuo",
+   "start": 0,
+   "end": 411
+  },
+  "source": {
+   "name": "NDTV (Walk the Talk, Raghuram Rajan with Shekhar Gupta, February 2006)",
+   "page": "https://www.youtube.com/watch?v=4bOUqUrbsuo",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a pundit",
+    "meaning": "from Hindi: an expert who gives opinions in public",
+    "ur": "ماہر، مبصر"
+   },
+   {
+    "w": "your alma mater",
+    "meaning": "the school or university where you studied",
+    "ur": "مادرِ علمی"
+   },
+   {
+    "w": "dreaded",
+    "meaning": "feared",
+    "ur": "جس سے لوگ ڈرتے ہوں"
+   },
+   {
+    "w": "liberalisation",
+    "meaning": "removing government controls from the economy",
+    "ur": "معاشی آزادی، لبرلائزیشن"
+   },
+   {
+    "w": "conditionality",
+    "meaning": "a rule that you must accept in order to get a loan",
+    "ur": "قرض کی شرط"
+   },
+   {
+    "w": "zealous",
+    "meaning": "too eager, full of energy for a cause",
+    "ur": "پُرجوش، حد سے زیادہ سرگرم"
+   },
+   {
+    "w": "on a war footing",
+    "meaning": "South Asian and formal English: with the speed of an emergency",
+    "ur": "جنگی بنیادوں پر"
+   },
+   {
+    "w": "the licence raj",
+    "meaning": "India: the old system in which business needed permits for everything",
+    "ur": "لائسنس راج"
+   },
+   {
+    "w": "a thicket of regulations",
+    "meaning": "literal: a dense group of bushes. Implied: far too many rules",
+    "ur": "قوانین کا جنگل"
+   },
+   {
+    "w": "awash with",
+    "meaning": "having very large amounts of",
+    "ur": "سے بھرا ہوا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the guest most worried about?",
+    "options": [
+     "The country has too many universities",
+     "The country may run out of trained people",
+     "Foreign companies are leaving"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he say about the loans of the early 1990s?",
+    "options": [
+     "They were a terrible mistake",
+     "They were never received",
+     "They helped, because the government made the reforms its own"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is his advice on higher education?",
+    "options": [
+     "Remove many rules and let it grow quickly",
+     "Close the weak colleges",
+     "Allow only the government to teach"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "How old was the guest at the time?",
+    "answers": [
+     "43",
+     "forty-three"
+    ]
+   },
+   {
+    "q": "How many of the famous institutes (IITs) did he want? (number)",
+    "answers": [
+     "50",
+     "fifty"
+    ]
+   },
+   {
+    "q": "About how many students are selected each year, says the interviewer?",
+    "answers": [
+     "2000",
+     "2,000",
+     "two thousand"
+    ]
+   },
+   {
+    "q": "Which American institute is in China but not in India? (letters)",
+    "answers": [
+     "MIT"
+    ]
+   },
+   {
+    "q": "In which country was one Indian school not allowed to open a branch?",
+    "answers": [
+     "Singapore"
+    ]
+   },
+   {
+    "q": "What is going up very fast and shows a lack of skills? (one word)",
+    "answers": [
+     "wages",
+     "wage",
+     "salaries"
+    ]
+   },
+   {
+    "q": "Which Indian company is praised for its training?",
+    "answers": [
+     "Infosys"
+    ]
+   }
+  ],
+  "dictation": [
+   "The bank has a bad reputation, and he knows it.",
+   "A good student may fail because of one bad morning.",
+   "It is like a rich economy inside a poor country.",
+   "There are millions of graduates whom nobody can employ.",
+   "A trained worker may leave, but the nation still gains."
+  ],
+  "shadow": [
+   "It's a great afternoon to be speaking with you.",
+   "I think we have a reputational problem.",
+   "I found that surprising.",
+   "We need far more.",
+   "Why aren't we welcoming Yale?",
+   "Where are these people going to come?",
+   "It's a sign of our success."
+  ],
+  "summary": "Two men walk through the grounds of a famous Indian college. One is a journalist with a sharp tongue; the other was a student here, and is now, surprisingly young, the chief economist of an organisation that many people in the city fear. He defends it calmly, then moves to what really interests him. The economy is racing, companies ask for thousands of engineers, and the best colleges turn away almost everybody. At the same time, countless people with degrees cannot find work. How can both be true? He blames old controls and asks why great foreign universities are not invited in. The interview is twenty years old, so listen as a judge: which of his warnings came true?",
+  "accent_notes": [
+   "The clearer half of the day: two educated speakers of Indian English in a real conversation, both fluent and quick, outdoors.",
+   "Rajan's accent is a mixture of South Indian and American: he often sounds the R in 'reform', 'overseas' and 'first', but keeps a rather even rhythm. T in 'great' and 'institutes' may be made further back than in British English.",
+   "The interviewer's Delhi English is more marked: W and V are close in 'very' and 'war', and he turns statements into questions with a rising voice.",
+   "Acronyms everywhere: IMF, IIT, IIM, HRD, MIT, IT. The interviewer jokes about 'three-letter words'. Each letter is said with nearly equal stress.",
+   "'Right' and 'absolutely' at the start of an answer show politeness. Watch for the 'but' that follows: 'That's right. But also ...' is where he disagrees.",
+   "'I do think', 'I firmly believe', 'in a sense', 'to some extent': these small phrases set the strength of an opinion. Collect them for IELTS part 3."
+  ],
+  "speak": "Speak for two minutes: what should your country do first, build more universities or improve the ones it has? Give your choice, a reason, an example and a reply to the other side. Use 'on a war footing' and 'to some extent'."
+ },
+ {
+  "id": "li-357",
+  "day": 179,
+  "title": "Health story: 'What do you have to lose?' Testing drugs in a hurry",
+  "accent": "en-AU",
+  "level": "C1",
+  "kind": "news",
+  "mins": 5.7,
+  "media": {
+   "type": "youtube",
+   "yt": "F1XgrySQLNk",
+   "start": 3,
+   "end": 346
+  },
+  "source": {
+   "name": "ABC News, Australia (7.30, Dr Norman Swan, April 2020)",
+   "page": "https://www.youtube.com/watch?v=F1XgrySQLNk",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "debilitating",
+    "meaning": "making a person very weak",
+    "ur": "کمزور کر دینے والا"
+   },
+   {
+    "w": "ratchet up",
+    "meaning": "increase step by step",
+    "ur": "درجہ بدرجہ بڑھانا"
+   },
+   {
+    "w": "a cytokine storm",
+    "meaning": "medicine: a dangerous overreaction of the body's defence",
+    "ur": "مدافعتی نظام کا شدید ردِ عمل"
+   },
+   {
+    "w": "inflammation",
+    "meaning": "red, hot swelling inside the body or on it",
+    "ur": "سوزش، ورم"
+   },
+   {
+    "w": "short-circuit",
+    "meaning": "Implied: make a long process quicker by leaving out steps",
+    "ur": "عمل کو مختصر کرنا"
+   },
+   {
+    "w": "throw something to the winds",
+    "meaning": "Implied: stop caring about it completely",
+    "ur": "ہوا میں اڑا دینا"
+   },
+   {
+    "w": "unproven",
+    "meaning": "not shown to work",
+    "ur": "غیر ثابت شدہ"
+   },
+   {
+    "w": "dampen",
+    "meaning": "Here: make weaker",
+    "ur": "دھیما کرنا، کم کرنا"
+   },
+   {
+    "w": "in peril of",
+    "meaning": "formal: in danger of",
+    "ur": "کے خطرے میں"
+   },
+   {
+    "w": "the holy grail",
+    "meaning": "Implied: the thing that everybody wants most to find",
+    "ur": "سب سے بڑی مراد"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the report's main message?",
+    "options": [
+     "Even in an emergency, medicines must be tested properly",
+     "Any drug is better than none",
+     "A vaccine is ready"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is the old malaria drug a risk?",
+    "options": [
+     "It is too expensive",
+     "It tastes bad",
+     "It can disturb the rhythm of the heart"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is special about the drug that the company is testing?",
+    "options": [
+     "It is made from plants",
+     "It stops the virus from copying itself",
+     "It makes the immune system stronger"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which city is the first doctor's hospital?",
+    "answers": [
+     "New York"
+    ]
+   },
+   {
+    "q": "How many broad ways of treatment are there?",
+    "answers": [
+     "three",
+     "3"
+    ]
+   },
+   {
+    "q": "The space between which wave and the T wave is important? (one letter)",
+    "answers": [
+     "Q",
+     "the Q wave"
+    ]
+   },
+   {
+    "q": "How many patients were first given the company's drug?",
+    "answers": [
+     "53",
+     "fifty-three"
+    ]
+   },
+   {
+    "q": "On which earlier disease did that drug fail? (one word)",
+    "answers": [
+     "Ebola"
+    ]
+   },
+   {
+    "q": "By the end of which month did they hope for first results?",
+    "answers": [
+     "April"
+    ]
+   },
+   {
+    "q": "Which organisation started a worldwide collection of money? (letters or name)",
+    "answers": [
+     "WHO",
+     "World Health Organization",
+     "the World Health Organization",
+     "World Health Organisation"
+    ]
+   }
+  ],
+  "dictation": [
+   "Take the worst illness of your winter and make it ten times stronger.",
+   "Old medicines and new ones are being tried at great speed.",
+   "The body's own defence can attack the lungs and the heart.",
+   "If we stop testing carefully, we will know nothing in a few months.",
+   "We cannot say that there is no time for science."
+  ],
+  "shadow": [
+   "It could be a long time coming.",
+   "This is a very nasty disease.",
+   "What do you have to lose?",
+   "It's their choice.",
+   "The data for hydroxychloroquine is mixed.",
+   "The virus can't replicate.",
+   "We can't abandon those scientific principles."
+  ],
+  "summary": "In the first spring of the pandemic, hospitals are full and there is no vaccine. A medical journalist asks what doctors can use in the meantime. Some answers come from laboratories, others from people with power and no training in medicine. The report explains in ordinary words how a body can be harmed by its own defence, why one well-known tablet might help and might also be dangerous, and how a new drug tries to stop the virus at work. Two scientists in America speak fast, carefully and with visible tiredness. They want answers as much as anybody, but they fear a shortcut. This was filmed in April 2020, and some of its hopes were later disappointed.",
+  "accent_notes": [
+   "The hard half of the day: medical vocabulary at news speed and three accents. Hold on to one question for each scene: what does this drug do, and what is the danger?",
+   "Norman Swan is a Scottish-born doctor who has worked in Australia for decades. His Rs and some vowels are still from Glasgow: listen to 'heart', 'virus', 'work', 'drug' beside the Australian programme style.",
+   "The other voices include American speech: T between vowels is a quick D, as in 'data', and long words lose a syllable. 'Myocarditis' = inflammation of the heart muscle; he explains it himself after the word 'or'.",
+   "The politician's words are cut in: 'What do you have to lose? Take it.' Implied: there is no risk. The next sentences of the report answer him.",
+   "'Is mixed', 'one of the challenges' and 'we're hopeful' are careful science words. Implied: we do not know yet.",
+   "Out of date: large trials later found that hydroxychloroquine did not help patients in hospital. This lesson is about language, not medical advice."
+  ],
+  "speak": "Speak for two minutes: in an emergency, may doctors give a drug that has not been fully tested? Take a side, use one fact from the report, answer one objection and state one condition. Use 'throw science to the winds' and 'unproven'."
+ },
+ {
+  "id": "li-358",
+  "day": 179,
+  "title": "Can illness make us stronger? An introduction from 1920",
+  "accent": "en-AU",
+  "level": "B2",
+  "kind": "audiobook",
+  "mins": 6.5,
+  "media": {
+   "type": "audio",
+   "url": "https://www.archive.org/download/privilege_of_pain_1907_librivox/privilegeofpain_00_everett_64kb.mp3",
+   "start": 0,
+   "end": 0
+  },
+  "source": {
+   "name": "LibriVox (read by Beth Thomas; Kate Douglas Wiggin, introduction to The Privilege of Pain by Mrs. Leo Everett)",
+   "page": "https://librivox.org/the-privilege-of-pain-by-caroline-kane-mills-everett/",
+   "licence": "public domain"
+  },
+  "prepare": [
+   {
+    "w": "intriguing",
+    "meaning": "very interesting because it is unusual",
+    "ur": "تجسس پیدا کرنے والا"
+   },
+   {
+    "w": "incredulity",
+    "meaning": "not being able to believe something",
+    "ur": "بے یقینی"
+   },
+   {
+    "w": "an invalid",
+    "meaning": "old use: a person who is ill for a long time",
+    "ur": "دائمی مریض"
+   },
+   {
+    "w": "stem the tide",
+    "meaning": "Implied: stop something that is growing",
+    "ur": "بہاؤ روکنا"
+   },
+   {
+    "w": "aggrieved",
+    "meaning": "feeling unfairly treated",
+    "ur": "شکوہ کناں"
+   },
+   {
+    "w": "wrest",
+    "meaning": "take away with force",
+    "ur": "زبردستی چھین لینا"
+   },
+   {
+    "w": "vigour (US vigor)",
+    "meaning": "strength and energy",
+    "ur": "توانائی، قوت"
+   },
+   {
+    "w": "vouchsafe",
+    "meaning": "old and formal: kindly give",
+    "ur": "عطا کرنا"
+   },
+   {
+    "w": "dormant",
+    "meaning": "sleeping, not active yet",
+    "ur": "خوابیدہ"
+   },
+   {
+    "w": "plucky",
+    "meaning": "brave when things are difficult",
+    "ur": "دلیر، باہمت"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the writer introduce?",
+    "options": [
+     "A new medicine",
+     "A collection of sports records",
+     "A book about what sick people have achieved"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does she herself prefer?",
+    "options": [
+     "Good health, although the book has made her think again",
+     "Being ill",
+     "Never reading about illness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What picture does she use for life?",
+    "options": [
+     "A river with no water",
+     "A race with obstacles, where the bars teach the horse to jump",
+     "A closed library"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Who heard the essay read aloud? An audience of thoughtful ... (one word)",
+    "answers": [
+     "women"
+    ]
+   },
+   {
+    "q": "How many hours of work can the healthy ladies do?",
+    "answers": [
+     "eight",
+     "8",
+     "eight hours"
+    ]
+   },
+   {
+    "q": "Which animal could make a spectacular jump?",
+    "answers": [
+     "horse",
+     "a horse",
+     "the horse"
+    ]
+   },
+   {
+    "q": "What does pain open in blank walls? (one word)",
+    "answers": [
+     "windows"
+    ]
+   },
+   {
+    "q": "If a right hand is lost, what does the left hand become? Doubly ... (one word)",
+    "answers": [
+     "skilful",
+     "skillful"
+    ]
+   },
+   {
+    "q": "With how many completely joyous invalids was she friends?",
+    "answers": [
+     "two",
+     "2"
+    ]
+   },
+   {
+    "q": "Which deaf and blind woman does she name? (two words)",
+    "answers": [
+     "Helen Keller"
+    ]
+   }
+  ],
+  "dictation": [
+   "After all life is an obstacle race to most of us.",
+   "Our bodies are not commonly the temples that God intended them to be",
+   "I wonder if the eye that is seldom wet with tears is ever truly capable of the highest vision?",
+   "It opens windows in what would otherwise be blank walls!",
+   "Take one sense away and the others spring, full-armored, into more active service."
+  ],
+  "shadow": [
+   "they had no wish to shorten the list",
+   "Who knows whether the horse could make a spectacular jump",
+   "How is it possible for you to say it?",
+   "I wonder how many great things have been carved",
+   "both were present in one woman",
+   "it simply radiates a plucky, chin-in-the-air atmosphere"
+  ],
+  "transcript": "A very suggestive and intriguing title is “The Privilege of Pain.” Those who know a good deal about the subject will doubtless raise the eyebrow of incredulity, while those who have lived in blissful ignorance will be curious if not wholly sympathetic. When I first heard the essay (since developed into this book) read before an audience of very thoughtful and discriminating women, I fancied, although it awakened the liveliest interest in all present, that there was not entire unanimity as to the essayist’s point of view. Several invalids and semi-invalids wore an expression of modest pride in the eloquent plea that physical limitations had not succeeded in stemming the tide of mental and spiritual achievement in the long history of the world’s progress. Robust ladies, equal to eight hours’ work, and if advisable, eight hours’ play, out of the twenty-four, looked a trifle aggrieved, as if the gift of perfect health had been underrated, and the laurels that had always surmounted their shining hair and glowing faces might be wrested from them and placed on paler brows. They had no wish to shorten the list of the essayist’s heroes, (Heaven forbid!) but they evidently wished to retire to their private libraries and compile a roll of honor from the merely healthy.\n\nHowever there was no acrimony in the discussion that followed the reading of the paper nor any desire to withhold honor where honor was so gloriously due.\n\nThose who disbelieved in the validity of pain; those who were convinced that mind is not only superior to, but able to win complete triumph over matter; those who felt that laying hold of the Great Source of Healing and Power would enable them not only to deny but to defy pain, these naturally were not completely in accord with the writer.\n\nMyself, I have always thought that the happy waking after dreamless sleep; the exultation in the new day and its appointed task; the sense of vigor and ability to do whatever opportunity offered; the feeling that one could “run and not be weary, could walk and not faint”—that these were the most precious things that the gods could vouchsafe to mankind,—and yet!—What of the latent powers that wake into life when we look into “the bright face of danger”? Our bodies are not commonly the temples that God intended them to be, and yet often an unquenchable fire burns within; an inner flame that incites to effort and achievement, turns the timid slave into the happy warrior. What if the strength born of overcoming should rescue dormant powers equal to those that exist where there is no effort save that engendered by abounding vitality? After all life is an obstacle race to most of us. Who knows whether the horse could make a spectacular jump had he not often been confronted by bar, gate, hurdle and hedge? I wonder how many great things have been carved, painted, written, conceived, invented, where the creative human being has never suffered, but has been sheltered, lapped in ease, the burden lifted from his shoulders? I wonder if the eye that is seldom wet with tears is ever truly capable of the highest vision?\n\nI think that my own unregenerate watchword would be: “All for health and the world well lost!” so I am by no means a special pleader, even yet, for the “privilege of pain”; but Mrs. Everett’s enthusiasm and the ardor of her conviction compels a new and more sympathetic understanding of her thesis.\n\nI have more often seen spiritual than intellectual exaltation follow pain, but both were present in one woman, half-poet, half-saint, whose verses were written in intense suffering, as indeed were most of W. E. Henley’s.\n\nWith closed eyes and pale lips she once quoted to me:\n\n“Angel of Pain! I think thy face Will be in all the Heavenly Place The earliest face that I shall see And swiftest face to smile on me!”\n\n“How is it possible for you to say it?” I asked brokenly.\n\n“Because,” she answered, “all dreams and all visions have come to me, as well as all that I know of earth and heaven, through pain. It opens windows in what would otherwise be blank walls!”\n\nThe blind, deaf, dumb, maimed, crippled (if so be it the soul is strong) seem to develop a splendid fighting spirit unknown to those who, apparently, have complete command of all their powers. Take one sense away and the others spring, full-armored, into more active service. Rob them of a right hand and the underrated left becomes doubly skilful. These are soldiers in the “army with banners,” and should be led and followed by acclaiming hosts.\n\nI have known hundreds of invalids more or less saintly, but I have had personal friendship with only two completely joyous, triumphant ones,—Robert Louis Stevenson and Helen Keller. If “one with God is a majority,” then two such conquering human creatures as these furnish inspiration for our generation, and Mrs. Everett in her eager search has found hundreds of similar examples. For that reason I call this a unique, gallant, courageous, helpful little book, likely to give pluck and spirit to many readers handicapped by various ills! There is nothing patient, meek, or resigned in its pages; no air of being crushed-but-still-smiling; it simply radiates a plucky, chin-in-the-air atmosphere calculated to make an aching hand pick up its pen, brush, lump of clay or shovel and go to work; not grimly and doggedly, with lips set, but glowing in triumph over the secret adversary.\n\nThe magnificent company marshalled by Mrs. Everett has an exhilarating effect upon the hearer or reader. As I listened to instance after instance of weakness gloriously transmuted into strength; of personal grief and sorrow turned into joy for the whole world; of vast knowledge, spiritual and intellectual, amassed bit by bit in the very grip of physical suffering, I remembered the poetic pronouncement in Revelation.\n\n“He that hath an ear let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the tree of life which is in the midst of the paradise of God.”",
+  "summary": "Does a hard life in a weak body produce greater work than comfort does? In 1920 a popular American writer opens a friend's book on this question, and she does it with humour. She remembers the first reading, when the sick ladies in the room looked rather proud and the healthy ones rather insulted. Her own heart is with the healthy: she loves waking up full of energy. Yet she cannot forget certain friends who were in pain and full of light. So she turns the question over, with races, soldiers and closed eyes, and does not quite answer it. It is not science, but people still argue about the idea today.",
+  "accent_notes": [
+   "The clear half of the day, with a full transcript. The reader, from Melbourne, described her accent simply as Australian, from educated to broad. Here she uses the educated end of it.",
+   "Australian vowels in careful reading: listen to whether 'day', 'pain' and 'great' start more open, near 'pine' for 'pain', and whether 'I' and 'life' start further back.",
+   "R is silent after a vowel: 'work', 'horse', 'powers'. Between vowels it returns as a link: 'after all', 'wonder if'.",
+   "The sentences are long. Find the main verb first; then the lists ('bar, gate, hurdle and hedge') become decoration.",
+   "Old attitudes: words such as 'crippled', 'dumb' and 'maimed' were ordinary in 1920 and are offensive now. Say 'disabled people' or name the condition.",
+   "The capital letters and quotations come from the Bible and from poems. The voice slows down to show them."
+  ],
+  "speak": "Speak for two minutes: do difficulties make people stronger, or do we only hear the stories of those who won? Argue one side, give one example and explain what evidence a scientist would want. Use 'an obstacle race' and 'plucky'."
+ },
+ {
+  "id": "li-359",
+  "day": 180,
+  "title": "Nelson Mandela, 10 May 1994: 'Never, never and never again'",
+  "accent": "en-ZA",
+  "level": "B2",
+  "kind": "talk",
+  "mins": 9.0,
+  "media": {
+   "type": "youtube",
+   "yt": "pJiXu4q__VU",
+   "start": 0,
+   "end": 539
+  },
+  "source": {
+   "name": "SABC News (President Nelson Mandela's inauguration, Pretoria, 10 May 1994)",
+   "page": "https://www.youtube.com/watch?v=pJiXu4q__VU",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "an inauguration",
+    "meaning": "the ceremony in which a leader officially begins",
+    "ur": "حلف برداری کی تقریب"
+   },
+   {
+    "w": "confer",
+    "meaning": "formal: give (an honour)",
+    "ur": "عطا کرنا"
+   },
+   {
+    "w": "a compatriot",
+    "meaning": "a person from your own country",
+    "ur": "ہم وطن"
+   },
+   {
+    "w": "exhilaration",
+    "meaning": "great happiness and excitement",
+    "ur": "سرشاری، جوش و مسرت"
+   },
+   {
+    "w": "pernicious",
+    "meaning": "very harmful, often in a hidden way",
+    "ur": "مہلک، نقصان دہ"
+   },
+   {
+    "w": "an outlaw",
+    "meaning": "a person or country outside the law and the community",
+    "ur": "قانون سے خارج، راندۂ درگاہ"
+   },
+   {
+    "w": "a chasm",
+    "meaning": "literal: a deep crack in the earth. Implied: a deep division",
+    "ur": "گہری خلیج"
+   },
+   {
+    "w": "emancipation",
+    "meaning": "becoming free from control",
+    "ur": "آزادی، نجات"
+   },
+   {
+    "w": "a covenant",
+    "meaning": "a solemn promise",
+    "ur": "عہد، میثاق"
+   },
+   {
+    "w": "inalienable",
+    "meaning": "that cannot be taken away",
+    "ur": "ناقابلِ تنسیخ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the occasion?",
+    "options": [
+     "The end of a football match",
+     "The first president chosen by all the people takes office",
+     "The opening of a hospital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he ask his people to do with the past?",
+    "options": [
+     "Heal the wounds and build together",
+     "Take revenge",
+     "Forget that it happened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What promise is the climax of the speech?",
+    "options": [
+     "That taxes will fall",
+     "That he will rule for life",
+     "That such oppression will never return"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Which famous trees grow in Pretoria? (one word)",
+    "answers": [
+     "jacaranda",
+     "jacarandas",
+     "the jacaranda trees"
+    ]
+   },
+   {
+    "q": "What colour of nation, 'at peace with itself', does he promise? (one word)",
+    "answers": [
+     "rainbow"
+    ]
+   },
+   {
+    "q": "Which former president does he thank by name? (surname)",
+    "answers": [
+     "de Klerk",
+     "De Klerk",
+     "F.W. de Klerk",
+     "FW de Klerk",
+     "Klerk"
+    ]
+   },
+   {
+    "q": "Besides work, bread and salt, what must there be for all? (one word)",
+    "answers": [
+     "water"
+    ]
+   },
+   {
+    "q": "He says that there is no easy road to what? (one word)",
+    "answers": [
+     "freedom"
+    ]
+   },
+   {
+    "q": "Which animal is a picture of the country's old shame? 'The ... of the world' (one word)",
+    "answers": [
+     "skunk"
+    ]
+   },
+   {
+    "q": "On which continent does he ask for God's blessing at the end?",
+    "answers": [
+     "Africa"
+    ]
+   }
+  ],
+  "dictation": [
+   "Each of us belongs to this soil like the trees of the city.",
+   "For a long time other nations treated the country as an outlaw.",
+   "The time has come to close the divisions between people.",
+   "Nobody can succeed by acting alone.",
+   "Those who gave their lives did not see this day, but their dreams became real."
+  ],
+  "shadow": [
+   "We feel a sense of personal renewal.",
+   "The time to build is upon us.",
+   "a rainbow nation at peace with itself and the world",
+   "Their dreams have become reality.",
+   "Let there be peace for all.",
+   "Never, never and never again",
+   "Let freedom reign.",
+   "God bless Africa."
+  ],
+  "summary": "Heads of state from almost everywhere sit in the open air in Pretoria, and a man who spent twenty-seven years in prison stands up as president. His voice is slow, a little stiff and completely sure. He begins with the earth itself, with grass, flowers and trees, and says that everybody in the crowd belongs to it equally. He names the pain of the past without shouting and thanks even former opponents. Then the sentences become shorter and turn into promises: justice, peace, daily bread, a country of many colours. By the time he reaches the famous triple 'never', you can hear the applause waiting. You should now be able to follow it all.",
+  "accent_notes": [
+   "One of the two closing pieces. You should now understand almost all of it. The language is formal, but the speed is about 100 words a minute and he pauses at every phrase.",
+   "Mandela's first language was Xhosa. Vowels are pure and full: 'peace', 'people' and 'freedom' are very clear. Weak syllables are not swallowed, so 'and', 'of' and 'the' are easy to hear.",
+   "TH is close to D or T for some words, and R may be tapped: 'Africa', 'freedom', 'free'. Stress may come late: listen to 'democracy' and 'reconciliation'.",
+   "The automatic captions are full of mistakes here ('non-successful' for 'non-sexist'). You are now better than the machine; check it.",
+   "Repetition builds the ending: 'Let there be justice for all. Let there be peace for all.' Each sentence has the same beginning, and the voice falls on the last word.",
+   "'Skunk' is an animal with a terrible smell. Implied: a country that nobody wants near. It is the one rough word in a noble speech, and so everybody remembers it."
+  ],
+  "speak": "Speak for two minutes: choose the best sentence of this speech and argue why it still matters. Say what it means literally, what it implies, and whether the promise was kept. Use a triple repetition of your own and the word 'covenant' or 'inalienable'."
+ },
+ {
+  "id": "li-360",
+  "day": 180,
+  "title": "Graduation: Sir Alex Ferguson says goodbye",
+  "accent": "en-scotland",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 4.5,
+  "media": {
+   "type": "youtube",
+   "yt": "BKduT4mj6po",
+   "start": 125,
+   "end": 395
+  },
+  "source": {
+   "name": "Manchester United (Sir Alex Ferguson's last home match, Old Trafford, 12 May 2013)",
+   "page": "https://www.youtube.com/watch?v=BKduT4mj6po",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "ramble on",
+    "meaning": "talk for a long time without a clear plan",
+    "ur": "بے ترتیب بولتے چلے جانا"
+   },
+   {
+    "w": "the core of",
+    "meaning": "the most important, central part of",
+    "ur": "اصل، مرکز، لبِ لباب"
+   },
+   {
+    "w": "fortunate",
+    "meaning": "lucky",
+    "ur": "خوش قسمت"
+   },
+   {
+    "w": "the proper way",
+    "meaning": "Scottish and British: correctly, with respect",
+    "ur": "صحیح طریقے سے"
+   },
+   {
+    "w": "suffer with someone",
+    "meaning": "feel pain together with them",
+    "ur": "کسی کے ساتھ دکھ جھیلنا"
+   },
+   {
+    "w": "a comeback",
+    "meaning": "winning after you were losing",
+    "ur": "ہاری بازی پلٹنا"
+   },
+   {
+    "w": "stand by someone",
+    "meaning": "stay loyal in bad times",
+    "ur": "مشکل میں ساتھ دینا"
+   },
+   {
+    "w": "pay tribute to",
+    "meaning": "praise someone in public",
+    "ur": "خراجِ تحسین پیش کرنا"
+   },
+   {
+    "w": "let yourself down",
+    "meaning": "behave or perform worse than you should",
+    "ur": "اپنے معیار سے گر جانا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "Why is he speaking?",
+    "options": [
+     "He is retiring and wants to thank everybody",
+     "He has lost an important match",
+     "He is joining another club"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the one thing he asks of the supporters?",
+    "options": [
+     "To buy more tickets",
+     "To be loyal to the next manager, as they were to him",
+     "To forget the bad times"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he tell the players?",
+    "options": [
+     "Leave the club now",
+     "Do not worry about winning",
+     "Remember the shirt you wear and the standard it demands"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "What does he not have in his mind? (one word)",
+    "answers": [
+     "script",
+     "a script"
+    ]
+   },
+   {
+    "q": "From now on he will not suffer with them. What will he do instead? ... watching (one word)",
+    "answers": [
+     "enjoy",
+     "enjoying"
+    ]
+   },
+   {
+    "q": "What kind of goals does he remember? (two words)",
+    "answers": [
+     "last minute",
+     "last-minute",
+     "last minute goals"
+    ]
+   },
+   {
+    "q": "Which player retires on the same day? (surname)",
+    "answers": [
+     "Scholes",
+     "Paul Scholes"
+    ]
+   },
+   {
+    "q": "Which player does he wish a quick return after illness? (surname)",
+    "answers": [
+     "Fletcher",
+     "Darren Fletcher"
+    ]
+   },
+   {
+    "q": "Where is he going, he says first, before he corrects himself? (one word)",
+    "answers": [
+     "home"
+    ]
+   },
+   {
+    "q": "How many grandchildren of his are watching with the family?",
+    "answers": [
+     "11",
+     "eleven"
+    ]
+   }
+  ],
+  "dictation": [
+   "He has prepared nothing, so he will simply talk.",
+   "He thanks everybody, from the doctors to the supporters.",
+   "Even the defeats belong to the story of the club.",
+   "They were loyal to him when things were bad.",
+   "He is not leaving yet, only going inside for a while."
+  ],
+  "shadow": [
+   "I have absolutely no script in my mind.",
+   "It's been an unbelievable experience for all of us.",
+   "Your job now is to stand by our new manager.",
+   "That is important.",
+   "We wish you a good retirement.",
+   "You know how good you are.",
+   "The expectation is always there."
+  ],
+  "summary": "An old man in a dark coat takes a microphone in the middle of a wet football pitch. For more than twenty-six years he has been feared for his temper and admired for his victories, and now seventy-five thousand people are silent so that he can say goodbye. He has not written anything down. He thanks them, jokes that from now on he can enjoy matches, and remembers that this success did not begin with success. When he was losing, people trusted him. He asks for one gift: the same patience for the man who comes after him. Then he speaks to the young players, simply, like a grandfather. The accent is strong, the stadium echoes, and you understand him.",
+  "accent_notes": [
+   "Your graduation piece: Glasgow English in the open air, with an echo, no script and real emotion. On Day 1 this would have been noise. Listen once without stopping before you read any question.",
+   "Ferguson is from Govan in Glasgow. R is sounded everywhere: 'supporters', 'core', 'proper', 'Ferguson'. The vowel in 'good' and 'you' is short and forward, and 'down' may be near 'doon'.",
+   "T and K are hard to hear in the echo: 'that', 'important', 'script'. Use the rhythm: he stresses 'thank', 'stood by', 'job'.",
+   "Three times the same verb: 'the club stood by me, all my staff stood by me, the players stood by me'. Then the turn: 'your job now is to stand by our new manager'. Past loyalty becomes a present duty.",
+   "He repairs sentences aloud: 'I'm going home, well, I'm going inside for a while.' Fluent speech is not perfect speech. Allow yourself the same.",
+   "Implied meaning: 'the Jersey you're wearing' is not a piece of clothing. It stands for everybody who wore it before."
+  ],
+  "speak": "Your last speaking task, in two parts. First, two minutes: give your own farewell speech to this course, with no script: thank three people or things, remember one bad time, and ask one thing of the person you will be tomorrow. Then two minutes of reflection: play the first minute of li-001 and li-002 from Day 1 again, and compare. What could you understand then without subtitles, and what can you understand now? Name three accents that were noise to you and are now people, one that is still hard, the habit that helped you most, and what you will listen to next week without this app. Record it, and keep the recording beside your first one."
+ }
+]
