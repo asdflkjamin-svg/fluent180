@@ -1,0 +1,7 @@
+# Test pictures and Python caches are never published
+build/tests/shots/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+data/staging/

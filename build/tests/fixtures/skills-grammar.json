@@ -1,0 +1,96 @@
+[
+ {
+  "id": "articles-1",
+  "group": "Nouns and articles",
+  "level": "B1",
+  "title": "a, an, the or nothing",
+  "rule": [
+   "A singular countable noun needs a, an or the.",
+   "Use the when the listener knows which one."
+  ],
+  "implies": [
+   "“The” tells the listener: you know which one I mean.",
+   "“A” presents something new, so the listener expects more about it."
+  ],
+  "examples": [
+   "My father is a teacher.",
+   "Could you close the door?"
+  ],
+  "trap": "Urdu has no articles: “He is engineer” → “He is an engineer.”",
+  "ur": "اردو میں a، an اور the جیسے الفاظ نہیں ہوتے، اس لیے ہم انہیں اکثر چھوڑ دیتے ہیں۔ انگریزی میں واحد اسم کے ساتھ ان میں سے ایک ضروری ہے۔",
+  "drills": [
+   {
+    "type": "fix",
+    "prompt": "Say it correctly: “She is doctor.”",
+    "answers": [
+     "She is a doctor."
+    ],
+    "why": "Jobs take a or an."
+   },
+   {
+    "type": "gap",
+    "prompt": "Fill the gap: “I waited for ___ hour.”",
+    "answers": [
+     "an"
+    ],
+    "why": "The h is silent.",
+    "hint": "a or an?"
+   },
+   {
+    "type": "gap",
+    "prompt": "Say the whole sentence: “Please open ___ window.”",
+    "answers": [
+     "Please open the window."
+    ],
+    "why": "The listener can see which one."
+   },
+   {
+    "type": "choose",
+    "prompt": "Your friend knows the film. What do you say?",
+    "options": [
+     "I saw the film last night.",
+     "I saw a film last night."
+    ],
+    "answers": [
+     "I saw the film last night."
+    ],
+    "why": "“The” points to a film you both know."
+   },
+   {
+    "type": "transform",
+    "prompt": "Make it singular: “They are honest people.”",
+    "answers": [
+     "He is an honest person."
+    ],
+    "why": "The h in honest is silent."
+   },
+   {
+    "type": "translate",
+    "prompt": "Say in English: «میرے والد استاد ہیں۔»",
+    "answers": [
+     "My father is a teacher."
+    ],
+    "why": "English needs a before a job."
+   },
+   {
+    "type": "say",
+    "prompt": "Say what two people in your family do.",
+    "why": "Each job has a or an."
+   }
+  ]
+ },
+ {
+  "id": "wish",
+  "group": "Sentence building",
+  "level": "C1",
+  "title": "wish and if only",
+  "rule": [
+   "Use the past after wish for the present."
+  ],
+  "examples": [
+   "I wish I had more time."
+  ],
+  "trap": "“I wish I have” → “I wish I had”.",
+  "drills": []
+ }
+]

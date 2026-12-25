@@ -1,0 +1,119 @@
+[
+ {
+  "id": "sc-001",
+  "work": "Stanford commencement address, 2005",
+  "kind": "speech",
+  "title": "Stay hungry, stay foolish",
+  "accent": "en-US",
+  "media": {
+   "type": "youtube",
+   "yt": "UF8uR6Z6KLc",
+   "start": 0,
+   "end": 0,
+   "channel": "Stanford"
+  },
+  "context": "Steve Jobs speaks to students on the day they finish university. He tells three stories from his life.",
+  "lines": [
+   {
+    "who": "Steve Jobs",
+    "line": "Your time is limited, so don’t waste it living someone else’s life.",
+    "means": "You will not live for ever, so do not follow a plan made by other people.",
+    "implies": "He gives permission to disappoint others. It sounds warm because he says “your”, not “people’s”.",
+    "note": "“Waste time doing” takes the -ing form."
+   },
+   {
+    "who": "Steve Jobs",
+    "line": "Stay hungry. Stay foolish.",
+    "means": "Keep wanting food; keep being silly.",
+    "implies": "Never feel finished, and do not be afraid to look naive.",
+    "note": "“Stay” + adjective: stay calm, stay safe."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "commencement",
+    "meaning": "the American word for a graduation ceremony",
+    "ur": "تقسیمِ اسناد کی تقریب"
+   }
+  ],
+  "grammar": "“Don’t waste it living…”: waste/spend + time + -ing. She spends her evenings painting.",
+  "culture": "People quote the last line on posters and in farewell messages.",
+  "questions": [
+   "Whose life are you living: yours or somebody else’s?",
+   "When is it useful to be foolish?"
+  ],
+  "say": "Give one minute of advice to someone who has just finished school."
+ },
+ {
+  "id": "sc-002",
+  "work": "Alice’s Adventures in Wonderland",
+  "kind": "book",
+  "title": "We’re all mad here",
+  "accent": "en-GB",
+  "media": {
+   "type": "none"
+  },
+  "context": "Alice is lost in the wood and asks the Cheshire Cat which way to go.",
+  "lines": [
+   {
+    "who": "The Cat",
+    "line": "We’re all mad here. I’m mad. You’re mad.",
+    "means": "Everyone in this place is crazy, including us.",
+    "implies": "Do not look for normal rules here. It is friendly, not an insult.",
+    "note": "In British English “mad” means crazy; in American English it usually means angry."
+   },
+   {
+    "who": "Alice",
+    "line": "How do you know I’m mad?",
+    "means": "What is your proof?",
+    "implies": "She is a little offended, but stays polite."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "mad",
+    "meaning": "crazy (British); angry (American)",
+    "ur": "پاگل"
+   }
+  ],
+  "grammar": "“How do you know (that) I’m mad?”: after “do you know” the order is normal, not a question.",
+  "culture": "People say it to welcome a newcomer to a strange team or family.",
+  "questions": [
+   "When would you say “we’re all mad here” about your own family?"
+  ],
+  "say": "Welcome a new colleague to a slightly chaotic office."
+ },
+ {
+  "id": "sc-003",
+  "work": "The Adventures of Sherlock Holmes",
+  "kind": "book",
+  "title": "You see, but you do not observe",
+  "accent": "en-GB",
+  "media": {
+   "type": "none"
+  },
+  "context": "Holmes has guessed facts about Watson’s week, and Watson cannot see how.",
+  "lines": [
+   {
+    "who": "Holmes",
+    "line": "You see, but you do not observe. The distinction is clear.",
+    "means": "Your eyes work, but you do not pay attention.",
+    "implies": "A calm criticism from someone who feels cleverer. Said to a boss, it would be rude.",
+    "note": "“Distinction” is a formal word for a clear difference."
+   }
+  ],
+  "vocab": [
+   {
+    "w": "observe",
+    "meaning": "to look carefully and notice",
+    "ur": "غور سے دیکھنا"
+   }
+  ],
+  "grammar": "Two short present-simple clauses with “but” make a sharp contrast: You hear, but you do not listen.",
+  "culture": "It is quoted when someone misses something obvious.",
+  "questions": [
+   "What did you see today without observing it?"
+  ],
+  "say": "Explain politely to a friend that they missed something obvious."
+ }
+]

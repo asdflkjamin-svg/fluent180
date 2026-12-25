@@ -1,0 +1,1921 @@
+[
+ {
+  "id": "v-w",
+  "day": 1,
+  "title": "/v/ and /w/: vest and west",
+  "kind": "sound",
+  "ipa": [
+   "v",
+   "w"
+  ],
+  "how": "/v/: rest your top teeth lightly on the inside of your lower lip and push air through while the voice is on. The lip buzzes. Lips are flat, not round. /w/: the teeth touch nothing. Make a small tight circle with your lips, as if to whistle, then open them quickly into the next vowel. Check 1: put a finger on your lower lip. For /v/ you feel buzzing; for /w/ you feel none. Check 2: look in a mirror. In “very” you can see your top teeth; in “west” you cannot.",
+  "trap": "Urdu و is one sound that sits between the two: the lip comes near the teeth but does not touch or buzz. So “vest” and “west” come out the same. After learning /v/, many people overcorrect and say “vindow” for “window”. If the spelling is w, wh or the “one” of “once”, the teeth stay away.",
+  "words": [
+   "very",
+   "voice",
+   "visa",
+   "village",
+   "november",
+   "seven",
+   "leave",
+   "west",
+   "wine",
+   "window",
+   "away",
+   "quick",
+   "once",
+   "everyone"
+  ],
+  "pairs": [
+   [
+    "vest",
+    "west"
+   ],
+   [
+    "vine",
+    "wine"
+   ],
+   [
+    "vet",
+    "wet"
+   ],
+   [
+    "veil",
+    "whale"
+   ],
+   [
+    "vary",
+    "wary"
+   ],
+   [
+    "viper",
+    "wiper"
+   ],
+   [
+    "verse",
+    "worse"
+   ],
+   [
+    "vow",
+    "wow"
+   ],
+   [
+    "vent",
+    "went"
+   ],
+   [
+    "vile",
+    "while"
+   ]
+  ],
+  "sentences": [
+   "We visited a very quiet village in November.",
+   "Everyone was waiting for the vet to arrive.",
+   "I have never been to the west of Wales.",
+   "Would you value a view of the river or the wood?",
+   "The wind was worse than the television said.",
+   "Vivian went away for a week without her visa.",
+   "We've always wanted a white van."
+  ],
+  "twister": "Very wary Vera waved a wet woollen vest at William.",
+  "implies": "People usually guess the word from the context, but “vine” for “wine” or “wary” for “very” can stop a conversation for a second. The v–w mix is also one of the first things listeners notice as a South Asian accent, and films make jokes about it, so fixing it changes how quickly strangers relax and listen to what you say."
+ },
+ {
+  "id": "th",
+  "day": 2,
+  "title": "The two TH sounds: think and this",
+  "kind": "sound",
+  "ipa": [
+   "θ",
+   "ð"
+  ],
+  "how": "Put the tip of the tongue lightly between your teeth, or just behind the top teeth, and let the air flow out through the narrow gap. The air never stops. /θ/ (think): breath only, no voice. /ð/ (this): the same position with the voice on. Check 1: hold the sound for three seconds. You can hold “thhhh”, but you cannot hold a “t” or a “d”. If it cannot be held, it is not TH. Check 2: hold a finger in front of your mouth. You should feel a steady cool stream of air, not one puff. Check 3: a hand on your throat buzzes for “this”, not for “think”.",
+  "trap": "Urdu has تھ and د, which are made with the tongue pressed against the teeth. They are stops: the air is blocked and then let go. So “think” becomes “t̪hink”, and “this” becomes “dis”. The place is almost right; only the pressure is wrong. Lift the tongue a hair away and let the air leak out.",
+  "words": [
+   "think",
+   "thank",
+   "three",
+   "thirty",
+   "month",
+   "truth",
+   "health",
+   "this",
+   "that",
+   "there",
+   "mother",
+   "weather",
+   "breathe",
+   "clothes"
+  ],
+  "pairs": [
+   [
+    "think",
+    "sink"
+   ],
+   [
+    "thick",
+    "tick"
+   ],
+   [
+    "three",
+    "tree"
+   ],
+   [
+    "thought",
+    "taught"
+   ],
+   [
+    "mouth",
+    "mouse"
+   ],
+   [
+    "path",
+    "pass"
+   ],
+   [
+    "then",
+    "den"
+   ],
+   [
+    "they",
+    "day"
+   ],
+   [
+    "those",
+    "doze"
+   ],
+   [
+    "breathe",
+    "breed"
+   ],
+   [
+    "worthy",
+    "wordy"
+   ]
+  ],
+  "sentences": [
+   "I think this is the third time this month.",
+   "They thought both of the brothers were there.",
+   "Thank your mother for the birthday cake.",
+   "Is the weather better in the north or in the south?",
+   "Something is wrong with the other three.",
+   "It's healthier to breathe through your nose.",
+   "That's the truth, though they don't like it."
+  ],
+  "twister": "Thirty-three thankful brothers thought thoroughly about the weather.",
+  "implies": "“I tink so” is nearly always understood, and some native accents (parts of Ireland, London, New York) do something similar. The real trouble comes with pairs: “three” heard as “tree”, or “I thought him” for “I taught him”. In an exam, a clear TH tells the examiner that you control the small sounds too."
+ },
+ {
+  "id": "ship-sheep",
+  "day": 3,
+  "title": "/ɪ/ and /iː/: ship and sheep",
+  "kind": "sound",
+  "ipa": [
+   "ɪ",
+   "iː"
+  ],
+  "how": "/iː/ (sheep): smile a little, push the tongue high and forward, keep the muscles tight, and hold it. /ɪ/ (ship): relax. The lips are loose, the tongue drops slightly down and back, and the sound is quick. They differ in quality first and in length second. Check 1: say “sheep” with your fingers on your cheeks; the muscles pull. Say “ship”; they rest. Check 2: say “ship” very slowly, in two seconds. It must still be “shi-i-ip”, never “sheep”.",
+  "trap": "Urdu short اِ is close to /iː/ but shorter, so learners say “ship” as a short “sheep”. In English the short one is a different, lazier vowel. Spelling misleads too: “women” is /ˈwɪmɪn/, “busy” is /ˈbɪzi/, “build” is /bɪld/, and “people”, “piece” and “machine” all have /iː/.",
+  "words": [
+   "ship",
+   "sheep",
+   "live",
+   "leave",
+   "busy",
+   "women",
+   "minute",
+   "build",
+   "people",
+   "machine",
+   "believe",
+   "evening",
+   "this",
+   "these"
+  ],
+  "pairs": [
+   [
+    "ship",
+    "sheep"
+   ],
+   [
+    "live",
+    "leave"
+   ],
+   [
+    "fill",
+    "feel"
+   ],
+   [
+    "sit",
+    "seat"
+   ],
+   [
+    "bit",
+    "beat"
+   ],
+   [
+    "slip",
+    "sleep"
+   ],
+   [
+    "chip",
+    "cheap"
+   ],
+   [
+    "rich",
+    "reach"
+   ],
+   [
+    "hit",
+    "heat"
+   ],
+   [
+    "still",
+    "steal"
+   ],
+   [
+    "this",
+    "these"
+   ]
+  ],
+  "sentences": [
+   "He still lives in the building near the beach.",
+   "Please leave these seats for the women.",
+   "I didn't sleep because the city was busy.",
+   "Is this the cheapest ticket for the evening?",
+   "She fills in the form while I feel ill.",
+   "We need six big sheets of clean white paper.",
+   "It is still a bit cheap to eat here."
+  ],
+  "twister": "Six slim sheep sleep in this cheap ship.",
+  "implies": "“I want to leave here” and “I want to live here” are opposite messages. A long, tight vowel in “sheet”, “beach” or “piece” also protects you from saying a rude word by accident, and listeners do notice."
+ },
+ {
+  "id": "bed-bad",
+  "day": 4,
+  "title": "/e/ and /æ/: bed and bad",
+  "kind": "sound",
+  "ipa": [
+   "e",
+   "æ"
+  ],
+  "how": "/e/ (bed): the mouth is half open, about one finger wide, lips relaxed. /æ/ (bad): drop your jaw until two fingers fit between your teeth, keep the tongue low and forward, and spread the lips a little. The vowel is longer than you expect, especially before b, d, g, m and n. Check: hold your chin with your thumb and say “bed, bad, bed, bad”. Your chin must move down on every “bad”. If it does not move, you have said the same word four times.",
+  "trap": "Urdu اَے in many mouths lies between the two, so “man” and “men” become one word. Loanwords make it worse: “bank” and “cat” are said in Urdu with a small mouth. The other mistake is to use “aa” for /æ/: “staff” and “ask” have a long “ah” in southern Britain, but “bad”, “plan” and “map” never do.",
+  "words": [
+   "bed",
+   "bad",
+   "men",
+   "man",
+   "bank",
+   "angry",
+   "example",
+   "family",
+   "manage",
+   "happen",
+   "said",
+   "many",
+   "friend",
+   "plan"
+  ],
+  "pairs": [
+   [
+    "bed",
+    "bad"
+   ],
+   [
+    "men",
+    "man"
+   ],
+   [
+    "pen",
+    "pan"
+   ],
+   [
+    "said",
+    "sad"
+   ],
+   [
+    "head",
+    "had"
+   ],
+   [
+    "set",
+    "sat"
+   ],
+   [
+    "then",
+    "than"
+   ],
+   [
+    "lend",
+    "land"
+   ],
+   [
+    "bet",
+    "bat"
+   ],
+   [
+    "guess",
+    "gas"
+   ],
+   [
+    "left",
+    "laughed (American)"
+   ]
+  ],
+  "sentences": [
+   "The man was sadder than the men beside him.",
+   "My family had a bad accident at the bank.",
+   "Send the last black bag back to my flat.",
+   "Ten angry passengers said that they had no map.",
+   "I can't manage that many extra classes.",
+   "Pass me the pen from the pan, said Ann.",
+   "What happens if the plan is bad?"
+  ],
+  "twister": "Ten men and a sad man had ten bad beds in a van.",
+  "implies": "“I met the man” and “I met the men” report different events. “Bad” said as “bed” usually brings a smile, or a confused look: “I had a bed day” sounds like you stayed under the blanket."
+ },
+ {
+  "id": "clusters",
+  "day": 5,
+  "title": "Consonants in a row: school, film, texts",
+  "kind": "sound",
+  "ipa": [
+   "sk",
+   "lm",
+   "ksts"
+  ],
+  "how": "Go straight from one consonant to the next with no vowel before, between or after them. Start: for “school”, begin with a long, quiet “sssss” and slide into “kool”. Your voice must stay off until the “oo”. Middle and end: for “film”, keep the tongue tip up for the l and simply close your lips for the m. In “asked” most people drop the k: /ɑːst/. Check 1: put a hand on your throat and say “sport”. There must be no buzz before the s. Check 2: clap once for each syllable. “School”, “film” and “texts” get exactly one clap.",
+  "trap": "Urdu words do not begin with s + consonant, so many speakers put a vowel in front (“iskool”, “istation”), and Punjabi speakers often put it inside (“sakool”, “satation”). At the end, “film” becomes “filim” and “world” becomes “waruld”. Each extra vowel adds a syllable, and English listeners count syllables to find words.",
+  "words": [
+   "school",
+   "station",
+   "sport",
+   "street",
+   "spring",
+   "film",
+   "help",
+   "world",
+   "asked",
+   "texts",
+   "months",
+   "twelfth",
+   "plastic",
+   "strength"
+  ],
+  "pairs": [
+   [
+    "sport",
+    "support"
+   ],
+   [
+    "state",
+    "estate"
+   ],
+   [
+    "train",
+    "terrain"
+   ],
+   [
+    "plight",
+    "polite"
+   ],
+   [
+    "blow",
+    "below"
+   ],
+   [
+    "prayed",
+    "parade"
+   ],
+   [
+    "drive",
+    "derive"
+   ],
+   [
+    "steam",
+    "esteem"
+   ],
+   [
+    "sleep",
+    "asleep"
+   ],
+   [
+    "clone",
+    "cologne"
+   ],
+   [
+    "scape",
+    "escape"
+   ]
+  ],
+  "sentences": [
+   "The school is on a small street near the station.",
+   "She asked for help with twelve texts.",
+   "The best film of last month was Spanish.",
+   "Sports clubs help students make friends.",
+   "Straight after breakfast, he slipped on the steps.",
+   "The world's strongest man drinks plain milk.",
+   "I've spent six months in Scotland."
+  ],
+  "twister": "Six strong Scottish students stopped at Stratford Street Station.",
+  "implies": "An extra vowel can turn one word into another: “sport” becomes “support”, “state” becomes “estate”. Even when the meaning survives, the rhythm breaks, and the listener has to repair every second word. That is tiring, and tired listeners stop listening."
+ },
+ {
+  "id": "aspiration",
+  "day": 6,
+  "title": "The puff of air: P, T and K",
+  "kind": "sound",
+  "ipa": [
+   "pʰ",
+   "tʰ",
+   "kʰ"
+  ],
+  "how": "At the start of a stressed syllable, /p/, /t/ and /k/ end with a small burst of breath, like the h in Urdu پھ، ٹھ، کھ, only lighter. The voice starts a moment later. After s there is no puff: “pin” has it, “spin” does not. Check: hold a thin tissue two centimetres from your lips and say “pin, bin, pin, bin”. The tissue must jump for “pin” and hardly move for “bin”. Then say “pin, spin”: it jumps, and then it rests.",
+  "trap": "Urdu speakers own both sounds, plain پ and breathy پھ, but use the plain one for English, because the spelling shows no h. An English listener who hears no breath hears the voiced partner: “pack” becomes “back”, “town” becomes “down”. So the cure is easy: borrow a lighter پھ for “paper”, and never write it that way.",
+  "words": [
+   "pen",
+   "paper",
+   "people",
+   "party",
+   "time",
+   "tea",
+   "ten",
+   "tomorrow",
+   "coffee",
+   "cold",
+   "come",
+   "keep",
+   "appear",
+   "attack"
+  ],
+  "pairs": [
+   [
+    "pin",
+    "bin"
+   ],
+   [
+    "pack",
+    "back"
+   ],
+   [
+    "pear",
+    "bear"
+   ],
+   [
+    "town",
+    "down"
+   ],
+   [
+    "tie",
+    "die"
+   ],
+   [
+    "ten",
+    "den"
+   ],
+   [
+    "coat",
+    "goat"
+   ],
+   [
+    "came",
+    "game"
+   ],
+   [
+    "cold",
+    "gold"
+   ],
+   [
+    "card",
+    "guard"
+   ],
+   [
+    "curl",
+    "girl"
+   ]
+  ],
+  "sentences": [
+   "Put ten pounds in my pocket.",
+   "Take a cup of coffee to Peter's table.",
+   "The party in town begins at ten to two.",
+   "Can I keep the car until Tuesday?",
+   "Tom paid for the tickets in cash.",
+   "It was too cold to play tennis in the park.",
+   "People came to complain about the parking."
+  ],
+  "twister": "Peter Piper picked a peck of pickled peppers.",
+  "implies": "Without the puff, “I'd like a pear” may be heard as “I'd like a bear”, and “my coat” as “my goat”. Strangers will not tell you that they are guessing. They will only say “Sorry?” more often, above all on the phone."
+ },
+ {
+  "id": "long-words",
+  "day": 7,
+  "title": "Stress in long words: photograph, photography",
+  "kind": "stress",
+  "ipa": [],
+  "how": "One syllable in every long word is the king: longer, louder and higher. The others shrink. Useful rules: the stress falls just before -tion, -sion, -ic, -ical, -ity, -ian and -graphy (“eduCAtion”, “ecoNOmic”, “aBIlity”, “phoTOgraphy”). It falls on the suffix itself in -ee, -eer and -ese (“employEE”, “engiNEER”, “JapaNESE”). Endings such as -ly, -ness, -ment, -ful and -er change nothing. Check: stretch a rubber band between your thumbs and pull it only on the strong syllable. Or hum the word: “mm-MM-mm-mm” must be recognisable as “photography”.",
+  "trap": "Urdu gives syllables nearly equal weight, and heavy (long) syllables attract attention, so “hotel”, “develop” and “event” are often stressed at the front: “DEvelop”, “Event”. Learners also keep the stress of the base word: “phoTOgraph” copied from “photography”. When you learn a word, learn its loud syllable as part of the spelling.",
+  "words": [
+   "photograph",
+   "photography",
+   "photographic",
+   "economy",
+   "economic",
+   "develop",
+   "engineer",
+   "university",
+   "comfortable",
+   "vegetable",
+   "opportunity",
+   "necessary",
+   "hotel",
+   "event",
+   "responsibility"
+  ],
+  "pairs": [
+   [
+    "photograph",
+    "photography"
+   ],
+   [
+    "economy",
+    "economic"
+   ],
+   [
+    "politics",
+    "political"
+   ],
+   [
+    "library",
+    "librarian"
+   ],
+   [
+    "music",
+    "musician"
+   ],
+   [
+    "able",
+    "ability"
+   ],
+   [
+    "employer",
+    "employee"
+   ],
+   [
+    "science",
+    "scientific"
+   ],
+   [
+    "history",
+    "historic"
+   ],
+   [
+    "electric",
+    "electricity"
+   ],
+   [
+    "Japan",
+    "Japanese"
+   ]
+  ],
+  "sentences": [
+   "The university develops new technology every year.",
+   "She studied photography and took a famous photograph.",
+   "It is necessary to understand the economic situation.",
+   "An engineer needs responsibility as well as ability.",
+   "The hotel was comfortable but not very popular.",
+   "Politicians rarely discuss political mistakes.",
+   "Electricity is expensive in this particular area."
+  ],
+  "twister": "The photographer's photographs proved that photography was photographic.",
+  "implies": "Wrong stress hurts more than a wrong sound. Listeners search their memory by the shape of the word, so “deVElop” is found at once and “DEvelop” may be not found at all. They will ask you to repeat a word whose every sound was perfect."
+ },
+ {
+  "id": "schwa",
+  "day": 8,
+  "title": "The lazy vowel /ə/ and the weak little words",
+  "kind": "connected",
+  "ipa": [
+   "ə"
+  ],
+  "how": "Let your mouth hang open slightly, tongue in the middle, lips asleep, and make the shortest sound you can: “uh”. That is schwa, the most common vowel in English. It is used in unstressed syllables (“about”, “banana”, “teacher”) and in small grammar words: to /tə/, for /fə/, of /əv/, and /ən/, can /kən/, was /wəz/, them /ðəm/. The little words turn strong again at the end of a sentence or when you contrast them: “Who is it for?” Check: put a pencil lightly between your lips and say “a cup of tea”. If the pencil moves on “a” or “of”, those words are too strong.",
+  "trap": "Urdu short vowels keep their colour, so every written letter gets its full value: “TEE-chAR”, “tO thE shOp”. Reading spelling aloud is the cause. In English, unstressed a, e, i, o and u can all become the same grey sound. If you say “AND”, “OF” and “TO” clearly, you are not being careful; you are giving a signal you did not mean.",
+  "words": [
+   "about",
+   "banana",
+   "teacher",
+   "problem",
+   "support",
+   "famous",
+   "police",
+   "today",
+   "tonight",
+   "doctor",
+   "camera",
+   "similar",
+   "pilot",
+   "woman"
+  ],
+  "pairs": [
+   [
+    "fish and chips",
+    "fish or chips"
+   ],
+   [
+    "a cup of tea",
+    "a cup for tea"
+   ],
+   [
+    "I can go",
+    "I can't go"
+   ],
+   [
+    "he was late",
+    "he is late"
+   ],
+   [
+    "give her a book",
+    "give him a book"
+   ],
+   [
+    "at the station",
+    "to the station"
+   ],
+   [
+    "from London",
+    "for London"
+   ],
+   [
+    "some of them",
+    "some of us"
+   ],
+   [
+    "ask them to wait",
+    "ask him to wait"
+   ]
+  ],
+  "sentences": [
+   "I'd like a cup of tea and a piece of cake.",
+   "She was at the station for an hour.",
+   "Can you tell them to come at ten?",
+   "There are a lot of people at the door.",
+   "What was the name of the teacher?",
+   "We went to the shop for some bread and butter.",
+   "He's better at tennis than his brother."
+  ],
+  "twister": "A banana and a cup of cocoa for a famous photographer from Canada.",
+  "implies": "Strong forms carry a message. “I can come” with a clear “CAN” sounds like an answer to someone who doubted you, or even like “can't”. “Give it TO him” suggests a correction. If all your small words are strong, listeners hear impatience, or they lose the important words in the noise."
+ },
+ {
+  "id": "o-vowels",
+  "day": 9,
+  "title": "Three O vowels: cot, caught, coat",
+  "kind": "sound",
+  "ipa": [
+   "ɒ",
+   "ɔː",
+   "əʊ"
+  ],
+  "how": "/ɒ/ (cot): short, mouth open, lips only slightly round. /ɔː/ (caught): long, lips pushed forward in a firm small circle that does not move. /əʊ/ (coat): two sounds. Start with a relaxed “uh”, then close the lips into “oo”. American /oʊ/ starts rounder, but it also moves. Check: watch your lips in a mirror. In “caught” they stay still; in “coat” they must close at the end, as if finishing with a tiny w. Hold “no”: you should hear it change.",
+  "trap": "Urdu او is one steady vowel, so “coat”, “won't” and “phone” come out flat, close to “court”, “want” and “fawn”. “Hall”, “hole” and “hot” may fall together. Note the difference in America: most Americans say “cot” with an open “ah”, and many say “cot” and “caught” the same. Learn one system and stay with it.",
+  "words": [
+   "hot",
+   "not",
+   "job",
+   "want",
+   "law",
+   "thought",
+   "walk",
+   "saw",
+   "go",
+   "know",
+   "phone",
+   "don't",
+   "won't",
+   "only",
+   "home"
+  ],
+  "pairs": [
+   [
+    "cot",
+    "coat"
+   ],
+   [
+    "not",
+    "note"
+   ],
+   [
+    "want",
+    "won't"
+   ],
+   [
+    "got",
+    "goat"
+   ],
+   [
+    "hop",
+    "hope"
+   ],
+   [
+    "rod",
+    "road"
+   ],
+   [
+    "cost",
+    "coast"
+   ],
+   [
+    "walk",
+    "woke"
+   ],
+   [
+    "hall",
+    "hole"
+   ],
+   [
+    "bought",
+    "boat"
+   ],
+   [
+    "law",
+    "low"
+   ],
+   [
+    "caught",
+    "coat"
+   ]
+  ],
+  "sentences": [
+   "I don't want to go home alone.",
+   "Paul won't walk along the coast in the cold.",
+   "I thought I saw your phone on the floor.",
+   "He lost his job, but not his hope.",
+   "You ought to know the cost of the course.",
+   "Four old coats were hanging in the hall.",
+   "Joe only bought a small boat."
+  ],
+  "twister": "Joe wrote a note to Paul: don't go home without your small orange coat.",
+  "implies": "“I want” and “I won't” are nearly opposites. If a colleague asks for help and you say “I won't to do it”, you sound as if you are refusing. The moving end of /əʊ/ also makes “no” friendlier: a flat, short “no” sounds rude in English even when you do not mean it."
+ },
+ {
+  "id": "endings",
+  "day": 10,
+  "title": "The -ed and -s endings: worked, wanted, watches",
+  "kind": "sound",
+  "ipa": [
+   "t",
+   "d",
+   "ɪd",
+   "s",
+   "z",
+   "ɪz"
+  ],
+  "how": "-ed has three sounds. After a voiceless sound it is /t/: worked, stopped, laughed. After a voiced sound or a vowel it is /d/: lived, called, played. Only after t or d is it a new syllable, /ɪd/: wanted, needed. -s has three too. Voiceless: /s/, as in books, stops. Voiced: /z/, as in dogs, plays. After s, z, sh, ch and j: a new syllable, /ɪz/, as in watches, changes. Check: clap. “Worked” is one clap, “wanted” is two, “watches” is two. Then hum with a hand on your throat: if the last sound of the verb buzzes, the ending buzzes.",
+  "trap": "Two opposite mistakes. Some learners read every -ed as “-id” (“work-id”, “stop-id”). Others drop the ending, because Urdu rarely closes a word with two consonants (“yesterday I work late”). When a vowel follows, link it and the ending becomes easy: “worke-dat home”, “live-din Lahore”.",
+  "words": [
+   "worked",
+   "stopped",
+   "laughed",
+   "watched",
+   "lived",
+   "called",
+   "played",
+   "wanted",
+   "needed",
+   "decided",
+   "books",
+   "dogs",
+   "watches",
+   "changes",
+   "months"
+  ],
+  "pairs": [
+   [
+    "walk",
+    "walked"
+   ],
+   [
+    "live",
+    "lived"
+   ],
+   [
+    "play",
+    "played"
+   ],
+   [
+    "start",
+    "started"
+   ],
+   [
+    "need",
+    "needed"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "watch",
+    "watches"
+   ],
+   [
+    "change",
+    "changes"
+   ],
+   [
+    "plan",
+    "planned"
+   ],
+   [
+    "ask",
+    "asked"
+   ],
+   [
+    "want",
+    "wanted"
+   ]
+  ],
+  "sentences": [
+   "He worked late, watched the news and went to bed.",
+   "She wanted to stay, but she decided to leave.",
+   "We lived in Multan and moved when I was ten.",
+   "He laughed and asked if I needed help.",
+   "My sister teaches maths and plays the piano.",
+   "The buses were changed and the prices increased.",
+   "She washes the dishes and he dries them."
+  ],
+  "twister": "He asked, she laughed, they danced, we clapped, and nobody wanted to be missed.",
+  "implies": "A missing ending changes the grammar that people hear. “They live here” is true now; “they lived here” is over. An examiner who cannot hear your -s and -ed must write down “tense errors”, even if you know the rule perfectly. “Work-id” does not confuse anyone, but it does sound like someone reading."
+ },
+ {
+  "id": "rhythm",
+  "day": 11,
+  "title": "Sentence stress: the beat of English",
+  "kind": "stress",
+  "ipa": [],
+  "how": "Content words (nouns, main verbs, adjectives, adverbs, question words, negatives) get a beat. Grammar words (to, the, of, was, him) are squeezed between the beats. English keeps the beats at roughly equal distances, so the little words must hurry. Practise: tap the table steadily and say “CATS chase MICE”, then “the CATS will chase the MICE”, then “the CATS will have been CHASing the MICE”. The tapping hardly slows down. Check: record yourself and listen from the next room. You should still hear the beats and understand the message from them alone.",
+  "trap": "Urdu is closer to syllable-timed: every syllable takes about the same time, like steady rain. Used in English, that makes every word equally important, and the listener cannot tell the message from the packing. Do not try to speak faster. Make the important words longer, and the rest will become fast by itself.",
+  "words": [
+   "tomorrow",
+   "a lot of",
+   "as soon as",
+   "at the moment",
+   "in the morning",
+   "on the table",
+   "for a minute",
+   "out of time",
+   "the end of the day",
+   "one of them",
+   "as well as",
+   "a bit of a problem"
+  ],
+  "pairs": [
+   [
+    "he's at work",
+    "he's out of work"
+   ],
+   [
+    "we're going to eat",
+    "we were going to eat"
+   ],
+   [
+    "I've got to go",
+    "I got to go"
+   ],
+   [
+    "she'll be late",
+    "she'd be late"
+   ],
+   [
+    "he has to pay",
+    "he had to pay"
+   ],
+   [
+    "it's on the table",
+    "it's under the table"
+   ],
+   [
+    "as good as mine",
+    "not as good as mine"
+   ],
+   [
+    "they've come back",
+    "they'd come back"
+   ],
+   [
+    "half an hour",
+    "an hour and a half"
+   ]
+  ],
+  "sentences": [
+   "I'll meet you at the corner in a couple of minutes.",
+   "What do you want to do at the end of the day?",
+   "She's one of the best teachers I have ever had.",
+   "He told me to leave it on the table by the door.",
+   "It was a bit of a shock to all of us.",
+   "If I were you, I'd ask for a bit more time.",
+   "We should have been told about it at the beginning."
+  ],
+  "twister": "Dogs bite men; the dogs have bitten the men; the dogs could have been biting the men.",
+  "implies": "Flat, even syllables make a friendly sentence sound like a list, a complaint or a machine. Worse, they hide what matters: the listener catches “the” and “of” but misses the noun. With clear beats, people understand you even if some sounds are wrong. This is the best return on practice in the whole course."
+ },
+ {
+  "id": "t-d",
+  "day": 12,
+  "title": "English T and D: tongue to the ridge",
+  "kind": "sound",
+  "ipa": [
+   "t",
+   "d"
+  ],
+  "how": "Run your tongue from the back of your top teeth: teeth, then a bony ridge, then the smooth roof. English /t/ and /d/ happen on the ridge. Only the flat tip touches, lightly, with a quick release. Urdu ت is too far forward (on the teeth); ٹ is too far back (the tip curls and touches the roof). Check: whisper “t-t-t-t” like a clock. It should be sharp and light, close to an “s”. If it sounds deep and hollow, uncurl the tongue. Then try “ts, ts, ts” as in “cats”: that is the right place. Americans make the t in “water” and “better” a very quick d.",
+  "trap": "We hear English t as ٹ and write it that way (ٹیبل، ڈاکٹر), so the tongue curls back. That curled sound colours the vowels around it and is one of the strongest signs of a South Asian accent. The opposite mistake, using Urdu ت, makes “tin” sound like “thin” to English ears. One place, the ridge, solves both.",
+  "words": [
+   "table",
+   "time",
+   "two",
+   "doctor",
+   "today",
+   "letter",
+   "city",
+   "better",
+   "date",
+   "hard",
+   "wait",
+   "student",
+   "address",
+   "middle"
+  ],
+  "pairs": [
+   [
+    "tin",
+    "thin"
+   ],
+   [
+    "tree",
+    "three"
+   ],
+   [
+    "true",
+    "through"
+   ],
+   [
+    "tank",
+    "thank"
+   ],
+   [
+    "team",
+    "theme"
+   ],
+   [
+    "day",
+    "they"
+   ],
+   [
+    "dare",
+    "there"
+   ],
+   [
+    "dough",
+    "though"
+   ],
+   [
+    "boat",
+    "both"
+   ],
+   [
+    "debt",
+    "death"
+   ],
+   [
+    "tie",
+    "thigh"
+   ]
+  ],
+  "sentences": [
+   "Tell the doctor I'll be there at ten today.",
+   "It takes two hours to get to the city.",
+   "Don't wait for the letter until Tuesday.",
+   "Ted had a better idea at dinner.",
+   "The students sat at a table in the middle.",
+   "Do you need the date and the address?",
+   "It started to rain at twenty to eight."
+  ],
+  "twister": "Two tired doctors told Ted to take ten tiny tablets twice a day.",
+  "implies": "A curled ٹ rarely causes a wrong word, so do not lose sleep over it: millions of excellent speakers of Pakistani English use it. But together with flat rhythm it makes speech sound heavy or stern to a British ear. A light tongue tip makes the same words sound quicker and softer."
+ },
+ {
+  "id": "z-j",
+  "day": 13,
+  "title": "/z/ and /dʒ/: zoo and jam",
+  "kind": "sound",
+  "ipa": [
+   "z",
+   "dʒ"
+  ],
+  "how": "/z/: say a long “sssss”, then switch your voice on without moving anything: “zzzzz”, like a bee. The tongue tip is near the ridge but never touches it, and the air never stops. /dʒ/ (jam, age): the tongue presses the ridge, blocks the air, then lets go into a short “zh”. Check 1: hold it. “Zzzz” can go on for five seconds; “j” cannot. Check 2: with a finger on your throat, go “sss-zzz-sss-zzz”. Only the z buzzes.",
+  "trap": "Urdu has ز and ج as separate letters, but many Punjabi, Pashto and Sindhi speakers, and many families from villages, use ج for both, so “zero” becomes “jero”. The other trap is hidden in the spelling: “s” is often /z/: is, was, does, has, easy, busy, reason, please, because. Say “iz” and “woz”, not “iss” and “wass”.",
+  "words": [
+   "zero",
+   "zoo",
+   "zone",
+   "easy",
+   "busy",
+   "reason",
+   "please",
+   "amazing",
+   "is",
+   "was",
+   "job",
+   "gentle",
+   "age",
+   "manager",
+   "bridge"
+  ],
+  "pairs": [
+   [
+    "zest",
+    "jest"
+   ],
+   [
+    "zone",
+    "Joan"
+   ],
+   [
+    "Zack",
+    "Jack"
+   ],
+   [
+    "buzz",
+    "budge"
+   ],
+   [
+    "raise",
+    "rage"
+   ],
+   [
+    "ways",
+    "wage"
+   ],
+   [
+    "pays",
+    "page"
+   ],
+   [
+    "fuzz",
+    "fudge"
+   ],
+   [
+    "stays",
+    "stage"
+   ],
+   [
+    "peas",
+    "peace"
+   ],
+   [
+    "eyes",
+    "ice"
+   ]
+  ],
+  "sentences": [
+   "It was an amazing journey, but not an easy one.",
+   "The manager raises wages every January.",
+   "Please close the windows, it's freezing.",
+   "There are zero reasons to be jealous.",
+   "Jane was too busy to visit the zoo.",
+   "He always loses his jacket and his keys.",
+   "Does your job give you enough holidays?"
+  ],
+  "twister": "Zack's zebra dozes while Jack's giraffe jogs in the zoo.",
+  "implies": "“Jero” and “joo” are easy to understand, but unfair as it is, some listeners in Pakistan and abroad use them to judge education. More important for meaning is s against z: “peace” or “peas”, “ice” or “eyes”, “the price” or “the prize”."
+ },
+ {
+  "id": "numbers",
+  "day": 14,
+  "title": "Thirteen or thirty? Numbers that cost money",
+  "kind": "stress",
+  "ipa": [],
+  "how": "-teen numbers: a long, tight “TEEEN” with a clear n at the end: thir-TEEN. -ty numbers: the strong part is at the front, and the end is short and light: THIR-ty. Americans say it almost like “thirdy”. Before a noun, the stress of “thirteen” can move forward (“THIRteen people”), so the safest signals are the long “ee” and the final n. Check: hold the n of “thirteen” with your lips open: you should feel it in your nose. “Thirty” ends in a short open vowel, with nothing in the nose. For prices, phone numbers and dates, stop and repeat: “fifteen, one five”.",
+  "trap": "In Urdu each number has its own word up to a hundred (تیرہ، تیس), so nobody learns to listen for a tiny ending. Speakers then stress both syllables equally, “THIR-TEEN” and “THIR-TEE”, and the n is swallowed. Two more habits to change: “double three” is fine in Britain, “triple three” less so; and we say “two hundred”, without -s, and in Britain “two hundred and five”.",
+  "words": [
+   "thirteen",
+   "thirty",
+   "fourteen",
+   "forty",
+   "fifteen",
+   "fifty",
+   "sixteen",
+   "sixty",
+   "seventeen",
+   "seventy",
+   "eighteen",
+   "eighty",
+   "nineteen",
+   "ninety",
+   "twelfth",
+   "twentieth"
+  ],
+  "pairs": [
+   [
+    "thirteen",
+    "thirty"
+   ],
+   [
+    "fourteen",
+    "forty"
+   ],
+   [
+    "fifteen",
+    "fifty"
+   ],
+   [
+    "sixteen",
+    "sixty"
+   ],
+   [
+    "seventeen",
+    "seventy"
+   ],
+   [
+    "eighteen",
+    "eighty"
+   ],
+   [
+    "nineteen",
+    "ninety"
+   ],
+   [
+    "nineteen fifteen",
+    "nineteen fifty"
+   ],
+   [
+    "fourteen pounds",
+    "forty pounds"
+   ],
+   [
+    "the thirteenth",
+    "the thirtieth"
+   ]
+  ],
+  "sentences": [
+   "The train leaves at two fifteen from platform thirty.",
+   "It costs forty pounds, not fourteen.",
+   "She was born on the thirteenth of May, nineteen ninety.",
+   "Sixty people came, but only sixteen stayed.",
+   "My grandfather is eighty and my cousin is eighteen.",
+   "The bus takes fifty minutes and costs two pounds fifteen.",
+   "Chapter seventeen begins on page seventy."
+  ],
+  "twister": "Thirteen thirsty thieves stole thirty-three thousand and thirteen things on Thursday.",
+  "implies": "This is the mistake with a price: a missed train, a wrong dose of medicine, a bill of eighty pounds instead of eighteen. In the IELTS Listening test, numbers like these are chosen on purpose. Repeating the digits (“one three”) does not sound weak. It sounds professional."
+ },
+ {
+  "id": "noun-verb-stress",
+  "title": "a REcord, to reCORD",
+  "kind": "stress",
+  "ipa": [],
+  "how": "Many two-syllable words are both noun and verb, and a large group of them moves the stress. The noun (or adjective) is strong at the front: a REcord, a PREsent, an INcrease. The verb is strong at the back: to reCORD, to preSENT, to inCREASE. The weak syllable often becomes schwa: the verb is /rɪˈkɔːd/, the noun is /ˈrekɔːd/. Check: say the word while you nod. The nod must fall on the strong half. Then say “We reCORD a REcord” and feel the nod move. Some words never move: “answer”, “visit” and “travel” are strong at the front, “report”, “support” and “mistake” at the back.",
+  "trap": "With equal stress on both syllables, the listener cannot use the clue at all. Learners also trust the first form they met, usually the noun, and say “I want to PREsent my idea”. Memory line: a noun is a name, and names come first; a verb goes, so its strength goes to the end.",
+  "words": [
+   "a record",
+   "to record",
+   "a present",
+   "to present",
+   "an increase",
+   "to increase",
+   "a refund",
+   "to refund",
+   "a protest",
+   "to protest",
+   "an object",
+   "to object",
+   "a contract",
+   "to produce"
+  ],
+  "pairs": [
+   [
+    "a record",
+    "to record"
+   ],
+   [
+    "a present",
+    "to present"
+   ],
+   [
+    "an increase",
+    "to increase"
+   ],
+   [
+    "an object",
+    "to object"
+   ],
+   [
+    "a refund",
+    "to refund"
+   ],
+   [
+    "a permit",
+    "to permit"
+   ],
+   [
+    "a rebel",
+    "to rebel"
+   ],
+   [
+    "a conflict",
+    "to conflict"
+   ],
+   [
+    "an insult",
+    "to insult"
+   ],
+   [
+    "a contrast",
+    "to contrast"
+   ]
+  ],
+  "sentences": [
+   "They want to record a new record in March.",
+   "Prices increased, and the increase shocked everyone.",
+   "I'd like to present you with a small present.",
+   "Local people object to that strange object in the park.",
+   "The shop refused to refund me, so I asked for my refund again.",
+   "The rebels rebelled, and the protesters protested.",
+   "You need a permit, because the law does not permit parking."
+  ],
+  "twister": "We object to the object that the rebels presented as a present.",
+  "implies": "The wrong stress asks the listener to build a different sentence. “He made a reCORD” starts them waiting for a verb that never comes. Used well, it helps you in an exam: “a sharp INcrease” and “sales inCREASED” show control in one breath."
+ },
+ {
+  "id": "contrast",
+  "title": "Moving the stress moves the meaning",
+  "kind": "stress",
+  "ipa": [],
+  "how": "Normally the last important word is strongest: “I didn't take your MONey.” Move the strength to another word and you add a hidden sentence: “I didn't take your money” (someone else did). “I DIDn't take it” (stop accusing me). “I didn't TAKE it” (I borrowed it). “I didn't take YOUR money” (I took his). Make the chosen word higher, longer and louder, then stay low and flat until the end. Check: hum the sentence. There must be one clear mountain, and everything after it must be a plain.",
+  "trap": "Urdu shows this with word order and little words such as ہی، بھی and تو: “میں نے ہی”, “میں نے تو”. English keeps the words where they are and moves the voice. Learners often translate ہی with “only” (“I only told him”) when the English is simply “I told him”, with a strong “I”.",
+  "words": [
+   "I did",
+   "you did",
+   "not that one",
+   "this one",
+   "my turn",
+   "your turn",
+   "not now",
+   "not here",
+   "I do like it",
+   "I said seven",
+   "the red one",
+   "both of them"
+  ],
+  "pairs": [
+   [
+    "It's my book, not hers.",
+    "It's my book, not my pen."
+   ],
+   [
+    "I ordered tea, not coffee.",
+    "I ordered tea, I didn't make it."
+   ],
+   [
+    "She's coming on Monday, not Tuesday.",
+    "She's coming on Monday, not leaving."
+   ],
+   [
+    "We need two tickets, not three.",
+    "We need two tickets, not two seats."
+   ],
+   [
+    "He lives in London, he doesn't work there.",
+    "He lives in London, not Leeds."
+   ],
+   [
+    "I like him, but she doesn't.",
+    "I like him, but I don't love him."
+   ],
+   [
+    "Ali called me, not Omar.",
+    "Ali called me, not you."
+   ],
+   [
+    "It's under the chair, not on it.",
+    "It's under the chair, not the table."
+   ]
+  ],
+  "sentences": [
+   "I asked for a black coffee, not a white one.",
+   "I didn't say it was bad, I said it was different.",
+   "He's not my boss, he's yours.",
+   "I did send the email. Check your spam folder.",
+   "We're meeting before six, not after six.",
+   "She can sing, but she won't.",
+   "You're early! I thought you were coming tomorrow."
+  ],
+  "twister": "I never said she stole it, I said somebody stole it, and I never said it was gold.",
+  "implies": "Stress is an opinion without words. “I like your NEW haircut” suggests that the old one was awful. “THANK you” is grateful; “thank YOU” answers someone who has just thanked you. If you stress a word by accident, people will hear a criticism that you never made, and they may not ask you about it."
+ },
+ {
+  "id": "contractions",
+  "title": "Contractions: I'll, he'd, they're",
+  "kind": "connected",
+  "ipa": [],
+  "how": "A contraction is one quick sound, not two words said fast. I'll is close to “aisle”, or in fast speech “ull”. We'll is close to “wheel”, you're to “your”, they're to “there”. He'd ends with a light d, almost silent before another consonant: “he'(d) better go”. Should've is “shoulduv”, never “should of” in writing. In “can't”, the t is often not heard. The British vowel is long, /kɑːnt/; the American is strong, /kænt/. “Can” is weak, /kən/. Check: time yourself. “I am going” takes three beats; “I'm going” takes two.",
+  "trap": "Schools teach that short forms are careless, so learners say “I am”, “I will” and “do not” everywhere. Then they do not recognise the short forms in fast speech, or they drop the piece they cannot hear: “I go tomorrow” for “I'll go tomorrow”, “he better leave” for “he'd better leave”. Keep full forms for essays and formal letters.",
+  "words": [
+   "I'm",
+   "I'll",
+   "I'd",
+   "you're",
+   "he's",
+   "she'd",
+   "we've",
+   "they're",
+   "it's",
+   "won't",
+   "can't",
+   "shouldn't",
+   "would've",
+   "there's"
+  ],
+  "pairs": [
+   [
+    "I'll go",
+    "I'd go"
+   ],
+   [
+    "he's left",
+    "he'd left"
+   ],
+   [
+    "we're going",
+    "we were going"
+   ],
+   [
+    "I can swim",
+    "I can't swim"
+   ],
+   [
+    "she won't",
+    "she wants"
+   ],
+   [
+    "they're here",
+    "they were here"
+   ],
+   [
+    "I work there",
+    "I'd work there"
+   ],
+   [
+    "you've seen it",
+    "you've been in it"
+   ],
+   [
+    "it's fine",
+    "it was fine"
+   ],
+   [
+    "I'll help",
+    "I help"
+   ]
+  ],
+  "sentences": [
+   "I'm sure they'll be here before it's dark.",
+   "He'd better call, or she'll be worried.",
+   "We've finished, so we're going home.",
+   "I wouldn't do that if I were you.",
+   "They're saying it can't be done, but I think it can.",
+   "You should've told me you weren't coming.",
+   "There's a problem, but it isn't serious."
+  ],
+  "twister": "I'd've thought they'd've known we'd've come if we could've.",
+  "implies": "In conversation, the full form has a meaning of its own. “I am NOT angry” or “I will do it” sounds determined, offended or official. “I'm not angry” is just information. If you never contract, friends may feel that you are keeping your distance, or that you are correcting them."
+ },
+ {
+  "id": "intonation",
+  "title": "The tune of statements and questions",
+  "kind": "intonation",
+  "ipa": [],
+  "how": "Three basic tunes. Falling ↘: facts, orders and wh-questions (“Where do you LIVE?” ↘). Rising ↗: yes/no questions and checking (“Are you READY?” ↗). Rise then fall in lists and choices: “tea ↗, coffee ↗ or JUICE ↘?” The movement happens on the last strong word, and any small words after it follow the same direction. Check: put a finger in the air and draw the tune while you speak. For “Where's the station?” your finger ends low. Or hum the sentence without words and ask a friend: was that a question?",
+  "trap": "Urdu marks yes/no questions with کیا and often a rise, so that tune is familiar. The trap is in wh-questions: many speakers raise the end (“What is your NAME?” ↗), which in English sounds surprised or as if you missed the answer. Statements may also stay flat and high, so the listener waits for you to finish.",
+  "words": [
+   "Where?",
+   "When?",
+   "Really?",
+   "Of course",
+   "I see",
+   "Not yet",
+   "Ready?",
+   "Thank you",
+   "Good morning",
+   "Tea or coffee?",
+   "What time?",
+   "Are you sure?"
+  ],
+  "pairs": [
+   [
+    "You're coming.",
+    "You're coming?"
+   ],
+   [
+    "He's from London.",
+    "He's from London?"
+   ],
+   [
+    "That's yours.",
+    "That's yours?"
+   ],
+   [
+    "It's finished.",
+    "It's finished?"
+   ],
+   [
+    "They won.",
+    "They won?"
+   ],
+   [
+    "She said no.",
+    "She said no?"
+   ],
+   [
+    "You live alone.",
+    "You live alone?"
+   ],
+   [
+    "We're late.",
+    "We're late?"
+   ]
+  ],
+  "sentences": [
+   "Where do you live?",
+   "Do you live near here?",
+   "What time does the film start?",
+   "Would you like tea, coffee or juice?",
+   "I've lived in Karachi all my life.",
+   "Is it still raining?",
+   "It's a lovely day, isn't it?"
+  ],
+  "twister": "Who knew? You knew! You knew who knew? Who, me? No, you!",
+  "implies": "The tune is the first thing people judge, before the words. A falling “Hello” is polite, a flat one is bored, and a rising one on the phone means “who is there?” Tag questions change as well: “It's cold, isn't it?” ↘ wants agreement; ↗ really asks. A flat voice in an interview is heard as lack of interest, not as nerves."
+ },
+ {
+  "id": "linking",
+  "title": "Linking: words hold hands",
+  "kind": "connected",
+  "ipa": [],
+  "how": "Speech has no spaces. Three links: 1. Consonant + vowel: move the consonant to the next word. “Turn it off” = “tur-ni-toff”. 2. Vowel + vowel: a tiny /j/ or /w/ appears. “I agree” = “I-yagree”; “go out” = “go-wout”. 3. British r: silent in “four”, but alive before a vowel: “four eggs” = “fou-reggs”. Check: keep the voice running, as if drawing one line without lifting the pen. If you can stop between the words and breathe, you have not linked. Same consonants meet once: “big garden” has one long g.",
+  "trap": "Urdu has its own links (as in the اضافت of دردِ دل), but learners read English word by word, with a small stop in the throat before each vowel: “turn | it | off”. That stop is the sound of dictation. It also makes listening hard: you wait for “an apple”, and people say “a napple”.",
+  "words": [
+   "turn it off",
+   "an apple",
+   "pick it up",
+   "go out",
+   "I agree",
+   "four eggs",
+   "far away",
+   "look at it",
+   "not at all",
+   "first of all",
+   "come in",
+   "as soon as",
+   "the end",
+   "my own"
+  ],
+  "pairs": [
+   [
+    "my ears",
+    "my years"
+   ],
+   [
+    "two eyes",
+    "two wives"
+   ],
+   [
+    "see it",
+    "seat"
+   ],
+   [
+    "go out",
+    "goat"
+   ],
+   [
+    "he eats",
+    "heats"
+   ],
+   [
+    "an egg",
+    "a leg"
+   ],
+   [
+    "she aches",
+    "shakes"
+   ],
+   [
+    "free aid",
+    "freed"
+   ],
+   [
+    "hold on",
+    "hold in"
+   ]
+  ],
+  "sentences": [
+   "Pick it up and put it on.",
+   "An hour ago I was in an awful accident.",
+   "Turn off all of the lights, it's almost eight.",
+   "Is there any orange juice in the oven or on the table?",
+   "We are all going out for a cup of coffee.",
+   "Go on, ask her again after a while.",
+   "First of all, I agree with every idea."
+  ],
+  "twister": "Eight apples and an egg are in an old oven over there, aren't they, Anna?",
+  "implies": "Speech without links is clear but stiff: it can sound like an announcement, or as if you are angry and holding back. Linking tells the listener that you are at ease. It will also make films sound slower, because your ear learns where the joins are."
+ },
+ {
+  "id": "reductions",
+  "title": "Fast speech: gonna, wanna, didja",
+  "kind": "connected",
+  "ipa": [],
+  "how": "Sounds that are hard to say together change or vanish. Reductions: going to → gonna; want to → wanna; got to → gotta; have to → “hafta”; did you → “didja”; what are you → “whatcha”; don't know → dunno. Lost t and d between consonants: “nex(t) week”, “las(t) night”, “han(d)bag”. Assimilation: a sound copies its neighbour. “Ten boys” = “tem boys”; “good girl” = “goog girl”; d + y becomes /dʒ/, t + y becomes /tʃ/: “would you” = “wouldja”, “meet you” = “meechoo”. Check: say “last night” with one finger on your lips and do not release the t. That is how natives say it. “Gonna” works only before a verb: “gonna eat”, never “gonna London”.",
+  "trap": "Learners meet these forms in songs and either think that they are mistakes or use them everywhere, even in essays. Both are wrong. They are normal in relaxed speech at every level of education, and wrong in formal writing. First train your ear to understand them. Then use a few yourself; a slow, careful “gonna” sounds odd.",
+  "words": [
+   "gonna",
+   "wanna",
+   "gotta",
+   "dunno",
+   "gimme",
+   "lemme",
+   "didja",
+   "wouldja",
+   "whatcha",
+   "kinda",
+   "next week",
+   "last night",
+   "handbag",
+   "sandwich"
+  ],
+  "pairs": [
+   [
+    "going to",
+    "gonna"
+   ],
+   [
+    "want to",
+    "wanna"
+   ],
+   [
+    "got to",
+    "gotta"
+   ],
+   [
+    "give me",
+    "gimme"
+   ],
+   [
+    "let me",
+    "lemme"
+   ],
+   [
+    "kind of",
+    "kinda"
+   ],
+   [
+    "don't know",
+    "dunno"
+   ],
+   [
+    "out of",
+    "outta"
+   ],
+   [
+    "what are you",
+    "whatcha"
+   ]
+  ],
+  "sentences": [
+   "What are you going to do next weekend?",
+   "Did you see the match last night?",
+   "I've got to go, I don't want to be late.",
+   "Would you give me a hand with this?",
+   "I don't know what you want me to say.",
+   "Could you let me know by next Friday?",
+   "He must be kind of tired after the last flight."
+  ],
+  "twister": "Whatcha gonna do if you gotta go but dontcha wanna go?",
+  "implies": "“Want to” said with every sound is polite, and also slightly solemn. “Wanna grab a coffee?” says: this is casual, you may refuse. In a job interview or IELTS Speaking, light reductions are natural and even help fluency; “ain't” and a heavy “gonna” in every line may sound careless."
+ },
+ {
+  "id": "rising-tone",
+  "title": "What a rising voice implies",
+  "kind": "intonation",
+  "ipa": [],
+  "how": "A rise at the end says “not finished” or “it's up to you”. A fall says “finished” or “I'm sure”. Use a fall-rise ↘↗ for politeness and for a hidden “but”: “It's a good iDEA ↘↗ …” (but I see a problem). Go down on the strong word, then up a little. Soft requests rise: “Could you open the WINdow?” ↗ The same words with a fall are an order in polite clothes. Check: say “Sorry” three times. Falling = I apologise. Rising = please repeat. Fall-rise = I'm sorry, but no. If a friend can tell which is which, you have it.",
+  "trap": "In Urdu, politeness lives in the words: آپ، جی، and verb forms such as کیجیے. In English there is only one “you”, so the voice must do that work. An Urdu speaker who chooses perfect words and says them with a strong fall sounds bossy without knowing why. The opposite trap is ending every sentence with a rise, which makes you sound unsure of your own name.",
+  "words": [
+   "Sorry?",
+   "Sorry.",
+   "Excuse me?",
+   "Excuse me.",
+   "Pardon?",
+   "Maybe",
+   "If you like",
+   "I suppose so",
+   "Not really",
+   "Not bad",
+   "Yes, but",
+   "Hello?"
+  ],
+  "pairs": [
+   [
+    "Sorry.",
+    "Sorry?"
+   ],
+   [
+    "Really.",
+    "Really?"
+   ],
+   [
+    "Okay.",
+    "Okay?"
+   ],
+   [
+    "Excuse me.",
+    "Excuse me?"
+   ],
+   [
+    "Fine.",
+    "Fine?"
+   ],
+   [
+    "You're leaving.",
+    "You're leaving?"
+   ],
+   [
+    "No problem.",
+    "No problem?"
+   ],
+   [
+    "Next week.",
+    "Next week?"
+   ]
+  ],
+  "sentences": [
+   "Could you possibly send it today?",
+   "It's quite good, but I'd change the ending.",
+   "I'm not sure that's going to work.",
+   "You're not leaving already, are you?",
+   "Well, I like the colour.",
+   "Would you mind waiting for a minute?",
+   "If that's all right with you?"
+  ],
+  "twister": "Really? Really. Oh, really? Well, really! Not really.",
+  "implies": "Tune can cancel words. “It's fine” ↘ means fine. “It's FINE” ↘↗ with a tight voice means that it is not. “I like the COLour” ↘↗ says that you do not like the rest. Younger speakers in Britain, America and Australia sometimes raise statements to keep you involved; a panel of older interviewers may hear that as doubt."
+ },
+ {
+  "id": "dark-l",
+  "title": "The dark L: full, milk, people",
+  "kind": "sound",
+  "ipa": [
+   "l",
+   "ɫ"
+  ],
+  "how": "Before a vowel, l is “light”: the tongue tip touches the ridge and the back stays low (“leaf”). After a vowel or at the end it is “dark”: while the tip goes up, the back of the tongue rises too, as if you began to say “oo” (“full”, “milk”, “table”). Practise backwards: say “oo”, and slowly lift the tongue tip without stopping the “oo”. That is the end of “people”. Check: say “leaf” and then “feel”. The second l is deeper and darker. If both ring like a bell, the back of your tongue has not moved. Many people in London and Australia go further and say “miwk” for “milk”.",
+  "trap": "Urdu ل is always light, so “feel” and “school” get a clear, bright ending. It is never misunderstood in slow speech. The trouble is in listening: a dark l can disappear into the vowel, and learners hear “code” for “cold” or “people” as “peopo”. The l is silent in talk, walk, half, calm, could, should and would.",
+  "words": [
+   "feel",
+   "full",
+   "school",
+   "people",
+   "table",
+   "milk",
+   "help",
+   "cold",
+   "world",
+   "little",
+   "always",
+   "careful",
+   "hospital",
+   "girl"
+  ],
+  "pairs": [
+   [
+    "go",
+    "goal"
+   ],
+   [
+    "toe",
+    "toll"
+   ],
+   [
+    "code",
+    "cold"
+   ],
+   [
+    "row",
+    "roll"
+   ],
+   [
+    "wed",
+    "weld"
+   ],
+   [
+    "bet",
+    "belt"
+   ],
+   [
+    "bit",
+    "built"
+   ],
+   [
+    "sew",
+    "soul"
+   ],
+   [
+    "foe",
+    "foal"
+   ],
+   [
+    "set",
+    "settle"
+   ],
+   [
+    "wide",
+    "wild"
+   ]
+  ],
+  "sentences": [
+   "The little girl felt cold and miserable.",
+   "Call the hospital, I feel terrible.",
+   "All the people at school were helpful.",
+   "Careful, the table's full of apple juice.",
+   "I'll sell the whole pile for twelve pounds.",
+   "Paul always drinks a small bottle of milk.",
+   "It's a beautiful old building on a hill."
+  ],
+  "twister": "Little Bill will still fill a full bottle with cold milk.",
+  "implies": "A light l at the end does not change the meaning; it only marks an accent, and some people find it charming. A missing l does more damage: “goal” becomes “go”, “cold” becomes “code”. Learn the dark one mainly so that fast British speech stops surprising you."
+ },
+ {
+  "id": "r-sounds",
+  "title": "British R, American R",
+  "kind": "sound",
+  "ipa": [
+   "r",
+   "ɹ",
+   "ɑː",
+   "ɚ"
+  ],
+  "how": "English r is smooth. The tongue tip lifts towards the roof but touches nothing, the sides press lightly against the top back teeth, and the lips round a little. No tap and no roll. British (southern): say r only before a vowel sound: “red”, “very”. Do not say it in “car”, “work” or “teacher”; make the vowel longer. American: say every r. Pull the tongue back and up and hold it: “carrr”, “worrrk”. Check: hold the sound: “rrrr” should be a steady hum, like a slow engine, with no clicks. If you hear a tap, the tongue has touched.",
+  "trap": "Urdu ر is a quick tap, which English ears may hear as a d, or as the American t in “water”: “very” sounds like “veddy”. After consonants (“three”, “bring”) the tap is strongest. And since we read what we see, we say a tapped r in “car” and “park”, which is neither British nor American. Choose one model and keep to it.",
+  "words": [
+   "red",
+   "right",
+   "very",
+   "sorry",
+   "around",
+   "three",
+   "bring",
+   "country",
+   "car",
+   "park",
+   "work",
+   "teacher",
+   "first",
+   "order",
+   "water"
+  ],
+  "pairs": [
+   [
+    "red",
+    "wed"
+   ],
+   [
+    "right",
+    "white"
+   ],
+   [
+    "rest",
+    "west"
+   ],
+   [
+    "ring",
+    "wing"
+   ],
+   [
+    "rate",
+    "wait"
+   ],
+   [
+    "run",
+    "won"
+   ],
+   [
+    "ride",
+    "wide"
+   ],
+   [
+    "berry",
+    "Betty (American)"
+   ],
+   [
+    "heart",
+    "hat"
+   ],
+   [
+    "barn",
+    "ban"
+   ],
+   [
+    "court",
+    "cot"
+   ]
+  ],
+  "sentences": [
+   "Robert drove around the corner in a red car.",
+   "I'm really sorry, I heard the wrong word.",
+   "Four workers are repairing the park road.",
+   "The train arrives at three thirty-four.",
+   "Her brother never remembers birthdays.",
+   "Turn right after the third traffic light.",
+   "Every morning they carry water across the river."
+  ],
+  "twister": "Round the rough and rugged rock the ragged rascal ran.",
+  "implies": "A tapped r is heard in Scotland, India, Spain and many other places, and it is understood everywhere, so this is polish, not repair. But mixing models, with a British “can't” and an American “car”, can sound uncertain. The r is also the fastest way to hear where a speaker comes from."
+ },
+ {
+  "id": "zh",
+  "title": "The rare sound /ʒ/: vision, usual",
+  "kind": "sound",
+  "ipa": [
+   "ʒ"
+  ],
+  "how": "Say “shhhh”, as if asking for silence, and then turn on your voice: “zhhhh”. The tongue is close to the roof but does not touch it, and the lips are slightly round. It is the sound of ژ in ژالہ and ٹیلی ویژن. If you can say that properly, you already have it. Check 1: hold it for four seconds. /ʒ/ can be held, /dʒ/ (ج) cannot. Check 2: hand on the throat: “sh” is silent there, “zh” buzzes. You find it in -sion after a vowel (decision, confusion), in -sure (measure, pleasure), in “usual”, and in French words (beige, garage).",
+  "trap": "ژ is so rare in Urdu that most people replace it with ج or ز: “televijan”, “mezure”, “yuzual”. The spelling gives no help, because there is no “zh” in ordinary English words. Watch the two families: after a vowel, -sion is /ʒən/ (“decision”); after n, l or s it is /ʃən/ (“tension”, “permission”).",
+  "words": [
+   "usual",
+   "usually",
+   "television",
+   "decision",
+   "vision",
+   "measure",
+   "pleasure",
+   "treasure",
+   "leisure",
+   "occasion",
+   "confusion",
+   "conclusion",
+   "Asia",
+   "garage",
+   "explosion"
+  ],
+  "pairs": [
+   [
+    "leisure",
+    "ledger"
+   ],
+   [
+    "beige",
+    "bays"
+   ],
+   [
+    "lesion",
+    "legion"
+   ],
+   [
+    "seizure",
+    "Caesar"
+   ],
+   [
+    "composure",
+    "composer"
+   ],
+   [
+    "confusion",
+    "Confucian"
+   ],
+   [
+    "delusion",
+    "dilution"
+   ],
+   [
+    "allusion",
+    "Aleutian"
+   ],
+   [
+    "pleasure",
+    "pledger"
+   ]
+  ],
+  "sentences": [
+   "We usually watch television in our leisure time.",
+   "It was a pleasure to measure the garage.",
+   "On this occasion, your decision caused confusion.",
+   "In conclusion, Asia needs a clear vision.",
+   "The treasure was hidden in a beige bag.",
+   "An explosion near the bridge led to a sudden closure.",
+   "Casual clothes are unusual on such occasions."
+  ],
+  "twister": "It's a usual pleasure to measure the treasure on television.",
+  "implies": "Nobody will misunderstand “televijan”, so this unit is last. But look at the word list: “decision”, “conclusion”, “usually”, “occasion”. These are the words of essays, meetings and IELTS answers, so a clean /ʒ/ makes your most formal sentences sound finished."
+ }
+]

@@ -1,0 +1,5813 @@
+[
+ {
+  "id": "ab-ngl",
+  "word": "ngl",
+  "ipa": "/nɒt ˌɡɒn.ə ˈlaɪ/",
+  "say": "not gonna LIE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "not gonna lie",
+    "def": "introduces an honest or slightly surprising opinion",
+    "ur": "سچ کہوں تو",
+    "ex": "ngl that soup was better than my mum's"
+   }
+  ],
+  "implied": "Literally a promise not to lie. It softens criticism or admits something embarrassing. Nobody thinks you usually lie. From you: very natural in texts. In speech say the full words.",
+  "trap": "Do not write it in capitals in every message; lowercase looks relaxed.",
+  "ask": "Say one honest opinion beginning 'Not gonna lie...'",
+  "syn": [
+   {
+    "w": "tbh",
+    "diff": "same job, older"
+   },
+   {
+    "w": "icl",
+    "diff": "British 'I can't lie'"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone under 40.",
+  "origin": "Texting, 2010s."
+ },
+ {
+  "id": "ab-tbh",
+  "word": "tbh",
+  "ipa": "/tə bi ˈɒn.ɪst/",
+  "say": "to be HON-ist",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "to be honest",
+    "def": "shows a sincere or critical opinion",
+    "ur": "ایمانداری سے کہوں تو",
+    "ex": "don't really want to go tbh"
+   }
+  ],
+  "implied": "Often placed at the end to make a statement less sharp. From you: safe. In an exam say 'to be honest' in full, once.",
+  "trap": "Before a sentence it can warn of criticism.",
+  "ask": "What do you not really enjoy, tbh?",
+  "syn": [
+   {
+    "w": "ngl",
+    "diff": "more playful"
+   },
+   {
+    "w": "honestly",
+    "diff": "full word, neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone under 55.",
+  "origin": "Texting, 2000s."
+ },
+ {
+  "id": "ab-tbf",
+  "word": "tbf",
+  "ipa": "/tə bi ˈfeə/",
+  "say": "to be FAIR",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "to be fair",
+    "def": "adds a balanced point, often defending someone",
+    "ur": "انصاف کی بات یہ ہے",
+    "ex": "he was late but tbf the trains were a mess"
+   }
+  ],
+  "implied": "Shows you are reasonable. Extremely British. From you: natural; the spoken form is safe at work.",
+  "trap": "Not the same as tbh: 'fair' defends, 'honest' admits.",
+  "ask": "Defend someone who made a mistake, using 'to be fair'.",
+  "syn": [
+   {
+    "w": "tbh",
+    "diff": "own honesty"
+   },
+   {
+    "w": "in fairness",
+    "diff": "British, spoken"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone, UK most.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-imo",
+  "word": "imo / imho",
+  "ipa": "/ɪn maɪ əˈpɪn.jən/",
+  "say": "in my uh-PIN-yun",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "in my (humble or honest) opinion",
+    "def": "marks a statement as personal",
+    "ur": "میری رائے میں",
+    "ex": "best biryani is Karachi biryani imo"
+   }
+  ],
+  "implied": "Prevents arguments: it is only my view. 'imho' can sound falsely modest. From you: useful in forums. In an essay write 'in my opinion' in full.",
+  "trap": "The h is 'humble' for most people, 'honest' for others.",
+  "ask": "Give your opinion on electric cars.",
+  "syn": [
+   {
+    "w": "tbh",
+    "diff": "honesty"
+   },
+   {
+    "w": "personally",
+    "diff": "full word, neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone online.",
+  "origin": "Usenet, 1980s."
+ },
+ {
+  "id": "ab-idk",
+  "word": "idk / idek",
+  "ipa": "/ˌaɪ dəʊnt ˈnəʊ/",
+  "say": "I don't KNOW",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I don't (even) know",
+    "def": "says you have no answer",
+    "ur": "پتا نہیں",
+    "ex": "idk what to wear tonight"
+   }
+  ],
+  "implied": "Also a softener: 'idk, it just feels wrong' = I feel it but cannot explain. From you: fine with friends; to a boss write 'I'm not sure, I'll check'.",
+  "trap": "As a one-word reply it can feel cold and end the chat.",
+  "ask": "What is something you still don't know about your best friend?",
+  "syn": [
+   {
+    "w": "dunno",
+    "diff": "spoken"
+   },
+   {
+    "w": "no idea",
+    "diff": "stronger"
+   },
+   {
+    "w": "idc",
+    "diff": "I don't care, much colder"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-idc",
+  "word": "idc",
+  "ipa": "/ˌaɪ dəʊnt ˈkeə/",
+  "say": "I don't CARE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I don't care",
+    "def": "not interested, or any choice is fine",
+    "ur": "مجھے پروا نہیں",
+    "ex": "pick any film idc"
+   }
+  ],
+  "implied": "Friendly when choosing food; hurtful when someone shares feelings. From you: add something: 'idc, you choose!' sounds kinder.",
+  "trap": "Polite version: 'I don't mind'.",
+  "ask": "What things do you truly not care about?",
+  "syn": [
+   {
+    "w": "idm",
+    "diff": "I don't mind, kind"
+   },
+   {
+    "w": "idgaf",
+    "diff": "vulgar, strong"
+   },
+   {
+    "w": "whatever",
+    "diff": "cold"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-idgaf",
+  "word": "idgaf",
+  "ipa": "/ˌaɪ dəʊnt ɡɪv ə ˈfʌk/",
+  "say": "I don't give a FUK",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I don't give a fuck",
+    "def": "I do not care at all (vulgar)",
+    "ur": "مجھے ذرا پروا نہیں (گالی کے ساتھ)",
+    "ex": "he posted it anyway, bro does not gaf"
+   }
+  ],
+  "implied": "Angry or proudly free. 'GAF' alone = care. From you: recognise it. Your safe version is 'I couldn't care less'.",
+  "trap": "It contains a strong swear word even though only letters are visible.",
+  "ask": "How would you say this politely?",
+  "syn": [
+   {
+    "w": "idc",
+    "diff": "clean"
+   },
+   {
+    "w": "couldn't care less",
+    "diff": "clean, strong"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Young adults, song titles.",
+  "origin": "Texting; Dua Lipa's song 'IDGAF' (2018)."
+ },
+ {
+  "id": "ab-smh",
+  "word": "smh",
+  "ipa": "/ˌʃeɪ.kɪŋ maɪ ˈhed/",
+  "say": "shaking my HED",
+  "level": "B2",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "shaking my head",
+    "def": "shows disappointment or disbelief",
+    "ur": "افسوس سے سر ہلانا",
+    "ex": "they closed the only good café smh"
+   }
+  ],
+  "implied": "A picture of a person moving the head from side to side. From you: fine; slightly older internet style.",
+  "trap": "It does not mean 'so much hate' or 'somehow'.",
+  "ask": "What news made you shake your head this week?",
+  "syn": [
+   {
+    "w": "facepalm",
+    "diff": "stupidity"
+   },
+   {
+    "w": "ffs",
+    "diff": "angry and vulgar"
+   },
+   {
+    "w": "bruh",
+    "diff": "shorter"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Millennials and Gen Z.",
+  "origin": "Online, 2000s."
+ },
+ {
+  "id": "ab-fr",
+  "word": "fr / frfr",
+  "ipa": "/fə ˈrɪəl/",
+  "say": "fuh REEL",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "for real",
+    "def": "I am serious, or I agree",
+    "ur": "واقعی، سچ میں",
+    "ex": "I need a holiday fr"
+   }
+  ],
+  "implied": "'frfr' or 'fr fr' is stronger. After someone's message, 'fr' = 'so true'. From you: natural in texts; say 'for real' in speech.",
+  "trap": "Do not read the letters F-R aloud.",
+  "ask": "What do you need fr this month?",
+  "syn": [
+   {
+    "w": "ong",
+    "diff": "stronger, 'on God'"
+   },
+   {
+    "w": "no cap",
+    "diff": "also honesty"
+   },
+   {
+    "w": "tbh",
+    "diff": "softer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "African American English 'for real'."
+ },
+ {
+  "id": "ab-ong",
+  "word": "ong",
+  "ipa": "/ɒn ˈɡɒd/",
+  "say": "on GOD",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "on God",
+    "def": "I swear it is true",
+    "ur": "خدا کی قسم",
+    "ex": "that was the hardest exam of my life ong"
+   }
+  ],
+  "implied": "An oath like Urdu 'qasam se'. Users often have no religious thought. From you: some religious friends may not like it; 'fr' is neutral.",
+  "trap": "'on god' written small is common slang, not disrespect on purpose.",
+  "ask": "How do people swear they are honest in your language?",
+  "syn": [
+   {
+    "w": "istg",
+    "diff": "I swear to God"
+   },
+   {
+    "w": "fr",
+    "diff": "no religion"
+   },
+   {
+    "w": "no cap",
+    "diff": "playful"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gen Z.",
+  "origin": "African American English."
+ },
+ {
+  "id": "ab-istg",
+  "word": "istg",
+  "ipa": "/aɪ ˌsweə tə ˈɡɒd/",
+  "say": "I swear to GOD",
+  "level": "B2",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I swear to God",
+    "def": "shows strong feeling, often annoyance",
+    "ur": "خدا کی قسم",
+    "ex": "istg if this printer jams again I'm leaving"
+   }
+  ],
+  "implied": "Usually a joking threat. From you: spoken in full it can offend religious people; use 'I swear'.",
+  "trap": "Often followed by 'if': istg if...",
+  "ask": "What annoys you so much that you say 'I swear...'?",
+  "syn": [
+   {
+    "w": "ong",
+    "diff": "stresses truth"
+   },
+   {
+    "w": "I swear",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-iykyk",
+  "word": "iykyk",
+  "ipa": "/ɪf ju ˌnəʊ ju ˈnəʊ/",
+  "say": "if you know, you KNOW",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "if you know, you know",
+    "def": "only people with the same experience understand",
+    "ur": "جو سمجھے سو سمجھے",
+    "ex": "that canteen samosa in second year. iykyk"
+   }
+  ],
+  "implied": "Creates a small club and invites curiosity. From you: good under photos with friends.",
+  "trap": "If nobody shares the joke, it looks like showing off.",
+  "ask": "What place in your city is 'iykyk'?",
+  "syn": [
+   {
+    "w": "inside joke",
+    "diff": "the joke itself"
+   },
+   {
+    "w": "if you get it",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Instagram and TikTok users.",
+  "origin": "About 2016; popular since 2020."
+ },
+ {
+  "id": "ab-lol",
+  "word": "lol",
+  "ipa": "/lɒl/",
+  "say": "lol",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "laughing out loud",
+    "def": "shows something is funny, or makes a message soft",
+    "ur": "ہاہا",
+    "ex": "I'm outside your old house lol"
+   }
+  ],
+  "implied": "Usually nobody laughs. It lowers tension: 'I miss you lol' hides a true feeling. From you: essential. Lowercase 'lol' is soft; 'LOL' looks like a parent.",
+  "trap": "It is not 'lots of love'. Never use it after sad news.",
+  "ask": "Why do people add 'lol' to serious messages?",
+  "syn": [
+   {
+    "w": "lmao",
+    "diff": "really funny"
+   },
+   {
+    "w": "haha",
+    "diff": "neutral"
+   },
+   {
+    "w": "ijbol",
+    "diff": "newer joke form"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1980s computer networks."
+ },
+ {
+  "id": "ab-lmao",
+  "word": "lmao / lmfao",
+  "ipa": "/ˈlɑː.fɪŋ maɪ ˌɑːs ˈɒf/",
+  "say": "laughing my AHSS off",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "laughing my ass off",
+    "def": "something is very funny; the f adds 'fucking'",
+    "ur": "ہنس ہنس کر لوٹ پوٹ",
+    "ex": "he waved at the wrong person lmao"
+   }
+  ],
+  "implied": "Mildly vulgar but most people no longer notice. 'lmfao' is stronger. From you: fine with friends, not with parents, teachers or clients.",
+  "trap": "After an insult it makes the insult worse.",
+  "ask": "Tell a short story that deserves 'lmao'.",
+  "syn": [
+   {
+    "w": "lol",
+    "diff": "weaker"
+   },
+   {
+    "w": "dead",
+    "diff": "Gen Z"
+   },
+   {
+    "w": "rofl",
+    "diff": "dated"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone under 45.",
+  "origin": "1990s chat rooms."
+ },
+ {
+  "id": "ab-rofl",
+  "word": "rofl",
+  "ipa": "/ˈrɒf.əl/",
+  "say": "ROF-ul",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "rolling on the floor laughing",
+    "def": "very funny",
+    "ur": "ہنستے ہنستے زمین پر لوٹنا",
+    "ex": "rofl that cat video"
+   }
+  ],
+  "implied": "Shows the age of the writer. From you: skip it unless joking about old internet days.",
+  "trap": "Replaced by the skull and crying emojis.",
+  "ask": "What internet word feels old to you?",
+  "syn": [
+   {
+    "w": "lmao",
+    "diff": "still used"
+   },
+   {
+    "w": "the skull emoji",
+    "diff": "Gen Z"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "dated",
+  "who": "People who were online before 2010.",
+  "origin": "Usenet, 1989."
+ },
+ {
+  "id": "ab-ijbol",
+  "word": "ijbol",
+  "ipa": "/ˈɪdʒ.bɒl/",
+  "say": "IJ-bol",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "I just burst out laughing",
+    "def": "newer version of lol",
+    "ur": "ہنسی چھوٹ گئی",
+    "ex": "the baby's face at the end, ijbol"
+   }
+  ],
+  "implied": "Often people think it is a Korean word, which is part of the fun. From you: understand it; it was a 2023 fashion.",
+  "trap": "Do not explain it as Korean.",
+  "ask": "What made you burst out laughing in public?",
+  "syn": [
+   {
+    "w": "lol",
+    "diff": "universal"
+   },
+   {
+    "w": "crine",
+    "diff": "also Gen Z"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "K-pop fans, Gen Z.",
+  "origin": "Urban Dictionary 2009; popular 2021 to 2023."
+ },
+ {
+  "id": "ab-omg",
+  "word": "omg",
+  "ipa": "/ˌəʊ.em.ˈdʒiː/",
+  "say": "oh-em-JEE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "oh my God / gosh",
+    "def": "surprise, joy or shock",
+    "ur": "یا اللہ!",
+    "ex": "omg you got the visa!!"
+   }
+  ],
+  "implied": "Light emotion. Some religious people prefer 'gosh' or 'goodness'. From you: fine in texts. Spoken aloud as letters it sounds like a teenage film.",
+  "trap": "'omfg' adds 'fucking' and is vulgar.",
+  "ask": "What news would make you write omg?",
+  "syn": [
+   {
+    "w": "wow",
+    "diff": "neutral"
+   },
+   {
+    "w": "no way",
+    "diff": "disbelief"
+   },
+   {
+    "w": "yikes",
+    "diff": "bad surprise"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Found in a letter to Churchill in 1917."
+ },
+ {
+  "id": "ab-wtf",
+  "word": "wtf",
+  "ipa": "/ˌdʌb.əl.juː.tiːˈef/",
+  "say": "dub-ul-yoo-tee-EF",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "what the fuck",
+    "def": "shock, anger or confusion",
+    "ur": "یہ کیا بکواس ہے؟",
+    "ex": "wtf why is there a goat in the lift"
+   }
+  ],
+  "implied": "Angry or amused, tone unclear in text. The letters are softer than the words, but still vulgar. From you: only with close friends. 'What on earth?' is safe everywhere.",
+  "trap": "At work even the letters look unprofessional.",
+  "ask": "What strange thing made you think this recently?",
+  "syn": [
+   {
+    "w": "wth",
+    "diff": "milder"
+   },
+   {
+    "w": "omg",
+    "diff": "neutral"
+   },
+   {
+    "w": "???",
+    "diff": "clean confusion"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Adults everywhere.",
+  "origin": "1980s online."
+ },
+ {
+  "id": "ab-wth",
+  "word": "wth",
+  "ipa": "/wɒt ðə ˈhel/",
+  "say": "what the HEL",
+  "level": "B2",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "what the hell / heck",
+    "def": "mild surprise or annoyance",
+    "ur": "یہ کیا؟",
+    "ex": "wth my order came with no fries"
+   }
+  ],
+  "implied": "Softer than wtf. From you: safe with friends; still avoid it at work.",
+  "trap": "'What the heck' is the child-friendly form.",
+  "ask": "What annoyed you about your last online order?",
+  "syn": [
+   {
+    "w": "wtf",
+    "diff": "vulgar"
+   },
+   {
+    "w": "huh",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-ffs",
+  "word": "ffs",
+  "ipa": "/fə ˌfʌks ˈseɪk/",
+  "say": "for FUKS sake",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "for fuck's sake",
+    "def": "strong annoyance",
+    "ur": "لعنت ہے یار",
+    "ex": "missed the bus again ffs"
+   }
+  ],
+  "implied": "Tired anger, extremely common in Britain and Ireland. From you: recognise it; aimed at a person it is an attack. Use 'for goodness' sake'.",
+  "trap": "It is not a cute abbreviation: the f is the f-word.",
+  "ask": "What would you write instead of 'ffs' to a colleague?",
+  "syn": [
+   {
+    "w": "smh",
+    "diff": "clean disappointment"
+   },
+   {
+    "w": "for goodness' sake",
+    "diff": "clean"
+   },
+   {
+    "w": "seriously?",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "British and Irish adults, football fans.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-stfu",
+  "word": "stfu",
+  "ipa": "/ˌʃʌt ðə fʌk ˈʌp/",
+  "say": "shut the fuk UP",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "shut the fuck up",
+    "def": "an order to be quiet, or shocked joy",
+    "ur": "چپ کر! (گالی) / نہیں یار!",
+    "ex": "stfu you're getting MARRIED??"
+   }
+  ],
+  "implied": "To an enemy: aggressive. To a close friend with good news: 'I can't believe it!' From you: dangerous, because text has no smile. Write 'no way!!'.",
+  "trap": "One wrong reader and you have a fight.",
+  "ask": "How can you show happy shock politely?",
+  "syn": [
+   {
+    "w": "shut up",
+    "diff": "less strong"
+   },
+   {
+    "w": "no way",
+    "diff": "safe"
+   },
+   {
+    "w": "sybau",
+    "diff": "newer, rude"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Young adults.",
+  "origin": "1990s chats."
+ },
+ {
+  "id": "ab-gtfo",
+  "word": "gtfo",
+  "ipa": "/ˌɡet ðə fʌk ˈaʊt/",
+  "say": "get the fuk OWT",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "get the fuck out",
+    "def": "'leave now', or 'I don't believe it'",
+    "ur": "دفع ہو جاؤ، ناممکن!",
+    "ex": "free tickets?? gtfo"
+   }
+  ],
+  "implied": "Hostile, or amazed among friends. From you: only recognise it. 'Get out of here!' is the clean form for surprise.",
+  "trap": "Context alone shows which meaning.",
+  "ask": "What news would be hard to believe?",
+  "syn": [
+   {
+    "w": "stfu",
+    "diff": "same double use"
+   },
+   {
+    "w": "get lost",
+    "diff": "clean, rude"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Gamers, young adults.",
+  "origin": "Online games."
+ },
+ {
+  "id": "ab-af",
+  "word": "af",
+  "ipa": "/əz ˈfʌk/",
+  "say": "as FUK",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "as fuck: extremely",
+    "def": "put after an adjective to make it strong",
+    "ur": "بے حد",
+    "ex": "it's cold af in here"
+   }
+  ],
+  "implied": "Vulgar but light, no anger in it. From you: fine with friends your age; choose 'so' or 'really' otherwise.",
+  "trap": "It comes AFTER the adjective: 'tired af'.",
+  "ask": "Describe your day with 'really' and two adjectives.",
+  "syn": [
+   {
+    "w": "asf",
+    "diff": "same"
+   },
+   {
+    "w": "very",
+    "diff": "neutral"
+   },
+   {
+    "w": "as hell",
+    "diff": "milder"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-btw",
+  "word": "btw",
+  "ipa": "/baɪ ðə ˈweɪ/",
+  "say": "by the WAY",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "by the way",
+    "def": "adds extra information or a new topic",
+    "ur": "ویسے",
+    "ex": "btw your umbrella is at mine"
+   }
+  ],
+  "implied": "Looks casual, but sometimes carries the most important news. From you: safe even in friendly work chat.",
+  "trap": "Do not confuse it with 'on the way' (omw).",
+  "ask": "Add a surprising fact about yourself with 'by the way'.",
+  "syn": [
+   {
+    "w": "fyi",
+    "diff": "information you need"
+   },
+   {
+    "w": "also",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1980s online."
+ },
+ {
+  "id": "ab-fyi",
+  "word": "fyi",
+  "ipa": "/ˌef.waɪˈaɪ/",
+  "say": "ef-wy-EYE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "for your information",
+    "def": "gives useful facts",
+    "ur": "آپ کی اطلاع کے لیے",
+    "ex": "FYI the office closes at three on Friday"
+   }
+  ],
+  "implied": "In a work email: neutral. In an argument: cold ('FYI, I was there first'). From you: safe at work with a friendly tone.",
+  "trap": "Between friends it can sound superior.",
+  "ask": "Give a new student one useful FYI.",
+  "syn": [
+   {
+    "w": "heads-up",
+    "diff": "friendly warning"
+   },
+   {
+    "w": "btw",
+    "diff": "casual extra"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Offices, everyone.",
+  "origin": "Newspapers, 1940s."
+ },
+ {
+  "id": "ab-asap",
+  "word": "asap",
+  "ipa": "/ˌeɪ.es.eɪˈpiː/, /ˈeɪ.sæp/",
+  "say": "ay-es-ay-PEE or AY-sap",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "as soon as possible",
+    "def": "very quickly, urgently",
+    "ur": "جلد از جلد",
+    "ex": "Call me back asap please"
+   }
+  ],
+  "implied": "Urgent, and slightly bossy without 'please'. From you: at work give a time instead: 'by 3 p.m. if possible'.",
+  "trap": "To a manager it can sound like an order.",
+  "ask": "What do you need to do asap?",
+  "syn": [
+   {
+    "w": "urgently",
+    "diff": "formal"
+   },
+   {
+    "w": "when you get a chance",
+    "diff": "polite opposite"
+   },
+   {
+    "w": "right now",
+    "diff": "immediately"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "US army, 1950s."
+ },
+ {
+  "id": "ab-rn",
+  "word": "rn",
+  "ipa": "/raɪt ˈnaʊ/",
+  "say": "right NOW",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "right now",
+    "def": "at this moment",
+    "ur": "ابھی، اس وقت",
+    "ex": "can't talk rn, in class"
+   }
+  ],
+  "implied": "Adds immediacy: my feeling at this second ('I'm so hungry rn'). From you: natural in texts.",
+  "trap": "'RN' in capitals also means registered nurse.",
+  "ask": "What are you doing rn?",
+  "syn": [
+   {
+    "w": "atm",
+    "diff": "at the moment, British"
+   },
+   {
+    "w": "now",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-atm",
+  "word": "atm",
+  "ipa": "/ət ðə ˈməʊ.mənt/",
+  "say": "at the MOH-ment",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "at the moment",
+    "def": "currently, for now",
+    "ur": "فی الحال",
+    "ex": "bit busy atm, call you later?"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cash machine (ATM)",
+    "def": "a machine that gives money",
+    "ur": "اے ٹی ایم مشین",
+    "ex": "There's an ATM next to the bakery.",
+    "photo": "a cash machine in a wall"
+   }
+  ],
+  "implied": "Suggests the situation will change. From you: safe and polite.",
+  "trap": "The British say 'cash machine' or 'cashpoint' for the other one.",
+  "ask": "What are you reading or watching atm?",
+  "syn": [
+   {
+    "w": "rn",
+    "diff": "more immediate"
+   },
+   {
+    "w": "currently",
+    "diff": "formal"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "UK users mostly.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-brb",
+  "word": "brb",
+  "ipa": "/bi ˌraɪt ˈbæk/",
+  "say": "be right BAK",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "be right back",
+    "def": "leaving the chat for a short time",
+    "ur": "ابھی آیا",
+    "ex": "brb, doorbell"
+   }
+  ],
+  "implied": "Comes from times when people 'left' the computer. Now we never leave, so it is rarer. From you: still clear and useful in video calls and games.",
+  "trap": "If you disappear for hours, it was not 'right' back.",
+  "ask": "Why has 'brb' become less common?",
+  "syn": [
+   {
+    "w": "afk",
+    "diff": "away from keyboard, gamers"
+   },
+   {
+    "w": "one sec",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Gamers, millennials.",
+  "origin": "1980s chat."
+ },
+ {
+  "id": "ab-afk",
+  "word": "afk",
+  "ipa": "/əˌweɪ frəm ˈkiː.bɔːd/",
+  "say": "away from KEE-bord",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "away from keyboard",
+    "def": "not at your device",
+    "ur": "موبائل یا کمپیوٹر سے دور",
+    "ex": "going afk for dinner"
+   }
+  ],
+  "implied": "Tells teammates not to depend on you. From you: good for games and remote teams of tech people.",
+  "trap": "In games, being afk without warning is bad manners.",
+  "ask": "When do you like to be afk?",
+  "syn": [
+   {
+    "w": "brb",
+    "diff": "short absence"
+   },
+   {
+    "w": "ooo",
+    "diff": "out of office"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gamers, tech workers.",
+  "origin": "1990s chat."
+ },
+ {
+  "id": "ab-gtg",
+  "word": "gtg / g2g",
+  "ipa": "/ˌɡɒt.ə ˈɡəʊ/",
+  "say": "gotta GOH",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "got to go",
+    "def": "ends a chat",
+    "ur": "جانا ہے اب",
+    "ex": "gtg, bus is here, talk later"
+   }
+  ],
+  "implied": "Polite reason to stop. From you: clear, a little old.",
+  "trap": "'gtg' can also mean 'good to go' (ready).",
+  "ask": "How do you end a long chat politely?",
+  "syn": [
+   {
+    "w": "ttyl",
+    "diff": "talk to you later"
+   },
+   {
+    "w": "gn",
+    "diff": "good night"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Everyone.",
+  "origin": "1990s messaging."
+ },
+ {
+  "id": "ab-ttyl",
+  "word": "ttyl",
+  "ipa": "/ˌtɔːk tə jə ˈleɪ.tə/",
+  "say": "talk to you LAY-ter",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "talk to you later",
+    "def": "goodbye in a chat",
+    "ur": "بعد میں بات کرتے ہیں",
+    "ex": "falling asleep, ttyl"
+   }
+  ],
+  "implied": "Friendly, promises more contact. From you: fine; the words in full feel warmer today.",
+  "trap": "No exact time is promised.",
+  "ask": "Who do you message every day?",
+  "syn": [
+   {
+    "w": "bye",
+    "diff": "neutral"
+   },
+   {
+    "w": "cya",
+    "diff": "see you"
+   },
+   {
+    "w": "gtg",
+    "diff": "reason to leave"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Millennials.",
+  "origin": "1990s messaging."
+ },
+ {
+  "id": "ab-hmu",
+  "word": "hmu",
+  "ipa": "/ˌhɪt mi ˈʌp/",
+  "say": "hit me UP",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "hit me up: contact me",
+    "def": "invites people to message",
+    "ur": "مجھے میسج کرنا",
+    "ex": "in Lahore till Sunday, hmu if you're free"
+   }
+  ],
+  "implied": "Open invitation. In dating profiles it shows interest. From you: good on stories; no violence is meant.",
+  "trap": "To clients write 'feel free to contact me'.",
+  "ask": "When would you post 'hmu'?",
+  "syn": [
+   {
+    "w": "lmk",
+    "diff": "tell me the answer"
+   },
+   {
+    "w": "dm me",
+    "diff": "send private message"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "African American English."
+ },
+ {
+  "id": "ab-lmk",
+  "word": "lmk",
+  "ipa": "/ˌlet mi ˈnəʊ/",
+  "say": "let me NOH",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "let me know",
+    "def": "please tell me later",
+    "ur": "بتا دینا",
+    "ex": "I can drive you, lmk by six"
+   }
+  ],
+  "implied": "Gives freedom: no pressure to answer at once. From you: very useful, also with friendly colleagues.",
+  "trap": "It needs an action afterwards: say what you want to know.",
+  "ask": "Invite a friend somewhere and end with 'let me know'.",
+  "syn": [
+   {
+    "w": "hmu",
+    "diff": "contact me generally"
+   },
+   {
+    "w": "rsvp",
+    "diff": "formal answer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-omw",
+  "word": "omw",
+  "ipa": "/ɒn maɪ ˈweɪ/",
+  "say": "on my WAY",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "on my way",
+    "def": "travelling to you now",
+    "ur": "راستے میں ہوں",
+    "ex": "omw, ten mins"
+   }
+  ],
+  "implied": "Famous lie: many people write it while still in bed. From you: natural. Send it when you really leave.",
+  "trap": "An old iPhone shortcut changes 'omw' to 'On my way!' with an exclamation mark.",
+  "ask": "Do your friends tell the truth when they write 'omw'?",
+  "syn": [
+   {
+    "w": "coming",
+    "diff": "neutral"
+   },
+   {
+    "w": "almost there",
+    "diff": "near"
+   },
+   {
+    "w": "eta",
+    "diff": "expected time"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-eta",
+  "word": "eta",
+  "ipa": "/ˌiː.tiːˈeɪ/",
+  "say": "ee-tee-AY",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "estimated time of arrival",
+    "def": "when someone or something will come",
+    "ur": "پہنچنے کا متوقع وقت",
+    "ex": "what's your eta? food's getting cold"
+   },
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "edited to add",
+    "def": "marks new text in an online post",
+    "ur": "بعد میں شامل کیا",
+    "ex": "ETA: thanks for all the kind comments"
+   }
+  ],
+  "implied": "Travel and military style, efficient. From you: good at work.",
+  "trap": "The second meaning is only on forums like Reddit.",
+  "ask": "What was your eta the last time you were late?",
+  "syn": [
+   {
+    "w": "omw",
+    "diff": "already moving"
+   },
+   {
+    "w": "deadline",
+    "diff": "last moment allowed"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone; drivers, offices.",
+  "origin": "Aviation and shipping."
+ },
+ {
+  "id": "ab-wyd",
+  "word": "wyd",
+  "ipa": "/ˌwɒt jə ˈduː.ɪn/",
+  "say": "what you DOO-in",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "what (are) you doing?",
+    "def": "asks what someone is doing or wants to meet",
+    "ur": "کیا کر رہے ہو؟",
+    "ex": "wyd later? wanna get food?"
+   }
+  ],
+  "implied": "Casual. Late at night from a crush it may mean 'come over'. From you: fine with friends; one lonely 'wyd' every day is seen as lazy flirting.",
+  "trap": "'wyd' after a stupid action = 'what do you think you're doing?'",
+  "ask": "How would you invite a friend after asking 'wyd'?",
+  "syn": [
+   {
+    "w": "wya",
+    "diff": "where are you"
+   },
+   {
+    "w": "wuu2",
+    "diff": "older British"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-wya",
+  "word": "wya",
+  "ipa": "/ˌweə jə ˈæt/",
+  "say": "where you AT",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "where you at?",
+    "def": "asks someone's location",
+    "ur": "کہاں ہو؟",
+    "ex": "we're by the big clock, wya"
+   }
+  ],
+  "implied": "Slightly impatient. From you: only with friends.",
+  "trap": "'Where you at' is nonstandard; in an exam say 'Where are you?'",
+  "ask": "Describe where you are, exactly.",
+  "syn": [
+   {
+    "w": "omw",
+    "diff": "answer to it"
+   },
+   {
+    "w": "wyd",
+    "diff": "asks activity"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "African American English."
+ },
+ {
+  "id": "ab-hbu",
+  "word": "hbu / wbu",
+  "ipa": "/ˌhaʊ əˈbaʊt ˈjuː/",
+  "say": "how about YOO",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "how / what about you?",
+    "def": "returns the question",
+    "ur": "اور تم؟",
+    "ex": "I'm good, just tired, hbu?"
+   }
+  ],
+  "implied": "Shows interest. Without it, a chat dies quickly. From you: use it often: it makes you a good listener.",
+  "trap": "Answer first, then ask back.",
+  "ask": "I'm learning to cook, hbu?",
+  "syn": [
+   {
+    "w": "and you?",
+    "diff": "neutral, a little textbook"
+   },
+   {
+    "w": "you?",
+    "diff": "shortest"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-wdym",
+  "word": "wdym",
+  "ipa": "/ˌwɒt də jə ˈmiːn/",
+  "say": "what d'you MEEN",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "what do you mean?",
+    "def": "asks for explanation or shows disbelief",
+    "ur": "کیا مطلب؟",
+    "ex": "wdym the exam is today??"
+   }
+  ],
+  "implied": "Neutral question or shock. With '??' it is shock. From you: useful, but in an argument it sounds defensive.",
+  "trap": "'wym' is the shorter form.",
+  "ask": "What sentence would make you reply 'wdym??'",
+  "syn": [
+   {
+    "w": "huh?",
+    "diff": "confused"
+   },
+   {
+    "w": "pardon?",
+    "diff": "polite in speech"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-ikr",
+  "word": "ikr",
+  "ipa": "/ˌaɪ nəʊ ˈraɪt/",
+  "say": "I know, RIGHT",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I know, right?",
+    "def": "strong agreement",
+    "ur": "ہے نا! بالکل",
+    "ex": "'this heat is crazy' 'ikr'"
+   }
+  ],
+  "implied": "Not a question. It says we think the same. From you: warm, easy.",
+  "trap": "Do not answer 'yes, you are right' to it.",
+  "ask": "What opinion of yours gets 'ikr' from friends?",
+  "syn": [
+   {
+    "w": "same",
+    "diff": "me too"
+   },
+   {
+    "w": "fr",
+    "diff": "so true"
+   },
+   {
+    "w": "exactly",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone under 45.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-nvm",
+  "word": "nvm",
+  "ipa": "/ˌnev.ə ˈmaɪnd/",
+  "say": "NEV-er MYND",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "never mind",
+    "def": "forget what I said",
+    "ur": "چھوڑو، رہنے دو",
+    "ex": "where's my key? nvm found it"
+   }
+  ],
+  "implied": "Can be relaxed, or hurt: 'nvm, you're busy' means I am disappointed. From you: fine. If a friend writes it sadly, ask again.",
+  "trap": "Do not use it to refuse help coldly.",
+  "ask": "When did someone say 'never mind' but really mind?",
+  "syn": [
+   {
+    "w": "forget it",
+    "diff": "angrier"
+   },
+   {
+    "w": "no worries",
+    "diff": "kind"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1990s chat."
+ },
+ {
+  "id": "ab-np",
+  "word": "np",
+  "ipa": "/ˌnəʊ ˈprɒb.ləm/",
+  "say": "noh PROB-lem",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "no problem",
+    "def": "answer to thanks or a request",
+    "ur": "کوئی مسئلہ نہیں",
+    "ex": "'thx for the notes!' 'np'"
+   }
+  ],
+  "implied": "Quick and friendly, a bit dry. From you: good. 'np!' is warmer than 'np'.",
+  "trap": "After a big thank-you write a full phrase.",
+  "ask": "Someone thanks you for a lift. Reply in three ways.",
+  "syn": [
+   {
+    "w": "yw",
+    "diff": "you're welcome"
+   },
+   {
+    "w": "no worries",
+    "diff": "warmer"
+   },
+   {
+    "w": "anytime",
+    "diff": "generous"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1990s chat."
+ },
+ {
+  "id": "ab-ty",
+  "word": "ty / tysm / yw",
+  "ipa": "/ˈθæŋk juː/",
+  "say": "THANK yoo",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "thank you / thank you so much / you're welcome",
+    "def": "short thanks and the reply (yw)",
+    "ur": "شکریہ / خوش آمدید",
+    "ex": "got the photos, tysm!!"
+   }
+  ],
+  "implied": "The more letters and exclamation marks, the more warmth. From you: perfect with friends; write 'Thank you' in emails.",
+  "trap": "'thx' and 'ty' for a big favour seem careless.",
+  "ask": "Thank a friend for a big favour in full words.",
+  "syn": [
+   {
+    "w": "thx",
+    "diff": "same"
+   },
+   {
+    "w": "cheers",
+    "diff": "British"
+   },
+   {
+    "w": "much appreciated",
+    "diff": "warmer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-pls",
+  "word": "pls / plz",
+  "ipa": "/pliːz/",
+  "say": "pleez",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "please",
+    "def": "short request word",
+    "ur": "پلیز",
+    "ex": "send me the location pls"
+   },
+   {
+    "pos": "exclamation",
+    "kind": "figurative",
+    "gloss": "that is funny or absurd",
+    "def": "'PLS' or 'pls' alone means 'stop, I can't'",
+    "ur": "بس کرو یار! (ہنسی)",
+    "ex": "he brought his mum to the date PLS"
+   }
+  ],
+  "implied": "As a request, light. As a reaction, laughter. From you: 'please' is better with seniors.",
+  "trap": "'plz' looks older and more careless than 'pls'.",
+  "ask": "Ask a friend for something small.",
+  "syn": [
+   {
+    "w": "please",
+    "diff": "always polite"
+   },
+   {
+    "w": "kindly",
+    "diff": "South Asian emails, sounds old-fashioned elsewhere"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-k",
+  "word": "k / kk / okay",
+  "ipa": "/keɪ/",
+  "say": "kay",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "okay",
+    "def": "accepts something; the form changes the feeling",
+    "ur": "ٹھیک ہے",
+    "ex": "'I'll be late.' 'k'"
+   }
+  ],
+  "implied": "'k' alone reads cold or angry. 'kk' is cheerful. 'okay' is neutral. 'ok.' with a full stop is annoyed. From you: choose 'okay!' or 'kk'. Avoid 'k' unless you are cross.",
+  "trap": "This is the most common tone mistake in texting.",
+  "ask": "Your friend cancels. Which 'okay' would you send, and why?",
+  "syn": [
+   {
+    "w": "sure",
+    "diff": "willing"
+   },
+   {
+    "w": "cool",
+    "diff": "positive"
+   },
+   {
+    "w": "alright",
+    "diff": "British, neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone under 45 feels the difference.",
+  "origin": "Texting culture."
+ },
+ {
+  "id": "ab-u",
+  "word": "u / ur / r",
+  "ipa": "/juː/, /jɔː/, /ɑː/",
+  "say": "yoo, yor, ar",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "kind": "literal",
+    "gloss": "you / your, you're / are",
+    "def": "one-letter spellings",
+    "ur": "تم / تمہارا / ہو",
+    "ex": "r u home? ur parcel came"
+   }
+  ],
+  "implied": "Saves time. Today, with auto-correct, it can look older or lazy. From you: fine in fast chats; in emails it damages your image.",
+  "trap": "'ur' hides the your/you're difference; learn the full forms.",
+  "ask": "When is short spelling disrespectful?",
+  "syn": [
+   {
+    "w": "you",
+    "diff": "neutral"
+   },
+   {
+    "w": "ya",
+    "diff": "spoken style"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Everyone, older texters most.",
+  "origin": "Phones with number keys."
+ },
+ {
+  "id": "ab-bc",
+  "word": "cuz / bc",
+  "ipa": "/kəz/",
+  "say": "kuz",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "conjunction",
+    "kind": "literal",
+    "gloss": "because",
+    "def": "short form of 'because'",
+    "ur": "کیونکہ",
+    "ex": "can't come bc I'm broke"
+   }
+  ],
+  "implied": "'bc' is written only; 'cuz' copies speech. From you: safe in chats.",
+  "trap": "Not in essays, and 'cause' in standard English is another word.",
+  "ask": "Why are you learning English? Answer with 'because'.",
+  "syn": [
+   {
+    "w": "since",
+    "diff": "neutral, formal"
+   },
+   {
+    "w": "as",
+    "diff": "formal"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-ppl",
+  "word": "ppl",
+  "ipa": "/ˈpiː.pəl/",
+  "say": "PEE-pul",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people",
+    "def": "short spelling",
+    "ur": "لوگ",
+    "ex": "too many ppl on this train"
+   }
+  ],
+  "implied": "No extra feeling. From you: safe in notes and chats.",
+  "trap": "Read it as 'people', not as letters.",
+  "ask": "Where do you see too many people every day?",
+  "syn": [
+   {
+    "w": "everyone",
+    "diff": "all"
+   },
+   {
+    "w": "folks",
+    "diff": "warm"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-tmrw",
+  "word": "tmrw / tmr / 2moro",
+  "ipa": "/təˈmɒr.əʊ/",
+  "say": "tuh-MOR-oh",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "tomorrow",
+    "def": "short spelling",
+    "ur": "کل (آنے والا)",
+    "ex": "see you tmrw at 9"
+   }
+  ],
+  "implied": "No extra feeling; '2moro' looks like the year 2003. From you: 'tmrw' is current.",
+  "trap": "Spelling in full: one m, two r's: tomorrow.",
+  "ask": "What are you doing tomorrow?",
+  "syn": [
+   {
+    "w": "tonight",
+    "diff": "tn, 2nite"
+   },
+   {
+    "w": "later",
+    "diff": "same day"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-abt",
+  "word": "abt / msg / ofc / prob",
+  "ipa": "/əˈbaʊt/, /əv ˈkɔːs/",
+  "say": "uh-BOWT, ov KORSS",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "about / message / of course / probably",
+    "def": "common shortened spellings",
+    "ur": "کے بارے میں / پیغام / بے شک / شاید",
+    "ex": "ofc I'll come, msg me abt the time"
+   }
+  ],
+  "implied": "Only speed. 'ofc' can be warm ('ofc you can') or sharp ('ofc he forgot'). From you: fine with friends.",
+  "trap": "'prob' = probably; 'probs' = the same or problems.",
+  "ask": "Write a message to a friend with two short forms.",
+  "syn": [
+   {
+    "w": "obv",
+    "diff": "obviously"
+   },
+   {
+    "w": "def",
+    "diff": "definitely"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-obv",
+  "word": "obv / def / srsly",
+  "ipa": "/ˈɒb.vi/, /def/",
+  "say": "OB-vee, def",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "obviously / definitely / seriously",
+    "def": "shortened adverbs",
+    "ur": "ظاہر ہے / ضرور / سنجیدگی سے",
+    "ex": "def coming, obv bringing cake"
+   }
+  ],
+  "implied": "Friendly confidence. 'obv' can sound impatient if someone asks a real question. From you: good, natural.",
+  "trap": "Spelling: definitely, never 'defiantly' (that means with rebellion).",
+  "ask": "What will you definitely do this week?",
+  "syn": [
+   {
+    "w": "ofc",
+    "diff": "of course"
+   },
+   {
+    "w": "for sure",
+    "diff": "spoken"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-45s.",
+  "origin": "Spoken shortening."
+ },
+ {
+  "id": "ab-ig",
+  "word": "ig",
+  "ipa": "/aɪ ˈɡes/",
+  "say": "I GES",
+  "level": "B2",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I guess",
+    "def": "unsure, or unwilling agreement",
+    "ur": "شاید، چلو ٹھیک",
+    "ex": "it was fun ig"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "Instagram (IG)",
+    "def": "the photo app",
+    "ur": "انسٹاگرام",
+    "ex": "what's your IG?"
+   }
+  ],
+  "implied": "At the end of a sentence it removes enthusiasm. 'ok ig' sounds disappointed. From you: be careful: it can make you seem ungrateful.",
+  "trap": "Capital IG = the app; small ig = I guess.",
+  "ask": "Say something you liked only a little, with 'I guess'.",
+  "syn": [
+   {
+    "w": "kinda",
+    "diff": "partly"
+   },
+   {
+    "w": "maybe",
+    "diff": "neutral"
+   },
+   {
+    "w": "suppose",
+    "diff": "British"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-icl",
+  "word": "icl",
+  "ipa": "/ˌaɪ kɑːnt ˈlaɪ/",
+  "say": "I can't LIE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I can't lie",
+    "def": "honestly (British)",
+    "ur": "سچ بولوں تو",
+    "ex": "that was scary icl"
+   }
+  ],
+  "implied": "British sister of 'ngl'. From you: natural in the UK; Americans know it from the joke 'ts pmo icl'.",
+  "trap": "Not 'I can lie'.",
+  "ask": "Admit a small fear, starting with 'I can't lie'.",
+  "syn": [
+   {
+    "w": "ngl",
+    "diff": "American, general"
+   },
+   {
+    "w": "tbh",
+    "diff": "all ages"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "UK youth.",
+  "origin": "Multicultural London English."
+ },
+ {
+  "id": "ab-pmo",
+  "word": "ts pmo",
+  "ipa": "/ðɪs ˈʃɪt ˌpɪ.sɪz mi ˈɒf/",
+  "say": "this shit pisses me OFF",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "this shit pisses me off",
+    "def": "annoyance, often as a joke",
+    "ur": "یہ چیز غصہ دلاتی ہے",
+    "ex": "bus is late again ts pmo"
+   },
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "put me on",
+    "def": "introduce me to something good",
+    "ur": "مجھے بھی بتاؤ، متعارف کراؤ",
+    "ex": "that song is fire, pmo"
+   }
+  ],
+  "implied": "Used half-ironically, making fun of too many abbreviations. From you: recognise it. 'this is so annoying' is safe.",
+  "trap": "'pmo' has two opposite meanings; look at the feeling.",
+  "ask": "What small thing annoys you every day?",
+  "syn": [
+   {
+    "w": "smh",
+    "diff": "clean"
+   },
+   {
+    "w": "annoying",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gen Z and Gen Alpha; may be past its 2025 peak.",
+  "origin": "TikTok, late 2024."
+ },
+ {
+  "id": "ab-sybau",
+  "word": "sybau",
+  "ipa": "/ˈsaɪ.baʊ/",
+  "say": "SY-bow",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "shut your bitch ass up",
+    "def": "very rude 'be quiet'",
+    "ur": "بکواس بند کر (گالی)",
+    "ex": "he commented 'sybau' under every video"
+   }
+  ],
+  "implied": "Looks like a harmless word, so children use it to trick teachers. It is an insult. From you: never use it. Read it, understand it, move on.",
+  "trap": "Some give false clean meanings such as 'stay young, beautiful and unique'. That is a joke.",
+  "ask": "Why do young people hide rude words in letters?",
+  "syn": [
+   {
+    "w": "stfu",
+    "diff": "older"
+   },
+   {
+    "w": "be quiet",
+    "diff": "clean"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Teens on TikTok.",
+  "origin": "African American online slang; viral in 2025."
+ },
+ {
+  "id": "ab-bffr",
+  "word": "bffr / bsfr",
+  "ipa": "/bi fʌ.kɪŋ fə ˈrɪəl/",
+  "say": "be fucking for REEL",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "be (so) fucking for real",
+    "def": "stop joking, be serious",
+    "ur": "سنجیدہ ہو جاؤ یار",
+    "ex": "you think he'll text first? bffr"
+   }
+  ],
+  "implied": "Friendly disbelief. 'bfr' is the clean form. From you: use 'bfr' or 'be serious'.",
+  "trap": "To strangers it sounds like an attack.",
+  "ask": "What dream does a friend have that needs 'be for real'?",
+  "syn": [
+   {
+    "w": "get real",
+    "diff": "older, clean"
+   },
+   {
+    "w": "seriously?",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gen Z women first.",
+  "origin": "African American English."
+ },
+ {
+  "id": "ab-kys",
+  "word": "kys / kms",
+  "ipa": "/ˌkɪl jɔːˈself/",
+  "say": "kill your-SELF",
+  "level": "B2",
+  "register": "offensive",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "kill yourself / kill myself",
+    "def": "kys is a cruel attack; kms is a dark joke about being tired or ashamed, but can be a real cry for help",
+    "ur": "خود کو مار لو / میں مر جاؤں",
+    "ex": "The school reported a pupil who had sent 'kys' to a classmate."
+   }
+  ],
+  "implied": "'kys' is abuse and can be a crime or get you banned. 'kms' is common hyperbole but upsets many people. From you: never write either. If someone writes 'kms' and seems serious, ask 'Are you okay?' and get help.",
+  "trap": "It is not 'keep yourself safe', although people claim that.",
+  "ask": "What would you say to a friend who writes 'kms' after a bad week?",
+  "syn": [
+   {
+    "w": "I'm so done",
+    "diff": "harmless tiredness"
+   },
+   {
+    "w": "I could die of shame",
+    "diff": "older, softer joke"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Gamers, teens; widely condemned.",
+  "origin": "Online forums, 2000s."
+ },
+ {
+  "id": "ab-irl",
+  "word": "irl",
+  "ipa": "/ɪn ˌrɪəl ˈlaɪf/",
+  "say": "in reel LYF",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in real life",
+    "def": "not online",
+    "ur": "حقیقی زندگی میں",
+    "ex": "we've been friends for years but never met irl"
+   }
+  ],
+  "implied": "Suggests online life is another world. From you: safe and useful.",
+  "trap": "Gamers also say 'IRL stream' = filming outside.",
+  "ask": "Is it risky to meet online friends irl?",
+  "syn": [
+   {
+    "w": "offline",
+    "diff": "neutral"
+   },
+   {
+    "w": "in person",
+    "diff": "neutral, formal enough"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1990s online."
+ },
+ {
+  "id": "ab-fomo",
+  "word": "fomo",
+  "ipa": "/ˈfəʊ.məʊ/",
+  "say": "FOH-moh",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fear of missing out",
+    "def": "worry that others are having fun without you",
+    "ur": "پیچھے رہ جانے کا خوف",
+    "ex": "I went out with a fever because of fomo"
+   }
+  ],
+  "implied": "Self-mocking. Adverts create it: 'only two left!' From you: excellent for IELTS talk about social media.",
+  "trap": "Said as a word, not letters. Opposite: jomo, the joy of missing out.",
+  "ask": "When did you last feel fomo?",
+  "syn": [
+   {
+    "w": "envy",
+    "diff": "of what others have"
+   },
+   {
+    "w": "peer pressure",
+    "diff": "others push you"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone; in dictionaries.",
+  "origin": "Business students at Harvard, 2004."
+ },
+ {
+  "id": "ab-dm",
+  "word": "dm",
+  "ipa": "/ˌdiːˈem/",
+  "say": "dee-EM",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "direct message",
+    "def": "a private message on social media",
+    "ur": "نجی پیغام",
+    "ex": "check your DMs, I sent the address"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "send one",
+    "def": "to message someone privately",
+    "ur": "نجی پیغام بھیجنا",
+    "ex": "just dm me and I'll explain"
+   }
+  ],
+  "implied": "'Slide into someone's DMs' = send a flirting message to someone you do not know. From you: normal, also for small businesses.",
+  "trap": "In British offices 'PM' is the older form; PM is also prime minister.",
+  "ask": "Is it okay to DM someone you admire?",
+  "syn": [
+   {
+    "w": "text",
+    "diff": "phone message"
+   },
+   {
+    "w": "inbox",
+    "diff": "South Asian verb use, 'inbox me'"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Twitter."
+ },
+ {
+  "id": "ab-pov",
+  "word": "pov",
+  "ipa": "/ˌpiː.əʊˈviː/",
+  "say": "pee-oh-VEE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "imagine this situation",
+    "def": "introduces a video or joke showing a scene",
+    "ur": "ذرا سوچو کہ...",
+    "ex": "POV: you told your mum you're not hungry"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "point of view",
+    "def": "the position from which something is seen",
+    "ur": "نقطۂ نظر",
+    "ex": "The novel changes POV in every chapter."
+   }
+  ],
+  "implied": "Properly the camera is YOUR eyes. Online most people use it for any relatable scene, and purists complain. From you: easy to use in captions.",
+  "trap": "In an essay write 'point of view' or 'perspective'.",
+  "ask": "Complete it: 'POV: you are the youngest in the family...'",
+  "syn": [
+   {
+    "w": "me when",
+    "diff": "same joke style"
+   },
+   {
+    "w": "perspective",
+    "diff": "formal"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "TikTok users; everybody.",
+  "origin": "Film term."
+ },
+ {
+  "id": "ab-tldr",
+  "word": "tl;dr",
+  "ipa": "/ˌtiː.el.diːˈɑː/",
+  "say": "tee-el-dee-AR",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "too long; didn't read",
+    "def": "a short summary, or a complaint about length",
+    "ur": "خلاصہ",
+    "ex": "TL;DR: meeting moved to Monday, bring your laptop"
+   }
+  ],
+  "implied": "As your own summary: helpful. As a reply to someone: rude. From you: very useful in work chat and long posts.",
+  "trap": "2026 joke form: 'AI;DR' = it's AI, didn't read.",
+  "ask": "Give a TL;DR of your day.",
+  "syn": [
+   {
+    "w": "in short",
+    "diff": "neutral"
+   },
+   {
+    "w": "summary",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit, tech offices, everyone.",
+  "origin": "Forums, early 2000s."
+ },
+ {
+  "id": "ab-tfw",
+  "word": "tfw / mfw",
+  "ipa": "/ˌðæt ˈfiː.lɪŋ wen/",
+  "say": "that FEE-ling when",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "that feeling when / my face when",
+    "def": "introduces a relatable moment",
+    "ur": "وہ لمحہ جب",
+    "ex": "tfw you sit down and the doorbell rings"
+   }
+  ],
+  "implied": "Usually with a picture. From you: dated; 'when you...' or 'me when' is normal now.",
+  "trap": "No main clause is needed.",
+  "ask": "Complete: 'That feeling when...'",
+  "syn": [
+   {
+    "w": "pov",
+    "diff": "current style"
+   },
+   {
+    "w": "me when",
+    "diff": "current"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "dated",
+  "who": "Older internet users.",
+  "origin": "4chan, about 2010."
+ },
+ {
+  "id": "ab-me-when",
+  "word": "me when / me irl",
+  "ipa": "/ˈmiː wen/",
+  "say": "MEE wen",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "that is exactly how I behave",
+    "def": "caption for a picture or joke",
+    "ur": "بالکل میری طرح",
+    "ex": "me when the biryani has no potato"
+   }
+  ],
+  "implied": "Uses a picture instead of describing yourself. Self-mocking. From you: easy and safe.",
+  "trap": "Grammar is short on purpose: 'me when I see a dog'.",
+  "ask": "Describe a picture and say 'me when...'",
+  "syn": [
+   {
+    "w": "mood",
+    "diff": "older"
+   },
+   {
+    "w": "literally me",
+    "diff": "same feeling"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone online.",
+  "origin": "Meme captions."
+ },
+ {
+  "id": "ab-icymi",
+  "word": "icymi",
+  "ipa": "/ɪn keɪs ju ˈmɪst ɪt/",
+  "say": "in case you MIST it",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "in case you missed it",
+    "def": "shares older news again",
+    "ur": "اگر آپ سے رہ گیا ہو",
+    "ex": "ICYMI: new timetable is on the website"
+   }
+  ],
+  "implied": "Polite reminder without blaming anyone. From you: safe in work posts and newsletters.",
+  "trap": "Written mostly; do not say the letters.",
+  "ask": "Share a piece of news from this week.",
+  "syn": [
+   {
+    "w": "fyi",
+    "diff": "general information"
+   },
+   {
+    "w": "reminder",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Journalists, offices.",
+  "origin": "Twitter."
+ },
+ {
+  "id": "ab-ama",
+  "word": "ama",
+  "ipa": "/ˌeɪ.emˈeɪ/",
+  "say": "ay-em-AY",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask me anything",
+    "def": "an open question session",
+    "ur": "جو چاہو پوچھو",
+    "ex": "I've been a taxi driver for 20 years, AMA"
+   }
+  ],
+  "implied": "Suggests honesty and an interesting life. From you: fun game for a group.",
+  "trap": "'Anything' still has limits: be respectful.",
+  "ask": "What would people ask in your AMA?",
+  "syn": [
+   {
+    "w": "q&a",
+    "diff": "neutral"
+   },
+   {
+    "w": "interview",
+    "diff": "formal"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit.",
+  "origin": "Reddit, 2009."
+ },
+ {
+  "id": "ab-eli5",
+  "word": "eli5",
+  "ipa": "/ɪkˌspleɪn laɪk aɪm ˈfaɪv/",
+  "say": "explain like I'm FYV",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "explain like I'm five",
+    "def": "asks for a very simple explanation",
+    "ur": "بچوں کی طرح سمجھاؤ",
+    "ex": "ELI5: how does a fridge work?"
+   }
+  ],
+  "implied": "Humble and smart: you admit you do not understand. From you: excellent for learners, also when asking an AI tool.",
+  "trap": "It is not an insult to yourself.",
+  "ask": "Explain rain as if I were five.",
+  "syn": [
+   {
+    "w": "in simple terms",
+    "diff": "neutral"
+   },
+   {
+    "w": "layman's terms",
+    "diff": "formal idiom"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit, tech people.",
+  "origin": "Reddit forum."
+ },
+ {
+  "id": "ab-op",
+  "word": "op / oop",
+  "ipa": "/ˌəʊˈpiː/",
+  "say": "oh-PEE",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "original poster",
+    "def": "the person who started the post; oop = the original one when a post is shared",
+    "ur": "پوسٹ لکھنے والا",
+    "ex": "OP, please update us!"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "overpowered (games)",
+    "def": "too strong",
+    "ur": "حد سے زیادہ طاقتور",
+    "ex": "That weapon is so OP."
+   }
+  ],
+  "implied": "Neutral label for a stranger. From you: needed to read Reddit.",
+  "trap": "Third sense, 'opp' = enemy, in rap.",
+  "ask": "What would you ask OP in a story about bad neighbours?",
+  "syn": [
+   {
+    "w": "author",
+    "diff": "neutral"
+   },
+   {
+    "w": "broken",
+    "diff": "also 'too strong' in games"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit, gamers.",
+  "origin": "Forums."
+ },
+ {
+  "id": "ab-aita",
+  "word": "aita / nta / yta",
+  "ipa": "/ˌæm aɪ ði ˈæs.həʊl/",
+  "say": "am I the ASS-hole",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "am I the asshole? / not / you are",
+    "def": "asks strangers to judge who is wrong",
+    "ur": "کیا غلطی میری ہے؟",
+    "ex": "AITA for eating my flatmate's leftovers?"
+   }
+  ],
+  "implied": "A public court of manners. NTA = not guilty; ESH = everyone is bad. From you: reading these posts is great practice for informal English. Use the clean 'Am I wrong?' in speech.",
+  "trap": "Contains a vulgar word for a cruel person.",
+  "ask": "Am I wrong if I refuse to lend money to a friend?",
+  "syn": [
+   {
+    "w": "my fault?",
+    "diff": "simple"
+   },
+   {
+    "w": "was I wrong to...?",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit; quoted everywhere.",
+  "origin": "Reddit forum, 2013."
+ },
+ {
+  "id": "ab-til",
+  "word": "til",
+  "ipa": "/təˌdeɪ aɪ ˈlɜːnd/",
+  "say": "today I LURND",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "today I learned",
+    "def": "shares a surprising fact",
+    "ur": "آج معلوم ہوا",
+    "ex": "TIL octopuses have three hearts"
+   }
+  ],
+  "implied": "Curious and modest. From you: a nice habit for learners.",
+  "trap": "Not the word 'till' (until).",
+  "ask": "Tell me something you learned today.",
+  "syn": [
+   {
+    "w": "did you know",
+    "diff": "neutral"
+   },
+   {
+    "w": "fun fact",
+    "diff": "playful"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit.",
+  "origin": "Reddit."
+ },
+ {
+  "id": "ab-ymmv",
+  "word": "ymmv",
+  "ipa": "/jɔː ˈmaɪ.lɪdʒ meɪ ˈveə.ri/",
+  "say": "your MY-lij may VAIR-ee",
+  "level": "C1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "your result may be different",
+    "def": "your experience may not be the same as mine",
+    "ur": "آپ کا تجربہ مختلف ہو سکتا ہے",
+    "ex": "this cream fixed my skin, ymmv"
+   }
+  ],
+  "implied": "From car adverts about petrol use. Careful and polite. From you: good for reviews.",
+  "trap": "The full phrase works in speech, mostly American.",
+  "ask": "Give advice about sleep and add 'your mileage may vary'.",
+  "syn": [
+   {
+    "w": "no guarantees",
+    "diff": "neutral"
+   },
+   {
+    "w": "it depends",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Forums, tech people.",
+  "origin": "US car adverts."
+ },
+ {
+  "id": "ab-fwiw",
+  "word": "fwiw",
+  "ipa": "/fə ˌwɒt ɪts ˈwɜːθ/",
+  "say": "for what it's WURTH",
+  "level": "C1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "in case my opinion helps",
+    "def": "offers a view modestly",
+    "ur": "اگر میری رائے کی کچھ قیمت ہو",
+    "ex": "fwiw I thought your talk was great"
+   }
+  ],
+  "implied": "Kind support or gentle disagreement. From you: lovely phrase in speech, full form.",
+  "trap": "Not about price.",
+  "ask": "Encourage a friend who feels they failed.",
+  "syn": [
+   {
+    "w": "imo",
+    "diff": "plain opinion"
+   },
+   {
+    "w": "just saying",
+    "diff": "can be sharp"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Adults online.",
+  "origin": "Forums."
+ },
+ {
+  "id": "ab-afaik",
+  "word": "afaik / iirc",
+  "ipa": "/əz ˌfɑːr əz aɪ ˈnəʊ/",
+  "say": "as far as I NOH",
+  "level": "C1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "as far as I know / if I remember correctly",
+    "def": "shows you are not fully sure",
+    "ur": "جہاں تک مجھے معلوم ہے",
+    "ex": "afaik the shop opens at ten"
+   }
+  ],
+  "implied": "Honest and careful; protects you if you are wrong. From you: both full forms are excellent in IELTS.",
+  "trap": "Do not use them for things you surely know, such as your name.",
+  "ask": "Tell me about the history of your town, using 'as far as I know'.",
+  "syn": [
+   {
+    "w": "I think",
+    "diff": "simple"
+   },
+   {
+    "w": "apparently",
+    "diff": "heard from others"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Forums, offices.",
+  "origin": "Usenet."
+ },
+ {
+  "id": "ab-ftw",
+  "word": "ftw",
+  "ipa": "/fə ðə ˈwɪn/",
+  "say": "for the WIN",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "the best choice",
+    "def": "shows enthusiasm for something",
+    "ur": "زندہ باد!",
+    "ex": "chai and rain ftw"
+   }
+  ],
+  "implied": "From game shows: this answer wins. From you: slightly old; use with irony.",
+  "trap": "Turned round, 'wtf' is something very different.",
+  "ask": "What food ftw on a cold day?",
+  "syn": [
+   {
+    "w": "goated",
+    "diff": "current"
+   },
+   {
+    "w": "the best",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "dated",
+  "who": "Millennials.",
+  "origin": "US TV quiz 'Hollywood Squares'."
+ },
+ {
+  "id": "ab-jk",
+  "word": "jk",
+  "ipa": "/ˌdʒʌst ˈkɪd.ɪŋ/",
+  "say": "just KID-ing",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "just kidding",
+    "def": "I was not serious",
+    "ur": "مذاق کر رہا ہوں",
+    "ex": "I ate your cake. jk it's in the fridge"
+   }
+  ],
+  "implied": "Repairs a joke that may hurt. Some hide real criticism behind it. From you: useful because text has no smile.",
+  "trap": "'jk' after an insult does not cancel it.",
+  "ask": "Tell a small lie and say 'just kidding'.",
+  "syn": [
+   {
+    "w": "/j",
+    "diff": "tone tag"
+   },
+   {
+    "w": "lol",
+    "diff": "softer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1990s chat."
+ },
+ {
+  "id": "ab-tone-s",
+  "word": "/s",
+  "ipa": "/ˈsɑː.kæz.əm/",
+  "say": "SAR-kaz-um",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "I am being sarcastic",
+    "def": "written at the end so nobody takes it seriously",
+    "ur": "یہ طنز ہے",
+    "ex": "great, another Monday, my favourite /s"
+   }
+  ],
+  "implied": "Sarcasm = saying the opposite of what you mean. The tag protects the writer. From you: useful to understand and to use when you joke online in a second language.",
+  "trap": "Never pronounce it. In speech use your voice.",
+  "ask": "Say something sarcastic about traffic.",
+  "syn": [
+   {
+    "w": "jk",
+    "diff": "joke"
+   },
+   {
+    "w": "/j",
+    "diff": "joking tag"
+   },
+   {
+    "w": "upside-down smile",
+    "diff": "same feeling"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Reddit, forums.",
+  "origin": "From computer code that closes a section."
+ },
+ {
+  "id": "ab-tone-tags",
+  "word": "/j /srs /gen",
+  "ipa": "/ˈtəʊn tæɡz/",
+  "say": "TOHN tagz",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "joking / serious / genuine question",
+    "def": "tone tags that explain how to read a message",
+    "ur": "لہجہ بتانے والے نشان",
+    "ex": "why do people like olives? /gen"
+   }
+  ],
+  "implied": "Shows care that nobody misunderstands; popular in neurodivergent communities. From you: /gen is excellent when you ask an honest question that could sound rude.",
+  "trap": "Not everybody knows them.",
+  "ask": "Which of your messages was misunderstood because of tone?",
+  "syn": [
+   {
+    "w": "/s",
+    "diff": "sarcasm"
+   },
+   {
+    "w": "genuinely asking",
+    "diff": "in words"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Discord, X, younger users.",
+  "origin": "Online communities, about 2020."
+ },
+ {
+  "id": "ab-nsfw",
+  "word": "nsfw / sfw",
+  "ipa": "/ˌnɒt seɪf fə ˈwɜːk/",
+  "say": "not safe for WURK",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not safe for work",
+    "def": "contains nudity, violence or strong language",
+    "ur": "دفتر میں کھولنے کے لائق نہیں",
+    "ex": "careful, that link's nsfw"
+   }
+  ],
+  "implied": "A warning: do not open in public. From you: know it to protect yourself.",
+  "trap": "SFW = safe for work.",
+  "ask": "Why are content warnings useful?",
+  "syn": [
+   {
+    "w": "explicit",
+    "diff": "formal"
+   },
+   {
+    "w": "18+",
+    "diff": "age limit"
+   },
+   {
+    "w": "tw",
+    "diff": "emotional warning"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Forums, about 2000."
+ },
+ {
+  "id": "ab-tw",
+  "word": "tw / cw",
+  "ipa": "/ˈtrɪɡ.ə ˌwɔː.nɪŋ/",
+  "say": "TRIG-er wor-ning",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "trigger / content warning",
+    "def": "tells readers that upsetting topics follow",
+    "ur": "حساس مواد کی تنبیہ",
+    "ex": "tw: food and dieting"
+   }
+  ],
+  "implied": "Respect for people with bad experiences. Some mock it. From you: good manners in groups.",
+  "trap": "'Triggered' as a joke insult is unkind.",
+  "ask": "Should films show content warnings?",
+  "syn": [
+   {
+    "w": "warning",
+    "diff": "neutral"
+   },
+   {
+    "w": "nsfw",
+    "diff": "about workplace"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Social media, universities.",
+  "origin": "Feminist forums, 2000s."
+ },
+ {
+  "id": "ab-wfh",
+  "word": "wfh / ooo",
+  "ipa": "/ˌwɜː.kɪŋ frəm ˈhəʊm/",
+  "say": "working from HOHM",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "working from home / out of office",
+    "def": "tells colleagues where you are",
+    "ur": "گھر سے کام / دفتر سے باہر",
+    "ex": "wfh today, ooo on Friday"
+   }
+  ],
+  "implied": "Purely practical. From you: use at work without fear.",
+  "trap": "'OOO' is read 'out of office', not as a surprised 'ooo'.",
+  "ask": "What are the good and bad sides of working from home?",
+  "syn": [
+   {
+    "w": "remote",
+    "diff": "neutral"
+   },
+   {
+    "w": "on leave",
+    "diff": "formal"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Office workers.",
+  "origin": "Email; common since 2020."
+ },
+ {
+  "id": "ab-eod",
+  "word": "eod / cob",
+  "ipa": "/ˌend əv ˈdeɪ/",
+  "say": "end of DAY",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "end of day / close of business",
+    "def": "the deadline is when work ends today",
+    "ur": "دن ختم ہونے تک",
+    "ex": "can you send it by EOD?"
+   }
+  ],
+  "implied": "Polite pressure. Whose day? Ask if you work across time zones. From you: ask 'Do you mean 5 p.m. your time?'",
+  "trap": "EOD is sometimes used for midnight.",
+  "ask": "What must you finish by the end of today?",
+  "syn": [
+   {
+    "w": "asap",
+    "diff": "no exact time"
+   },
+   {
+    "w": "deadline",
+    "diff": "general"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Offices.",
+  "origin": "Business English."
+ },
+ {
+  "id": "ab-tba",
+  "word": "tba / tbc / tbd",
+  "ipa": "/tə bi əˈnaʊnst/",
+  "say": "to be uh-NOWNST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "to be announced / confirmed / decided",
+    "def": "the information is not final",
+    "ur": "اعلان، تصدیق یا فیصلہ باقی ہے",
+    "ex": "Speaker: TBC. Room: TBA."
+   }
+  ],
+  "implied": "TBA: known but not told. TBC: probable. TBD: not chosen yet. From you: safe everywhere.",
+  "trap": "TBC on TV can mean 'to be continued'.",
+  "ask": "What plan in your life is still TBD?",
+  "syn": [
+   {
+    "w": "provisional",
+    "diff": "formal"
+   },
+   {
+    "w": "undecided",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": true,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone, timetables.",
+  "origin": "Printed schedules."
+ },
+ {
+  "id": "ab-rsvp",
+  "word": "rsvp",
+  "ipa": "/ˌɑː.res.viːˈpiː/",
+  "say": "ar-es-vee-PEE",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "reply to an invitation",
+    "def": "to say if you will come",
+    "ur": "دعوت کا جواب دینا",
+    "ex": "Please RSVP by 5 June."
+   }
+  ],
+  "implied": "Polite but serious: the host must count people. From you: not answering is rude in English-speaking culture.",
+  "trap": "'Please RSVP' repeats 'please' (French s'il vous plaît), but everyone writes it.",
+  "ask": "How do people answer wedding invitations in your country?",
+  "syn": [
+   {
+    "w": "reply",
+    "diff": "neutral"
+   },
+   {
+    "w": "confirm",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": true,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Invitations.",
+  "origin": "French 'répondez s'il vous plaît'."
+ },
+ {
+  "id": "ab-diy",
+  "word": "diy",
+  "ipa": "/ˌdiː.aɪˈwaɪ/",
+  "say": "dee-eye-WY",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "do it yourself",
+    "def": "repairing or making things at home",
+    "ur": "خود کرنا",
+    "ex": "We painted the room ourselves. Weekend of DIY."
+   }
+  ],
+  "implied": "Independence, saving money, sometimes bad results. From you: good for exam talk about hobbies.",
+  "trap": "Used as an adjective: 'a DIY haircut' (usually a joke).",
+  "ask": "What DIY job have you tried?",
+  "syn": [
+   {
+    "w": "handmade",
+    "diff": "quality"
+   },
+   {
+    "w": "home improvement",
+    "diff": "American"
+   }
+  ],
+  "safe": {
+   "exam": true,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1910s; Britain, 1950s."
+ },
+ {
+  "id": "ab-aka",
+  "word": "aka",
+  "ipa": "/ˌeɪ.keɪˈeɪ/",
+  "say": "ay-kay-AY",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "also known as",
+    "def": "gives another name, often jokingly",
+    "ur": "عرف",
+    "ex": "my brother, aka the fridge thief"
+   }
+  ],
+  "implied": "Neutral in news; comic with invented titles. From you: useful and safe.",
+  "trap": "It is followed by a name, not a sentence.",
+  "ask": "Introduce yourself with a funny aka.",
+  "syn": [
+   {
+    "w": "alias",
+    "diff": "false name, crime"
+   },
+   {
+    "w": "nickname",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": true,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Police and legal papers."
+ },
+ {
+  "id": "ab-fml",
+  "word": "fml",
+  "ipa": "/ˌfʌk maɪ ˈlaɪf/",
+  "say": "fuk my LYF",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "fuck my life",
+    "def": "complaint about bad luck",
+    "ur": "میری قسمت ہی خراب ہے",
+    "ex": "spilled tea on my laptop fml"
+   }
+  ],
+  "implied": "Comic despair at small disasters. From you: recognise it; write 'just my luck'.",
+  "trap": "Not a real sign of depression usually, but watch for repeated use.",
+  "ask": "Tell a story of bad luck, ending with 'Just my luck'.",
+  "syn": [
+   {
+    "w": "I'm cooked",
+    "diff": "current"
+   },
+   {
+    "w": "just my luck",
+    "diff": "clean"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "fading",
+  "who": "Millennials.",
+  "origin": "Website, 2008."
+ },
+ {
+  "id": "ab-fafo",
+  "word": "fafo",
+  "ipa": "/ˈfæf.əʊ/",
+  "say": "FAF-oh",
+  "level": "C1",
+  "register": "vulgar",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "fuck around and find out",
+    "def": "behave stupidly and you will meet the result",
+    "ur": "پنگا لو گے تو بھگتو گے",
+    "ex": "he teased the goose. fafo."
+   }
+  ],
+  "implied": "Threat, or satisfaction when someone is punished by reality. From you: recognise it; politicians use it as a threat now. Clean: 'play stupid games, win stupid prizes'.",
+  "trap": "It sounds cute but holds a strong swear word.",
+  "ask": "Describe a time someone ignored advice and paid for it.",
+  "syn": [
+   {
+    "w": "actions have consequences",
+    "diff": "neutral"
+   },
+   {
+    "w": "serves him right",
+    "diff": "British, clean"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "US internet, politics.",
+  "origin": "African American English; popular from 2020."
+ },
+ {
+  "id": "ab-emoji-goat",
+  "word": "🐐",
+  "ipa": "/ɡəʊt/",
+  "say": "goht",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "greatest of all time",
+    "def": "praise for a champion or a helpful friend",
+    "ur": "سب سے عظیم",
+    "ex": "you fixed my laptop 🐐"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "a goat",
+    "def": "the animal",
+    "ur": "بکرا",
+    "ex": "Eid shopping done 🐐"
+   }
+  ],
+  "implied": "The picture replaces the acronym G.O.A.T. From you: very safe compliment.",
+  "trap": "Not an insult, although 'bakra' in Urdu can mean a fool or victim.",
+  "ask": "Who deserves 🐐 this year?",
+  "syn": [
+   {
+    "w": "👑",
+    "diff": "queen or king, more personal"
+   },
+   {
+    "w": "🔥",
+    "diff": "excellent thing"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Sports fans, everyone.",
+  "origin": "See 'GOAT'."
+ },
+ {
+  "id": "ab-emoji-skull",
+  "word": "💀",
+  "ipa": "/skʌl/",
+  "say": "skul",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "I'm dead: that is so funny",
+    "def": "strongest laughter for young people",
+    "ur": "ہنسی سے مر گیا",
+    "ex": "he called the teacher 'mum' 💀"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "death, danger",
+    "def": "a real symbol of death or poison",
+    "ur": "موت، خطرہ",
+    "ex": "Do not drink 💀 rat poison"
+   }
+  ],
+  "implied": "Replaced the laughing face for Gen Z. It can also mean 'I'm dying of embarrassment'. From you: current and natural.",
+  "trap": "Never under news of a real death or illness.",
+  "ask": "What message would you answer with a skull?",
+  "syn": [
+   {
+    "w": "😭",
+    "diff": "equal laughter"
+   },
+   {
+    "w": "😂",
+    "diff": "older"
+   },
+   {
+    "w": "☠️",
+    "diff": "same, more pirate"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "From 'I'm dead'."
+ },
+ {
+  "id": "ab-emoji-loudly-crying",
+  "word": "😭",
+  "ipa": "/ˈlaʊd.li ˌkraɪ.ɪŋ feɪs/",
+  "say": "LOWD-lee KRY-ing face",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "laughing hard, or too much emotion",
+    "def": "tears of laughter, love or cuteness",
+    "ur": "ہنسی یا جذبات سے رونا",
+    "ex": "the cat fell off the sofa 😭😭"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "very sad",
+    "def": "real crying",
+    "ur": "زار و قطار رونا",
+    "ex": "we lost him this morning 😭"
+   }
+  ],
+  "implied": "For young people first laughter, for older people sadness. This causes many misunderstandings. From you: read the words before you comfort or laugh.",
+  "trap": "After sad news, laughter emojis are terrible; if unsure, use words.",
+  "ask": "How would you check if a friend is laughing or crying?",
+  "syn": [
+   {
+    "w": "💀",
+    "diff": "only laughter"
+   },
+   {
+    "w": "😢",
+    "diff": "clearly sad"
+   },
+   {
+    "w": "🥹",
+    "diff": "moved, happy tears"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gen Z (laugh), over-40s (cry).",
+  "origin": "Changed around 2020."
+ },
+ {
+  "id": "ab-emoji-joy",
+  "word": "😂 / 🤣",
+  "ipa": "/ˌtɪəz əv ˈdʒɔɪ/",
+  "say": "teerz of JOY",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "laughing with tears",
+    "def": "something is funny",
+    "ur": "ہنسی کے آنسو",
+    "ex": "did you see dad dancing 😂"
+   }
+  ],
+  "implied": "Normal for over-30s; some Gen Z think it is a parent's emoji. Still among the most used in the world. From you: safe everywhere. With young people 😭 or 💀 looks fresher.",
+  "trap": "After an insult it means mocking.",
+  "ask": "Which emojis make people look old?",
+  "syn": [
+   {
+    "w": "😭",
+    "diff": "younger"
+   },
+   {
+    "w": "lol",
+    "diff": "text"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone, especially over 30.",
+  "origin": "Oxford's 2015 word of the year (😂)."
+ },
+ {
+  "id": "ab-emoji-slight-smile",
+  "word": "🙂",
+  "ipa": "/ˈslaɪt.li ˌsmaɪ.lɪŋ/",
+  "say": "SLYT-lee smiling",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "I am not happy with you",
+    "def": "a cold or fake smile",
+    "ur": "زبردستی کی مسکراہٹ",
+    "ex": "sure, take my seat 🙂"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "friendly smile",
+    "def": "simple politeness (older users)",
+    "ur": "ہلکی مسکراہٹ",
+    "ex": "Thank you for coming 🙂"
+   }
+  ],
+  "implied": "The eyes do not smile. Young people read hidden anger; older people send it kindly. From you: choose 😊 or ':)' for real warmth.",
+  "trap": "If your boss sends it, they are probably just being nice.",
+  "ask": "Which smile would you send to a new colleague?",
+  "syn": [
+   {
+    "w": "😊",
+    "diff": "warm"
+   },
+   {
+    "w": "🙃",
+    "diff": "ironic"
+   },
+   {
+    "w": ":)",
+    "diff": "friendly, sometimes dry"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Meaning depends on age.",
+  "origin": "Emoji of 2014."
+ },
+ {
+  "id": "ab-emoji-upside-down",
+  "word": "🙃",
+  "ipa": "/ˌʌp.saɪd ˈdaʊn feɪs/",
+  "say": "up-side DOWN face",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "everything is bad but I'm smiling",
+    "def": "irony, frustration, silent pain",
+    "ur": "طنزیہ مسکراہٹ، بس کیا کہیں",
+    "ex": "laptop died an hour before the deadline 🙃"
+   }
+  ],
+  "implied": "The smile turned over: the opposite of happy. From you: perfect for small disasters.",
+  "trap": "It is not simply 'silly and happy', except from older users.",
+  "ask": "Tell a small disaster that needs 🙃.",
+  "syn": [
+   {
+    "w": "🙂",
+    "diff": "angrier"
+   },
+   {
+    "w": "🫠",
+    "diff": "melting from stress or shame"
+   },
+   {
+    "w": "/s",
+    "diff": "in text"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-45s.",
+  "origin": "2015 emoji."
+ },
+ {
+  "id": "ab-emoji-melting",
+  "word": "🫠",
+  "ipa": "/ˈmel.tɪŋ feɪs/",
+  "say": "MELT-ing face",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "I'm dying of shame, stress or love",
+    "def": "smiling while falling apart",
+    "ur": "شرم یا دباؤ سے پگھل جانا",
+    "ex": "I said 'love you' to my boss on the phone 🫠"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "very hot",
+    "def": "melting in heat",
+    "ur": "گرمی سے پگھلنا",
+    "ex": "46 degrees today 🫠"
+   }
+  ],
+  "implied": "Keeps smiling although the situation is unbearable. From you: natural and safe.",
+  "trap": "It can also mean 'he smiled at me and I melted'.",
+  "ask": "When did you last want to melt into the floor?",
+  "syn": [
+   {
+    "w": "🙃",
+    "diff": "irony"
+   },
+   {
+    "w": "😬",
+    "diff": "awkward"
+   },
+   {
+    "w": "💀",
+    "diff": "laughter"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "2022 emoji."
+ },
+ {
+  "id": "ab-emoji-thumbs-up",
+  "word": "👍",
+  "ipa": "/ˌθʌmz ˈʌp/",
+  "say": "thumz UP",
+  "level": "B1",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "(young people) cold 'fine', end of talk",
+    "def": "may look annoyed or lazy in a personal chat",
+    "ur": "روکھا سا 'ٹھیک ہے'",
+    "ex": "'I'm really sorry about last night' '👍'"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "yes, OK, good",
+    "def": "agreement or approval",
+    "ur": "ٹھیک ہے، منظور",
+    "ex": "meeting at 3? 👍"
+   }
+  ],
+  "implied": "Works in offices as 'received'. In a warm conversation it feels like closing a door. From you: at work fine; with friends add a word: 'sounds good 👍'.",
+  "trap": "In Iran and some neighbouring cultures the hand sign was traditionally rude.",
+  "ask": "How would you feel if a friend answered your long message with 👍?",
+  "syn": [
+   {
+    "w": "ok!",
+    "diff": "warmer"
+   },
+   {
+    "w": "❤️ reaction",
+    "diff": "kinder"
+   },
+   {
+    "w": "🫡",
+    "diff": "playful 'yes, sir'"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone; the cold reading is mostly Gen Z.",
+  "origin": "News articles about it since 2022."
+ },
+ {
+  "id": "ab-full-stop",
+  "word": ". (full stop)",
+  "ipa": "/ˌfʊl ˈstɒp/",
+  "say": "fuul STOP",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "I'm serious or annoyed",
+    "def": "in a short text, a final dot sounds cold",
+    "ur": "ناراضی یا سنجیدگی",
+    "ex": "fine. do what you want."
+   },
+   {
+    "pos": "symbol",
+    "kind": "literal",
+    "gloss": "end of sentence",
+    "def": "normal punctuation",
+    "ur": "جملے کا اختتام",
+    "ex": "The train leaves at six."
+   }
+  ],
+  "implied": "In chats a new message already ends the sentence, so the dot is a choice and feels like a closed face. From you: leave it out in short friendly texts: 'ok' or 'okay!'. Keep it in emails and longer texts.",
+  "trap": "'Okay.' is not the same as 'Okay'. Americans call it a period.",
+  "ask": "Compare 'Thanks', 'Thanks!' and 'Thanks.'",
+  "syn": [
+   {
+    "w": "...",
+    "diff": "unfinished, uneasy"
+   },
+   {
+    "w": "!",
+    "diff": "friendly"
+   },
+   {
+    "w": "no mark",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s feel it most.",
+  "origin": "Studies from Binghamton University, 2015."
+ },
+ {
+  "id": "ab-ellipsis",
+  "word": "...",
+  "ipa": "/ɪˈlɪp.sɪs/",
+  "say": "ih-LIP-sis",
+  "level": "B1",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "something is unsaid",
+    "def": "doubt, disappointment, annoyance or tension",
+    "ur": "کچھ ان کہا، ناراضی",
+    "ex": "ok..."
+   },
+   {
+    "pos": "symbol",
+    "kind": "literal",
+    "gloss": "a pause or missing words",
+    "def": "shows an unfinished thought",
+    "ur": "وقفہ",
+    "ex": "She opened the door and..."
+   }
+  ],
+  "implied": "Young readers feel something is wrong. Many older people use it only to separate ideas. From you: avoid it in friendly messages: 'See you tomorrow...' looks worrying.",
+  "trap": "Your uncle's 'Thanks...' is probably just thanks.",
+  "ask": "What do you think when someone writes 'We need to talk...'?",
+  "syn": [
+   {
+    "w": ".",
+    "diff": "firm"
+   },
+   {
+    "w": "-",
+    "diff": "break"
+   },
+   {
+    "w": "👀",
+    "diff": "curiosity"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Age changes the meaning.",
+  "origin": "Old punctuation."
+ },
+ {
+  "id": "ab-all-caps",
+  "word": "ALL CAPS",
+  "ipa": "/ˌɔːl ˈkæps/",
+  "say": "awl KAPS",
+  "level": "B1",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "style",
+    "kind": "figurative",
+    "gloss": "shouting: anger or joy",
+    "def": "capital letters make a message loud",
+    "ur": "چیخ کر کہنا",
+    "ex": "I GOT THE JOB"
+   },
+   {
+    "pos": "style",
+    "kind": "literal",
+    "gloss": "all letters written large",
+    "def": "used in titles or signs",
+    "ur": "تمام بڑے حروف",
+    "ex": "DANGER: DEEP WATER"
+   }
+  ],
+  "implied": "One word in capitals gives stress: 'I did NOT say that'. From you: great for celebration; in emails it looks angry or like spam.",
+  "trap": "Older people sometimes forget caps lock; they are not angry.",
+  "ask": "What news would you write in capitals?",
+  "syn": [
+   {
+    "w": "!!!",
+    "diff": "excitement"
+   },
+   {
+    "w": "bold",
+    "diff": "neutral emphasis"
+   },
+   {
+    "w": "aLtErNaTiNg caps",
+    "diff": "mocking someone's words"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Usenet rules, 1980s."
+ },
+ {
+  "id": "ab-lowercase",
+  "word": "lowercase on purpose",
+  "ipa": "/ˈləʊ.ə.keɪs/",
+  "say": "LOH-er-kayss",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "style",
+    "kind": "figurative",
+    "gloss": "relaxed and soft",
+    "def": "no capital letters, to seem casual",
+    "ur": "جان بوجھ کر چھوٹے حروف",
+    "ex": "i think we should just get pizza"
+   },
+   {
+    "pos": "style",
+    "kind": "literal",
+    "gloss": "small letters",
+    "def": "not capital",
+    "ur": "چھوٹے حروف",
+    "ex": "The password is all lowercase."
+   }
+  ],
+  "implied": "Says: I am calm and not trying hard. Correct capitals can seem formal to Gen Z. From you: fine in chats. In emails, exams and forms always use capitals correctly.",
+  "trap": "Do not let the habit enter your IELTS writing: 'i' for 'I' loses marks.",
+  "ask": "Do you write differently to friends and teachers? How?",
+  "syn": [
+   {
+    "w": "all caps",
+    "diff": "opposite"
+   },
+   {
+    "w": "aesthetic",
+    "diff": "style choice"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gen Z, musicians.",
+  "origin": "Phone habit against autocorrect."
+ },
+ {
+  "id": "ab-exclamation-marks",
+  "word": "!!",
+  "ipa": "/ˌek.skləˈmeɪ.ʃən mɑːk/",
+  "say": "eks-kluh-MAY-shun mark",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "I am friendly",
+    "def": "warmth, not only surprise",
+    "ur": "گرمجوشی",
+    "ex": "Thanks!! See you then!"
+   },
+   {
+    "pos": "symbol",
+    "kind": "literal",
+    "gloss": "strong feeling",
+    "def": "after a shout or command",
+    "ur": "جذبے یا حکم کا نشان",
+    "ex": "Stop!"
+   }
+  ],
+  "implied": "One in an email makes you polite; five make you nervous. From you: use one per message at work, two or three with friends.",
+  "trap": "None in IELTS essays.",
+  "ask": "Read this twice: 'Good job.' 'Good job!' What changes?",
+  "syn": [
+   {
+    "w": ".",
+    "diff": "cold in texts"
+   },
+   {
+    "w": "caps",
+    "diff": "louder"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting habits."
+ },
+ {
+  "id": "ab-question-marks",
+  "word": "? or ???",
+  "ipa": "/ˈkwes.tʃən mɑːk/",
+  "say": "KWES-chun mark",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "answer me; I'm confused or annoyed",
+    "def": "sent alone after no reply, or to show shock",
+    "ur": "جواب دو!، یہ کیا؟",
+    "ex": "'I'm outside' ... '???'"
+   },
+   {
+    "pos": "symbol",
+    "kind": "literal",
+    "gloss": "a question",
+    "def": "end of a question",
+    "ur": "سوالیہ نشان",
+    "ex": "Where are you from?"
+   }
+  ],
+  "implied": "Alone it is impatient, like tapping on a table. From you: wait before you send it. 'Did you get my message?' is polite.",
+  "trap": "Do not send '?' to a teacher or client.",
+  "ask": "How long do you wait before you remind someone?",
+  "syn": [
+   {
+    "w": "hello?",
+    "diff": "also impatient"
+   },
+   {
+    "w": "just checking in",
+    "diff": "polite"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-keyboard-smash",
+  "word": "asdfghjkl",
+  "ipa": "/ˈkiː.bɔːd smæʃ/",
+  "say": "KEE-bord smash",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "style",
+    "kind": "figurative",
+    "gloss": "I'm too excited to type",
+    "def": "random letters (keyboard smash)",
+    "ur": "جوش میں بے ترتیب ٹائپ کرنا",
+    "ex": "HE REPLIED asdkjfhskd"
+   }
+  ],
+  "implied": "The body is out of control from joy, love or laughter. It has no spelling. From you: fine with close friends; more common among women and LGBTQ+ people.",
+  "trap": "Do not look it up in a dictionary.",
+  "ask": "What news would make you smash the keyboard?",
+  "syn": [
+   {
+    "w": "screaming",
+    "diff": "same feeling in a word"
+   },
+   {
+    "w": "omg",
+    "diff": "calmer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s, fan communities.",
+  "origin": "Early internet."
+ },
+ {
+  "id": "ab-asterisk",
+  "word": "*correction",
+  "ipa": "/kəˈrek.ʃən/",
+  "say": "kuh-REK-shun",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "I am fixing my spelling",
+    "def": "a star before the right word",
+    "ur": "غلطی کی درستی",
+    "ex": "see you their *there"
+   },
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "an action",
+    "def": "words between stars show what you do",
+    "ur": "عمل دکھانا",
+    "ex": "*falls asleep on keyboard*"
+   }
+  ],
+  "implied": "Quick self-correction without a long sorry. From you: use for your own mistakes. Correcting others this way is rude.",
+  "trap": "The star may be before or after the word.",
+  "ask": "Do you like it when friends correct your English?",
+  "syn": [
+   {
+    "w": "edit:",
+    "diff": "used on Reddit"
+   },
+   {
+    "w": "i mean",
+    "diff": "in words"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Chat rooms."
+ },
+ {
+  "id": "ab-left-on-read",
+  "word": "seen / left on read",
+  "ipa": "/ˌleft ɒn ˈred/",
+  "say": "left on RED",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "someone read your message and did not reply",
+    "def": "the app shows it was opened",
+    "ur": "پڑھ کر جواب نہ دینا",
+    "ex": "I asked her out and she left me on read."
+   }
+  ],
+  "implied": "Silence becomes an answer, usually a painful one. 'Left on delivered' = not even opened. From you: common topic with friends. Do not accuse people; they may be busy.",
+  "trap": "'Read' here is past: say RED.",
+  "ask": "How do you feel when you are left on read?",
+  "syn": [
+   {
+    "w": "ghost",
+    "diff": "ends all contact"
+   },
+   {
+    "w": "ignore",
+    "diff": "neutral"
+   },
+   {
+    "w": "aired",
+    "diff": "British, publicly ignored"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-45s.",
+  "origin": "Read receipts, 2010s."
+ },
+ {
+  "id": "ab-kisses",
+  "word": "x / xx / xoxo",
+  "ipa": "/ˈkɪs.ɪz/",
+  "say": "KISS-iz",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "symbol",
+    "kind": "figurative",
+    "gloss": "a kiss; friendly ending",
+    "def": "small affection at the end of a message (British)",
+    "ur": "پیار بھرا اختتام",
+    "ex": "Happy birthday lovely, see you Friday xx"
+   }
+  ],
+  "implied": "In Britain women often add 'x' to friends and family; it is not always romantic. xoxo = kisses and hugs, American, now ironic. From you: a man should wait: copy 'x' only when the other person uses it, never at work.",
+  "trap": "If a British friend suddenly stops adding x, they may be upset.",
+  "ask": "How do people show affection in messages in your language?",
+  "syn": [
+   {
+    "w": "❤️",
+    "diff": "stronger"
+   },
+   {
+    "w": "hugs",
+    "diff": "safe"
+   },
+   {
+    "w": "take care",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "British women mostly.",
+  "origin": "Letters since the 18th century."
+ },
+ {
+  "id": "ab-emoji-eyes",
+  "word": "👀",
+  "ipa": "/aɪz/",
+  "say": "eyez",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "I'm watching; tell me more",
+    "def": "interest in gossip, drama or a hint",
+    "ur": "دلچسپی سے دیکھنا",
+    "ex": "you and Sana left together 👀"
+   }
+  ],
+  "implied": "Suggests you noticed something others missed. Can also be flirty. From you: light and safe; in Slack at work it often means 'I'm looking at it'.",
+  "trap": "Under a person's photo it can look like staring at their body.",
+  "ask": "What gossip would make you send 👀?",
+  "syn": [
+   {
+    "w": "🍿",
+    "diff": "enjoying other people's drama"
+   },
+   {
+    "w": "🤔",
+    "diff": "doubt"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Discord, Slack, Twitter."
+ },
+ {
+  "id": "ab-emoji-clown",
+  "word": "🤡",
+  "ipa": "/klaʊn/",
+  "say": "klown",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "foolish person",
+    "def": "calls someone, or yourself, a fool",
+    "ur": "بے وقوف",
+    "ex": "I really believed he'd text back 🤡"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "a circus clown",
+    "def": "a performer",
+    "ur": "مسخرہ",
+    "ex": "The kids loved the 🤡 at the party"
+   }
+  ],
+  "implied": "About yourself: funny regret. About others: an insult. From you: use it only for yourself.",
+  "trap": "In politics comments it is a common attack.",
+  "ask": "When did you feel like a clown?",
+  "syn": [
+   {
+    "w": "💀",
+    "diff": "laughter"
+   },
+   {
+    "w": "delulu",
+    "diff": "foolish hope"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "Meme of a man putting on clown make-up."
+ },
+ {
+  "id": "ab-emoji-cap",
+  "word": "🧢",
+  "ipa": "/kæp/",
+  "say": "kap",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "that's a lie",
+    "def": "visual form of 'cap'",
+    "ur": "جھوٹ",
+    "ex": "'I woke up at 5 today' 🧢"
+   }
+  ],
+  "implied": "Playful accusation. From you: fine, slightly past its best.",
+  "trap": "It is not about baseball.",
+  "ask": "What do friends say that deserves 🧢?",
+  "syn": [
+   {
+    "w": "cap",
+    "diff": "the word"
+   },
+   {
+    "w": "🤥",
+    "diff": "lying, older and clearer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Gen Z, Gen Alpha.",
+  "origin": "See 'cap'."
+ },
+ {
+  "id": "ab-emoji-fire",
+  "word": "🔥",
+  "ipa": "/ˈfaɪ.ə/",
+  "say": "FY-er",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "excellent; attractive",
+    "def": "strong praise",
+    "ur": "زبردست",
+    "ex": "new track is 🔥🔥"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "something is burning; hot",
+    "def": "real fire or heat",
+    "ur": "آگ",
+    "ex": "huge 🔥 near the station, avoid the area"
+   }
+  ],
+  "implied": "Energy. As a reply to a personal photo it can be flirting. From you: safe for work and art. Careful replying to a woman's selfie.",
+  "trap": "A number next to it on Snapchat is a 'streak': days of contact.",
+  "ask": "What deserves 🔥 this week?",
+  "syn": [
+   {
+    "w": "💯",
+    "diff": "true, perfect"
+   },
+   {
+    "w": "🐐",
+    "diff": "the best person"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "See 'fire'."
+ },
+ {
+  "id": "ab-emoji-hundred",
+  "word": "💯",
+  "ipa": "/ˌhʌn.drəd pəˈsent/",
+  "say": "hundred per-SENT",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "completely true; keep it honest",
+    "def": "full agreement",
+    "ur": "سو فیصد درست",
+    "ex": "'sleep fixes everything' 💯"
+   }
+  ],
+  "implied": "A perfect exam mark. Reliable and positive. From you: safe, a bit millennial.",
+  "trap": "Not a price or a score of your message.",
+  "ask": "Which advice is 💯 true?",
+  "syn": [
+   {
+    "w": "facts",
+    "diff": "word"
+   },
+   {
+    "w": "exactly",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Everyone.",
+  "origin": "Red marks on school tests."
+ },
+ {
+  "id": "ab-emoji-nails",
+  "word": "💅",
+  "ipa": "/neɪl ˈpɒl.ɪʃ/",
+  "say": "nayl POL-ish",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "I'm above this; proud and unbothered",
+    "def": "sassy confidence",
+    "ur": "نخرہ، بے پروائی",
+    "ex": "blocked him and slept eight hours 💅"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "painting nails",
+    "def": "beauty treatment",
+    "ur": "نیل پالش",
+    "ex": "Saturday plans: 💅 and tea"
+   }
+  ],
+  "implied": "I am looking at my nails, not at you. From you: men use it as irony; some use it to mock gay men, so be careful.",
+  "trap": "It is about attitude, not beauty.",
+  "ask": "What are you proudly unbothered about?",
+  "syn": [
+   {
+    "w": "😌",
+    "diff": "calm satisfaction"
+   },
+   {
+    "w": "slay",
+    "diff": "word"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Women, LGBTQ+ people.",
+  "origin": "Emoji of 2010."
+ },
+ {
+  "id": "ab-emoji-pleading",
+  "word": "🥺",
+  "ipa": "/ˈpliː.dɪŋ feɪs/",
+  "say": "PLEED-ing face",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "please; so cute",
+    "def": "begging or being touched",
+    "ur": "منت، پیار",
+    "ex": "can you bring me chips 🥺"
+   }
+  ],
+  "implied": "Puppy eyes. Can be shy or manipulative on purpose. From you: between close people. From a man to a woman he hardly knows it is awkward.",
+  "trap": "It does not mean real crying.",
+  "ask": "How do children ask for things in your family?",
+  "syn": [
+   {
+    "w": "🥹",
+    "diff": "holding back happy tears"
+   },
+   {
+    "w": "🙏",
+    "diff": "please or thanks"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-35s.",
+  "origin": "2018 emoji."
+ },
+ {
+  "id": "ab-emoji-smirk",
+  "word": "😏",
+  "ipa": "/ˈsmɜː.kɪŋ/",
+  "say": "SMURK-ing",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "hidden meaning, usually sexual",
+    "def": "flirting or being pleased with yourself",
+    "ur": "معنی خیز مسکراہٹ",
+    "ex": "want to see my cooking skills 😏"
+   }
+  ],
+  "implied": "The words are innocent, the face is not. From you: do not add it by accident: it can turn a normal invitation into flirting.",
+  "trap": "It is not a normal friendly smile.",
+  "ask": "Why is choosing the right emoji difficult?",
+  "syn": [
+   {
+    "w": "😉",
+    "diff": "lighter, older"
+   },
+   {
+    "w": "👀",
+    "diff": "curious"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Adults.",
+  "origin": "2010 emoji."
+ },
+ {
+  "id": "ab-emoji-eggplant-peach",
+  "word": "🍆 🍑",
+  "ipa": "/ˈeɡ.plɑːnt/, /piːtʃ/",
+  "say": "EG-plahnt, peech",
+  "level": "B1",
+  "register": "vulgar",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "penis / bottom",
+    "def": "sexual symbols",
+    "ur": "جنسی اشارے (مردانہ عضو، کولہے)",
+    "ex": "The advert was removed because 🍆 looked too sexual."
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "aubergine and peach",
+    "def": "the vegetable and the fruit",
+    "ur": "بینگن، آڑو",
+    "ex": "baingan for dinner, sent the wrong emoji 🍆",
+    "photo": "an aubergine and a peach on a table"
+   }
+  ],
+  "implied": "Hardly anyone sees vegetables now. 💦 beside them is sexual too. From you: do not use them for food in mixed groups.",
+  "trap": "A recipe message with 🍆 will make people laugh.",
+  "ask": "Do any innocent symbols have hidden meanings in your culture?",
+  "syn": [
+   {
+    "w": "🥵",
+    "diff": "'hot', attracted"
+   },
+   {
+    "w": "😏",
+    "diff": "suggestive"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Adults and teens.",
+  "origin": "Early 2010s."
+ },
+ {
+  "id": "ab-emoji-moai",
+  "word": "🗿",
+  "ipa": "/ˈməʊ.aɪ/",
+  "say": "MOH-eye",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "stone face: no reaction, dry humour",
+    "def": "silent coolness or 'I have no words'",
+    "ur": "پتھر جیسا چہرہ",
+    "ex": "'your ex is getting married' 🗿"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "an Easter Island statue",
+    "def": "a large stone head",
+    "ur": "ایسٹر آئی لینڈ کا مجسمہ",
+    "ex": "dream trip: 🗿 island",
+    "photo": "stone heads on a green hill"
+   }
+  ],
+  "implied": "Joke of the silent strong man. From you: used mostly by young men in memes.",
+  "trap": "No connection with religion.",
+  "ask": "When do you keep a stone face?",
+  "syn": [
+   {
+    "w": "😐",
+    "diff": "not amused"
+   },
+   {
+    "w": "💀",
+    "diff": "laughter"
+   },
+   {
+    "w": "bruh",
+    "diff": "word"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Gen Z men, gamers.",
+  "origin": "Sigma memes, 2021."
+ },
+ {
+  "id": "ab-emoji-wilted-rose",
+  "word": "🥀",
+  "ipa": "/ˈwɪl.tɪd rəʊz/",
+  "say": "WIL-tid rohz",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "sad in a joking way; something failed",
+    "def": "ironic heartbreak, often with 💔",
+    "ur": "مصنوعی اداسی، ناکامی",
+    "ex": "canteen ran out of fries 💔🥀"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "a dying flower",
+    "def": "real sadness, lost love",
+    "ur": "مرجھایا ہوا گلاب",
+    "ex": "it's over between us 🥀"
+   }
+  ],
+  "implied": "Too much drama for a small thing: that is the joke. From you: funny with people who know it.",
+  "trap": "Older people use it for real grief.",
+  "ask": "What small tragedy happened to you today?",
+  "syn": [
+   {
+    "w": "😔",
+    "diff": "simple sadness"
+   },
+   {
+    "w": "womp womp",
+    "diff": "mocks others"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gen Z; I am unsure how long the joke will last.",
+  "origin": "TikTok, 2025."
+ },
+ {
+  "id": "ab-emoji-salute",
+  "word": "🫡",
+  "ipa": "/səˈluː.tɪŋ/",
+  "say": "suh-LOO-ting",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "yes, boss; respect",
+    "def": "accepts an order playfully or honours someone",
+    "ur": "جی حضور!، سلام",
+    "ex": "'bring ice' 🫡"
+   }
+  ],
+  "implied": "A soldier's salute without seriousness. Also a goodbye to something that has ended. From you: warm way to accept a task, even at work.",
+  "trap": "With real military or funeral topics it is serious.",
+  "ask": "What order from your family gets 🫡?",
+  "syn": [
+   {
+    "w": "👍",
+    "diff": "colder"
+   },
+   {
+    "w": "on it",
+    "diff": "words"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "2022 emoji."
+ },
+ {
+  "id": "ab-emoji-hands",
+  "word": "🙏",
+  "ipa": "/ˌfəʊl.dɪd ˈhændz/",
+  "say": "FOHL-did handz",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "please, thank you, prayer",
+    "def": "asking, thanking or praying",
+    "ur": "مہربانی، شکریہ، دعا",
+    "ex": "praying for your mum 🙏"
+   }
+  ],
+  "implied": "Sincere and humble. Some say it is a 'high five', but almost nobody uses it so. From you: safe everywhere, including for condolences.",
+  "trap": "For a formal thank-you, write the words also.",
+  "ask": "Who would you like to thank today?",
+  "syn": [
+   {
+    "w": "🤲",
+    "diff": "Muslim prayer, dua"
+   },
+   {
+    "w": "🙌",
+    "diff": "celebration"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": true,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone, very common in South Asia.",
+  "origin": "Japanese gesture."
+ },
+ {
+  "id": "ab-emoji-hearts",
+  "word": "❤️ and other hearts",
+  "ipa": "/hɑːts/",
+  "say": "harts",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "love, support; the colour matters",
+    "def": "red is strongest; yellow, blue, white are friendly; 🖤 stylish or sad; 🩷 cute",
+    "ur": "محبت، رنگ کے حساب سے معنی",
+    "ex": "so proud of you 💛"
+   }
+  ],
+  "implied": "Red from a man to a female friend may look romantic; other colours are safer. From you: as a reaction to a message ❤️ just means 'nice'.",
+  "trap": "💚🤍 may show Pakistan, 💙💛 Ukraine: hearts also show support for countries.",
+  "ask": "Which heart would you send your brother, your friend, your partner?",
+  "syn": [
+   {
+    "w": "🫶",
+    "diff": "support with hands"
+   },
+   {
+    "w": "xx",
+    "diff": "British"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Emoji sets."
+ },
+ {
+  "id": "ab-emoji-sparkles",
+  "word": "✨",
+  "ipa": "/ˈspɑː.kəlz/",
+  "say": "SPAR-kulz",
+  "level": "B1",
+  "register": "slang",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "stress on a word, often ironic",
+    "def": "stars around a word",
+    "ur": "طنزیہ زور",
+    "ex": "I'm fine, just ✨tired of everything✨"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "shiny, new, magical",
+    "def": "something beautiful",
+    "ur": "چمک دمک",
+    "ex": "cleaned the kitchen ✨"
+   }
+  ],
+  "implied": "Puts pretty lights on ugly truth. Since 2023 it is also the sign for AI tools. From you: harmless.",
+  "trap": "In an app button it now usually means 'use AI'.",
+  "ask": "What part of adult life is ✨wonderful✨ (ironic)?",
+  "syn": [
+   {
+    "w": "italics",
+    "diff": "neutral stress"
+   },
+   {
+    "w": "/s",
+    "diff": "sarcasm"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Millennials, Gen Z.",
+  "origin": "TikTok and Twitter, 2020."
+ },
+ {
+  "id": "ab-emoji-red-flag",
+  "word": "🚩",
+  "ipa": "/ˌred ˈflæɡ/",
+  "say": "red FLAG",
+  "level": "B1",
+  "register": "slang",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "warning about a person",
+    "def": "the picture form of 'red flag'",
+    "ur": "خطرے کی علامت",
+    "ex": "'I never apologise' 🚩🚩🚩"
+   }
+  ],
+  "implied": "More flags, more danger. Usually comic. From you: clear and safe.",
+  "trap": "On Google Maps or email a flag only means 'marked'.",
+  "ask": "What sentence deserves 🚩🚩🚩?",
+  "syn": [
+   {
+    "w": "ick",
+    "diff": "taste"
+   },
+   {
+    "w": "⚠️",
+    "diff": "general danger"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Twitter trend, October 2021."
+ },
+ {
+  "id": "ab-emoji-pinched-fingers",
+  "word": "🤌",
+  "ipa": "/pɪntʃt ˈfɪŋ.ɡəz/",
+  "say": "pincht FING-erz",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "perfect, delicious",
+    "def": "chef's kiss style praise",
+    "ur": "لاجواب ذائقہ",
+    "ex": "that nihari 🤌"
+   },
+   {
+    "pos": "emoji",
+    "kind": "literal",
+    "gloss": "'what do you want?' in Italy",
+    "def": "an Italian hand gesture",
+    "ur": "یہ کیا کہہ رہے ہو؟ (اطالوی اشارہ)",
+    "ex": "Ma che vuoi? 🤌"
+   }
+  ],
+  "implied": "Praise for exact quality. From you: good for food and football goals.",
+  "trap": "In South Asia the same hand means 'wait a little', so check who is reading.",
+  "ask": "What dish deserves 🤌?",
+  "syn": [
+   {
+    "w": "👌",
+    "diff": "fine, perfect"
+   },
+   {
+    "w": "chef's kiss",
+    "diff": "words"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "2020 emoji."
+ },
+ {
+  "id": "ab-emoji-heart-hands",
+  "word": "🫶",
+  "ipa": "/hɑːt ˈhændz/",
+  "say": "hart HANDZ",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "emoji",
+    "kind": "figurative",
+    "gloss": "love and support",
+    "def": "friendly affection made with hands",
+    "ur": "محبت اور ساتھ",
+    "ex": "thanks for coming tonight 🫶"
+   }
+  ],
+  "implied": "Warmer than 👍, less romantic than ❤️. From you: excellent choice between friends of any gender.",
+  "trap": "Not used after an argument unless you want peace.",
+  "ask": "Who supported you this year?",
+  "syn": [
+   {
+    "w": "❤️",
+    "diff": "stronger"
+   },
+   {
+    "w": "🤝",
+    "diff": "agreement, deal"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "Korean pop concerts; 2022 emoji."
+ },
+ {
+  "id": "ab-bff",
+  "word": "bff",
+  "ipa": "/ˌbiː.efˈef/",
+  "say": "bee-ef-EF",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "best friend forever",
+    "def": "closest friend",
+    "ur": "ہمیشہ کا پکا دوست",
+    "ex": "me and my bff since 2009"
+   }
+  ],
+  "implied": "Childlike and sweet. From you: men rarely use it seriously.",
+  "trap": "'BFFs' for two politicians is sarcastic.",
+  "ask": "How did you meet your oldest friend?",
+  "syn": [
+   {
+    "w": "bestie",
+    "diff": "current"
+   },
+   {
+    "w": "best mate",
+    "diff": "British"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "fading",
+  "who": "Girls, millennials.",
+  "origin": "1990s; TV series 'Friends'."
+ },
+ {
+  "id": "ab-bf-gf",
+  "word": "bf / gf",
+  "ipa": "/ˈbɔɪ.frend/",
+  "say": "BOY-frend / GURL-frend",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "boyfriend / girlfriend",
+    "def": "romantic partner",
+    "ur": "بوائے فرینڈ / گرل فرینڈ",
+    "ex": "is that your gf in the photo?"
+   }
+  ],
+  "implied": "Quick label. 'So' or 'SO' = significant other, any gender. From you: normal with friends.",
+  "trap": "'A girl friend' in two words may just be a female friend.",
+  "ask": "What words do people in your country use for a partner?",
+  "syn": [
+   {
+    "w": "partner",
+    "diff": "neutral, any gender"
+   },
+   {
+    "w": "bae",
+    "diff": "dated"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-fwb",
+  "word": "fwb / dtf / asl",
+  "ipa": "/ˌfrendz wɪð ˈben.ɪ.fɪts/",
+  "say": "frends with BEN-uh-fits",
+  "level": "B2",
+  "register": "vulgar",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "friends with benefits / down to fuck / age, sex, location",
+    "def": "dating-app codes about casual sex or personal details",
+    "ur": "جسمانی تعلق والی دوستی وغیرہ",
+    "ex": "His profile says 'fwb only', so he isn't looking for love."
+   }
+  ],
+  "implied": "Direct and sexual. 'asl' is an old chat question; today it can also mean 'as hell' ('tired asl'). From you: recognise them to avoid misunderstandings; never send personal details to strangers.",
+  "trap": "'Benefits' here is sex, not money or insurance.",
+  "ask": "How can people stay safe on dating apps?",
+  "syn": [
+   {
+    "w": "situationship",
+    "diff": "feelings without label"
+   },
+   {
+    "w": "hook-up",
+    "diff": "one meeting"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": false
+  },
+  "status": "current",
+  "who": "Dating apps.",
+  "origin": "1990s chat rooms."
+ },
+ {
+  "id": "ab-ily",
+  "word": "ily / ilysm",
+  "ipa": "/ˌaɪ ˌlʌv ˈjuː/",
+  "say": "I love YOO",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I love you (so much)",
+    "def": "light affection",
+    "ur": "تم سے پیار ہے",
+    "ex": "you brought soup?? ilysm"
+   }
+  ],
+  "implied": "Short form makes it lighter: friends use it for thanks. The full 'I love you' is serious. From you: between male and female friends it may be misread; 'you're the best' is safe.",
+  "trap": "First confession of love should not be 'ily'.",
+  "ask": "How do you show friends that you care?",
+  "syn": [
+   {
+    "w": "love ya",
+    "diff": "spoken, light"
+   },
+   {
+    "w": "you're the best",
+    "diff": "safe"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Under-40s.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-hbd",
+  "word": "hbd",
+  "ipa": "/ˌhæp.i ˈbɜːθ.deɪ/",
+  "say": "happy BURTH-day",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "happy birthday",
+    "def": "short greeting",
+    "ur": "سالگرہ مبارک",
+    "ex": "hbd bro 🎂"
+   }
+  ],
+  "implied": "Minimum effort. For close people it may seem lazy. From you: write the full words and one personal line.",
+  "trap": "'HB' alone is not usual.",
+  "ask": "Write a birthday message of two sentences.",
+  "syn": [
+   {
+    "w": "many happy returns",
+    "diff": "British, older"
+   },
+   {
+    "w": "hb2u",
+    "diff": "dated"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Facebook walls."
+ },
+ {
+  "id": "ab-gm-gn",
+  "word": "gm / gn",
+  "ipa": "/ɡʊd ˈmɔː.nɪŋ/",
+  "say": "guud MOR-ning",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "good morning / good night",
+    "def": "greeting or end of chat",
+    "ur": "صبح بخیر / شب بخیر",
+    "ex": "ok I'm done, gn everyone"
+   }
+  ],
+  "implied": "'gn' politely closes a conversation. Crypto fans greet each other with 'gm'. From you: friendly.",
+  "trap": "'Good night' is a goodbye, never a hello; at 8 p.m. say 'Good evening'.",
+  "ask": "How do you end a late conversation?",
+  "syn": [
+   {
+    "w": "night",
+    "diff": "spoken"
+   },
+   {
+    "w": "sleep well",
+    "diff": "warmer"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-nbd",
+  "word": "nbd",
+  "ipa": "/ˌnəʊ bɪɡ ˈdiːl/",
+  "say": "noh big DEEL",
+  "level": "B2",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "no big deal",
+    "def": "it is not important, or a hidden boast",
+    "ur": "کوئی بڑی بات نہیں",
+    "ex": "just got into Oxford, nbd"
+   }
+  ],
+  "implied": "Half of its uses are jokes: the news is huge. From you: good for playful pride.",
+  "trap": "About another person's problem it is cold.",
+  "ask": "Share an achievement and add 'no big deal'.",
+  "syn": [
+   {
+    "w": "no biggie",
+    "diff": "spoken"
+   },
+   {
+    "w": "np",
+    "diff": "answer to thanks"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "Texting."
+ },
+ {
+  "id": "ab-tmi",
+  "word": "tmi",
+  "ipa": "/ˌtiː.emˈaɪ/",
+  "say": "tee-em-EYE",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "too much information",
+    "def": "you told me details I did not want",
+    "ur": "اتنی تفصیل نہیں چاہیے تھی",
+    "ex": "he described his stomach problem at dinner. TMI!"
+   }
+  ],
+  "implied": "Friendly protest about body or private topics. From you: 'Sorry if this is TMI, but...' is a polite warning.",
+  "trap": "Not about long texts (that is tl;dr).",
+  "ask": "What topics are TMI at dinner?",
+  "syn": [
+   {
+    "w": "oversharing",
+    "diff": "neutral"
+   },
+   {
+    "w": "trauma dump",
+    "diff": "heavy pain"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Everyone.",
+  "origin": "1980s."
+ },
+ {
+  "id": "ab-ootd",
+  "word": "ootd / grwm",
+  "ipa": "/ˌaʊt.fɪt əv ðə ˈdeɪ/",
+  "say": "OUT-fit of the day",
+  "level": "B1",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "outfit of the day / get ready with me",
+    "def": "titles of fashion posts and videos",
+    "ur": "آج کا لباس / میرے ساتھ تیار ہوں",
+    "ex": "ootd: my grandad's jacket"
+   }
+  ],
+  "implied": "Invites the viewer into your routine. In GRWM videos people often tell gossip. From you: fine for captions.",
+  "trap": "Write them; people rarely say them.",
+  "ask": "Describe your outfit of the day.",
+  "syn": [
+   {
+    "w": "fit check",
+    "diff": "spoken in videos"
+   },
+   {
+    "w": "look",
+    "diff": "neutral"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Instagram and TikTok users.",
+  "origin": "Fashion blogs, about 2010."
+ },
+ {
+  "id": "ab-fyp",
+  "word": "fyp",
+  "ipa": "/ˌfɔː ˈjuː peɪdʒ/",
+  "say": "for YOO page",
+  "level": "B1",
+  "register": "slang",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "For You Page",
+    "def": "TikTok's personal video feed",
+    "ur": "ٹک ٹاک کا ذاتی فیڈ",
+    "ex": "my fyp is just cats and cricket now"
+   }
+  ],
+  "implied": "What it shows says who you are: people read it like a personality test. From you: everyday topic with young people.",
+  "trap": "Adding #fyp does not really make a video popular.",
+  "ask": "What is on your fyp, and what does it say about you?",
+  "syn": [
+   {
+    "w": "feed",
+    "diff": "any app"
+   },
+   {
+    "w": "algorithm",
+    "diff": "the system behind it"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "TikTok users.",
+  "origin": "TikTok."
+ },
+ {
+  "id": "ab-moots",
+  "word": "mutuals / moots / oomf",
+  "ipa": "/ˈmjuː.tʃu.əlz/",
+  "say": "MYOO-choo-ulz",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people who follow each other / one of my followers",
+    "def": "friendly online contacts",
+    "ur": "ایک دوسرے کو فالو کرنے والے",
+    "ex": "any moots going to the concert?"
+   }
+  ],
+  "implied": "Between friend and stranger. 'oomf said...' lets you complain without naming. From you: useful on X and TikTok.",
+  "trap": "'A mutual friend' in standard English is a friend you share.",
+  "ask": "Can online mutuals be real friends?",
+  "syn": [
+   {
+    "w": "follower",
+    "diff": "one direction"
+   },
+   {
+    "w": "friend",
+    "diff": "real closeness"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Fan communities.",
+  "origin": "Twitter, Tumblr."
+ },
+ {
+  "id": "ab-glhf",
+  "word": "glhf",
+  "ipa": "/ɡʊd ˌlʌk hæv ˈfʌn/",
+  "say": "good luck have FUN",
+  "level": "B2",
+  "register": "slang",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "good luck, have fun",
+    "def": "polite words before a game",
+    "ur": "خوش قسمتی، مزے کرو",
+    "ex": "glhf everyone"
+   }
+  ],
+  "implied": "Sportsmanship, like shaking hands at the start; 'gg' closes the match. From you: friendly in games; as irony before a hard exam it is funny.",
+  "trap": "Do not write 'gg' at the start.",
+  "ask": "What do players say to each other before a match in your country?",
+  "syn": [
+   {
+    "w": "gg",
+    "diff": "at the end"
+   },
+   {
+    "w": "break a leg",
+    "diff": "theatre"
+   }
+  ],
+  "safe": {
+   "exam": false,
+   "work": false,
+   "friends": true
+  },
+  "status": "current",
+  "who": "Gamers.",
+  "origin": "StarCraft players, 1990s."
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "rp-meet-new-flatmate",
+  "kind": "roleplay",
+  "group": "Meeting people",
+  "title": "First evening with a new flatmate",
+  "scene": "A shared student flat in Manchester.",
+  "role": "Tom, a second-year engineering student. Friendly but messy.",
+  "goal": "Introduce yourself and agree on one house rule.",
+  "opening": "Hiya, you must be the new flatmate! I'm Tom.",
+  "phrases": [
+   "Nice to meet you, I'm Sana.",
+   "Would you mind keeping it down after eleven?"
+  ],
+  "watch": "“You must clean” sounds like an order. Ask instead.",
+  "model": [
+   "Tom: Hiya, you must be the new flatmate!",
+   "You: Yes, hi! I'm Sana. I only got here this afternoon."
+  ]
+ },
+ {
+  "id": "st-weather",
+  "kind": "smalltalk",
+  "group": "Small talk",
+  "title": "Weather in the lift",
+  "scene": "The office lift.",
+  "role": "A colleague you do not know well.",
+  "goal": "Fill thirty seconds politely."
+ },
+ {
+  "id": "i1",
+  "kind": "ielts-1",
+  "group": "IELTS Part 1: interview",
+  "title": "Your home town",
+  "scene": "IELTS Speaking Part 1.",
+  "goal": "Answer in two or three sentences.",
+  "prompt": "Where is your home town?\nWhat do you like most about it?"
+ },
+ {
+  "id": "i2",
+  "kind": "ielts-2",
+  "group": "IELTS Part 2: long turn",
+  "title": "A person who helped you",
+  "scene": "One minute to plan, then two minutes.",
+  "goal": "Cover every point.",
+  "prompt": "Describe a person who helped you.\nYou should say:\n• who this person is\n• what they did",
+  "prep": 60,
+  "model": [
+   "I'd like to talk about my aunt."
+  ]
+ },
+ {
+  "id": "i3",
+  "kind": "ielts-3",
+  "group": "IELTS Part 3: discussion",
+  "title": "Education",
+  "scene": "IELTS Speaking Part 3.",
+  "goal": "Give reasons.",
+  "prompt": "Can online learning replace teachers?"
+ }
+]

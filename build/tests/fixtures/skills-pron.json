@@ -1,0 +1,55 @@
+[
+ {
+  "id": "v-w",
+  "title": "/v/ and /w/",
+  "kind": "sound",
+  "ipa": [
+   "v",
+   "w"
+  ],
+  "how": "For /v/, put your top teeth on your lower lip and let the voice buzz. For /w/, round your lips as if to whistle.",
+  "trap": "Urdu و covers both sounds, so “vest” and “west” become one word.",
+  "words": [
+   "very",
+   "wary",
+   "vest"
+  ],
+  "pairs": [
+   [
+    "vest",
+    "west"
+   ],
+   [
+    "vine",
+    "wine"
+   ]
+  ],
+  "sentences": [
+   "We visited the village very early.",
+   "The vet was wearing a wet vest.",
+   "Why was the van in the west?"
+  ],
+  "twister": "Very wary Vera waved a wet vest.",
+  "implies": "“Wery good” is understood, but the listener works harder and hears a strong accent."
+ },
+ {
+  "id": "stress-nouns",
+  "title": "REcord and reCORD",
+  "kind": "stress",
+  "ipa": [],
+  "how": "The noun is strong at the front, the verb at the end.",
+  "trap": "In Urdu every syllable has nearly the same weight.",
+  "words": [
+   "record (noun)",
+   "record (verb)",
+   "present (noun)"
+  ],
+  "pairs": [],
+  "sentences": [
+   "Please record the record.",
+   "They present a present.",
+   "We object to the object."
+  ],
+  "implies": "Wrong stress can make a common word impossible to recognise."
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "wr-001",
+  "kind": "email",
+  "title": "Ask for a day off",
+  "prompt": "Your cousin is getting married on Friday. Write to your manager.\n\nSay why you need the day and who will do your work.",
+  "mins": 20,
+  "min_words": 40,
+  "plan": [
+   "Say what you want in the first line.",
+   "Give the reason.",
+   "Offer a solution."
+  ],
+  "phrases": [
+   "I am writing to ask whether …",
+   "Would it be possible to …"
+  ],
+  "model": "Dear Mr Hall, I am writing to ask whether I could take Friday off. My cousin is getting married in Leeds, and I would like to help my family. I have finished the monthly report, and Amna has kindly agreed to answer my calls. Of course I can check my email in the evening if anything is urgent. Many thanks, Bilal",
+  "checklist": [
+   "My request is in the first two lines.",
+   "The tone is polite, not begging."
+  ],
+  "traps": [
+   "“I want leave” sounds like a demand."
+  ]
+ },
+ {
+  "id": "wr-002",
+  "kind": "ielts-2",
+  "title": "Cars in cities",
+  "prompt": "Should cars be banned from city centres?",
+  "mins": 40,
+  "min_words": 250,
+  "plan": [
+   "Decide your view."
+  ],
+  "phrases": [
+   "It is often argued that …"
+  ],
+  "model": "Model.",
+  "checklist": [
+   "I answered the question."
+  ],
+  "traps": [
+   "Memorised phrases."
+  ]
+ }
+]

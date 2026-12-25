@@ -1,0 +1,3237 @@
+[
+ {
+  "id": "cu-001",
+  "day": 1,
+  "kind": "reference",
+  "title": "Harry Potter: Muggles, houses and “you’re a wizard”",
+  "what": "A “Muggle” is literally a person without magic; people use it for anyone outside a special group or hobby. The four school houses work like a personality test: Gryffindor (brave), Hufflepuff (loyal and kind), Ravenclaw (clever), Slytherin (ambitious).",
+  "origin": "J.K. Rowling’s seven books (1997–2007) and eight films (2001–2011).",
+  "lines": [
+   "She’s such a Hufflepuff.",
+   "What house are you?",
+   "I’m a complete Muggle when it comes to coding."
+  ],
+  "use": "Friends ask your house as an easy get-to-know-you question. “Total Slytherin” is a playful way to say someone is ambitious or a bit sly.",
+  "react": "If you know it: “Ravenclaw, but only because I like being right.” If not: “I’ve never actually read them. Which house would you put me in?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ہیری پوٹر کے “ہاؤس” شخصیت بتانے کا مذاق ہیں، اور Muggle یعنی وہ شخص جو کسی خاص حلقے سے باہر ہو۔"
+ },
+ {
+  "id": "cu-002",
+  "day": 1,
+  "kind": "rule",
+  "title": "“How are you?” is a greeting, not a question",
+  "what": "“How are you?”, “You all right?” and “What’s up?” usually mean only “hello”. The expected answer is short and positive, and then you return it. A full health report surprises people.",
+  "origin": "A politeness ritual. In Britain “You all right?” is so automatic that people say it while walking past.",
+  "lines": [
+   "You all right?",
+   "Not bad, you?",
+   "Can’t complain.",
+   "Good, thanks. You?"
+  ],
+  "use": "With strangers, colleagues and cashiers. A close friend who stops and asks “No, how are you really?” does want the truth.",
+  "react": "“Good, thanks. You?” If you are tired: “Bit tired, but fine. You?” Never leave out “you?”.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "یہ سلام ہے، سوال نہیں؛ مختصر جواب دیں اور واپس پوچھیں: “Good, thanks. You?”"
+ },
+ {
+  "id": "cu-003",
+  "day": 1,
+  "kind": "texting",
+  "title": "The full stop that sounds angry",
+  "what": "In chat, a line break already ends the sentence. So “Fine.” with a full stop looks cold or annoyed, while “fine” or “fine!” looks normal. In emails and exams, full stops are of course required.",
+  "origin": "Phone chat made punctuation optional, so using it became a choice with meaning.",
+  "lines": [
+   "ok",
+   "Ok.",
+   "okay!",
+   "We need to talk."
+  ],
+  "use": "“...” at the end can look worried, passive or disappointed to younger readers, though older people use it only as a pause.",
+  "react": "If you are not sure: “Are we good?” or “That full stop scared me haha”.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "چیٹ میں “Fine.” کا فل اسٹاپ ناراضی لگتا ہے؛ ای میل اور امتحان میں فل اسٹاپ ضروری ہے۔"
+ },
+ {
+  "id": "cu-004",
+  "day": 2,
+  "kind": "reference",
+  "title": "The Lord of the Rings: “One does not simply…”",
+  "what": "Literally: “You cannot just do this easily.” As a joke it means: this ordinary task is much harder than it sounds. “My precious” (Gollum’s name for the ring) is said about something you love too much, like a new phone.",
+  "origin": "Tolkien’s books (1954–55) and Peter Jackson’s films (2001–2003). Boromir says “One does not simply walk into Mordor” in the first film.",
+  "lines": [
+   "One does not simply leave IKEA with one item.",
+   "My precious.",
+   "You shall not pass!"
+  ],
+  "use": "People swap in their own ending. “You shall not pass” is shouted for fun when blocking a door or a goal.",
+  "react": "“Ha, one does not simply finish that report by Friday.” Or: “Is that Lord of the Rings? I still need to watch it.”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "مطلب: “یہ کام اتنا آسان نہیں جتنا لگتا ہے۔” روزمرہ کاموں پر مزاحیہ انداز میں کہا جاتا ہے۔"
+ },
+ {
+  "id": "cu-005",
+  "day": 2,
+  "kind": "rule",
+  "title": "Questions that feel too personal",
+  "what": "Salary, age, weight, religion, “why aren’t you married?” and “when are you having children?” feel private to many Western people. Asking early suggests you are judging them, even if you mean to show interest.",
+  "origin": "Privacy norms: people decide themselves when to share. Friends may discuss all of these later.",
+  "lines": [
+   "That’s a bit personal.",
+   "I’d rather not say.",
+   "What do you do?",
+   "Do you have any plans for the weekend?"
+  ],
+  "use": "Safe first topics: work or studies in general, food, travel, series, weekend plans, the weather. “What do you do?” is fine; “How much do you earn?” is not.",
+  "react": "If you asked by mistake: “Sorry, that was a bit personal. Forget I asked.” If you are asked: “Ha, I’ll keep that one a mystery.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "تنخواہ، عمر، وزن، مذہب اور شادی کے سوال شروع میں نہ کریں؛ دلچسپی کے بجائے مداخلت لگتے ہیں۔"
+ },
+ {
+  "id": "cu-006",
+  "day": 2,
+  "kind": "texting",
+  "title": "“lol”, “haha” and other softeners",
+  "what": "“lol” rarely means laughing. It makes a sentence lighter: “I forgot lol” = I know it is a small mistake. “haha” is polite, “hahaha” is real amusement, “ha” is dry.",
+  "origin": "“Laughing out loud”, from 1980s–90s online chat; it is now a tone marker.",
+  "lines": [
+   "running late lol",
+   "haha no worries",
+   "LMAO",
+   "im crying"
+  ],
+  "use": "“💀” or “I’m dead” means very funny. Never put “lol” after sad news: “My grandfather died lol” would be shocking.",
+  "react": "To something mildly funny: “haha”. To something really funny: “I’m crying 💀”.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "lol کا مطلب ہنسی کم، لہجہ نرم کرنا زیادہ ہے؛ بری خبر کے ساتھ کبھی نہیں۔"
+ },
+ {
+  "id": "cu-007",
+  "day": 3,
+  "kind": "meme",
+  "title": "POV",
+  "what": "Literally “point of view”: the camera shows what you would see. In practice people write “POV:” before any situation, even when the camera shows the person instead of their view.",
+  "origin": "A film term; it became a TikTok caption style around 2019–2020.",
+  "lines": [
+   "POV: you said you’d leave in five minutes.",
+   "POV: your mum finds one plate in your room."
+  ],
+  "use": "Read it as “Imagine this situation”. Some people enjoy correcting wrong uses: “That’s not what POV means.”",
+  "react": "“Too real.” Or “I feel attacked.” Both mean: this describes me exactly.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“POV:” یعنی “سوچو کہ تم اس صورتِ حال میں ہو”۔"
+ },
+ {
+  "id": "cu-008",
+  "day": 3,
+  "kind": "rule",
+  "title": "“We should get coffee sometime”",
+  "what": "Literally an invitation; often only a friendly way to say goodbye. Without a day and a place it means “I like you”, not “let’s arrange it”. It is warmth, not a lie.",
+  "origin": "A common closing line in English-speaking cities.",
+  "lines": [
+   "We should grab a coffee sometime.",
+   "We must catch up soon!",
+   "You’ll have to come round for dinner."
+  ],
+  "use": "Test it: offer one exact time. If they accept or suggest another day, it is real. If they say “Yeah, definitely, let’s see”, let it go.",
+  "react": "“I’d love that. Are you free on Thursday after work?” If the answer is vague: “No worries, another time.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دن اور جگہ کے بغیر دعوت اکثر صرف دوستانہ الوداع ہے؛ ایک متعین وقت بتا کر جانچیں۔"
+ },
+ {
+  "id": "cu-009",
+  "day": 3,
+  "kind": "humour",
+  "title": "British understatement: “not bad”",
+  "what": "Saying less than you mean. “Not bad” can be high praise. “A bit of a problem” can be a disaster. “I’m a bit cross” may be real anger. The gap between words and facts is the humour.",
+  "origin": "Linked to the value placed on calm and modesty.",
+  "lines": [
+   "Not bad at all.",
+   "It’s a bit wet out. (There is a flood.)",
+   "I’ve had better days.",
+   "That could have gone better."
+  ],
+  "use": "Compare the words with the situation. If the situation is much bigger, it is understatement.",
+  "react": "Answer in the same style. “How was the exam?” – “Well, I’ve survived it.”",
+  "status": "classic",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کم کہہ کر زیادہ بتانا؛ “not bad” اکثر بڑی تعریف ہے۔"
+ },
+ {
+  "id": "cu-010",
+  "day": 4,
+  "kind": "trend",
+  "title": "AI slop and “slopaganda”",
+  "what": "“Slop” was watery food for pigs; now it means low-quality AI content made in huge amounts. “Slopaganda” adds propaganda: cheap AI content made to influence opinion. Calling something slop says it has no care or taste.",
+  "origin": "Merriam-Webster chose “slop” for 2025; Oxford chose “slopaganda” as Word of the Year on 1 December 2026. In early 2026, AI soap operas about fruit, such as “Fruit Love Island”, went viral.",
+  "lines": [
+   "It’s just AI slop.",
+   "Is this real or AI?",
+   "My feed is full of slop."
+  ],
+  "use": "A very common complaint in late 2026. It is an insult for work, so do not call a colleague’s work slop.",
+  "react": "“I honestly can’t tell any more.” Or: “The hands gave it away.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "slop یعنی اے آئی کا بنایا ہوا گھٹیا مواد؛ slopaganda وہی چیز پروپیگنڈے کے لیے۔"
+ },
+ {
+  "id": "cu-011",
+  "day": 4,
+  "kind": "trend",
+  "title": "Dunesday: Dune 3 against Avengers",
+  "what": "Two huge films, Dune: Part Three and Avengers: Doomsday, opened on the same day, 18 December 2026. “Dunesday” joins the names and sounds like “doomsday” (the end of the world).",
+  "origin": "The joke copies “Barbenheimer” (July 2023), when Barbie and Oppenheimer opened together. The pair broke the North American weekend record; reviewers preferred Dune.",
+  "lines": [
+   "Are you doing Dunesday?",
+   "Dune first, then Doomsday.",
+   "Have you seen it yet? No spoilers."
+  ],
+  "use": "The easiest film topic of this winter. It will fade after a few weeks, but “X-enheimer” style names keep returning.",
+  "react": "“Not yet. Which one should I see first?” You need no knowledge to ask this.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "۱۸ دسمبر ۲۰۲۶ کو ڈیون ۳ اور ایونجرز ڈومزڈے ایک ساتھ آئیں؛ اسی جوڑ کا مزاحیہ نام Dunesday ہے۔"
+ },
+ {
+  "id": "cu-012",
+  "day": 4,
+  "kind": "rule",
+  "title": "Splitting the bill",
+  "what": "Friends normally pay for themselves: “split it” (equal shares) or “pay for what we had”. Paying for everybody can feel generous, but also like a debt. Being quiet about money you owe looks bad.",
+  "origin": "Sharing equally is a sign of independence and equality, not of a cold friendship.",
+  "lines": [
+   "Shall we split it?",
+   "I’ll get this one, you get the next.",
+   "What do I owe you?",
+   "Can I send you my half?"
+  ],
+  "use": "If you drank only water and the others had wine, it is fine to pay only for your own food. On dates, both people often offer.",
+  "react": "“Shall we just split it?” If someone insists on paying: “Thanks, that’s really kind. Next one’s on me.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دوست عموماً اپنا اپنا حصہ دیتے ہیں؛ یہ سردمہری نہیں، برابری ہے۔"
+ },
+ {
+  "id": "cu-013",
+  "day": 5,
+  "kind": "reference",
+  "title": "Rickrolling",
+  "what": "You click a link that promises one thing and get the song “Never Gonna Give You Up” instead. It is a harmless trick: the joke is that you were fooled, not that you were hurt.",
+  "origin": "Rick Astley’s 1987 hit; the prank spread from the forum 4chan in about 2007.",
+  "lines": [
+   "I just got rickrolled.",
+   "Never gonna give you up, never gonna let you down.",
+   "Nice try, I know that link."
+  ],
+  "use": "Hidden behind links and QR codes, especially on April Fools’ Day. The first line alone is enough for everyone to understand.",
+  "react": "“Oh no. You got me.” Or, before clicking: “Is this a Rickroll?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کسی لنک کے پیچھے رِک ایسٹلی کا گانا چھپا کر دوست کو بے ضرر دھوکا دینا۔"
+ },
+ {
+  "id": "cu-014",
+  "day": 5,
+  "kind": "rule",
+  "title": "How “sorry” works",
+  "what": "“Sorry” has at least four jobs: a real apology, “excuse me”, “please repeat”, and sympathy (“Sorry to hear that”). British people even say it when you step on their foot. It is mostly politeness, not guilt.",
+  "origin": "Especially strong in Britain and Canada; Americans often use “excuse me” to get past somebody.",
+  "lines": [
+   "Sorry, could I just squeeze past?",
+   "Sorry?",
+   "Sorry to hear that.",
+   "No, no, my fault."
+  ],
+  "use": "For a real mistake use three steps: name it, no excuses, repair it. “Sorry if you were offended” sounds like blaming the other person.",
+  "react": "Small: “Sorry!” – “No worries.” Real: “I’m sorry I was late. I should have texted. It won’t happen again.”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "sorry کبھی معافی، کبھی “راستہ دیں”، کبھی “دوبارہ کہیں” اور کبھی ہمدردی ہے۔"
+ },
+ {
+  "id": "cu-015",
+  "day": 5,
+  "kind": "texting",
+  "title": "Left on read",
+  "what": "The other person saw your message and did not answer. Literally a phone status; emotionally it can mean “I am ignoring you”. Often, though, they were simply busy.",
+  "origin": "Read receipts: blue ticks on WhatsApp, “Seen” or “Read” elsewhere.",
+  "lines": [
+   "She left me on read.",
+   "Sorry, I read this and forgot to reply!",
+   "He’s seen it."
+  ],
+  "use": "Statements do not always need an answer; questions do. People turn receipts off for privacy, not always to hide something.",
+  "react": "Wait a day, then send something new and light: “No rush on this, just checking you saw it.” Do not send “???”.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پیغام پڑھ کر جواب نہ دینا؛ اکثر مصروفیت ہوتی ہے، ایک دن بعد نرمی سے یاد دلائیں۔"
+ },
+ {
+  "id": "cu-016",
+  "day": 6,
+  "kind": "trend",
+  "title": "“6-7” (six-seven)",
+  "what": "It means nothing, and that is the joke. Children shout it with both hands moving up and down when the numbers 6 and 7 appear. It shows who is in the group and annoys adults.",
+  "origin": "From Skrilla’s song “Doot Doot (6 7)”, joined to clips of the 6 ft 7 in basketball player LaMelo Ball. Dictionary.com’s Word of the Year for 2025; still among the most searched slang in 2026.",
+  "lines": [
+   "Six seveeen!",
+   "What does 6-7 even mean?",
+   "Don’t say it. Don’t say it."
+  ],
+  "use": "For schoolchildren. An adult who says it is usually being ironic, which can be funny exactly once.",
+  "react": "“I walked into that one.” (= I gave you the chance.) If you do not know it: “Please don’t explain it, I’ll feel old.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "اس کا کوئی مطلب نہیں، یہی مذاق ہے؛ بچے ۶ اور ۷ سنتے ہی چلاتے ہیں۔"
+ },
+ {
+  "id": "cu-017",
+  "day": 6,
+  "kind": "rule",
+  "title": "Saying no without being rude",
+  "what": "A bare “No” sounds hard; silence or “I’ll try” sounds like yes. The usual form is: thanks + clear no + short reason or other offer. You do not need a long excuse.",
+  "origin": "Indirect refusal protects both people’s feelings. Listeners still expect the “no” to be clear.",
+  "lines": [
+   "Thanks, but I’ll pass.",
+   "I’d love to, but I can’t this time.",
+   "It’s not really my thing.",
+   "I’m good, thanks."
+  ],
+  "use": "“I’m good” means “no, thank you”. If you say “maybe” and do not come, people think you are unreliable.",
+  "react": "“Thanks for asking! I can’t make it on Friday, but have a great time.” Pressed again: “Honestly, I’m all right, thanks.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "شکریہ + صاف “نہیں” + مختصر وجہ؛ “I’ll try” کہہ کر نہ جانا وعدہ خلافی لگتا ہے۔"
+ },
+ {
+  "id": "cu-018",
+  "day": 6,
+  "kind": "humour",
+  "title": "Banter: when an insult means “I like you”",
+  "what": "Friends tease each other quickly, back and forth. The insults are about small, changeable things (your team, your cooking), never about real pain. Being teased often shows you are accepted.",
+  "origin": "Strong in Britain, Ireland and Australia, especially in teams and pubs.",
+  "lines": [
+   "Mate, who dressed you?",
+   "You’re one to talk.",
+   "Only joking!",
+   "It’s just banter."
+  ],
+  "use": "Start gently and tease yourself first. “It’s just banter” is sometimes an excuse for bullying: if one person never laughs, it is not banter.",
+  "react": "“Says the man who burnt toast.” Or: “Harsh, but fair.” If it hurts: “All right, that one was a bit much.”",
+  "status": "classic",
+  "region": "UK, Ireland, Australia",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دوستانہ چھیڑ چھاڑ قبولیت کی علامت ہے؛ حد پار ہو تو کہیں “That was a bit much”۔"
+ },
+ {
+  "id": "cu-019",
+  "day": 7,
+  "kind": "reference",
+  "title": "Star Wars: “I am your father”",
+  "what": "People use Star Wars as everyday vocabulary: “the dark side” is the tempting bad choice, “may the Force be with you” is a jokey “good luck”, and a “Jedi” is someone very skilled.",
+  "origin": "George Lucas’s films, from 1977. The famous reveal is in The Empire Strikes Back (1980). The real line is “No, I am your father”; most people misquote it as “Luke, I am your father”.",
+  "lines": [
+   "May the Force be with you.",
+   "Come to the dark side, we have cookies.",
+   "He’s a spreadsheet Jedi."
+  ],
+  "use": "4 May is “Star Wars Day” because “May the Fourth” sounds like “May the Force”.",
+  "react": "“And also with you” (a common jokey reply). Or: “I know the quote, but I’ve never seen the films. Where should I start?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“ڈارک سائیڈ” یعنی بری مگر دلکش راہ؛ “فورس تمہارے ساتھ ہو” مذاق میں “گڈ لک” ہے۔"
+ },
+ {
+  "id": "cu-020",
+  "day": 7,
+  "kind": "rule",
+  "title": "Taking and giving compliments",
+  "what": "Arguing with a compliment (“No, no, it’s terrible”) makes the giver work harder. A simple thank you is enough. Praise choices and effort, not bodies: “Great jacket”, not “You are looking so thin”.",
+  "origin": "American style accepts openly; British style often adds a small joke.",
+  "lines": [
+   "Thank you, that’s kind.",
+   "Love your shoes.",
+   "Oh, this old thing?",
+   "You did a great job on that."
+  ],
+  "use": "“Oh, this old thing?” is a playful, modest answer. With colleagues, compliment work before appearance.",
+  "react": "“Thanks! That means a lot.” To give one: “I really liked how you explained that.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "تعریف پر بس “Thanks, that means a lot” کہیں؛ جسم کے بجائے کام اور انتخاب کی تعریف کریں۔"
+ },
+ {
+  "id": "cu-021",
+  "day": 7,
+  "kind": "texting",
+  "title": "Voice notes: ask first, keep them short",
+  "what": "A voice note is easy for the speaker and slow for the listener, who cannot scan it. Some friends love them, others never open them. Four minutes with no summary is called “a podcast”.",
+  "origin": "WhatsApp added voice messages in 2013; habits differ by country and group.",
+  "lines": [
+   "Sorry for the voice note.",
+   "I’m in a meeting, can you type it?",
+   "Great podcast, thanks."
+  ],
+  "use": "Under one minute is safe. Never put an address, a time or a number only in a voice note. For work, type.",
+  "react": "“Can’t listen right now, is it urgent?” If you send one: “Voice note incoming, 30 seconds, about Saturday.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "وائس نوٹ مختصر رکھیں؛ وقت، پتہ اور نمبر ہمیشہ لکھ کر بھیجیں۔"
+ },
+ {
+  "id": "cu-022",
+  "day": 8,
+  "kind": "meme",
+  "title": "Reaction images and GIFs",
+  "what": "Instead of words you send a face: a blinking man (“what did I just hear?”), Michael Jackson eating popcorn (“I am enjoying this drama”), Kermit drinking tea (“but that’s none of my business”).",
+  "origin": "Forums in the 2000s, then GIF search in messaging apps.",
+  "lines": [
+   "*popcorn GIF*",
+   "But that’s none of my business.",
+   "Me reading the comments:"
+  ],
+  "use": "The picture gives the tone, so a short text plus an image is rarely misunderstood. In 2026 a clip of a young Zendaya laughing awkwardly became a way to say “pretending I’m fine”.",
+  "react": "Send one back, or write “This is the perfect reaction.” Many younger users find GIFs a bit old; memes and stickers are safer with them.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لفظوں کی جگہ چہرے والی تصویر بھیجنا؛ تصویر لہجہ بتاتی ہے۔"
+ },
+ {
+  "id": "cu-023",
+  "day": 8,
+  "kind": "humour",
+  "title": "When you do not get the joke",
+  "what": "Everybody misses jokes, native speakers too. Pretending is risky, because someone may ask you about it. A cheerful, honest question is more likeable than a late fake laugh.",
+  "origin": "Most jokes depend on shared knowledge, not on language level.",
+  "lines": [
+   "I don’t get it.",
+   "That went over my head.",
+   "Explain it to me like I’m five.",
+   "Oh, now I get it!"
+  ],
+  "use": "“It went over my head” = I did not understand. In a big group, smile and ask one person quietly later.",
+  "react": "“That went straight over my head. What’s the reference?” After the explanation: “Ah, OK, that’s actually good.”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“That went over my head” کہنا بالکل عام ہے؛ جھوٹی ہنسی سے بہتر سچا سوال ہے۔"
+ },
+ {
+  "id": "cu-024",
+  "day": 8,
+  "kind": "rule",
+  "title": "First names, “sir” and “uncle”",
+  "what": "In most English-speaking workplaces people use first names, even with the boss. Repeating “sir” or “madam” can sound like a shop or the army and creates distance. It does not show disrespect to say “Hi, Sarah”.",
+  "origin": "In Pakistan titles show respect; here respect is shown by listening, being on time and saying please.",
+  "lines": [
+   "Call me Dave.",
+   "No need for “sir”!",
+   "How would you like to be addressed?"
+  ],
+  "use": "Exceptions: courts, some schools, some parts of the southern USA, doctors and professors until they invite you. “Uncle/aunty” is only for family or South Asian friends’ parents.",
+  "react": "“Hi, Dave.” It feels strange for a week and then normal. If unsure: “What should I call you?”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "باس کو بھی پہلے نام سے بلانا عام ہے؛ ادب لقب سے نہیں، رویّے سے دکھتا ہے۔"
+ },
+ {
+  "id": "cu-025",
+  "day": 9,
+  "kind": "reference",
+  "title": "The Matrix: red pill, blue pill",
+  "what": "In the film the red pill shows the painful truth and the blue pill lets you stay comfortable. “Glitch in the Matrix” means a strange coincidence, as if reality had an error.",
+  "origin": "The Matrix (1999).",
+  "lines": [
+   "That was a glitch in the Matrix.",
+   "Do you want the red pill or the blue pill?"
+  ],
+  "use": "The film joke is harmless. But online, “red-pilled” often signals certain political or anti-women internet groups, so be careful with that form.",
+  "react": "For a coincidence: “Glitch in the Matrix!” If someone calls himself “red-pilled”: “How do you mean?” and listen before you agree.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سرخ گولی = کڑوا سچ، نیلی = آرام دہ دھوکا۔ آن لائن red-pilled ایک خاص نظریے کا اشارہ بھی ہے۔"
+ },
+ {
+  "id": "cu-026",
+  "day": 9,
+  "kind": "rule",
+  "title": "Punctuality: three different clocks",
+  "what": "Work and interviews: five to ten minutes early. Restaurants and coffee: on time. A house party: 15 to 30 minutes late is normal, and early is awkward. Dinner at someone’s home: on time or ten minutes after, never before.",
+  "origin": "Being late to a meeting says “my time matters more than yours”.",
+  "lines": [
+   "Running five minutes late, sorry!",
+   "I’ll be there for seven.",
+   "Doors at 7, starts at 8.",
+   "7 for 7:30."
+  ],
+  "use": "“7 for 7:30” means arrive from 7, food or event at 7:30. Send a message before you are late, not after.",
+  "react": "“So sorry, I’m running ten minutes late. Start without me.” Give a true number.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دفتر میں ذرا پہلے، ریستوران وقت پر، پارٹی میں تھوڑی دیر سے؛ دیر ہو تو پہلے پیغام دیں۔"
+ },
+ {
+  "id": "cu-027",
+  "day": 9,
+  "kind": "topic",
+  "title": "Football and the Premier League",
+  "what": "“Who do you support?” asks about identity as much as sport. Fans say “we” for their club: “We were awful on Saturday.” Rival fans tease each other, and changing clubs is a joke-crime.",
+  "origin": "The Premier League began in 1992. Arsenal won the 2025–26 title, their first since 2004.",
+  "lines": [
+   "Who do you support?",
+   "We were robbed.",
+   "That was never a penalty.",
+   "VAR has ruined the game."
+  ],
+  "use": "“Robbed” = we lost unfairly. “VAR” is the video referee. Monday-morning talk: the result, one goal, one bad decision.",
+  "react": "“I don’t have a team yet. Who should I support, and why?” Fans love to recruit. In the US say “soccer”.",
+  "status": "current",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“آپ کس کو سپورٹ کرتے ہیں؟” شناخت کا سوال ہے؛ مداح اپنے کلب کو “we” کہتے ہیں۔"
+ },
+ {
+  "id": "cu-028",
+  "day": 10,
+  "kind": "meme",
+  "title": "Reading irony online: /s, “sure” and “love that for you”",
+  "what": "Online there is no voice, so people mark sarcasm: “/s” at the end means “I am joking”. “Love that for you” can be sincere or mocking. Quoting something in mIxEd LeTtErS mocks it.",
+  "origin": "“/s” comes from forums and Reddit; the mixed-letter style spread with a mocking SpongeBob image in 2017.",
+  "lines": [
+   "Great, another Monday. /s",
+   "yOu CaN’t WeAr ThAt",
+   "Love that for you."
+  ],
+  "use": "Check three things: is it too positive, does it contradict the facts, is everyone else joking? Then it is probably irony.",
+  "react": "Unsure? “Wait, are you being serious?” or “I can’t tell if this is a joke.” Everyone asks this online.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "آخر میں “/s” یعنی طنز؛ بات حد سے زیادہ میٹھی یا حقائق کے الٹ ہو تو غالباً مذاق ہے۔"
+ },
+ {
+  "id": "cu-029",
+  "day": 10,
+  "kind": "trend",
+  "title": "GTA VI",
+  "what": "The most awaited game in years. For a long time “We got X before GTA 6” was a joke about anything that happened during the wait. Now people compare it with GTA V and share funny clips.",
+  "origin": "Released on 19 November 2026, thirteen years after GTA V (2013). It won Game of the Year at The Game Awards in December 2026.",
+  "lines": [
+   "We got a new pope before GTA 6.",
+   "Have you finished the story yet?",
+   "No spoilers, I’ve only just started."
+  ],
+  "use": "A sure topic with gamers this winter. The “before GTA 6” joke is now dated because the game is out.",
+  "react": "“I haven’t played it. Is it as good as people say?” Gamers love answering this. The game is for adults (violence, sex, swearing).",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "۱۳ سال بعد ۱۹ نومبر ۲۰۲۶ کو آنے والی گیم؛ “GTA 6 سے پہلے” والا مذاق اب پرانا ہو گیا۔"
+ },
+ {
+  "id": "cu-030",
+  "day": 10,
+  "kind": "rule",
+  "title": "Personal space and touch",
+  "what": "People usually stand about an arm’s length apart, leave an empty seat between strangers and do not touch while talking. Standing close can feel like pressure, even with a smile.",
+  "origin": "Distance norms differ between cultures; Northern Europe and North America tend to prefer more.",
+  "lines": [
+   "Do you mind if I sit here?",
+   "Are you a hugger?",
+   "Sorry, didn’t mean to crowd you."
+  ],
+  "use": "If someone steps back, do not step forward. Wait to see if they offer a hand, a hug or a nod. In an empty bus, do not sit right beside a stranger.",
+  "react": "“Are you a hugger or a handshake person?” It is friendly and solves the problem.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "تقریباً ایک بازو کا فاصلہ رکھیں؛ سامنے والا پیچھے ہٹے تو آگے نہ بڑھیں۔"
+ },
+ {
+  "id": "cu-031",
+  "day": 11,
+  "kind": "reference",
+  "title": "Game of Thrones: “Winter is coming”",
+  "what": "Literally a weather warning; really it means “hard times are on the way, so prepare”. The show is also shorthand for ruthless office politics and for an ending that disappointed fans.",
+  "origin": "HBO series (2011–2019) from George R.R. Martin’s novels. “Winter is coming” is the motto of the Stark family.",
+  "lines": [
+   "Winter is coming.",
+   "You know nothing, Jon Snow.",
+   "It’s like Game of Thrones in that office."
+  ],
+  "use": "Used for deadlines, exams and actual cold weather. Mentioning the final season usually starts a friendly complaint.",
+  "react": "“I heard the ending let everyone down. Is it still worth watching?” That question always gets an answer.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“سردی آ رہی ہے” یعنی مشکل وقت آنے والا ہے، تیاری کرو؛ دفتر کی سیاست کے لیے بھی اسی شو کا نام لیتے ہیں۔"
+ },
+ {
+  "id": "cu-032",
+  "day": 11,
+  "kind": "rule",
+  "title": "British code: “interesting”, “quite good”, “with respect”",
+  "what": "Many British people soften criticism so much that visitors miss it. “That’s an interesting idea” may mean “I doubt it”. “With respect” usually comes before disagreement. “I’m sure it’s my fault” can mean “it is yours”.",
+  "origin": "Indirect politeness: open conflict is seen as worse than being unclear.",
+  "lines": [
+   "That’s certainly one way to do it.",
+   "I might suggest a few small changes.",
+   "With respect, I don’t think that’s right.",
+   "Not to worry."
+  ],
+  "use": "Listen for “but”, “quite”, “a bit” and a flat voice. In British English “quite good” is often only “fairly good”; in American English it is stronger praise.",
+  "react": "“Would you change anything?” This invites the real opinion.",
+  "status": "classic",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“interesting” کا مطلب اکثر “مجھے شک ہے” ہوتا ہے؛ اصل رائے کے لیے پوچھیں: “Would you change anything?”"
+ },
+ {
+  "id": "cu-033",
+  "day": 11,
+  "kind": "texting",
+  "title": "Calling without a warning",
+  "what": "For many people under 35 an unexpected call means an emergency. They prefer a message first. It is not dislike: a call demands attention at once, while a text waits.",
+  "origin": "Smartphones made texting the normal channel and calls the exception.",
+  "lines": [
+   "Can I call you quickly?",
+   "Are you free for a call?",
+   "Everything OK? You called."
+  ],
+  "use": "Do call for emergencies, very bad news, or a long misunderstanding in text. Do not call five times in a row unless it is urgent.",
+  "react": "“Hey, free for a quick call? Nothing bad.” The last two words calm people.",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "اچانک کال ایمرجنسی لگتی ہے؛ پہلے لکھیں: “Free for a quick call? Nothing bad.”"
+ },
+ {
+  "id": "cu-034",
+  "day": 12,
+  "kind": "meme",
+  "title": "Shitposting and layers of irony",
+  "what": "Posting something stupid on purpose. Literally “bad posts”; the implied message is “I am not taking this seriously, and neither should you”. The worse the quality, the funnier.",
+  "origin": "Forum slang from the 2000s, common on Reddit, X and Discord.",
+  "lines": [
+   "It’s just a shitpost.",
+   "I’m only half joking.",
+   "Unironically, this is good."
+  ],
+  "use": "“Unironically” means “I know this sounds like a joke, but I mean it.” Do not correct facts in an obvious joke; it makes you the joke.",
+  "react": "“10/10, no notes.” (= perfect.) Or do nothing; a like is enough. The word is mildly rude, so not at work.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "جان بوجھ کر بے تکی پوسٹ؛ اسے سنجیدہ لے کر غلطیاں نہ نکالیں۔"
+ },
+ {
+  "id": "cu-035",
+  "day": 12,
+  "kind": "trend",
+  "title": "-maxxing",
+  "what": "Add “-maxxing” to any word to mean “doing it to the extreme to get the best result”. Sleepmaxxing = improving your sleep in every possible way. For small things it is a joke: “I’m soupmaxxing this winter.”",
+  "origin": "From gaming (“max out” a skill), then online looks forums. Dictionary.com’s Word of the Year for 2026 and in Merriam-Webster’s 2026 top ten.",
+  "lines": [
+   "I’m sleepmaxxing.",
+   "He’s looksmaxxing.",
+   "We’re savings-maxxing until March."
+  ],
+  "use": "The ironic use is safe. “Looksmaxxing” has a darker side: some forums push harmful advice and hatred of women.",
+  "react": "“What are we maxxing today?” Or about yourself: “I’m just studymaxxing for IELTS.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کسی کام کو آخری حد تک کرنا؛ نیند سے پڑھائی تک ہر لفظ کے ساتھ لگ جاتا ہے۔"
+ },
+ {
+  "id": "cu-036",
+  "day": 12,
+  "kind": "rule",
+  "title": "One “no” is a real no",
+  "what": "In Pakistan a guest may refuse food twice out of politeness and the host insists. In most English-speaking homes “No, thanks” is accepted the first time. A hungry guest who waits for a second offer may not get one.",
+  "origin": "Two forms of politeness: insisting shows generosity in one, respecting a choice shows it in the other.",
+  "lines": [
+   "Are you sure?",
+   "Help yourself.",
+   "No, I’m fine, honestly.",
+   "Go on, twist my arm."
+  ],
+  "use": "One “Are you sure?” is fine; the third offer becomes pressure. The same applies to invitations and help.",
+  "react": "If you want it, say yes at once: “Yes, please, that looks great.” “Twist my arm” is a playful yes.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "یہاں پہلی “نہیں” حتمی سمجھی جاتی ہے؛ بھوک ہو تو فوراً کہیں “Yes, please”۔"
+ },
+ {
+  "id": "cu-037",
+  "day": 13,
+  "kind": "reference",
+  "title": "Friends and The Office: the shared sitcom language",
+  "what": "Many people have watched these shows many times and quote them without explaining. “We were on a break” = I technically did nothing wrong. “That’s what she said” = turning an innocent sentence into a rude joke.",
+  "origin": "Friends (NBC, 1994–2004). The Office: UK original by Ricky Gervais and Stephen Merchant (2001–2003); US version (2005–2013).",
+  "lines": [
+   "We were on a break!",
+   "Pivot!",
+   "How you doin’?",
+   "He’s the Michael Scott of our team."
+  ],
+  "use": "“Pivot!” appears whenever furniture is moved. “Michael Scott” means a boss who tries too hard to be liked.",
+  "react": "“Is that from Friends?” is a safe guess. Or: “I’m a UK Office person” / “I’m more of a US Office person” if you have seen one.",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ان سِٹ کامز کے جملے لوگ بغیر بتائے بولتے ہیں؛ پوچھ لینا “Is that from Friends?” بالکل ٹھیک ہے۔"
+ },
+ {
+  "id": "cu-038",
+  "day": 13,
+  "kind": "rule",
+  "title": "Why everyone talks about the weather",
+  "what": "It is not about information. The weather is a neutral topic that says “I am friendly; we may talk”. You are expected to agree, not to argue.",
+  "origin": "Strongest in Britain, where the weather changes often, but used everywhere with strangers.",
+  "lines": [
+   "Lovely day, isn’t it?",
+   "Bit chilly today.",
+   "At least it’s not raining.",
+   "They say it’ll be nice at the weekend."
+  ],
+  "use": "At bus stops, in lifts, before meetings. The tag question (“isn’t it?”) asks you to join, not to answer yes or no.",
+  "react": "“It is! About time too.” (= we waited long enough.) Then add: “Any plans for the weekend?”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "موسم کی بات معلومات نہیں، دوستی کا دروازہ ہے؛ اتفاق کریں اور بات آگے بڑھائیں۔"
+ },
+ {
+  "id": "cu-039",
+  "day": 13,
+  "kind": "topic",
+  "title": "Dating apps",
+  "what": "You “match” when both people like each other’s profile. Related words: “ghosting” (disappearing without a word), “a situationship” (more than friends, but undefined), “the talking stage” (messages before dating), “red flag / green flag” (bad / good sign).",
+  "origin": "Tinder started in 2012. In 2026 many people say they are tired of swiping and prefer to meet in person.",
+  "lines": [
+   "We matched on Hinge.",
+   "He ghosted me.",
+   "That’s a red flag.",
+   "What are we?"
+  ],
+  "use": "Friends discuss it openly, and mostly to laugh. Do not ask a colleague about their dating life first.",
+  "react": "“I’m not on the apps myself, but I want the full story.” It is fine to say dating works differently in your family.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "ghosting اچانک غائب ہونا، situationship بے نام تعلق، red flag خطرے کی نشانی۔"
+ },
+ {
+  "id": "cu-040",
+  "day": 14,
+  "kind": "reference",
+  "title": "Marvel: the snap and “perfectly balanced”",
+  "what": "In the films the villain Thanos removes half of all life by snapping his fingers. So “he got snapped” or “Thanos-snapped” means something suddenly disappeared.",
+  "origin": "Avengers: Infinity War (2018) and Avengers: Endgame (2019).",
+  "lines": [
+   "Perfectly balanced, as all things should be.",
+   "Avengers, assemble!",
+   "I am inevitable.",
+   "Half the team got Thanos-snapped."
+  ],
+  "use": "“Perfectly balanced” is said when something is split exactly in two. “Assemble” calls a group together. New jokes follow every release; Avengers: Doomsday opened in December 2026.",
+  "react": "“Perfectly balanced” when you cut a pizza fairly. If lost: “I’ve lost track of the Marvel films. Which ones matter?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "تھانوس کی چٹکی سے آدھی دنیا غائب؛ اب کوئی چیز اچانک غائب ہو تو snapped کہتے ہیں۔"
+ },
+ {
+  "id": "cu-041",
+  "day": 14,
+  "kind": "meme",
+  "title": "Ratio, W and L",
+  "what": "You are “ratioed” when a reply gets more likes than your post, which means people disagree with you. “W” is a win, “L” is a loss: “take the L” = accept that you lost.",
+  "origin": "Twitter (now X) in the late 2010s; W and L come from sports results.",
+  "lines": [
+   "Ratio.",
+   "Huge W.",
+   "Take the L and move on.",
+   "W teacher."
+  ],
+  "use": "Used as adjectives too: “W friend” = great friend. Writing only “ratio” under a post is a challenge, slightly childish.",
+  "react": "If a friend teases you: “Fair, I’ll take the L.” Losing gracefully is itself a W.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "جواب کو پوسٹ سے زیادہ لائکس ملیں تو “ratio”؛ W جیت، L ہار۔"
+ },
+ {
+  "id": "cu-042",
+  "day": 14,
+  "kind": "humour",
+  "title": "Self-deprecation",
+  "what": "Laughing at your own small weaknesses makes others comfortable: “I can burn water.” It signals confidence, not low self-esteem, as long as the topic is small.",
+  "origin": "Very common in Britain and Australia; also normal in American comedy.",
+  "lines": [
+   "I’m useless before coffee.",
+   "My cooking is a health hazard.",
+   "Don’t worry, I’m also lost."
+  ],
+  "use": "Do not agree too strongly when others do it. In a job interview keep it to a minimum.",
+  "react": "Someone: “I’m terrible at this.” You: “You’re better than me, I got lost on the way here.”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "اپنی چھوٹی کمزوری پر ہنسنا اعتماد کی نشانی ہے؛ انٹرویو میں کم رکھیں۔"
+ },
+ {
+  "id": "cu-043",
+  "kind": "topic",
+  "title": "NBA basketball",
+  "what": "The top basketball league, and a source of fashion, memes and slang. “Clutch” = excellent under pressure. “GOAT” = greatest of all time; “Jordan or LeBron?” is an endless debate.",
+  "origin": "US league with 30 teams. The New York Knicks won in June 2026, their first title since 1973.",
+  "lines": [
+   "He’s clutch.",
+   "Who’s your GOAT?",
+   "That was a slam dunk.",
+   "The ball’s in your court."
+  ],
+  "use": "Many idioms come from it: “a slam dunk” is a sure success; “the ball’s in your court” means it is your turn to decide (this one is from tennis).",
+  "react": "“I only know the highlights. Jordan or LeBron?” Then sit back and listen.",
+  "status": "current",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“clutch” یعنی دباؤ میں بہترین؛ “جارڈن یا لیبرون؟” نہ ختم ہونے والی بحث۔"
+ },
+ {
+  "id": "cu-044",
+  "kind": "rule",
+  "title": "“Have you eaten?”",
+  "what": "In Urdu and Punjabi this question means “I care about you”. In English it usually sounds like the start of an invitation to eat. The listener may answer “No, why?” and wait for a plan.",
+  "origin": "Many Asian languages use food as a greeting; English uses “How are you?”.",
+  "lines": [
+   "Have you eaten?",
+   "Did you get home safe?",
+   "Let me know when you’re back."
+  ],
+  "use": "English has its own care phrases: “Text me when you get home” is one of the warmest.",
+  "react": "“Have you eaten? I’m making daal, come over.” Now it is a complete invitation.",
+  "status": "classic",
+  "region": "Pakistan, UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“کھانا کھایا؟” انگریزی میں دعوت لگتا ہے؛ فکر دکھانے کے لیے کہیں “Text me when you get home”۔"
+ },
+ {
+  "id": "cu-045",
+  "kind": "reference",
+  "title": "Shrek",
+  "what": "A green ogre who wants to be left alone in his swamp. “What are you doing in my swamp?!” is a joke for when someone enters your space. “Ogres are like onions” means a person has hidden layers.",
+  "origin": "DreamWorks film (2001). Adults who grew up with it turned it into one of the internet’s longest-running jokes.",
+  "lines": [
+   "What are you doing in my swamp?!",
+   "Ogres are like onions.",
+   "Shrek is love, Shrek is life."
+  ],
+  "use": "Quoted half seriously, half ironically: people pretend it is the greatest film ever made, and partly mean it.",
+  "react": "“Honestly, Shrek 2 is even better.” This is a very common opinion and will be met with approval.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "شریک پر مذاق میں حد سے زیادہ عقیدت دکھائی جاتی ہے؛ “میری دلدل میں کیا کر رہے ہو؟” یعنی میری جگہ سے نکلو۔"
+ },
+ {
+  "id": "cu-046",
+  "kind": "meme",
+  "title": "“Nobody:” / “Absolutely no one:”",
+  "what": "The empty line shows that nobody asked. Then the second line shows someone doing it anyway. It mocks behaviour that is unnecessary.",
+  "origin": "Spread on Twitter in 2018.",
+  "lines": [
+   "Nobody: / Absolutely nobody: / My uncle at 6 a.m.: *forwards 12 videos*"
+  ],
+  "use": "You can read it aloud as “Nobody asked, but…”. It is older now, so use it lightly.",
+  "react": "“Why is this my dad?” is a natural reply: “why is this X” means “this is exactly like X”.",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“کسی نے نہیں پوچھا، پھر بھی…” غیر ضروری حرکت کا مذاق۔"
+ },
+ {
+  "id": "cu-047",
+  "kind": "trend",
+  "title": "The new Harry Potter series",
+  "what": "HBO is telling the books again as a long series with new actors. People compare the cast with the films, and argue about whether it was needed.",
+  "origin": "Premiered on 25 December 2026 with two episodes; more follow in January and February 2027. Dominic McLaughlin plays Harry.",
+  "lines": [
+   "Is the new Harry better?",
+   "Did we need a remake?",
+   "The book did it better."
+  ],
+  "use": "Some people avoid the brand because of J.K. Rowling’s public views on transgender people. It can become a serious argument, so notice the mood.",
+  "react": "“I’m learning English with it, so I’m happy.” This is light and true.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ایچ بی او کی نئی سیریز ۲۵ دسمبر ۲۰۲۶ کو شروع ہوئی؛ پرانی فلموں سے موازنہ عام موضوع ہے۔"
+ },
+ {
+  "id": "cu-048",
+  "kind": "humour",
+  "title": "Deadpan",
+  "what": "Saying something absurd with a serious face and a flat voice. Nothing tells you it is a joke except the content. If the sentence cannot be true, it is probably deadpan.",
+  "origin": "“Pan” was old slang for face, so “deadpan” is a face with no expression. Common in British comedy.",
+  "lines": [
+   "Yes, I live here in the office. They feed me at noon.",
+   "I’m thrilled. This is my thrilled face."
+  ],
+  "use": "Watch for tiny signs: a pause, one raised eyebrow, other people looking down.",
+  "react": "Play along just as seriously: “And do they let you out at weekends?”",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سنجیدہ چہرے کے ساتھ ناممکن بات؛ جواب بھی اتنی ہی سنجیدگی سے دیں۔"
+ },
+ {
+  "id": "cu-049",
+  "kind": "texting",
+  "title": "How fast should you reply?",
+  "what": "There is no fixed rule. Logistics (“Where are you?”) need minutes; friendly chat can wait hours; a long emotional message deserves at least “Seen this, I’ll reply properly tonight.” Always answering in one second is fine, though some joke about it.",
+  "origin": "People carry phones all day, so silence feels like a choice even when it is not.",
+  "lines": [
+   "Sorry, just saw this!",
+   "Sorry for the slow reply.",
+   "No rush."
+  ],
+  "use": "“Just saw this” is often a polite small lie that everyone accepts. Try to match the other person’s speed.",
+  "react": "“Sorry for the late reply, mad week. How did it go?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "انتظامی بات فوراً، گپ شپ گھنٹوں میں؛ لمبے پیغام پر کم از کم “دیکھ لیا، رات کو لکھتا ہوں”۔"
+ },
+ {
+  "id": "cu-050",
+  "kind": "rule",
+  "title": "Queues are sacred",
+  "what": "Joining a queue anywhere except at the end (“pushing in”, US “cutting in line”) is seen as truly rude. People may only sigh loudly or say “There’s a queue”, which is strong criticism in British terms.",
+  "origin": "A symbol of fairness: everybody’s time is equal.",
+  "lines": [
+   "Are you in the queue?",
+   "The back of the queue is over there.",
+   "After you.",
+   "Sorry, were you next?"
+  ],
+  "use": "At a pub bar there is often no line, but everybody remembers who came first. Saying “They were before me” earns respect.",
+  "react": "“Sorry, I didn’t see the queue!” Then go to the end at once.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "قطار توڑنا واقعی بڑی بدتمیزی ہے؛ غلطی ہو تو فوراً معذرت کر کے آخر میں چلے جائیں۔"
+ },
+ {
+  "id": "cu-051",
+  "kind": "topic",
+  "title": "Formula 1",
+  "what": "Since the Netflix series Drive to Survive (2019), many people follow the drivers like characters in a drama. “Pole position” = first place at the start; “box, box” = come into the pits.",
+  "origin": "World championship since 1950. In 2026 Kimi Antonelli of Mercedes became the youngest champion ever, at 20.",
+  "lines": [
+   "Did you watch the race?",
+   "Box, box.",
+   "He’s in pole position for the job.",
+   "Simply lovely."
+  ],
+  "use": "You can discuss team radio, rivalries and strategy without knowing engines.",
+  "react": "“I got into it through Drive to Survive. Who’s your driver?” Say it only if it is true; if not: “Is it easy to start following?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "نیٹ فلکس کی سیریز نے F1 کو ڈرامے جیسا بنا دیا؛ پوچھیں “Who’s your driver?”"
+ },
+ {
+  "id": "cu-052",
+  "kind": "rule",
+  "title": "Dropping by without warning",
+  "what": "At home a surprise visit can be an honour. In Britain and America many people feel caught unprepared: the house is untidy, they have plans. An unexpected doorbell may even be ignored.",
+  "origin": "Home is treated as private space, and time as something to book.",
+  "lines": [
+   "Are you around this afternoon?",
+   "I was in the area, are you free?",
+   "Sorry, it’s not a great time."
+  ],
+  "use": "Neighbours in small places are often more relaxed. Close friends make their own rules.",
+  "react": "“I’m near your place, fancy a quick cup of tea? No problem if not.” The last sentence gives an easy way out.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "بغیر بتائے گھر جانا یہاں مشکل میں ڈال سکتا ہے؛ پہلے پیغام بھیجیں اور انکار کی گنجائش دیں۔"
+ },
+ {
+  "id": "cu-053",
+  "kind": "reference",
+  "title": "“The Simpsons predicted it”",
+  "what": "When a strange news story appears, people say the cartoon showed it years ago. “D’oh!” is what Homer says when he does something stupid.",
+  "origin": "Animated series, on US television since 1989. It has so many episodes that some jokes later match real life. Many viral “predictions” are edited fakes.",
+  "lines": [
+   "The Simpsons did it first.",
+   "D’oh!"
+  ],
+  "use": "Said with a smile after unusual news. It is not a serious claim.",
+  "react": "“Of course they did.” Or: “Is that a real episode or an edited one?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "عجیب خبر پر کہتے ہیں “سمپسنز نے پہلے ہی دکھا دیا تھا”؛ اکثر تصویریں جعلی ہوتی ہیں۔"
+ },
+ {
+  "id": "cu-054",
+  "kind": "meme",
+  "title": "Copypasta",
+  "what": "A block of text that people copy and paste as a joke, often dramatic, angry or absurd. Others recognise the first words; replying seriously shows you missed the joke.",
+  "origin": "“Copy-paste”, changed to sound like “pasta”; from 4chan in the 2000s. Famous one: the “Navy Seal” angry threat.",
+  "lines": [
+   "What did you just say about me…",
+   "Is this a copypasta?",
+   "New copypasta just dropped."
+  ],
+  "use": "On Reddit, Twitch chat and Discord. If a comment is strangely long and too dramatic, search for its first sentence.",
+  "react": "“This has to be a copypasta.” Or paste it back with one word changed.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "بار بار کاپی کیا جانے والا ڈرامائی متن؛ سنجیدہ جواب نہ دیں۔"
+ },
+ {
+  "id": "cu-055",
+  "kind": "trend",
+  "title": "Words of the year: “agency” and “human”",
+  "what": "Two dictionaries chose serious words because of AI. “Agency” is the power to decide and act for yourself; “high agency” praises people who act without waiting for permission. “Made by a human” is now a sign of quality.",
+  "origin": "Merriam-Webster chose “agency” and Cambridge chose “human” for 2026.",
+  "lines": [
+   "She’s very high-agency.",
+   "I want some agency over my own time.",
+   "Written by a human."
+  ],
+  "use": "“High agency” is start-up and LinkedIn language; it can sound like business jargon among friends.",
+  "react": "“What would your word of the year be?” It is a good December question for any group.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "agency یعنی اپنے فیصلے خود کرنے کی طاقت؛ human یعنی مشین نہیں، انسان کا بنایا ہوا۔"
+ },
+ {
+  "id": "cu-056",
+  "kind": "humour",
+  "title": "American sitcom humour",
+  "what": "Clear set-up, quick punchline, often with audience laughter: “That’s a great idea… said no one ever.” Characters are witty all the time and problems are solved in 22 minutes.",
+  "origin": "From I Love Lucy (1951) to Friends and Brooklyn Nine-Nine.",
+  "lines": [
+   "Said no one ever.",
+   "Too soon?",
+   "Awkward!",
+   "Smooth."
+  ],
+  "use": "“Smooth” is said when somebody does something clumsy; it means the opposite.",
+  "react": "When you drop something: “Nailed it.” (= I did it perfectly, meaning I did not.)",
+  "status": "classic",
+  "region": "US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "واضح تیاری اور فوری پنچ لائن؛ گرنے پر “Smooth” یا “Nailed it” الٹا مذاق ہے۔"
+ },
+ {
+  "id": "cu-057",
+  "kind": "texting",
+  "title": "Emoji that changed meaning",
+  "what": "💀 and 😭 mostly mean “this is so funny”. 🙂 can look fake or annoyed. 🙃 = “this is bad and I am smiling”. 🍑 and 🍆 are sexual. 🫶 is affection between friends.",
+  "origin": "Younger users moved away from 😂, which some now see as old-fashioned.",
+  "lines": [
+   "I’m dead 💀",
+   "Great, thanks 🙂",
+   "love you guys 🫶"
+  ],
+  "use": "Meaning depends on age: your manager’s 🙂 is probably only a smile. When in doubt, use words.",
+  "react": "If an emoji confuses you: “Is that a good skull or a bad skull?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "💀 اور 😭 یعنی “بہت مزاحیہ”؛ 🙂 کبھی طنز لگتا ہے؛ 🍑 اور 🍆 سے بچیں۔"
+ },
+ {
+  "id": "cu-058",
+  "kind": "topic",
+  "title": "Gym culture",
+  "what": "Words: “reps” (repetitions), “a PB / PR” (personal best / record), “leg day”, “gains” (muscle growth), “spot me” (stand near and help me), “rest day”. “Gym bro” is a friendly or mocking name for a man who talks only about training.",
+  "origin": "Moved from bodybuilding into everyday speech through social media.",
+  "lines": [
+   "Do you even lift?",
+   "Can you spot me?",
+   "Are you using this?",
+   "Never skip leg day."
+  ],
+  "use": "Etiquette: wipe the machine, put weights back, do not film strangers, do not give advice unless asked.",
+  "react": "“How many sets have you got left?” = polite way to ask for the machine.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "جم کی زبان: PB ذاتی ریکارڈ، spot me یعنی مدد کے لیے کھڑے رہو؛ بن مانگے مشورہ نہ دیں۔"
+ },
+ {
+  "id": "cu-059",
+  "kind": "rule",
+  "title": "“Where are you from?”",
+  "what": "To you it may be friendly curiosity. To a British or American person of colour, “No, where are you really from?” can sound like “You do not belong here”. The first question may be fine; insisting is the problem.",
+  "origin": "Many people have been asked this all their lives in the country where they were born.",
+  "lines": [
+   "Whereabouts are you from?",
+   "Did you grow up round here?",
+   "I’m from Lahore originally, but I live in…"
+  ],
+  "use": "Let people offer their background. “Did you grow up here?” is softer because it accepts any answer.",
+  "react": "When you are asked: “I’m from Pakistan, near Lahore. Have you ever tried proper biryani?” Use your own city.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“اصل میں کہاں سے ہو؟” پر اصرار تکلیف دہ ہے؛ نرم سوال: “Did you grow up round here?”"
+ },
+ {
+  "id": "cu-060",
+  "kind": "reference",
+  "title": "Mean Girls",
+  "what": "A comedy about school social groups. “You can’t sit with us” is a joking way to exclude someone; “Stop trying to make fetch happen” means “your new word or idea will never become popular”.",
+  "origin": "Film written by Tina Fey (2004), later a stage musical and a 2024 film.",
+  "lines": [
+   "On Wednesdays we wear pink.",
+   "Stop trying to make fetch happen.",
+   "It’s October 3rd."
+  ],
+  "use": "Posted every 3 October (a date mentioned in the film) and when a colleague pushes a word nobody else uses.",
+  "react": "“So fetch.” Said flatly, it shows you understand the joke.",
+  "status": "classic",
+  "region": "US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“fetch” چلانے کی کوشش بند کرو = تمہارا نیا لفظ یا خیال کبھی مقبول نہیں ہوگا۔"
+ },
+ {
+  "id": "cu-061",
+  "kind": "meme",
+  "title": "Labelled-picture memes",
+  "what": "A picture shows a relationship and labels change what it is about. Distracted Boyfriend = I am ignoring what I have for something new. Drake = I reject this, I prefer that. Two Buttons = I cannot choose.",
+  "origin": "Distracted Boyfriend is a stock photo by Antonio Guillem that spread in 2017; the Drake images are from the “Hotline Bling” video (2015).",
+  "lines": [
+   "Me / my deadline / a new series",
+   "This is me with my unread books."
+  ],
+  "use": "Read the roles first, then the labels. The picture gives the grammar; the words give the topic.",
+  "react": "“The accuracy.” One noun phrase like this means “this is so accurate”.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پہلے تصویر میں کرداروں کا رشتہ دیکھیں، پھر لیبل پڑھیں؛ مذاق سمجھ آ جائے گا۔"
+ },
+ {
+  "id": "cu-062",
+  "kind": "trend",
+  "title": "“Clanker”: insults for robots",
+  "what": "A joke insult for robots and AI systems. The humour is in treating machines as a hated group in an old film.",
+  "origin": "From Star Wars, where soldiers use it for battle droids; it became popular online in 2025 and is still used in 2026.",
+  "lines": [
+   "Get this clanker off my phone.",
+   "I’m not talking to a clanker."
+  ],
+  "use": "Said when a chatbot replaces customer service. Some jokes built on it copy real racist language, so do not follow those.",
+  "react": "“I just want to speak to a human.” Everyone will agree.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "روبوٹ اور اے آئی کے لیے مزاحیہ گالی؛ نسل پرستی کی نقل والے لطیفوں سے دور رہیں۔"
+ },
+ {
+  "id": "cu-063",
+  "kind": "humour",
+  "title": "Dark humour and “too soon”",
+  "what": "Jokes about death, illness or disaster. People use them to cope with fear. Whether they are acceptable depends on who tells them, to whom, and how recent the event is. “Too soon?” checks that.",
+  "origin": "Often linked with doctors, soldiers and other people in hard jobs.",
+  "lines": [
+   "Too soon?",
+   "That’s dark.",
+   "I’m going to hell for laughing at that."
+  ],
+  "use": "A person may joke about their own tragedy; you should not start it. Avoid it at work and with people you hardly know.",
+  "react": "If you do not like it: “Ooh, that’s dark.” It is light but shows a limit.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "موت یا سانحے پر مذاق صرف قریبی لوگوں میں؛ “That’s dark” کہہ کر حد دکھا سکتے ہیں۔"
+ },
+ {
+  "id": "cu-064",
+  "kind": "rule",
+  "title": "Softeners: “could”, “just”, “a bit”",
+  "what": "“Give me the file” sounds like an order even with a polite voice. “Could you send me the file when you get a chance?” gives the other person freedom. Longer usually means more polite.",
+  "origin": "English has no polite form of “you” like آپ, so politeness sits in the verbs and small words.",
+  "lines": [
+   "Could you possibly…?",
+   "I was just wondering if…",
+   "Would you mind closing the door?",
+   "I’ll have the soup, please."
+  ],
+  "use": "“Would you mind…?” is answered with “Not at all” when you agree. “I want…” in a shop sounds childish; use “Could I get…?”.",
+  "react": "“Could I get a tea, please?” – “Thanks so much.” Use “please” and “thanks” more often than feels necessary.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "انگریزی میں “آپ” نہیں، اس لیے ادب could، would اور just میں چھپا ہوتا ہے۔"
+ },
+ {
+  "id": "cu-065",
+  "kind": "texting",
+  "title": "The thumbs-up problem",
+  "what": "👍 can mean “done, agreed” or “I have nothing to say to you”. Older users and offices use it as a neutral yes. Some younger people read it as cold or sarcastic after a warm message.",
+  "origin": "Reactions replaced short replies, so the choice of reaction started to carry tone.",
+  "lines": [
+   "👍",
+   "Sounds good!",
+   "Perfect, see you then."
+  ],
+  "use": "For plans at work it is excellent, because it avoids extra messages. For a friend’s good news it is too little.",
+  "react": "Good news needs words: “Yesss, congratulations!”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دفتر میں 👍 ٹھیک ہے؛ دوست کی خوشی پر صرف 👍 سرد لگتا ہے۔"
+ },
+ {
+  "id": "cu-066",
+  "kind": "topic",
+  "title": "Gaming",
+  "what": "“Do you play anything?” is a normal question for adults. Words from games are everywhere: “grind” (repeat hard work), “nerf” (make weaker), “OP” (too powerful), “lag” (delay), “GG” (good game, or “it’s over”).",
+  "origin": "Games are a bigger business than cinema by revenue. GTA VI dominates talk at the end of 2026.",
+  "lines": [
+   "What are you playing at the moment?",
+   "GG.",
+   "That’s so OP.",
+   "I’m still grinding."
+  ],
+  "use": "“GG” after a match is a handshake. Said when something fails, it means “it’s finished”. OP on Reddit means something else (original poster).",
+  "react": "“I mostly play on my phone, does that count?” It is honest and gets a smile.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "گیم کے لفظ عام زبان میں: grind مسلسل محنت، nerf کمزور کرنا، GG اچھا کھیلا یا “ختم”۔"
+ },
+ {
+  "id": "cu-067",
+  "kind": "rule",
+  "title": "Not drinking, and asking about halal food",
+  "what": "You owe nobody a long explanation. A short, relaxed answer is accepted almost everywhere; nervousness makes it a bigger topic than it is. Hosts usually want to know food limits in advance.",
+  "origin": "Many people avoid alcohol for health, sport, faith or taste, and this has become more common.",
+  "lines": [
+   "I don’t drink, but I’ll have a Coke.",
+   "Is the chicken halal?",
+   "I’m vegetarian when I eat out.",
+   "Do you have a non-alcoholic option?"
+  ],
+  "use": "You can join a pub evening with a soft drink, or suggest coffee or food if you prefer not to go. Both are fine.",
+  "react": "“I don’t drink, thanks, but I’d love a lemonade.” If someone presses: “Never have. Whose turn is it to order?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لمبی وضاحت ضروری نہیں: “I don’t drink, thanks, but I’d love a lemonade.”"
+ },
+ {
+  "id": "cu-068",
+  "kind": "reference",
+  "title": "Orwell: Big Brother and “1984”",
+  "what": "“Big Brother is watching you” means the state or a company is spying on you. “Orwellian” describes language or rules that control people while pretending to help.",
+  "origin": "George Orwell’s novel Nineteen Eighty-Four (1949). “Some animals are more equal than others” is from his Animal Farm (1945).",
+  "lines": [
+   "It’s a bit Big Brother, isn’t it?",
+   "That’s Orwellian.",
+   "Literally 1984."
+  ],
+  "use": "Serious in politics. “Literally 1984” is a sarcastic meme for a tiny rule, such as being told to go to bed.",
+  "react": "Serious: “Yes, it does feel like surveillance.” Joking: “Literally 1984.” Big Brother is also a reality TV show, named after the book.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“بگ برادر” یعنی ہر وقت نگرانی؛ چھوٹی سی پابندی پر “Literally 1984” طنزیہ مذاق ہے۔"
+ },
+ {
+  "id": "cu-069",
+  "kind": "meme",
+  "title": "“This is fine”",
+  "what": "A dog sits in a burning room, drinks coffee and says “This is fine.” It means the opposite: everything is terrible and I am pretending not to notice.",
+  "origin": "From KC Green’s webcomic Gunshow (2013).",
+  "lines": [
+   "This is fine.",
+   "Everything’s fine. Totally fine."
+  ],
+  "use": "Perfect for exams, work chaos and bad news. A flat, calm voice makes it work.",
+  "react": "“Do you need help or just a coffee?” It answers both the joke and the real stress.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "آگ لگی ہے اور کہہ رہا ہے “سب ٹھیک ہے”، یعنی کچھ بھی ٹھیک نہیں۔"
+ },
+ {
+  "id": "cu-070",
+  "kind": "trend",
+  "title": "“She had no idea they was gonna play in her face”",
+  "what": "To “play in someone’s face” is to disrespect or deceive them openly. The meme shows an innocent-looking person just before that happens: “Poor thing, she trusted them.”",
+  "origin": "A picture of a background fish from a 1999 SpongeBob episode, March 2026. “Play in my face” and “they was” come from African American English.",
+  "lines": [
+   "Stop playing in my face.",
+   "She had no idea they was gonna play in her face."
+  ],
+  "use": "Quoted with pictures of your own hopeful self before a bad day. Quote it as a meme; do not copy the dialect as a joke about Black speakers.",
+  "react": "“Me, five minutes before the exam.”",
+  "status": "current",
+  "region": "US, global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "play in my face یعنی منہ پر دھوکا یا بے عزتی؛ میم معصومیت کے آخری لمحے پر ہے۔"
+ },
+ {
+  "id": "cu-071",
+  "kind": "humour",
+  "title": "Puns and dad jokes",
+  "what": "A pun uses two meanings or two similar sounds. A “dad joke” is a simple pun so bad that the audience groans, and the groan is the success. “I’m hungry.” “Hi Hungry, I’m Dad.”",
+  "origin": "English has many words that sound alike, so puns fill newspapers and shop names.",
+  "lines": [
+   "I’m reading a book about anti-gravity. I can’t put it down.",
+   "Pun intended.",
+   "No pun intended."
+  ],
+  "use": "“No pun intended” usually points to the pun. They are also excellent vocabulary practice.",
+  "react": "Groan: “That’s terrible. I love it.” Or: “Get out.” (= a joke, not a real order.)",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لفظوں کے دوہرے معنی والا لطیفہ؛ لوگ کراہیں تو سمجھیں کامیاب رہا۔"
+ },
+ {
+  "id": "cu-072",
+  "kind": "topic",
+  "title": "Coffee and ordering it",
+  "what": "A “flat white” is small, strong and milky; a “latte” has more milk; an “Americano” is espresso with hot water. “Shall we get a coffee?” is about talking, so tea or water is fine.",
+  "origin": "Italian names, with Australian and New Zealand influence (both claim the flat white).",
+  "lines": [
+   "Can I get a flat white, please?",
+   "To have in or take away?",
+   "Oat milk, please.",
+   "I can’t function without coffee."
+  ],
+  "use": "British “take away” = American “to go”. Jokes about caffeine addiction are a safe office topic; matcha is the fashionable alternative.",
+  "react": "“I’m more of a tea person. What do you recommend?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کافی کی دعوت اصل میں بات چیت کی دعوت ہے؛ چائے لینا بھی بالکل ٹھیک ہے۔"
+ },
+ {
+  "id": "cu-073",
+  "kind": "rule",
+  "title": "Handshakes and greetings between men and women",
+  "what": "Many people offer a hand to everyone. Some Muslims prefer not to shake hands with the other sex. Either is manageable: the misunderstanding comes from silence, not from the choice itself.",
+  "origin": "Different ideas of respect: equal treatment on one side, modesty on the other.",
+  "lines": [
+   "Lovely to meet you.",
+   "I don’t shake hands, but it’s great to meet you.",
+   "I’m more of a waver."
+  ],
+  "use": "Hand on the heart plus a smile and eye contact works well. Say it before the other hand is left in the air.",
+  "react": "“I don’t shake hands for religious reasons, but it’s really good to meet you.”",
+  "status": "classic",
+  "region": "UK, US, Pakistan",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ہاتھ نہ ملانا چاہیں تو دل پر ہاتھ رکھ کر مسکرائیں اور بتا دیں؛ خاموشی غلط فہمی پیدا کرتی ہے۔"
+ },
+ {
+  "id": "cu-074",
+  "kind": "texting",
+  "title": "Group-chat manners",
+  "what": "A group chat is a shared room. Do not have a two-person conversation there, do not add people without asking, and answer polls. Muting is normal and private; leaving can look dramatic, so say why.",
+  "origin": "Every group has a “main” chat and often smaller side chats.",
+  "lines": [
+   "Taking this to DMs.",
+   "Can everyone vote by tonight?",
+   "Leaving this group as I’ve moved, but keep in touch!"
+  ],
+  "use": "One clear message beats ten short ones. At night, wait until morning unless it is urgent. Do not share screenshots of the group elsewhere.",
+  "react": "“Catching up on 200 messages. Can someone give me the short version?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "گروپ میں دو لوگوں کی ذاتی گفتگو نہ کریں، بغیر پوچھے کسی کو شامل نہ کریں، سکرین شاٹ باہر نہ بھیجیں۔"
+ },
+ {
+  "id": "cu-075",
+  "kind": "rule",
+  "title": "American friendliness and directness",
+  "what": "Americans often smile at strangers, use first names at once and say “awesome!” easily. This warmth is real but does not mean deep friendship. At work, requests and opinions may be more direct than in Britain.",
+  "origin": "Styles differ by region and person; this is a tendency, not a rule.",
+  "lines": [
+   "Hey, how’s it going?",
+   "I love that!",
+   "Let me be upfront with you.",
+   "Have a good one!"
+  ],
+  "use": "“I love it” may mean “it is good”. Selling your own strengths is normal in an interview; in Britain the same words can sound like boasting.",
+  "react": "Match the energy: “Doing great, how about you?” To “Have a good one”: “You too!”",
+  "status": "classic",
+  "region": "US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "امریکی گرم جوشی سچی ہے مگر فوراً گہری دوستی نہیں؛ بات زیادہ سیدھی کرتے ہیں۔"
+ },
+ {
+  "id": "cu-076",
+  "kind": "reference",
+  "title": "“That’s so Black Mirror”",
+  "what": "It means: this technology is real, but it feels like a frightening story about the near future.",
+  "origin": "Black Mirror, Charlie Brooker’s British series (since 2011). The “black mirror” is a phone or TV screen when it is switched off.",
+  "lines": [
+   "This is straight out of Black Mirror.",
+   "We’re living in a Black Mirror episode."
+  ],
+  "use": "Used for robots, face recognition, AI versions of dead relatives and social credit scores.",
+  "react": "“It really is. Would you use it, though?” This keeps the conversation going.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ایسی ٹیکنالوجی جو حقیقی ہو مگر ڈراؤنی لگے، اسے “بلیک مرر” جیسا کہتے ہیں۔"
+ },
+ {
+  "id": "cu-077",
+  "kind": "meme",
+  "title": "Greentext: “>be me”",
+  "what": "A story told in very short lines without “I”: “>be me, >19, >first day at work”. The style is flat on purpose, and the ending is usually an embarrassing failure.",
+  "origin": "4chan, where lines beginning with “>” turn green.",
+  "lines": [
+   ">be me",
+   ">mfw",
+   "inb4 someone corrects my grammar"
+  ],
+  "use": "“mfw” = my face when. “inb4” = I say this before someone else does. Many stories are invented, and 4chan itself has a lot of hateful content; screenshots elsewhere are enough.",
+  "react": "“Fake, but I laughed.” It is the classic answer.",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "چھوٹی چھوٹی سطروں میں سنائی گئی کہانی، انجام اکثر شرمندگی؛ زیادہ تر من گھڑت۔"
+ },
+ {
+  "id": "cu-078",
+  "kind": "trend",
+  "title": "The rising saxophones",
+  "what": "A tense saxophone sound gets louder while a video shows something about to go wrong: a full tray, a cat near a glass. The sound tells you “disaster is coming”.",
+  "origin": "A sound from the film Boyz n the Hood (1991), among the most used audio for mishap videos in 2026.",
+  "lines": [
+   "The saxophones are getting louder.",
+   "I can hear the saxophones."
+  ],
+  "use": "You can say the line in real life when a friend carries too many cups.",
+  "react": "“Cue the saxophones.” (= start the music now.)",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سیکسوفون کی بڑھتی آواز = اب کچھ گڑبڑ ہونے والی ہے۔"
+ },
+ {
+  "id": "cu-079",
+  "kind": "humour",
+  "title": "Roasting",
+  "what": "A roast is a series of exaggerated insults that the target has agreed to. It is an honour in a strange form. Without agreement it is only public humiliation.",
+  "origin": "American comedy clubs and TV roasts; online, people ask strangers to “roast me”.",
+  "lines": [
+   "Roast me.",
+   "He got roasted.",
+   "Emotional damage!"
+  ],
+  "use": "Keep off body, family, religion and money troubles. End with something kind.",
+  "react": "“Ouch. I need a minute.” Or “I walked in here with confidence and now it’s gone.”",
+  "status": "current",
+  "region": "US, global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "رضامندی سے کی گئی مبالغہ آمیز چھیڑ؛ جسم، خاندان اور مذہب پر نہیں۔"
+ },
+ {
+  "id": "cu-080",
+  "kind": "topic",
+  "title": "Travel talk",
+  "what": "People collect stories, not only places. “Off the beaten track” = away from tourists; “a tourist trap” = expensive and crowded; “staycation” = holiday at home; “gap year” = a year of travel or work around university.",
+  "origin": "Cheap flights and social media made travel a standard get-to-know-you topic.",
+  "lines": [
+   "Been anywhere nice?",
+   "It’s on my bucket list.",
+   "It’s a bit of a tourist trap.",
+   "The jet lag was brutal."
+  ],
+  "use": "Not everyone can get visas or afford trips. You can turn this into a story without complaint.",
+  "react": "“Not yet, but the north of Pakistan is unreal. Hunza looks like a film set. You’d love it.”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سفر کی باتیں تعارف کا آسان راستہ ہیں؛ ہنزہ اور شمالی علاقوں کی کہانی تیار رکھیں۔"
+ },
+ {
+  "id": "cu-081",
+  "kind": "rule",
+  "title": "Living with parents, moving out",
+  "what": "In Pakistan living with parents as an adult is normal and caring. In Britain and America moving out has been a sign of independence, though high rents mean many adults now stay or return.",
+  "origin": "Neither is better: one values togetherness, the other self-reliance.",
+  "lines": [
+   "Do you live on your own?",
+   "I’ve moved back in with my parents.",
+   "We’re a joint family."
+  ],
+  "use": "“Joint family” is a South Asian term; explain it: “three generations in one house”. Do not ask why someone’s parents are in a care home.",
+  "react": "“I live with my family, there are seven of us. It’s loud, but I never cook alone.” Use your own details.",
+  "status": "classic",
+  "region": "Pakistan, UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "والدین کے ساتھ رہنا ہمارے ہاں معمول ہے؛ joint family کی وضاحت کریں: “three generations in one house”۔"
+ },
+ {
+  "id": "cu-082",
+  "kind": "texting",
+  "title": "Why “K” hurts",
+  "what": "“K” is the shortest possible answer, so it says “I do not want to spend energy on you”. “Ok” is neutral, “okay!” is friendly, “kk” is light and quick.",
+  "origin": "Because typing is easy, very short replies look intentional.",
+  "lines": [
+   "K.",
+   "kk",
+   "okay cool",
+   "noted"
+  ],
+  "use": "“Noted” from a boss is neutral; from a friend it is often a joke or annoyance.",
+  "react": "To an angry “K”: “Did I say something wrong?” Asking once is enough.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“K” سرد مہری ہے؛ “okay!” یا “kk” دوستانہ۔"
+ },
+ {
+  "id": "cu-083",
+  "kind": "reference",
+  "title": "Space quotes: “Houston, we have a problem”",
+  "what": "A calm way to announce trouble. The calmness is the joke when the trouble is small. “One small step” is adapted for any first try.",
+  "origin": "Apollo 13 (1970): the real words were “Houston, we’ve had a problem”; the 1995 film changed them. Neil Armstrong’s “one small step for man” was in 1969.",
+  "lines": [
+   "Houston, we have a problem.",
+   "One small step for man, one giant leap for my cooking.",
+   "It’s not rocket science."
+  ],
+  "use": "In meetings when a screen fails; among friends when the pizza burns.",
+  "react": "“Copy that. What’s broken?”",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پریشانی کا پُرسکون اعلان؛ چھوٹے مسئلے پر بولیں تو یہی سکون مذاق بن جاتا ہے۔"
+ },
+ {
+  "id": "cu-084",
+  "kind": "meme",
+  "title": "Wojak, Chad and “you’re the soyjak”",
+  "what": "Simple drawings stand for types of people. The Wojak is a sad, ordinary man; the “Chad” is calm and confident; the “soyjak” is over-excited or angry. To draw your opponent as the soyjak says “I win” without an argument.",
+  "origin": "Wojak appeared around 2010; the “Yes Chad” face spread around 2020.",
+  "lines": [
+   "Yes.",
+   "Chad move.",
+   "I’ve already drawn you as the soyjak."
+  ],
+  "use": "“Chad” can praise anyone who does something simple and confident: “Chad move, leaving at 5.”",
+  "react": "“Chad move.” Said as praise, it is friendly.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "چہرے انسانوں کی قسمیں ہیں؛ Chad پُراعتماد، soyjak جذباتی۔"
+ },
+ {
+  "id": "cu-085",
+  "kind": "trend",
+  "title": "“Sitting down for the documentary”",
+  "what": "People film themselves as if a Netflix documentary were interviewing them about a tiny problem: adjusting the microphone, sighing, looking away. The seriousness is the joke.",
+  "origin": "A 2026 TikTok trend that copies the opening of true-crime documentaries.",
+  "lines": [
+   "When the documentary asks about the group project.",
+   "So… it was a normal Tuesday."
+  ],
+  "use": "It is a way to tell a small story dramatically. True-crime shows are also a normal topic of their own.",
+  "react": "“I would watch all six episodes of this.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "معمولی مسئلے پر ایسے بولنا جیسے نیٹ فلکس کی دستاویزی فلم بن رہی ہو۔"
+ },
+ {
+  "id": "cu-086",
+  "kind": "humour",
+  "title": "“That’s what she said”",
+  "what": "Said after an innocent sentence that could sound sexual, for example “It’s too big to fit”. The joke is only in the second meaning. The older British form is “…said the actress to the bishop”.",
+  "origin": "Older than The Office, but Michael Scott made it famous in the US version.",
+  "lines": [
+   "That’s what she said.",
+   "Phrasing!"
+  ],
+  "use": "Close friends only. At work it can count as harassment, and the character is a bad boss for exactly that reason.",
+  "react": "A tired “Really?” or “Walked into that one.” You never have to laugh.",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "معصوم جملے کو ذو معنی بنا دینا؛ صرف قریبی دوستوں میں، دفتر میں ہرگز نہیں۔"
+ },
+ {
+  "id": "cu-087",
+  "kind": "topic",
+  "title": "University life",
+  "what": "UK: “uni”, “halls” (student rooms), “freshers’ week” (first week), “a first / a 2:1” (top grades), “seminar”. US: “college”, “dorm”, “freshman, sophomore, junior, senior”, “GPA”, “major”.",
+  "origin": "Two systems with different words for the same things.",
+  "lines": [
+   "What did you study?",
+   "Where did you go to uni?",
+   "I pulled an all-nighter.",
+   "I’m so behind on my reading."
+  ],
+  "use": "In the UK “school” usually means before 18; Americans say “school” for university too. “I’m behind” is said by everybody, even good students.",
+  "react": "“I studied in Pakistan. How about you, where did you go?”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "برطانیہ میں uni اور halls، امریکہ میں college اور dorm؛ all-nighter یعنی ساری رات پڑھنا۔"
+ },
+ {
+  "id": "cu-088",
+  "kind": "rule",
+  "title": "“Inshallah”, “I’ll try” and clear answers",
+  "what": "“Inshallah” can be a sincere promise, a hope, or a soft no. English listeners hear “maybe”. “I’ll try my best” also sounds weak if they are planning around you. They prefer an honest no today to silence tomorrow.",
+  "origin": "Indirect answers protect feelings; direct answers protect plans.",
+  "lines": [
+   "I’ll be there.",
+   "I can’t make it, sorry.",
+   "I’m 90% sure, I’ll confirm by six.",
+   "Is that a yes?"
+  ],
+  "use": "Many people now know the word inshallah and may joke with it. You can say it and add a clear answer.",
+  "react": "“Yes, I’ll be there at six, inshallah.” Clear time first, blessing after.",
+  "status": "classic",
+  "region": "Pakistan, UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“ان شاء اللہ” کے ساتھ واضح جواب بھی دیں: “Yes, I’ll be there at six, inshallah.”"
+ },
+ {
+  "id": "cu-089",
+  "kind": "rule",
+  "title": "Rounds in the pub",
+  "what": "In a “round” one person buys drinks for the whole group, then the next person does. Leaving before your turn looks mean. It works the same with soft drinks and coffee.",
+  "origin": "British, Irish and Australian custom.",
+  "lines": [
+   "Whose round is it?",
+   "It’s my round.",
+   "What are you having?",
+   "Just a Coke for me, thanks."
+  ],
+  "use": "If you do not drink, you can still join, or say early that you will buy your own. Nobody should press you.",
+  "react": "“My round. What’s everyone having?” Or: “I’m only staying for one, so I’ll get my own, thanks.”",
+  "status": "classic",
+  "region": "UK, Ireland, Australia",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "باری باری سب کے لیے مشروب خریدنا؛ سافٹ ڈرنک لیں تب بھی اپنی باری یاد رکھیں۔"
+ },
+ {
+  "id": "cu-090",
+  "kind": "texting",
+  "title": "Do not just say “Hi”",
+  "what": "At work, “Hi” with nothing after it makes the other person wait and worry. Write greeting + reason in one message, so they can answer when they are free.",
+  "origin": "Office chat etiquette; there are even web pages explaining it that people put in their profile.",
+  "lines": [
+   "Hi Sam, quick question about the invoice: …",
+   "Hi! No rush, but could you…"
+  ],
+  "use": "The same goes for “Can I ask you something?” Just ask. With friends, a lone “hey” is fine but gives them nothing to answer.",
+  "react": "“Hey! What’s up?” invites them to come to the point politely.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "صرف “Hi” لکھ کر نہ رکیں؛ سلام اور کام ایک ہی پیغام میں لکھیں۔"
+ },
+ {
+  "id": "cu-091",
+  "kind": "reference",
+  "title": "Advert lines everyone knows",
+  "what": "Slogans leave the advert and become normal speech. “Should’ve gone to Specsavers” means “you didn’t see something obvious”. “It does exactly what it says on the tin” means “it is simple and honest”.",
+  "origin": "UK: Specsavers opticians and Ronseal wood products. Global: Nike’s “Just do it” (1988) and Red Bull’s “gives you wings”.",
+  "lines": [
+   "Should’ve gone to Specsavers.",
+   "It does what it says on the tin.",
+   "Because you’re worth it."
+  ],
+  "use": "Shouted at referees and at friends who walk past the thing they are looking for. The first two are very British.",
+  "react": "If it is said to you: “Yeah, yeah, very funny.” It is gentle teasing.",
+  "status": "classic",
+  "region": "UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "اشتہاروں کے جملے محاورہ بن گئے؛ “Specsavers جانا چاہیے تھا” یعنی سامنے کی چیز نظر نہیں آئی۔"
+ },
+ {
+  "id": "cu-092",
+  "kind": "meme",
+  "title": "Brain rot",
+  "what": "Content so silly and repetitive that it feels as if your brain is melting. People use it proudly about themselves: “my humour is brain rot”. It covers “skibidi”, “Ohio” (= weird) and AI-made absurd videos.",
+  "origin": "“Brain rot” was Oxford’s Word of the Year for 2024.",
+  "lines": [
+   "This is pure brain rot.",
+   "I have brain rot.",
+   "Only in Ohio."
+  ],
+  "use": "It is mainly for younger teenagers. Adults say it to laugh at their own screen time.",
+  "react": "“I need to put my phone down.” Or “I hate that I understood this.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "بے معنی ویڈیوز جن سے لگے دماغ گھل رہا ہے؛ لوگ اپنے فون کی عادت پر ہنستے ہیں۔"
+ },
+ {
+  "id": "cu-093",
+  "kind": "trend",
+  "title": "“2026 is the new 2016”",
+  "what": "People posted ten-year-old photos and brought back 2016 music, filters and the bottle-flip challenge. It is less about 2016 than about missing a simpler internet.",
+  "origin": "The phrase spread in December 2025 and peaked in January 2026.",
+  "lines": [
+   "2026 is the new 2016.",
+   "Take me back.",
+   "What were you doing in 2016?"
+  ],
+  "use": "By December 2026 the trend itself is over, but nostalgia is always a good topic.",
+  "react": "“In 2016 I was still at school and obsessed with cricket.” Use your own true detail.",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "۲۰۱۶ کی تصویروں اور گانوں کی یاد؛ اصل میں سادہ دور کی یاد۔"
+ },
+ {
+  "id": "cu-094",
+  "kind": "humour",
+  "title": "“Taking the mickey”",
+  "what": "To tease or mock someone. “Are you taking the mickey?” can be friendly (you are joking) or angry (you are using me unfairly, for example with a silly price). “Taking the piss” is the stronger, ruder form.",
+  "origin": "British slang, twentieth century.",
+  "lines": [
+   "Are you taking the mickey?",
+   "Nine pounds for a sandwich? They’re taking the piss.",
+   "I’m only winding you up."
+  ],
+  "use": "“Winding someone up” = making them believe something false for fun, or annoying them on purpose.",
+  "react": "“You’re winding me up!” is a good answer to a story you do not believe. Americans say “You’re kidding.”",
+  "status": "current",
+  "region": "UK, Ireland",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "مذاق اڑانا یا ناجائز فائدہ اٹھانا؛ “You’re winding me up!” یعنی “مذاق کر رہے ہو!”"
+ },
+ {
+  "id": "cu-095",
+  "kind": "topic",
+  "title": "Office life",
+  "what": "Phrases with two levels: “Let’s take this offline” (discuss it later, privately), “I’ll circle back” (I will answer later), “quick win”, “bandwidth” (free time). People also joke about this language.",
+  "origin": "American business English; joked about in series such as The Office and Severance.",
+  "lines": [
+   "This meeting could have been an email.",
+   "Do you have the bandwidth?",
+   "Is it Friday yet?",
+   "Work-life balance."
+  ],
+  "use": "“This meeting could have been an email” = it wasted time. Say it to a friend, not in the meeting.",
+  "react": "To “How’s work?”: “Busy, but good busy.” It is positive and closes the topic if you wish.",
+  "status": "current",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“This meeting could have been an email” یعنی میٹنگ وقت کا ضیاع تھی۔"
+ },
+ {
+  "id": "cu-096",
+  "kind": "rule",
+  "title": "Affection between male friends",
+  "what": "In Pakistan men may walk with an arm around a friend or hold hands as simple friendship. In Britain or the USA, many people would read hand-holding as a romantic couple. A short hug or a pat on the back is the usual form.",
+  "origin": "The same action carries different messages; there is nothing wrong with either.",
+  "lines": [
+   "Bring it in!",
+   "Good to see you, mate.",
+   "Love you, man."
+  ],
+  "use": "“Bring it in” = let’s hug. “Love you, man” is friendly and more common than before.",
+  "react": "Follow the other person’s lead. “Good to see you, mate!” plus a quick hug works everywhere.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "مرد دوستوں کا ہاتھ پکڑنا یہاں رومانوی سمجھا جا سکتا ہے؛ مختصر معانقہ عام ہے۔"
+ },
+ {
+  "id": "cu-097",
+  "kind": "topic",
+  "title": "Money and “adulting”",
+  "what": "“Adulting” means doing boring grown-up tasks: tax, insurance, changing bed sheets. Said with humour, it admits that nobody feels completely adult. General complaints about prices are fine; exact salaries are not.",
+  "origin": "Popular on Twitter and Tumblr in the 2010s; a little dated now, but understood.",
+  "lines": [
+   "I’m done adulting today.",
+   "I’m skint.",
+   "How much?! For a sandwich?",
+   "Treat yourself."
+  ],
+  "use": "“Skint” (UK) / “broke” = having no money right now. Prices and rent are one of the easiest shared complaints.",
+  "react": "“I paid a bill before the deadline. I deserve a medal.”",
+  "status": "fading",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "adulting یعنی بڑوں والے بور کام؛ مہنگائی کی شکایت ٹھیک، تنخواہ پوچھنا نہیں۔"
+ },
+ {
+  "id": "cu-098",
+  "kind": "rule",
+  "title": "Phones, speakers and volume in public",
+  "what": "Playing videos aloud or taking calls on speaker in a bus, train or café annoys people strongly. They may say nothing and only look. Speaking loudly can be read as anger, even when you are happy.",
+  "origin": "Quiet shared space is seen as belonging to everybody. Trains often have a “quiet coach”.",
+  "lines": [
+   "Could you use headphones, please?",
+   "Sorry, am I being loud?",
+   "This is the quiet carriage."
+  ],
+  "use": "Urdu and Punjabi conversations can sound like arguments to people who do not understand them; lower the volume a little.",
+  "react": "“Oh, sorry!” and turn it off at once. No explanation needed.",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "عوامی جگہ پر ویڈیو یا کال سپیکر پر نہ چلائیں؛ اونچی آواز غصہ لگتی ہے۔"
+ },
+ {
+  "id": "cu-099",
+  "kind": "reference",
+  "title": "“Keep Calm and Carry On”",
+  "what": "Literally: do not panic, continue. It stands for the British idea of the “stiff upper lip”: hiding strong feelings in difficult times. Today people mostly print joke versions.",
+  "origin": "A British government poster made in 1939 but hardly used; a copy found in a bookshop in 2000 made it famous.",
+  "lines": [
+   "Keep calm and carry on.",
+   "Keep calm and drink tea.",
+   "Stiff upper lip and all that."
+  ],
+  "use": "On mugs and gifts. Many British people now find it overused, so say it with a little irony.",
+  "react": "“Very British.” Or, when plans go wrong: “Oh well, carry on.”",
+  "status": "dated",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“پُرسکون رہو، کام جاری رکھو” برطانوی ضبط کی علامت ہے، اب زیادہ تر مذاق یا تحفوں پر۔"
+ },
+ {
+  "id": "cu-100",
+  "kind": "meme",
+  "title": "“Touch grass”, “skill issue”, “cope”",
+  "what": "Short insults for online arguments. “Touch grass” = go outside, you are online too much. “Skill issue” = the problem is you, not the game. “Cope” = you are inventing excuses for losing.",
+  "origin": "Gaming and Twitter slang from around 2020–2021.",
+  "lines": [
+   "Go touch grass.",
+   "Sounds like a skill issue.",
+   "Copium."
+  ],
+  "use": "Between friends they are playful. To a stranger they are dismissive and end the conversation.",
+  "react": "“Fair, I do need to touch grass.” Agreeing takes away the insult.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "“باہر نکلو، گھاس چھوؤ” یعنی تم بہت زیادہ آن لائن ہو؛ دوستوں میں مذاق، اجنبی سے بدتمیزی۔"
+ },
+ {
+  "id": "cu-101",
+  "kind": "trend",
+  "title": "The 2026 World Cup",
+  "what": "Spain beat Argentina 1–0 after extra time in the final on 19 July 2026. Off the pitch, Erling Haaland became a favourite subject of TikTok jokes, and players celebrated with the “Scuba Dance”.",
+  "origin": "Held in the USA, Canada and Mexico, the first with 48 teams. Ferran Torres scored the winning goal.",
+  "lines": [
+   "Where did you watch the final?",
+   "Was that Messi’s last World Cup?",
+   "It’s coming home."
+  ],
+  "use": "“It’s coming home” is England fans’ song line from 1996, sung with hope and irony. In the US say “soccer”.",
+  "react": "“I watched the final at some ridiculous hour. Who were you supporting?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سپین نے ارجنٹینا کو ۱–۰ سے ہرایا؛ “آپ کس کے ساتھ تھے؟” آسان سوال ہے۔"
+ },
+ {
+  "id": "cu-102",
+  "kind": "humour",
+  "title": "Australian humour",
+  "what": "Relaxed, dry and against self-importance. People may insult friends and be polite to enemies: “mate” can be warm or a warning. Someone who shows off gets pulled down (“tall poppy syndrome”).",
+  "origin": "Often explained by Australia’s idea of equality between people.",
+  "lines": [
+   "Yeah, nah.",
+   "He’s not the sharpest tool in the shed.",
+   "No worries, mate.",
+   "Don’t mind him, he’s from Sydney."
+  ],
+  "use": "“Yeah, nah” = I understand you, but no. They may tell visitors about “drop bears”, dangerous koalas that do not exist.",
+  "react": "To a drop bear story: “Sure. And do they surf as well?”",
+  "status": "classic",
+  "region": "Australia",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "خشک مزاح اور خودنمائی سے نفرت؛ “Yeah, nah” یعنی “سمجھ گیا، مگر نہیں”۔"
+ },
+ {
+  "id": "cu-103",
+  "kind": "texting",
+  "title": "lowercase and CAPITALS",
+  "what": "all lowercase feels relaxed, close and a little cool. FULL CAPITALS are shouting: joy (“YOU GOT THE JOB”) or anger. Capital Letters On Every Word look like an advert.",
+  "origin": "Phones correct to capitals automatically, so lowercase is often a deliberate style.",
+  "lines": [
+   "no worries at all",
+   "WAIT WHAT",
+   "I am NOT going back there"
+  ],
+  "use": "One word in capitals is spoken stress. Use normal capitals with teachers, employers and officials.",
+  "react": "To great news: “WAIT WHAT, congratulations!!”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "چھوٹے حروف بے تکلفی، بڑے حروف چلّانا؛ دفتر میں معمول کی تحریر رکھیں۔"
+ },
+ {
+  "id": "cu-104",
+  "kind": "rule",
+  "title": "Being a guest at dinner",
+  "what": "Bring something small (dessert, flowers, chocolates), say in advance if you do not eat something, offer to help, praise the food once or twice and leave when the energy drops. Do not bring extra people without asking.",
+  "origin": "House rules vary, so asking is polite: “Shoes off?”",
+  "lines": [
+   "Can I bring anything?",
+   "Just bring yourself!",
+   "Shall I take my shoes off?",
+   "This is delicious."
+  ],
+  "use": "“Just bring yourself” still allows a small gift. The next day a short thank-you message is appreciated.",
+  "react": "“I don’t eat pork or drink alcohol, but everything else is great.” After: “Thanks for last night, I had a lovely time.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "چھوٹا تحفہ لائیں، کھانے کی پابندی پہلے بتائیں، بغیر پوچھے کسی کو ساتھ نہ لائیں، اگلے دن شکریہ کہیں۔"
+ },
+ {
+  "id": "cu-105",
+  "kind": "topic",
+  "title": "Renting, flatmates and housing",
+  "what": "Many people in their twenties and thirties share homes with friends or strangers. Rent is a constant topic. UK “flat, flatmate, deposit”; US “apartment, roommate, security deposit”.",
+  "origin": "High housing costs in big English-speaking cities.",
+  "lines": [
+   "Are you renting?",
+   "My flatmate ate my cheese.",
+   "The rent is a joke.",
+   "Bills included?"
+  ],
+  "use": "“Is a joke” = is unacceptably bad. In American English a “roommate” often has a separate bedroom.",
+  "react": "“How did you find your place?” It is useful, neutral and never too personal.",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "نوجوان اکثر اجنبیوں کے ساتھ گھر بانٹتے ہیں؛ “How did you find your place?” محفوظ سوال ہے۔"
+ },
+ {
+  "id": "cu-106",
+  "kind": "rule",
+  "title": "Modesty and selling yourself",
+  "what": "You may have learned to let others praise you. In English job interviews, saying “we did everything” hides your part, and the interviewer cannot guess. Facts about your work are not boasting.",
+  "origin": "Interview style expects “I” + action + result. British people still avoid big adjectives.",
+  "lines": [
+   "I led the project.",
+   "I’m proud of how that turned out.",
+   "I’m confident I can do this.",
+   "In my last role, I…"
+  ],
+  "use": "Boasting: “I’m the best.” Good: “I cut the waiting time from ten days to four.” Numbers do the work.",
+  "react": "“I worked with a team of four, and my part was…” Honest to the team and clear about you.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "انٹرویو میں “I” کہنا شیخی نہیں؛ حقیقت اور نتیجہ بتائیں، بڑے لفظ نہیں۔"
+ },
+ {
+  "id": "cu-107",
+  "kind": "reference",
+  "title": "Sherlock: “Elementary” and “No sh*t, Sherlock”",
+  "what": "“Elementary, my dear Watson” is said after working something out. “No sh*t, Sherlock” is a rude, sarcastic way to say “that is obvious”. “Well done, Sherlock” is the clean version.",
+  "origin": "Arthur Conan Doyle’s detective (from 1887). Holmes never says the full “Elementary, my dear Watson” in Doyle’s stories.",
+  "lines": [
+   "Elementary, my dear Watson.",
+   "Well done, Sherlock.",
+   "All right, Sherlock, how did you know?"
+  ],
+  "use": "Among friends when someone states the obvious. The swearing version is not for work.",
+  "react": "“I know, I know, I’m a genius.” It accepts the teasing.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "“شرلاک” کہہ کر طنز کرتے ہیں کہ یہ تو سب کو پتا ہے۔ گالی والا روپ دفتر میں نہیں۔"
+ },
+ {
+  "id": "cu-108",
+  "kind": "meme",
+  "title": "Main character and NPC",
+  "what": "“Main character energy” is acting as if life were your film: confident or self-centred, depending on tone. An “NPC” is a background person in a game, so calling someone an NPC says they have no thoughts of their own.",
+  "origin": "NPC = non-player character, from games. “Main character” spread on TikTok around 2020.",
+  "lines": [
+   "Main character energy.",
+   "He’s got main character syndrome.",
+   "I was standing there like an NPC."
+  ],
+  "use": "“Energy” is praise; “syndrome” is criticism. Say NPC about yourself, not about others, as it is dehumanising.",
+  "react": "About a friend’s dramatic coat: “Main character energy. I love it.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "main character energy تعریف ہے، syndrome تنقید؛ NPC یعنی بے جان، پس منظر کا کردار۔"
+ },
+ {
+  "id": "cu-109",
+  "kind": "trend",
+  "title": "Social media bans for under-16s",
+  "what": "Australia stopped under-16s from having accounts on big platforms in December 2025, and other countries are following. People argue about safety, freedom and whether children simply go around it.",
+  "origin": "Australia’s law began on 10 December 2025. In December 2026 the UK government said its ban will start in May 2027.",
+  "lines": [
+   "Would you give your kid a phone?",
+   "They’ll just use a VPN.",
+   "I’m glad I grew up without it."
+  ],
+  "use": "A useful topic for IELTS and for adults with children. Expect two sides.",
+  "react": "“I can see both sides. What age would you choose?”",
+  "status": "current",
+  "region": "Australia, UK, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "آسٹریلیا کے بعد برطانیہ میں بھی ۱۶ سال سے کم عمر بچوں پر سوشل میڈیا کی پابندی؛ آئیلٹس کا اچھا موضوع۔"
+ },
+ {
+  "id": "cu-110",
+  "kind": "humour",
+  "title": "Irish craic",
+  "what": "“Craic” (say “crack”) is fun, good talk and atmosphere. “What’s the craic?” = what is new? Irish storytelling is long, exaggerated and full of “your man” (= that man, not your husband).",
+  "origin": "The spelling is Irish; the word itself came through Ulster and Scots English “crack” (talk, news).",
+  "lines": [
+   "What’s the craic?",
+   "It was great craic.",
+   "Your man at the bar.",
+   "He’s grand."
+  ],
+  "use": "“Grand” means fine, not huge. A person who is “gas” is very funny.",
+  "react": "“What’s the craic?” – “Not much. Yourself?”",
+  "status": "current",
+  "region": "Ireland",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "craic یعنی مزہ اور گپ شپ؛ “grand” کا مطلب یہاں صرف “ٹھیک” ہے۔"
+ },
+ {
+  "id": "cu-111",
+  "kind": "texting",
+  "title": "Cancelling plans by text",
+  "what": "Plans get cancelled, but the rules are: early, clear, one reason, new date. “Flaking” means cancelling often or at the last minute; a “flaky” friend slowly stops being invited.",
+  "origin": "Texting made cancelling easy, which is why people watch how you do it.",
+  "lines": [
+   "I’m so sorry, I’ll have to bail tonight.",
+   "Can we rain-check?",
+   "He’s so flaky."
+  ],
+  "use": "“Rain check” = let’s do it another day. For events with tickets or bookings, offer to pay your share.",
+  "react": "“So sorry, I’m not well and can’t make it. Are you free next Saturday instead?” To others: “No worries, feel better!”",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "منصوبہ منسوخ کرنا ہو تو جلد، صاف اور نئی تاریخ کے ساتھ؛ بار بار ایسا کرنا flaky کہلاتا ہے۔"
+ },
+ {
+  "id": "cu-112",
+  "kind": "topic",
+  "title": "Pets",
+  "what": "Dogs and cats are often described as family: “fur baby”, “dog mum”. Asking a dog’s name before the owner’s is normal. People may take days off when a pet dies, and joking about it would hurt.",
+  "origin": "“He” and “she” are used for pets; “it” sounds cold to owners.",
+  "lines": [
+   "Can I say hello to your dog?",
+   "Who’s a good boy?",
+   "He’s a rescue.",
+   "She’s the boss of the house."
+  ],
+  "use": "“A rescue” = adopted from a shelter. If you are uncomfortable with dogs, say so early; owners will hold them back.",
+  "react": "“He’s lovely, but I’m a bit nervous around dogs. Could you hold him, please?”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پالتو جانور خاندان سمجھے جاتے ہیں؛ ڈر لگے تو نرمی سے پہلے ہی بتا دیں۔"
+ },
+ {
+  "id": "cu-113",
+  "kind": "rule",
+  "title": "Asking for favours and using contacts",
+  "what": "Asking a friend to “speak to someone” for you is normal in many places in Pakistan. In English-speaking settings ask for information or a referral, not for a rule to be broken. Also ask directly: a long introduction makes people nervous.",
+  "origin": "“Networking” is accepted; “pulling strings” (secret influence) sounds unfair.",
+  "lines": [
+   "Could I ask a favour?",
+   "Feel free to say no.",
+   "Would you be comfortable referring me?",
+   "I owe you one."
+  ],
+  "use": "“I owe you one” = I will help you next time. Return small favours quickly.",
+  "react": "“Could I ask a favour? Please feel free to say no. Would you look at my CV this week?”",
+  "status": "classic",
+  "region": "UK, US, Pakistan",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "سفارش نہیں، معلومات یا referral مانگیں؛ ساتھ کہیں “Feel free to say no”۔"
+ },
+ {
+  "id": "cu-114",
+  "kind": "reference",
+  "title": "Titanic",
+  "what": "People act out “I’m the king of the world!” with open arms on any boat. The door debate asks: was there room for Jack on the floating door? “Rearranging the deckchairs on the Titanic” means doing useless small tasks while a disaster happens.",
+  "origin": "James Cameron’s film (1997), about the real sinking in 1912.",
+  "lines": [
+   "I’m the king of the world!",
+   "There was room on that door!",
+   "I’ll never let go."
+  ],
+  "use": "The door argument is a safe, silly debate for any group.",
+  "react": "“There was definitely room on that door.” You will get either agreement or a fight, both friendly.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“دروازے پر جیک کے لیے جگہ تھی” ایک دوستانہ، نہ ختم ہونے والی بحث ہے۔"
+ },
+ {
+  "id": "cu-115",
+  "kind": "meme",
+  "title": "How it started / How it’s going",
+  "what": "Two pictures: the hopeful beginning and the present. The result can be sweet (first date, then wedding) or funny (new plant, then dead plant).",
+  "origin": "Twitter, autumn 2020.",
+  "lines": [
+   "How it started: / How it’s going:",
+   "Expectation vs reality.",
+   "Glow-up."
+  ],
+  "use": "Good for your own news because it shows progress without boasting.",
+  "react": "For good news: “Look how far you’ve come!” For a failure: “RIP the plant.”",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پہلے اور اب کی دو تصویریں؛ ترقی دکھانے یا اپنی ناکامی پر ہنسنے کے لیے۔"
+ },
+ {
+  "id": "cu-116",
+  "kind": "trend",
+  "title": "Punch the monkey",
+  "what": "A baby monkey without a mother who carried a toy orangutan for comfort. Strangers around the world followed his life and felt personally invested.",
+  "origin": "A real monkey whose clips went viral in 2026.",
+  "lines": [
+   "I would die for Punch.",
+   "How is Punch doing?",
+   "Protect him at all costs."
+  ],
+  "use": "“I would die for him” is comic exaggeration about something cute. Every year has one such animal.",
+  "react": "“My heart!” Or: “I’m emotionally invested in this monkey.”",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کھلونے سے لپٹا یتیم بندر جس پر دنیا فدا ہوئی؛ “میں اس پر جان دے دوں” مبالغہ ہے۔"
+ },
+ {
+  "id": "cu-117",
+  "kind": "humour",
+  "title": "Cringe comedy",
+  "what": "You laugh because someone is embarrassingly unaware. Silence, bad timing and staring at the camera replace punchlines. “Cringe” is also an adjective now: “That’s so cringe.”",
+  "origin": "The Office (UK, 2001) is the model; Peep Show and Curb Your Enthusiasm are similar.",
+  "lines": [
+   "I had to look away.",
+   "Second-hand embarrassment.",
+   "That’s so cringe."
+  ],
+  "use": "“Second-hand embarrassment” = feeling ashamed for another person. Calling somebody’s hobby cringe is unkind.",
+  "react": "“I watched that through my fingers.” (= it was painful but I could not stop.)",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دوسرے کی شرمندگی پر ہنسی؛ second-hand embarrassment یعنی اس کی جگہ خود شرمانا۔"
+ },
+ {
+  "id": "cu-118",
+  "kind": "rule",
+  "title": "How to leave a conversation or a party",
+  "what": "Leaving needs a signal, not a speech. In Britain a slap on the knees and “Right…” means “I am going now”. Leaving a party without goodbye is jokingly called an “Irish goodbye” (some find the name unfair).",
+  "origin": "Clear but light endings save everyone from standing at the door for half an hour.",
+  "lines": [
+   "Right, I’d better be off.",
+   "I’ll let you go.",
+   "It was great talking to you.",
+   "I should probably mingle."
+  ],
+  "use": "“I’ll let you go” means “I want to finish this call”, said as if it were for your benefit.",
+  "react": "“Right, I’d better head off. Lovely to see you!” Then really go.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Right…” کہنا جانے کا اشارہ ہے؛ “I’ll let you go” یعنی بات ختم کرنا چاہتا ہوں۔"
+ },
+ {
+  "id": "cu-119",
+  "kind": "texting",
+  "title": "Forwards, “good morning” pictures and chains",
+  "what": "In many Pakistani and Indian family groups, daily greetings and forwards show love. Many Western friends read the same messages as spam. Unchecked health or news forwards can harm your credibility.",
+  "origin": "WhatsApp has marked frequently forwarded messages since 2019 to slow down rumours.",
+  "lines": [
+   "Is there a source for this?",
+   "My mum sends me ten of these a day.",
+   "Forwarded many times"
+  ],
+  "use": "Send friends something chosen for them: “This made me think of you” plus one link.",
+  "react": "To a doubtful forward: “I think this one’s fake, here’s a fact-check.” To an elder: “Thank you, good morning!”",
+  "status": "classic",
+  "region": "South Asia, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "گھر کے گروپ میں فارورڈ محبت ہے، دوستوں کو اسپیم لگتا ہے؛ ایک منتخب چیز بھیجیں۔"
+ },
+ {
+  "id": "cu-120",
+  "kind": "topic",
+  "title": "Podcasts",
+  "what": "“I heard this on a podcast” is how many conversations start. The joke is that everyone has one: “two men and a microphone”. People listen while cooking or commuting.",
+  "origin": "The word appeared in 2004, from “iPod” and “broadcast”.",
+  "lines": [
+   "Any podcast recommendations?",
+   "I listened to a podcast about this.",
+   "You should start a podcast."
+  ],
+  "use": "“You should start a podcast” can be a compliment or a joke meaning “you talk a lot”; listen to the tone.",
+  "react": "“I’m trying to improve my English. What’s one you’d actually recommend?” You also get free listening practice.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“کوئی پوڈکاسٹ بتائیں؟” گفتگو بھی، انگریزی سننے کی مشق بھی۔"
+ },
+ {
+  "id": "cu-121",
+  "kind": "rule",
+  "title": "Saying thank you to family and friends",
+  "what": "In Urdu, thanking a brother or close friend too formally can feel cold: “no thanks between friends”. In English, a missing “thanks” for a cup of tea or a lift is noticed, even between husband and wife.",
+  "origin": "English uses “thanks” as routine oil, not as deep gratitude.",
+  "lines": [
+   "Cheers.",
+   "Thanks for dinner, Mum.",
+   "Ta.",
+   "You didn’t have to do that!"
+  ],
+  "use": "“Cheers” and “Ta” are light British thanks. If friends thank you often, they are not keeping distance.",
+  "react": "“Cheers, mate.” For something big: “I really appreciate it. You saved my life.”",
+  "status": "classic",
+  "region": "UK, US, Pakistan",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دوستی میں بھی چھوٹی بات پر “thanks” کہنا ضروری ہے؛ یہ دوری نہیں، معمول ہے۔"
+ },
+ {
+  "id": "cu-122",
+  "kind": "reference",
+  "title": "Shakespeare in daily speech",
+  "what": "Common phrases come from his plays, and speakers often do not know it: “break the ice”, “wild-goose chase”, “green-eyed monster” (jealousy). “To be or not to be” is joked about for small choices.",
+  "origin": "William Shakespeare (1564–1616). “Star-crossed lovers” is from Romeo and Juliet; “to be, or not to be” is from Hamlet.",
+  "lines": [
+   "It was a wild-goose chase.",
+   "To eat or not to eat, that is the question.",
+   "Bit of a Romeo, isn’t he?"
+  ],
+  "use": "The idioms are normal in speech and writing, IELTS included. “A Romeo” is a man who charms many women.",
+  "react": "“Very Shakespearean.” Said when someone is being dramatic.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“break the ice” جیسے عام محاورے شیکسپیئر سے آئے؛ بولنے والوں کو اکثر معلوم نہیں ہوتا۔"
+ },
+ {
+  "id": "cu-123",
+  "kind": "meme",
+  "title": "“Tell me you’re X without telling me”",
+  "what": "You give one small detail and the listener guesses the bigger fact. “Tell me you’re an eldest child without telling me” → “I packed snacks for everyone.”",
+  "origin": "A TikTok prompt from late 2020. It works because it is “show, don’t tell”.",
+  "lines": [
+   "Tell me you’re Pakistani without telling me you’re Pakistani.",
+   "Say you’re tired without saying you’re tired."
+  ],
+  "use": "A good party game. It is also said to someone who has just revealed something: “Tell me you’ve never cooked without telling me.”",
+  "react": "Answer with one detail: “There’s a biscuit tin at home. It’s full of sewing things.”",
+  "status": "fading",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ایک چھوٹی نشانی سے بڑی بات ظاہر کرنا؛ محفل کا اچھا کھیل۔"
+ },
+ {
+  "id": "cu-124",
+  "kind": "trend",
+  "title": "Spotify Wrapped season",
+  "what": "In early December Spotify shows what you listened to all year. People share it to laugh at themselves: “My top song is rain sounds.”",
+  "origin": "Wrapped 2026 came out on 2 December. Bad Bunny was the top artist worldwide for a record fifth time; Djo’s “End of Beginning” was the top song.",
+  "lines": [
+   "What’s your Wrapped?",
+   "Don’t judge me.",
+   "My Wrapped exposed me."
+  ],
+  "use": "“Exposed me” = showed my embarrassing secret. Other apps now copy the idea.",
+  "react": "“Mostly qawwali and one song I’m not proud of.” Then ask: “Who was your number one?”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دسمبر میں سال بھر کے گانوں کا خلاصہ؛ لوگ اپنی پسند پر خود ہنستے ہیں۔"
+ },
+ {
+  "id": "cu-125",
+  "kind": "humour",
+  "title": "Observational stand-up: “Have you ever noticed…?”",
+  "what": "The comedian describes something ordinary so exactly that you recognise yourself. The laugh means “that’s so true”. Rhetorical questions are not for you to answer, unless you sit in the front row.",
+  "origin": "Jerry Seinfeld is the classic American name; Michael McIntyre a well-known British one.",
+  "lines": [
+   "What’s the deal with airline food?",
+   "It’s so true, though.",
+   "He was heckled."
+  ],
+  "use": "“What’s the deal with…?” is now mostly a parody of the style. To “heckle” is to shout at a comedian; do not.",
+  "react": "Tell your own: “Why do we all say ‘on my way’ while we’re still in bed?”",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "عام بات کو اتنی درستی سے بتانا کہ آدمی خود کو پہچان لے۔"
+ },
+ {
+  "id": "cu-126",
+  "kind": "topic",
+  "title": "British food habits: meal deals, tea and Nando’s",
+  "what": "A “meal deal” is a supermarket sandwich, snack and drink at a fixed price, and your choice is judged for fun. “Tea” can mean the drink or, in northern England, the evening meal. “A cheeky Nando’s” is an unplanned meal at the chicken chain.",
+  "origin": "Everyday British life; “cheeky Nando’s” became a meme around 2015 because Americans could not understand it.",
+  "lines": [
+   "What’s your meal deal?",
+   "Fancy a brew?",
+   "What’s for tea?",
+   "It’s giving beige."
+  ],
+  "use": "“Fancy a brew?” = would you like tea? Colleagues make tea for the whole team in turns.",
+  "react": "“Go on then, milk, no sugar.” (“Go on then” = yes, with pretended reluctance.)",
+  "status": "current",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "شمالی انگلینڈ میں tea رات کا کھانا بھی ہے؛ “Fancy a brew?” یعنی چائے پیو گے؟"
+ },
+ {
+  "id": "cu-127",
+  "kind": "rule",
+  "title": "Comments about bodies and skin",
+  "what": "“You’ve put on weight”, “You look tired” or “You’ve got darker” may be family concern at home. In English they hurt, and at work they can bring a complaint. Even “You’ve lost weight!” can be wrong if the person is ill.",
+  "origin": "Bodies are seen as private; comments sound like judgement.",
+  "lines": [
+   "You look well!",
+   "It’s so good to see you.",
+   "Have you changed your hair?"
+  ],
+  "use": "Safe: clothes, hair (positive only), energy. “You look tired” usually means “you look bad” to the listener.",
+  "react": "If you said it: “Sorry, that came out wrong. It’s just really good to see you.”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "وزن، رنگت یا تھکن پر تبصرہ نہ کریں؛ بہتر: “It’s so good to see you.”"
+ },
+ {
+  "id": "cu-128",
+  "kind": "texting",
+  "title": "Work chat is not WhatsApp",
+  "what": "On Slack or Teams, write as if the message could be read by your manager. Short and friendly is good; gossip, late-night messages and jokes about people are not. “Per my last email” means “I already told you”.",
+  "origin": "Office tools copy social apps, so the borders feel unclear.",
+  "lines": [
+   "Per my last email…",
+   "Just circling back on this.",
+   "Thanks both.",
+   "Happy to jump on a call."
+  ],
+  "use": "“Just circling back” = you have not answered me. “Going forward” = do not do that again.",
+  "react": "If you receive “Per my last email”: “Apologies, I missed that. I’ll do it now.”",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "دفتری چیٹ محفوظ رہتی ہے؛ “Per my last email” یعنی “میں پہلے بتا چکا ہوں”۔"
+ },
+ {
+  "id": "cu-129",
+  "kind": "rule",
+  "title": "Strangers: nods, eye contact and silence",
+  "what": "A quick look plus a small smile or nod is polite; a long look feels like a threat or a romantic signal. On the London Underground people avoid talking. In small towns, silence can seem unfriendly.",
+  "origin": "City life: ignoring each other is a form of respect.",
+  "lines": [
+   "Morning.",
+   "Cheers.",
+   "Is this seat taken?",
+   "Mind if I open the window?"
+  ],
+  "use": "In conversation, look at the person most of the time but not without a break. Looking down all the time may be read as lack of confidence, not as respect.",
+  "react": "A nod and “Morning” is enough on a quiet street. On the Tube, nothing is required.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "مختصر نظر اور ہلکی مسکراہٹ کافی ہے؛ مسلسل گھورنا دھمکی یا دلچسپی لگتا ہے۔"
+ },
+ {
+  "id": "cu-130",
+  "kind": "reference",
+  "title": "Songs the whole room sings",
+  "what": "Some songs are group rituals. When they play at a wedding, pub or match, everyone sings, badly and loudly. Joining in matters more than your voice.",
+  "origin": "For example “Bohemian Rhapsody” (Queen, 1975), “Sweet Caroline” (Neil Diamond, 1969), “Wonderwall” (Oasis, 1995) and “Mr. Brightside” (The Killers).",
+  "lines": [
+   "Bah, bah, bah!",
+   "So good! So good! So good!",
+   "Anyway, here’s Wonderwall."
+  ],
+  "use": "The crowd adds “bah bah bah” and “so good” to Sweet Caroline. “Anyway, here’s Wonderwall” jokes about people who bring a guitar to a party.",
+  "react": "“I only know the chorus, but I’m in.” Then clap and sing the chorus.",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کچھ گانے سب مل کر گاتے ہیں؛ آواز نہیں، شامل ہونا اہم ہے۔"
+ },
+ {
+  "id": "cu-131",
+  "kind": "meme",
+  "title": "Reddit language",
+  "what": "OP = the original poster. TIL = today I learned. AMA = ask me anything. ELI5 = explain it as if I were five. AITA = am I in the wrong? “TL;DR” = short summary. To “lurk” is to read without posting.",
+  "origin": "Reddit, a forum site founded in 2005, made of communities called subreddits (r/…).",
+  "lines": [
+   "AITA for not going to the wedding?",
+   "TL;DR: read the contract.",
+   "OP, we need an update.",
+   "Username checks out."
+  ],
+  "use": "Each subreddit has its own rules, so read them before posting. Votes show approval, not truth.",
+  "react": "“ELI5, please?” is a friendly way to ask for a simple explanation, even in speech with online friends.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "OP پوسٹ کرنے والا، TL;DR خلاصہ، ELI5 یعنی بچے کی طرح آسان کر کے سمجھاؤ۔"
+ },
+ {
+  "id": "cu-132",
+  "kind": "trend",
+  "title": "Run clubs and going out without alcohol",
+  "what": "Many young adults now meet at running groups, padel courts and morning coffee parties instead of pubs. “Sober curious” means choosing to drink less without a strict rule.",
+  "origin": "Reported widely in 2025–2026, mostly about Gen Z in the UK and US.",
+  "lines": [
+   "Are you in a run club?",
+   "I’m not drinking at the moment.",
+   "Run club is the new dating app."
+  ],
+  "use": "Good news if you do not drink: “I don’t drink” now needs less explanation than before.",
+  "react": "“I’m slow, but I’d love to come. What pace do you run?”",
+  "status": "current",
+  "region": "UK, US, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "نوجوان اب شراب خانے کے بجائے دوڑ، پیڈل اور کافی پر ملتے ہیں؛ نہ پینا اب عام بات ہے۔"
+ },
+ {
+  "id": "cu-133",
+  "kind": "humour",
+  "title": "Joke formats you should recognise",
+  "what": "“Knock, knock.” – “Who’s there?” is a fixed dialogue; you must answer your part. “A man walks into a bar…” begins a short story joke. “Why did the chicken cross the road?” – “To get to the other side” is funny because it is not funny.",
+  "origin": "Old oral traditions taught to children.",
+  "lines": [
+   "Knock, knock.",
+   "Who’s there?",
+   "Lettuce.",
+   "Lettuce who?",
+   "Lettuce in, it’s cold!"
+  ],
+  "use": "“Lettuce” sounds like “let us”. Comedians change the format and count on you to know the original.",
+  "react": "Always answer: “Who’s there?”, then repeat the name + “who?”.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Knock, knock” پر جواب لازمی ہے: “Who’s there?” پھر نام کے ساتھ “who?”۔"
+ },
+ {
+  "id": "cu-134",
+  "kind": "topic",
+  "title": "Cricket: your home advantage",
+  "what": "Many British, Australian, New Zealand, South African and South Asian people love cricket, and it is a topic where you may know more than they do. English idioms come from it: “hit for six” (shocked), “on the back foot” (defensive), “a good innings” (a long life or career).",
+  "origin": "England versus Australia is called the Ashes (since 1882).",
+  "lines": [
+   "It’s just not cricket.",
+   "That’s hit him for six.",
+   "She’s had a good innings.",
+   "Five days, and it can still be a draw?"
+  ],
+  "use": "“It’s not cricket” = it is unfair. Most Americans do not know the rules, so compare it with baseball.",
+  "react": "“I grew up on street cricket with a taped tennis ball. Do you want the two-minute version of the rules?”",
+  "status": "classic",
+  "region": "UK, Australia, South Asia",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "کرکٹ آپ کا مضبوط موضوع ہے؛ “It’s not cricket” یعنی یہ ناانصافی ہے۔"
+ },
+ {
+  "id": "cu-135",
+  "kind": "rule",
+  "title": "Pakistani English that confuses others",
+  "what": "Some correct South Asian expressions are unknown elsewhere: “do the needful” (please deal with it), “out of station” (away), “prepone” (move earlier), “good name” (first name), “passed out” (graduated; elsewhere it means fainted!).",
+  "origin": "Pakistani and Indian English are real varieties with their own history, not “bad English”.",
+  "lines": [
+   "Could you sort this out, please?",
+   "I’m away until Monday.",
+   "Can we bring it forward?",
+   "I graduated in 2022."
+  ],
+  "use": "Keep them at home; switch with international listeners and in IELTS. “Bring forward” replaces “prepone”.",
+  "react": "If someone looks confused: “Sorry, that’s Pakistani English. I mean I graduated.”",
+  "status": "classic",
+  "region": "Pakistan, global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“passed out” باہر بے ہوش ہونا ہے؛ کہیں “I graduated”۔ “prepone” کی جگہ “bring forward”۔"
+ },
+ {
+  "id": "cu-136",
+  "kind": "texting",
+  "title": "Ask before you post or tag",
+  "what": "Posting someone’s photo without asking can annoy them, especially children’s photos, bad angles or a party they did not tell others about. Sharing a private screenshot breaks trust.",
+  "origin": "Privacy habits grew as old posts began to affect jobs and relationships.",
+  "lines": [
+   "Can I post this?",
+   "Please don’t tag me.",
+   "Take that down, I look awful!"
+  ],
+  "use": "Many people post stories only to “close friends”. Mentioning a private story in public is a mistake too.",
+  "react": "“Can I post this one?” If they ask you to delete: “Of course, it’s gone.” No argument.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "تصویر لگانے یا ٹیگ کرنے سے پہلے پوچھیں؛ ہٹانے کو کہیں تو فوراً ہٹا دیں۔"
+ },
+ {
+  "id": "cu-137",
+  "kind": "reference",
+  "title": "Game references non-gamers know",
+  "what": "“Press F to pay respects” = I’m sorry for your small loss (often just “F”). “The cake is a lie” = the promised reward is not real. A “side quest” is an unplanned small adventure. “Final boss” is the hardest last problem.",
+  "origin": "“Press F” is from Call of Duty: Advanced Warfare (2014); “the cake is a lie” is from Portal (2007).",
+  "lines": [
+   "F in the chat.",
+   "We went on a side quest.",
+   "This exam is the final boss."
+  ],
+  "use": "“Side quest” is everywhere now, for example “We did a side quest to get ice cream”.",
+  "react": "Someone says they dropped their phone: “F.” Someone cancels a plan: “No worries, new side quest.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“F” یعنی ہلکا سا افسوس؛ “side quest” یعنی راستے میں اچانک نکل آنے والا چھوٹا کام یا سیر۔"
+ },
+ {
+  "id": "cu-138",
+  "kind": "meme",
+  "title": "“We’re so back” / “It’s so over”",
+  "what": "Extreme hope and extreme despair about small things, often on the same day. Literally a comeback and an ending; really a joke about how quickly moods change online.",
+  "origin": "Spread on Twitter/X in 2022–2023.",
+  "lines": [
+   "We’re so back.",
+   "It’s so over.",
+   "It’s never been more over."
+  ],
+  "use": "Football fans use it with every goal. The coffee machine works: “We’re so back.”",
+  "react": "To “It’s so over” reply “We’ll be back.” To “We’re so back” reply “Never doubted it.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "ذرا سی خوشی پر “ہم لوٹ آئے”، ذرا سی مشکل پر “سب ختم”؛ مزاج کی تیزی کا مذاق۔"
+ },
+ {
+  "id": "cu-139",
+  "kind": "trend",
+  "title": "Livestreamers and Twitch chat",
+  "what": "Streamers broadcast for hours while viewers type. Chat has its own words: “W/L”, “KEKW” or “LUL” (laughing), “clip it” (save that moment), “chat, is this real?” (a joke question to an imaginary audience).",
+  "origin": "Twitch, YouTube and Kick. Kai Cenat and IShowSpeed are the best-known names; Caedrel was the most-watched on Twitch in 2026.",
+  "lines": [
+   "Chat, is this real?",
+   "Clip that!",
+   "He’s live."
+  ],
+  "use": "“Chat, are we cooked?” is now said in real life with no audience present. “Cooked” = in serious trouble.",
+  "react": "“Chat, we’re cooked.” Say it to one friend; it works because there is no chat.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "لائیو سٹریم کی زبان؛ “Chat, are we cooked?” یعنی “دوستو، کیا ہم پھنس گئے؟”"
+ },
+ {
+  "id": "cu-140",
+  "kind": "humour",
+  "title": "Absurd humour: the Monty Python tradition",
+  "what": "Logic is followed politely into nonsense: a knight without arms says “It’s just a flesh wound”. The more normal the voices, the funnier the situation.",
+  "origin": "Monty Python (BBC, from 1969) and their films; the style is alive in memes.",
+  "lines": [
+   "’Tis but a scratch.",
+   "And now for something completely different.",
+   "Nobody expects the Spanish Inquisition!"
+  ],
+  "use": "“’Tis but a scratch” is said after a real injury or a big defeat. “Spanish Inquisition” answers “I didn’t expect so many questions”.",
+  "react": "Add one more serious detail: “And did the penguin have a ticket?”",
+  "status": "classic",
+  "region": "UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "بے تکی بات بڑی سنجیدگی سے؛ “’Tis but a scratch” یعنی بڑا نقصان، کہنا “معمولی خراش”۔"
+ },
+ {
+  "id": "cu-141",
+  "kind": "topic",
+  "title": "Mental health and therapy language",
+  "what": "People speak fairly openly about stress, anxiety and therapy. “Boundaries” = limits you set; “burnt out” = exhausted by work; “toxic” = harmful; “gaslighting” = making someone doubt their own memory. Some words are overused for small conflicts.",
+  "origin": "“Gaslight” comes from a 1938 play and a 1944 film.",
+  "lines": [
+   "I’m a bit burnt out.",
+   "I’m setting boundaries.",
+   "My therapist says…",
+   "You don’t have to fix it, just listen."
+  ],
+  "use": "If somebody shares something, do not say “Just be strong” or “others have it worse”. Listening is the help.",
+  "react": "“That sounds really hard. Do you want advice, or just someone to listen?”",
+  "status": "current",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "لوگ ذہنی دباؤ پر کھل کر بات کرتے ہیں؛ مشورے سے پہلے پوچھیں “Advice, or just listen?”"
+ },
+ {
+  "id": "cu-142",
+  "kind": "rule",
+  "title": "Christmas, Eid and greeting each other",
+  "what": "“Merry Christmas” or “Happy holidays” is mostly friendly culture, not a religious test. Friends often want to greet you at Eid but do not know the words. Telling them is a gift.",
+  "origin": "In Britain many non-religious people celebrate Christmas; “Happy holidays” is mainly American.",
+  "lines": [
+   "Merry Christmas!",
+   "Happy holidays!",
+   "Eid Mubarak!",
+   "Doing anything nice for Christmas?"
+  ],
+  "use": "How you reply is your own choice. “Secret Santa” is an office gift game with a small price limit; you may join or politely skip it.",
+  "react": "“Thanks, you too! Have a lovely break.” About Eid: “You can just say ‘Eid Mubarak’. And come for food.”",
+  "status": "classic",
+  "region": "UK, US, Pakistan",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“Thanks, you too! Have a lovely break” ہر تہوار پر مناسب جواب ہے؛ دوستوں کو عید مبارک کہنا سکھائیں۔"
+ },
+ {
+  "id": "cu-143",
+  "kind": "rule",
+  "title": "Tipping",
+  "what": "In the USA tips are part of a waiter’s income: roughly 18–20% in restaurants is expected. In the UK about 10–12.5% is common, often already on the bill as a “service charge”. In a pub you do not tip for a drink at the bar.",
+  "origin": "Pay systems differ, so the same act can be generous in one country and an insult in another.",
+  "lines": [
+   "Is service included?",
+   "Keep the change.",
+   "Do people tip here?"
+  ],
+  "use": "Look at the bill before you add more. In the US card machines now ask for tips in many shops; saying no at a counter is acceptable.",
+  "react": "“Is service included?” Asking is normal and not embarrassing.",
+  "status": "classic",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "امریکہ میں تقریباً ۱۸ تا ۲۰ فیصد ٹِپ لازمی سمجھی جاتی ہے؛ برطانیہ میں پہلے بل دیکھیں۔"
+ },
+ {
+  "id": "cu-144",
+  "kind": "texting",
+  "title": "Everyday short forms and their tone",
+  "what": "tbh (to be honest), ngl (not gonna lie), idk (I don’t know), imo (in my opinion), rn (right now), fr (for real), iykyk (if you know, you know). They make a message sound casual and close.",
+  "origin": "Older ones come from chat rooms; “ngl”, “fr” and “iykyk” became common in the 2010s–2020s.",
+  "lines": [
+   "ngl that was scary",
+   "idk tbh",
+   "fr though",
+   "iykyk"
+  ],
+  "use": "“iykyk” deliberately leaves outsiders out. Do not use short forms in exams, job emails or with elders.",
+  "react": "If you do not know one: “What does iykyk stand for? 😅” One question is better than a wrong guess.",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": false,
+   "friends": true
+  },
+  "ur": "یہ مخففات بے تکلفی دکھاتے ہیں؛ امتحان یا نوکری کی ای میل میں نہیں۔"
+ },
+ {
+  "id": "cu-145",
+  "kind": "reference",
+  "title": "The old internet: dial-up, MSN and Vine",
+  "what": "People in their late twenties and thirties bond over dead websites. Mentioning them says “I am old enough to remember”.",
+  "origin": "MSN Messenger, Myspace and Bebo in the 2000s; Vine, an app for six-second videos, ran from 2013 and closed in January 2017.",
+  "lines": [
+   "I miss Vine.",
+   "That’s so Myspace.",
+   "Road work ahead? Uh, yeah, I sure hope it does."
+  ],
+  "use": "Vine lines are still quoted word for word. The road-sign line is one of the best known.",
+  "react": "“What was your first email address?” is a great question here, because everyone’s is embarrassing.",
+  "status": "classic",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "پرانی ویب سائٹس کی یاد تیس کے قریب لوگوں کو جوڑتی ہے؛ Vine کے جملے آج بھی دہرائے جاتے ہیں۔"
+ },
+ {
+  "id": "cu-146",
+  "kind": "meme",
+  "title": "Rage bait",
+  "what": "A post made to anger you, because angry comments bring views and money. Calling it out means “I see the trick”. “Rage-baiting” a friend is teasing them until they react.",
+  "origin": "Oxford’s Word of the Year for 2025.",
+  "lines": [
+   "That’s rage bait, don’t reply.",
+   "Are you rage-baiting me?",
+   "He fell for the bait."
+  ],
+  "use": "Signs: an extreme opinion, a strange recipe, an obvious mistake left in the video.",
+  "react": "“Nice bait.” Or simply do not comment. In conversation: “I’m not taking the bait.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "غصہ دلانے کے لیے بنائی گئی پوسٹ؛ بہترین جواب خاموشی یا “Nice bait”۔"
+ },
+ {
+  "id": "cu-147",
+  "kind": "trend",
+  "title": "Aura and aura farming",
+  "what": "“Aura” is coolness that others can feel. You “gain” or “lose” aura points in jokes: tripping in public is “minus 1,000 aura”. “Aura farming” is trying too obviously to look cool.",
+  "origin": "Common since 2024–2025; still widely searched in 2026.",
+  "lines": [
+   "Minus 1,000 aura.",
+   "He’s aura farming.",
+   "That entrance had aura."
+  ],
+  "use": "Good for laughing at your own accidents. A real cool person never claims to have aura.",
+  "react": "After you drop something: “There goes my aura.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "aura یعنی رعب اور کشش کے مزاحیہ نمبر؛ گر جاؤ تو “منفی ہزار”۔"
+ },
+ {
+  "id": "cu-148",
+  "kind": "humour",
+  "title": "Punching up, punching down",
+  "what": "“Punching up” is joking about people with more power; “punching down” is joking about people with less. Many younger audiences judge a joke by this, not only by whether it is funny.",
+  "origin": "A comedy-criticism term, widely used in debates since the 2010s.",
+  "lines": [
+   "That’s punching down.",
+   "You can’t say that any more.",
+   "Read the room."
+  ],
+  "use": "“Read the room” = notice how people feel before you speak. Accents, disability and ethnicity are the usual danger areas.",
+  "react": "If your joke lands badly: “Sorry, that came out wrong.” Then change the subject.",
+  "status": "current",
+  "region": "US, UK",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "طاقتور پر مذاق punching up، کمزور پر punching down؛ “Read the room” یعنی ماحول دیکھ کر بولو۔"
+ },
+ {
+  "id": "cu-149",
+  "kind": "topic",
+  "title": "Series talk and spoilers",
+  "what": "“What are you watching at the moment?” is one of the best questions in English. Telling an ending without warning is a small social crime. “Binge” = watch many episodes at once; “slow burn” = it starts slowly but is worth it.",
+  "origin": "“Spoiler alert” spread from online forums. The Pitt, Stranger Things and Bridgerton were among 2026’s most-watched series.",
+  "lines": [
+   "No spoilers!",
+   "Where are you up to?",
+   "It gets good in season two.",
+   "I binged the whole thing."
+  ],
+  "use": "Ask “Where are you up to?” before you discuss any episode.",
+  "react": "“I haven’t started it. Give me the pitch in one sentence, no spoilers.”",
+  "status": "current",
+  "region": "global",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "“آج کل کیا دیکھ رہے ہو؟” بہترین سوال ہے؛ انجام بتانے سے پہلے پوچھیں کہاں تک دیکھا۔"
+ },
+ {
+  "id": "cu-150",
+  "kind": "rule",
+  "title": "Disagreeing with a boss or teacher",
+  "what": "Staying silent in front of a senior shows respect at home. In many English-speaking offices and universities silence looks like agreement or no preparation. Polite disagreement about the idea, not the person, is welcome.",
+  "origin": "Flatter hierarchies: your opinion is part of your job.",
+  "lines": [
+   "Can I push back on that a little?",
+   "I see it slightly differently.",
+   "Have we considered…?",
+   "That’s a fair point."
+  ],
+  "use": "Pattern: agree with one part + “but/though” + reason. Avoid “You are wrong”.",
+  "react": "“I see the logic, though I’m worried about the deadline. Could we test it first?”",
+  "status": "classic",
+  "region": "UK, US",
+  "safe": {
+   "work": true,
+   "friends": true
+  },
+  "ur": "خاموشی کو رضامندی سمجھا جاتا ہے؛ خیال سے نرمی سے اختلاف کریں، شخص سے نہیں۔"
+ }
+]

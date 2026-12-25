@@ -1,0 +1,186 @@
+[
+ {
+  "id": "rd-001",
+  "title": "The woman",
+  "author": "Arthur Conan Doyle",
+  "work": "The Adventures of Sherlock Holmes",
+  "level": "C1",
+  "source": {
+   "name": "Project Gutenberg",
+   "page": "https://www.gutenberg.org/ebooks/1661",
+   "licence": "public domain"
+  },
+  "text": "To Sherlock Holmes she is always _the_ woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind. He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position. He never spoke of the softer passions, save with a gibe and a sneer. They were admirable things for the observer—excellent for drawing the veil from men’s motives and actions. But for the trained reasoner to admit such intrusions into his own delicate and finely adjusted temperament was to introduce a distracting factor which might throw a doubt upon all his mental results. Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his. And yet there was but one woman to him, and that woman was the late Irene Adler, of dubious and questionable memory.\n\nI had seen little of Holmes lately. My marriage had drifted us away from each other. My own complete happiness, and the home-centred interests which rise up around the man who first finds himself master of his own establishment, were sufficient to absorb all my attention, while Holmes, who loathed every form of society with his whole Bohemian soul, remained in our lodgings in Baker Street, buried among his old books, and alternating from week to week between cocaine and ambition, the drowsiness of the drug, and the fierce energy of his own keen nature. He was still, as ever, deeply attracted by the study of crime, and occupied his immense faculties and extraordinary powers of observation in following out those clues, and clearing up those mysteries which had been abandoned as hopeless by the official police. From time to time I heard some vague account of his doings: of his summons to Odessa in the case of the Trepoff murder, of his clearing up of the singular tragedy of the Atkinson brothers at Trincomalee, and finally of the mission which he had accomplished so delicately and successfully for the reigning family of Holland. Beyond these signs of his activity, however, which I merely shared with all the readers of the daily press, I knew little of my former friend and companion.",
+  "glossary": [
+   {
+    "w": "eclipse",
+    "meaning": "to make someone else look small or unimportant; here, she outshines all other women",
+    "ur": "ماند کر دینا"
+   },
+   {
+    "w": "abhorrent",
+    "meaning": "hateful, disgusting; it suggests a deep moral or personal dislike",
+    "ur": "قابلِ نفرت"
+   },
+   {
+    "w": "gibe",
+    "meaning": "an unkind joke that makes a person look silly",
+    "ur": "طنز، چبھتی بات"
+   },
+   {
+    "w": "take it",
+    "meaning": "to suppose or believe; “I take it” sounds careful and a little formal",
+    "ur": "میرا خیال ہے"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does Holmes always call Irene Adler?",
+    "answers": [
+     "the woman"
+    ]
+   },
+   {
+    "q": "Who drifted away from Holmes after his marriage?",
+    "options": [
+     "Watson, who tells the story",
+     "The King of Bohemia",
+     "Irene Adler"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which street are the lodgings?",
+    "answers": [
+     "Baker Street",
+     "in Baker Street"
+    ]
+   }
+  ],
+  "grammar": "“I have seldom heard him mention her.” Seldom means “not often” and goes between have and the past participle. It sounds more formal than “I don’t often hear”.",
+  "retell": "Tell a friend who Irene Adler is to Holmes, and how Watson’s life has changed.",
+  "words": 428
+ },
+ {
+  "id": "rd-002",
+  "title": "Down the rabbit-hole",
+  "author": "Lewis Carroll",
+  "work": "Alice’s Adventures in Wonderland",
+  "level": "B2",
+  "source": {
+   "name": "Project Gutenberg",
+   "page": "https://www.gutenberg.org/ebooks/11",
+   "licence": "public domain"
+  },
+  "text": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”\n\nSo she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.\n\nThere was nothing so _very_ remarkable in that; nor did Alice think it so _very_ much out of the way to hear the Rabbit say to itself, “Oh dear! Oh dear! I shall be late!” (when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually _took a watch out of its waistcoat-pocket_, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.\n\nIn another moment down went Alice after it, never once considering how in the world she was to get out again.",
+  "glossary": [
+   {
+    "w": "peep",
+    "meaning": "to look quickly, often in secret",
+    "ur": "جھانکنا"
+   },
+   {
+    "w": "remarkable",
+    "meaning": "unusual enough to be noticed",
+    "ur": "قابلِ ذکر، غیر معمولی"
+   },
+   {
+    "w": "burning with curiosity",
+    "meaning": "wanting very much to know; stronger than “curious”",
+    "ur": "تجسس سے بے چین"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did the Rabbit take out of its pocket?",
+    "answers": [
+     "a watch"
+    ]
+   },
+   {
+    "q": "Why did Alice not make a daisy-chain?",
+    "answers": [
+     "she felt too sleepy to get up",
+     "it was too much trouble",
+     "she was hot and sleepy"
+    ]
+   }
+  ],
+  "grammar": "“Alice was beginning to get very tired of sitting.” After “tired of” use the -ing form.",
+  "retell": "Tell the story in your own words, from the river bank to the rabbit-hole.",
+  "words": 274
+ },
+ {
+  "id": "rd-003",
+  "title": "The grey prairie",
+  "author": "L. Frank Baum",
+  "work": "The Wonderful Wizard of Oz",
+  "level": "B2",
+  "source": {
+   "name": "Project Gutenberg",
+   "page": "https://www.gutenberg.org/ebooks/55",
+   "licence": "public domain"
+  },
+  "text": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife. Their house was small, for the lumber to build it had to be carried by wagon many miles. There were four walls, a floor and a roof, which made one room; and this room contained a rusty looking cookstove, a cupboard for the dishes, a table, three or four chairs, and the beds. Uncle Henry and Aunt Em had a big bed in one corner, and Dorothy a little bed in another corner. There was no garret at all, and no cellar—except a small hole dug in the ground, called a cyclone cellar, where the family could go in case one of those great whirlwinds arose, mighty enough to crush any building in its path. It was reached by a trap door in the middle of the floor, from which a ladder led down into the small, dark hole.\n\nWhen Dorothy stood in the doorway and looked around, she could see nothing but the great gray prairie on every side. Not a tree nor a house broke the broad sweep of flat country that reached to the edge of the sky in all directions. The sun had baked the plowed land into a gray mass, with little cracks running through it. Even the grass was not green, for the sun had burned the tops of the long blades until they were the same gray color to be seen everywhere. Once the house had been painted, but the sun blistered the paint and the rains washed it away, and now the house was as dull and gray as everything else.",
+  "glossary": [
+   {
+    "w": "in the midst of",
+    "meaning": "in the middle of; a little literary",
+    "ur": "کے بیچ میں"
+   },
+   {
+    "w": "dull",
+    "meaning": "not bright; also boring",
+    "ur": "پھیکا، بے رونق"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What colour is everything around the house?",
+    "answers": [
+     "grey",
+     "gray"
+    ]
+   }
+  ],
+  "grammar": "“Not a tree nor a house broke the broad sweep.” Starting with “not a” makes the emptiness stronger than “no trees”.",
+  "retell": "Describe Dorothy’s home as if you were standing there.",
+  "words": 284
+ },
+ {
+  "id": "rd-004",
+  "title": "About the book: Pride and Prejudice",
+  "author": "Our text",
+  "work": "Pride and Prejudice",
+  "level": "B2",
+  "source": {
+   "name": "Fluent 180",
+   "licence": "about"
+  },
+  "text": "Elizabeth Bennet is clever, quick to laugh and even quicker to judge. When the rich Mr Darcy arrives in her village, he seems to look down on everyone, and he refuses to dance with her. She decides on the spot that he is the last man she could ever like.\n\nThe story follows the slow collapse of that opinion. Darcy has to learn that good manners are not beneath him; Elizabeth has to admit that being witty is not the same as being right. Around them, sisters, aunts and neighbours gossip about money and marriage, because for women of that time the two were almost the same thing.\n\nPeople still mention the book when a couple begin by disliking each other. If a friend says, “It’s all very Mr Darcy”, they mean that somebody looks proud and cold but may be kind underneath.",
+  "glossary": [
+   {
+    "w": "look down on",
+    "meaning": "to think you are better than someone",
+    "ur": "حقیر سمجھنا"
+   },
+   {
+    "w": "on the spot",
+    "meaning": "immediately, without thinking",
+    "ur": "فوراً، اسی وقت"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does Darcy refuse to do?",
+    "answers": [
+     "dance with Elizabeth",
+     "dance with her"
+    ]
+   }
+  ],
+  "grammar": "“The last man she could ever like” means the least likely one, not the final one.",
+  "retell": "Talk about someone you misjudged at first.",
+  "words": 143
+ }
+]
