@@ -358,12 +358,12 @@
   "accent": "en-GB",
   "level": "C1",
   "kind": "talk",
-  "mins": 7.1,
+  "mins": 7.8,
   "media": {
    "type": "youtube",
    "yt": "5uXQG7yFDaA",
    "start": 230,
-   "end": 655
+   "end": 701
   },
   "source": {
    "name": "Gresham College (Leslie Thomas QC, Does the State Really Care When It Kills You?, October 2020)",
@@ -1580,6 +1580,197 @@
   "speak": "Speak for 90 seconds and argue a position: 'A good teacher should let students make expensive mistakes.' Give one reason, one limit, and an example from your own studies or work. Use 'easier said than done' and 'talk someone out of'."
  },
  {
+  "id": "li-290",
+  "day": 145,
+  "title": "Podcast: a quarter pounder, an apple pie and the rules of tipping",
+  "accent": "en-IE",
+  "level": "C1",
+  "kind": "podcast",
+  "mins": 7.2,
+  "media": {
+   "type": "youtube",
+   "yt": "RXcC6ZYl-ss",
+   "start": 1164,
+   "end": 1597
+  },
+  "source": {
+   "name": "The 2 Johnnies (podcast, episode 60, April 2019)",
+   "page": "https://www.youtube.com/watch?v=RXcC6ZYl-ss",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "tip",
+    "meaning": "extra money given for good service",
+    "ur": "بخشش، ٹِپ"
+   },
+   {
+    "w": "a service charge",
+    "meaning": "money for service already added to the bill",
+    "ur": "سروس چارج"
+   },
+   {
+    "w": "above and beyond",
+    "meaning": "more than your duty requires",
+    "ur": "فرض سے بڑھ کر"
+   },
+   {
+    "w": "dense",
+    "meaning": "Literal: thick. Informal: stupid.",
+    "ur": "کند ذہن"
+   },
+   {
+    "w": "at the best of times",
+    "meaning": "even when conditions are good",
+    "ur": "اچھے حالات میں بھی"
+   },
+   {
+    "w": "quid",
+    "meaning": "British and Irish slang: pounds or euros (no plural s)",
+    "ur": "پاؤنڈ یا یورو (عوامی)"
+   },
+   {
+    "w": "a lad",
+    "meaning": "Irish and British: a boy or man",
+    "ur": "لڑکا، آدمی"
+   },
+   {
+    "w": "take someone for a ride",
+    "meaning": "Literal: drive a person somewhere. Implied: cheat them.",
+    "ur": "کسی کو چونا لگانا"
+   },
+   {
+    "w": "derogatory",
+    "meaning": "showing a low opinion of someone; insulting",
+    "ur": "توہین آمیز"
+   },
+   {
+    "w": "give out about someone",
+    "meaning": "Irish English: complain about someone",
+    "ur": "کسی کی برائی یا شکایت کرنا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the general subject?",
+    "options": [
+     "The best way to cook beef",
+     "Money given to staff, in America and at home",
+     "A quarrel with a taxi company"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the restaurant story become funny?",
+    "options": [
+     "The food is thrown at them",
+     "They forget to pay",
+     "The woman at the counter cannot understand the accent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do they finally admit about bad service?",
+    "options": [
+     "They would never dare to complain",
+     "They always refuse to pay",
+     "They write bad reviews"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "What percentage is suggested for tips in Ireland?",
+    "answers": [
+     "10",
+     "10%",
+     "10 per cent",
+     "ten per cent"
+    ]
+   },
+   {
+    "q": "What did the woman think that he had ordered?",
+    "answers": [
+     "an apple pie",
+     "apple pie"
+    ]
+   },
+   {
+    "q": "What does a barman put in front of you to show that a drink is waiting?",
+    "answers": [
+     "a beer mat",
+     "beer mat",
+     "beer mats",
+     "a mat"
+    ]
+   },
+   {
+    "q": "Why are American dollars good for tipping?",
+    "answers": [
+     "there are dollar bills",
+     "they are notes",
+     "they have dollar bills",
+     "they are paper, not coins",
+     "bills not coins"
+    ]
+   },
+   {
+    "q": "Where did one man work as a schoolboy?",
+    "answers": [
+     "SuperValu",
+     "a supermarket",
+     "Super Valu",
+     "in a supermarket",
+     "Super Value"
+    ]
+   },
+   {
+    "q": "What did he bring to the car for old ladies?",
+    "answers": [
+     "trolleys",
+     "the trolley",
+     "trolleys of shopping",
+     "the trolleys",
+     "their shopping"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). They would like the government to print a two-euro ____.",
+    "answers": [
+     "note",
+     "bill"
+    ]
+   }
+  ],
+  "dictation": [
+   "Ask the local people before you leave without paying extra.",
+   "The staff in America were quick and very friendly.",
+   "He left his money on the counter and the barman took what was needed.",
+   "After a night of free drinks he was afraid of the bill.",
+   "Famous people must leave more, or others will talk."
+  ],
+  "shadow": [
+   "tipping is expensive",
+   "is actually so",
+   "I thought we were on a hidden camera show",
+   "my accent isn't great at the",
+   "How much do I owe you?",
+   "it feels weird",
+   "I feel obliged"
+  ],
+  "summary": "Two comedians from the Irish countryside begin with dull advice from a travel website and quickly leave it behind. Across the ocean, they say, workers live on what customers leave, and the kindness is real. One of them remembers a counter where his order for a burger was heard as a dessert, again and again, until he suspected a television trick. Then come tales of bars: money left openly beside the glass, a system of cardboard squares, and terror when the evening ends. At home, coins seem insulting, although one boy grew rich by looking hopefully at shoppers. They finish by confessing that they are too polite to object to the wrong dinner.",
+  "accent_notes": [
+   "The harder half of the day: two friends from County Tipperary who interrupt each other and imitate voices. Expect to hear perhaps half on the first play.",
+   "Irish features: TH becomes T or D ('ting', 'dat'), R is strong in 'quarter' and 'barman', T at the end of a word is soft and airy in 'that' and 'out', and 'tipping' is 'tippin''.",
+   "The misunderstanding itself is a lesson. In 'quarter pounder' the vowels and soft T were strange to the American, who heard 'apple pie'.",
+   "Irish words: 'your man' or 'the lad' (that person), 'sound' (kind, or thank you), 'giving out' (complaining), 'grand' (fine; it is also a thousand).",
+   "Stories are told in the present with 'and I was like...' and 'he'd be like...'. This means 'said'.",
+   "Strong language: several swear words used for fun, including the F-word. The jokes about the waitress and money are not meant seriously. Captions are very unreliable here."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Tipping should be abolished and staff should be paid properly.' Compare two countries, answer the claim that tips improve service, and tell one short story. Use 'above and beyond' and 'at the best of times'."
+ },
+ {
   "id": "li-291",
   "day": 146,
   "title": "Physics lecture: Einstein's man in the chest",
@@ -2465,6 +2656,191 @@
   "speak": "Speak for 90 seconds and argue a position: 'Good tools are made by people who suffered with bad ones.' Use the story of C++ and one tool or app from your own life, then give one example against the claim. Use 'counterproductive' and 'in its own right'."
  },
  {
+  "id": "li-296",
+  "day": 148,
+  "title": "Training: a moot court on homes, shelters and rights",
+  "accent": "en-ZA",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 7.0,
+  "media": {
+   "type": "youtube",
+   "yt": "EcmunVPLGyQ",
+   "start": 37,
+   "end": 457
+  },
+  "source": {
+   "name": "Nelson Mandela University Faculty of Law, South Africa (Moot Court Final, August 2017)",
+   "page": "https://www.youtube.com/watch?v=EcmunVPLGyQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "a moot court",
+    "meaning": "a practice court in which law students argue an invented case",
+    "ur": "قانون کے طلبہ کی مشقی عدالت"
+   },
+   {
+    "w": "the applicant / the respondent",
+    "meaning": "the side that brings the case / the side that must answer it",
+    "ur": "درخواست گزار / جواب دہندہ"
+   },
+   {
+    "w": "co-counsel",
+    "meaning": "the other lawyer on your side",
+    "ur": "ساتھی وکیل"
+   },
+   {
+    "w": "infringe",
+    "meaning": "break or limit a right",
+    "ur": "حق کی خلاف ورزی کرنا"
+   },
+   {
+    "w": "dignity",
+    "meaning": "the value and respect that every person deserves",
+    "ur": "وقار"
+   },
+   {
+    "w": "recuperate",
+    "meaning": "rest and get your strength back",
+    "ur": "آرام کر کے بحال ہونا"
+   },
+   {
+    "w": "a shred of evidence",
+    "meaning": "even the smallest proof",
+    "ur": "ذرہ بھر ثبوت"
+   },
+   {
+    "w": "an eviction",
+    "meaning": "forcing people by law to leave their home",
+    "ur": "بے دخلی"
+   },
+   {
+    "w": "a submission",
+    "meaning": "legal: an argument presented to a judge",
+    "ur": "عدالت میں پیش کی گئی دلیل"
+   },
+   {
+    "w": "entitled to",
+    "meaning": "having the legal right to",
+    "ur": "کا حق دار"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the case about?",
+    "options": [
+     "Who owns a new block of flats",
+     "Whether the rules of a temporary shelter are lawful",
+     "Why a shelter was destroyed by fire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the judges do during the speeches?",
+    "options": [
+     "They stay silent until the end",
+     "They argue with one another",
+     "They interrupt with questions about the facts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the key point of the second side?",
+    "options": [
+     "The shelter is not a home, so home rights do not apply",
+     "The residents have broken the furniture",
+     "The Constitution says nothing about housing"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (A NUMBER). The right to housing is in section ____ of the Constitution.",
+    "answers": [
+     "26",
+     "twenty-six"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The applicants attack the family separation rule and the ____ rule.",
+    "answers": [
+     "lockout",
+     "lock-out"
+    ]
+   },
+   {
+    "q": "Until what time is the shelter closed to residents on weekdays?",
+    "answers": [
+     "5 p.m.",
+     "5 pm",
+     "five",
+     "5",
+     "five in the afternoon",
+     "5:00 p.m."
+    ]
+   },
+   {
+    "q": "Why does the second applicant need to rest in the day?",
+    "answers": [
+     "he works night shifts",
+     "he works at night",
+     "night shifts",
+     "night shift",
+     "because he works night shifts"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The respondents defend the rules as a matter of ____.",
+    "answers": [
+     "security"
+    ]
+   },
+   {
+    "q": "What was the normal maximum stay?",
+    "answers": [
+     "12 months",
+     "twelve months",
+     "one year",
+     "a year"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). The facts mention only ____ applicants.",
+    "answers": [
+     "five",
+     "5"
+    ]
+   }
+  ],
+  "dictation": [
+   "A home is a place where you sleep, wash and keep your things.",
+   "A judge asks why the man did not request permission.",
+   "Permission to return late is not permission to stay in the day.",
+   "The other side says that emergency help is not a permanent house.",
+   "The speaker cannot say how many families live there."
+  ],
+  "shadow": [
+   "may it please the court",
+   "why can that person",
+   "who works night shifts",
+   "it's a matter of security",
+   "for all these reasons it is our submission",
+   "do you know from the facts how many"
+  ],
+  "summary": "Law students in South Africa practise in front of a panel of judges. The imaginary clients lost their houses and were given beds in a shelter where couples sleep apart and everyone must go out each day. The first team describes what makes a place a home and tells of a worker who has nowhere to sleep after his shift. A judge interrupts at once: did he ever ask? The student has to separate two kinds of permission. The rival team answers that a bed offered in a crisis is not a permanent address, so its residents cannot demand everything that a householder can. A last question catches the speaker without figures.",
+  "accent_notes": [
+   "The harder half of the day: a real room, a far microphone and four students with different South African backgrounds. No student is named here.",
+   "The first team has features of African English: full vowels in weak syllables ('ap-pli-cants', 'shel-ter'), little contrast between 'live' and 'leave', and even stress.",
+   "The second team sounds closer to Afrikaans-influenced and general South African English: a short, raised E in 'rest' and 'bed', a central I in 'this' and 'if', and a clipped rhythm.",
+   "Court formulas carry you through: 'may it please the court', 'my lords and my lady', 'it is our submission that'. They hold no information, so breathe there.",
+   "Questions from the judge overlap with the speech and sound soft. Listen for the student's repair: 'the facts don't specifically state that, but I would infer...'.",
+   "The captions write 'IKEA' or 'Takaya' for the name of the shelter, which sounds like Ikhaya, 'home' in Zulu and Xhosa. The case is based on real South African law, and homelessness is the topic."
+  ],
+  "speak": "Speak for 90 seconds as a lawyer. Choose a side: may a free shelter send its residents out during the day? Begin with 'May it please the court', give two reasons, and answer the judge's question 'Why did he not ask for permission?'. Use 'entitled to' and 'infringe'."
+ },
+ {
   "id": "li-297",
   "day": 149,
   "title": "Question time with an engineer: submarines, aliens and snow in the dish",
@@ -3174,6 +3550,1266 @@
    "The speech is from June 2016. It is one side of a debate, and its figures are claims of that time; the country voted to leave."
   ],
   "speak": "Speak for 90 seconds against this speaker, or for him, but use his method: take two foreign models that people praise and show why each one would or would not work in your own country. Use 'bite the bullet' and 'suppose we...'."
+ },
+ {
+  "id": "li-301",
+  "day": 151,
+  "title": "Linguistics lecture: the blind spots of your first language",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 8.7,
+  "media": {
+   "type": "youtube",
+   "yt": "l_gxQjEDG6M",
+   "start": 432,
+   "end": 955
+  },
+  "source": {
+   "name": "Queen's University Belfast (Piotr Blumczynski, inaugural lecture, October 2024)",
+   "page": "https://www.youtube.com/watch?v=l_gxQjEDG6M",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "an inaugural lecture",
+    "meaning": "the first public lecture of a new professor",
+    "ur": "پروفیسر کا افتتاحی لیکچر"
+   },
+   {
+    "w": "venerable",
+    "meaning": "old and respected",
+    "ur": "قابلِ احترام، قدیم"
+   },
+   {
+    "w": "a petrolhead",
+    "meaning": "informal: a person who loves cars",
+    "ur": "گاڑیوں کا دیوانہ"
+   },
+   {
+    "w": "cringy",
+    "meaning": "informal: so embarrassing that you want to hide",
+    "ur": "شرمندگی دلانے والا"
+   },
+   {
+    "w": "a blind spot",
+    "meaning": "Literal: an area that a driver cannot see. Implied: a fault you do not notice in yourself.",
+    "ur": "وہ جگہ یا کمزوری جو نظر نہ آئے"
+   },
+   {
+    "w": "skewed",
+    "meaning": "not accurate because it leans to one side",
+    "ur": "ٹیڑھا، غیر متوازن"
+   },
+   {
+    "w": "desensitised",
+    "meaning": "no longer noticing or feeling something",
+    "ur": "بے حس، عادی"
+   },
+   {
+    "w": "ethnocentrism",
+    "meaning": "judging everything by the customs of your own people",
+    "ur": "اپنی قوم کو معیار سمجھنا"
+   },
+   {
+    "w": "entrenchment",
+    "meaning": "becoming so fixed that change is difficult",
+    "ur": "جڑ پکڑ جانا"
+   },
+   {
+    "w": "a tenet",
+    "meaning": "a main belief of a theory",
+    "ur": "بنیادی اصول"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the main idea?",
+    "options": [
+     "Cars should have better mirrors",
+     "Everybody should learn to count to twelve",
+     "We do not notice what is normal to us, including our language"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does he talk about counting?",
+    "options": [
+     "To prove that mathematics is wrong",
+     "To show that the body shapes our ideas",
+     "To advertise a children's programme"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he mix styles?",
+    "options": [
+     "He places family jokes beside technical terms",
+     "He speaks only in formal quotations",
+     "He sings part of the lecture"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (A NUMBER). ____ per cent of drivers asked believed that their car had a dangerous blind spot.",
+    "answers": [
+     "44",
+     "forty-four"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). We do not see our own ____, because it is always there.",
+    "answers": [
+     "nose"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). To reset your sense of smell, smell some ____.",
+    "answers": [
+     "coffee beans",
+     "coffee"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). A mentor of his says that cultural barriers are built out of ____.",
+    "answers": [
+     "grammar"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). His little son believed that he himself had no ____ (the speaker's joke is about how people sound).",
+    "answers": [
+     "language",
+     "accent"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). A system based on ____ would be easier to divide.",
+    "answers": [
+     "12",
+     "twelve"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). In one language of Mexico, speakers count on the ____ of a closed fist.",
+    "answers": [
+     "knuckles"
+    ]
+   }
+  ],
+  "dictation": [
+   "Nearly half of the drivers blamed the design of the car.",
+   "The brain filters out things that would confuse us.",
+   "Only minorities are called ethnic in some supermarkets.",
+   "A person deep in a trench cannot see far.",
+   "Some Californians counted the spaces between their fingers."
+  ],
+  "shadow": [
+   "I'm a bit of a petrol head",
+   "we don't normally see our own nose",
+   "I find that bit humbling",
+   "Smell some coffee beans.",
+   "Have you noticed?",
+   "How could I not be?",
+   "We think through speaking."
+  ],
+  "summary": "A Polish professor in Belfast opens his first formal lecture with his love of fast cars, and the joke turns out to be the plan. A light in the mirror warns drivers about something that they cannot see. Our minds, he says, need a similar warning. They throw away familiar information all day, from the smell of a shop to the sound of our own speech, and so we imagine that only other people are unusual. The last part looks at numbers. Most of us count in tens simply because of our hands, while communities that use their hands differently count in another way. Thought, he concludes, begins in the body.",
+  "accent_notes": [
+   "The clearer half of the day, although it is dense. Piotr Blumczynski is Polish, with a precise, mostly British accent and long experience of Northern Ireland.",
+   "From Polish: a firm rolled or tapped R in 'horsepower' and 'grammar', full vowels in 'per-cep-tion', and strong clear S and SH sounds. TH is usually good.",
+   "He slows down before a term and explains it after: 'this is called entrenchment', 'which is called ethnocentrism, of course'. Write the term and the example together.",
+   "Humour: 'to put it mildly', 'if you like', 'today's episode is sponsored by the letter E' (an old children's TV joke), and a wife who dislikes the 'sports plus' button.",
+   "Rhetorical questions guide the lecture: 'Why?', 'Have you noticed?', 'What could be more natural than that?'. The answer always follows.",
+   "'Octal' means based on eight, 'senary' on six; the caption writes 'scenery'. He repeats a common idea about elevator music in order to make his point."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Nobody can understand their own culture until they learn a second language.' Use one blind spot from Urdu or English, then admit a case where the claim fails. Use 'a blind spot' and 'to put it mildly'."
+ },
+ {
+  "id": "li-302",
+  "day": 151,
+  "title": "Podcast: Monopoly, Pangaea and a world with no borders",
+  "accent": "en-scotland",
+  "level": "C1",
+  "kind": "podcast",
+  "mins": 5.9,
+  "media": {
+   "type": "youtube",
+   "yt": "xOspyrUdajI",
+   "start": 1421,
+   "end": 1777
+  },
+  "source": {
+   "name": "Some Laugh (Glasgow comedy podcast, episode 143, February 2025)",
+   "page": "https://www.youtube.com/watch?v=xOspyrUdajI",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "money is no object",
+    "meaning": "you can spend as much as you like",
+    "ur": "پیسے کی کوئی فکر نہیں"
+   },
+   {
+    "w": "in plain sight",
+    "meaning": "where everybody can see, but nobody notices",
+    "ur": "سب کے سامنے"
+   },
+   {
+    "w": "adjacent to",
+    "meaning": "next to; here, similar to",
+    "ur": "کے قریب، ملتا جلتا"
+   },
+   {
+    "w": "slag someone off",
+    "meaning": "British slang: make unkind jokes about a person",
+    "ur": "کسی کا مذاق اڑانا"
+   },
+   {
+    "w": "not have the heart to",
+    "meaning": "be too kind or too sad to do something",
+    "ur": "دل نہ ماننا"
+   },
+   {
+    "w": "stick at something",
+    "meaning": "continue although it is difficult",
+    "ur": "لگے رہنا"
+   },
+   {
+    "w": "the jury's out",
+    "meaning": "Literal: the jury is still deciding. Implied: we cannot be sure yet.",
+    "ur": "فیصلہ ابھی باقی ہے"
+   },
+   {
+    "w": "dumbfounded",
+    "meaning": "so surprised that you cannot speak",
+    "ur": "ششدر، ہکا بکا"
+   },
+   {
+    "w": "go against the grain",
+    "meaning": "Literal: cut wood the wrong way. Implied: do the opposite of others.",
+    "ur": "رَو کے خلاف جانا"
+   },
+   {
+    "w": "dodgy",
+    "meaning": "British: suspicious or not honest",
+    "ur": "مشکوک"
+   }
+  ],
+  "gist": [
+   {
+    "q": "How does the talk begin?",
+    "options": [
+     "With a plan to buy a pub",
+     "With hobbies that one of them is too shy to do in public",
+     "With the results of a card competition"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the listener's strange question about?",
+    "options": [
+     "Moving to South America",
+     "Making a new board game",
+     "Joining the continents together again"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the joke at the end?",
+    "options": [
+     "His great political idea is already a famous song",
+     "He has forgotten his own name",
+     "Nobody has a passport"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "About how much do board games cost, says one man?",
+    "answers": [
+     "30 quid",
+     "£30",
+     "30 pounds",
+     "thirty pounds",
+     "thirty quid"
+    ]
+   },
+   {
+    "q": "Which game does Steve enjoy?",
+    "answers": [
+     "Monopoly"
+    ]
+   },
+   {
+    "q": "For how many weeks did the couple live round the corner?",
+    "answers": [
+     "six",
+     "6",
+     "six weeks"
+    ]
+   },
+   {
+    "q": "What special job did the winner have in the game?",
+    "answers": [
+     "banker",
+     "the banker",
+     "he was the banker"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). The supercontinent existed about 300 to ____ million years ago.",
+    "answers": [
+     "200",
+     "two hundred"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). One of them jokes that the sea between Britain and France was the original ____.",
+    "answers": [
+     "Brexit"
+    ]
+   },
+   {
+    "q": "Who wrote the song that is quoted at the end?",
+    "answers": [
+     "John Lennon",
+     "Lennon"
+    ]
+   }
+  ],
+  "dictation": [
+   "Playing cards in a pub is acceptable because you are drinking.",
+   "The same game stayed on the table for weeks.",
+   "They did not want to clear it away.",
+   "Islands have borders made by nature.",
+   "He imagines a world without visas or passports."
+  ],
+  "shadow": [
+   "I like playing cards",
+   "I quite like playing Monopoly",
+   "why not do it in public",
+   "we wanted to finish it",
+   "I think borders are bad",
+   "I think that sounds great",
+   "is that one of your poems"
+  ],
+  "summary": "Three Glasgow comedians drift from one subject to another. If they were rich, what would they do for fun? One confesses a love of quiet table games but fears the laughter of his friends. A neighbour's visit years ago is remembered, when a single match covered the whole table for a month and became a symbol of married patience. The winner also controlled the money, which raises questions. Then a message from a listener sends them to the internet to learn a word from geology. Two vote against reuniting the land; the third dreams of free movement for everyone, until his friends point out that a Beatle said it first.",
+  "accent_notes": [
+   "The harder half of the day: fast Glasgow speech with three voices close together. Read the 'prepare' list twice before you listen.",
+   "Glasgow features: a T made in the throat in 'quite' and 'what', a tapped or strong R in 'cards' and 'borders', short 'oo' in 'you' and 'who', and 'aye' for yes.",
+   "Vowels: 'out' and 'now' may sound like 'oot' and 'noo'; 'do not' may be 'dinnae' or 'don't'. 'Wee' means small.",
+   "The humour is in the flat follow-up: 'That's a good sign for the marriage that was to come'. The speaker does not laugh first.",
+   "Digression signals: 'right, that's a weird question', 'go on, then', 'anyway'. Each opens or closes a subject.",
+   "Strong language: the F-word is used casually, and there are light jokes about the Catholic Church and a political party. The geology is wrong on purpose; Britain and France separated much later than the time of Pangaea."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'A world without borders would be better.' Decide, give one practical problem, and answer the person who says that it is only a song. Use 'go against the grain' and 'the jury's out'."
+ },
+ {
+  "id": "li-303",
+  "day": 152,
+  "title": "Case discussion: filming a mother's last moments",
+  "accent": "en-GB",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 7.9,
+  "media": {
+   "type": "youtube",
+   "yt": "N78d5JbHCHM",
+   "start": 9,
+   "end": 483
+  },
+  "source": {
+   "name": "The Point of Care Foundation (Schwartz Round demonstration, Gloucester Royal Hospital, November 2013)",
+   "page": "https://www.youtube.com/watch?v=N78d5JbHCHM",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "the nuts and bolts",
+    "meaning": "Literal: small metal parts. Implied: the practical details.",
+    "ur": "عملی تفصیلات"
+   },
+   {
+    "w": "A&E",
+    "meaning": "British: Accident and Emergency, the hospital department for urgent cases",
+    "ur": "ہسپتال کا ایمرجنسی شعبہ"
+   },
+   {
+    "w": "resuscitation",
+    "meaning": "actions to restart the heart or breathing",
+    "ur": "دل یا سانس بحال کرنے کا عمل"
+   },
+   {
+    "w": "placate",
+    "meaning": "make an angry person calm",
+    "ur": "ٹھنڈا کرنا، راضی کرنا"
+   },
+   {
+    "w": "the trust",
+    "meaning": "British: the organisation that runs a group of public hospitals",
+    "ur": "سرکاری ہسپتالوں کا انتظامی ادارہ"
+   },
+   {
+    "w": "litigation",
+    "meaning": "taking a case to court",
+    "ur": "مقدمہ بازی"
+   },
+   {
+    "w": "resonate with",
+    "meaning": "touch people because they know the same feeling",
+    "ur": "دل کو لگنا"
+   },
+   {
+    "w": "the opening gambit",
+    "meaning": "Literal: a first move in chess. Implied: the thing you say to start.",
+    "ur": "ابتدائی چال یا جملہ"
+   },
+   {
+    "w": "a snap decision",
+    "meaning": "a choice made in a second",
+    "ur": "فوری فیصلہ"
+   },
+   {
+    "w": "a thorny issue",
+    "meaning": "Literal: with thorns. Implied: difficult and likely to cause argument.",
+    "ur": "کانٹوں بھرا، پیچیدہ معاملہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the purpose of the meeting?",
+    "options": [
+     "To let staff talk about the human side of a hard case",
+     "To punish the nurse",
+     "To choose a new camera system"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do the speakers feel about the daughter?",
+    "options": [
+     "They all believe that she is a criminal",
+     "They have no interest in her reasons",
+     "They understand her but are also uneasy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is said about a written policy?",
+    "options": [
+     "It would solve everything",
+     "It might not cover every situation",
+     "It already existed and was ignored"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "What had brought the elderly woman to hospital?",
+    "answers": [
+     "chest pains",
+     "chest pain",
+     "she collapsed with chest pains",
+     "she had collapsed"
+    ]
+   },
+   {
+    "q": "Which two relatives were absent?",
+    "answers": [
+     "her brother and sister",
+     "brother and sister",
+     "the daughter's brother and sister"
+    ]
+   },
+   {
+    "q": "What did the family send to the hospital some days later?",
+    "answers": [
+     "a letter of complaint",
+     "a complaint",
+     "a complaint letter"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). One speaker feels that a memory is different from a ____.",
+    "answers": [
+     "recording"
+    ]
+   },
+   {
+    "q": "Whose view, says one speaker, has not been heard?",
+    "answers": [
+     "the patient's",
+     "the patient",
+     "the patient's view"
+    ]
+   },
+   {
+    "q": "Which department is compared because births may be filmed?",
+    "answers": [
+     "obstetrics",
+     "the maternity department",
+     "maternity"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). One speaker calls the nurse very ____.",
+    "answers": [
+     "brave"
+    ]
+   }
+  ],
+  "dictation": [
+   "The daughter thought that filming was her right.",
+   "The old woman survived the cardiac arrest.",
+   "A mother once stood beside a nurse and watched her son.",
+   "Staff now write everything down to defend themselves.",
+   "Support for staff leads to kinder care for patients."
+  ],
+  "shadow": [
+   "we deal with the nuts and bolts",
+   "it's okay you're doing fine",
+   "I would need to get my head around",
+   "how would I feel if my daughter was",
+   "I can completely see the daughter's point of view",
+   "she was very brave",
+   "it's a thorny issue"
+  ],
+  "summary": "Doctors, nurses and other workers in an English hospital sit together and discuss one difficult event. While a team fought to save an old woman, a relative began recording on a phone. A nurse stopped her, and later the family protested. The group does not look for a guilty person. One woman remembers letting a parent stay in the room, another fears that pictures could be used in court, and somebody points out that new babies are often filmed. Several admit that they would not know what to do. Short comments between the scenes explain why such meetings exist: people who feel understood by colleagues treat the sick more gently.",
+  "accent_notes": [
+   "The clearer half of the day, with many voices: mostly educated southern and south-western British speech, in a quiet room, with interviews cut between the scenes.",
+   "Fast weak forms hide the grammar: 'would have been felt to be', 'might not fit so neatly into'. Catch the main verb and let the small words go.",
+   "British softening before disagreement: 'I suspect', 'somehow', 'a little bit of distress', 'I'd be interested in how she did it'. The feeling is stronger than the words.",
+   "Listen for the turn from empathy to doubt: 'I can completely see the daughter's point of view, but at the same time...'.",
+   "New speakers are not announced. A change of pitch and room sound is the only signal, so write one keyword for each voice.",
+   "Upsetting content: a cardiac arrest, death in hospital and a disabled son. The old woman in the main case survived."
+  ],
+  "speak": "Speak for 90 seconds as a member of the group: should relatives be allowed to film emergency treatment? Give your view, show that you understand the other side, and propose one clear rule. Use 'a snap decision' and 'I can completely see..., but at the same time...'."
+ },
+ {
+  "id": "li-304",
+  "day": 152,
+  "title": "Debate: should we stop machines that are built to persuade us?",
+  "accent": "en-AU",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 7.5,
+  "media": {
+   "type": "youtube",
+   "yt": "7BiSO2yljP4",
+   "start": 375,
+   "end": 824
+  },
+  "source": {
+   "name": "Structural Reasons (World Universities Debating Championship, Sofia, January 2026: open final, University of Sydney, opening government)",
+   "page": "https://www.youtube.com/watch?v=7BiSO2yljP4",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "millennia",
+    "meaning": "thousands of years",
+    "ur": "ہزاروں سال"
+   },
+   {
+    "w": "equity",
+    "meaning": "fairness; here, the equal worth of all people",
+    "ur": "برابری، انصاف"
+   },
+   {
+    "w": "optimise for",
+    "meaning": "design a system to be as good as possible at one thing",
+    "ur": "کسی مقصد کے لیے بہترین بنانا"
+   },
+   {
+    "w": "an info slide",
+    "meaning": "debating term: background facts shown to everybody before the debate",
+    "ur": "بحث سے پہلے دی گئی معلومات"
+   },
+   {
+    "w": "aggregate",
+    "meaning": "collect many small pieces into one",
+    "ur": "یکجا کرنا"
+   },
+   {
+    "w": "hypocrisy",
+    "meaning": "saying one thing and doing another",
+    "ur": "منافقت"
+   },
+   {
+    "w": "malign",
+    "meaning": "wanting to do harm",
+    "ur": "بدخواہ"
+   },
+   {
+    "w": "the likeness of someone",
+    "meaning": "a picture or copy of a person's appearance",
+    "ur": "شبیہ"
+   },
+   {
+    "w": "radicalise",
+    "meaning": "lead a person to extreme opinions",
+    "ur": "انتہا پسند بنانا"
+   },
+   {
+    "w": "a tail risk",
+    "meaning": "a very unlikely event with terrible results",
+    "ur": "کم امکان مگر تباہ کن خطرہ"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What exactly does the team oppose?",
+    "options": [
+     "All computers in schools",
+     "The use of machines in science",
+     "Machines designed to influence people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why would a machine persuade better than a politician?",
+    "options": [
+     "It can become a different, perfect friend for each person",
+     "It speaks louder",
+     "It never needs money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What answer is given to the claim that schools already influence people?",
+    "options": [
+     "Schools are run by machines",
+     "Schools are slow, costly and often fail",
+     "Schools should be closed"
+    ],
+    "answer": 1
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (ONE WORD). At the core, all people know that they are ____, and nothing else is.",
+    "answers": [
+     "human"
+    ]
+   },
+   {
+    "q": "Give one good use of AI that the speaker prefers.",
+    "answers": [
+     "protein folding",
+     "folding proteins",
+     "protein fold",
+     "complex maths",
+     "logical abilities",
+     "computational abilities",
+     "energy efficiency"
+    ]
+   },
+   {
+    "q": "What may power the data centres of the future?",
+    "answers": [
+     "mini nuclear reactors",
+     "nuclear reactors",
+     "a mini nuclear reactor",
+     "nuclear power",
+     "mini nuclear reactor plants"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). Politicians are limited because they have only one ____.",
+    "answers": [
+     "personality"
+    ]
+   },
+   {
+    "q": "What is the second harm, called 'more trivial'?",
+    "answers": [
+     "advertising",
+     "adverts",
+     "ads",
+     "tailored ads"
+    ]
+   },
+   {
+    "q": "Whom might a machine persuade to give up the nuclear codes?",
+    "answers": [
+     "a weak president",
+     "a president",
+     "the president",
+     "a weak and susceptible president"
+    ]
+   },
+   {
+    "q": "Complete the note (THREE WORDS). The speech ends: so ____.",
+    "answers": [
+     "proud to govern"
+    ]
+   }
+  ],
+  "dictation": [
+   "The first task is to explain what would happen instead.",
+   "Small movements of the eye can show a person's mood.",
+   "False videos can support a cruel government.",
+   "One listener is allowed to ask a question.",
+   "Machines miss the hidden meanings in human talk."
+  ],
+  "shadow": [
+   "at the core we are the same",
+   "First on the counterfactual",
+   "What are the harms of this?",
+   "Certainly not",
+   "super cheap, super easy",
+   "they will break the laws",
+   "So proud to govern."
+  ],
+  "summary": "The opening speech of a world final asks the audience to forbid one special branch of technology: programs made to change minds. The Australian speaker begins with a grand idea about equality between people, then lists three steps. Machines could study a lifetime of private data and become the perfect companion for each of us. Governments, sellers and technology firms would use that power badly. When an opponent suggests that schools do the same job, the reply is quick and funny. The final minute imagines rare disasters and argues that work, identity and meaning are safer if this one ability belongs only to us.",
+  "accent_notes": [
+   "The harder half of the day: about 210 words a minute, with almost no pauses. World finalists learn to breathe in the middle of a sentence, not at the end.",
+   "Australian features: 'day' and 'data' move towards 'die', 'like' towards 'loike', no R in 'power' and 'reactor', and a soft D for T in 'capacity' and 'computational'.",
+   "Two numbering systems run together: 'First... second' for arguments and 'first, because... but second, because' for reasons inside them. Indent your notes.",
+   "'The counterfactual' is the world without the technology. 'On our side' and 'on their side' compare the two worlds; that comparison is what judges reward.",
+   "Point of information: one 'Yes', a question, then 'Certainly not, because...'. The speaker answers with two reasons and returns to the plan with 'Finally, on the harms'.",
+   "Exaggeration is part of the style, for example the insult about people on a social network. Claims about companies and countries are arguments, not proven facts."
+  ],
+  "speak": "Speak for 90 seconds as the first opposition speaker: persuasive machines can do good, for example in health or education. Give one strong case, answer the 'perfect friend' argument, and end with 'proud to oppose'. Use 'malign' and 'a tail risk'."
+ },
+ {
+  "id": "li-305",
+  "day": 153,
+  "title": "Podcast: Björk on being discovered twenty years late",
+  "accent": "mixed",
+  "level": "B2",
+  "kind": "podcast",
+  "mins": 6.5,
+  "media": {
+   "type": "youtube",
+   "yt": "n1neWun3G6Q",
+   "start": 215,
+   "end": 604
+  },
+  "source": {
+   "name": "Guy Raz (The Great Creators, Björk, July 2023)",
+   "page": "https://www.youtube.com/watch?v=n1neWun3G6Q",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "knowledgeable",
+    "meaning": "knowing a lot",
+    "ur": "باعلم"
+   },
+   {
+    "w": "flattered",
+    "meaning": "pleased because somebody has praised you",
+    "ur": "تعریف پر خوش"
+   },
+   {
+    "w": "a niche",
+    "meaning": "a small special area where you belong",
+    "ur": "مخصوص چھوٹا دائرہ"
+   },
+   {
+    "w": "pros and cons",
+    "meaning": "good points and bad points",
+    "ur": "فائدے اور نقصانات"
+   },
+   {
+    "w": "eccentric",
+    "meaning": "strange in an interesting way",
+    "ur": "انوکھے مزاج کا"
+   },
+   {
+    "w": "the zeitgeist",
+    "meaning": "the spirit and fashion of a period",
+    "ur": "روحِ عصر"
+   },
+   {
+    "w": "obsessed with",
+    "meaning": "unable to stop thinking about",
+    "ur": "کے جنون میں مبتلا"
+   },
+   {
+    "w": "a commune",
+    "meaning": "a group of people who share a home and property",
+    "ur": "مشترکہ رہائش والی جماعت"
+   },
+   {
+    "w": "vinyl",
+    "meaning": "the material of old records; the records themselves",
+    "ur": "گراموفون ریکارڈ"
+   },
+   {
+    "w": "a soundscape",
+    "meaning": "all the sounds that surround you",
+    "ur": "آوازوں کا ماحول"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What question starts this part?",
+    "options": [
+     "Why she left her country",
+     "How it feels to influence younger artists",
+     "How much her records cost"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What would please her most?",
+    "options": [
+     "A stranger falling in love with an old record of hers",
+     "A song played on every radio station",
+     "A prize for the best costume"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was her home like when she was small?",
+    "options": [
+     "Silent and very strict",
+     "A farm far from any town",
+     "Shared, ordinary and full of loud music"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "How many people came to see her band when she was a teenager?",
+    "answers": [
+     "17",
+     "seventeen",
+     "about 17"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). She imagines music as a ____ with many branches.",
+    "answers": [
+     "tree"
+    ]
+   },
+   {
+    "q": "How old was she when she discovered Kate Bush?",
+    "answers": [
+     "14",
+     "fourteen",
+     "about 14",
+     "maybe 14"
+    ]
+   },
+   {
+    "q": "Where would she like someone to find her record?",
+    "answers": [
+     "a flea market",
+     "in a flea market",
+     "flea markets",
+     "at a flea market",
+     "some flea market"
+    ]
+   },
+   {
+    "q": "In which city did her family share an apartment?",
+    "answers": [
+     "Reykjavik",
+     "Reykjavík"
+    ]
+   },
+   {
+    "q": "Which famous band's album did she dislike as a small child?",
+    "answers": [
+     "the Beatles",
+     "Beatles",
+     "The Beatles"
+    ]
+   },
+   {
+    "q": "What sweet food does she compare good music to?",
+    "answers": [
+     "chocolate pudding",
+     "warm chocolate pudding",
+     "chocolate"
+    ]
+   }
+  ],
+  "dictation": [
+   "The first question comes from the son of the host.",
+   "Being different can bring people of all ages together.",
+   "She listened to one record for months.",
+   "People stood in a queue to choose the next album.",
+   "Music was as normal at home as the furniture."
+  ],
+  "shadow": [
+   "I have some sort of a blind spot",
+   "there's pros and cons with that",
+   "get obsessed by it",
+   "just take it for what it is",
+   "there would be a queue always",
+   "I want to play this next",
+   "I want to be here forever"
+  ],
+  "summary": "A thirteen-year-old fan sends a question through his father, and the Icelandic singer answers it with care. She finds it hard to see her own effect on others. She remembers tiny crowds in her youth and explains that she chose a small personal corner instead of fame. A record from an earlier period once reached her by accident, and nobody told her what to think about it. She hopes that her own work can be met in the same free way. Then she corrects a story about her childhood. Her family were not wild hippies, only working people with long hair who shared rooms and never stopped the music.",
+  "accent_notes": [
+   "The clearer half of the day. Björk is Icelandic, with traces of London; she speaks slowly and thinks aloud.",
+   "From Icelandic: a strong rolled R in 'Reykjavik', 'record' and 'remember', crisp T and K with extra breath, and stress on the first syllable. TH is easy for her, since Icelandic has both TH sounds.",
+   "Her melody jumps: a word may rise suddenly and be held long, as in 'loud', 'love' and 'forever'. The stretched word is the important one.",
+   "She searches with 'I guess', 'sort of' and 'or whatever'. After a long pause comes the picture: a tree, a flea market, a sculpture.",
+   "Listen for 'pros and cons'. She gives only the pros at once, and the cons never arrive. Real talk often leaves a list unfinished.",
+   "The captions spoil several names. 'Sergeant's Peppers' is the Beatles record Sgt. Pepper."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'It is better to be loved by a few than known by millions.' Use Björk's view, one opposite example and your own choice. Use 'pros and cons' and 'a niche'."
+ },
+ {
+  "id": "li-306",
+  "day": 153,
+  "title": "History lecture: who created modern Ukraine?",
+  "accent": "mixed",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 7.6,
+  "media": {
+   "type": "youtube",
+   "yt": "CwzAx8g8jQ8",
+   "start": 308,
+   "end": 766
+  },
+  "source": {
+   "name": "Monterey Initiative in Russian Studies (Serhii Plokhii, Understanding Ukrainian History, lecture 2, June 2022)",
+   "page": "https://www.youtube.com/watch?v=CwzAx8g8jQ8",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "per se",
+    "meaning": "Latin: by itself; exactly that",
+    "ur": "بذاتِ خود"
+   },
+   {
+    "w": "a puppet state",
+    "meaning": "a country that is really controlled by another",
+    "ur": "کٹھ پتلی ریاست"
+   },
+   {
+    "w": "all-out",
+    "meaning": "complete, using every means",
+    "ur": "بھرپور، مکمل"
+   },
+   {
+    "w": "delegitimise",
+    "meaning": "make something seem to have no right to exist",
+    "ur": "ناجائز ٹھہرانا"
+   },
+   {
+    "w": "a predecessor",
+    "meaning": "the person who had the job before you",
+    "ur": "پیش رو"
+   },
+   {
+    "w": "accommodate",
+    "meaning": "Here: accept and satisfy somebody's demands",
+    "ur": "مطالبات ماننا، گنجائش دینا"
+   },
+   {
+    "w": "disintegration",
+    "meaning": "breaking into pieces",
+    "ur": "بکھراؤ، ٹوٹ پھوٹ"
+   },
+   {
+    "w": "a memoir",
+    "meaning": "a book of a person's own memories",
+    "ur": "یادداشتیں"
+   },
+   {
+    "w": "groundbreaking",
+    "meaning": "completely new and important",
+    "ur": "راہ کھولنے والا، انقلابی"
+   },
+   {
+    "w": "secession",
+    "meaning": "leaving a state in order to become independent",
+    "ur": "علیحدگی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the lecturer examining?",
+    "options": [
+     "A political claim about the origin of a country",
+     "The daily life of factory workers",
+     "The route of a modern railway"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he say about that claim?",
+    "options": [
+     "It was invented by scholars at Harvard",
+     "It repeats an old idea of the losers of a civil war",
+     "It appeared for the first time in 2022"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "According to him, what limited the right of nations?",
+    "options": [
+     "The people had to pay for it",
+     "An American president forbade it",
+     "The party decided whether it could be used"
+    ],
+    "answer": 2
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the notes (ONE WORD). The February speech was, in his words, a declaration of ____ without the name.",
+    "answers": [
+     "war"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). In 1917 Lenin attacked the ____ government for refusing Ukrainian demands.",
+    "answers": [
+     "provisional",
+     "Provisional"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). The older version of the claim is found in the ____ of General Denikin.",
+    "answers": [
+     "memoirs",
+     "memoir"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Denikin was a leader of the ____ army.",
+    "answers": [
+     "White"
+    ]
+   },
+   {
+    "q": "Complete the notes (ONE WORD). Before 1917 the Bolsheviks had ____ rather than real policies.",
+    "answers": [
+     "slogans"
+    ]
+   },
+   {
+    "q": "Complete the notes (A NUMBER). President Wilson later announced his ____ points.",
+    "answers": [
+     "14",
+     "fourteen"
+    ]
+   },
+   {
+    "q": "Complete the notes (NO MORE THAN TWO WORDS). The final decision belonged to the working class and, above all, the ____ party.",
+    "answers": [
+     "Communist",
+     "communist"
+    ]
+   }
+  ],
+  "dictation": [
+   "The meeting was recorded and then shown on television.",
+   "He recommends an article by an earlier professor.",
+   "Lenin accepted a movement that already existed.",
+   "The argument about origins is not new.",
+   "The slogan was flexible and had very few details."
+  ],
+  "shadow": [
+   "it's not original",
+   "let us now look at the",
+   "it wasn't there before",
+   "the entire book is",
+   "there was one trick",
+   "if it is in the interest of the revolution",
+   "that provided a lot of flexibility"
+  ],
+  "summary": "A Ukrainian historian teaching in the United States takes one argument from a leader's speech and asks where it was born. The claim is that a neighbouring country was invented by the revolutionaries of 1917. He first reminds listeners how the speech prepared the way for an invasion. Then he replies in two steps. A movement for a separate nation was already strong, and the revolutionaries used it because it weakened their enemies. The claim itself comes from defeated officers who wrote their life stories abroad. He finishes with a warning about fine words: a people was free to choose, but only if the party approved.",
+  "accent_notes": [
+   "The hardest lecture of the fortnight: Serhii Plokhii is Ukrainian, works at Harvard, and speaks without notes, with long sentences and many restarts.",
+   "From Ukrainian: a tapped R, H for G at times, V and W exchanged, TH as D or Z, full vowels everywhere, and 'the' where English needs nothing ('the most specific').",
+   "Stress may surprise you in long words. Listen for the pairs that repeat: 'legitimate' and 'delegitimising', 'policies' and 'slogans', 'argument' and 'claim'.",
+   "Lecture habit: 'one of the arguments that was put forward was that...' reports another person's opinion. 'Well...' then begins his reply.",
+   "The captions turn 'Lenin' into 'legend', 'Latin' and 'millennium', and 'Minsk' into 'ministry'. If a word makes no sense, ask which name sounds like it.",
+   "Sensitive subject: the war in Ukraine. This is one scholar's argument, given in June 2022, and other people dispute it strongly."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'A nation's right to exist does not depend on how old it is.' Give one example from any region, consider the opposite view fairly, and conclude. Use 'delegitimise' and 'per se'."
+ },
+ {
+  "id": "li-307",
+  "day": 154,
+  "title": "Debate: judges, Parliament and human rights",
+  "accent": "en-AU",
+  "level": "C1",
+  "kind": "talk",
+  "mins": 8.4,
+  "media": {
+   "type": "youtube",
+   "yt": "VoZsL5cqJxQ",
+   "start": 86,
+   "end": 588
+  },
+  "source": {
+   "name": "Oxford Union (Dane Luo, debate on leaving the European Convention on Human Rights, opposition, December 2026)",
+   "page": "https://www.youtube.com/watch?v=VoZsL5cqJxQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "enshrine",
+    "meaning": "protect a right by writing it in a law",
+    "ur": "قانون میں محفوظ کرنا"
+   },
+   {
+    "w": "assembly",
+    "meaning": "Here: meeting together in public",
+    "ur": "اجتماع"
+   },
+   {
+    "w": "a backstop",
+    "meaning": "a last protection if everything else fails",
+    "ur": "آخری حفاظتی سہارا"
+   },
+   {
+    "w": "codify",
+    "meaning": "arrange rules into a formal law",
+    "ur": "قانونی شکل دینا"
+   },
+   {
+    "w": "corporal punishment",
+    "meaning": "punishment by hitting the body",
+    "ur": "جسمانی سزا"
+   },
+   {
+    "w": "sovereignty",
+    "meaning": "the full power of a state to govern itself",
+    "ur": "خود مختاری"
+   },
+   {
+    "w": "piecemeal",
+    "meaning": "done bit by bit, without one plan",
+    "ur": "ٹکڑوں میں"
+   },
+   {
+    "w": "fearmongering",
+    "meaning": "making people afraid on purpose",
+    "ur": "خوف پھیلانا"
+   },
+   {
+    "w": "the ball is in your court",
+    "meaning": "Literal: from tennis. Implied: it is now your turn to act.",
+    "ur": "اب فیصلہ آپ کے ہاتھ میں ہے"
+   },
+   {
+    "w": "a blanket ban",
+    "meaning": "a rule that forbids something for everyone, with no exceptions",
+    "ur": "مکمل پابندی"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What does the speaker want?",
+    "options": [
+     "To close the national Parliament",
+     "To give judges more pay",
+     "To keep the Convention"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the main answer to the sovereignty argument?",
+    "options": [
+     "Sovereignty is an old-fashioned idea",
+     "Parliament chose this system and can still refuse to change a law",
+     "European judges are elected"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the speaker treat interruptions?",
+    "options": [
+     "Accepts two, answers both, then insists on moving forward",
+     "Refuses all of them",
+     "Asks the president to remove people"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "Complete the note (NO MORE THAN TWO WORDS). When Parliament and the law fail, the Convention acts as a ____.",
+    "answers": [
+     "backstop",
+     "back stop"
+    ]
+   },
+   {
+    "q": "Complete the note (A NUMBER). The Human Rights Act was passed in ____.",
+    "answers": [
+     "1998"
+    ]
+   },
+   {
+    "q": "With what were Scottish pupils punished?",
+    "answers": [
+     "a leather strap",
+     "leather strap",
+     "a strap"
+    ]
+   },
+   {
+    "q": "Which Prime Minister first let individuals take cases to Strasbourg, in this speech?",
+    "answers": [
+     "Harold Wilson",
+     "Wilson"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The most a court can do is make a ____ that a law does not fit the Convention.",
+    "answers": [
+     "declaration"
+    ]
+   },
+   {
+    "q": "From which country's court did the judges borrow an idea about prisoners?",
+    "answers": [
+     "Canada"
+    ]
+   },
+   {
+    "q": "Complete the note (ONE WORD). The rule against prisoners voting was unlawful because it was a ____ ban.",
+    "answers": [
+     "blanket"
+    ]
+   }
+  ],
+  "dictation": [
+   "The Convention protects a small person against a powerful state.",
+   "One question is about judges whom nobody elected.",
+   "A former minister says that Parliament was overruled.",
+   "The ruling did not give every prisoner a vote.",
+   "The speaker calls the final compromise a success story."
+  ],
+  "shadow": [
+   "No, not yet.",
+   "Mr. President, I can keep going.",
+   "nothing could be further from the truth",
+   "let me just make some way",
+   "And guess what?",
+   "that's a success story",
+   "I must make some progress."
+  ],
+  "summary": "An Australian lawyer studying at Oxford defends a European agreement that some British politicians want to abandon. The opening is a rapid list of freedoms, then a list of real cases about soldiers, pupils, a worker's necklace and neglected children. A member of the audience asks who gave foreign judges such power. The speaker replies with history: elected leaders did. The heart of the speech is a careful description of what a court can and cannot do to a national law. Then a former Home Secretary stands up to complain about votes for prisoners. The speaker thanks her, corrects the description of the case and claims it as an example of peaceful compromise.",
+  "accent_notes": [
+   "The clearer half of the day. Dane Luo studied law in Sydney and now researches at Oxford, so expect Australian vowels with careful courtroom diction.",
+   "Australian traces: 'day' and 'state' lean towards 'die' and 'stite', no R in 'power' and 'court', and a rising tone on items in a list.",
+   "Two real points of information. Notice the etiquette: 'No, not yet', 'I'll give way to my friend', 'I thank the honourable lady for her point', 'I must make some progress'.",
+   "Rebuttal pattern: name the claim ('that's what he claims'), deny it ('nothing could be further from the truth'), explain, then give an example.",
+   "'Let's be very clear' and 'to be clear' come before the sentence that the speaker wants the audience to remember. Write that sentence down.",
+   "Content note: child abuse, torture and domestic violence are mentioned briefly. It is one side of a live political dispute, and captions mishear some case names."
+  ],
+  "speak": "Speak for 90 seconds and argue a position: 'Judges should be able to stop an elected parliament.' Answer the point that nobody voted for the judges, and give one limit on the judges' power. Use 'a backstop' and 'nothing could be further from the truth'."
  },
  {
   "id": "li-308",
