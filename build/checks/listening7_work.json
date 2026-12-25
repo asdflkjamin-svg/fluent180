@@ -2163,7 +2163,7 @@
    "L at the end of a word turns into a W: 'people' is 'peopoo', 'all' is 'aw', 'coconut' keeps its beat at the start.",
    "Reductions: 'do you know what I mean' is 'j'know wha' I mean', 'I've got to' is 'I've gotta', 'going to' is 'gonna'. The phrase is only a pause.",
    "Tone: he praises the party in the same flat voice in which he praises the website's menus. If you hear the words without the irony, you will think that he supports them.",
-   "Adult language and jokes about race. 'Coconut' is an insult; he may joke about himself, but do not use it. The rest of the video is stronger, so we stop at 5:00."
+   "Adult language and jokes about race: he swears, and he quotes a racist word for dark-skinned people. 'Coconut' is an insult too; he may joke about himself, but do not use it. The rest of the video is stronger, so we stop at 5:00."
   ],
   "speak": "Speak for 60 seconds: argue seriously for an idea that you clearly do not believe, for example 'We should have longer queues'. Keep your voice flat. Use 'I'm on board with this' and 'part of the problem'."
  },
@@ -3438,6 +3438,188 @@
    "Modest phrases carry pride: 'There's an argument to be made' means 'Yes, perhaps I am the best'. The captions misspell names: 'Sebie Bosteras' is Seve Ballesteros."
   ],
   "speak": "Speak for 60 seconds: describe something that you achieved after many failures. What was the mental hurdle? Use 'get over', 'pure relief' and 'it's all well and good, but...'."
+ },
+ {
+  "id": "li-188",
+  "day": 94,
+  "title": "Debate: beds in the corridor, First Minister's Questions",
+  "accent": "en-scotland",
+  "level": "C1",
+  "kind": "news",
+  "mins": 8.1,
+  "media": {
+   "type": "youtube",
+   "yt": "yk0hMG3moGQ",
+   "start": 12,
+   "end": 496
+  },
+  "source": {
+   "name": "The Scottish Parliament (First Minister's Questions, 17 December 2026)",
+   "page": "https://www.youtube.com/watch?v=yk0hMG3moGQ",
+   "licence": "link only"
+  },
+  "prepare": [
+   {
+    "w": "the Presiding Officer",
+    "meaning": "the person who controls debates in the Scottish Parliament",
+    "ur": "سکاٹش پارلیمان کا اسپیکر"
+   },
+   {
+    "w": "place on record",
+    "meaning": "formal: say something officially so that it is written down",
+    "ur": "ریکارڈ پر لانا"
+   },
+   {
+    "w": "unprecedented",
+    "meaning": "never seen before",
+    "ur": "جس کی پہلے مثال نہ ہو"
+   },
+   {
+    "w": "damning",
+    "meaning": "showing very clearly that someone has failed",
+    "ur": "سخت الزام ثابت کرنے والا"
+   },
+   {
+    "w": "deplore",
+    "meaning": "formal: say that something is very bad and wrong",
+    "ur": "شدید مذمت کرنا"
+   },
+   {
+    "w": "governance",
+    "meaning": "the way in which an organisation is controlled",
+    "ur": "نظم و نسق"
+   },
+   {
+    "w": "the fallout",
+    "meaning": "Implied: the bad results that follow an event",
+    "ur": "برے نتائج"
+   },
+   {
+    "w": "a trolley",
+    "meaning": "British, in a hospital: a bed on wheels",
+    "ur": "پہیوں والا بستر"
+   },
+   {
+    "w": "deteriorate",
+    "meaning": "become worse",
+    "ur": "حالت بگڑنا"
+   },
+   {
+    "w": "discharge a patient",
+    "meaning": "let a patient leave hospital",
+    "ur": "ہسپتال سے چھٹی دینا"
+   }
+  ],
+  "gist": [
+   {
+    "q": "What is the main complaint?",
+    "options": [
+     "Nurses are paid too much",
+     "Patients are being cared for in corridors, and nobody publishes the scale of it",
+     "A new hospital has not been built"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the First Minister usually answer?",
+    "options": [
+     "By saying that the stories are invented",
+     "By asking for a new election",
+     "With sympathy first, and then a list of plans and figures"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the questioner finally ask for?",
+    "options": [
+     "A national system that counts these cases",
+     "Free parking for visitors",
+     "An end to Christmas holidays"
+    ],
+    "answer": 0
+   }
+  ],
+  "detail": [
+   {
+    "q": "In which city is the hospital?",
+    "answers": [
+     "Aberdeen"
+    ]
+   },
+   {
+    "q": "For how many hours had one patient waited in a corridor?",
+    "answers": [
+     "17",
+     "seventeen",
+     "17 hours"
+    ]
+   },
+   {
+    "q": "On which day will the First Minister visit?",
+    "answers": [
+     "Tuesday",
+     "on Tuesday"
+    ]
+   },
+   {
+    "q": "Which newspaper is mentioned? (The ____)",
+    "answers": [
+     "Herald",
+     "the Herald"
+    ]
+   },
+   {
+    "q": "What do staff use to share out the corridor spaces?",
+    "answers": [
+     "a whiteboard",
+     "whiteboard",
+     "the whiteboard"
+    ]
+   },
+   {
+    "q": "Which illness is spreading very fast?",
+    "answers": [
+     "flu",
+     "influenza",
+     "the flu"
+    ]
+   },
+   {
+    "q": "What percentage of patients leave hospital without delay? (number)",
+    "answers": [
+     "97",
+     "97%",
+     "97 per cent",
+     "ninety-seven"
+    ]
+   }
+  ],
+  "dictation": [
+   "The debate begins with good wishes for Christmas.",
+   "He says that he saw the beds with his own eyes.",
+   "The staff know how good care should look.",
+   "The First Minister will not discuss one patient in detail.",
+   "The answer describes many plans, but it does not say yes."
+  ],
+  "shadow": [
+   "I make two points.",
+   "I will be visiting myself on Tuesday.",
+   "They have no basic dignity.",
+   "Was the First Minister told about that?",
+   "Nurses and doctors know it is unsafe.",
+   "I acknowledge the importance of these issues.",
+   "How many people are just slipping away?"
+  ],
+  "summary": "The last question time before Christmas opens with warm wishes, and a minute later the tone is icy. A Labour politician has visited a big hospital in the north-east and reports what the staff showed him. Old people lie in rows along the walls, without quiet or privacy, and one of them died before anybody noticed. He wants to know whether the head of the government heard about it. The reply is careful: private cases cannot be discussed, plans exist, a visit is arranged, and flu is making everything harder. So the questioner returns to one simple demand. If hospitals can measure every space in a corridor, why can the country not add up the total?",
+  "accent_notes": [
+   "The hard half of the day: formal speech from Scottish politicians, at full speed and in long sentences. The questioner is Michael Marra; the chair interrupts only to give the turn to speak.",
+   "Scottish R is pronounced everywhere, often as a tap: 'corridor', 'nurses', 'murderers', 'hours', 'under'. There are no silent Rs to guess.",
+   "Vowels are short and pure: 'told', 'cold' and 'those' do not slide, and 'staff', 'last' and 'pass' share one short A.",
+   "Tone: grief is shown by slowing down. Short words arrive one by one in 'they have no basic dignity'. Then a quick question follows like a slap: 'Was the First Minister told about that?'",
+   "Spot the polite escape: 'I acknowledge', 'I accept', 'I appreciate the pressures'. After such words comes a plan, not a yes or a no.",
+   "Upsetting content: deaths in hospital and neglected patients. These are claims in a political debate; the clip gives both sides and no final proof."
+  ],
+  "speak": "Speak for 60 seconds: complain to an official about a public service. Begin politely, describe one thing that you saw, and finish with a direct question. Use 'with my own eyes' and 'I acknowledge'."
  },
  {
   "id": "li-189",

@@ -76,7 +76,7 @@ Conor | That’s all right for you to say, you’re good at stealing bikes. | It
 Conor | I’d be happy with just one nice, reliable bike. | I want one good girlfriend. | The sweetest declaration of love in the series, and it is about a bicycle. | ‘Reliable’ = that you can depend on.
 Jock | Fair enough. Give me the make and model and I’ll nick it for you. | Tell me which one; I will steal it. | Friendship: he disagrees and helps. | ‘Fair enough’ = I accept your reason. ‘Nick’ = steal (UK and Ireland). ‘Make’ = the brand.
 Conor (voice-over) | Seany fell in love with this wan called Dicey Derbhla, and she ended up giving him the flick. | She left him. | A warning told like an old legend. | ‘This wan’ (one) = this girl (Irish). ‘Give someone the flick’ = end it. ‘End up + -ing’ = finally.
-Conor (voice-over) | He used to be gifted at stealing, but his heart just wasn’t in it any more. | He lost his interest in crime. | The language of a retired artist, used for a thief. | ‘Your heart isn’t in it’ = you do it with no enthusiasm.
+Conor (voice-over) | He used to be gifted at stealing […], but his heart just wasn’t in it any more. | He lost his interest in crime. | The language of a retired artist, used for a thief. | ‘Your heart isn’t in it’ = you do it with no enthusiasm.
 Conor’s mother | He knew if he won your grandad over, he’d have me too. | He pleased my father first. | Beneath the jokes, a tender story of a wooden cot. | ‘Win someone over’ = gain their support. She has just used ‘up the pole’, Irish slang for pregnant.""",
 """mentor | an experienced person who guides you | استاد، رہنما
 reliable | that you can trust or depend on | قابلِ اعتماد

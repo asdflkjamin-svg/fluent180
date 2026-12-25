@@ -176,7 +176,7 @@ lesson(180, "Romesh Ranganathan nearly joins the other side", "en-GB", "C1", "co
      "L at the end of a word turns into a W: 'people' is 'peopoo', 'all' is 'aw', 'coconut' keeps its beat at the start.",
      "Reductions: 'do you know what I mean' is 'j'know wha' I mean', 'I've got to' is 'I've gotta', 'going to' is 'gonna'. The phrase is only a pause.",
      "Tone: he praises the party in the same flat voice in which he praises the website's menus. If you hear the words without the irony, you will think that he supports them.",
-     "Adult language and jokes about race. 'Coconut' is an insult; he may joke about himself, but do not use it. The rest of the video is stronger, so we stop at 5:00."],
+     "Adult language and jokes about race: he swears, and he quotes a racist word for dark-skinned people. 'Coconut' is an insult too; he may joke about himself, but do not use it. The rest of the video is stronger, so we stop at 5:00."],
     "Speak for 60 seconds: argue seriously for an idea that you clearly do not believe, for example 'We should have longer queues'. Keep your voice flat. Use 'I'm on board with this' and 'part of the problem'."),
 
 lesson(183, "My Financial Career: a man, a bank and fifty-six dollars", "en-CA", "B2", "comedy", 6.1,
