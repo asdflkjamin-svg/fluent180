@@ -28,7 +28,7 @@ t "He is angry on me" or "angry from me" → "He's angry with me." The noun is "
 a What makes you angry on the roads?
 s cross = mild, British, often with children; mad = American informal
 # scared | /skeəd/ | SKAIRD | A2 | neutral | negative
-= adjective | L | afraid | Feeling fear. | ڈرا ہوا، خوفزدہ | I'm scared of heights. | frightened child hiding behind a parent's leg
+= adjective | L | afraid | Feeling fear. | ڈرا ہوا، خوفزدہ | I'm scared of heights. | frightened child hiding behind a parent's leg at a doorway
 i Adults say it freely and often lightly. "I'm scared to ask" can be a joke meaning the answer may be bad.
 c scared of dogs; scared to ask; get scared; scared stiff; too scared to move
 p scared of + noun/-ing; scared to + verb
@@ -84,7 +84,7 @@ a Who is the most content person you know?
 s satisfied = you got what you expected
 @ personality
 # friendly | /ˈfrend.li/ | FREND-lee | A1 | neutral | positive
-= adjective | L | kind and easy to talk to | Pleasant and easy to talk to. | ملنسار، دوستانہ | The neighbours are really friendly. | smiling neighbour waving over a garden fence
+= adjective | L | kind and easy to talk to | Pleasant and easy to talk to. | ملنسار، دوستانہ | The neighbours are really friendly. | smiling neighbour waving hello over a low garden fence
 i The first thing people praise in a place: "The people were so friendly." It does not mean they want to be close friends.
 c a friendly face; friendly staff; friendly with the neighbours; really friendly; a friendly chat
 p friendly to/towards + person; friendly with (= on good terms)
@@ -131,7 +131,7 @@ t "Zalim" as playful praise ("zalim, what a voice!") does not work in English: "
 a Is it cruel to keep animals in zoos?
 o kind
 # greedy | /ˈɡriː.di/ | GREE-dee | B1 | neutral | negative
-= adjective | L | wanting too much | Wanting more food, money or things than you need. | لالچی | Don't be greedy, leave some for the others. | boy grabbing the last many biscuits from a plate
+= adjective | L | wanting too much | Wanting more food, money or things than you need. | لالچی | Don't be greedy, leave some for the others. | boy grabbing a whole handful of biscuits from a plate
 i At the table it is often a joke about yourself: "I'm being greedy, but could I have another one?"
 c a greedy person; don't be greedy; greedy for power; greedy landlords; feel greedy
 p greedy for + thing
@@ -301,7 +301,7 @@ p his girlfriend
 t A man's "girl friend" with a pause is heard as "girlfriend" → "a friend of mine, she...".
 a Do you think men and women can be just friends?
 # kiss | /kɪs/ | KISS | A2
-= verb | L | touch with the lips | To touch someone with your lips to show love or as a greeting. | بوسہ دینا، چومنا | She kissed the baby on the forehead. | grandmother kissing a baby's forehead softly
+= verb | L | touch with the lips | To touch someone with your lips to show love or as a greeting. | بوسہ دینا، چومنا | She kissed the baby on the forehead. | grandmother softly kissing the forehead of a sleeping baby
 = noun | L | a touch with the lips | An act of kissing. | بوسہ | He gave his mum a kiss goodbye. | son kissing his mother's cheek at a railway station
 i One light kiss on the cheek is a greeting between some British friends; you may offer a hand or a hand on your heart. In messages "x" means a kiss, and women friends use it freely.
 c kiss goodbye; a kiss on the cheek; give someone a kiss; kiss goodnight; blow a kiss

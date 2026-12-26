@@ -1,0 +1,430 @@
+@ languages-accents
+# language | /ˈlæŋ.ɡwɪdʒ/ | LANG-gwij | A1
+= noun | L | system of words people use | The words and grammar that people of a place use to communicate. | زبان | How many languages do you speak? | two people from different countries talking with lively hands
+i "Three, but this one's my weakest" impresses the British, most of whom speak one. "Bad language" means swearing; "Language!" is a warning to a person who swore.
+c speak a language; learn a language; a foreign language; body language; bad language; the official language
+p a language (countable); in + language name (in English)
+t "I know English language" → "I speak English." Use "the" only in the full form: "the English language".
+a What can you say in your language that you cannot say in English?
+# word | /wɜːd/ | WERD | A1
+= noun | L | unit of language | A single unit of language that has a meaning. | لفظ | What's the word for this in English? | child pointing at an apple while a teacher speaks
+= noun | F | promise | A promise. | وعدہ، زبان | I give you my word. | two farmers shaking hands firmly at a gate
+i "Can I have a word?" means "I need to talk to you privately", often about a problem.
+c look up a word; in other words; a swear word; have a word with; keep your word; the right word
+p a word for + thing; in a word (= briefly)
+t "Word" has the vowel of "her"; "world" adds an "l", and "ward" is in a hospital.
+a Which English word do you like most, and why?
+# speak | /spiːk/ | SPEEK | A1
+= verb | L | say words, know a language | To use your voice to say words, or to be able to use a language. | بولنا | Do you speak Urdu at home? | woman speaking into a phone with one hand moving
+i On the phone: "Hello, could I speak to Anna?" and the answer "Speaking" means "I am Anna."
+c speak English; speak slowly; speak to the manager; speak up; speak clearly; so to speak
+p speak + language (no "in" needed); speak to/with + person; spoke, spoken
+t "I can speak in English" → "I speak English." "Speak the truth" is fine, but "speak a lie" → "tell a lie".
+a Which language do you speak when you are angry?
+s talk = more informal, both people take part
+# dictionary | /ˈdɪk.ʃən.ər.i/ | DIK-shun-ree | A2
+= noun | L | book of word meanings | A book or app that gives the meaning of words. | لغت، ڈکشنری | Look it up in the dictionary. | thick open dictionary with a finger moving down a column
+i "It's not in my dictionary" is a dated boast. A learner's dictionary, with simple explanations and example sentences, helps more than a translation.
+c look it up in a dictionary; an online dictionary; a bilingual dictionary; use a dictionary; a pocket dictionary
+p in a dictionary
+t "See the dictionary" → "Look it up in the dictionary" or "check the dictionary".
+a How do you find the meaning of a new word?
+# pronunciation | /prəˌnʌn.siˈeɪ.ʃən/ | pruh-nun-see-AY-shun | B1
+= noun | L | way a word is said | The way in which a word is said. | تلفظ | Your pronunciation's really clear. | teacher and student looking into a small mirror moving their lips
+i An accent is not bad pronunciation. "Did I say that right?" is a pleasant way to ask for help.
+c good pronunciation; correct someone's pronunciation; work on your pronunciation; clear pronunciation; the pronunciation of
+p the pronunciation of + word; uncountable in general
+t The verb has "ow", the noun "un": "pronounciation" → "pronunciation".
+a Which English sounds are hard for Urdu speakers?
+# alphabet | /ˈæl.fə.bet/ | AL-fuh-bet | A1
+= noun | L | letters of a language | The letters of a language in their fixed order. | حروف تہجی | The Urdu alphabet has nearly forty letters. | colourful wooden letters in a row on a classroom shelf
+i To spell on the phone people say "B for Bravo, D for Delta". Know your own surname this way.
+c the English alphabet; learn the alphabet; letters of the alphabet; say the alphabet; in alphabetical order
+p the alphabet (all of the letters)
+t One sign is "a letter": "There are 26 alphabets" → "There are 26 letters in the alphabet." Z is "zed" in Britain, "zee" in America.
+a Spell your full name aloud.
+# sentence | /ˈsen.təns/ | SEN-tunss | A2
+= noun | L | group of words with a full idea | A group of words with a verb that gives a full idea. | جملہ | Can you use it in a sentence? | student writing a line in a notebook with a teacher watching
+i "They finish each other's sentences" describes a very close pair; finishing a learner's sentences, though, is annoying.
+c a full sentence; a short sentence; make a sentence; finish your sentence; in a sentence; a long sentence
+p in a sentence
+t "Make a sentence of this word" → "with this word". In court the same word means punishment.
+a Describe today in one sentence.
+# meaning | /ˈmiː.nɪŋ/ | MEE-ning | A2
+= noun | L | what a word or sign says | The idea that a word, sign or action expresses. | مطلب، معنی | It's got two completely different meanings. | two friends comparing notes with puzzled smiles at a library table
+i "What's the meaning of this?" from a boss is anger, not curiosity.
+c the meaning of a word; a double meaning; the real meaning; the meaning of life; guess the meaning
+p the meaning of + word
+t "What is the mean of this word?" or "What means this?" → "What does this mean?"
+a Which English word has a meaning that surprised you?
+@ frequency-degree
+# often | /ˈɒf.ən/ | OF-un | A1
+= adverb | L | many times | Many times, or in many cases. | اکثر | How often do you go home? | woman watering plants on a balcony again in morning light
+i "More often than not" means usually. "Every so often" means sometimes. "Once too often" is a warning.
+c how often; quite often; very often; not very often; more often than not; every so often
+p before the main verb, after "be": I often walk; he's often late
+t "I go often there" → "I often go there." The "t" is silent for many speakers; both ways are accepted.
+a What do you do often that you want to do less?
+o rarely
+# sometimes | /ˈsʌm.taɪmz/ | SUM-tymz | A1
+= adverb | L | on some occasions | On some occasions, but not always. | کبھی کبھی | Sometimes I just want to be alone. | man sitting quietly alone on a bench by a lake
+i It softens criticism: "You can be a bit loud sometimes."
+c sometimes I wonder; only sometimes; sometimes yes, sometimes no; sometimes it helps
+p start, middle or end: Sometimes I cook / I sometimes cook
+t "Sometime" (no "s") is one unknown time: "Let's meet sometime." "Some time" is a while: "It took some time."
+a What do you sometimes do when nobody is watching?
+# never | /ˈnev.ə/ | NEV-uh | A1
+= adverb | L | not at any time | Not at any time. | کبھی نہیں | I've never been on a boat. | person nervously looking at a small boat from a dock
+i "Never!" alone shows surprise: "She's fifty? Never!" "You never listen" starts arguments; "Sometimes I feel you don't listen" ends them.
+c never again; almost never; never mind; never ever; I've never; better late than never
+p before the main verb with a positive verb
+t "I never don't eat meat" / "I don't never" → "I never eat meat." "I have never went" → "I've never been."
+a What will you never do again?
+o always
+# very | /ˈver.i/ | VE-ree | A1
+= adverb | L | to a high degree | Used to make an adjective or adverb stronger. | بہت | It's very kind of you. | tiny girl beside a very tall basketball player
+i British speakers often choose "really" in talk, and use strong words alone: "freezing", "tiny", "exhausted".
+c very much; very well; very good; not very; the very first; very few
+p very + adjective/adverb; not before a verb
+t "I very like it" → "I really like it" or "I like it very much." "Very delicious" and "very huge" → "absolutely delicious", "huge".
+a Describe today's weather without using "very".
+s really = more natural in speech; so = with more feeling
+# too | /tuː/ | TOO | A1
+= adverb | L | more than is good | More than you want or need. | ضرورت سے زیادہ | It's too hot to eat. | red-faced man blowing on a steaming spoon of soup
+= adverb | L | also | Also, at the end of a sentence. | بھی | I'm coming too! | small boy running after his older sister with a bag
+i "Too" is a complaint: "You're too kind" is the one exception, a warm thank-you.
+c too much; too many; too late; me too; far too; too good to be true
+p too + adjective + to + verb; too much + uncountable, too many + plural
+t "This cake is too tasty" as praise → "really tasty". For "not", use "either": "I don't like it too" → "I don't like it either."
+a What is there too much of in your city?
+s also = before the verb, a little more formal; as well = the same place as "too"
+# enough | /ɪˈnʌf/ | i-NUF | A2
+= adverb | L | as much as needed | As much as is needed. | کافی، بقدرِ ضرورت | It's not warm enough to swim. | shivering child wrapped in a towel beside a cold sea
+i "That's enough!" stops a naughty child. "Enough is enough" means I will accept no more. "That's enough, thank you" stops a person who is serving you food.
+c good enough; not enough time; big enough; enough is enough; more than enough; strangely enough
+p adjective + enough; enough + noun; enough to + verb
+t "Enough big" → "big enough". "Enough" does not mean "quite a lot": "He is enough rich" → "He's quite rich."
+a What do you never have enough of?
+# perhaps | /pəˈhæps/ | puh-HAPS | A2
+= adverb | L | possibly | Used when you are not sure, or to suggest something politely. | شاید | Perhaps we should ask first. | two walkers studying a paper map at a fork in a path
+i A little more formal and more British than "maybe". "Perhaps you could..." from a boss is an order in soft clothes.
+c perhaps not; perhaps you're right; perhaps later; perhaps we could; or perhaps
+p usually first in the sentence, with a normal verb
+t "Perhaps he may come" says it twice → "Perhaps he'll come" or "He may come."
+a Make three polite suggestions with "perhaps".
+s maybe = the everyday word
+# maybe | /ˈmeɪ.bi/ | MAY-bee | A1
+= adverb | L | possibly | Used when something is possible but not certain. | شاید، ہو سکتا ہے | Maybe she's stuck in traffic. | man checking his phone beside an empty chair in a café
+i To an invitation, "Maybe" is often a soft no in Britain. If you mean yes, say "I'd love to, let me check."
+c maybe later; maybe not; maybe tomorrow; maybe you should; maybe one day
+p first in the sentence; one word
+t "He maybe late" → "He may be late" (two words, a verb) or "Maybe he's late."
+a What do you say when you want to refuse without saying no?
+# totally | /ˈtəʊ.təl.i/ | TOH-tuh-lee | B1
+= adverb | L | completely | Completely, in every way. | بالکل، مکمل طور پر | I totally forgot, I'm so sorry. | woman with her hand on her forehead beside a missed birthday cake
+i Alone, "Totally!" is young, informal agreement. In an essay "completely" or "entirely" is better.
+c totally agree; totally different; totally forgot; totally wrong; totally free; not totally sure
+p totally + adjective/verb
+t "I am totally agree" → "I totally agree." "Agree" is a verb.
+a What do you totally agree with your parents about?
+# seldom | /ˈsel.dəm/ | SEL-dum | B2 | formal | neutral
+= adverb | L | not often | Not often. | شاذ و نادر | He seldom speaks about the war. | old man in a chair looking silently at a framed photograph
+i A word for books. In talk people say "hardly ever" or "not very often", and "rarely" in between.
+c seldom seen; seldom heard; very seldom; seldom if ever; seldom speaks
+p before the main verb with a positive verb
+t "I don't seldom go" → "I seldom go." First in the sentence it turns the order: "Seldom have I seen..."
+a Say what you seldom do, first formally and then as in talk.
+o often
+# a lot | /ə ˈlɒt/ | uh LOT | A1
+= adverb | L | much or often | Very much, or very often. | بہت، بہت زیادہ | Thanks a lot, that helped a lot. | pile of many oranges on a market cart
+= noun phrase | L | a large number or amount | A large number or amount (with "of"). | بہت سا، بہت سارے | There were a lot of people. | huge crowd filling a city square on a sunny day
+i "Thanks a lot" in a flat voice is sarcastic: you made things worse.
+c a lot of people; a lot of money; a lot better; thanks a lot; quite a lot; talk a lot
+p a lot of + plural/uncountable; verb + a lot
+t "Alot" → "a lot" (two words). "A lot people" → "a lot of people". "Lots of love" is only for close people.
+a What do you know a lot about?
+s loads of = informal; plenty of = more than enough
+@ fillers-reactions
+# yes | /jes/ | YESS | A1
+= exclamation | L | word for agreeing | A word used to agree, accept or answer that something is true. | ہاں، جی ہاں | Yes, please, I'd love one. | smiling woman nodding and taking a cup of tea
+i A bare "Yes" can sound cold; British people add something: "Yes, please", "Yes, of course", "Yes, I think so." "Yeah" is fine with friends and most colleagues.
+c yes, please; yes, of course; say yes; yes and no; oh yes
+p yes + short answer: Yes, I do
+t "You don't eat meat?" "Yes" (= right, I don't) confuses people → "No, I don't." English answers the fact, not the question.
+a Answer these: "You haven't been to London?" "You don't smoke?"
+o no
+# no | /nəʊ/ | NOH | A1
+= exclamation | L | word for refusing or disagreeing | A word used to refuse, disagree or say something is not true. | نہیں | No, thank you, I'm full. | man politely holding up a hand to refuse more food
+i A bare "No" sounds hard. Soften it: "No, thanks", "I'm afraid not", "Not really." A small lie of politeness is not needed; a short reason is.
+c no, thank you; no way; no problem; say no; no idea; oh no
+p no + short answer: No, I don't; no + noun: no money
+t A "tch" sound or a head movement for no is not understood abroad. "No, I like it" to "Don't you like it?" → "Yes, I do like it."
+a Refuse a second plate of food politely three times.
+o yes
+# oh | /əʊ/ | OH | A1
+= exclamation | L | sound of surprise or understanding | A sound that shows surprise, sadness or new understanding. | اوہ، اچھا | Oh, I see, it's upside down! | woman with raised eyebrows turning a picture the right way up
+i The tune carries the meaning: high for surprise, long and falling for sympathy, short and flat for disappointment.
+c oh no; oh well; oh, I see; oh really; oh, right; oh my goodness
+p at the start of the sentence
+t "Oh!" as a call to someone in the street is rude → "Excuse me!"
+a Say "Oh" in four ways: glad, sad, bored and surprised.
+# OK | /ˌəʊˈkeɪ/ | oh-KAY | A1
+= exclamation | L | word for agreeing or starting | Used to agree, or to show you are ready for the next thing. | ٹھیک ہے | OK, let's start. | teacher clapping hands to begin before a small group
+= adjective | L | all right, not bad | Acceptable, safe or well. | ٹھیک | Are you OK? You look pale. | man bending to help a girl who fell off a bicycle
+i "It was OK" about food or a film means not very good. "Are you OK there?" in a shop means "Can I help you?"
+c are you OK; that's OK; OK then; is it OK if; look OK; OK, fine
+p be OK; OK with + person; is it OK to + verb
+t Saying "OK, OK, OK" quickly while someone talks sounds impatient → "Right", "I see", "mm".
+a How was your day? Answer without saying "OK" or "fine".
+# cool | /kuːl/ | KOOL | A2 | informal | positive
+= adjective | F | very good, or fine with me | Very good or fashionable, or used to accept something. | زبردست، ٹھیک ہے | Friday at eight? Cool, see you then. | teenagers giving thumbs up beside a painted skateboard ramp
+i Never out of fashion among friends of every age. At a formal interview say "That sounds great."
+c that's cool; really cool; looks cool; cool with me; a cool idea; pretty cool
+p be cool; cool with + person/thing
+t It has nothing to do with cold here. "I'm cool" can mean "No, thanks" when someone offers you something.
+a What did you think was cool at fifteen?
+# whatever | /wɒtˈev.ə/ | wot-EV-uh | B1 | informal | mixed
+= exclamation | F | I don't care | A rude word showing that you do not care about what was said. | جو مرضی، مجھے کیا | "You're late again." "Whatever." | bored teenage girl rolling her eyes with arms folded
+= pronoun | L | anything | Anything or everything. | جو بھی | Take whatever you need. | open cupboard full of snacks with a hand reaching in
+i Alone, it ends talks and starts fights. "I don't mind, whatever you prefer" is polite; the tone and the extra words save it.
+c whatever you like; whatever happens; or whatever; whatever you do; whatever it takes
+p whatever + subject + verb; "or whatever" at the end = something similar
+t To "Tea or coffee?" never reply "Whatever" → "I don't mind, whichever's easier."
+a Give a polite version of "Whatever."
+# gosh | /ɡɒʃ/ | GOSH | B1 | informal | neutral
+= exclamation | L | mild surprise | A mild word for surprise. | ارے، اف | Gosh, is that the time? | surprised woman looking at her wristwatch in a kitchen
+i A soft, slightly old and rather middle-class word that offends nobody, so it is a good replacement for "Oh my God".
+c oh my gosh; gosh, really; gosh, yes; my gosh
+p at the start of a sentence
+t Said by a young man among friends it may sound funny; "Wow" fits everywhere.
+a React to three surprising facts without using "God".
+s goodness = just as mild; blimey = British, more working-class
+# yuck | /jʌk/ | YUK | B1 | informal | negative
+= exclamation | L | sound of disgust | A sound you make when something is disgusting. | چھی، اخ | Yuck, there's a hair in it! | child pulling a face at a spoon of green vegetables
+i Childish and funny, but never at a host's table. "It's not really my thing" is what a guest says.
+c oh yuck; yuck, that's disgusting; yuck and yum
+p at the start of a sentence; the adjective is "yucky"
+t "Chhee!" is not understood abroad → "Yuck!" or "Ew!" The opposite is "Yum!"
+a Which food made you say "yuck" as a child?
+o yum
+@ size-comparing
+# big | /bɪɡ/ | BIG | A1
+= adjective | L | large | Large in size or amount. | بڑا | That box is too big for the car. | huge cardboard box sticking out of a small car
+= adjective | F | important | Important or serious. | اہم، بڑا | It's a big decision. | young couple standing before a house deep in thought
+i "Big brother" and "big sister" mean older. Of a person's body "big" is a softer word than "fat", but still risky.
+c a big house; big enough; a big problem; a big deal; my big brother; a big mistake
+p big, bigger, the biggest
+t "Big rain" and "big wind" → "heavy rain", "strong wind". "My big brother" is fine, but "my big uncle" → "my eldest uncle".
+a What was the biggest decision of your life?
+s large = for sizes and more formal; great = important, or very good
+o small
+# small | /smɔːl/ | SMAWL | A1
+= adjective | L | little in size | Little in size or amount. | چھوٹا | This one's a bit small, have you got the next size up? | boy squeezing into a jumper that is too tight
+i "Small" gives a fact; "little" often adds feeling: "a small house" but "a lovely little house".
+c a small town; a small amount; too small; small change; the small print; a small world
+p small, smaller, the smallest
+t "My small brother" → "my little brother" or "my younger brother". No "is-mall".
+a What small thing made you happy this week?
+s little = with feeling; tiny = extremely small
+o big; large
+# long | /lɒŋ/ | LONG | A1
+= adjective | L | far from end to end | Measuring a lot from one end to the other. | لمبا | It's a long way to walk. | very long straight road disappearing toward the horizon
+= adjective | L | taking much time | Lasting a lot of time. | طویل | How long is the film? | sleepy audience slumped in cinema seats in the dark
+i "Long time no see!" is a friendly hello after months. "Before long" means soon.
+c a long time; long hair; how long; a long way; as long as; all day long
+p number + unit + long (two metres long); how long + does it take
+t People are "tall", not long: "He is very long" → "He's very tall."
+a How long does it take you to fall asleep?
+o short
+# high | /haɪ/ | HY | A2
+= adjective | L | far above the ground | Being a long way above the ground, or above normal. | اونچا، بلند | The shelf's too high for me. | small woman on tiptoes reaching toward a high shelf
+i "In high spirits" is happy; "high" alone about a person means affected by drugs, so do not say "I am high" for tall or happy.
+c a high wall; high prices; a high temperature; how high; high up; high speed
+p number + unit + high (for things); high in + sugar/fat
+t People and trees are "tall"; walls, shelves, prices and mountains are "high". The noun is "height" (HYTE), not "highth".
+a What is the highest place you have been to?
+s tall = people, trees and buildings, from bottom to top
+o low
+# half the size of | /ˌhɑːf ðə ˈsaɪz əv/ | hahf thuh SIZE uv | B1
+= phrase | L | fifty per cent as big | Used to say something is only half as big as another. | آدھے سائز کا | The new flat's half the size of the old one.
+i Very useful for describing rooms, portions and screens when you do not know the numbers. People often exaggerate with it.
+c half the size of; twice the size of; about half the size; three times the size of; half the price
+p be + half/twice/three times + the size/price + of + thing
+t "Two times bigger than" → "twice the size of" or "twice as big as". "Half of the size from" → "half the size of".
+a Compare your room with your childhood room.
+@ thinking-memory
+# know | /nəʊ/ | NOH | A1
+= verb | L | have information | To have information in your mind. | جاننا، معلوم ہونا | Do you know where she lives? | girl confidently pointing out a direction to a lost couple
+= verb | L | be familiar with | To be familiar with a person or place. | واقف ہونا، جاننا | I've known him for years. | two old friends playing chess in a park
+i "I know" to someone telling you news can sound cold; "Yes, I heard!" is friendlier. "You know" also fills a pause.
+c know the answer; get to know; let me know; as far as I know; you never know; know by heart
+p know + (that); know about + thing; know how to + verb; not used with "-ing"; knew, known
+t "I am knowing him" → "I know him." "I know swimming" → "I know how to swim" or "I can swim." "I came to know that" → "I found out that".
+a What do you know how to do that few people can?
+# thought | /θɔːt/ | THAWT | B1
+= noun | L | idea in the mind | An idea or picture in your mind. | خیال، سوچ | I've just had a thought: why not go by train? | man pausing with a pen at his lips, looking up
+i "Any thoughts?" at a meeting asks for opinions. "It's the thought that counts" is kind words about a poor gift. "Thank you for your thoughts" fits a loss.
+c have a thought; a happy thought; lost in thought; on second thoughts; any thoughts; thoughts on
+p thoughts on/about + thing; the thought of + -ing
+t "Thought", "taught" and "though" differ: "THAWT", "TAWT", "THOH" (soft "th").
+a What is usually your first thought in the morning?
+# know what I mean | | | B1 | informal | neutral
+= phrase | L | do you understand me? | Used to check that the listener understands or agrees. | سمجھ رہے ہیں نا؟ | He's nice, but a bit much, know what I mean?
+i It asks for a nod, not an answer. Used in every sentence it becomes annoying, and some people link it with street talk.
+c do you know what I mean; I know what you mean; if you know what I mean; you know what I mean
+p at the end of a sentence; answer "Yeah, I know what you mean."
+t "Are you understanding?" or "Did you get my point?" can sound like a teacher → "Does that make sense?" or "Know what I mean?"
+a Describe a person who is nice "but a bit much".
+@ not-understanding
+# understand | /ˌʌn.dəˈstænd/ | un-duh-STAND | A1
+= verb | L | know the meaning or reason | To know what something means or why it happens. | سمجھنا | Sorry, I don't understand the question. | puzzled student looking at a book while a friend explains
+= verb | L | feel for someone | To know how someone feels, and why. | کسی کا حال سمجھنا | Nobody understands me! | friend with a hand on a sad teenager's shoulder
+i "I understand" also shows sympathy. "I quite understand" is a gracious way to accept a refusal.
+c understand the question; don't understand; easy to understand; make yourself understood; I understand that; understand each other
+p understand + thing/person; not used with "-ing"; understood
+t "I am not understanding" → "I don't understand." "I didn't understood" → "I didn't understand."
+a What took you a long time to understand?
+s get = informal, "I don't get it"; follow = understand step by step
+# what does it mean | | | A1
+= phrase | L | question about meaning | A question to ask for the meaning of a word, sign or action. | اس کا کیا مطلب ہے؟ | "Fully booked"? What does it mean?
+i Natives are pleased to be asked. Add "in this case" when you know the word but not this use of it.
+c what does it mean; what does this word mean; what do you mean; what does it mean when; it means that
+p what does + word + mean?
+t "What it means?", "What is mean by this?" → "What does it mean?" But "What do you mean?" said sharply starts a quarrel.
+a Ask about three words from this deck.
+# mean | /miːn/ | MEEN | A2
+= verb | L | have a meaning or intention | To have a particular meaning, or to intend to say or do something. | مطلب ہونا، ارادہ ہونا | I didn't mean to upset you. | man apologising with open palms to a hurt friend
+i "I didn't mean it" takes back angry words; "I mean it" makes them serious. "I mean, ..." begins a correction.
+c what I mean is; I didn't mean to; I mean it; mean well; mean a lot to me; it doesn't mean that
+p mean + noun; mean to + verb (intend); meant (MENT)
+t "I am meaning that" → "I mean that". The past "meant" has a short "e".
+a What did you once say that you did not mean?
+@ ways-of-speaking
+# talk | /tɔːk/ | TAWK | A1
+= verb | L | have a conversation | To say things to someone in conversation. | بات کرنا | We talked for hours. | two women deep in conversation over tea in a kitchen
+= noun | L | speech or conversation | A conversation, or a speech to a group. | گفتگو، تقریر | She gave a talk about bees. | woman speaking to a small group in a village hall
+i "We need to talk" is the most frightening sentence in a relationship. "Now you're talking!" means finally, a good suggestion.
+c talk to someone; talk about; stop talking; small talk; have a talk; talk it over
+p talk to/with + person + about + thing
+t "He talked me" → "He talked to me." "Discuss about it" → "talk about it" or "discuss it". The "l" is silent.
+a Whom can you talk to about anything?
+s speak = more formal, or one direction; chat = light and friendly
+# ask | /ɑːsk/ | AHSK | A1
+= verb | L | put a question or request | To say something to get information or help. | پوچھنا، مانگنا | Ask him what time it starts. | tourist with a backpack talking to an old man on a street
+i "Don't ask!" jokes that the story is too bad to tell. "I was just asking" defends a question that upset someone.
+c ask a question; ask for help; ask someone to dinner; ask the way; ask about; don't ask me
+p ask + person + question; ask for + thing; ask + person + to + verb
+t "I asked to him" or "asked from him" → "I asked him." "He asked me that where do I live" → "He asked me where I lived."
+a What question are you tired of being asked?
+# answer the question | /ˈɑːn.sə ðə ˈkwes.tʃən/ | AHN-suh thuh KWESS-chun | A2
+= verb phrase | L | reply to what was asked | To give the information that someone asked for. | سوال کا جواب دینا | You haven't answered the question. | politician looking away while a reporter holds out a microphone
+i "You haven't answered the question" is firm, for journalists and parents. "That doesn't really answer my question" is softer.
+c answer the question; refuse to answer the question; answer a difficult question; answer all the questions
+p answer + question (no "to")
+t "Answer to my question" as a verb → "Answer my question." The noun does take "to": "the answer to my question".
+a Which question do you never answer?
+@ problems-solutions
+# problem | /ˈprɒb.ləm/ | PROB-lum | A1
+= noun | L | thing that causes difficulty | Something that causes difficulty and must be dealt with. | مسئلہ | There's a problem with my booking. | worried traveller at a hotel desk with a suitcase
+i "No problem" accepts thanks or a request. "What's your problem?" is aggressive → "What's the matter?" In offices people prefer "issue".
+c have a problem; solve a problem; a serious problem; no problem; a problem with; cause problems
+p a problem with + thing; have a problem + -ing
+t "What is your problem?" to a customer or friend sounds like a fight → "How can I help?" or "What's wrong?"
+a Explain a small problem at a hotel desk politely.
+s issue = softer and more formal; trouble = uncountable
+# mistake | /mɪˈsteɪk/ | mi-STAYK | A2
+= noun | L | something wrong | Something you do or think that is wrong. | غلطی | Sorry, my mistake. | woman holding two different shoes and laughing at herself
+i "My mistake" is a quick, dignified apology. "Make no mistake" means you can be certain of this.
+c make a mistake; by mistake; my mistake; a big mistake; learn from your mistakes; a spelling mistake
+p make a mistake (never "do"); by mistake; it was a mistake to + verb
+t "I did a mistake" → "I made a mistake." "By mistakenly" → "by mistake".
+a What mistake taught you most?
+s error = formal, or computers; fault = who is responsible
+# what's the matter | | | A2
+= phrase | L | what is wrong? | A kind question to someone who looks sad, ill or worried. | کیا بات ہے؟ کیا ہوا؟ | You're very quiet. What's the matter?
+i Say it softly. Add "with you" and it can turn into an accusation: "What's the matter with you?"
+c what's the matter; what's the matter with the car; nothing's the matter; is anything the matter
+p What's the matter (with + thing)?
+t "What happened to you?" for a sad face → "What's the matter?" or "Are you all right?" "What is the matter of" → "with".
+a A friend is quiet all evening. What do you say?
+@ success-failure
+# success | /səkˈses/ | suk-SESS | B1 | neutral | positive
+= noun | L | getting what you wanted | Getting the result you wanted, or doing well. | کامیابی | The party was a great success. | happy team clapping around a cake at an office table
+i British people often reduce their own success: "I got lucky." Copy the tone, but not at a job interview.
+c a great success; the key to success; have success; without success; a success story; wish you every success
+p a success (event or person); success in + -ing (general)
+t The verb is "succeed", the noun "success", the adjective "successful": "I got succeed" → "I succeeded." "Best of success" → "Good luck!"
+a What does success mean to you apart from money?
+o failure
+# try | /traɪ/ | TRY | A1
+= verb | L | make an effort, or test | To make an effort to do something, or to test something. | کوشش کرنا، آزمانا | Try this, it's delicious. | man offering a spoon of soup to a curious friend
+i "I'll try" to an invitation often means "probably not". "Nice try!" is teasing praise for a trick that failed.
+c try hard; try to remember; try again; try something new; give it a try; try your best
+p try to + verb (effort); try + -ing (experiment); tried
+t "Try to do" is about effort, "try doing" about testing: "Try restarting it." "Do try" → "Try it."
+a What have you tried once and will never try again?
+@ asking-favours
+# help | /help/ | HELP | A1
+= verb | L | make things easier for someone | To do something useful for someone. | مدد کرنا | Could you help me with this bag? | young man lifting an older woman's suitcase onto a train
+= noun | L | useful action | Something done to make things easier. | مدد | Thanks for your help. | two neighbours moving a sofa through a front door together
+i "Can I help you?" from a guard may really mean "What are you doing here?" "I can't help it" means I cannot stop myself.
+c help me with; ask for help; need help; a big help; help yourself; can't help laughing
+p help + person + (to) + verb; help with + thing; uncountable noun
+t "Help me in lifting" → "Help me lift it." "Do my help" → "Help me." "A help" is only in "a big/great help".
+a When did you last ask a stranger for help?
+# need | /niːd/ | NEED | A1
+= verb | L | must have | To have to have something, or to have to do it. | ضرورت ہونا | I need a hand with these boxes. | woman balancing too many boxes in a doorway
+i "I need you to sign this" is a soft order. For a favour, "Could you...?" is kinder than "I need you to..."
+c need help; need to go; badly need; there's no need to; need a break; if need be
+p need + thing; need to + verb; needn't + verb; not used with "-ing"
+t "I am needing" → "I need". "There is need of money" → "We need money." "No need" alone can sound rude → "Oh, there's no need, but thank you."
+a What do you need most this week?
+s want = you would like it; require = formal
+# ask someone to do something | | | B1
+= phrase | L | make a request | How to tell someone about a request that was made. | کسی سے کچھ کرنے کو کہنا | I asked him to turn it down, and he was very nice about it.
+i Lighter than "tell someone to", which is an order. "I was asked to..." politely hides who gave the order.
+c ask him to wait; ask her to call back; ask someone to leave; ask them to be quiet; was asked to stay
+p ask + person + (not) to + verb
+t "I said him to wait" and "I asked that he should wait" → "I asked him to wait." "Request to him" → "ask him".
+a What did someone ask you to do today?
+@ likes-preferences
+# like | /laɪk/ | LYKE | A1
+= verb | L | find pleasant | To find someone or something pleasant. | پسند کرنا | I like it here, it's so quiet. | woman smiling in a hammock between two trees
+i "Would you like...?" offers; "Do you like...?" asks about taste. Mixing them brings no tea.
+c like swimming; would like; how do you like it; I'd like to; like it a lot; if you like
+p like + noun/-ing/to + verb; would like to + verb; not used with "-ing"
+t "I am liking this" → "I like this" (the "-ing" form is advert or social media style). "Do you like some tea?" → "Would you like some tea?"
+a What do you like about where you live?
+s enjoy = always + -ing; love = stronger
+o dislike; hate
+# want | /wɒnt/ | WONT | A1
+= verb | L | wish for | To wish to have or do something. | چاہنا | What do you want to do tomorrow? | child pressing his nose against a toy shop window
+i "I want..." to staff or hosts sounds like a demanding child → "I'd like..." or "Could I have...?" With family it is fine.
+c want to go; want some tea; want you to know; do you want; all I want is; want for nothing
+p want + thing; want to + verb; want + person + to + verb
+t "I want that you come" → "I want you to come." "I am wanting" → "I want". Say "WONT", but the short word "won't" has the vowel of "go".
+a What did you want most at ten, and now?
+s would like = polite; fancy = British, light
+@ quantities-containers
+# box | /bɒks/ | BOKS | A1
+= noun | L | container with straight sides | A container with straight sides, usually of card, wood or plastic. | ڈبہ، صندوق | We need more boxes for the books. | several open cardboard boxes filled with books on a floor
+i "Think outside the box" means find new ideas; it is so common in offices that people groan. "The box" is old British slang for television.
+c a cardboard box; a box of matches; a box of chocolates; tick the box; a lunch box; open the box
+p a box of + thing
+t "A matchbox" is the box itself, "a box of matches" is full. Same with "a teacup" and "a cup of tea".
+a What is in the oldest box in your home?
+# piece | /piːs/ | PEESS | A1
+= noun | L | one part or item | One part of something, or one item of an uncountable thing. | ٹکڑا، عدد | Would you like another piece of cake? | hand cutting one triangular piece from a round cake
+i "A piece of cake" also means very easy. "Go to pieces" is to lose control from grief.
+c a piece of paper; a piece of advice; a piece of cake; a piece of furniture; fall to pieces; in one piece
+p a piece of + uncountable noun
+t It makes uncountable words countable: "an advice" → "a piece of advice". "Peace" (no war) sounds the same.
+a Give me one piece of advice about life in your city.
+s bit = smaller, informal; slice = flat and cut
+# packet of crisps | /ˌpæk.ɪt əv ˈkrɪsps/ | pak-it uv KRISPS | A2
+= noun phrase | L | small bag of thin fried potato | A small sealed bag of thin, crisp slices of fried potato. | چپس کا پیکٹ | Get me a packet of crisps, would you? | open foil bag spilling thin crisp potato slices
+i Crisps are part of British life: in lunch boxes, in sandwiches and in the pub, where a packet is torn open for everybody to share.
+c a packet of crisps; open a packet of crisps; share a packet of crisps; two packets of crisps
+p a packet of + crisps/biscuits/seeds
+t "A packet of chips" confuses the British, whose chips are hot → "a packet of crisps". Americans say "a bag of chips".
+a What snack do people share in your country?

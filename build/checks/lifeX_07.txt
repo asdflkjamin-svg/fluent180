@@ -224,7 +224,7 @@ p a postgraduate; postgraduate + noun
 t "I did post-graduation in physics" → "I did a master's in physics."
 a Would you study for a higher degree? Why?
 @ paperwork
-# ID card | /ˌaɪˈdiː kɑːd/ | y-DEE kard | A2
+# ID card | /ˌaɪˈdiː kɑːd/ | eye-DEE kard | A2
 = noun | L | card showing who you are | An official card with your photo, name and number. | شناختی کارڈ | Do you have any ID on you? | hand holding out a plain photo card over a counter
 i Britain has no national ID card, so people show a passport or driving licence. "Have you got any ID?" means any of these.
 c show your ID card; a national ID card; carry an ID card; a valid ID card; a student ID card
@@ -271,7 +271,7 @@ c wash your face; a familiar face; a long face; face a problem; face to face; ma
 p face + thing (no "to"); be faced with + problem
 t "Face to the problem" → "face the problem". "Wash your mouth" for the whole face → "Wash your face."
 a What is a problem you had to face alone?
-# eye | /aɪ/ | Y, like the word "I" | A1
+# eye | /aɪ/ | EYE | A1
 = noun | L | part you see with | One of the two parts of the head that you see with. | آنکھ | I've got something in my eye. | close view of a brown human eye with long lashes
 i "Keep an eye on" means watch. "See eye to eye" means agree. In Britain steady eye contact shows honesty, not disrespect.
 c brown eyes; close your eyes; something in my eye; keep an eye on; catch someone's eye; see eye to eye
