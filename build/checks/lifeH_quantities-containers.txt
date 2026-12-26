@@ -61,7 +61,7 @@ t "A peti of mangoes" → "a crate of mangoes" or "a box of mangoes".
 a Have you ever given or received a crate of fruit?
 
 # bar | /bɑː/ | BAH | A2
-= noun | L | solid block of soap or chocolate | A flat, solid piece of something such as chocolate or soap. | ٹکیہ، بار | I bought a bar of chocolate to share. | broken chocolate pieces beside their silver foil
+= noun | L | solid block of soap or chocolate | A flat, solid piece of something such as chocolate or soap. | ٹکیہ، بار | I bought a bar of chocolate to share. | broken brown chocolate pieces beside their silver foil
 = noun | L | place that serves drinks | A place where people go for alcoholic and other drinks. | بار، مے خانہ | I'll just have a juice at the bar. | long counter with high seats and hanging lights
 i A "bar" of chocolate is one flat piece in paper; "a box of chocolates" is a gift with small separate ones.
 c a bar of chocolate; a bar of soap; a gold bar; a chocolate bar
@@ -92,7 +92,7 @@ l A big chunk of my money goes on big chunks of cheese.
 
 # roll | /rəʊl/ | ROHL | A2
 = noun | L | something wound round itself | A long piece of paper, tape or cloth wound into a tube shape. | رول، گولہ | We need a roll of kitchen paper. | white paper tube unwinding on a kitchen worktop
-= verb | L | move by turning over | To move by turning over and over. | لڑھکنا | An orange rolled under the shelf. | single orange moving across a shop floor
+= verb | L | move by turning over | To move by turning over and over. | لڑھکنا | An orange rolled under the shelf. | single orange moving across a clean shop floor
 i Going to the cupboard and finding an empty roll is a small household crime: the last person should replace it.
 c a roll of tape; a roll of film; a roll of kitchen paper; roll away; roll up
 p a roll of something
@@ -139,13 +139,15 @@ t "A fist of rice" → "a handful of rice". A fist is closed, for hitting.
 a Who in your family was a handful as a child?
 l A handful of parents gave each little handful a handful of nuts.
 
-# litre | /ˈliː.tə/ | LEE-tuh | A2
-= noun | L | unit of liquid | A unit for measuring liquid, equal to 1,000 millilitres. | لیٹر | Two litres of milk, please. | large clear jug full of milk on a table
-i Britain mixes systems: petrol and juice in litres, milk and beer in pints, distance in miles. Nobody can explain why.
-c a litre of water; half a litre; a two-litre bottle; litres per day
-p a litre of something; a two-litre bottle (no "s")
-t "A two litres bottle" → "a two-litre bottle". American spelling: "liter".
-a How many litres of water do you drink on a hot day?
+# pound | /paʊnd/ | POWND | A2
+= noun | L | British unit of weight | A unit of weight, a little less than half a kilo. | پاؤنڈ (وزن)، تقریباً آدھا کلو | A pound of mince should be enough for four. | butcher placing fresh minced meat on a metal weighing scale
+= noun | L | British money | The unit of money in Britain. | پاؤنڈ (کرنسی) | It's two pounds a bag. | several round gold and silver coins on a palm
+i Shops sell in grams and kilos by law, but many people still say pounds and ounces, and a baby's weight is always told in pounds.
+c a pound of apples; half a pound; two pounds of mince; a pound coin
+p a pound of something; short form "lb"
+t "Five pound" is heard in local speech, but in exams and at work → "five pounds". And "a five-pound note" has no "s".
+a How would you explain your weight or a baby's weight in Britain?
+l A pound of cherries costs six pounds.
 
 # pint | /paɪnt/ | PYNT | B1
 = noun | L | British unit of liquid | A unit for liquid, a little more than half a litre in Britain. | پائنٹ، تقریباً آدھا لیٹر سے کچھ زیادہ | We need four pints of milk. | full glass bottle of milk on a front doorstep
@@ -174,7 +176,7 @@ a How do you measure rice and water at home?
 # couple | /ˈkʌp.əl/ | KUP-ul | A2
 = noun | L | two, or about two | Two, or a small number of, things. | دو ایک، دو چار | Can you get a couple of onions? | two brown onions in an open hand at a market
 = noun | L | two people together | Two people who are married or in a relationship. | جوڑا، میاں بیوی | They're a lovely couple. | older husband and wife holding hands on a park walk
-i "A couple of minutes" is really about five. For shopping, a careful husband asks "Is that two or three?"
+i "A couple of minutes" is really about five. For shopping, a careful shopper asks "Is that two or three?"
 c a couple of days; a couple of eggs; a married couple; the next couple of weeks
 p a couple of + plural noun
 t "Couple of friends came" → "A couple of friends came". Keep the "a".
@@ -199,7 +201,7 @@ t "There is plenty food" → "There's plenty of food".
 a What do you always make plenty of when guests come?
 
 # loads of | /ˈləʊdz əv/ | LOHDZ uv | B1 | informal | neutral
-= determiner | L | a large number or amount | A lot of something. | ڈھیر سارا | We've got loads of plastic bags. | kitchen cupboard overflowing with folded shopping bags
+= determiner | L | a large number or amount | A lot of something. | ڈھیر سارا | We've got loads of plastic bags. | open kitchen cupboard overflowing with folded shopping bags
 i Friendly and spoken. Avoid it in an essay or a formal email, where "a large number of" fits.
 c loads of food; loads of people; loads of time; loads to do
 p loads of + plural or uncountable noun
@@ -240,7 +242,7 @@ l He stacked the plates into one tall stack.
 i Useful for school lunches. Check the price per item, because sometimes the "deal" isn't one.
 c a multipack of crisps; buy a multipack; a multipack of water
 p a multipack of + plural noun
-t Small shops may not sell one from it: "multipack, not to be sold separately" means you can't buy → a single packet.
+t "Family pack" is one big packet → a "multipack" is several small ones. You can't open it in the shop and buy just one.
 a Do you save money with multipacks or just eat more?
 
 # packaging | /ˈpæk.ɪ.dʒɪŋ/ | PAK-ij-ing | B2

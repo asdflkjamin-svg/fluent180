@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "lf-quantities-containers-container",
+  "word": "container",
+  "ipa": "/kənˈteɪ.nə/",
+  "say": "kun-TAY-nuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thing that holds something",
+    "def": "A box, bottle or other object that holds something inside.",
+    "ur": "ڈبہ، برتن",
+    "ex": "Put the leftover rice in a container.",
+    "photo": "clear plastic boxes of cooked food stacked in a fridge"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "huge metal transport box",
+    "def": "A very large metal box for carrying goods by ship or lorry.",
+    "ur": "کنٹینر",
+    "ex": "The container from Karachi took six weeks.",
+    "photo": "stacked coloured metal boxes beside a ship at a port"
+   }
+  ],
+  "implied": "The safe general word when you don't know if it's a tub, a jar or a tin. For a full plastic box of food, people also say \"Tupperware\", a brand.",
+  "colls": [
+   "a plastic container",
+   "an airtight container",
+   "a food container",
+   "a shipping container"
+  ],
+  "pattern": "a container of/for + thing",
+  "trap": "\"Dabba\" has many English words: metal for food \"tin\", card \"box\", plastic for yoghurt \"tub\" → choose by material.",
+  "ask": "What containers do you use for leftovers?",
+  "syn": [],
+  "opp": [],
+  "link": "The kitchen containers arrived in a shipping container."
+ },
+ {
+  "id": "lf-quantities-containers-bottle",
+  "word": "bottle",
+  "ipa": "/ˈbɒt.əl/",
+  "say": "BOT-ul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "container with a narrow neck",
+    "def": "A glass or plastic container with a narrow neck, for liquids.",
+    "ur": "بوتل",
+    "ex": "A bottle of still water, please.",
+    "photo": "row of clear glass bottles on a windowsill in sunlight"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "hide feelings",
+    "def": "In \"bottle up\": to hide strong feelings and not talk about them.",
+    "ur": "دل میں دبائے رکھنا",
+    "ex": "Don't bottle it up; tell me what's wrong.",
+    "photo": "quiet young man staring out of a window with clenched hands"
+   }
+  ],
+  "implied": "In a British restaurant \"a bottle\" at the table suggests wine; say \"a bottle of water\". \"Bottle\" is also British slang for courage.",
+  "colls": [
+   "a bottle of water",
+   "a glass bottle",
+   "the bottle top",
+   "bottle up your feelings"
+  ],
+  "pattern": "a bottle of something; bottle something up",
+  "trap": "\"I'll take a bottle\" for any fizzy drink (Pakistani use) → \"I'll have a Coke\" or \"a soft drink\".",
+  "ask": "Do you carry your own water bottle? Why?",
+  "syn": [],
+  "opp": [],
+  "link": "He bottled up his anger and threw the bottle in the bin."
+ },
+ {
+  "id": "lf-quantities-containers-carton",
+  "word": "carton",
+  "ipa": "/ˈkɑː.tən/",
+  "say": "KAH-tun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "card box for milk or juice",
+    "def": "A light card container for milk, juice or eggs.",
+    "ur": "دودھ یا جوس کا ڈبہ",
+    "ex": "There's a carton of juice in the door of the fridge.",
+    "photo": "white card box pouring orange juice into a glass"
+   }
+  ],
+  "implied": "In Britain milk mostly comes in plastic bottles with coloured tops (blue, green, red), while juice comes in cartons.",
+  "colls": [
+   "a carton of milk",
+   "a juice carton",
+   "a carton of eggs",
+   "an empty carton"
+  ],
+  "pattern": "a carton of + drink/eggs",
+  "trap": "In Pakistan a \"carton\" is a big cardboard box → abroad that's \"a cardboard box\", and a carton is small.",
+  "ask": "What do you buy in cartons?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-tube",
+  "word": "tube",
+  "ipa": "/tjuːb/",
+  "say": "TYOOB",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "soft container you squeeze",
+    "def": "A soft, narrow container that you squeeze to push out what is inside.",
+    "ur": "ٹیوب",
+    "ex": "Who squeezed the tube from the middle?",
+    "photo": "hand squeezing white paste from a soft tube onto a brush"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "London underground trains",
+    "def": "In \"the Tube\": the underground trains of London.",
+    "ur": "لندن کی زیرِ زمین ریل",
+    "ex": "It's quicker by Tube.",
+    "photo": "silver and red train arriving at an underground platform"
+   }
+  ],
+  "implied": "Couples really argue about squeezing toothpaste from the middle or the end. Say \"the Tube\" only for London, not for other cities' trains.",
+  "colls": [
+   "a tube of toothpaste",
+   "a tube of cream",
+   "squeeze the tube",
+   "take the Tube"
+  ],
+  "pattern": "a tube of something; by Tube / on the Tube",
+  "trap": "\"Tubelight\" is South Asian English → \"strip light\". \"Tyre and tube\" → \"inner tube\".",
+  "ask": "Do you squeeze the tube from the end or the middle?",
+  "syn": [],
+  "opp": [],
+  "link": "I bought a tube of cream on my way to the Tube."
+ },
+ {
+  "id": "lf-quantities-containers-tub",
+  "word": "tub",
+  "ipa": "/tʌb/",
+  "say": "TUB",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "round pot with a lid",
+    "def": "A plastic or card container with a lid, for ice cream, butter or yoghurt.",
+    "ur": "پلاسٹک کا گول ڈبہ، ٹب",
+    "ex": "We got through a whole tub of ice cream.",
+    "photo": "open round pot of vanilla ice cream with two spoons"
+   }
+  ],
+  "implied": "Finishing a tub alone in front of a film is the classic picture of a broken heart. Then the empty tub becomes a lunch box, in every South Asian home.",
+  "colls": [
+   "a tub of ice cream",
+   "a tub of yoghurt",
+   "a margarine tub",
+   "an empty tub"
+  ],
+  "pattern": "a tub of + soft food",
+  "trap": "\"Bath tub\" is what Pakistanis think of first; in British English that's just \"a bath\".",
+  "ask": "What do you keep in old ice-cream tubs?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-sack",
+  "word": "sack",
+  "ipa": "/sæk/",
+  "say": "SAK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large strong bag",
+    "def": "A large bag of strong cloth, paper or plastic for heavy things.",
+    "ur": "بوری",
+    "ex": "We buy flour by the sack.",
+    "photo": "heavy rough cloth bags of grain leaning against a wall"
+   }
+  ],
+  "implied": "Buying rice or flour by the sack surprises British friends, whose bags are one kilo. \"Get the sack\" means lose your job.",
+  "colls": [
+   "a sack of potatoes",
+   "a sack of flour",
+   "carry a sack",
+   "buy by the sack"
+  ],
+  "pattern": "a sack of something",
+  "trap": "\"A bori of rice\" → \"a sack of rice\" or, in shops abroad, \"a twenty-kilo bag\".",
+  "ask": "What does your family buy by the sack?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-crate",
+  "word": "crate",
+  "ipa": "/kreɪt/",
+  "say": "KRAYT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong open box",
+    "def": "A strong open box of plastic or wood for bottles or fruit.",
+    "ur": "کریٹ، پیٹی",
+    "ex": "My uncle sends us a crate of mangoes every June.",
+    "photo": "wooden box full of ripe yellow mangoes with straw"
+   }
+  ],
+  "implied": "Giving someone a crate of mangoes is Pakistani love in fruit form; explain it, and British friends will be delighted.",
+  "colls": [
+   "a crate of mangoes",
+   "a crate of bottles",
+   "a wooden crate",
+   "stack the crates"
+  ],
+  "pattern": "a crate of something",
+  "trap": "\"A peti of mangoes\" → \"a crate of mangoes\" or \"a box of mangoes\".",
+  "ask": "Have you ever given or received a crate of fruit?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-bar",
+  "word": "bar",
+  "ipa": "/bɑː/",
+  "say": "BAH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "solid block of soap or chocolate",
+    "def": "A flat, solid piece of something such as chocolate or soap.",
+    "ur": "ٹکیہ، بار",
+    "ex": "I bought a bar of chocolate to share.",
+    "photo": "broken brown chocolate pieces beside their silver foil"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place that serves drinks",
+    "def": "A place where people go for alcoholic and other drinks.",
+    "ur": "بار، مے خانہ",
+    "ex": "I'll just have a juice at the bar.",
+    "photo": "long counter with high seats and hanging lights"
+   }
+  ],
+  "implied": "A \"bar\" of chocolate is one flat piece in paper; \"a box of chocolates\" is a gift with small separate ones.",
+  "colls": [
+   "a bar of chocolate",
+   "a bar of soap",
+   "a gold bar",
+   "a chocolate bar"
+  ],
+  "pattern": "a bar of + solid thing",
+  "trap": "\"One soap\" → \"a bar of soap\". \"One chocolate\" → \"a bar of chocolate\" (or \"a chocolate\" from a box).",
+  "ask": "Could you make a bar of chocolate last a week?",
+  "syn": [],
+  "opp": [],
+  "link": "She took a bar of chocolate out of her bag in the hotel bar."
+ },
+ {
+  "id": "lf-quantities-containers-lump",
+  "word": "lump",
+  "ipa": "/lʌmp/",
+  "say": "LUMP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small solid piece with no shape",
+    "def": "A small solid piece of something, with no special shape.",
+    "ur": "ڈلا، ٹکڑا",
+    "ex": "Break up the lumps in the flour.",
+    "photo": "rough brown pieces of raw sugar in a small bowl"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "swelling on the body",
+    "def": "A hard swelling on or under the skin.",
+    "ur": "گلٹی، گومڑ",
+    "ex": "He's got a lump on his head from the door.",
+    "photo": "child holding an ice pack to a bump on their forehead"
+   }
+  ],
+  "implied": "A new lump in the body should be shown to a doctor; the word can frighten people, so say it calmly. \"A lump in my throat\" means I nearly cried.",
+  "colls": [
+   "a lump of sugar",
+   "a lump of coal",
+   "full of lumps",
+   "find a lump"
+  ],
+  "pattern": "a lump of something",
+  "trap": "\"Sugar cube\" is the neat square one; \"a lump\" is rough. \"Lum\" with no \"p\" → \"LUMP\".",
+  "ask": "What do you do when your sauce is full of lumps?",
+  "syn": [],
+  "opp": [],
+  "link": "He dropped a lump of ice on his foot and got a lump."
+ },
+ {
+  "id": "lf-quantities-containers-chunk",
+  "word": "chunk",
+  "ipa": "/tʃʌŋk/",
+  "say": "CHUNK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick solid piece",
+    "def": "A large, thick piece cut or broken from something.",
+    "ur": "موٹا ٹکڑا",
+    "ex": "Cut the chicken into big chunks.",
+    "photo": "thick uneven cubes of pineapple on a chopping board"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "large part",
+    "def": "A large part of something such as time or money.",
+    "ur": "بڑا حصہ",
+    "ex": "Rent takes a huge chunk of my pay.",
+    "photo": "worker counting out half of a small stack of banknotes"
+   }
+  ],
+  "implied": "\"Chunks\" is a normal recipe word. For money, \"a good chunk of\" means \"more than I'd like\".",
+  "colls": [
+   "a chunk of cheese",
+   "pineapple chunks",
+   "a big chunk of",
+   "cut into chunks"
+  ],
+  "pattern": "a chunk of something",
+  "trap": "\"Big big pieces\" → \"big chunks\".",
+  "ask": "What takes up the biggest chunk of your day?",
+  "syn": [],
+  "opp": [],
+  "link": "A big chunk of my money goes on big chunks of cheese."
+ },
+ {
+  "id": "lf-quantities-containers-roll",
+  "word": "roll",
+  "ipa": "/rəʊl/",
+  "say": "ROHL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "something wound round itself",
+    "def": "A long piece of paper, tape or cloth wound into a tube shape.",
+    "ur": "رول، گولہ",
+    "ex": "We need a roll of kitchen paper.",
+    "photo": "white paper tube unwinding on a kitchen worktop"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move by turning over",
+    "def": "To move by turning over and over.",
+    "ur": "لڑھکنا",
+    "ex": "An orange rolled under the shelf.",
+    "photo": "single orange moving across a clean shop floor"
+   }
+  ],
+  "implied": "Going to the cupboard and finding an empty roll is a small household crime: the last person should replace it.",
+  "colls": [
+   "a roll of tape",
+   "a roll of film",
+   "a roll of kitchen paper",
+   "roll away",
+   "roll up"
+  ],
+  "pattern": "a roll of something",
+  "trap": "\"Roll number\" for a student is South Asian English → \"student number\" abroad.",
+  "ask": "Which kind of roll always runs out in your home at the wrong moment?",
+  "syn": [],
+  "opp": [],
+  "link": "The roll of tape fell and rolled under the sofa."
+ },
+ {
+  "id": "lf-quantities-containers-strip",
+  "word": "strip",
+  "ipa": "/strɪp/",
+  "say": "STRIP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long narrow piece",
+    "def": "A long, narrow piece of paper, cloth or food.",
+    "ur": "پٹی، لمبی کترن",
+    "ex": "Cut the pepper into thin strips.",
+    "photo": "red and yellow pepper cut into long thin pieces"
+   }
+  ],
+  "implied": "For tablets it's the flat card with pills in: in Pakistan people buy \"one strip\" (\"patta\"); a British chemist sells the whole box.",
+  "colls": [
+   "a strip of paper",
+   "cut into strips",
+   "a strip of cloth",
+   "a thin strip"
+  ],
+  "pattern": "a strip of something; cut something into strips",
+  "trap": "As a verb \"strip\" can mean take off your clothes, so be careful: \"Strip the chicken\" → \"Cut the chicken into strips\".",
+  "ask": "What food do you cut into strips?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-drop",
+  "word": "drop",
+  "ipa": "/drɒp/",
+  "say": "DROP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tiny amount of liquid",
+    "def": "A very small round amount of liquid.",
+    "ur": "قطرہ",
+    "ex": "Just a drop of milk in mine, please.",
+    "photo": "single clear bead of water hanging from a leaf"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "let fall",
+    "def": "To let something fall by accident.",
+    "ur": "گرا دینا",
+    "ex": "I dropped the eggs.",
+    "photo": "broken eggs on a kitchen floor beside bare feet"
+   }
+  ],
+  "implied": "\"Just a drop\" in tea is not really one drop but \"very little\". \"There's not a drop left\" is a lively way to say it's all gone.",
+  "colls": [
+   "a drop of milk",
+   "a few drops",
+   "every last drop",
+   "drop a glass"
+  ],
+  "pattern": "a drop of + liquid; drop something",
+  "trap": "\"The glass dropped from my hand\" → \"I dropped the glass\". English says you did it, even by accident.",
+  "ask": "How do you take your tea: a drop of milk or a lot?",
+  "syn": [],
+  "opp": [],
+  "link": "He dropped the jug, and not a drop was left."
+ },
+ {
+  "id": "lf-quantities-containers-splash",
+  "word": "splash",
+  "ipa": "/splæʃ/",
+  "say": "SPLASH",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small amount of liquid",
+    "def": "A small amount of liquid added to food or a drink.",
+    "ur": "ذرا سا، تھوڑا سا (پانی یا دودھ)",
+    "ex": "Add a splash of vinegar.",
+    "photo": "clear liquid being poured quickly into a hot pan"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hit with drops of liquid",
+    "def": "To make drops of liquid fly or fall on something.",
+    "ur": "چھینٹے اڑانا، چھینٹے پڑنا",
+    "ex": "A car splashed me on the way here.",
+    "photo": "car driving through a puddle beside a wet walker"
+   }
+  ],
+  "implied": "TV cooks measure everything this way: a splash, a drizzle, a knob of butter. It means \"use your judgement\".",
+  "colls": [
+   "a splash of milk",
+   "a splash of lemon",
+   "splash water on",
+   "a big splash"
+  ],
+  "pattern": "a splash of + liquid",
+  "trap": "\"Add little water\" → \"Add a little water\" or \"a splash of water\". \"Little\" without \"a\" means almost none.",
+  "ask": "Which of your dishes is made with no exact measurements?",
+  "syn": [],
+  "opp": [],
+  "link": "She added a splash of oil and it splashed her shirt."
+ },
+ {
+  "id": "lf-quantities-containers-handful",
+  "word": "handful",
+  "ipa": "/ˈhænd.fʊl/",
+  "say": "HAND-fuul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "as much as a hand holds",
+    "def": "The amount that you can hold in one hand.",
+    "ur": "مٹھی بھر",
+    "ex": "Throw in a handful of coriander.",
+    "photo": "open palm full of fresh green leaves above a pot"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "small number",
+    "def": "A small number of people or things.",
+    "ur": "چند ایک، گنے چنے",
+    "ex": "Only a handful of shops sell it.",
+    "photo": "five customers standing in a very large empty shop"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "hard to control",
+    "def": "A person, usually a child, who is difficult to control.",
+    "ur": "سنبھالنا مشکل، شرارتی",
+    "ex": "My youngest is a real handful.",
+    "photo": "parent running after a wild toddler through a supermarket"
+   }
+  ],
+  "implied": "\"He's a bit of a handful\" is a loving complaint from a parent, but a warning from a teacher.",
+  "colls": [
+   "a handful of rice",
+   "a small handful",
+   "only a handful of",
+   "a bit of a handful"
+  ],
+  "pattern": "a handful of + noun (plural verb with people: a handful of people were)",
+  "trap": "\"A fist of rice\" → \"a handful of rice\". A fist is closed, for hitting.",
+  "ask": "Who in your family was a handful as a child?",
+  "syn": [],
+  "opp": [],
+  "link": "A handful of parents gave each little handful a handful of nuts."
+ },
+ {
+  "id": "lf-quantities-containers-pound",
+  "word": "pound",
+  "ipa": "/paʊnd/",
+  "say": "POWND",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "British unit of weight",
+    "def": "A unit of weight, a little less than half a kilo.",
+    "ur": "پاؤنڈ (وزن)، تقریباً آدھا کلو",
+    "ex": "A pound of mince should be enough for four.",
+    "photo": "butcher placing fresh minced meat on a metal weighing scale"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "British money",
+    "def": "The unit of money in Britain.",
+    "ur": "پاؤنڈ (کرنسی)",
+    "ex": "It's two pounds a bag.",
+    "photo": "several round gold and silver coins on a palm"
+   }
+  ],
+  "implied": "Shops sell in grams and kilos by law, but many people still say pounds and ounces, and a baby's weight is always told in pounds.",
+  "colls": [
+   "a pound of apples",
+   "half a pound",
+   "two pounds of mince",
+   "a pound coin"
+  ],
+  "pattern": "a pound of something; short form \"lb\"",
+  "trap": "\"Five pound\" is heard in local speech, but in exams and at work → \"five pounds\". And \"a five-pound note\" has no \"s\".",
+  "ask": "How would you explain your weight or a baby's weight in Britain?",
+  "syn": [],
+  "opp": [],
+  "link": "A pound of cherries costs six pounds."
+ },
+ {
+  "id": "lf-quantities-containers-pint",
+  "word": "pint",
+  "ipa": "/paɪnt/",
+  "say": "PYNT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "British unit of liquid",
+    "def": "A unit for liquid, a little more than half a litre in Britain.",
+    "ur": "پائنٹ، تقریباً آدھا لیٹر سے کچھ زیادہ",
+    "ex": "We need four pints of milk.",
+    "photo": "full glass bottle of milk on a front doorstep"
+   }
+  ],
+  "implied": "For milk it's just a size. \"Fancy a pint?\" is an invitation to the pub for beer; you can go and drink something soft: \"I'll come, but I don't drink.\"",
+  "colls": [
+   "a pint of milk",
+   "half a pint",
+   "two pints",
+   "go for a pint"
+  ],
+  "pattern": "a pint of something",
+  "trap": "It has a long \"i\" like \"pie\": \"PYNT\" → not like \"mint\" or \"print\".",
+  "ask": "A colleague asks if you fancy a pint. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-gram",
+  "word": "gram",
+  "ipa": "/ɡræm/",
+  "say": "GRAM",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small unit of weight",
+    "def": "A small unit of weight; there are 1,000 in a kilo.",
+    "ur": "گرام",
+    "ex": "I need 200 grams of butter.",
+    "photo": "small piece of butter on a digital kitchen scale"
+   }
+  ],
+  "implied": "In British shops you can ask for \"two hundred grams of olives\". Older people may still say \"a quarter\" (of a pound) for sweets or meat.",
+  "colls": [
+   "200 grams of cheese",
+   "a few grams",
+   "weigh in grams"
+  ],
+  "pattern": "number + grams of something",
+  "trap": "\"One pao\" → \"250 grams\". Nobody outside South Asia knows \"pao\", \"ser\" or \"tola\", so change them to grams.",
+  "ask": "How much butter, sugar and flour go in your favourite recipe, in grams?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-cupful",
+  "word": "cupful",
+  "ipa": "/ˈkʌp.fʊl/",
+  "say": "KUP-fuul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "amount in a cup",
+    "def": "The amount that a cup will hold.",
+    "ur": "پیالی بھر",
+    "ex": "Two cupfuls of rice will feed four of us.",
+    "photo": "cup of raw white rice held level over a pot"
+   }
+  ],
+  "implied": "American recipes really mean a measured cup of 240 ml; British ones use grams. At home, any cup will do if you use the same one each time.",
+  "colls": [
+   "a cupful of rice",
+   "two cupfuls",
+   "half a cupful of sugar"
+  ],
+  "pattern": "a cupful of something; plural \"cupfuls\"",
+  "trap": "\"Two cup rice\" → \"two cups of rice\" or \"two cupfuls of rice\". Don't drop \"of\".",
+  "ask": "How do you measure rice and water at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-couple",
+  "word": "couple",
+  "ipa": "/ˈkʌp.əl/",
+  "say": "KUP-ul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "two, or about two",
+    "def": "Two, or a small number of, things.",
+    "ur": "دو ایک، دو چار",
+    "ex": "Can you get a couple of onions?",
+    "photo": "two brown onions in an open hand at a market"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "two people together",
+    "def": "Two people who are married or in a relationship.",
+    "ur": "جوڑا، میاں بیوی",
+    "ex": "They're a lovely couple.",
+    "photo": "older husband and wife holding hands on a park walk"
+   }
+  ],
+  "implied": "\"A couple of minutes\" is really about five. For shopping, a careful shopper asks \"Is that two or three?\"",
+  "colls": [
+   "a couple of days",
+   "a couple of eggs",
+   "a married couple",
+   "the next couple of weeks"
+  ],
+  "pattern": "a couple of + plural noun",
+  "trap": "\"Couple of friends came\" → \"A couple of friends came\". Keep the \"a\".",
+  "ask": "What have you done in the last couple of days?",
+  "syn": [],
+  "opp": [],
+  "link": "A young couple bought a couple of chairs."
+ },
+ {
+  "id": "lf-quantities-containers-several",
+  "word": "several",
+  "ipa": "/ˈsev.rəl/",
+  "say": "SEV-rul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "determiner",
+    "kind": "literal",
+    "gloss": "more than two, not many",
+    "def": "More than two or three, but not many.",
+    "ur": "کئی",
+    "ex": "There are several sizes; which one do you want?",
+    "photo": "five glass jars of different sizes in a row"
+   }
+  ],
+  "implied": "It sounds neutral and exact enough for work and exams, where \"a lot of\" is too loose and \"a few\" too small.",
+  "colls": [
+   "several times",
+   "several people",
+   "several kinds of",
+   "several boxes"
+  ],
+  "pattern": "several + plural noun (no \"of\" before a plain noun)",
+  "trap": "\"Several of boxes\" → \"several boxes\" or \"several of the boxes\".",
+  "ask": "What have you tried several times without success?",
+  "syn": [
+   {
+    "w": "a few",
+    "diff": "a smaller number, about three or four"
+   },
+   {
+    "w": "many",
+    "diff": "a large number"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-plenty",
+  "word": "plenty",
+  "ipa": "/ˈplen.ti/",
+  "say": "PLEN-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "more than enough",
+    "def": "A large amount, more than you need.",
+    "ur": "بہت، وافر",
+    "ex": "Don't worry, there's plenty of food.",
+    "photo": "long table with huge dishes of rice, meat and salad"
+   }
+  ],
+  "implied": "A generous, calming word: \"That's plenty, thanks\" is also the polite way to stop someone filling your plate.",
+  "colls": [
+   "plenty of time",
+   "plenty of room",
+   "there's plenty",
+   "that's plenty, thanks"
+  ],
+  "pattern": "plenty of + noun",
+  "trap": "\"There is plenty food\" → \"There's plenty of food\".",
+  "ask": "What do you always make plenty of when guests come?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-loads-of",
+  "word": "loads of",
+  "ipa": "/ˈləʊdz əv/",
+  "say": "LOHDZ uv",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "determiner",
+    "kind": "literal",
+    "gloss": "a large number or amount",
+    "def": "A lot of something.",
+    "ur": "ڈھیر سارا",
+    "ex": "We've got loads of plastic bags.",
+    "photo": "open kitchen cupboard overflowing with folded shopping bags"
+   }
+  ],
+  "implied": "Friendly and spoken. Avoid it in an essay or a formal email, where \"a large number of\" fits.",
+  "colls": [
+   "loads of food",
+   "loads of people",
+   "loads of time",
+   "loads to do"
+  ],
+  "pattern": "loads of + plural or uncountable noun",
+  "trap": "\"Very much people came\" → \"Loads of people came\".",
+  "ask": "What do you have loads of at home that you don't need?",
+  "syn": [
+   {
+    "w": "lots of",
+    "diff": "a bit more neutral"
+   },
+   {
+    "w": "tons of",
+    "diff": "informal and more American"
+   }
+  ],
+  "opp": [
+   "hardly any"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-a-bit-of",
+  "word": "a bit of",
+  "ipa": "/ə ˈbɪt əv/",
+  "say": "uh BIT uv",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "determiner",
+    "kind": "literal",
+    "gloss": "a small amount",
+    "def": "A small amount of something.",
+    "ur": "تھوڑا سا",
+    "ex": "Would you like a bit of cake?",
+    "photo": "thin slice of cake on a small plate with a fork"
+   }
+  ],
+  "implied": "Everybody's favourite British softener: \"a bit of a problem\" may be a disaster. As an offer, \"a bit of\" sounds light and friendly.",
+  "colls": [
+   "a bit of bread",
+   "a bit of help",
+   "a bit of advice",
+   "a bit of a problem"
+  ],
+  "pattern": "a bit of + uncountable noun; a bit of a + noun",
+  "trap": "\"Little bit bread\" → \"a bit of bread\".",
+  "ask": "What do you need a bit of help with this week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-batch",
+  "word": "batch",
+  "ipa": "/bætʃ/",
+  "say": "BACH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "amount made at one time",
+    "def": "A quantity of something made or dealt with at one time.",
+    "ur": "ایک بار میں تیار کی گئی مقدار، گھان",
+    "ex": "The first batch of samosas has gone already.",
+    "photo": "tray of golden pastries coming out beside another waiting to cook"
+   }
+  ],
+  "implied": "\"Batch cooking\" means making a lot on Sunday and freezing it for the week: a favourite of busy people.",
+  "colls": [
+   "a fresh batch",
+   "a batch of biscuits",
+   "the first batch",
+   "cook in batches"
+  ],
+  "pattern": "a batch of something; in batches",
+  "trap": "In Pakistan a \"batch\" is a year group at college (\"my batch-mate\") → abroad say \"someone from my year\".",
+  "ask": "What do you cook in big batches?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-stack",
+  "word": "stack",
+  "ipa": "/stæk/",
+  "say": "STAK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "neat pile",
+    "def": "A neat pile of things, one on top of another.",
+    "ur": "تہہ بہ تہہ رکھی چیزیں، ڈھیری",
+    "ex": "There's a stack of plates by the sink.",
+    "photo": "tall neat tower of white dinner plates on a counter"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "pile neatly",
+    "def": "To put things neatly one on top of another.",
+    "ur": "ایک کے اوپر ایک رکھنا",
+    "ex": "Stack the chairs in the corner, please.",
+    "photo": "worker placing plastic chairs on top of each other"
+   }
+  ],
+  "implied": "A stack is tidy; a pile or a heap is not. In a British café, stacking your plates helps staff, but don't do it in a smart restaurant.",
+  "colls": [
+   "a stack of boxes",
+   "a stack of plates",
+   "stack the shelves",
+   "stack the chairs"
+  ],
+  "pattern": "a stack of something; stack something (up)",
+  "trap": "\"Stake\" sounds close, but is a pointed stick: short \"a\" → \"STAK\".",
+  "ask": "What is in a stack on your table now?",
+  "syn": [
+   {
+    "w": "pile",
+    "diff": "may be neat or not"
+   },
+   {
+    "w": "heap",
+    "diff": "an untidy pile"
+   }
+  ],
+  "opp": [],
+  "link": "He stacked the plates into one tall stack."
+ },
+ {
+  "id": "lf-quantities-containers-multipack",
+  "word": "multipack",
+  "ipa": "/ˈmʌl.ti.pæk/",
+  "say": "MUL-tee-pak",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "several sold together",
+    "def": "Several of the same item wrapped and sold together at a lower price.",
+    "ur": "ایک ہی چیز کے کئی پیکٹ ایک ساتھ",
+    "ex": "A multipack of crisps is much cheaper.",
+    "photo": "shopper lifting a large wrapped set of small snack bags"
+   }
+  ],
+  "implied": "Useful for school lunches. Check the price per item, because sometimes the \"deal\" isn't one.",
+  "colls": [
+   "a multipack of crisps",
+   "buy a multipack",
+   "a multipack of water"
+  ],
+  "pattern": "a multipack of + plural noun",
+  "trap": "\"Family pack\" is one big packet → a \"multipack\" is several small ones. You can't open it in the shop and buy just one.",
+  "ask": "Do you save money with multipacks or just eat more?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-packaging",
+  "word": "packaging",
+  "ipa": "/ˈpæk.ɪ.dʒɪŋ/",
+  "say": "PAK-ij-ing",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "material around a product",
+    "def": "The boxes, plastic and paper that products are wrapped in.",
+    "ur": "پیکنگ کا سامان، لپیٹنے کا مواد",
+    "ex": "Why is there so much packaging on one cucumber?",
+    "photo": "small item inside a big box full of plastic and paper"
+   }
+  ],
+  "implied": "A common complaint and a standard topic in IELTS questions about the environment.",
+  "colls": [
+   "plastic packaging",
+   "too much packaging",
+   "recyclable packaging",
+   "keep the original packaging"
+  ],
+  "pattern": "packaging (uncountable)",
+  "trap": "\"Packing\" is putting things in a suitcase; the material is \"packaging\": \"Don't throw the packing\" → \"the packaging\".",
+  "ask": "What packaging could shops stop using tomorrow?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-wrapper",
+  "word": "wrapper",
+  "ipa": "/ˈræp.ə/",
+  "say": "RAP-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paper around a sweet",
+    "def": "The paper or plastic around a sweet or small item.",
+    "ur": "ٹافی وغیرہ کا کاغذ، ریپر",
+    "ex": "Who left sweet wrappers down the sofa?",
+    "photo": "crumpled shiny sweet papers scattered on a sofa"
+   }
+  ],
+  "implied": "Dropping one in the street can bring a fine in Britain, and angry looks at once. Put it in your pocket till you see a bin.",
+  "colls": [
+   "a sweet wrapper",
+   "a chocolate wrapper",
+   "throw away the wrapper",
+   "an empty wrapper"
+  ],
+  "pattern": "a wrapper",
+  "trap": "The \"w\" is silent: \"RAP-uh\", the same as a \"rapper\" who makes music.",
+  "ask": "What do people do with wrappers in your streets?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-airtight",
+  "word": "airtight",
+  "ipa": "/ˈeə.taɪt/",
+  "say": "AIR-tyt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "letting no air in",
+    "def": "Closed so well that no air can get in or out.",
+    "ur": "ہوا بند",
+    "ex": "Keep the biscuits in an airtight tin.",
+    "photo": "glass jar with a metal clip holding whole biscuits"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "with no weak point",
+    "def": "Of an excuse or plan: with no weak points.",
+    "ur": "بے جھول، مضبوط",
+    "ex": "His story was airtight, so nobody doubted him.",
+    "photo": "calm man explaining with open hands to two police officers"
+   }
+  ],
+  "implied": "The word in every \"how to store it\" instruction, and the secret of crisp biscuits in the monsoon.",
+  "colls": [
+   "an airtight container",
+   "an airtight lid",
+   "an airtight jar",
+   "an airtight alibi"
+  ],
+  "pattern": "airtight + container/jar/lid",
+  "trap": "\"Air-pack box\" → \"an airtight container\".",
+  "ask": "What do you keep in airtight jars at home?",
+  "syn": [],
+  "opp": [],
+  "link": "She kept the biscuits airtight, and her excuse for eating them was airtight too."
+ },
+ {
+  "id": "lf-quantities-containers-empty",
+  "word": "empty",
+  "ipa": "/ˈemp.ti/",
+  "say": "EMP-tee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with nothing inside",
+    "def": "With nothing or nobody inside.",
+    "ur": "خالی",
+    "ex": "The jar's empty; who finished the honey?",
+    "photo": "clean glass jar with only a trace of honey at the bottom"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take everything out",
+    "def": "To remove everything from inside something.",
+    "ur": "خالی کرنا",
+    "ex": "Can you empty the bin?",
+    "photo": "person tipping a small bin into a large outdoor one"
+   }
+  ],
+  "implied": "Putting an empty carton back in the fridge is the offence every flatmate has complained about.",
+  "colls": [
+   "an empty bottle",
+   "half empty",
+   "empty the bin",
+   "empty your pockets"
+  ],
+  "pattern": "empty (adjective); empty something (into something)",
+  "trap": "\"The seat is vacant\" is formal → \"Is this seat free?\" And \"Make the bucket empty\" → \"Empty the bucket\".",
+  "ask": "Is your fridge usually full or empty at the end of the month?",
+  "syn": [],
+  "opp": [
+   "full"
+  ],
+  "link": "Empty the box first, then put the empty box outside."
+ },
+ {
+  "id": "lf-quantities-containers-how-much-do-you-need",
+  "word": "How much do you need?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking the amount",
+    "def": "You ask what amount someone wants.",
+    "ur": "آپ کو کتنا چاہیے؟",
+    "ex": "\"Can I borrow some sugar?\" \"Sure, how much do you need?\" \"About a cupful.\""
+   }
+  ],
+  "implied": "\"How much\" is for things you can't count, \"how many\" for things you can. A cup or a hand to show the size is fine.",
+  "colls": [
+   "About this much.",
+   "Just a little.",
+   "Enough for four."
+  ],
+  "pattern": "How much + uncountable; how many + plural",
+  "trap": "\"How much eggs?\" → \"How many eggs?\" \"How many rice?\" → \"How much rice?\"",
+  "ask": "A neighbour wants to borrow flour and eggs. Ask two questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-thats-plenty-thanks",
+  "word": "That's plenty, thanks.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "stop, it's enough",
+    "def": "You politely tell someone to stop pouring or serving.",
+    "ur": "بس کافی ہے، شکریہ",
+    "ex": "\"Say when.\" \"That's plenty, thanks.\""
+   }
+  ],
+  "implied": "\"Say when\", said while pouring, means \"tell me when to stop\", and the joke answer is \"When!\" \"Enough!\" alone sounds angry.",
+  "colls": [
+   "Say when.",
+   "That's perfect.",
+   "Whoa, that's loads!"
+  ],
+  "pattern": "That's plenty/enough/perfect, thanks.",
+  "trap": "\"Bas, bas!\" or \"Enough, enough!\" → \"That's plenty, thanks\".",
+  "ask": "Your host is filling your plate too high. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-theres-hardly-any-left",
+  "word": "There's hardly any left.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "almost finished",
+    "def": "You say that nearly all of something is gone.",
+    "ur": "تقریباً ختم ہو گیا ہے",
+    "ex": "\"Is there any milk?\" \"There's hardly any left. I'll get some more.\""
+   }
+  ],
+  "implied": "A gentle hint too: said to a flatmate it can mean \"you used it all, so it's your turn to buy\".",
+  "colls": [
+   "We're nearly out.",
+   "just enough for one",
+   "There's none left."
+  ],
+  "pattern": "hardly any + noun (no \"not\")",
+  "trap": "\"There isn't hardly any\" → \"There's hardly any\". \"Hardly\" is already negative.",
+  "ask": "Look in your kitchen in your mind. What is there hardly any of?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-is-there-enough-to-go-round",
+  "word": "Is there enough to go round?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "enough for everybody",
+    "def": "You ask if everyone can have some.",
+    "ur": "کیا سب کے لیے پورا ہو جائے گا؟",
+    "ex": "\"Two more guests are coming. Is there enough to go round?\" \"I'll boil some more rice.\""
+   }
+  ],
+  "implied": "The host's private whisper in the kitchen. \"Go round\" means reach each person at the table.",
+  "colls": [
+   "enough for everyone",
+   "We'll make it stretch.",
+   "Go easy on the meat."
+  ],
+  "pattern": "enough (+ noun) to go round",
+  "trap": "\"Is it sufficient for all?\" sounds official → \"Is there enough to go round?\"",
+  "ask": "Unexpected guests arrive at dinner time. What do you do and say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-how-do-you-open-this",
+  "word": "How do you open this?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking how a pack opens",
+    "def": "You ask for help with a difficult packet or lid.",
+    "ur": "یہ کیسے کھلتا ہے؟",
+    "ex": "\"How do you open this?\" \"Press the lid down and turn.\""
+   }
+  ],
+  "implied": "\"You\" here means anyone. Lids on medicine and cleaners are made hard on purpose, to stop children.",
+  "colls": [
+   "The lid's stuck.",
+   "Tear along the line.",
+   "Peel back the corner."
+  ],
+  "pattern": "How do you + verb? (general \"you\")",
+  "trap": "\"How this opens?\" → \"How do you open this?\" or \"How does this open?\"",
+  "ask": "Explain to a child how to open a jar, a carton and a tin.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-can-you-get-the-lid-off-for",
+  "word": "Can you get the lid off for me?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for help with a jar",
+    "def": "You ask someone stronger to open a tight lid.",
+    "ur": "یہ ڈھکن کھول دیں گے؟",
+    "ex": "\"Can you get the lid off for me?\" \"There you go. You'd loosened it for me.\""
+   }
+  ],
+  "implied": "The joke \"You'd loosened it\" is a modest reply to thanks. Running the lid under hot water is the other trick.",
+  "colls": [
+   "It won't budge.",
+   "Try hot water.",
+   "There you go."
+  ],
+  "pattern": "get something off",
+  "trap": "\"Open the cover of this\" → \"Can you get the lid off?\"",
+  "ask": "A jar won't open. Ask for help, then give two pieces of advice.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-could-i-have-half-of-that",
+  "word": "Could I have half of that?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for a smaller amount",
+    "def": "You ask for a smaller amount than you are being given.",
+    "ur": "کیا مجھے اس کا آدھا مل سکتا ہے؟",
+    "ex": "\"Is that piece all right?\" \"Could I have half of that, please?\""
+   }
+  ],
+  "implied": "Useful at the cheese counter and at a generous aunt's table. Show the size with your fingers: \"About this much.\"",
+  "colls": [
+   "A bit less, please.",
+   "About this much.",
+   "Just a small one."
+  ],
+  "pattern": "half of that/it; half a + noun",
+  "trap": "\"Give me the half\" → \"Could I have half of that?\" And \"a half kilo\" → \"half a kilo\".",
+  "ask": "The shop assistant is about to cut a huge piece of cheese. Stop them politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-what-size-does-it-come-in",
+  "word": "What size does it come in?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about pack sizes",
+    "def": "You ask what pack or bottle sizes exist.",
+    "ur": "یہ کس کس سائز میں آتا ہے؟",
+    "ex": "\"What size does it come in?\" \"Half a litre, one litre and five.\""
+   }
+  ],
+  "implied": "Large packs aren't always better value, so ask for the price of each.",
+  "colls": [
+   "Do you have a bigger one?",
+   "the family size",
+   "the small one will do"
+  ],
+  "pattern": "come in + size(s)",
+  "trap": "\"In which size it is coming?\" → \"What size does it come in?\" Present simple, with \"does\".",
+  "ask": "Ask in a shop about sizes and prices of cooking oil.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-quantities-containers-itll-last-us-ages",
+  "word": "It'll last us ages.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "enough for a long time",
+    "def": "You say an amount will be enough for a long time.",
+    "ur": "یہ ہمارے لیے کافی عرصہ چلے گا",
+    "ex": "\"Ten kilos of rice?\" \"It'll last us ages.\""
+   }
+  ],
+  "implied": "The happy excuse for buying a giant pack. \"Ages\" is informal for a long time; no number needed.",
+  "colls": [
+   "It'll see us through the month.",
+   "It won't last long.",
+   "keep for months"
+  ],
+  "pattern": "something lasts (somebody) + time",
+  "trap": "\"It will run for long time\" → \"It'll last a long time\". Food and money \"last\".",
+  "ask": "What did you buy that will last you ages?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]
