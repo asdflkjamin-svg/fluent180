@@ -1,0 +1,159 @@
+{
+ "img/w/lf-taste-texture-flavour_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-taste-texture-flavour_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-texture_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-tasty_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-delicious_0.jpg": {
+  "v": "redo",
+  "prompt": "happy woman with closed eyes enjoying a spoonful of chocolate dessert, delighted face, close-up"
+ },
+ "img/w/lf-taste-texture-spicy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-mild_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-mild_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-bland_0.jpg": {
+  "v": "redo",
+  "prompt": "plain white boiled rice alone on a white plate with nothing else, no sauce, no herbs, close-up"
+ },
+ "img/w/lf-taste-texture-salty_0.jpg": {
+  "v": "redo",
+  "prompt": "white salt pouring from a glass salt shaker onto a plate of chips, close-up"
+ },
+ "img/w/lf-taste-texture-savoury_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-sweet_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-sweet_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-sweet_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-sour_0.jpg": {
+  "v": "redo",
+  "prompt": "woman with tightly closed eyes and wrinkled face after biting a slice of yellow lemon, close-up portrait"
+ },
+ "img/w/lf-taste-texture-sour_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-bitter_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-tangy_0.jpg": {
+  "v": "redo",
+  "prompt": "halved lemon beside a small bowl of plain yoghurt sauce with lemon zest on top, close-up"
+ },
+ "img/w/lf-taste-texture-crispy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-crunchy_0.jpg": {
+  "v": "redo",
+  "prompt": "woman biting a raw orange carrot stick with her front teeth, close-up side view"
+ },
+ "img/w/lf-taste-texture-soggy_0.jpg": {
+  "v": "redo",
+  "prompt": "soft wet slice of bread falling apart in a bowl of soup, dripping, close-up"
+ },
+ "img/w/lf-taste-texture-tender_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-tender_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-tough_0.jpg": {
+  "v": "redo",
+  "prompt": "man pulling hard with his teeth on a tough piece of dry meat, strained face, close-up"
+ },
+ "img/w/lf-taste-texture-tough_1.jpg": {
+  "v": "redo",
+  "prompt": "exhausted climber struggling up a very steep rock wall, gripping with both hands, side view"
+ },
+ "img/w/lf-taste-texture-chewy_0.jpg": {
+  "v": "redo",
+  "prompt": "hands pulling apart a soft caramel toffee with long stretchy strings between the two pieces, close-up"
+ },
+ "img/w/lf-taste-texture-juicy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-juicy_1.jpg": {
+  "v": "redo",
+  "prompt": "woman whispering behind her hand to a friend whose eyes and mouth are wide open, close-up"
+ },
+ "img/w/lf-taste-texture-creamy_0.jpg": {
+  "v": "redo",
+  "prompt": "thick smooth white cream sauce coating a spoon above a bowl, close-up"
+ },
+ "img/w/lf-taste-texture-rich_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-rich_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-greasy_0.jpg": {
+  "v": "redo",
+  "prompt": "greasy fried chicken on brown paper soaked with large dark oil stains, shiny oily fingers beside it, close-up"
+ },
+ "img/w/lf-taste-texture-runny_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-runny_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-thick_0.jpg": {
+  "v": "redo",
+  "prompt": "very thick white yoghurt falling slowly in a heavy blob from a spoon into a bowl, close-up"
+ },
+ "img/w/lf-taste-texture-thick_1.jpg": {
+  "v": "redo",
+  "prompt": "one very thick slice of white bread standing beside one very thin slice, wooden board, close-up side view"
+ },
+ "img/w/lf-taste-texture-lumpy_0.jpg": {
+  "v": "redo",
+  "prompt": "bowl of porridge with many large uneven lumps on its surface, spoon lifting a lump, close-up"
+ },
+ "img/w/lf-taste-texture-smooth_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-smooth_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-taste-texture-lukewarm_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-taste-texture-light_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-light_1.jpg": {
+  "v": "redo",
+  "prompt": "smiling child easily holding up one big white feather pillow above the head with one hand, medium shot"
+ },
+ "img/w/lf-taste-texture-aftertaste_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-taste-texture-mouth-watering_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-taste-texture-disgusting_0.jpg": {
+  "v": "redo",
+  "prompt": "woman pinching her nose shut and grimacing at a plate of rotten mouldy food, medium shot"
+ },
+ "img/w/lf-taste-texture-acquired-taste_0.jpg": {
+  "v": "drop"
+ },
+ "missing": []
+}

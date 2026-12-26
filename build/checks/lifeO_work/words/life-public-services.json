@@ -1,0 +1,1295 @@
+[
+ {
+  "id": "lf-public-services-benefits",
+  "word": "benefits",
+  "ipa": "/ˈben.ɪ.fɪts/",
+  "say": "BEN-i-fits",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money from the government",
+    "def": "Regular money the state pays to people who are out of work, ill or on low pay.",
+    "ur": "حکومتی مالی امداد",
+    "ex": "They lived on benefits for a few months after the factory closed.",
+    "photo": "worried couple checking papers and coins at a small kitchen table"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "good results or extras",
+    "def": "Good things you get from something, such as a job.",
+    "ur": "فائدے",
+    "ex": "The benefits of walking every day are huge.",
+    "photo": "cheerful older couple walking briskly through a green park"
+   }
+  ],
+  "implied": "Money talk with judgement attached: some newspapers sneer at \"people on benefits\", so speak of it neutrally. Many people who claim also work.",
+  "colls": [
+   "on benefits",
+   "claim benefits",
+   "live on benefits",
+   "benefit payments"
+  ],
+  "pattern": "be ON benefits; receive benefits",
+  "trap": "\"Government gives him allowance\" → \"He's on benefits\" or \"He gets benefits\".",
+  "ask": "Should the state give benefits to everyone who loses a job?",
+  "syn": [
+   {
+    "w": "welfare",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-claim-benefits",
+  "word": "claim benefits",
+  "ipa": "/ˌkleɪm ˈben.ɪ.fɪts/",
+  "say": "klaym BEN-i-fits",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "ask for and get state money",
+    "def": "To ask officially for money from the state, or to receive it.",
+    "ur": "سرکاری مالی امداد لینا",
+    "ex": "You may be able to claim benefits even if you work part-time.",
+    "photo": "man filling in an application on a laptop beside a pile of household bills"
+   }
+  ],
+  "implied": "\"Claim\" here is simply the correct verb; it does not suggest a lie. Visa holders must check: on many UK visas it is not allowed (\"no recourse to public funds\").",
+  "colls": [
+   "claim housing benefit",
+   "claim child benefit",
+   "make a claim",
+   "entitled to claim"
+  ],
+  "pattern": "claim + benefit; make a claim FOR something",
+  "trap": "\"Apply benefits\" → \"claim benefits\" or \"apply for benefits\".",
+  "ask": "Is it easy or difficult to claim benefits in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-claimant",
+  "word": "claimant",
+  "ipa": "/ˈkleɪ.mənt/",
+  "say": "KLAY-munt",
+  "level": "C1",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who claims benefits",
+    "def": "A person who asks for or receives money from the state.",
+    "ur": "امداد کا دعویدار، درخواست گزار",
+    "ex": "Claimants must report any change in their income.",
+    "photo": "people sitting on plastic chairs waiting in a plain public office"
+   }
+  ],
+  "implied": "An official word in letters and news. It sounds cold in conversation; people say \"I'm claiming\" or \"I'm on benefits\".",
+  "colls": [
+   "a new claimant",
+   "benefit claimants",
+   "joint claimants",
+   "the number of claimants"
+  ],
+  "pattern": "claimant OF + benefit",
+  "trap": "When a letter says \"the claimant\", it means you: read those lines carefully.",
+  "ask": "What information should a claimant have to give?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-means-tested",
+  "word": "means-tested",
+  "ipa": "/ˈmiːnzˌtes.tɪd/",
+  "say": "MEENZ-tes-tid",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "depending on your income and savings",
+    "def": "Given only to people whose income and savings are below a limit.",
+    "ur": "آمدنی دیکھ کر دی جانے والی",
+    "ex": "Free school meals are means-tested in most of England.",
+    "photo": "official and applicant going through bank papers together at a desk"
+   }
+  ],
+  "implied": "\"Means\" is an old word for money. The idea is always argued about: fair to the poor, or insulting and full of forms?",
+  "colls": [
+   "a means-tested benefit",
+   "means-tested support",
+   "means-tested grants",
+   "not means-tested"
+  ],
+  "pattern": "be means-tested",
+  "trap": "\"Means\" here is a noun ending in -s: not \"mean-tested\".",
+  "ask": "Should help from the government be means-tested or given to all?",
+  "syn": [],
+  "opp": [
+   "universal"
+  ],
+  "link": "",
+  "hook": "\"A man of means\" = a man with money. The test looks at your means."
+ },
+ {
+  "id": "lf-public-services-universal-credit",
+  "word": "universal credit",
+  "ipa": "/ˌjuː.nɪ.vɜː.səl ˈkred.ɪt/",
+  "say": "yoo-ni-vur-sul KRED-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "main UK benefit for low incomes",
+    "def": "The main British monthly payment for people with low income or no job.",
+    "ur": "برطانیہ کی ماہانہ سرکاری امداد",
+    "ex": "She gets universal credit on top of her part-time wages.",
+    "photo": "woman in a shop uniform checking her phone at a bus stop"
+   }
+  ],
+  "implied": "Known as \"UC\". The first payment takes about five weeks, which is why people often need help at the start.",
+  "colls": [
+   "apply for universal credit",
+   "be on universal credit",
+   "a universal credit payment",
+   "my universal credit account"
+  ],
+  "pattern": "be ON universal credit",
+  "trap": "It is not \"credit\" you must pay back like a loan, though an \"advance\" is.",
+  "ask": "How long could you manage without any income?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-job-centre",
+  "word": "job centre",
+  "ipa": "/ˈdʒɒb ˌsen.tə/",
+  "say": "JOB sen-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "government office for the unemployed",
+    "def": "A government office that helps people find work and handles benefits.",
+    "ur": "سرکاری دفترِ روزگار",
+    "ex": "I've got an appointment at the job centre on Tuesday.",
+    "photo": "adviser and young man sitting across a desk in a bright open office"
+   }
+  ],
+  "implied": "In Britain it means benefits as much as jobs, so \"I'm off to the job centre\" tells people you are out of work.",
+  "colls": [
+   "go to the job centre",
+   "a job centre appointment",
+   "my local job centre",
+   "job centre staff"
+  ],
+  "pattern": "AT the job centre",
+  "trap": "\"Employment exchange\" is old → \"job centre\".",
+  "ask": "What help should a job centre give to young people?",
+  "syn": [
+   {
+    "w": "unemployment office",
+    "diff": "the American term"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-sign-on",
+  "word": "sign on",
+  "ipa": "/ˌsaɪn ˈɒn/",
+  "say": "sine ON",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "register as unemployed",
+    "def": "To register at the job centre in order to get benefits.",
+    "ur": "بے روزگار کے طور پر نام لکھوانا",
+    "ex": "He had to sign on after the restaurant closed.",
+    "photo": "man signing a form at a counter in a public office"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "agree to join",
+    "def": "To agree to take part in something or work for someone.",
+    "ur": "شامل ہونے پر راضی ہونا",
+    "ex": "Three more volunteers have signed on for the summer.",
+    "photo": "volunteers in bright vests shaking hands with an organiser outdoors"
+   }
+  ],
+  "implied": "A British expression with some sadness or embarrassment in it, though people also say it drily: \"I'm signing on, living the dream.\"",
+  "colls": [
+   "have to sign on",
+   "sign on at the job centre",
+   "go and sign on"
+  ],
+  "pattern": "sign on (AT the job centre)",
+  "trap": "Do not confuse it with \"sign in\" (open an account) or \"sign up\" (join a course).",
+  "ask": "How would you feel if you had to sign on?",
+  "syn": [],
+  "opp": [
+   "sign off"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-work-coach",
+  "word": "work coach",
+  "ipa": "/ˈwɜːk ˌkəʊtʃ/",
+  "say": "WURK kohch",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "adviser at the job centre",
+    "def": "The person at the job centre who checks and helps your search for work.",
+    "ur": "روزگار کا مشیر",
+    "ex": "My work coach wants to see what jobs I've applied for.",
+    "photo": "friendly adviser pointing at a laptop beside a young woman"
+   }
+  ],
+  "implied": "Half helper, half inspector: be friendly and keep proof of your job search, because missing meetings can cut your money.",
+  "colls": [
+   "see my work coach",
+   "a meeting with a work coach",
+   "tell your work coach"
+  ],
+  "pattern": "a meeting WITH your work coach",
+  "trap": "It has nothing to do with sport or buses: \"coach\" = person who guides you.",
+  "ask": "What advice would you want from a work coach?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-out-of-work",
+  "word": "out of work",
+  "ipa": "/ˌaʊt əv ˈwɜːk/",
+  "say": "owt uv WURK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without a job",
+    "def": "Not having a paid job.",
+    "ur": "بے روزگار",
+    "ex": "He's been out of work since March.",
+    "photo": "man in smart clothes sitting on a park bench with a folder"
+   }
+  ],
+  "implied": "Softer and warmer than \"unemployed\". People also say \"between jobs\", sometimes with a wry smile.",
+  "colls": [
+   "be out of work",
+   "find yourself out of work",
+   "out of work for months",
+   "put people out of work"
+  ],
+  "pattern": "be out of work FOR / SINCE + time",
+  "trap": "\"He is jobless and free\" → \"He's out of work\". \"Free\" means not busy or costing nothing.",
+  "ask": "What should someone do first when they are out of work?",
+  "syn": [
+   {
+    "w": "unemployed",
+    "diff": "the more official word"
+   }
+  ],
+  "opp": [
+   "in work"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-disability-benefit",
+  "word": "disability benefit",
+  "ipa": "/ˌdɪs.əˈbɪl.ə.ti ˌben.ɪ.fɪt/",
+  "say": "dis-uh-BIL-uh-tee ben-i-fit",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money for people with a disability",
+    "def": "Money the state pays to help with the extra costs of a disability or long illness.",
+    "ur": "معذوری کی سرکاری امداد",
+    "ex": "His disability benefit pays for taxis to the hospital.",
+    "photo": "man on crutches getting into a taxi with help from the driver"
+   }
+  ],
+  "implied": "Getting it often means long forms and an interview about private things, so people ask charities for help with it.",
+  "colls": [
+   "claim disability benefit",
+   "be on disability benefit",
+   "refused disability benefit"
+  ],
+  "pattern": "be ON disability benefit",
+  "trap": "\"Handicap allowance\" → \"disability benefit\".",
+  "ask": "What extra costs might a disabled person have?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-state-pension",
+  "word": "state pension",
+  "ipa": "/ˌsteɪt ˈpen.ʃən/",
+  "say": "stayt PEN-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "government money in old age",
+    "def": "Regular money from the government after you reach a certain age.",
+    "ur": "بڑھاپے کی سرکاری پنشن",
+    "ex": "You can't get the state pension until you're sixty-six or older.",
+    "photo": "older woman putting notes into her purse outside a small post office"
+   }
+  ],
+  "implied": "Everyone complains that it is small and that the age keeps going up. What you get depends on the years you paid National Insurance.",
+  "colls": [
+   "get the state pension",
+   "live on the state pension",
+   "state pension age",
+   "a full state pension"
+  ],
+  "pattern": "ON a state pension",
+  "trap": "It is not the pension from your employer: in Britain that is a \"workplace pension\".",
+  "ask": "Could you live on a state pension in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-child-benefit",
+  "word": "child benefit",
+  "ipa": "/ˌtʃaɪld ˈben.ɪ.fɪt/",
+  "say": "childe BEN-i-fit",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "state money for bringing up children",
+    "def": "Regular money the state pays to parents for each child.",
+    "ur": "بچوں کا سرکاری وظیفہ",
+    "ex": "We put the child benefit straight into her savings.",
+    "photo": "parent and toddler dropping coins into a small jar at home"
+   }
+  ],
+  "implied": "Ordinary and not embarrassing: for decades every British family got it. You must claim it; it does not come by itself after a birth.",
+  "colls": [
+   "claim child benefit",
+   "get child benefit",
+   "child benefit payments",
+   "child benefit for two children"
+  ],
+  "pattern": "child benefit FOR + child",
+  "trap": "\"Children's allowance\" is understood but is not the British name.",
+  "ask": "How could a government best help new parents?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-council-house",
+  "word": "council house",
+  "ipa": "/ˈkaʊn.səl ˌhaʊs/",
+  "say": "KOWN-sul howss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cheap home rented from the council",
+    "def": "A house or flat owned by the local council and rented cheaply.",
+    "ur": "سرکاری کرائے کا سستا گھر",
+    "ex": "She grew up in a council house with four brothers.",
+    "photo": "row of plain brick houses with small front gardens on a quiet street"
+   }
+  ],
+  "implied": "It carries class meaning in Britain: some say it with pride, some as an insult. Keep your voice neutral.",
+  "colls": [
+   "live in a council house",
+   "a council flat",
+   "on a council estate",
+   "rent a council house"
+  ],
+  "pattern": "live IN a council house",
+  "trap": "\"Government quarter\" is for state employees; a council house is for people who need one.",
+  "ask": "Should governments build more cheap homes?",
+  "syn": [
+   {
+    "w": "social housing",
+    "diff": "the wider, official term, including housing associations"
+   },
+   {
+    "w": "public housing",
+    "diff": "American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-housing-list",
+  "word": "housing list",
+  "ipa": "/ˈhaʊ.zɪŋ ˌlɪst/",
+  "say": "HOW-zing list",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "queue for a council home",
+    "def": "The list of people waiting for a cheap home from the council.",
+    "ur": "سرکاری گھر کے منتظر افراد کی فہرست",
+    "ex": "They've been on the housing list for six years.",
+    "photo": "family with two children living in one crowded room with bunk beds"
+   }
+  ],
+  "implied": "Said with a sigh, because waits are very long. People with children, illness or no home at all go higher up.",
+  "colls": [
+   "on the housing list",
+   "join the housing list",
+   "the council housing list",
+   "move up the housing list"
+  ],
+  "pattern": "be ON the housing list",
+  "trap": "\"Our name is in the housing list\" → \"We're on the housing list\".",
+  "ask": "How should a council decide who gets a home first?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-caseworker",
+  "word": "caseworker",
+  "ipa": "/ˈkeɪsˌwɜː.kə/",
+  "say": "KAYSS-wur-kuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "official who deals with your case",
+    "def": "The person in an office who deals with your application or problem.",
+    "ur": "آپ کے کیس کا انچارج افسر",
+    "ex": "Could I have my caseworker's direct number?",
+    "photo": "woman with a folder listening carefully to a family on a sofa"
+   }
+  ],
+  "implied": "Knowing the name is powerful: \"I spoke to Mr Khan on Monday\" gets faster help than starting again.",
+  "colls": [
+   "speak to your caseworker",
+   "be given a caseworker",
+   "a new caseworker",
+   "my caseworker says"
+  ],
+  "pattern": "a caseworker FOR + person / case",
+  "trap": "\"The dealing officer\" → \"my caseworker\".",
+  "ask": "What makes someone a good caseworker?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-social-services",
+  "word": "social services",
+  "ipa": "/ˌsəʊ.ʃəl ˈsɜː.vɪ.sɪz/",
+  "say": "soh-shul SUR-vi-siz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "council department that protects people",
+    "def": "The council department that helps children, disabled people and families in trouble.",
+    "ur": "سماجی بہبود کا محکمہ",
+    "ex": "A neighbour was worried about the children and called social services.",
+    "photo": "social worker with an identity lanyard talking to a mother at her front door"
+   }
+  ],
+  "implied": "The name makes many parents nervous because it can take children into care, yet most of its work is practical help.",
+  "colls": [
+   "call social services",
+   "contact social services",
+   "help from social services",
+   "known to social services"
+  ],
+  "pattern": "social services (plural noun, no \"the\")",
+  "trap": "It does not mean charity work: \"I do social services on Sundays\" → \"I do voluntary work on Sundays\".",
+  "ask": "When should a neighbour call social services?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-assessment",
+  "word": "assessment",
+  "ipa": "/əˈses.mənt/",
+  "say": "uh-SESS-munt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "official check of your needs",
+    "def": "An official check of what help someone needs or can get.",
+    "ur": "جانچ، تشخیص",
+    "ex": "I've got my assessment for disability benefit next week.",
+    "photo": "assessor taking notes while an elderly man shows how he stands up"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "judging a student's work",
+    "def": "Judging how well a student has done.",
+    "ur": "امتحانی جانچ",
+    "ex": "Half the assessment is coursework.",
+    "photo": "teacher marking a stack of student essays with a pen"
+   }
+  ],
+  "implied": "For benefits, describe your worst days, not your best. Politely saying \"I'm fine\" can cost you the money.",
+  "colls": [
+   "have an assessment",
+   "a needs assessment",
+   "pass an assessment",
+   "an assessment of your needs"
+  ],
+  "pattern": "an assessment OF + thing; an assessment FOR + benefit",
+  "trap": "British \"I'm fine\" manners do harm here: \"I manage\" → \"I can do it on a good day, but usually I need help\".",
+  "ask": "Why might people find an assessment stressful?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "assess",
+    "pos": "verb",
+    "ex": "A nurse will assess your needs at home."
+   }
+  ]
+ },
+ {
+  "id": "lf-public-services-change-of-circumstances",
+  "word": "change of circumstances",
+  "ipa": "/ˌtʃeɪndʒ əv ˈsɜː.kəm.stɑːn.sɪz/",
+  "say": "chaynj uv SUR-kum-stahn-siz",
+  "level": "C1",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "news you must report",
+    "def": "A change in your life, such as a new job or address, that affects your payments.",
+    "ur": "حالات میں تبدیلی",
+    "ex": "Moving in with a partner counts as a change of circumstances.",
+    "photo": "young couple carrying boxes together through the door of a flat"
+   }
+  ],
+  "implied": "A key phrase in official letters. Forgetting to report one can mean paying money back, or a charge of fraud.",
+  "colls": [
+   "report a change of circumstances",
+   "any change in your circumstances",
+   "due to a change of circumstances"
+  ],
+  "pattern": "a change OF / IN circumstances",
+  "trap": "\"My conditions are changed\" → \"My circumstances have changed\".",
+  "ask": "What change of circumstances would you need to report to your bank or landlord?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-overpayment",
+  "word": "overpayment",
+  "ipa": "/ˌəʊ.vəˈpeɪ.mənt/",
+  "say": "oh-vuh-PAY-munt",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money paid to you by mistake",
+    "def": "Money you were given but should not have had, and must pay back.",
+    "ur": "زیادہ ادا کی گئی رقم",
+    "ex": "They wrote to say I'd had an overpayment of two hundred pounds.",
+    "photo": "shocked woman holding an opened letter beside a kettle in her kitchen"
+   }
+  ],
+  "implied": "Bad news even when the mistake was theirs. You can ask to pay it back in small amounts, and you can question it.",
+  "colls": [
+   "pay back an overpayment",
+   "an overpayment of £200",
+   "dispute an overpayment",
+   "recover an overpayment"
+  ],
+  "pattern": "an overpayment OF + amount",
+  "trap": "Do not spend unexpected official money; \"They gave me extra\" → \"I think there's been an overpayment\".",
+  "ask": "What would you do if an office paid you too much?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-hardship-fund",
+  "word": "hardship fund",
+  "ipa": "/ˈhɑːd.ʃɪp ˌfʌnd/",
+  "say": "HARD-ship fund",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money for people in serious need",
+    "def": "Money kept by a council, college or charity for people in real money trouble.",
+    "ur": "مشکل وقت کے لیے امدادی فنڈ",
+    "ex": "The university has a hardship fund for students who can't pay their rent.",
+    "photo": "student talking to a kind adviser in a small quiet office"
+   }
+  ],
+  "implied": "Few people know these exist. \"Is there a hardship fund?\" is a good quiet question at a college or council.",
+  "colls": [
+   "apply to the hardship fund",
+   "a student hardship fund",
+   "money from the hardship fund",
+   "financial hardship"
+  ],
+  "pattern": "apply TO a hardship fund",
+  "trap": "\"Zakat fund\" is not known outside Muslim communities; ask for the \"hardship fund\".",
+  "ask": "Would you find it hard to ask for help with money?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-backdate",
+  "word": "backdate",
+  "ipa": "/ˌbækˈdeɪt/",
+  "say": "bak-DAYT",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a payment start from earlier",
+    "def": "To make a payment or document count from an earlier date.",
+    "ur": "پچھلی تاریخ سے لاگو کرنا",
+    "ex": "They backdated my claim to the first of June.",
+    "photo": "hand turning back the pages of a desk calendar"
+   }
+  ],
+  "implied": "A useful word if you claimed late for a good reason, such as illness: ask \"Can it be backdated?\"",
+  "colls": [
+   "backdate a claim",
+   "backdated to April",
+   "backdated pay",
+   "ask them to backdate it"
+  ],
+  "pattern": "backdate something TO + date",
+  "trap": "For a cheque or contract, writing a false earlier date is fraud; for benefits, a backdated claim is official and legal.",
+  "ask": "Have you ever missed money because you applied late?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-decision-letter",
+  "word": "decision letter",
+  "ipa": "/dɪˈsɪʒ.ən ˌlet.ə/",
+  "say": "di-SIZH-un let-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "letter with the official answer",
+    "def": "An official letter saying whether you will get what you asked for.",
+    "ur": "فیصلے کا خط",
+    "ex": "Keep the decision letter, you'll need it if you appeal.",
+    "photo": "person opening a brown envelope beside a front door"
+   }
+  ],
+  "implied": "Read to the end: the last page says how to challenge it and by what date, usually within a month.",
+  "colls": [
+   "get a decision letter",
+   "wait for a decision letter",
+   "the date on the decision letter"
+  ],
+  "pattern": "a decision letter FROM + office",
+  "trap": "\"They posted the result\" → \"I've had the decision letter\".",
+  "ask": "What letter have you waited for nervously?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-waiting-list",
+  "word": "waiting list",
+  "ipa": "/ˈweɪ.tɪŋ ˌlɪst/",
+  "say": "WAY-ting list",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "list of people who will be served later",
+    "def": "A list of people waiting for something that is not free yet.",
+    "ur": "انتظار کی فہرست",
+    "ex": "There's a two-year waiting list for a flat.",
+    "photo": "row of patients sitting along a corridor looking bored"
+   }
+  ],
+  "implied": "\"We can put you on the waiting list\" is a polite \"not now\". Phone from time to time: places do come free.",
+  "colls": [
+   "on the waiting list",
+   "a long waiting list",
+   "join the waiting list",
+   "the top of the waiting list"
+  ],
+  "pattern": "be ON the waiting list FOR something",
+  "trap": "\"I am in waiting\" → \"I'm on the waiting list\".",
+  "ask": "What have you been on a waiting list for?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-advice-centre",
+  "word": "advice centre",
+  "ipa": "/ədˈvaɪs ˌsen.tə/",
+  "say": "ud-VICE sen-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place for free help with problems",
+    "def": "A place where trained people give free advice on money, housing and rights.",
+    "ur": "مفت مشورے کا مرکز",
+    "ex": "The advice centre helped me fill in the form.",
+    "photo": "volunteer and woman reading a letter together in a small community office"
+   }
+  ],
+  "implied": "In Britain the best known is Citizens Advice. It is free, private and independent of the government, so there is no shame in going.",
+  "colls": [
+   "a free advice centre",
+   "go to an advice centre",
+   "a legal advice centre",
+   "volunteer at an advice centre"
+  ],
+  "pattern": "AT an advice centre; advice ON + topic",
+  "trap": "You do not need a \"source\" or a contact inside the office: free, honest help is normal here.",
+  "ask": "Where do people in your city go for help with official forms?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-drop-in",
+  "word": "drop-in",
+  "ipa": "/ˈdrɒp.ɪn/",
+  "say": "DROP-in",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without an appointment",
+    "def": "Where you can come at any time without booking.",
+    "ur": "بغیر وقت لیے آنے والا",
+    "ex": "There's a drop-in session at the library every Thursday.",
+    "photo": "people arriving casually at a table with an adviser in a library"
+   }
+  ],
+  "implied": "Good news for the disorganised, but come early: drop-in means first come, first served.",
+  "colls": [
+   "a drop-in session",
+   "a drop-in centre",
+   "a drop-in clinic",
+   "drop-in hours"
+  ],
+  "pattern": "a drop-in + noun (only before a noun)",
+  "trap": "As a verb there is no hyphen: \"You can drop in any time\".",
+  "ask": "Do you prefer appointments or drop-in services?",
+  "syn": [
+   {
+    "w": "walk-in",
+    "diff": "the same, common in America and for clinics"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-taxpayer",
+  "word": "taxpayer",
+  "ipa": "/ˈtæksˌpeɪ.ə/",
+  "say": "TAKS-pay-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who pays tax",
+    "def": "Someone who pays tax to the government.",
+    "ur": "ٹیکس ادا کرنے والا",
+    "ex": "Taxpayers want to know where the money goes.",
+    "photo": "commuters in work clothes crossing a busy city bridge in the morning"
+   }
+  ],
+  "implied": "Often used in anger: \"That's taxpayers' money!\" It means \"our money, not the government's\".",
+  "colls": [
+   "taxpayers' money",
+   "a waste of taxpayers' money",
+   "the ordinary taxpayer",
+   "cost the taxpayer"
+  ],
+  "pattern": "taxpayers' (apostrophe after the s) + money",
+  "trap": "\"Tax giver\" → \"taxpayer\"; you \"pay\" tax, you do not \"give\" it.",
+  "ask": "What should taxpayers' money be spent on first?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-cuts",
+  "word": "cuts",
+  "ipa": "/kʌts/",
+  "say": "KUTS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "less money for public services",
+    "def": "Reductions in the money a government spends.",
+    "ur": "اخراجات میں کٹوتی",
+    "ex": "The library closed because of the cuts.",
+    "photo": "closed library building with shuttered windows and leaves on the steps"
+   }
+  ],
+  "implied": "A political word: people who are against them say \"cuts\", governments say \"savings\" or \"efficiencies\".",
+  "colls": [
+   "spending cuts",
+   "cuts to services",
+   "because of the cuts",
+   "job cuts"
+  ],
+  "pattern": "cuts TO / IN + service",
+  "trap": "\"Cutting of funds\" → \"cuts to funding\".",
+  "ask": "Which public services should never face cuts?",
+  "syn": [
+   {
+    "w": "cutback",
+    "diff": "one reduction, also used by companies"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-safety-net",
+  "word": "safety net",
+  "ipa": "/ˈseɪf.ti ˌnet/",
+  "say": "SAYF-tee net",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "net that catches a falling person",
+    "def": "A net placed under people working or performing high up.",
+    "ur": "حفاظتی جال",
+    "ex": "The acrobats practise with a safety net.",
+    "photo": "acrobat falling safely towards a wide net under a circus trapeze"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "help if things go wrong",
+    "def": "Money or help that stops people from falling into serious trouble.",
+    "ur": "مشکل وقت کا سہارا",
+    "ex": "Benefits are meant to be a safety net, not a way of life.",
+    "photo": "hands of several people holding up one worried man"
+   }
+  ],
+  "implied": "The usual picture in arguments about welfare. In Pakistan the family is the safety net; in Britain people expect the state to be.",
+  "colls": [
+   "a financial safety net",
+   "provide a safety net",
+   "act as a safety net",
+   "without a safety net"
+  ],
+  "pattern": "a safety net FOR somebody",
+  "trap": "\"Safety net\" is not \"safety pin\" or \"security\".",
+  "ask": "Who is your safety net when things go wrong?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-am-i-entitled-to-anything",
+  "word": "Am I entitled to anything?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask what help you can get",
+    "def": "You ask an adviser what money or help the rules allow you.",
+    "ur": "کیا مجھے کوئی امداد مل سکتی ہے؟",
+    "ex": "\"I've just lost my job. Am I entitled to anything?\" \"Let's go through it together.\""
+   }
+  ],
+  "implied": "Neutral and dignified: \"entitled\" means it is your right by the rules, so you are not begging.",
+  "colls": [
+   "What can I claim?",
+   "Do I qualify?",
+   "Is there any help with rent?"
+  ],
+  "pattern": "be entitled TO + noun",
+  "trap": "\"Please do some favour, give me help\" → \"Am I entitled to anything?\"",
+  "ask": "What help are people entitled to when they lose a job in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-which-form-do-i-need",
+  "word": "Which form do I need?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the right form",
+    "def": "You ask staff to name the correct paper or web page.",
+    "ur": "مجھے کون سا فارم چاہیے؟",
+    "ex": "\"Which form do I need?\" \"It's all online now. I can show you on this computer.\""
+   }
+  ],
+  "implied": "Ask also \"Can you help me fill it in?\" Staff often may not advise what to write but can explain the questions.",
+  "colls": [
+   "Can I do it online?",
+   "Where do I send it?",
+   "Is there a paper version?"
+  ],
+  "pattern": "Which + noun + do I need?",
+  "trap": "\"Which form I need?\" → \"Which form do I need?\"",
+  "ask": "What is the most confusing form you have ever filled in?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-how-long-will-it-take",
+  "word": "How long will it take?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about waiting time",
+    "def": "You ask how much time a decision or service needs.",
+    "ur": "اس میں کتنا وقت لگے گا؟",
+    "ex": "\"How long will it take?\" \"Up to eight weeks, I'm afraid.\""
+   }
+  ],
+  "implied": "\"Up to eight weeks\" usually means about eight weeks. Ask what happens if you hear nothing by then.",
+  "colls": [
+   "When will I hear back?",
+   "Is there any way to speed it up?",
+   "Will you let me know?"
+  ],
+  "pattern": "How long + will it take (TO + verb)?",
+  "trap": "\"How much time it will take?\" → \"How long will it take?\"",
+  "ask": "What is the longest you have waited for an official answer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-ive-been-passed-from-one-person-to",
+  "word": "I've been passed from one person to another.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain that nobody deals with you",
+    "def": "You say that each office sends you to another and nobody helps.",
+    "ur": "مجھے ایک سے دوسرے کے پاس بھیجا جا رہا ہے",
+    "ex": "\"I've been passed from one person to another all morning.\" \"I'm sorry. I'll sort it out for you now.\""
+   }
+  ],
+  "implied": "A calm complaint that most staff feel sorry about. The idiom is \"passed from pillar to post\".",
+  "colls": [
+   "You're the fourth person I've spoken to.",
+   "Could you deal with it, please?",
+   "I keep going round in circles."
+  ],
+  "pattern": "be passed FROM one person TO another",
+  "trap": "\"They are giving me rounds of the office\" → \"I keep being passed from one person to another\".",
+  "ask": "When were you last passed from one office to another?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-could-you-confirm-that-by-email",
+  "word": "Could you confirm that by email?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for written proof",
+    "def": "You ask for an answer by letter or email, not only spoken.",
+    "ur": "کیا آپ اس کی تصدیق ای میل پر کر سکتے ہیں؟",
+    "ex": "\"You won't have to pay it back.\" \"Could you confirm that by email, please?\""
+   }
+  ],
+  "implied": "Polite, but it shows you know your rights: people choose their words with more care afterwards.",
+  "colls": [
+   "Could I have that in writing?",
+   "Could I have your name, please?",
+   "I'd like a copy of that."
+  ],
+  "pattern": "confirm something BY email / IN writing",
+  "trap": "\"Give me in written\" → \"Could I have that in writing?\" \"Writing\" is the noun.",
+  "ask": "When is it important to have something in writing?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-id-like-to-challenge-this-decision",
+  "word": "I'd like to challenge this decision.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you do not accept a decision",
+    "def": "You say formally that you want an official decision looked at again.",
+    "ur": "میں اس فیصلے کو چیلنج کرنا چاہتی ہوں",
+    "ex": "\"I'd like to challenge this decision. How do I do that?\" \"First, ask us to look at it again.\""
+   }
+  ],
+  "implied": "Normal and expected: many refusals are changed when people challenge them. Nobody will punish you for asking.",
+  "colls": [
+   "Can I appeal?",
+   "What's the deadline for that?",
+   "I think there's been a mistake."
+  ],
+  "pattern": "challenge + a decision",
+  "trap": "\"This is injustice with me!\" → \"I'd like to challenge this decision\". Calm words work better at the counter.",
+  "ask": "What decision would you challenge if you could?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-your-application-is-being-processed",
+  "word": "Your application is being processed.",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "the office says: wait",
+    "def": "Staff tell you that they have your papers but have not decided yet.",
+    "ur": "آپ کی درخواست پر کارروائی جاری ہے",
+    "ex": "\"Any news on my claim?\" \"Your application is being processed. You'll hear within a month.\""
+   }
+  ],
+  "implied": "It often means \"It's in the pile\". Ask for a reference number and a date so that you can chase it.",
+  "colls": [
+   "We'll be in touch.",
+   "It's still under review.",
+   "You're in the system."
+  ],
+  "pattern": "be being + past participle (happening now)",
+  "trap": "\"Your application is under process\" → \"Your application is being processed\".",
+  "ask": "How do you feel when you hear this sentence?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-do-i-need-to-bring-anything-with",
+  "word": "Do I need to bring anything with me?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask what papers to take",
+    "def": "You check which documents to bring to an appointment.",
+    "ur": "کیا مجھے اپنے ساتھ کچھ لانا ہوگا؟",
+    "ex": "\"Do I need to bring anything with me?\" \"Yes, photo ID and a recent bill.\""
+   }
+  ],
+  "implied": "One simple question that saves a second journey. Offices abroad rarely want attested photocopies; they want to see the original.",
+  "colls": [
+   "Is a photocopy all right?",
+   "Do you need the original?",
+   "What counts as ID?"
+  ],
+  "pattern": "bring something WITH you",
+  "trap": "\"Should I bring attested copies?\" → \"Do you need the originals or copies?\" \"Attested\" is hardly known abroad.",
+  "ask": "What papers do you usually take to a government office?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-please-take-a-ticket-and-wait-to",
+  "word": "Please take a ticket and wait to be called.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "staff explain the queue",
+    "def": "Staff tell you to take a number and sit until it appears.",
+    "ur": "نمبر لے کر اپنی باری کا انتظار کریں",
+    "ex": "\"Is this the right desk for council tax?\" \"Yes. Please take a ticket and wait to be called.\""
+   }
+  ],
+  "implied": "The number is the queue, so standing at the desk does not help. Jumping in with \"just one question\" annoys everyone.",
+  "colls": [
+   "What number are you on?",
+   "Now serving number forty.",
+   "I think you missed your turn."
+  ],
+  "pattern": "wait to be + past participle",
+  "trap": "\"Take token\" → \"take a ticket\". \"Token\" is Pakistani English here.",
+  "ask": "How fair are queues in offices in your city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-public-services-im-calling-to-chase-up-my-claim",
+  "word": "I'm calling to chase up my claim.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "phone about a delayed payment or answer",
+    "def": "You phone to ask why something is taking so long.",
+    "ur": "میں اپنی درخواست کا پتا کرنے کے لیے فون کر رہا ہوں",
+    "ex": "\"I'm calling to chase up my claim. I sent it six weeks ago.\" \"Have you got your reference number?\""
+   }
+  ],
+  "implied": "Polite but firm. Give the date you applied and the number, and write down who you spoke to.",
+  "colls": [
+   "I haven't heard anything yet.",
+   "Could you check for me?",
+   "Is there a problem with it?"
+  ],
+  "pattern": "I'm calling + TO + verb; chase something up",
+  "trap": "\"I am calling for my claim, please do the needful\" → \"I'm calling to chase up my claim\". \"Do the needful\" puzzles people abroad.",
+  "ask": "What was the last thing you had to chase up?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

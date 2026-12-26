@@ -1,0 +1,1436 @@
+[
+ {
+  "id": "lf-honesty-promises-tell-the-truth",
+  "word": "tell the truth",
+  "ipa": "/ˌtel ðə ˈtruːθ/",
+  "say": "tel thuh TROOTH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say what really happened",
+    "def": "To say what is true and hide nothing.",
+    "ur": "سچ بولنا",
+    "ex": "Just tell the truth and nobody will be angry.",
+    "photo": "small boy beside a broken vase looking up honestly at his mother"
+   }
+  ],
+  "implied": "\"To tell you the truth, ...\" is different: it only introduces a frank opinion, often a slightly negative one.",
+  "colls": [
+   "tell the truth",
+   "tell someone the truth",
+   "the whole truth",
+   "to tell you the truth"
+  ],
+  "pattern": "tell (somebody) the truth ABOUT something",
+  "trap": "\"Speak truth\" → \"tell the truth\". We tell the truth and tell lies; we do not speak or say them.",
+  "ask": "Is it always right to tell the truth?",
+  "syn": [],
+  "opp": [
+   "tell a lie"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-lie",
+  "word": "lie",
+  "ipa": "/laɪ/",
+  "say": "LY",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "something you know is untrue",
+    "def": "A statement that the speaker knows is not true.",
+    "ur": "جھوٹ",
+    "ex": "That's a lie! I never touched your phone.",
+    "photo": "girl with crossed fingers behind her back while talking to her father"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say something untrue",
+    "def": "To say something you know is not true.",
+    "ur": "جھوٹ بولنا",
+    "ex": "He lied about his age to get the job.",
+    "photo": "nervous young man sweating in front of two interviewers"
+   }
+  ],
+  "implied": "A very strong word. \"You're lying\" can end a friendship, so people say \"I don't think that's right\" or \"Are you sure?\" instead.",
+  "colls": [
+   "tell a lie",
+   "a complete lie",
+   "lie about something",
+   "lie to someone",
+   "a pack of lies"
+  ],
+  "pattern": "lie TO somebody ABOUT something; tell a lie",
+  "trap": "\"He told me lie\" → \"He told me a lie\" or \"He lied to me\". Past of this verb is \"lied\"; \"lay\" belongs to \"lie down\".",
+  "ask": "When, if ever, is it all right to lie?",
+  "syn": [
+   {
+    "w": "fib",
+    "diff": "a small, childish lie"
+   }
+  ],
+  "opp": [
+   "truth"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-liar",
+  "word": "liar",
+  "ipa": "/ˈlaɪ.ə/",
+  "say": "LY-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who tells lies",
+    "def": "Someone who tells lies.",
+    "ur": "جھوٹا",
+    "ex": "Nobody believes him any more, he's such a liar.",
+    "photo": "teenage boy shrugging while his friends look at him with doubt"
+   }
+  ],
+  "implied": "A serious insult between adults. Among close friends \"You liar!\" with a laugh is only a joke.",
+  "colls": [
+   "a terrible liar",
+   "a good liar",
+   "call someone a liar",
+   "a born liar"
+  ],
+  "pattern": "call somebody a liar",
+  "trap": "\"A bad liar\" is a compliment: it means you cannot hide the truth. Spelt -ar, not \"lier\".",
+  "ask": "Are you a good liar or a terrible one?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-white-lie",
+  "word": "white lie",
+  "ipa": "/ˌwaɪt ˈlaɪ/",
+  "say": "white LY",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small lie to be kind",
+    "def": "A harmless lie told so as not to hurt someone.",
+    "ur": "بے ضرر جھوٹ، مصلحت آمیز جھوٹ",
+    "ex": "I told a white lie and said I loved the jumper.",
+    "photo": "woman smiling politely while holding up a very ugly knitted jumper"
+   }
+  ],
+  "implied": "British politeness runs on these: \"It's lovely!\", \"I'm busy that night\". Most people see them as good manners, not dishonesty.",
+  "colls": [
+   "tell a white lie",
+   "a little white lie",
+   "a harmless white lie"
+  ],
+  "pattern": "tell (somebody) a white lie",
+  "trap": "It has nothing to do with skin colour: \"white\" here means innocent.",
+  "ask": "What white lies do people tell in your family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-fib",
+  "word": "fib",
+  "ipa": "/fɪb/",
+  "say": "FIB",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small harmless lie",
+    "def": "A small lie about something unimportant.",
+    "ur": "چھوٹا سا جھوٹ",
+    "ex": "That was a fib, I haven't really read the book.",
+    "photo": "child with chocolate around the mouth shaking her head innocently"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "tell a small lie",
+    "def": "To tell a small, unimportant lie.",
+    "ur": "چھوٹا موٹا جھوٹ بولنا",
+    "ex": "Are you fibbing? There's jam on your chin!",
+    "photo": "grandfather wagging a finger playfully at a giggling grandson"
+   }
+  ],
+  "implied": "Used with children or as a joke. Calling an adult's serious lie a \"fib\" makes it sound harmless.",
+  "colls": [
+   "tell a fib",
+   "a little fib",
+   "stop fibbing"
+  ],
+  "pattern": "tell a fib; fib ABOUT something",
+  "trap": "In a serious case use \"lie\": \"The minister fibbed\" sounds comic.",
+  "ask": "What fibs do children tell most often?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-dishonest",
+  "word": "dishonest",
+  "ipa": "/dɪˈsɒn.ɪst/",
+  "say": "dis-ON-ist",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not honest",
+    "def": "Likely to lie, cheat or steal.",
+    "ur": "بے ایمان، بددیانت",
+    "ex": "It would be dishonest to keep the extra change.",
+    "photo": "shopper handing a banknote back to a surprised cashier"
+   }
+  ],
+  "implied": "More formal and slightly less direct than \"liar\", so it suits complaints and exams. It covers hiding facts as well as telling lies.",
+  "colls": [
+   "a dishonest salesman",
+   "dishonest behaviour",
+   "morally dishonest",
+   "it would be dishonest to"
+  ],
+  "pattern": "it is dishonest (OF somebody) TO + verb",
+  "trap": "The h is silent: \"dis-HON-est\" → \"dis-ON-ist\".",
+  "ask": "Is it dishonest to stay silent when a shop makes a mistake in your favour?",
+  "syn": [],
+  "opp": [
+   "honest"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "dishonesty",
+    "pos": "noun",
+    "ex": "He lost his job for dishonesty."
+   }
+  ]
+ },
+ {
+  "id": "lf-honesty-promises-keep-your-word",
+  "word": "keep your word",
+  "ipa": "/ˌkiːp jɔː ˈwɜːd/",
+  "say": "keep yor WURD",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "do what you promised",
+    "def": "To do exactly what you said you would do.",
+    "ur": "وعدہ پورا کرنا، زبان کا پکا ہونا",
+    "ex": "She kept her word and paid me back on Friday.",
+    "photo": "friend handing an envelope of money to another friend on a doorstep"
+   }
+  ],
+  "implied": "High praise with an old-fashioned sense of honour. \"A man of his word\" is someone who always does it.",
+  "colls": [
+   "keep your word",
+   "a man of his word",
+   "a woman of her word",
+   "always keeps her word"
+  ],
+  "pattern": "keep + my / your / his + word (singular)",
+  "trap": "\"He kept his words\" → \"He kept his word\". It is always singular.",
+  "ask": "Who do you know who always keeps their word?",
+  "syn": [
+   {
+    "w": "keep a promise",
+    "diff": "the plain, everyday version"
+   }
+  ],
+  "opp": [
+   "break your word"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-break-a-promise",
+  "word": "break a promise",
+  "ipa": "/ˌbreɪk ə ˈprɒm.ɪs/",
+  "say": "brayk uh PROM-iss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "not do what you promised",
+    "def": "To fail to do something you promised to do.",
+    "ur": "وعدہ توڑنا",
+    "ex": "Don't promise her a dog unless you mean it: never break a promise to a child.",
+    "photo": "sad small girl with a ball waiting alone at a window"
+   }
+  ],
+  "implied": "For small plans it is too heavy. If you cannot come to lunch you \"cancel\"; you do not \"break a promise\".",
+  "colls": [
+   "break a promise",
+   "a broken promise",
+   "break your promise to someone",
+   "a string of broken promises"
+  ],
+  "pattern": "break a promise TO somebody",
+  "trap": "In English \"I'll try\" and \"Inshallah\" can sound like a real yes. If you doubt it, say \"I'm not sure I can\".",
+  "ask": "How do you feel when someone breaks a promise?",
+  "syn": [],
+  "opp": [
+   "keep a promise"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-go-back-on",
+  "word": "go back on",
+  "ipa": "/ˌɡəʊ ˈbæk ɒn/",
+  "say": "goh BAK on",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "not do what you agreed",
+    "def": "To change your mind and not do what you promised or agreed.",
+    "ur": "وعدے سے پھر جانا، مکر جانا",
+    "ex": "The landlord went back on our agreement and raised the rent.",
+    "photo": "tenant pointing at a paper while a landlord shakes his head"
+   }
+  ],
+  "implied": "Used about deals and promises. It blames the other side, so it is strong in a business talk.",
+  "colls": [
+   "go back on your word",
+   "go back on a promise",
+   "go back on a deal",
+   "go back on an agreement"
+  ],
+  "pattern": "go back on + word / promise / deal",
+  "trap": "\"He returned from his words\" → \"He went back on his word\".",
+  "ask": "Has a company ever gone back on something it promised you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-confess",
+  "word": "confess",
+  "ipa": "/kənˈfes/",
+  "say": "kun-FES",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say you did something wrong",
+    "def": "To say that you have done something bad or illegal.",
+    "ur": "اعتراف کرنا، اقرارِ جرم کرنا",
+    "ex": "He confessed to taking the money.",
+    "photo": "man with lowered head talking to a police officer across a table"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "admit something a bit embarrassing",
+    "def": "To admit something small and embarrassing, often as a joke.",
+    "ur": "مان لینا",
+    "ex": "I must confess, I've never seen a single Star Wars film."
+   }
+  ],
+  "implied": "The serious sense belongs to crime and religion. \"I must confess\" is a charming, light way to admit a weakness.",
+  "colls": [
+   "confess to a crime",
+   "confess everything",
+   "I must confess",
+   "confess your love"
+  ],
+  "pattern": "confess TO + noun / -ing; confess THAT ...",
+  "trap": "\"He confessed his crime\" is fine, but with -ing you need \"to\": \"confessed to stealing\".",
+  "ask": "What small thing must you confess about yourself?",
+  "syn": [
+   {
+    "w": "admit",
+    "diff": "less serious, for any unwelcome fact"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "confession",
+    "pos": "noun",
+    "ex": "I have a confession to make: I ate your cake."
+   }
+  ]
+ },
+ {
+  "id": "lf-honesty-promises-own-up",
+  "word": "own up",
+  "ipa": "/ˌəʊn ˈʌp/",
+  "say": "ohn UP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "say it was you",
+    "def": "To admit that you did something wrong.",
+    "ur": "اپنی غلطی مان لینا",
+    "ex": "Nobody owned up to breaking the window.",
+    "photo": "teacher facing a row of silent boys beside a broken window"
+   }
+  ],
+  "implied": "A school-and-home phrase: \"Own up now and you won't be in trouble.\" It praises courage in small matters.",
+  "colls": [
+   "own up to a mistake",
+   "own up to doing something",
+   "nobody owned up",
+   "refuse to own up"
+  ],
+  "pattern": "own up (TO + noun / -ing)",
+  "trap": "\"He owned his mistake up\" → \"He owned up to his mistake\".",
+  "ask": "Did you ever own up to something as a child?",
+  "syn": [
+   {
+    "w": "confess",
+    "diff": "more serious or formal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-come-clean",
+  "word": "come clean",
+  "ipa": "/ˌkʌm ˈkliːn/",
+  "say": "kum KLEEN",
+  "level": "C1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "finally tell a hidden truth",
+    "def": "To tell the truth about something you have been hiding.",
+    "ur": "سچ اگل دینا، سب کچھ بتا دینا",
+    "ex": "It's time to come clean with your parents about the exam.",
+    "photo": "young man sitting with his parents at a table and showing them a letter"
+   }
+  ],
+  "implied": "There must have been a secret first, so it suggests relief as well as guilt. News writers love it for politicians and companies.",
+  "colls": [
+   "come clean about something",
+   "come clean with someone",
+   "time to come clean",
+   "finally come clean"
+  ],
+  "pattern": "come clean WITH somebody ABOUT something",
+  "trap": "It is not about washing: \"I came clean\" → you told the truth.",
+  "ask": "Is it better to come clean at once or wait for the right moment?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-cover-up",
+  "word": "cover up",
+  "ipa": "/ˌkʌv.ər ˈʌp/",
+  "say": "kuv-ur UP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "put something over",
+    "def": "To put something over a thing or your body so it cannot be seen.",
+    "ur": "ڈھانپنا",
+    "ex": "Cover up, the sun's very strong today.",
+    "photo": "mother putting a light scarf over a child's shoulders on a beach"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "hide a mistake or crime",
+    "def": "To hide the truth about something wrong.",
+    "ur": "چھپانا، پردہ ڈالنا",
+    "ex": "The company tried to cover up the accident.",
+    "photo": "manager hurriedly pushing papers into a drawer in an office"
+   }
+  ],
+  "implied": "The noun \"a cover-up\" is a news word for powerful people hiding something together.",
+  "colls": [
+   "cover up a mistake",
+   "cover up the truth",
+   "a cover-up",
+   "cover something up"
+  ],
+  "pattern": "cover something up; cover up FOR somebody",
+  "trap": "\"Cover for someone\" = do their job or protect them; \"cover something up\" = hide it.",
+  "ask": "Why do companies cover up their mistakes?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "cover-up",
+    "pos": "noun",
+    "ex": "The newspaper called it a cover-up."
+   }
+  ]
+ },
+ {
+  "id": "lf-honesty-promises-make-up-an-excuse",
+  "word": "make up an excuse",
+  "ipa": "/ˌmeɪk ʌp ən ɪkˈskjuːs/",
+  "say": "mayk up un ik-SKYOOSS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "invent a false reason",
+    "def": "To invent a reason in order to avoid something.",
+    "ur": "بہانہ بنانا",
+    "ex": "I made up an excuse and left the party early.",
+    "photo": "guest pointing at his watch while edging towards the front door"
+   }
+  ],
+  "implied": "Everyone does it, so people admit it with a smile. A short excuse is believed; a long one full of details is not.",
+  "colls": [
+   "make up an excuse",
+   "a poor excuse",
+   "a likely excuse",
+   "run out of excuses"
+  ],
+  "pattern": "make up an excuse FOR + -ing / TO + verb",
+  "trap": "\"He makes excuse\" and \"He is doing bahana\" → \"He's making excuses\" (plural).",
+  "ask": "What excuse do you make up when you don't want to go out?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-mislead",
+  "word": "mislead",
+  "ipa": "/ˌmɪsˈliːd/",
+  "say": "miss-LEED",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make someone believe something wrong",
+    "def": "To give someone a false idea, on purpose or not.",
+    "ur": "گمراہ کرنا، غلط تاثر دینا",
+    "ex": "The photos misled us: the room was tiny.",
+    "photo": "disappointed couple standing in a very small hotel room with big suitcases"
+   }
+  ],
+  "implied": "Politer than \"lie\" and useful in complaints: \"The advert misled me\" attacks the advert, not a person.",
+  "colls": [
+   "mislead the public",
+   "mislead customers",
+   "deliberately mislead",
+   "mislead someone into buying"
+  ],
+  "pattern": "mislead somebody ABOUT something / INTO + -ing",
+  "trap": "The past is \"misled\" /mis-LED/, not \"misleaded\".",
+  "ask": "Has an advert ever misled you?",
+  "syn": [
+   {
+    "w": "deceive",
+    "diff": "always on purpose, and stronger"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-half-truth",
+  "word": "half-truth",
+  "ipa": "/ˈhɑːf ˌtruːθ/",
+  "say": "HAHF trooth",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "statement that hides part of the truth",
+    "def": "A statement that is partly true but leaves out something important.",
+    "ur": "ادھورا سچ",
+    "ex": "\"I was at the library\" was a half-truth: he left after ten minutes."
+   }
+  ],
+  "implied": "Used to accuse someone carefully: nothing they said was false, yet they meant to mislead you.",
+  "colls": [
+   "tell half-truths",
+   "full of half-truths",
+   "a half-truth",
+   "lies and half-truths"
+  ],
+  "pattern": "a half-truth ABOUT something",
+  "trap": "The plural is \"half-truths\", not \"halves-truth\".",
+  "ask": "Is a half-truth as bad as a lie?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-trick",
+  "word": "trick",
+  "ipa": "/trɪk/",
+  "say": "TRIK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "clever act to entertain",
+    "def": "A clever act that looks like magic.",
+    "ur": "کرتب، شعبدہ",
+    "ex": "He did a card trick for the children.",
+    "photo": "man fanning out playing cards for amazed children at a party"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plan to fool someone",
+    "def": "Something you do to fool someone.",
+    "ur": "چال، دھوکا",
+    "ex": "The phone call was a trick to get her password.",
+    "photo": "worried older woman holding a phone away from her ear"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "fool someone",
+    "def": "To make someone believe or do something by a clever lie.",
+    "ur": "دھوکا دینا، چکما دینا",
+    "ex": "They tricked him into signing the paper.",
+    "photo": "smooth salesman handing a pen to an unsure elderly man"
+   }
+  ],
+  "implied": "A trick can be fun or cruel; tone and result decide. The good sense lives on in \"a neat trick\" = a clever method.",
+  "colls": [
+   "play a trick on someone",
+   "a card trick",
+   "trick someone into something",
+   "a dirty trick"
+  ],
+  "pattern": "trick somebody INTO + -ing; play a trick ON somebody",
+  "trap": "\"He made a trick with me\" → \"He played a trick on me\".",
+  "ask": "What is the funniest trick anyone has played on you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-fool",
+  "word": "fool",
+  "ipa": "/fuːl/",
+  "say": "FOOL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "silly person",
+    "def": "A person who behaves in a silly way.",
+    "ur": "بے وقوف",
+    "ex": "I felt like a fool when I waved at a stranger.",
+    "photo": "embarrassed man lowering his waving hand on a busy pavement"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make someone believe something false",
+    "def": "To make someone believe something that is not true.",
+    "ur": "بے وقوف بنانا",
+    "ex": "You can't fool me, I know that's a wig.",
+    "photo": "laughing woman lifting a wig from her friend's head"
+   }
+  ],
+  "implied": "\"Don't be a fool\" is sharp; \"You had me fooled!\" is friendly and admits that you believed something.",
+  "colls": [
+   "feel like a fool",
+   "make a fool of yourself",
+   "fool someone into thinking",
+   "you could have fooled me"
+  ],
+  "pattern": "fool somebody INTO + -ing; make a fool OF somebody",
+  "trap": "\"He made me fool\" → \"He made a fool of me\" (embarrassed me) or \"He fooled me\" (tricked me).",
+  "ask": "When did you last make a fool of yourself?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-bluff",
+  "word": "bluff",
+  "ipa": "/blʌf/",
+  "say": "BLUF",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "pretend to be stronger or surer",
+    "def": "To pretend you know, have or will do something when it is not so.",
+    "ur": "جھوٹا رعب جمانا، گیدڑ بھبکی دینا",
+    "ex": "He says he'll resign, but I think he's bluffing.",
+    "photo": "card player with a blank face pushing his coins across a table"
+   }
+  ],
+  "implied": "From card games. \"I bluffed my way through the interview\" admits it with a grin rather than with shame.",
+  "colls": [
+   "call someone's bluff",
+   "be bluffing",
+   "bluff your way through",
+   "an empty bluff"
+  ],
+  "pattern": "bluff (your way THROUGH / INTO something)",
+  "trap": "\"He gave me a bluff\" (Pakistani English for a cheat) → \"He tricked me\". A bluff is an empty threat or show.",
+  "ask": "Have you ever bluffed your way through an exam or meeting?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-hypocrite",
+  "word": "hypocrite",
+  "ipa": "/ˈhɪp.ə.krɪt/",
+  "say": "HIP-uh-krit",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who does not do what they preach",
+    "def": "Someone who tells others how to behave but does the opposite.",
+    "ur": "منافق",
+    "ex": "He tells us to save water and washes his car daily. What a hypocrite!",
+    "photo": "man hosing a shiny car while pointing at a neighbour's dripping tap"
+   }
+  ],
+  "implied": "In English it is a common criticism, less heavy than the Urdu word, which has a religious weight. Still, say it about someone, not to them.",
+  "colls": [
+   "a complete hypocrite",
+   "feel like a hypocrite",
+   "call someone a hypocrite"
+  ],
+  "pattern": "be a hypocrite; feel like a hypocrite FOR + -ing",
+  "trap": "Stress the first part: \"hy-PO-crite\" → \"HIP-uh-krit\".",
+  "ask": "What makes people call politicians hypocrites?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "hypocritical",
+    "pos": "adjective",
+    "ex": "It's hypocritical to shout at children for shouting."
+   }
+  ]
+ },
+ {
+  "id": "lf-honesty-promises-betray",
+  "word": "betray",
+  "ipa": "/bɪˈtreɪ/",
+  "say": "bi-TRAY",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hurt someone who trusted you",
+    "def": "To be disloyal to a person or country that trusts you.",
+    "ur": "دھوکا دینا، غداری کرنا",
+    "ex": "I felt betrayed when she told everyone my secret.",
+    "photo": "hurt woman turning away from a friend who looks ashamed"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "show without meaning to",
+    "def": "To show a feeling you wanted to hide.",
+    "ur": "ظاہر کر دینا",
+    "ex": "His shaking voice betrayed his nerves.",
+    "photo": "speaker's trembling hands gripping the sides of a wooden stand"
+   }
+  ],
+  "implied": "One of the strongest words for broken trust. For small things, say \"let me down\".",
+  "colls": [
+   "feel betrayed",
+   "betray a friend",
+   "betray someone's trust",
+   "betray a secret"
+  ],
+  "pattern": "betray somebody / something; feel betrayed BY somebody",
+  "trap": "\"He gave me dhoka\" → \"He betrayed me\" (a friend) or \"He cheated on me\" (a partner) or \"He conned me\" (money).",
+  "ask": "Can a friendship survive when one friend betrays the other?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "betrayal",
+    "pos": "noun",
+    "ex": "It felt like a betrayal."
+   }
+  ]
+ },
+ {
+  "id": "lf-honesty-promises-keep-a-secret",
+  "word": "keep a secret",
+  "ipa": "/ˌkiːp ə ˈsiː.krət/",
+  "say": "keep uh SEE-krut",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "not tell anyone",
+    "def": "To not tell other people something private.",
+    "ur": "راز رکھنا",
+    "ex": "Can you keep a secret? I'm getting married!",
+    "photo": "girl whispering into her friend's ear on a park bench"
+   }
+  ],
+  "implied": "\"Can you keep a secret?\" is an invitation to say yes and listen. Refuse kindly if you would rather not know.",
+  "colls": [
+   "keep a secret",
+   "keep something secret",
+   "can't keep a secret",
+   "keep it a secret from Dad"
+  ],
+  "pattern": "keep something secret FROM somebody",
+  "trap": "\"Keep it secret with you\" → \"Keep it to yourself\" or \"Keep it secret\".",
+  "ask": "Are you good at keeping secrets?",
+  "syn": [],
+  "opp": [
+   "let the cat out of the bag",
+   "give the game away"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-sincere",
+  "word": "sincere",
+  "ipa": "/sɪnˈsɪə/",
+  "say": "sin-SEER",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "really meaning what you say",
+    "def": "Showing what you truly feel or believe.",
+    "ur": "مخلص، سچا",
+    "ex": "His apology sounded sincere.",
+    "photo": "man with hand on his heart talking earnestly to a friend"
+   }
+  ],
+  "implied": "Said mostly of thanks, apologies and wishes. \"Yours sincerely\" at the end of a letter is only a formula.",
+  "colls": [
+   "a sincere apology",
+   "sincere thanks",
+   "sound sincere",
+   "my sincere condolences"
+  ],
+  "pattern": "be sincere IN / ABOUT something",
+  "trap": "\"He is sincere with me\" → \"He's a true friend\" or \"He's loyal to me\". \"Sincere with\" is Pakistani English.",
+  "ask": "How can you tell that an apology is sincere?",
+  "syn": [],
+  "opp": [
+   "insincere"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "sincerely",
+    "pos": "adverb",
+    "ex": "I sincerely hope you get the job."
+   }
+  ]
+ },
+ {
+  "id": "lf-honesty-promises-to-be-honest",
+  "word": "to be honest",
+  "ipa": "/tə bi ˈɒn.ɪst/",
+  "say": "tuh bee ON-ist",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "here comes my real opinion",
+    "def": "Words that introduce a frank, often slightly negative opinion.",
+    "ur": "سچ کہوں تو",
+    "ex": "To be honest, I didn't enjoy the film much."
+   }
+  ],
+  "implied": "It does not mean you lied before. It softens bad news and warns the listener. Said in every sentence, it becomes annoying.",
+  "colls": [
+   "to be honest with you",
+   "to be perfectly honest",
+   "if I'm honest",
+   "quite honestly"
+  ],
+  "pattern": "To be honest, + sentence (or at the end)",
+  "trap": "\"To be very honest\" is common in Pakistan → \"to be honest\" or \"to be perfectly honest\".",
+  "ask": "To be honest, what do you think of your last haircut?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-fishy",
+  "word": "fishy",
+  "ipa": "/ˈfɪʃ.i/",
+  "say": "FISH-ee",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "tasting or smelling of fish",
+    "def": "Having the smell or taste of fish.",
+    "ur": "مچھلی جیسی بو والا",
+    "ex": "The fridge smells a bit fishy.",
+    "photo": "person pinching their nose in front of an open fridge"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "seeming dishonest",
+    "def": "Making you feel that something is not honest or right.",
+    "ur": "مشکوک، دال میں کچھ کالا",
+    "ex": "Free flights for a phone number? Sounds fishy to me.",
+    "photo": "woman raising an eyebrow at a phone in her hand"
+   }
+  ],
+  "implied": "Light and slightly funny: you suspect something but cannot prove it. The Urdu idea is \"something black in the lentils\".",
+  "colls": [
+   "something fishy going on",
+   "sound fishy",
+   "a bit fishy",
+   "smell fishy"
+  ],
+  "pattern": "there's something fishy ABOUT something",
+  "trap": "\"Something is black in the pulse\" → \"There's something fishy going on\".",
+  "ask": "What offer have you seen that looked fishy?",
+  "syn": [
+   {
+    "w": "suspicious",
+    "diff": "the neutral word"
+   },
+   {
+    "w": "dodgy",
+    "diff": "British, also for bad quality"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-see-through",
+  "word": "see through",
+  "ipa": "/ˌsiː ˈθruː/",
+  "say": "see THROO",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "look at something on the other side",
+    "def": "To be able to see what is behind something clear or thin.",
+    "ur": "آر پار دیکھنا",
+    "ex": "The curtains are so thin you can see through them.",
+    "photo": "sunlight showing a garden shape behind a very thin white curtain"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "not be fooled by",
+    "def": "To understand the truth behind someone's words or behaviour.",
+    "ur": "اصلیت بھانپ لینا",
+    "ex": "She saw through his excuses straight away.",
+    "photo": "mother with folded arms looking knowingly at a teenage son"
+   }
+  ],
+  "implied": "It praises the person who is not fooled. The object is a person, a lie or an act.",
+  "colls": [
+   "see through someone",
+   "see through a lie",
+   "see right through him",
+   "see through the act"
+  ],
+  "pattern": "see through + person / lie (never split)",
+  "trap": "\"See something through\" is different: it means finish a job.",
+  "ask": "Can you usually see through a salesperson's tricks?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-find-out",
+  "word": "find out",
+  "ipa": "/ˌfaɪnd ˈaʊt/",
+  "say": "finde OWT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "learn a fact",
+    "def": "To get information you did not have, by asking or by chance.",
+    "ur": "پتا چلنا، معلوم کرنا",
+    "ex": "Mum will be furious when she finds out.",
+    "photo": "mother discovering muddy football boots hidden behind a sofa"
+   }
+  ],
+  "implied": "Without an object it usually hints at a secret: \"What if they find out?\"",
+  "colls": [
+   "find out the truth",
+   "find out about something",
+   "find out who did it",
+   "get found out"
+  ],
+  "pattern": "find out (THAT / WHAT / ABOUT ...)",
+  "trap": "\"I found my keys\" (object) but \"I found out the truth\" (information). \"I came to know that\" → \"I found out that\".",
+  "ask": "How did you find out the truth about something important?",
+  "syn": [
+   {
+    "w": "discover",
+    "diff": "more formal, also for new things in science"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-catch-someone-out",
+  "word": "catch someone out",
+  "ipa": "/ˌkætʃ sʌm.wʌn ˈaʊt/",
+  "say": "kach sum-wun OWT",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "show that someone is lying or wrong",
+    "def": "To show by a clever question that someone is lying or does not know.",
+    "ur": "جھوٹ پکڑ لینا",
+    "ex": "He said he'd read it, but she caught him out with one question.",
+    "photo": "teacher holding a book and questioning a red-faced student"
+   }
+  ],
+  "implied": "From cricket, where a catch puts the batter out. \"Trying to catch me out?\" is a playful reply to a tricky question.",
+  "colls": [
+   "catch someone out",
+   "get caught out",
+   "caught out in a lie",
+   "try to catch me out"
+  ],
+  "pattern": "catch somebody out; be caught out BY something",
+  "trap": "\"I caught his lie\" → \"I caught him out\" or \"I caught him lying\".",
+  "ask": "What question would catch out someone who pretends to know your city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-the-benefit-of-the-doubt",
+  "word": "the benefit of the doubt",
+  "ipa": "/ðə ˌben.ɪ.fɪt əv ðə ˈdaʊt/",
+  "say": "thuh ben-i-fit uv thuh DOWT",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "choosing to believe someone",
+    "def": "Believing someone is good or honest when you cannot be sure.",
+    "ur": "شک کا فائدہ",
+    "ex": "He says the train was late. Let's give him the benefit of the doubt.",
+    "photo": "manager smiling patiently at a breathless employee arriving late"
+   }
+  ],
+  "implied": "Generous and fair, but it also quietly says that you have a doubt. You rarely say it to the person's face.",
+  "colls": [
+   "give someone the benefit of the doubt",
+   "get the benefit of the doubt",
+   "deserve the benefit of the doubt"
+  ],
+  "pattern": "give somebody the benefit of the doubt",
+  "trap": "The b in \"doubt\" is silent. Keep both articles: \"give him benefit of doubt\" → \"give him the benefit of the doubt\".",
+  "ask": "When did you last give someone the benefit of the doubt?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-conscience",
+  "word": "conscience",
+  "ipa": "/ˈkɒn.ʃəns/",
+  "say": "KON-shunss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "inner sense of right and wrong",
+    "def": "The part of you that tells you if you are doing right or wrong.",
+    "ur": "ضمیر",
+    "ex": "My conscience wouldn't let me keep the wallet.",
+    "photo": "woman handing a found wallet to an officer at a desk"
+   }
+  ],
+  "implied": "\"A clear conscience\" means you can sleep well; \"a guilty conscience\" explains why someone is suddenly too nice.",
+  "colls": [
+   "a clear conscience",
+   "a guilty conscience",
+   "on your conscience",
+   "a matter of conscience"
+  ],
+  "pattern": "have something ON your conscience",
+  "trap": "Do not mix it with \"conscious\" (awake, aware): \"my conscious is clear\" → \"my conscience is clear\".",
+  "ask": "What would your conscience never let you do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-nothing-to-hide",
+  "word": "nothing to hide",
+  "ipa": "/ˌnʌθ.ɪŋ tə ˈhaɪd/",
+  "say": "nuth-ing tuh HIDE",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "not afraid of questions",
+    "def": "Having done nothing wrong, so not worried about being checked.",
+    "ur": "چھپانے کو کچھ نہیں",
+    "ex": "Search my bag if you like, I've got nothing to hide.",
+    "photo": "relaxed traveller opening her bag for an officer at a table"
+   }
+  ],
+  "implied": "Confident, but sometimes the listener becomes more suspicious, since nobody had accused you.",
+  "colls": [
+   "have nothing to hide",
+   "if you've got nothing to hide",
+   "act as if you have something to hide"
+  ],
+  "pattern": "have nothing to hide (FROM somebody)",
+  "trap": "\"I have not anything to hide\" → \"I've got nothing to hide\".",
+  "ask": "Do you agree that people with nothing to hide need no privacy?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-are-you-telling-me-the-truth",
+  "word": "Are you telling me the truth?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if someone is being honest",
+    "def": "You ask seriously whether what you heard is true.",
+    "ur": "کیا تم سچ کہہ رہے ہو؟",
+    "ex": "\"Are you telling me the truth?\" \"Yes! Ask Bilal if you don't believe me.\""
+   }
+  ],
+  "implied": "Fine from a parent to a child. To an adult it is an accusation, so soften it: \"Are you sure about that?\"",
+  "colls": [
+   "Is that true?",
+   "Are you sure about that?",
+   "Look me in the eye."
+  ],
+  "pattern": "tell somebody the truth",
+  "trap": "\"Are you saying truth?\" → \"Are you telling the truth?\"",
+  "ask": "How would you ask an adult this without hurting them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-i-promise-i-wont-tell-anyone",
+  "word": "I promise I won't tell anyone.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "agree to keep a secret",
+    "def": "You tell someone that their secret is safe with you.",
+    "ur": "وعدہ ہے، کسی کو نہیں بتاؤں گا",
+    "ex": "\"It's a surprise, so not a word.\" \"I promise I won't tell anyone.\""
+   }
+  ],
+  "implied": "Friendly versions: \"My lips are sealed\" and \"Your secret's safe with me\". Say it only if you mean it.",
+  "colls": [
+   "My lips are sealed.",
+   "Your secret's safe with me.",
+   "It stays between us."
+  ],
+  "pattern": "promise (that) + will / won't",
+  "trap": "\"I promise I don't tell\" → \"I promise I won't tell\". A promise about the future needs \"will\".",
+  "ask": "Whose secrets do you keep?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-you-promised",
+  "word": "You promised!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain about a broken promise",
+    "def": "You remind someone of a promise they are not keeping.",
+    "ur": "تم نے وعدہ کیا تھا!",
+    "ex": "\"I can't take you swimming today.\" \"But you promised!\""
+   }
+  ],
+  "implied": "The classic cry of a child; from an adult it sounds hurt. A calmer adult version is \"You did say you'd come.\"",
+  "colls": [
+   "You said you would.",
+   "You gave me your word.",
+   "I was counting on you."
+  ],
+  "pattern": "past simple; \"But you promised!\"",
+  "trap": "\"You had promised me\" → \"You promised\". Past simple is enough.",
+  "ask": "Who last said \"You promised!\" to you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-im-not-going-to-lie",
+  "word": "I'm not going to lie.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "here is my frank opinion",
+    "def": "You introduce an honest and perhaps surprising opinion.",
+    "ur": "سچ بتاؤں تو",
+    "ex": "\"How was the marathon?\" \"I'm not going to lie, it was horrible.\""
+   }
+  ],
+  "implied": "Young and casual, very like \"to be honest\"; in messages it is \"ngl\". Too casual for an interview or essay.",
+  "colls": [
+   "If I'm honest, ...",
+   "Honestly?",
+   "Let's be real."
+  ],
+  "pattern": "I'm not going to lie, + sentence",
+  "trap": "It is not a real promise about lying, so do not ask \"Why would you lie?\"",
+  "ask": "I'm not going to lie: what do you really think of early mornings?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-ill-take-your-word-for-it",
+  "word": "I'll take your word for it.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "believe without checking",
+    "def": "You accept what someone says without needing proof.",
+    "ur": "میں آپ کی بات مان لیتا ہوں",
+    "ex": "\"It's the best chilli ice cream in town.\" \"I'll take your word for it!\""
+   }
+  ],
+  "implied": "Two uses: real trust, or a joking \"I'm not going to try that myself\". Tone tells you which.",
+  "colls": [
+   "If you say so.",
+   "I believe you.",
+   "You have my word."
+  ],
+  "pattern": "take somebody's word FOR it",
+  "trap": "\"I take your words\" → \"I'll take your word for it\". Singular \"word\".",
+  "ask": "What would you never try, but take someone's word for?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-honestly-its-fine",
+  "word": "Honestly, it's fine.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "tell someone not to worry",
+    "def": "You tell someone that you are not upset, or refuse more apologies.",
+    "ur": "سچ میں، کوئی بات نہیں",
+    "ex": "\"I'm so sorry about your mug!\" \"Honestly, it's fine. It was old.\""
+   }
+  ],
+  "implied": "Usually sincere. Said fast and flat, it can mean the opposite: it is not fine at all.",
+  "colls": [
+   "Really, don't worry.",
+   "It's no big deal.",
+   "I don't mind, honestly."
+  ],
+  "pattern": "Honestly, + sentence",
+  "trap": "Say ON-ist-lee; the h is silent.",
+  "ask": "How can you tell when \"It's fine\" is not true?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-i-should-have-told-you-sooner",
+  "word": "I should have told you sooner.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "apologise for hiding something",
+    "def": "You say sorry for keeping something from someone.",
+    "ur": "مجھے تمہیں پہلے بتا دینا چاہیے تھا",
+    "ex": "\"Why am I hearing this from Adam?\" \"You're right. I should have told you sooner.\""
+   }
+  ],
+  "implied": "It accepts blame without excuses, so it calms people. Follow it with the whole story, not half of it.",
+  "colls": [
+   "I didn't know how to tell you.",
+   "I've got something to tell you.",
+   "There's no excuse."
+  ],
+  "pattern": "should have + past participle (it did not happen)",
+  "trap": "\"I should told you\" → \"I should have told you\" (say \"should've\").",
+  "ask": "What is the best way to tell someone a hidden truth?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-honesty-promises-who-are-you-trying-to-kid",
+  "word": "Who are you trying to kid?",
+  "level": "C1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say you do not believe someone",
+    "def": "You tell someone that their story is not fooling anybody.",
+    "ur": "کس کو بے وقوف بنا رہے ہو؟",
+    "ex": "\"I'm only having one biscuit.\" \"Who are you trying to kid?\""
+   }
+  ],
+  "implied": "Teasing between friends; rude to a stranger or a boss. \"Who am I kidding?\" laughs at yourself.",
+  "colls": [
+   "Pull the other one!",
+   "A likely story!",
+   "Who am I kidding?"
+  ],
+  "pattern": "kid somebody (= fool, joke with)",
+  "trap": "\"Kid\" here is a verb and has nothing to do with children.",
+  "ask": "When might you say \"Who am I kidding?\" about yourself?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

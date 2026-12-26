@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "lf-parents-school-state-school",
+  "word": "state school",
+  "ipa": "/ˈsteɪt ˌskuːl/",
+  "say": "STAYT skool",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "free government school",
+    "def": "A school paid for by the government, where parents pay no fees.",
+    "ur": "سرکاری اسکول",
+    "ex": "Both our children go to the local state school.",
+    "photo": "children in plain jumpers walking into a brick school building in the morning"
+   }
+  ],
+  "implied": "Most British children go to one, and many are excellent, so the term carries no shame. In Pakistan \"government school\" can suggest poor quality; \"state school\" in Britain does not.",
+  "colls": [
+   "a local state school",
+   "go to a state school",
+   "a good state school",
+   "state-educated"
+  ],
+  "pattern": "at a state school; go to a state school",
+  "trap": "In Britain a \"public school\" is an old, expensive private school: \"He studies in a public school, it's free\" → \"He goes to a state school\". In the US \"public school\" does mean the free one.",
+  "ask": "Did you go to a state school or a private one, and what was it like?",
+  "syn": [
+   {
+    "w": "public school",
+    "diff": "American for a free school, but in England a famous fee-paying one"
+   }
+  ],
+  "opp": [
+   "private school"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-primary-school",
+  "word": "primary school",
+  "ipa": "/ˈpraɪ.mər.i ˌskuːl/",
+  "say": "PRY-muh-ree skool",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "school from 4 to 11",
+    "def": "A school for children aged about four to eleven.",
+    "ur": "پرائمری اسکول",
+    "ex": "Our daughter starts primary school in September.",
+    "photo": "small children sitting on a classroom carpet looking up at their teacher"
+   }
+  ],
+  "implied": "The first class is called Reception, then come Year 1 to Year 6. Parents talk in years, not \"class two\" or \"grade two\": \"She's in Year 2.\"",
+  "colls": [
+   "start primary school",
+   "a primary school teacher",
+   "at primary school",
+   "the local primary"
+  ],
+  "pattern": "at primary school (no \"the\" when you mean being a pupil)",
+  "trap": "\"My son reads in class 3\" → \"My son is in Year 3\". \"Reads in\" is Pakistani English for being a pupil.",
+  "ask": "What do you remember best about primary school?",
+  "syn": [
+   {
+    "w": "elementary school",
+    "diff": "the American word"
+   },
+   {
+    "w": "infant school",
+    "diff": "only the first three years, in some areas"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-apply-for-a-place",
+  "word": "apply for a place",
+  "ipa": "/əˌplaɪ fər ə ˈpleɪs/",
+  "say": "uh-PLY fur uh PLAYSS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "ask a school to take your child",
+    "def": "To ask officially for your child to be accepted by a school.",
+    "ur": "اسکول میں داخلے کی درخواست دینا",
+    "ex": "We applied for a place at three schools near our flat.",
+    "photo": "mother filling in a form at a kitchen table beside her small son"
+   }
+  ],
+  "implied": "In Britain you apply through the council, months before, and list several schools in order. You get an \"offer\", so people say \"We got our first choice\".",
+  "colls": [
+   "apply for a school place",
+   "be offered a place",
+   "get a place",
+   "a waiting list for places"
+  ],
+  "pattern": "apply for a place AT + school",
+  "trap": "\"I want to take admission of my son\" → \"I'd like to apply for a place for my son\". \"Take admission\" is not used in Britain or America.",
+  "ask": "How do parents apply for a school place in your city?",
+  "syn": [
+   {
+    "w": "enrol",
+    "diff": "put a child's name on the list after the place is agreed"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-parents-evening",
+  "word": "parents' evening",
+  "ipa": "/ˈpeə.rənts ˌiːv.nɪŋ/",
+  "say": "PAIR-unts eev-ning",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "meeting with your child's teachers",
+    "def": "An evening when parents talk to teachers about their child's progress.",
+    "ur": "والدین اور اساتذہ کی ملاقات",
+    "ex": "At parents' evening the teacher said he was quiet but bright.",
+    "photo": "teacher and two parents talking across a small table in a classroom"
+   }
+  ],
+  "implied": "You get about ten minutes, so bring one or two questions. Teachers wrap criticism in kind words: \"He's very lively\" often means \"He won't sit still\".",
+  "colls": [
+   "go to parents' evening",
+   "book a slot for parents' evening",
+   "at parents' evening",
+   "miss parents' evening"
+  ],
+  "pattern": "at parents' evening (often no article)",
+  "trap": "\"There is a PTM on Friday\" → \"It's parents' evening on Friday\". PTM is not understood abroad.",
+  "ask": "What would you ask at your child's parents' evening?",
+  "syn": [
+   {
+    "w": "parent-teacher conference",
+    "diff": "the American term"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-school-report",
+  "word": "school report",
+  "ipa": "/ˌskuːl rɪˈpɔːt/",
+  "say": "skool ri-PORT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "written account of progress",
+    "def": "A document from the school about a child's marks, effort and behaviour.",
+    "ur": "اسکول کی رپورٹ، رزلٹ کارڈ",
+    "ex": "Her school report says she needs to speak up more in class.",
+    "photo": "parent and teenage girl reading a sheet of paper together on a sofa"
+   }
+  ],
+  "implied": "Reports are careful: \"could try harder\" is a clear criticism, and \"a pleasure to teach\" is real praise.",
+  "colls": [
+   "a good school report",
+   "an end-of-year report",
+   "get your report",
+   "read a school report"
+  ],
+  "pattern": "a report ON somebody; the report SAYS (that) ...",
+  "trap": "\"Her result card came\" → \"Her school report came\". \"Result\" is for one exam.",
+  "ask": "What did your school reports usually say about you?",
+  "syn": [
+   {
+    "w": "report card",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-permission-slip",
+  "word": "permission slip",
+  "ipa": "/pəˈmɪʃ.ən ˌslɪp/",
+  "say": "puh-MISH-un slip",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "form a parent signs",
+    "def": "A short form a parent signs to let a child do something with the school.",
+    "ur": "اجازت نامہ",
+    "ex": "I forgot to sign the permission slip for the museum.",
+    "photo": "parent's hand signing a small paper on top of a child's rucksack"
+   }
+  ],
+  "implied": "No signature usually means no trip, so teachers chase parents. Many schools now do it in an app, but people still say \"slip\".",
+  "colls": [
+   "sign a permission slip",
+   "hand in the permission slip",
+   "lose the permission slip",
+   "a permission slip for the trip"
+  ],
+  "pattern": "a permission slip FOR + activity",
+  "trap": "\"Give me the permission letter\" is understood, but the everyday term is \"permission slip\" or \"consent form\".",
+  "ask": "What school activities should need a parent's permission?",
+  "syn": [
+   {
+    "w": "consent form",
+    "diff": "more official, often for medical matters"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-school-trip",
+  "word": "school trip",
+  "ipa": "/ˌskuːl ˈtrɪp/",
+  "say": "skool TRIP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "class visit outside school",
+    "def": "A visit by pupils and teachers to a place of interest.",
+    "ur": "اسکول کا تفریحی یا تعلیمی دورہ",
+    "ex": "The school trip to the farm costs twelve pounds.",
+    "photo": "line of children in bright vests walking behind a teacher in a park"
+   }
+  ],
+  "implied": "Parents are often asked for a \"voluntary contribution\". If money is tight, a quiet word with the office is normal and kept private.",
+  "colls": [
+   "go on a school trip",
+   "a school trip to the zoo",
+   "pay for a school trip",
+   "help on a school trip"
+  ],
+  "pattern": "go ON a school trip TO + place",
+  "trap": "\"They went for school trip\" → \"They went on a school trip\".",
+  "ask": "What was the best school trip you ever went on?",
+  "syn": [
+   {
+    "w": "field trip",
+    "diff": "the American term; also used for study trips"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-pe-kit",
+  "word": "PE kit",
+  "ipa": "/ˌpiːˈiː ˌkɪt/",
+  "say": "pee-EE kit",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "clothes for school sport",
+    "def": "The shorts, T-shirt and trainers a child wears for sport at school.",
+    "ur": "کھیل کے پیریڈ کے کپڑے",
+    "ex": "He's left his PE kit on the bus again.",
+    "photo": "drawstring bag with shorts, white T-shirt and trainers beside a front door"
+   }
+  ],
+  "implied": "PE is physical education. Forgetting your kit is a classic small school crime and a classic morning panic at home.",
+  "colls": [
+   "wash the PE kit",
+   "bring your PE kit",
+   "forget your PE kit",
+   "clean PE kit"
+  ],
+  "pattern": "a PE kit; in your PE kit (= wearing it)",
+  "trap": "\"Tomorrow is PT, wear your PT shoes\" → \"It's PE tomorrow, take your trainers\".",
+  "ask": "What did you wear for sport at school?",
+  "syn": [
+   {
+    "w": "gym clothes",
+    "diff": "the American term"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-lunch-box",
+  "word": "lunch box",
+  "ipa": "/ˈlʌntʃ ˌbɒks/",
+  "say": "LUNCH boks",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "box for food from home",
+    "def": "A small box in which a child carries lunch to school.",
+    "ur": "لنچ باکس، کھانے کا ڈبا",
+    "ex": "Don't put nuts in her lunch box, the school doesn't allow them.",
+    "photo": "open lunch box with sandwich, grapes and carrot sticks on a kitchen counter"
+   }
+  ],
+  "implied": "Many schools ban nuts because of allergies, and some ban sweets and fizzy drinks. A note about your child's lunch box is about the rules, not an insult to your cooking.",
+  "colls": [
+   "pack a lunch box",
+   "a healthy lunch box",
+   "an empty lunch box",
+   "lunch box ideas"
+  ],
+  "pattern": "IN your lunch box",
+  "trap": "\"Tiffin\" is not understood outside South Asia: \"I forgot my tiffin\" → \"I forgot my lunch box\".",
+  "ask": "What would you put in a healthy lunch box?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-school-dinners",
+  "word": "school dinners",
+  "ipa": "/ˌskuːl ˈdɪn.əz/",
+  "say": "skool DIN-uz",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "hot lunch cooked at school",
+    "def": "The midday meal that a school cooks for its pupils.",
+    "ur": "اسکول کا پکا ہوا دوپہر کا کھانا",
+    "ex": "Does she have school dinners or a packed lunch?",
+    "photo": "children holding trays while a cook serves vegetables in a school canteen"
+   }
+  ],
+  "implied": "It is eaten at midday, though it is called \"dinner\". Halal and vegetarian choices are common: ask the office. Older Britons joke about how bad school dinners used to be.",
+  "colls": [
+   "have school dinners",
+   "pay for school dinners",
+   "free school meals",
+   "halal school dinners"
+  ],
+  "pattern": "have school dinners (plural, no article)",
+  "trap": "\"They give dinner at school\" sounds like an evening meal. Say \"He has school dinners\" or \"He has lunch at school\".",
+  "ask": "Are school dinners a good idea for schools in Pakistan?",
+  "syn": [
+   {
+    "w": "school lunch",
+    "diff": "the American term"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-name-label",
+  "word": "name label",
+  "ipa": "/ˈneɪm ˌleɪ.bəl/",
+  "say": "NAYM lay-bul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tag with the child's name",
+    "def": "A small label sewn, ironed or stuck in clothes to show whose they are.",
+    "ur": "نام کا لیبل",
+    "ex": "Put name labels in everything, even her socks.",
+    "photo": "hands ironing a small fabric strip into the collar of a grey jumper"
+   }
+  ],
+  "implied": "Thirty identical jumpers in one cloakroom: without a name, yours goes to lost property. Teachers beg parents to do this every September.",
+  "colls": [
+   "sew in name labels",
+   "iron-on name labels",
+   "stick a name label on",
+   "clothes without name labels"
+  ],
+  "pattern": "put a name label IN / ON something",
+  "trap": "\"Write name slip on the shirt\" → \"Put a name label in the shirt\".",
+  "ask": "Which of your childhood things had your name on them?",
+  "syn": [
+   {
+    "w": "name tag",
+    "diff": "also a badge that a person wears"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-year-group",
+  "word": "year group",
+  "ipa": "/ˈjɪə ˌɡruːp/",
+  "say": "YEER groop",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "all pupils of the same age",
+    "def": "All the children in a school who are in the same year.",
+    "ur": "ایک ہی جماعت کے تمام بچے",
+    "ex": "There are ninety children in her year group.",
+    "photo": "large group of pupils the same age sitting in rows in a school hall"
+   }
+  ],
+  "implied": "A year group is split into classes. When parents say \"He's in the year above mine\", they mean one school year older.",
+  "colls": [
+   "in the same year group",
+   "a mixed year group",
+   "the whole year group",
+   "the year above"
+  ],
+  "pattern": "in + possessive + year group",
+  "trap": "\"My batchmate\" and \"my class fellow\" → \"He was in my year\" and \"my classmate\".",
+  "ask": "Are you still in touch with anyone from your year group?",
+  "syn": [
+   {
+    "w": "grade",
+    "diff": "the American word: \"She's in fifth grade\""
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-form-tutor",
+  "word": "form tutor",
+  "ipa": "/ˈfɔːm ˌtʃuː.tə/",
+  "say": "FORM choo-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "teacher in charge of one class",
+    "def": "The secondary school teacher who looks after one class and its daily problems.",
+    "ur": "کلاس ٹیچر، انچارج",
+    "ex": "Email his form tutor first if you're worried.",
+    "photo": "male teacher talking kindly to a teenage pupil at the side of a classroom"
+   }
+  ],
+  "implied": "The first person to contact at secondary school. Going straight to the head can look like an attack on the teacher.",
+  "colls": [
+   "speak to the form tutor",
+   "his form tutor",
+   "email the form tutor",
+   "a message from the form tutor"
+  ],
+  "pattern": "somebody's form tutor",
+  "trap": "\"Class incharge\" → \"form tutor\" (secondary) or \"class teacher\" (primary).",
+  "ask": "Which teacher helped you most outside lessons?",
+  "syn": [
+   {
+    "w": "class teacher",
+    "diff": "the same job at primary school"
+   },
+   {
+    "w": "homeroom teacher",
+    "diff": "American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-teaching-assistant",
+  "word": "teaching assistant",
+  "ipa": "/ˈtiː.tʃɪŋ əˌsɪs.tənt/",
+  "say": "TEE-ching uh-sis-tunt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who helps the teacher",
+    "def": "A trained adult who helps the teacher and gives extra help to some children.",
+    "ur": "معاون استاد",
+    "ex": "The teaching assistant sits with him during reading.",
+    "photo": "woman crouching beside a small desk to help one child with a book"
+   }
+  ],
+  "implied": "Usually called \"the TA\". They often know your child very well, so a friendly chat with the TA is worth having.",
+  "colls": [
+   "work as a teaching assistant",
+   "a full-time teaching assistant",
+   "one-to-one help from a TA",
+   "ask the teaching assistant"
+  ],
+  "pattern": "a teaching assistant IN + class",
+  "trap": "Do not call them \"helper\" or \"aya\": \"the aya in class\" → \"the teaching assistant\".",
+  "ask": "Would you enjoy working as a teaching assistant?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-extra-help",
+  "word": "extra help",
+  "ipa": "/ˌek.strə ˈhelp/",
+  "say": "ek-struh HELP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "more support than others get",
+    "def": "Additional support for a child who finds something hard.",
+    "ur": "اضافی مدد",
+    "ex": "She gets extra help with maths twice a week.",
+    "photo": "teacher and one child working with coloured counters at a corner table"
+   }
+  ],
+  "implied": "A soft, neutral way to talk about difficulties. The official British term is \"special educational needs support\", shortened to SEN or SEND.",
+  "colls": [
+   "get extra help",
+   "need extra help with reading",
+   "ask for extra help",
+   "offer extra help"
+  ],
+  "pattern": "extra help WITH + subject",
+  "trap": "\"He is weak in studies\" sounds harsh → \"He needs some extra help with maths\".",
+  "ask": "Which subject did you need extra help with at school?",
+  "syn": [
+   {
+    "w": "support",
+    "diff": "the word schools prefer in letters"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-after-school-club",
+  "word": "after-school club",
+  "ipa": "/ˌɑːf.tə ˈskuːl ˌklʌb/",
+  "say": "ahf-tuh SKOOL klub",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "activity when lessons finish",
+    "def": "Games, sport or childcare at school after the lessons end.",
+    "ur": "چھٹی کے بعد کی سرگرمیاں",
+    "ex": "He goes to after-school club until I finish work at five.",
+    "photo": "children painting and playing board games in a school hall in the afternoon"
+   }
+  ],
+  "implied": "For working parents it is childcare as much as fun. You normally pay, and picking up late may cost extra.",
+  "colls": [
+   "go to after-school club",
+   "run an after-school club",
+   "book after-school club",
+   "a chess after-school club"
+  ],
+  "pattern": "go TO after-school club; stay FOR a club",
+  "trap": "\"He stays in school for extra coaching\" means sport to a British ear. For lessons say \"extra lessons\" or \"tutoring\".",
+  "ask": "Which after-school club would you have liked as a child?",
+  "syn": [
+   {
+    "w": "breakfast club",
+    "diff": "the same idea before lessons start"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-inset-day",
+  "word": "inset day",
+  "ipa": "/ˈɪn.set ˌdeɪ/",
+  "say": "IN-set day",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "day for staff training, no pupils",
+    "def": "A day when teachers train and the children stay at home.",
+    "ur": "اساتذہ کی تربیت کا دن، بچوں کی چھٹی",
+    "ex": "Monday's an inset day, so I'll have to work from home.",
+    "photo": "parent working on a laptop while two children play on the living-room floor"
+   }
+  ],
+  "implied": "Parents groan about these because they need childcare. The word comes from \"in-service training\". Newcomers sometimes bring a child to a locked school.",
+  "colls": [
+   "an inset day on Friday",
+   "have an inset day",
+   "childcare for inset day"
+  ],
+  "pattern": "It's an inset day; ON an inset day",
+  "trap": "It is not a public holiday: \"Monday is off, some holiday\" → \"Monday's an inset day\". Shops and offices are open.",
+  "ask": "What do working parents do when school is closed for a day?",
+  "syn": [
+   {
+    "w": "teacher training day",
+    "diff": "the same, clearer to outsiders"
+   },
+   {
+    "w": "professional development day",
+    "diff": "American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-school-gates",
+  "word": "school gates",
+  "ipa": "/ˌskuːl ˈɡeɪts/",
+  "say": "skool GAYTS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "entrance where parents wait",
+    "def": "The entrance to a school, where parents wait and chat.",
+    "ur": "اسکول کا گیٹ",
+    "ex": "I met most of my friends here at the school gates.",
+    "photo": "parents with pushchairs chatting outside black metal gates on an autumn afternoon"
+   }
+  ],
+  "implied": "More than a place: it stands for the social life of parents, with its friendships, invitations and gossip.",
+  "colls": [
+   "wait at the school gates",
+   "chat at the school gates",
+   "meet someone at the school gates",
+   "school-gate gossip"
+  ],
+  "pattern": "AT the school gates",
+  "trap": "\"I will pick you from school gate\" → \"I'll pick you up at the school gates\". Keep \"up\".",
+  "ask": "What do parents in your city talk about at the school gates?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-attendance",
+  "word": "attendance",
+  "ipa": "/əˈten.dəns/",
+  "say": "uh-TEN-dunss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "being present at school",
+    "def": "How often a child is at school, usually given as a percentage.",
+    "ur": "حاضری",
+    "ex": "His attendance has dropped below ninety per cent.",
+    "photo": "teacher at a desk ticking a list while pupils sit down"
+   }
+  ],
+  "implied": "British schools treat it very seriously: low attendance brings letters, meetings and even fines. \"Improve attendance\" in a letter is a warning.",
+  "colls": [
+   "good attendance",
+   "attendance record",
+   "poor attendance",
+   "ninety-eight per cent attendance"
+  ],
+  "pattern": "attendance AT school",
+  "trap": "\"Teacher is taking attendance\" is fine in American English; in Britain it is \"taking the register\". \"His attendance is short\" → \"His attendance is low\".",
+  "ask": "Should schools punish parents for a child's poor attendance?",
+  "syn": [],
+  "opp": [
+   "absence"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-absence",
+  "word": "absence",
+  "ipa": "/ˈæb.səns/",
+  "say": "AB-sunss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "not being at school",
+    "def": "A time when a child is not at school.",
+    "ur": "غیر حاضری",
+    "ex": "Please report any absence before nine o'clock.",
+    "photo": "one empty chair at a table of busy primary school children"
+   }
+  ],
+  "implied": "Schools divide absences into \"authorised\" (illness, Eid) and \"unauthorised\" (a cheap holiday in term time), and the second kind can bring a fine.",
+  "colls": [
+   "report an absence",
+   "an unauthorised absence",
+   "a long absence",
+   "absence from school"
+  ],
+  "pattern": "absence FROM + place",
+  "trap": "\"He was on leave\" is for jobs: \"My son is on leave today\" → \"My son's off school today\" or \"He's off sick\".",
+  "ask": "What are good and bad reasons for an absence from school?",
+  "syn": [],
+  "opp": [
+   "attendance"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "absent",
+    "pos": "adjective",
+    "ex": "She was absent on Tuesday."
+   }
+  ]
+ },
+ {
+  "id": "lf-parents-school-bully",
+  "word": "bully",
+  "ipa": "/ˈbʊl.i/",
+  "say": "BUUL-ee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who hurts weaker people",
+    "def": "Someone who often frightens or hurts a weaker person.",
+    "ur": "دھونس جمانے والا، تنگ کرنے والا",
+    "ex": "The school bully left him alone after that.",
+    "photo": "older boy blocking a smaller boy in an empty school corridor"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "frighten or hurt again and again",
+    "def": "To frighten or hurt someone weaker, again and again.",
+    "ur": "تنگ کرنا، دھونس جمانا",
+    "ex": "She was bullied at her last school.",
+    "photo": "two girls whispering and pointing at another girl who sits alone"
+   }
+  ],
+  "implied": "A strong word. One quarrel is not bullying; it means repeated. When a parent says it, the school must act, so use it if you mean it.",
+  "colls": [
+   "a school bully",
+   "get bullied",
+   "bully someone into doing something",
+   "stand up to a bully"
+  ],
+  "pattern": "bully somebody; be bullied (BY somebody)",
+  "trap": "\"They are ragging my son\" → \"They're bullying my son\". \"Ragging\" is not understood abroad.",
+  "ask": "What should a child do when a bully picks on them?",
+  "syn": [
+   {
+    "w": "tease",
+    "diff": "laugh at someone, sometimes in a friendly way"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "bullying",
+    "pos": "noun",
+    "ex": "The school takes bullying seriously."
+   }
+  ]
+ },
+ {
+  "id": "lf-parents-school-pick-on",
+  "word": "pick on",
+  "ipa": "/ˈpɪk ɒn/",
+  "say": "PIK on",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "treat one person unfairly",
+    "def": "To choose one person again and again to blame, tease or hurt.",
+    "ur": "کسی ایک کے پیچھے پڑ جانا، نشانہ بنانا",
+    "ex": "He says the older boys pick on him at lunch.",
+    "photo": "three older boys taking a smaller boy's cap in a playground"
+   }
+  ],
+  "implied": "The softer, everyday way to report bullying. Children also use it about teachers: \"Miss always picks on me\" may simply mean she asks them questions.",
+  "colls": [
+   "get picked on",
+   "pick on someone",
+   "stop picking on him",
+   "pick on someone your own size"
+  ],
+  "pattern": "pick on + person; get picked on BY somebody",
+  "trap": "Not the same as \"pick\" (choose): \"Teacher picked on me for the team\" → \"The teacher picked me for the team\".",
+  "ask": "Did anyone ever get picked on in your class? What happened?",
+  "syn": [
+   {
+    "w": "single out",
+    "diff": "choose one person for special treatment, good or bad"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-suspend",
+  "word": "suspend",
+  "ipa": "/səˈspend/",
+  "say": "suh-SPEND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "send home from school for some days",
+    "def": "To stop a pupil from coming to school for a short time as a punishment.",
+    "ur": "کچھ دنوں کے لیے اسکول سے نکالنا، معطل کرنا",
+    "ex": "He was suspended for two days for fighting.",
+    "photo": "teenage boy with rucksack sitting glumly outside an office with his father"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "stop something for a time",
+    "def": "To officially stop something for a time.",
+    "ur": "عارضی طور پر روک دینا",
+    "ex": "Train services are suspended because of the snow.",
+    "photo": "empty snowy railway platform with a train standing still"
+   }
+  ],
+  "implied": "A serious step that goes on the record; parents are called to a meeting. If it is for ever, the word is \"expel\" or, officially in England, \"permanently exclude\".",
+  "colls": [
+   "be suspended from school",
+   "suspend a pupil",
+   "suspended for three days",
+   "suspend a service"
+  ],
+  "pattern": "be suspended FROM school FOR + -ing / time",
+  "trap": "\"He was rusticated\" → \"He was suspended\". \"Rusticate\" survives in Pakistan but sounds very strange abroad.",
+  "ask": "What behaviour should get a pupil suspended?",
+  "syn": [
+   {
+    "w": "expel",
+    "diff": "send away for ever"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-behave-well",
+  "word": "behave well",
+  "ipa": "/bɪˌheɪv ˈwel/",
+  "say": "bi-hayv WEL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "act politely and follow rules",
+    "def": "To be polite, calm and obedient.",
+    "ur": "اچھا برتاؤ کرنا، تمیز سے رہنا",
+    "ex": "She behaves well at school but not at home!",
+    "photo": "calm children with raised hands listening to a teacher"
+   }
+  ],
+  "implied": "Teachers talk about \"behaviour\", not the child: \"His behaviour has been difficult\" leaves room to improve.",
+  "colls": [
+   "behave well in class",
+   "behave badly",
+   "good behaviour",
+   "behave yourself!"
+  ],
+  "pattern": "behave + adverb (well, badly); behave TOWARDS somebody",
+  "trap": "\"He is behaving good\" → \"He's behaving well\". Also \"misbehave with the teacher\" → \"be rude to the teacher\"; \"misbehaving with\" someone can sound sexual.",
+  "ask": "Did you behave well at school? Be honest.",
+  "syn": [],
+  "opp": [
+   "misbehave"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-reading-book",
+  "word": "reading book",
+  "ipa": "/ˈriː.dɪŋ ˌbʊk/",
+  "say": "REE-ding buuk",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "book sent home to practise",
+    "def": "A short book a young child brings home to read aloud to a parent.",
+    "ur": "گھر پر پڑھنے کی کتاب",
+    "ex": "We read her reading book together every night.",
+    "photo": "small girl reading aloud to her grandfather in an armchair"
+   }
+  ],
+  "implied": "Schools expect parents to listen for ten minutes a night and sign a little record. Worried about your accent? Teachers say listening matters far more.",
+  "colls": [
+   "bring home a reading book",
+   "change your reading book",
+   "a new reading book",
+   "sign the reading record"
+  ],
+  "pattern": "read a reading book WITH / TO somebody",
+  "trap": "\"Hear his lesson\" → \"Listen to him read\".",
+  "ask": "What was the first book you could read by yourself?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-term-dates",
+  "word": "term dates",
+  "ipa": "/ˈtɜːm ˌdeɪts/",
+  "say": "TURM dayts",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "when school starts and stops",
+    "def": "The dates when each part of the school year begins and ends.",
+    "ur": "سیشن اور چھٹیوں کی تاریخیں",
+    "ex": "Check the term dates before you book the flights.",
+    "photo": "parent marking a wall calendar with a pencil in a bright kitchen"
+   }
+  ],
+  "implied": "Holidays in term time are normally not allowed, and flights cost far more outside it, which is a favourite complaint of parents.",
+  "colls": [
+   "check the term dates",
+   "next year's term dates",
+   "in term time",
+   "the summer term"
+  ],
+  "pattern": "in term time (= while school is open); term dates FOR + year",
+  "trap": "\"In vacations\" → \"in the holidays\" (British) or \"on vacation\" (American).",
+  "ask": "How is the school year divided in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-supply-teacher",
+  "word": "supply teacher",
+  "ipa": "/səˈplaɪ ˌtiː.tʃə/",
+  "say": "suh-PLY tee-chuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "temporary replacement teacher",
+    "def": "A teacher who comes for a short time when the usual one is away.",
+    "ur": "عارضی متبادل استاد",
+    "ex": "They've had a supply teacher all week because Mr Cole is ill.",
+    "photo": "young teacher standing nervously before a lively class of children"
+   }
+  ],
+  "implied": "Famous for having a hard day: pupils test the rules. \"They've had a lot of supply teachers\" is a parent's complaint about the school.",
+  "colls": [
+   "have a supply teacher",
+   "work as a supply teacher",
+   "supply teaching",
+   "a different supply teacher every day"
+  ],
+  "pattern": "a supply teacher FOR + class",
+  "trap": "\"Fixture\" or \"adjustment period\" → \"We had a supply teacher\".",
+  "ask": "How did your class behave with a new teacher?",
+  "syn": [
+   {
+    "w": "substitute teacher",
+    "diff": "the American term (\"a sub\")"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-non-uniform-day",
+  "word": "non-uniform day",
+  "ipa": "/ˌnɒnˈjuː.nɪ.fɔːm ˌdeɪ/",
+  "say": "non-YOO-ni-form day",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "day in ordinary clothes",
+    "def": "A day when pupils may wear their own clothes, often giving a pound to charity.",
+    "ur": "بغیر یونیفارم والا دن",
+    "ex": "It's non-uniform day tomorrow, so bring a pound.",
+    "photo": "pupils in colourful everyday clothes laughing together in a school playground"
+   }
+  ],
+  "implied": "Every parent fears forgetting it and sending the only child in uniform. The money usually goes to a charity or the school fund.",
+  "colls": [
+   "on non-uniform day",
+   "bring a pound for non-uniform day",
+   "have a non-uniform day"
+  ],
+  "pattern": "ON non-uniform day",
+  "trap": "\"Colour day\" or \"home dress day\" → \"non-uniform day\".",
+  "ask": "What would you have worn on a non-uniform day?",
+  "syn": [
+   {
+    "w": "mufti day",
+    "diff": "older British name; the word came from Arabic through the army"
+   },
+   {
+    "w": "dress-down day",
+    "diff": "American, more for offices"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-sports-day",
+  "word": "sports day",
+  "ipa": "/ˈspɔːts ˌdeɪ/",
+  "say": "SPORTS day",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "day of races at school",
+    "def": "A summer day when pupils run races and parents watch.",
+    "ur": "کھیلوں کا دن",
+    "ex": "He came last at sports day but he loved it.",
+    "photo": "children running an egg and spoon race on grass while parents cheer"
+   }
+  ],
+  "implied": "Cheer for everyone. Funny races, such as egg-and-spoon, matter as much as winning, and there may be a parents' race too.",
+  "colls": [
+   "at sports day",
+   "win a race on sports day",
+   "the parents' race",
+   "sports day is cancelled"
+  ],
+  "pattern": "at / on sports day",
+  "trap": "\"Annual sports function\" → \"sports day\".",
+  "ask": "What was sports day like at your school?",
+  "syn": [
+   {
+    "w": "field day",
+    "diff": "American; in British English \"have a field day\" means enjoy criticising someone"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-parents-group-chat",
+  "word": "parents' group chat",
+  "ipa": "/ˌpeə.rənts ˈɡruːp ˌtʃæt/",
+  "say": "pair-unts GROOP chat",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "messaging group for class parents",
+    "def": "A phone group where parents of one class share news and questions.",
+    "ur": "والدین کا واٹس ایپ گروپ",
+    "ex": "Someone on the parents' group chat said it's World Book Day tomorrow!",
+    "photo": "mother smiling at her phone while stirring a pot in the kitchen"
+   }
+  ],
+  "implied": "Very useful for \"What's the homework?\", but complaints about a teacher there spread fast. Take real worries to the school privately.",
+  "colls": [
+   "join the parents' group chat",
+   "ask on the group chat",
+   "mute the group chat",
+   "leave the group chat"
+  ],
+  "pattern": "ON / IN the group chat",
+  "trap": "Say \"I'll message the group\", not \"I'll do WhatsApp in the group\".",
+  "ask": "What annoys you most about group chats?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-keep-up-with",
+  "word": "keep up with",
+  "ipa": "/ˌkiːp ˈʌp wɪð/",
+  "say": "keep UP with",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "go as fast as",
+    "def": "To move or learn as fast as other people.",
+    "ur": "ساتھ ساتھ چلنا، پیچھے نہ رہنا",
+    "ex": "He's finding it hard to keep up with the rest of the class.",
+    "photo": "small boy running to stay beside two taller children on a path"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "stay informed about",
+    "def": "To know the latest facts about something.",
+    "ur": "باخبر رہنا",
+    "ex": "I can't keep up with all these school emails.",
+    "photo": "tired parent rubbing eyes in front of an open laptop at night"
+   }
+  ],
+  "implied": "A teacher who says \"He's struggling to keep up\" is telling you gently that he is behind. Ask what you can do at home.",
+  "colls": [
+   "keep up with the class",
+   "keep up with homework",
+   "keep up with the news",
+   "struggle to keep up"
+  ],
+  "pattern": "keep up WITH + person / thing",
+  "trap": "Do not mix it with \"catch up\": \"keep up\" = stay level, \"catch up\" = reach the level after falling behind.",
+  "ask": "What do you find hard to keep up with these days?",
+  "syn": [],
+  "opp": [
+   "fall behind"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-hes-off-sick-today",
+  "word": "He's off sick today.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "report a child's illness to school",
+    "def": "You tell the school that your child is ill and not coming.",
+    "ur": "وہ آج بیمار ہے، اسکول نہیں آئے گا",
+    "ex": "\"Hello, I'm calling about Hamza in Year 4. He's off sick today.\""
+   }
+  ],
+  "implied": "Schools expect this call or app message before about nine. Give the name, the class and one simple reason; you need not describe the details.",
+  "colls": [
+   "She won't be in today.",
+   "He's got a temperature.",
+   "She should be back on Monday."
+  ],
+  "pattern": "be off sick; be off school",
+  "trap": "\"He is not coming today due to fever\" → \"He's off sick today, he's got a temperature\".",
+  "ask": "What would you say if you had to phone the school about a sick child?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-could-i-have-a-quick-word",
+  "word": "Could I have a quick word?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask a teacher for a short private talk",
+    "def": "You ask politely to speak to someone for a minute.",
+    "ur": "کیا میں آپ سے مختصر سی بات کر سکتا ہوں؟",
+    "ex": "\"Could I have a quick word about Sara's reading?\" \"Of course, come in.\""
+   }
+  ],
+  "implied": "The normal way to raise a worry without sounding angry. If a teacher says it to you, it usually means a small problem.",
+  "colls": [
+   "Have you got a minute?",
+   "Is now a good time?",
+   "Shall I make an appointment?"
+  ],
+  "pattern": "have a word WITH somebody ABOUT something",
+  "trap": "\"I want to have words with you\" means \"I want to quarrel\": \"have words\" → \"have a word\".",
+  "ask": "How would you start a talk with a teacher about a problem?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-hows-she-getting-on",
+  "word": "How's she getting on?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about a child's progress",
+    "def": "You ask how well someone is doing at school.",
+    "ur": "وہ کیسی جا رہی ہے؟ پڑھائی کیسی چل رہی ہے؟",
+    "ex": "\"How's she getting on in maths?\" \"Really well. She's much more confident now.\""
+   }
+  ],
+  "implied": "The best opening question at parents' evening: open, friendly and easy to answer honestly.",
+  "colls": [
+   "How's he settling in?",
+   "Is she where she should be?",
+   "Is he making progress?"
+  ],
+  "pattern": "get on IN a subject; get on WITH a person or task",
+  "trap": "\"How is her study going?\" → \"How's she getting on?\" \"Study\" is not used for school progress like this.",
+  "ask": "How are you getting on with your English?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-what-can-we-do-at-home-to",
+  "word": "What can we do at home to help?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask how parents can support learning",
+    "def": "You show the teacher that you want to work together.",
+    "ur": "ہم گھر پر کیا مدد کر سکتے ہیں؟",
+    "ex": "\"He's behind with his spelling.\" \"I see. What can we do at home to help?\""
+   }
+  ],
+  "implied": "Teachers love this question. It turns a difficult talk into teamwork and shows that you are not blaming anyone.",
+  "colls": [
+   "Is there anything we can practise?",
+   "How long should she read for?",
+   "Could you send some extra work?"
+  ],
+  "pattern": "What can + subject + do + to + verb?",
+  "trap": "\"What we can do at home?\" → \"What can we do at home?\" The verb comes before the subject.",
+  "ask": "What can parents do at home to help a child read better?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-shes-a-pleasure-to-teach",
+  "word": "She's a pleasure to teach.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "teacher's high praise of a pupil",
+    "def": "The teacher says your child works well and is nice to have in class.",
+    "ur": "اسے پڑھانا خوشی کی بات ہے",
+    "ex": "\"She's a pleasure to teach. She always helps the others.\""
+   }
+  ],
+  "implied": "Real praise. A modest \"Thank you, that's lovely to hear\" is the right reply; saying \"No, no, she is very naughty\" sounds odd and unkind.",
+  "colls": [
+   "He's a delight.",
+   "She's doing brilliantly.",
+   "He's come on so much this term."
+  ],
+  "pattern": "a pleasure to + verb",
+  "trap": "Do not answer praise by criticising the child: \"No, he is useless\" → \"Thank you, we're very proud\".",
+  "ask": "What would you like a teacher to say about you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-he-can-be-a-bit-chatty",
+  "word": "He can be a bit chatty.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "gentle complaint about talking in class",
+    "def": "The teacher politely says that your child talks too much in lessons.",
+    "ur": "وہ کلاس میں ذرا زیادہ باتیں کرتا ہے",
+    "ex": "\"He's very bright, but he can be a bit chatty.\" \"I'll talk to him about it.\""
+   }
+  ],
+  "implied": "Learn to hear the real message: \"can be\" and \"a bit\" soften it, but the teacher wants a change. \"Lively\", \"spirited\" and \"a character\" work the same way.",
+  "colls": [
+   "She can be easily distracted.",
+   "He's got a lot of energy.",
+   "She could try a little harder."
+  ],
+  "pattern": "can be + a bit + adjective",
+  "trap": "Do not hear only the good half. \"Bright but chatty\" → a request for you to act.",
+  "ask": "How would you politely tell a parent that a child is noisy?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-whos-picking-you-up-today",
+  "word": "Who's picking you up today?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check who collects the child",
+    "def": "Staff or a parent ask which adult will take the child home.",
+    "ur": "آج تمہیں لینے کون آ رہا ہے؟",
+    "ex": "\"Who's picking you up today?\" \"My grandad. He's over there.\""
+   }
+  ],
+  "implied": "Schools release small children only to adults on a list. If a cousin is coming instead, tell the office first; they will not hand the child over otherwise.",
+  "colls": [
+   "My sister's collecting him today.",
+   "I'm running ten minutes late.",
+   "Is she on the list?"
+  ],
+  "pattern": "pick somebody up FROM school",
+  "trap": "\"Who will pick you?\" → \"Who's picking you up?\" Without \"up\" it means \"choose you\".",
+  "ask": "Who used to pick you up from school?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-how-was-school",
+  "word": "How was school?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask a child about the day",
+    "def": "The question every parent asks at the end of the school day.",
+    "ur": "اسکول کیسا رہا؟",
+    "ex": "\"How was school?\" \"Fine.\" \"What did you do?\" \"Nothing.\""
+   }
+  ],
+  "implied": "The answer is almost always \"Fine\", a joke all parents share. A smaller question, such as \"Who did you sit with?\", gets more.",
+  "colls": [
+   "What did you do today?",
+   "Who did you play with?",
+   "Have you got any homework?"
+  ],
+  "pattern": "How was + noun? (past, not \"How is\")",
+  "trap": "\"How was your school today?\" is understood, but natives drop \"your\": \"How was school?\"",
+  "ask": "What question makes a child really talk about the day?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-parents-school-im-not-happy-about-how-this-was",
+  "word": "I'm not happy about how this was handled.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain firmly to the school",
+    "def": "You say calmly that the school dealt with a problem badly.",
+    "ur": "جس طرح یہ معاملہ نمٹایا گیا میں اس سے مطمئن نہیں",
+    "ex": "\"I'm not happy about how this was handled. Could we meet to discuss it?\""
+   }
+  ],
+  "implied": "Firm but polite: it criticises the process, not a person. \"Not happy\" is stronger than it sounds; British people hear real anger in it.",
+  "colls": [
+   "Who should I speak to about this?",
+   "I'd like to put this in writing.",
+   "What happens next?"
+  ],
+  "pattern": "not happy ABOUT / WITH + noun or how-clause",
+  "trap": "Avoid \"You people are not doing your job\" → \"I'm not happy about how this was handled\".",
+  "ask": "How would you complain if your child was blamed unfairly?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

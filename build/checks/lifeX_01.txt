@@ -1,0 +1,500 @@
+@ airport
+# flight | /flaɪt/ | FLYTE | A2
+= noun | L | journey by plane | A journey in a plane, or the plane that makes it. | پرواز | Our flight to Manchester leaves at ten past six. | passenger plane climbing into a clear morning sky above the runway
+= noun | L | set of stairs | A row of stairs between two floors. | سیڑھیوں کا سلسلہ | The lift was broken, so I carried the case up three flights of stairs. | straight flight of concrete stairs with a metal handrail inside a building
+i People use it for the plane and the trip together: "My flight was awful" means the whole experience. "How was your flight?" is the standard first question at arrivals, and a short answer is enough.
+c a direct flight; a long-haul flight; book a flight; miss your flight; a domestic flight; an overnight flight
+p a flight to/from + place; on a flight (not "in a flight")
+t "My flight is at 6, I have to catch the fly" → "I have to catch my flight." The noun of "fly" is "flight"; a "fly" is an insect.
+a What is the longest flight you have taken or would like to take?
+s plane = the machine itself; journey = by any transport
+# airport | /ˈeə.pɔːt/ | AIR-port | A1
+= noun | L | place planes use | The place where planes land and take off and passengers get on and off. | ہوائی اڈا، ایئرپورٹ | We got to the airport three hours early. | large modern airport building with parked passenger planes seen through glass walls
+i Britons say "at the airport" for being there and "the airport" even when a city has several. For short they often just name it: "I'm flying from Gatwick."
+c get to the airport; an international airport; an airport transfer; pick someone up from the airport; the nearest airport
+p at the airport; to/from the airport
+t "I am going to airport" → "I'm going to the airport." It needs "the" unless you name it: "I'm going to Lahore Airport."
+a How do you usually get to the airport from your home?
+s airfield = small, for light or military planes; terminal = one of the buildings at an airport
+# airline | /ˈeə.laɪn/ | AIR-line | B1
+= noun | L | company that flies passengers | A company that carries people and goods by plane. | فضائی کمپنی، ایئرلائن | The airline lost my bag but paid for new clothes. | row of passenger planes with plain white tails parked at airport gates
+i When something goes wrong, people say "contact the airline", not the airport: the airline is responsible for your ticket, bag and delay.
+c a budget airline; the national airline; an airline ticket; a major airline; contact the airline
+p countable: an airline; fly with an airline
+t "I travelled by PIA airline" → "I flew with PIA." Use "with" for the company and "by" only for the type of transport: "by plane".
+a Which airline would you choose again, and why?
+s carrier = the industry word, used in travel rules
+# information desk | /ˌɪn.fəˈmeɪ.ʃən desk/ | in-fuh-MAY-shun desk | A2
+= noun | L | counter for questions | A counter where staff answer travellers' questions. | معلوماتی کاؤنٹر، انکوائری | Ask at the information desk which bus goes into town. | helpful worker behind an airport counter pointing the way for a traveller
+i Staff there expect simple questions, so start with "Excuse me, could you tell me...?" and go straight to the point.
+c ask at the information desk; go to the information desk; the airport information desk; staff at the information desk
+p at the information desk
+t "Go to the enquiry" → "Go to the information desk." And "information" has no plural: "some informations" → "some information".
+a What would you ask at an information desk in a new city?
+s help desk = more for technical problems; enquiries = older British word on signs
+# standby | /ˈstænd.baɪ/ | STAND-by | B2
+= noun | L | waiting for a free seat | Being ready to take a seat on a plane if another passenger does not come. | خالی سیٹ ملنے کا انتظار | The flight was full, so they put us on standby. | tired travellers with bags waiting beside an airport gate counter at night
+= noun | L | low-power state | The state of a machine that is not fully off. | آلے کا سٹینڈ بائی حالت میں ہونا | Don't leave the television on standby all night. | dark television in a living room with one small red light glowing
+i "On standby" means there is hope but no promise. At work, "I'm on standby" means you may be called in at any moment.
+c on standby; a standby ticket; a standby passenger; put someone on standby; leave something on standby
+p be / put someone on standby
+t It is one word as a noun. The verb "stand by" is two and means "be ready" or "support": "She stood by her brother."
+a Would you accept a cheap standby ticket for a trip that mattered?
+s waiting list = a list in order, often fixed days before
+# miss your flight | /mɪs jə ˈflaɪt/ | miss yuh FLYTE | A2
+= verb phrase | L | arrive too late for a plane | To get to the gate after the plane has closed or gone. | پرواز چھوٹ جانا | We nearly missed our flight because of the traffic. | man with a suitcase looking through airport glass at a departing plane
+i It usually means a new ticket at your own cost, so "I missed my flight" gets real sympathy. If a late first flight caused it, say "I missed my connection": then the airline must help.
+c nearly miss your flight; miss your flight by minutes; miss your connecting flight; miss the last flight home
+p miss + your/the flight
+t "My flight has missed" or "I left my flight" → "I missed my flight." The person misses the flight, not the other way round.
+a What would you do first if you missed your flight?
+o catch your flight
+@ plane
+# plane | /pleɪn/ | PLAYN | A1
+= noun | L | flying vehicle | A vehicle with wings and engines that carries people through the air. | ہوائی جہاز | I always sleep badly on the plane. | large white passenger plane flying above clouds in bright sunlight
+i The everyday word. "Aeroplane" sounds old-fashioned or childish in Britain, and "airplane" is American. Staff say "aircraft" in announcements.
+c get on a plane; get off the plane; on the plane; by plane; a plane ticket; a private plane
+p on the plane (not usually "in the plane"); by plane without "the"
+t "Aeroplane" said as "arrow-plane" is common in Pakistan; just say "plane". And "sit in the plane" → "get on the plane".
+a Do you like travelling by plane? Why or why not?
+s aircraft = formal, also includes helicopters, same form in the plural; jet = a fast plane with jet engines
+# flight attendant | /ˈflaɪt əˌten.dənt/ | FLYTE uh-ten-dunt | B1
+= noun | L | person who serves passengers | A person who looks after passengers' safety and comfort during a flight. | فضائی میزبان | The flight attendant showed us how to fasten the belt. | smiling uniformed flight attendant serving a drink to a seated plane passenger
+i The modern word for both men and women. "Air hostess" and "stewardess" sound dated and are best avoided to someone's face.
+c call the flight attendant; a friendly flight attendant; work as a flight attendant; ask a flight attendant
+p countable: a flight attendant, two flight attendants
+t "Air hostess" is still normal in Pakistan but old-fashioned abroad → "flight attendant" or, for the group, "cabin crew".
+a What qualities does a good flight attendant need?
+s cabin crew = the whole team, British; steward = older word for a man
+# armrest | /ˈɑːm.rest/ | ARM-rest | B2
+= noun | L | support for your arm | The part of a seat that you put your arm on. | بازو رکھنے کی جگہ | The man beside me took both armrests. | close view of a passenger's arm resting on an empty plane seat armrest
+i There is a real etiquette about it: many people feel the person in the middle seat should get both armrests.
+c share an armrest; put the armrest down; lift the armrest; hog the armrest
+p countable: an armrest; on the armrest
+t "Arm" has a long "ah" and in British English no "r" sound: "AHM-rest". Do not say "hand rest": it is for the arm.
+a Who do you think should get the middle armrests on a plane?
+s arm = the arm of a sofa or armchair at home
+# oxygen mask | /ˈɒk.sɪ.dʒən mɑːsk/ | OK-si-jun mahsk | B2
+= noun | L | mask for breathing | A mask that gives you air to breathe in an emergency or in hospital. | آکسیجن ماسک | Put on your own oxygen mask before helping your child. | yellow oxygen masks hanging down above empty seats inside a plane
+i "Put your own oxygen mask on first" has become everyday advice: look after yourself or you cannot help anyone else.
+c put on an oxygen mask; an oxygen mask drops down; wear an oxygen mask; pull the mask towards you
+p an oxygen mask; put on / wear a mask
+t "Mask" in British English has the long "ah" of "car", not the short vowel of "man". Say "put on", not "wear on".
+a In what ways do you "put your own oxygen mask on first" in daily life?
+# touch down | /tʌtʃ ˈdaʊn/ | tuch DOWN | B2
+= phrasal verb | L | land, of a plane | To come down and meet the ground. | جہاز کا زمین پر اترنا | We touched down in Dubai just before dawn. | wheels of a passenger plane touching the runway with puffs of smoke
+i A little livelier than "land"; common in news and in texts to family: "Just touched down!"
+c touch down safely; touch down in Lahore; just touched down; touch down on time
+p touch down in/at + place, no object
+t "The plane touched down the runway" → "touched down on the runway." It takes no direct object.
+a Who do you message first when your plane touches down?
+s land = the ordinary word, also "land a plane"
+o take off
+@ hotel
+# hotel | /həʊˈtel/ | hoh-TEL | A1
+= noun | L | building with paid rooms | A building where travellers pay to stay the night. | ہوٹل (رہنے کا) | Our hotel was two minutes from the beach. | elegant hotel building entrance at dusk with warm lights and potted trees
+i In English a hotel always has bedrooms. A star number suggests the level: "a five-star hotel" means expensive and formal.
+c stay in a hotel; book a hotel; a five-star hotel; a cheap hotel; check into a hotel; hotel staff
+p stay in/at a hotel
+t In Pakistan "hotel" is also a place to eat: "We ate at a hotel on the road" → "We ate at a roadside restaurant." The stress is on the second part: "hoh-TEL".
+a Describe the best or worst hotel you have stayed in.
+s motel = by a main road, with parking; inn = small and old, often a pub
+# stay | /steɪ/ | STAY | A2
+= verb | L | live somewhere for a short time | To spend some nights in a place that is not your home. | ٹھہرنا، قیام کرنا | We stayed at a small hotel near the station. | couple with suitcases entering a tidy hotel room with a big bed
+= verb | L | not leave | To remain in a place or a state. | رکنا، رہنا | Stay here while I ask at reception. | mother gently asking a small boy to wait on a hotel sofa
+= noun | L | time spent as a guest | A period of time that you spend in a place. | قیام | Enjoy your stay, and breakfast is from seven. | hotel receptionist warmly welcoming two arriving guests across a wooden desk
+i "Where are you staying?" is asked of visitors and expects a hotel or area; "Where do you live?" is about your home.
+c stay the night; stay at a hotel; stay with friends; a short stay; enjoy your stay; stay calm
+p stay in/at + place; stay with + person; stay + adjective
+t "Where do you stay?" for someone's permanent home → "Where do you live?" And "stay in my uncle" → "stay with my uncle".
+a Where do you like to stay when you travel, and why?
+s live = your permanent home; remain = formal
+# bed and breakfast | /ˌbed ən ˈbrek.fəst/ | bed un BREK-fust | B1
+= noun | L | small guest house | A private house or small hotel where the price includes a room and breakfast. | ناشتے سمیت کمرہ دینے والا گھر | We found a lovely bed and breakfast by the sea. | cosy cottage bedroom with breakfast tray of eggs, toast and tea
+i Nearly always "B&B" in speech. It suggests a friendly owner, a home feel and a big cooked breakfast, not hotel service.
+c stay in a bed and breakfast; run a bed and breakfast; a cosy B&B; a family-run B&B
+p a bed and breakfast, plural: bed and breakfasts or B&Bs
+t "Breakfast" is "BREK-fust", never "break-FAST". Muslim guests can simply say "No bacon or sausage for me, please."
+a Would you rather stay in a B&B or a large hotel?
+s guest house = similar, may not serve breakfast
+# double bed | /ˌdʌb.əl ˈbed/ | dub-ul BED | A2
+= noun | L | bed for two | One wide bed for two people. | ڈبل بیڈ | We asked for a double bed but got two singles. | wide neatly made double bed with white sheets in a hotel room
+i When you book, check "double" against "twin": a double is one shared bed, a twin room has two separate beds. Mixing them up is embarrassing for colleagues.
+c sleep in a double bed; a room with a double bed; share a double bed; a small double bed
+p countable: a double bed
+t Friends who want separate beds should not ask for "a double room" → "a twin room, please."
+a What kind of bed do you sleep best in?
+s king-size bed = wider than a double; twin beds = two single beds in one room
+# minibar | /ˈmɪn.i.bɑː/ | MIN-ee-bar | B2
+= noun | L | small hotel fridge | A small fridge in a hotel room with drinks and snacks you pay for. | ہوٹل کے کمرے کا چھوٹا فریج | Don't touch the minibar, the water costs five pounds. | small open hotel fridge filled with little bottles, juice cans and chocolate
+i Famous for high prices, so it is a standard joke. At check-out they ask "Anything from the minibar?" and you answer "No, nothing."
+c raid the minibar; a fully stocked minibar; minibar charges; anything from the minibar
+p countable: a minibar; from the minibar
+t It is not free, unlike the tea and kettle in the room. You may ask for the alcohol to be removed: "Could you empty the minibar, please?"
+a Have you ever paid too much for something small on a trip?
+# wake-up call | /ˈweɪk ʌp kɔːl/ | WAYK-up kawl | B2
+= noun | L | phone call to wake you | A call from the hotel desk to wake you at the time you asked for. | جگانے کے لیے فون | Could I have a wake-up call at five, please? | sleepy man in a hotel bed reaching for a ringing bedside telephone
+= noun | F | shock that makes you act | An event that shows you must change something. | آنکھیں کھول دینے والا واقعہ | His heart attack was a wake-up call, and he stopped smoking. | worried man in a clinic listening carefully to a serious doctor
+i Today the figurative sense is more common than the hotel one. It means a warning in time, before it is too late.
+c ask for a wake-up call; a six o'clock wake-up call; a real wake-up call; serve as a wake-up call
+p a wake-up call at + time; a wake-up call for + person
+t "Please awake me at 5" → "Could I have a wake-up call at five?" or "Could you wake me at five?"
+a What has been a wake-up call for you?
+s alarm = a clock or phone, not a person
+# luxury | /ˈlʌk.ʃər.i/ | LUK-shuh-ree | B1
+= noun | L | great comfort | Very comfortable and expensive living. | عیش و آرام | For one night we lived in luxury. | grand hotel suite with silk curtains, chandelier and an enormous bed
+= noun | F | pleasant thing you rarely get | Something nice that you do not need or cannot often have. | نعمت، عیاشی | With three children, an hour alone is a luxury. | relaxed woman reading alone with tea in a quiet sunny armchair
+i "A luxury hotel" is praise in adverts, but "that's a luxury" can mean "we can do without it".
+c a luxury hotel; live in luxury; a real luxury; can't afford the luxury of; luxury goods
+p a luxury + noun; the luxury of + -ing
+t Adjective before a noun is usually "luxury": "a luxury flat". "Luxurious" describes how it feels: "The bath was luxurious."
+a What small luxury would you find hard to give up?
+s comfort = pleasant but not costly; treat = one small nice thing
+o necessity
+@ trip-planning
+# package holiday | /ˈpæk.ɪdʒ ˌhɒl.ə.deɪ/ | PAK-ij hol-uh-day | B1
+= noun | L | trip sold as one price | A holiday where flights, hotel and sometimes meals are sold together. | مکمل پیکج والی سیر | We booked a package holiday to Turkey for the four of us. | family relaxing beside a sunny resort pool with palm trees behind
+i It suggests easy and good value, but not adventurous. Keen travellers may say "I don't do package holidays" with a little pride.
+c book a package holiday; a cheap package holiday; go on a package holiday; a package holiday to Spain
+p go on a package holiday to + place
+t "Tour package" is common in Pakistan → British "package holiday", American "package tour" or "vacation package". For Umrah, "an Umrah package" is right.
+a Would you choose a package holiday or plan everything yourself?
+s package tour = with a group and a guide
+# low season | /ˈləʊ ˌsiː.zən/ | LOH see-zun | B2
+= noun | L | quiet time for tourism | The time of year when few people travel and prices are lower. | سیاحت کا کم رش والا موسم | Rooms are half price in low season. | empty beach with stacked sun loungers under a grey winter sky
+i A clever tip among travellers: cheaper and calmer, but some places may be closed, so check first.
+c in low season; low-season prices; travel in low season; the low season starts
+p in (the) low season
+t "In off season" → "in low season" or "off season" without "in": "We went off season."
+a Which place near you is better in low season?
+s off-peak = also for trains and electricity, times of day
+o high season
+# weekend break | /ˌwiːk.end ˈbreɪk/ | week-end BRAYK | B1
+= noun | L | short trip at the weekend | A holiday of two or three days, usually from Friday to Sunday. | ہفتے کے آخر کی مختصر سیر | We're having a weekend break in Edinburgh. | couple with small bags walking along a charming old city street
+i Very British: a small reward from work. It sounds easier and cheaper than "a holiday".
+c a weekend break in Paris; go on a weekend break; a romantic weekend break; book a weekend break
+p a weekend break in + place
+t "I went for a weekend tour" → "I went away for the weekend" or "on a weekend break". "Break" rhymes with "make".
+a Where would you go for a weekend break from your city?
+s city break = a short trip to a city, any days
+# brochure | /ˈbrəʊ.ʃə/ | BROH-shuh | B2
+= noun | L | thin book of adverts | A thin magazine with pictures that advertises trips or products. | معلوماتی کتابچہ | The hotel looked bigger in the brochure. | hands turning pages of a glossy booklet full of beach photographs
+i "It didn't look like that in the brochure" is a standard joke when a place is worse than the pictures.
+c a holiday brochure; a glossy brochure; pick up a brochure; order a brochure; as in the brochure
+p in a brochure; a brochure for/about + thing
+t The "ch" is "sh", and in British English the stress is on the first part: "BROH-shuh", not "bro-CHOOR".
+a Do adverts for holidays usually tell the truth?
+s leaflet = one folded sheet, often free; catalogue = a list of all products with prices
+# resort | /rɪˈzɔːt/ | ri-ZORT | B1
+= noun | L | holiday place | A town or large hotel area where people go for holidays. | تفریحی مقام | They spent a week at a ski resort in Swat. | snowy mountain ski resort with wooden lodges and people skiing down
+i In Britain "a seaside resort" is a whole town, while in adverts "resort" often means one big hotel with pools and restaurants.
+c a seaside resort; a ski resort; a beach resort; a holiday resort; a popular resort
+p at/in a resort
+t "s" sounds like "z": "ri-ZORT". Do not mix it with "as a last resort", which means "when nothing else has worked".
+a Would you enjoy a week in one resort, or would you get bored?
+s hotel = one building, may be in any city
+@ trains
+# railway line | /ˈreɪl.weɪ laɪn/ | RAYL-way line | B1
+= noun | L | route trains follow | The metal rails trains run on, or the route between places. | ریلوے لائن | The new railway line will cut the journey to an hour. | straight railway line running through green fields toward distant hills
+i People living by it say "We're right by the railway line", which warns you about noise.
+c a railway line; the main line; cross the railway line; a branch line; close to the railway line
+p on the line; a line between A and B
+t "Rail line" and "train line" are understood; "the patri" is not. American English says "railroad".
+a Is there a railway line near your home? Do you hear the trains?
+s track = the rails themselves
+# seat reservation | /ˈsiːt ˌrez.əˌveɪ.ʃən/ | SEET rez-uh-vay-shun | B1
+= noun | L | booked seat | An arrangement that keeps one particular seat for you. | سیٹ کی بکنگ | I've got a seat reservation, but someone's sitting there. | train passenger politely speaking to a woman sitting beside a window
+i In Britain a ticket and a seat are separate things: without a reservation you may stand. To claim your seat say gently, "Sorry, I think that's my seat."
+c make a seat reservation; have a seat reservation; a free seat reservation; without a seat reservation
+p a seat reservation on + train; for + time
+t "My seat is confirm" → "I've got a seat reservation" or "My seat is reserved."
+a What do you say when someone is sitting in your seat?
+s booking = more general, any ticket or room
+# quiet carriage | /ˌkwaɪ.ət ˈkær.ɪdʒ/ | kwy-ut KA-rij | B2
+= noun | L | part of a train for silence | A carriage where passengers should not phone or play sound. | خاموش ڈبہ | You can't take calls in here, it's the quiet carriage. | silent train carriage with passengers reading books and sleeping by windows
+i The rule is taken seriously. Offenders get cold looks first, then a very polite "Excuse me, this is the quiet carriage."
+c sit in the quiet carriage; book a seat in the quiet carriage; talk in the quiet carriage
+p in the quiet carriage
+t "Quiet" has two beats, "KWY-ut"; "quite" has one. "Bogie" for a carriage is South Asian only → "carriage" or "coach".
+a Should buses in your city have a quiet area too?
+# season ticket | /ˈsiː.zən ˌtɪk.ɪt/ | SEE-zun tik-it | B1
+= noun | L | ticket for many trips | A ticket for unlimited trips or matches during a week, month or year. | مدت والا ٹکٹ، پاس | A monthly season ticket is cheaper if you commute. | commuter passing through a station gate holding a small plain card
+i Also for football: "a season ticket holder" goes to every home match, which shows a truly loyal fan.
+c buy a season ticket; a monthly season ticket; an annual season ticket; a season ticket holder; renew a season ticket
+p a season ticket for + route or club
+t "I have made my monthly pass" → "I've bought a season ticket."
+a Would a season ticket save you money on your travel?
+s travel card = usually buses and trains in one city
+# engineering works | /ˌen.dʒɪˈnɪə.rɪŋ wɜːks/ | en-ji-NEER-ing werks | B2
+= noun | L | railway repairs | Repair work on the tracks that stops or changes trains. | پٹری کی مرمت کا کام | There are engineering works on Sunday, so allow extra time. | workers in orange vests repairing railway tracks at night under lights
+i These words on a weekend mean trouble: slow journeys and buses instead of trains. Everyone sighs when they hear them.
+c due to engineering works; planned engineering works; engineering works on the line; weekend engineering works
+p plural: engineering works are...; due to engineering works
+t It is plural here: "There is engineering work going on" is possible, but the announcement says "works".
+a How do you find out about delays before you travel?
+s roadworks = the same idea on a road
+# replacement bus | /rɪˈpleɪs.mənt bʌs/ | ri-PLAYS-munt bus | B2
+= noun | L | bus instead of a train | A bus that carries passengers when trains are not running. | ٹرین کی جگہ چلنے والی بس | We had to get a replacement bus from Reading. | passengers with luggage boarding a coach outside a small railway station
+i A phrase British people dread: it is slow, but your train ticket covers it.
+c a rail replacement bus; take a replacement bus; a replacement bus service; get off the replacement bus
+p a replacement bus from A to B
+t You do not buy another ticket; just ask, "Is this the rail replacement bus?"
+a Tell someone about a journey that took far longer than planned.
+# buffet car | /ˈbʊf.eɪ kɑː/ | BUUF-ay kar | B2
+= noun | L | food carriage on a train | The carriage where you can buy drinks and snacks. | ٹرین کا کھانے والا ڈبہ | I'm going to the buffet car, do you want anything? | train passenger buying hot tea at a small counter inside a carriage
+i It is now rare in Britain; a trolley or nothing at all is more usual, so people buy food before boarding.
+c go to the buffet car; the buffet car is closed; in the buffet car; a tea from the buffet car
+p in the buffet car
+t The "t" is silent and the "u" is as in "put": "BUUF-ay", not "buff-et".
+a What do you like to eat on a long train journey?
+s dining car = with tables and full meals
+@ bus-taxi
+# bus station | /ˈbʌs ˌsteɪ.ʃən/ | BUS stay-shun | A2
+= noun | L | place where buses start | A large place where many buses start and finish their journeys. | بس اڈا، لاری اڈا | Meet me at the bus station by the ticket window. | busy bus station with several parked buses and passengers carrying bags
+i Different from a "bus stop", which is just a point in the street. For long trips in Britain look for the "coach station".
+c at the bus station; the main bus station; get to the bus station; the central bus station
+p at the bus station
+t "Bus stand" and "bus adda" are Pakistani usage → "bus station". "Station" begins straight with "st": no "is-tation".
+a How would you direct a visitor to your main bus station?
+s bus stop = one place in the street; terminal = the last stop, more American
+# bus pass | /ˈbʌs pɑːs/ | BUS pahs | A2
+= noun | L | card for bus travel | A card that lets you use buses for a period or for free. | بس کا پاس | Dad got a free bus pass when he turned sixty-six. | older man boarding a city bus and holding up a small card
+i In Britain "getting your bus pass" is a joking way to say someone is now officially old.
+c a free bus pass; show your bus pass; a student bus pass; a weekly bus pass; use your bus pass
+p a bus pass; on a bus pass
+t "I have a pass of bus" → "I have a bus pass." British "pass" rhymes roughly with "farce", with a long "ah".
+a Should students get a free bus pass?
+s season ticket = the word used for trains
+# pick-up point | /ˈpɪk ʌp pɔɪnt/ | PIK-up poynt | B1
+= noun | L | place where you are collected | The place where a driver meets you, or where you collect a parcel. | سوار ہونے یا سامان لینے کی جگہ | The driver's at the wrong pick-up point. | woman with phone waiting at a kerb as a car approaches
+i In ride apps the pin may be wrong, so a short message saves time: "I'm outside the chemist's, in a blue coat."
+c a pick-up point; change the pick-up point; wait at the pick-up point; the nearest pick-up point
+p at the pick-up point
+t "I am standing on the location" → "I'm at the pick-up point."
+a Describe where you are now so that a driver could find you.
+o drop-off point
+# surge pricing | /ˈsɜːdʒ ˌpraɪ.sɪŋ/ | SERJ pry-sing | B2 | neutral | negative
+= noun | L | higher price at busy times | A system where an app raises the fare when many people want a car. | رش کے وقت بڑھا ہوا کرایہ | It was raining, so surge pricing doubled the fare. | people under umbrellas at night trying to get a ride home
+i Usually said as a complaint. People also use it jokingly of concert tickets and hotel rooms.
+c surge pricing kicks in; because of surge pricing; avoid surge pricing; pay surge pricing
+p uncountable: surge pricing
+t "The rate is high due to peak factor" → "There's surge pricing at the moment."
+a Is surge pricing fair, or should fares always stay the same?
+s peak fare = a fixed higher price at set times
+@ directions
+# left | /left/ | LEFT | A1
+= noun | L | the side opposite right | The side of your body where your heart is, or that direction. | بایاں، بائیں طرف | The bank is on the left, after the lights. | car turning left at a quiet junction between rows of brick houses
+= adjective | L | remaining | Not used, sold or gone yet. | باقی، بچا ہوا | There are only two tickets left. | last two samosas left on a large plate at a table
+i When giving directions, people add "on your left" to make it personal and clear.
+c on the left; turn left; take the second left; on your left-hand side; bear left; nothing left
+p on the left; turn left (not "turn to left"); have + thing + left
+t "Turn on the left side" → "Turn left." "I have left two days" → "I have two days left."
+a Direct someone from your front door to the nearest shop.
+o right
+# right | /raɪt/ | RYTE | A1
+= noun | L | the side opposite left | The side that is not left, or that direction. | دایاں، دائیں طرف | Take the first right and it's the blue door. | quiet residential street corner bending right beside a tall green hedge
+= adverb | L | exactly | Exactly or directly in a place. | عین، بالکل | The bus stops right outside our house. | city bus stopped directly in front of a small terraced house
+i "Right" is also what people say for "correct" and "OK", so to avoid confusion say "That's correct, now turn right."
+c on the right; turn right; take the first right; on your right; right here; right in front of
+p on the right; turn right; right + place
+t "Turn right side" → "Turn right." And "It's just in front of the bank" often needs "right opposite" if there is a street between.
+a What is on the right as you walk out of your home?
+o left
+# road | /rəʊd/ | ROHD | A1
+= noun | L | way for vehicles | A hard way made for cars and other vehicles. | سڑک | Be careful, it's a busy road. | long smooth road with white lines curving between green hills
+i A "road" often joins places and has more traffic; a "street" is in a town with buildings on both sides. In names you cannot swap them.
+c cross the road; a busy road; the main road; down the road; by road; a country road
+p on the road (driving); in the road (standing in its way); by road
+t "The market is on the Mall road side" → "It's on Mall Road." No "the" with most road names: "the Ferozepur Road" → "Ferozepur Road".
+a What is the road outside your home like?
+s street = in a town, with buildings; lane = narrow, often in the country
+# bridge | /brɪdʒ/ | BRIJ | A2
+= noun | L | road over water or a road | A structure that carries a road or path over a river or another road. | پل | Go over the bridge and take the first left. | stone bridge with arches crossing a calm river in a town
+= verb | F | make a gap smaller | To bring two different groups or things closer. | فاصلہ کم کرنا | Good teachers bridge the gap between school and real life. | older teacher and teenager smiling together over a small wooden model
+i "We'll cross that bridge when we come to it" means "Let's not worry about that problem until it happens."
+c go over the bridge; cross a bridge; under the bridge; a railway bridge; bridge the gap
+p over/across the bridge; a bridge over + river
+t "Bridge of Ravi" → "the bridge over the Ravi". One syllable: "BRIJ", not "bri-dge-uh".
+a Is there a bridge you often cross? Describe it.
+s flyover = a road above another road
+# footbridge | /ˈfʊt.brɪdʒ/ | FUUT-brij | B2
+= noun | L | bridge for walkers | A narrow bridge for people on foot. | پیدل چلنے والوں کا پل | Use the footbridge, don't run across the motorway. | people walking over a metal footbridge above a busy wide road
+i At British stations it is how you change platforms, so with heavy bags ask, "Is there a lift, or only the footbridge?"
+c cross the footbridge; use the footbridge; a wooden footbridge; a railway footbridge
+p over/across the footbridge
+t "Overhead bridge" is Pakistani usage → "footbridge" (UK) or "pedestrian bridge/overpass" (US).
+a Do people near you use the footbridge or cross the road?
+s underpass = goes under the road
+# near | /nɪə/ | NEER | A1
+= preposition | L | not far from | At a short distance from something. | قریب، پاس | Is there a chemist's near here? | small green pharmacy next door to a bus stop on a street
+i "Is it near?" invites a vague answer. "Is it within walking distance?" or "How far is it?" gets you a useful one.
+c near here; near the station; quite near; the nearest bank; somewhere near
+p near + place (no "to" or "of"); nearer (to); the nearest + noun
+t "My house is near to the mosque" or "near of" → "near the mosque". "Nearby" has no object: "There's a mosque nearby."
+a What useful places are near your home?
+s close to = the same but needs "to"; nearby = used alone, without an object
+o far from
+# far | /fɑː/ | FAR | A1
+= adverb | L | a long distance | At or to a long distance. | دور | It's not far, about five minutes on foot. | lone walker on a long straight road toward distant mountains
+= adverb | F | very much | By a large amount, before a comparison. | کہیں زیادہ | The bus is far cheaper than a taxi. | crowded cheap local bus passing an empty yellow taxi in traffic
+i "Not far" from a local may mean twenty minutes' walk; ask "How long does it take?" to be sure.
+c how far; not far from here; too far to walk; far away; far better; as far as the bridge
+p far mostly in questions and negatives; in statements "a long way": "It's a long way."
+t "My office is 5 km far" → "My office is five kilometres away." After a number use "away", never "far".
+a How far do you live from your work or college?
+s a long way = the natural choice in positive sentences
+o near
+# avenue | /ˈæv.ə.njuː/ | AV-uh-new | B1
+= noun | L | wide street | A wide street in a town, often with trees on both sides. | چوڑی سڑک، ایونیو | We walked down a long avenue lined with trees. | wide city avenue lined with tall leafy trees on both sides
+i In addresses it is written "Ave". It sounds a little grander than "street", but in Britain it is often just a quiet road of houses.
+c a tree-lined avenue; a wide avenue; walk down the avenue; on Fifth Avenue
+p on/in + name + Avenue, no "the"
+t Stress the first part, "AV-uh-new". "The Jinnah Avenue" → "Jinnah Avenue".
+a Describe the most beautiful street in your city.
+s boulevard = very wide, often with a strip of trees in the middle
+@ car-outside
+# car | /kɑː/ | KAR | A1
+= noun | L | vehicle for a few people | A vehicle with an engine and four wheels for a few passengers. | گاڑی، کار | We're going by car because of the bags. | small blue family car parked on a quiet street in sunshine
+i "The car" means our own one: "Wait in the car." What car someone drives is not asked about as openly in Britain as in Pakistan; "Nice car!" is enough.
+c drive a car; park the car; get in the car; by car; a used car; car keys
+p by car; in the car; get in/into and out of a car
+t "Sit in the car" as an order → "Get in the car." "Get down from the car" → "Get out of the car." Buses and trains use "on" and "off".
+a How would your life change without cars?
+s vehicle = formal, includes lorries and buses; motor = British slang for a car
+# wheel | /wiːl/ | WEEL | A2
+= noun | L | round part that turns | A round object under a vehicle that turns so it can move. | پہیہ | One of the wheels is making a strange noise. | close view of a shiny car wheel resting on a dry road
+= noun | F | control of a vehicle | The steering wheel, and so the act of driving. | سٹیئرنگ، گاڑی کا کنٹرول | He fell asleep at the wheel. | tired driver with drooping eyes gripping a steering wheel at night
+i "Behind the wheel" and "at the wheel" both mean driving. "Reinvent the wheel" means wasting time making what already exists.
+c the front wheel; change a wheel; behind the wheel; at the wheel; a spare wheel
+p at/behind the wheel, without another noun
+t The wheel is the whole round thing; the "tyre" is only the rubber part. "Wheel" and "will" differ: hold the "ee" long.
+a Can you change a wheel on a car? Explain the steps.
+s tyre = the rubber around the wheel
+# car door | /ˈkɑː dɔː/ | KAR dor | A2
+= noun | L | door of a car | The part you open to get into a car. | گاڑی کا دروازہ | Mind your fingers in the car door. | open car door with a child climbing out onto the pavement
+i "Your door's not shut properly" is a common warning from the driver. Slamming it annoys owners; close it firmly.
+c open the car door; slam the car door; shut the car door; lock the car doors; a scratch on the car door
+p open/shut/lock the car door
+t "Close the gate of the car" → "Shut the car door." A gate is outside, in a fence or wall.
+a How careful are you when you open a car door near cyclists?
+# convertible | /kənˈvɜː.tə.bəl/ | kun-VER-tuh-bul | B2
+= noun | L | car with a folding roof | A car whose roof folds down or comes off. | کھلنے والی چھت کی گاڑی | They drove along the coast in a red convertible. | red open-top car driving along a sunny road beside the sea
+i It suggests fun, sunshine and money. Britons joke about people who put the roof down on the one warm day.
+c drive a convertible; a red convertible; hire a convertible; put the roof down
+p countable: a convertible; with the roof down
+t "An open car" → "a convertible". Four beats, stress on the second: "kun-VER-tuh-bul".
+a Would you like to drive a convertible in your city? Why not?
+s soft-top = informal British, with a cloth roof
+# sunroof | /ˈsʌn.ruːf/ | SUN-roof | B2
+= noun | L | window in a car roof | A panel in the roof of a car that opens to let in light and air. | گاڑی کی چھت کی کھڑکی | Open the sunroof, it's lovely outside. | view up through an open car sunroof to blue sky
+i Standing up through it is popular at Pakistani weddings but illegal and shocking in most countries.
+c open the sunroof; close the sunroof; a car with a sunroof; an electric sunroof
+p countable: a sunroof
+t "Roof" has a long "oo", as in "food". Do not say "sunshine roof" or "moon top".
+a Is a sunroof useful in a hot country?
+@ car-driving
+# drive | /draɪv/ | DRYVE | A1
+= verb | L | control a car | To make a car, bus or lorry go where you want. | گاڑی چلانا | Can you drive? I've had a long day. | relaxed woman driving a car with both hands on the wheel
+= noun | L | trip in a car | A journey in a car. | گاڑی کا سفر | It's a two-hour drive to Murree. | car travelling on a winding mountain road among pine trees
+= verb | F | push into a bad state | To make someone feel something bad strongly. | کسی حالت تک پہنچا دینا | That car alarm is driving me mad. | woman covering her ears at a window, annoyed by street noise
+i "Can you drive?" asks about skill, not a request. For a request say "Could you drive?" or "Could you give me a lift?"
+c drive to work; drive carefully; go for a drive; drive someone home; learn to drive; drive me mad
+p drive + car; drive to + place; drive + person + to + place. Past: drove, driven
+t Cars only: "drive a bike" → "ride a bike". "I came on my car" → "I drove here" or "I came by car."
+a How does driving in your city make you feel?
+s ride = a bicycle, motorbike or horse; give someone a lift = take them in your car
+# passenger seat | /ˈpæs.ən.dʒə siːt/ | PASS-un-jer seet | B1
+= noun | L | front seat beside the driver | The seat next to the driver. | ڈرائیور کے ساتھ والی سیٹ | Put the bag on the passenger seat. | empty front car seat beside a driver with a bag on it
+i The person there is expected to help: watch the map, choose the music, stay awake. A "back-seat driver" is anyone who keeps telling the driver what to do.
+c sit in the passenger seat; the front passenger seat; on the passenger seat; move to the passenger seat
+p in the passenger seat (people); on the seat (things)
+t "Front seat" is fine too. In a British taxi, passengers normally sit in the back.
+a Are you a calm passenger or do you comment on the driving?
+s back seat = behind the driver
+# gearstick | /ˈɡɪə.stɪk/ | GEER-stik | B2
+= noun | L | handle for changing gear | The handle you move to change gear in a car. | گیئر کا لیور | Her hand rested on the gearstick at the lights. | driver's hand holding a black gearstick between two car seats
+i British word. Only manual cars have a real one, and most British learners still learn with it.
+c move the gearstick; hold the gearstick; a hand on the gearstick; the gearstick is stiff
+p countable: a gearstick
+t "Put the gear" → "Put it in gear" or "Change gear." "Gear" has a hard "g" as in "get".
+a Do you prefer a manual or an automatic car? Why?
+s gear shift = American; gear lever = more technical British
+# airbag | /ˈeə.bæɡ/ | AIR-bag | B1
+= noun | L | safety cushion in a car | A bag that fills with air in a crash to protect you. | ایئر بیگ، حفاظتی تھیلا | The airbag went off and saved his life. | inflated white airbags inside a car after a small crash
+i It works together with a seat belt, not instead of one. Never put a baby seat facing backwards in front of an active one.
+c the airbag goes off; a side airbag; the driver's airbag; the airbag opened; turn off the airbag
+p the airbag goes off / opens
+t "The airbags opened up" is understood, but the usual verb is "went off".
+a Which safety feature in a car matters most to you?
+# cruise control | /ˈkruːz kənˌtrəʊl/ | KROOZ kun-trohl | B2
+= noun | L | system that keeps speed steady | A system that holds a car at one speed without your foot. | گاڑی کی رفتار خود قائم رکھنے کا نظام | On the motorway I just put it in cruise control. | car on an empty motorway at sunset seen from the driver's seat
+i "On cruise control" also describes someone who works or wins without trying hard.
+c set the cruise control; put it in cruise control; turn off cruise control; adaptive cruise control; on cruise control
+p on/in cruise control, no article
+t "Cruise" rhymes with "news", with a "z" sound, not "krooss".
+a Have you ever done a job on cruise control?
+# dashcam | /ˈdæʃ.kæm/ | DASH-kam | B2
+= noun | L | camera in a car | A small camera behind the windscreen that records the road. | گاڑی میں لگا کیمرا | The dashcam showed that the other driver was at fault. | small camera fixed behind a car windscreen facing a busy road
+i People buy one as proof for insurance. "I've got it on dashcam" ends many arguments.
+c dashcam footage; fit a dashcam; caught on dashcam; check the dashcam
+p on (a) dashcam
+t It is short for "dashboard camera". Say "footage", not "footages": "the dashcam footage".
+a Should every driver have a dashcam?
+@ car-trouble
+# flat battery | /ˌflæt ˈbæt.ər.i/ | flat BAT-uh-ree | B1
+= noun | L | battery with no power | A battery that has no electricity left. | ختم شدہ بیٹری | I left the lights on and got a flat battery. | driver looking under the open bonnet of a car in winter
+i Everyone has done it, so it brings friendly help: "Have you got any jump leads?"
+c have a flat battery; get a flat battery; a flat battery again; because of a flat battery
+p a flat battery; the battery is flat
+t "The battery is down" or "battery is finished" → "The battery is flat" (UK) or "dead" (US and phones).
+a What would you do with a flat battery in an empty car park?
+s dead battery = American, and common for phones
+# jump-start | /ˈdʒʌmp stɑːt/ | JUMP-start | B2
+= verb | L | start a car with another battery | To start a car using power from another car's battery. | دوسری بیٹری سے گاڑی سٹارٹ کرنا | Could you help me jump-start the car? | two cars nose to nose joined by red and black cables
+= verb | F | make something begin quickly | To give new energy to something slow. | تیزی سے آگے بڑھانا | A short course helped to jump-start her career. | young woman shaking hands happily at a new office job
+i The figurative sense is common in the news: "jump-start the economy". It suggests a quick push from outside.
+c jump-start a car; need a jump-start; jump-start the economy; jump-start your career
+p jump-start + thing; give someone a jump-start
+t "Give me a self" or "push start" are not the same: a "push-start" is people pushing the car.
+a What could jump-start your English this month?
+s bump-start = by pushing the car, British
+# hazard lights | /ˈhæz.əd laɪts/ | HAZ-ud lytes | B2
+= noun | L | all indicators flashing | The orange lights at all four corners flashing together as a warning. | چاروں اشارے، ہیزرڈ لائٹس | Put your hazard lights on and get out on the left. | broken-down car at a roadside with orange lights flashing at dusk
+i They mean "I'm a danger here". Britons also flash them once or twice to say thank you to a driver behind.
+c put on your hazard lights; hazard lights flashing; turn off the hazard lights; use your hazard lights
+p plural: hazard lights are on
+t "Double indicator" → "hazard lights" or "hazards". Do not use them for going straight at a junction, as some drivers do in Pakistan.
+a When do drivers in your country use hazard lights?
+s hazards = the short spoken form; four-ways = American informal
+# warning triangle | /ˈwɔː.nɪŋ ˌtraɪ.æŋ.ɡəl/ | WOR-ning try-ang-gul | B2
+= noun | L | red roadside sign | A red folding triangle you place behind a broken-down car. | خطرے کی تکون | We put the warning triangle fifty metres behind the car. | red reflective triangle standing on a road behind a stopped car
+i Many European countries require one in the car by law, so hire cars there have one. In Britain do not use it on a motorway.
+c put out a warning triangle; a red warning triangle; carry a warning triangle; a folding warning triangle
+p countable: a warning triangle
+t Drivers in Pakistan may use bricks or branches; abroad that is dangerous and may be illegal.
+a What do you keep in your car for emergencies?
+# recovery truck | /rɪˈkʌv.ər.i trʌk/ | ri-KUV-uh-ree truk | B2
+= noun | L | lorry that carries broken cars | A lorry that lifts and takes away broken-down cars. | خراب گاڑی اٹھانے والا ٹرک | The recovery truck took two hours to arrive. | flatbed truck with a broken car being pulled onto it
+i If you have breakdown cover it is free; if not, ask the price before they lift the car.
+c call a recovery truck; wait for the recovery truck; a recovery truck driver; send a recovery truck
+p countable: a recovery truck
+t "Lifter" is the Pakistani word → "recovery truck" (UK) or "tow truck" (US).
+a Tell a story about a time you waited for help on the road.
+s tow truck = American and Australian word
+# skid | /skɪd/ | SKID | B2
+= verb | L | slide out of control | To slide on a road without being able to stop or steer. | پھسلنا، گاڑی کا پھسل جانا | We skidded on the ice and hit a post. | car sliding sideways on a wet road with spray flying
+i It says the driver lost control, not always that they drove badly. "Skid marks" are the black lines left on the road.
+c skid on ice; skid off the road; skid to a halt; skid marks; go into a skid
+p skid on/off/into + noun. Past: skidded
+t "The car slipped" → "The car skidded." People slip; vehicles skid.
+a What should a driver do when a car starts to skid?
+s slide = general, gentle or on purpose; slip = a person losing their footing
+# seize up | /ˌsiːz ˈʌp/ | seez UP | B2
+= phrasal verb | L | stop moving, of a machine | To suddenly stop working because parts are stuck. | جام ہو جانا | With no oil, the engine seized up. | mechanic examining a dirty stuck car engine on a workshop bench
+= phrasal verb | F | become too stiff to move | To become painful and hard to move. | اکڑ جانا | My back seized up after the long drive. | man standing beside his car holding his painful lower back
+i For engines it means a big bill. For bodies it is an ordinary, slightly funny complaint.
+c the engine seized up; my back seized up; completely seize up; brakes seize up
+p seize up, no object
+t "The engine got seized" → "The engine seized up." "Seize" rhymes with "cheese".
+a Has your back or neck ever seized up? What helped?
+s jam = one part gets stuck; freeze = computers and people in fear

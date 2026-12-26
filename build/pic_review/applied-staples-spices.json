@@ -1,0 +1,129 @@
+{
+ "img/w/lf-staples-spices-loaf_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-slice_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-slice_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-crust_0.jpg": {
+  "v": "redo",
+  "prompt": "thick golden brown crust on the cut end of a bread loaf, close-up of the hard outer layer"
+ },
+ "img/w/lf-staples-spices-wholemeal_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-flatbread_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-dough_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-flour_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-gram-flour_0.jpg": {
+  "v": "redo",
+  "prompt": "pale yellow fine gram flour heaped in a white bowl with dried chickpeas scattered around it, close-up"
+ },
+ "img/w/lf-staples-spices-yeast_0.jpg": {
+  "v": "redo",
+  "prompt": "small brown dry yeast granules in a wooden spoon beside a bowl of risen bubbly dough, close-up"
+ },
+ "img/w/lf-staples-spices-grain_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-rice_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-lentils_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-chickpea_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-kidney-bean_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-vermicelli_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-spice_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-spice_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-staples-spices-turmeric_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-cumin_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-fenugreek_0.jpg": {
+  "v": "redo",
+  "prompt": "small hard yellow-brown fenugreek seeds in a wooden spoon on a plain white table, close-up"
+ },
+ "img/w/lf-staples-spices-cardamom_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-cinnamon_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-saffron_0.jpg": {
+  "v": "redo",
+  "prompt": "small heap of thin dry dark red saffron threads on a white saucer, close-up from above"
+ },
+ "img/w/lf-staples-spices-ground_0.jpg": {
+  "v": "redo",
+  "prompt": "coffee beans on the left and fine ground brown coffee powder on the right, white table, close-up"
+ },
+ "img/w/lf-staples-spices-pinch_0.jpg": {
+  "v": "redo",
+  "prompt": "thumb and one finger holding a tiny amount of white salt above a small salt bowl, close-up"
+ },
+ "img/w/lf-staples-spices-pinch_1.jpg": {
+  "v": "redo",
+  "prompt": "fingers pinching the skin of a person's forearm hard, close-up, plain background"
+ },
+ "img/w/lf-staples-spices-ghee_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-oil_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-vinegar_0.jpg": {
+  "v": "redo",
+  "prompt": "clear glass bottle of brown vinegar with a cork beside a small dish of vinegar, white background"
+ },
+ "img/w/lf-staples-spices-pickle_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-pickle_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-raisin_0.jpg": {
+  "v": "redo",
+  "prompt": "small wrinkled brown raisins in a white bowl beside a bunch of fresh green grapes, close-up"
+ },
+ "img/w/lf-staples-spices-almond_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-staples-spices-stale_0.jpg": {
+  "v": "redo",
+  "prompt": "dry hard cracked old bread slice broken in two with many crumbs on a plate, close-up"
+ },
+ "img/w/lf-staples-spices-stale_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-staples-spices-mouldy_0.jpg": {
+  "v": "redo",
+  "prompt": "slice of white bread with fuzzy green and grey mould spots on it, on a plate, close-up from above"
+ },
+ "img/w/lf-staples-spices-gluten-free_0.jpg": {
+  "v": "drop"
+ },
+ "missing": []
+}

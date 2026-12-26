@@ -1,0 +1,125 @@
+{
+ "img/w/lf-supermarket-shopping-list_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-weekly-shop_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-groceries_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-trolley_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-basket_0.jpg": {
+  "v": "redo",
+  "prompt": "blue plastic shopping basket with two handles holding bread, milk and apples on a shop floor, close-up"
+ },
+ "img/w/lf-supermarket-aisle_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-shelf_0.jpg": {
+  "v": "redo",
+  "prompt": "single wooden wall shelf holding a few plain glass jars and bowls, front view, close-up"
+ },
+ "img/w/lf-supermarket-tin_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-jar_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-packet_0.jpg": {
+  "v": "redo",
+  "prompt": "one sealed plain paper packet of biscuits standing beside three round biscuits on a table, close-up"
+ },
+ "img/w/lf-supermarket-own-brand_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-out-of-stock_0.jpg": {
+  "v": "redo",
+  "prompt": "completely empty supermarket shelves with no products at all, long aisle, front view"
+ },
+ "img/w/lf-supermarket-offer_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-offer_1.jpg": {
+  "v": "redo",
+  "prompt": "smiling waitress holding out a tray of small cakes to a guest who reaches for one, medium shot"
+ },
+ "img/w/lf-supermarket-buy-one-get-one-free_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-discount_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-reduced_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-use-by-date_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-ingredients-label_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-suitable-for-vegetarians_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-frozen_0.jpg": {
+  "v": "redo",
+  "prompt": "frozen green peas covered with white frost and ice crystals in an open plain bag, close-up"
+ },
+ "img/w/lf-supermarket-toiletries_0.jpg": {
+  "v": "redo",
+  "prompt": "bar of soap, toothbrush, toothpaste tube, comb and plain shampoo bottle on a white bathroom shelf, front view"
+ },
+ "img/w/lf-supermarket-run-out-of_0.jpg": {
+  "v": "redo",
+  "prompt": "woman holding an empty glass milk bottle upside down over a cup, one last drop falling, close-up"
+ },
+ "img/w/lf-supermarket-stock-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-supermarket-checkout_0.jpg": {
+  "v": "redo",
+  "prompt": "supermarket checkout with groceries on a black moving belt, cashier sitting behind it, customer waiting, medium shot"
+ },
+ "img/w/lf-supermarket-till_0.jpg": {
+  "v": "redo",
+  "prompt": "open cash register drawer with banknotes and coins in separate compartments on a shop counter, close-up"
+ },
+ "img/w/lf-supermarket-till_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-cashier_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling cashier sitting at a supermarket till taking a banknote from a customer, front view, medium shot"
+ },
+ "img/w/lf-supermarket-self-checkout_0.jpg": {
+  "v": "redo",
+  "prompt": "shopper standing alone at a supermarket self-checkout machine passing a milk carton over the glass scanner, side view"
+ },
+ "img/w/lf-supermarket-scan_0.jpg": {
+  "v": "redo",
+  "prompt": "handheld barcode scanner with a red light beam pointed at a plain cardboard box, close-up"
+ },
+ "img/w/lf-supermarket-scan_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-supermarket-contactless_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a plain bank card just above a small black payment terminal, not touching, close-up"
+ },
+ "img/w/lf-supermarket-carrier-bag_0.jpg": {
+  "v": "redo",
+  "prompt": "person carrying one white plastic carrier bag full of groceries by its handles, close-up side view"
+ },
+ "img/w/lf-supermarket-receipt_0.jpg": {
+  "v": "redo",
+  "prompt": "long narrow white paper receipt curling out of a small till printer on a shop counter, close-up"
+ },
+ "img/w/lf-supermarket-refund_0.jpg": {
+  "v": "redo",
+  "prompt": "shop assistant handing banknotes back to a customer who has returned a pair of shoes in a box"
+ },
+ "missing": []
+}
