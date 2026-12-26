@@ -1,0 +1,1531 @@
+[
+ {
+  "id": "lf-pets-animals-pet",
+  "word": "pet",
+  "ipa": "/pet/",
+  "say": "PET",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "animal you keep at home",
+    "def": "An animal that you keep at home and look after for company.",
+    "ur": "پالتو جانور",
+    "ex": "Do you have any pets?",
+    "photo": "girl sitting on the floor hugging a small brown dog"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "touch an animal gently",
+    "def": "To move your hand gently over an animal.",
+    "ur": "پیار سے سہلانا",
+    "ex": "Can I pet your cat?",
+    "photo": "hand resting softly on the head of a calm grey cat"
+   }
+  ],
+  "implied": "For many British and American people a pet is truly a family member, with a birthday, a doctor and a place on the sofa. When one dies, \"I'm so sorry\" is the right reaction, never \"It was only a dog.\"",
+  "colls": [
+   "have a pet",
+   "a family pet",
+   "pet food",
+   "keep something as a pet"
+  ],
+  "pattern": "have/keep a pet",
+  "trap": "\"Domestic animal\" is for cows and goats too; \"pet\" is only the one kept for love. \"The teacher's pet\" is a pupil who is the teacher's favourite.",
+  "ask": "Did you have a pet as a child, or did you want one?",
+  "syn": [
+   {
+    "w": "stroke",
+    "diff": "the more usual British verb for touching an animal"
+   }
+  ],
+  "opp": [],
+  "link": "Please ask before you pet somebody else's pet."
+ },
+ {
+  "id": "lf-pets-animals-dog",
+  "word": "dog",
+  "ipa": "/dɒɡ/",
+  "say": "DOG",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "animal that barks",
+    "def": "A common animal kept as a pet or to guard a place.",
+    "ur": "کتا",
+    "ex": "Is your dog friendly?",
+    "photo": "golden dog running across a park with a ball in its mouth"
+   }
+  ],
+  "implied": "In Britain and America dogs go everywhere, even into cafes. If you are afraid or avoid dogs before prayer, say simply \"I'm a bit nervous around dogs\" and people will hold theirs back at once.",
+  "colls": [
+   "walk the dog",
+   "a guard dog",
+   "a stray dog",
+   "feed the dog"
+  ],
+  "pattern": "a dog; \"he\" or \"she\" if the owner says so",
+  "trap": "Calling a person \"a dog\" (kutta) is a heavy insult in Urdu, and in English it is also rude, but \"You lucky dog!\" is friendly.",
+  "ask": "How do people in your area feel about dogs?",
+  "syn": [
+   {
+    "w": "puppy",
+    "diff": "a young dog"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-puppy",
+  "word": "puppy",
+  "ipa": "/ˈpʌp.i/",
+  "say": "PUP-ee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "young dog",
+    "def": "A dog that is still a baby.",
+    "ur": "کتے کا بچہ، پلا",
+    "ex": "They're bringing the puppy home tomorrow.",
+    "photo": "tiny brown baby dog asleep in a blanket-lined basket"
+   }
+  ],
+  "implied": "The word melts hearts: \"puppy eyes\" are the sad, begging look of someone who wants something. \"Puppy love\" is a teenager's first romance.",
+  "colls": [
+   "a new puppy",
+   "train a puppy",
+   "puppy eyes",
+   "a litter of puppies"
+  ],
+  "pattern": "a puppy; plural: puppies",
+  "trap": "\"Dog's baby\" → \"puppy\". The pattern: dog–puppy, cat–kitten, cow–calf, sheep–lamb, hen–chick.",
+  "ask": "Would you like to look after a puppy for a week? Why or why not?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-kitten",
+  "word": "kitten",
+  "ipa": "/ˈkɪt.ən/",
+  "say": "KIT-un",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "young cat",
+    "def": "A cat that is still a baby.",
+    "ur": "بلی کا بچہ، بلونگڑا",
+    "ex": "A kitten followed me home from the shop.",
+    "photo": "small grey baby cat playing with a ball of red wool"
+   }
+  ],
+  "implied": "Soft and playful. \"I nearly had kittens\" (British, informal) means I was extremely worried or shocked.",
+  "colls": [
+   "a tiny kitten",
+   "a litter of kittens",
+   "a playful kitten",
+   "adopt a kitten"
+  ],
+  "pattern": "a kitten",
+  "trap": "\"Cat's child\" → \"kitten\". Say the \"t\" lightly: many speakers almost swallow it.",
+  "ask": "What would you do if a kitten followed you home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-parrot",
+  "word": "parrot",
+  "ipa": "/ˈpær.ət/",
+  "say": "PARR-ut",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "colourful bird that can copy speech",
+    "def": "A bright bird with a curved beak that can copy human words.",
+    "ur": "طوطا",
+    "ex": "Our parrot says \"salaam\" to every visitor.",
+    "photo": "bright green bird with a red beak on a wooden perch"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "repeat without understanding",
+    "def": "To repeat someone's words without thinking about them.",
+    "ur": "رٹے رٹائے الفاظ دہرانا",
+    "ex": "Don't just parrot the textbook, explain it yourself."
+   }
+  ],
+  "implied": "The verb is a criticism of learning by heart (ratta). In an exam, examiners notice parroted answers and lower the score.",
+  "colls": [
+   "a talking parrot",
+   "keep a parrot",
+   "teach a parrot to talk",
+   "parrot someone's words"
+  ],
+  "pattern": "parrot something",
+  "trap": "\"Do ratta\" → \"learn by heart\" (neutral) or \"parrot\" (critical).",
+  "ask": "When is learning by heart useful, and when is it just parroting?",
+  "syn": [],
+  "opp": [],
+  "link": "Our parrot parrots everything my grandmother says on the phone."
+ },
+ {
+  "id": "lf-pets-animals-goldfish",
+  "word": "goldfish",
+  "ipa": "/ˈɡəʊld.fɪʃ/",
+  "say": "GOHLD-fish",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small orange fish kept as a pet",
+    "def": "A small orange fish kept in a glass bowl or pond.",
+    "ur": "سنہری مچھلی",
+    "ex": "The kids won a goldfish at the fair.",
+    "photo": "small orange fish swimming in a round glass bowl by a window"
+   }
+  ],
+  "implied": "A \"memory like a goldfish\" is a joke about someone who forgets everything at once.",
+  "colls": [
+   "a goldfish bowl",
+   "feed the goldfish",
+   "keep a goldfish",
+   "a memory like a goldfish"
+  ],
+  "pattern": "plural: goldfish (no change)",
+  "trap": "\"Two goldfishes\" → \"two goldfish\".",
+  "ask": "Would you call a fish a real pet? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-goat",
+  "word": "goat",
+  "ipa": "/ɡəʊt/",
+  "say": "GOHT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "farm animal with horns",
+    "def": "An animal with horns and a short beard, kept for milk and meat.",
+    "ur": "بکرا، بکری",
+    "ex": "We kept a goat on the roof before Eid.",
+    "photo": "white and brown animal with horns eating leaves near a gate"
+   }
+  ],
+  "implied": "For foreigners a goat in a city flat is a wonderful story. Explain it: \"We buy an animal for Eid, look after it for some days, and share the meat with neighbours and the poor.\"",
+  "colls": [
+   "a herd of goats",
+   "goat's milk",
+   "keep goats",
+   "a goat's cheese salad"
+  ],
+  "pattern": "a goat; a herd OF goats",
+  "trap": "Letters matter: \"goat\" is GOHT, \"got\" is short. In slang \"the GOAT\" (capital letters) means the Greatest Of All Time, a high compliment.",
+  "ask": "Tell a foreign friend about buying an animal for Eid.",
+  "syn": [
+   {
+    "w": "sheep",
+    "diff": "has wool; its meat is lamb (young) or mutton (older)"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-cattle",
+  "word": "cattle",
+  "ipa": "/ˈkæt.əl/",
+  "say": "KAT-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cows and bulls",
+    "def": "Cows, bulls and buffaloes kept on a farm.",
+    "ur": "مویشی، گائے بھینسیں",
+    "ex": "The cattle were standing in the river to keep cool.",
+    "photo": "group of brown cows walking slowly along a dusty village road"
+   }
+  ],
+  "implied": "Being treated \"like cattle\" is a complaint about crowded buses and rude officials.",
+  "colls": [
+   "a herd of cattle",
+   "cattle market",
+   "feed the cattle",
+   "graze cattle"
+  ],
+  "pattern": "plural verb: the cattle ARE; no \"a cattle\", no \"cattles\"",
+  "trap": "\"Cattles are standing\" → \"The cattle are standing\". For one: \"a cow\" or \"a bull\".",
+  "ask": "Have you ever been to a cattle market? What was it like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-feed",
+  "word": "feed",
+  "ipa": "/fiːd/",
+  "say": "FEED",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give food to",
+    "def": "To give food to an animal, a baby or a person.",
+    "ur": "کھلانا",
+    "ex": "Have you fed the cat?",
+    "photo": "child holding a handful of grain out to a white goat"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "list of posts on social media",
+    "def": "The list of new posts that you see on a social media page.",
+    "ur": "سوشل میڈیا کی فیڈ",
+    "ex": "My feed is full of cat videos."
+   }
+  ],
+  "implied": "Feeding a neighbour's pet for a weekend is a classic favour. In zoos and parks, feeding the animals usually harms them, and people will stop you.",
+  "colls": [
+   "feed the cat",
+   "feed the birds",
+   "animal feed",
+   "feed the baby"
+  ],
+  "pattern": "feed an animal; feed something TO an animal; past: fed",
+  "trap": "\"Give food to the cat\" is fine; \"I feeded\" → \"I fed\". \"I'm fed up\" is different: annoyed and tired of something.",
+  "ask": "Who feeds the animals in your home or street?",
+  "syn": [],
+  "opp": [],
+  "link": "I fed the cat, took a photo and put it in my feed."
+ },
+ {
+  "id": "lf-pets-animals-walk-the-dog",
+  "word": "walk the dog",
+  "ipa": "/ˌwɔːk ðə ˈdɒɡ/",
+  "say": "wawk thuh DOG",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take a dog outside for exercise",
+    "def": "To take a dog out for a walk.",
+    "ur": "کتے کو سیر کروانا",
+    "ex": "I walk the dog before breakfast.",
+    "photo": "person with a lead strolling through a park with a small white dog"
+   }
+  ],
+  "implied": "Dog walkers greet one another and even strangers, so in Britain it is the easiest way to meet neighbours. People know the dog's name long before the owner's.",
+  "colls": [
+   "walk the dog twice a day",
+   "a dog walker",
+   "take the dog for a walk",
+   "a long walk"
+  ],
+  "pattern": "walk the dog / take the dog for a walk",
+  "trap": "\"Make the dog walk\" sounds like force → \"walk the dog\".",
+  "ask": "What would be difficult about walking a dog in your city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-lead",
+  "word": "lead",
+  "ipa": "/liːd/",
+  "say": "LEED",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rope for controlling a dog",
+    "def": "A long strap fixed to a dog's collar so that you can control it.",
+    "ur": "کتے کی رسی، پٹا",
+    "ex": "Keep your dog on a lead near the road.",
+    "photo": "leather strap in a hand stretching to a dog's neck"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go in front and guide",
+    "def": "To go in front and show the way.",
+    "ur": "آگے چل کر راستہ دکھانا",
+    "ex": "She led us through the crowd to the gate.",
+    "photo": "guide walking ahead of a group of walkers up a hill path"
+   }
+  ],
+  "implied": "\"Please keep your dog on a lead\" is normal to ask, especially near children, but smile when you ask, because owners are sensitive.",
+  "colls": [
+   "on a lead",
+   "off the lead",
+   "a dog lead",
+   "lead the way"
+  ],
+  "pattern": "ON a lead; lead someone TO a place; past: led",
+  "trap": "This noun and verb sound like \"need\". The metal \"lead\" is spelt the same but sounds like \"bed\".",
+  "ask": "Should dogs always be on a lead in parks? Why?",
+  "syn": [
+   {
+    "w": "leash",
+    "diff": "the American word for the strap"
+   }
+  ],
+  "opp": [],
+  "link": "The dog led me home, pulling hard on his lead."
+ },
+ {
+  "id": "lf-pets-animals-bark",
+  "word": "bark",
+  "ipa": "/bɑːk/",
+  "say": "BAHK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a loud dog noise",
+    "def": "Of a dog: to make its loud, short sound.",
+    "ur": "بھونکنا",
+    "ex": "He barks at the postman every morning.",
+    "photo": "brown dog with open mouth standing alert behind a garden gate"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "shout rudely",
+    "def": "To give an order in a loud, angry voice.",
+    "ur": "کرخت آواز میں حکم دینا",
+    "ex": "\"Sit down!\" barked the officer."
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "outer cover of a tree",
+    "def": "The hard outer covering of a tree.",
+    "ur": "درخت کی چھال",
+    "ex": "The goat ate the bark off our tree.",
+    "photo": "rough brown surface of an old tree trunk in close view"
+   }
+  ],
+  "implied": "\"His bark is worse than his bite\": he sounds angry, but he is harmless. \"Barking up the wrong tree\" means blaming or asking the wrong person.",
+  "colls": [
+   "bark at strangers",
+   "a loud bark",
+   "stop barking",
+   "tree bark"
+  ],
+  "pattern": "bark AT someone",
+  "trap": "\"The dog is shouting\" → \"The dog's barking\". Cats \"miaow\", birds \"sing\" and cows \"moo\".",
+  "ask": "What do you do when a dog barks at you in the street?",
+  "syn": [],
+  "opp": [],
+  "link": "The dog barked at the goat that was eating the bark."
+ },
+ {
+  "id": "lf-pets-animals-bite",
+  "word": "bite",
+  "ipa": "/baɪt/",
+  "say": "BYT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "attack with the teeth",
+    "def": "Of an animal or insect: to hurt someone with its teeth or mouth.",
+    "ur": "کاٹنا (دانتوں سے)",
+    "ex": "Don't worry, he doesn't bite.",
+    "photo": "puppy holding a finger gently between its small teeth"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "wound from an animal or insect",
+    "def": "A wound or mark made by an animal's teeth or by an insect.",
+    "ur": "کاٹنے کا نشان",
+    "ex": "I'm covered in mosquito bites.",
+    "photo": "arm with several small red swollen marks in close view"
+   }
+  ],
+  "implied": "\"Shall we grab a bite?\" is a relaxed invitation to eat something. \"I don't bite!\" encourages a shy person to come and speak.",
+  "colls": [
+   "a dog bite",
+   "bite your nails",
+   "an insect bite",
+   "grab a bite to eat"
+  ],
+  "pattern": "bite someone; past: bit, have bitten",
+  "trap": "\"A dog cut me\" → \"A dog bit me\". \"I was bite\" → \"I was bitten\".",
+  "ask": "Have you ever been bitten by an animal? What happened?",
+  "syn": [],
+  "opp": [],
+  "link": "The dog bit the postman, but the bite was not deep."
+ },
+ {
+  "id": "lf-pets-animals-scratch",
+  "word": "scratch",
+  "ipa": "/skrætʃ/",
+  "say": "SKRACH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hurt or damage with claws",
+    "def": "Of an animal: to cut skin or cloth with its claws.",
+    "ur": "کھرچنا، خراش ڈالنا",
+    "ex": "The cat scratched me when I picked her up.",
+    "photo": "cat pulling its claws along the arm of a fabric sofa"
+   }
+  ],
+  "implied": "Rub a dog behind the ears and you make a friend. \"You scratch my back and I'll scratch yours\" means exchanging favours, sometimes not quite honestly.",
+  "colls": [
+   "scratch the sofa",
+   "scratch behind the ears",
+   "a nasty scratch",
+   "scratch your head"
+  ],
+  "pattern": "scratch something",
+  "trap": "\"The cat has put nails on me\" → \"The cat scratched me\". Do not scratch your body in public in formal company.",
+  "ask": "How would you stop a cat from scratching the furniture?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-paw",
+  "word": "paw",
+  "ipa": "/pɔː/",
+  "say": "PAW",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "animal's foot",
+    "def": "The foot of an animal such as a cat or dog.",
+    "ur": "پنجہ",
+    "ex": "He gives you his paw if you say hello.",
+    "photo": "dog lifting one front foot into a person's open hand"
+   }
+  ],
+  "implied": "\"Get your paws off!\" is a joking way to tell someone not to touch your food.",
+  "colls": [
+   "a front paw",
+   "muddy paws",
+   "give a paw",
+   "paw prints"
+  ],
+  "pattern": "a paw",
+  "trap": "\"The dog's hand\" or \"foot\" → \"paw\". Cows and horses have \"hooves\"; birds have \"claws\".",
+  "ask": "What tricks have you seen a clever animal do?",
+  "syn": [
+   {
+    "w": "claw",
+    "diff": "the sharp nail on an animal's foot"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-tail",
+  "word": "tail",
+  "ipa": "/teɪl/",
+  "say": "TAYL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long part at the end of an animal",
+    "def": "The long part at the back end of an animal's body.",
+    "ur": "دُم",
+    "ex": "The dog wags his tail when he hears my car.",
+    "photo": "happy dog standing at a door with its tail in motion"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "side of a coin without the head",
+    "def": "The side of a coin that does not show a head.",
+    "ur": "سکے کا دوسرا رخ، ٹیل",
+    "ex": "Heads or tails?"
+   }
+  ],
+  "implied": "A wagging tail on a dog usually means happy; a moving tail on a cat means \"leave me alone\". Mixing them up ends in scratches.",
+  "colls": [
+   "wag its tail",
+   "a long tail",
+   "heads or tails",
+   "a bushy tail"
+  ],
+  "pattern": "a tail; heads or tails (always -s)",
+  "trap": "\"Tail\" and \"tale\" (story) sound the same; \"a fairy tale\" is a story.",
+  "ask": "How can you tell from an animal's body that it is happy or angry?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-fur",
+  "word": "fur",
+  "ipa": "/fɜːr/",
+  "say": "FUR",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "soft thick hair of an animal",
+    "def": "The soft, thick hair that covers an animal's body.",
+    "ur": "نرم بال، سمور",
+    "ex": "Her fur's got so long, she needs a cut.",
+    "photo": "close view of a child's fingers deep in thick white cat hair"
+   }
+  ],
+  "implied": "Real fur coats are disliked by many people abroad, so \"It's fake\" is a common and slightly proud answer.",
+  "colls": [
+   "soft fur",
+   "cat fur on the sofa",
+   "a fur coat",
+   "fake fur"
+  ],
+  "pattern": "uncountable: some fur",
+  "trap": "It rhymes with \"her\", not with \"fair\". \"The cat's hairs are long\" → \"The cat's got long fur\".",
+  "ask": "How do you feel about clothes made of real fur?",
+  "syn": [
+   {
+    "w": "wool",
+    "diff": "on sheep"
+   },
+   {
+    "w": "feathers",
+    "diff": "on birds"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-vet",
+  "word": "vet",
+  "ipa": "/vet/",
+  "say": "VET",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "doctor for animals",
+    "def": "A doctor who treats sick or injured animals.",
+    "ur": "جانوروں کا ڈاکٹر",
+    "ex": "We took the cat to the vet for her injections.",
+    "photo": "woman in a white coat listening to a puppy with a stethoscope"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "check carefully before accepting",
+    "def": "To check a person or thing carefully before accepting them.",
+    "ur": "اچھی طرح جانچنا",
+    "ex": "All the drivers are carefully vetted."
+   }
+  ],
+  "implied": "Vet's bills are high abroad, so owners buy pet insurance, which sounds funny to many Pakistanis but saves them thousands.",
+  "colls": [
+   "take the dog to the vet",
+   "a vet's bill",
+   "see the vet",
+   "call the vet"
+  ],
+  "pattern": "take an animal TO the vet",
+  "trap": "\"Animal doctor\" is understood, but the word is \"vet\" (from \"veterinary surgeon\"). Say a real \"v\" with your teeth on your lip: \"vet\", not \"wet\".",
+  "ask": "When should an animal be taken to the vet?",
+  "syn": [],
+  "opp": [],
+  "link": "Before I chose a vet for my cat, I vetted three of them."
+ },
+ {
+  "id": "lf-pets-animals-vaccinate",
+  "word": "vaccinate",
+  "ipa": "/ˈvæk.sɪ.neɪt/",
+  "say": "VAK-si-nayt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give an injection against disease",
+    "def": "To give a person or animal an injection that protects against a disease.",
+    "ur": "ٹیکا لگانا",
+    "ex": "Has your dog been vaccinated against rabies?",
+    "photo": "vet giving a small injection to a calm brown dog on a table"
+   }
+  ],
+  "implied": "After any bite the first question is whether the animal was vaccinated. In everyday speech people say \"Has he had his jabs?\" (British) or \"shots\" (American).",
+  "colls": [
+   "vaccinate against rabies",
+   "fully vaccinated",
+   "get vaccinated",
+   "vaccinate your pet"
+  ],
+  "pattern": "vaccinate someone AGAINST something; often passive",
+  "trap": "\"Do the vaccine to the dog\" → \"have the dog vaccinated\".",
+  "ask": "What should a person do after being bitten by a stray dog?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "vaccination",
+    "pos": "noun",
+    "ex": "The vaccination only takes a minute."
+   }
+  ]
+ },
+ {
+  "id": "lf-pets-animals-stray",
+  "word": "stray",
+  "ipa": "/streɪ/",
+  "say": "STRAY",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without a home or owner",
+    "def": "Of an animal: living on the streets without an owner.",
+    "ur": "آوارہ",
+    "ex": "We feed a couple of stray cats.",
+    "photo": "thin orange cat sitting alone beside a rubbish bin in an alley"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move away from the right place",
+    "def": "To move away from where you should be.",
+    "ur": "راستے سے بھٹکنا",
+    "ex": "Don't stray too far from the group.",
+    "photo": "small lamb standing far from its flock on an open hillside"
+   }
+  ],
+  "implied": "In Britain and America a stray is quickly reported and taken to a \"shelter\"; streets full of dogs surprise visitors in South Asia.",
+  "colls": [
+   "a stray dog",
+   "stray cats",
+   "stray from the path",
+   "take in a stray"
+  ],
+  "pattern": "stray + animal; stray FROM something",
+  "trap": "\"Awara dog\" or \"street dog\" → \"a stray\". \"Street dog\" is understood, but it sounds like a kind of dog.",
+  "ask": "How should a city deal with stray dogs in a kind way?",
+  "syn": [],
+  "opp": [],
+  "link": "The stray dog never strays far from the butcher's shop."
+ },
+ {
+  "id": "lf-pets-animals-adopt",
+  "word": "adopt",
+  "ipa": "/əˈdɒpt/",
+  "say": "uh-DOPT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take in legally as your own",
+    "def": "To take a child or an animal without a home into your family.",
+    "ur": "گود لینا، اپنانا",
+    "ex": "We adopted her from a shelter.",
+    "photo": "family kneeling to meet a shy dog at an animal shelter"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "start to use an idea",
+    "def": "To start using a new idea or method.",
+    "ur": "اختیار کرنا",
+    "ex": "The school adopted a new system."
+   }
+  ],
+  "implied": "\"Adopt, don't shop\" is a popular idea: take an animal from a shelter instead of buying one. Many owners are proud of saying \"She's a rescue.\"",
+  "colls": [
+   "adopt a cat",
+   "an adopted child",
+   "adopt a plan",
+   "adopt from a shelter"
+  ],
+  "pattern": "adopt someone/something; adopt FROM",
+  "trap": "\"Adopt\" and \"adapt\" (change to fit) are different: \"adopt a dog\", \"adapt to the weather\".",
+  "ask": "Would you adopt an old animal that nobody wants?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-breed",
+  "word": "breed",
+  "ipa": "/briːd/",
+  "say": "BREED",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "type of dog, horse and so on",
+    "def": "A particular type of an animal, such as a dog or cow.",
+    "ur": "نسل",
+    "ex": "What breed is he?",
+    "photo": "three very different dogs sitting side by side on green grass"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "have or produce young",
+    "def": "To produce young animals.",
+    "ur": "نسل بڑھانا، بچے دینا",
+    "ex": "Rabbits breed very fast.",
+    "photo": "mother rabbit in straw with a row of tiny babies beside her"
+   }
+  ],
+  "implied": "\"What breed is she?\" is the perfect question for a dog owner. If the answer is \"a mix\" or \"a mongrel\", say \"She's gorgeous\", because owners are just as proud.",
+  "colls": [
+   "a rare breed",
+   "what breed",
+   "breed horses",
+   "a mixed breed"
+  ],
+  "pattern": "a breed OF dog (singular)",
+  "trap": "\"What is the race of your dog?\" → \"What breed is your dog?\" \"Race\" is for people or for running.",
+  "ask": "Which breeds of animal is your region famous for?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-tame",
+  "word": "tame",
+  "ipa": "/teɪm/",
+  "say": "TAYM",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not wild or afraid of people",
+    "def": "Of an animal: not wild; used to people.",
+    "ur": "سدھایا ہوا، پالتو",
+    "ex": "The pigeons are so tame that they eat from your hand.",
+    "photo": "bird calmly eating seeds from an old man's open palm"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "not exciting",
+    "def": "Boring and safe.",
+    "ur": "پھیکا، بے مزہ",
+    "ex": "The party was pretty tame."
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a wild animal calm",
+    "def": "To train a wild animal to be calm with people.",
+    "ur": "سدھانا",
+    "ex": "Nobody could tame that horse.",
+    "photo": "trainer calming a rearing black horse on a long rope"
+   }
+  ],
+  "implied": "About jokes or parties it is a mild insult: nothing happened that you could tell anyone about.",
+  "colls": [
+   "a tame bird",
+   "tame a horse",
+   "fairly tame",
+   "a tame ending"
+  ],
+  "pattern": "tame; tame something",
+  "trap": "\"The cat is pet now\" → \"The cat's quite tame now\". \"Pet\" is not an adjective for behaviour.",
+  "ask": "Which wild animal do you think could never be tamed?",
+  "syn": [],
+  "opp": [
+   "wild"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-wild",
+  "word": "wild",
+  "ipa": "/waɪld/",
+  "say": "WYLD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "living freely in nature",
+    "def": "Living or growing in nature, without human control.",
+    "ur": "جنگلی",
+    "ex": "We saw wild monkeys on the road to Murree.",
+    "photo": "monkeys sitting on a stone wall beside a misty mountain road"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "very excited or out of control",
+    "def": "Very excited, or without control.",
+    "ur": "بے قابو، پُرجوش",
+    "ex": "The crowd went wild when he scored.",
+    "photo": "football fans jumping and screaming with arms high in a packed stadium"
+   }
+  ],
+  "implied": "Usually positive about nature and concerts. \"I'm not wild about it\" is a polite British way to say \"I don't like it\".",
+  "colls": [
+   "wild animals",
+   "a wild bird",
+   "go wild",
+   "wild flowers"
+  ],
+  "pattern": "wild + noun; not wild ABOUT something",
+  "trap": "\"Jungle animals\" → \"wild animals\". A jungle is one kind of place; wild animals live everywhere.",
+  "ask": "Which wild animals live near your city?",
+  "syn": [],
+  "opp": [
+   "tame"
+  ],
+  "link": "The children went wild when they saw a wild deer."
+ },
+ {
+  "id": "lf-pets-animals-cage",
+  "word": "cage",
+  "ipa": "/keɪdʒ/",
+  "say": "KAYJ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "box with bars for animals",
+    "def": "A box or room made of metal bars in which animals are kept.",
+    "ur": "پنجرہ",
+    "ex": "I don't like seeing birds in a cage.",
+    "photo": "small yellow bird sitting behind thin metal bars near a window"
+   }
+  ],
+  "implied": "Many people abroad feel strongly against caging birds, so expect a debate if you show yours with pride.",
+  "colls": [
+   "a bird cage",
+   "in a cage",
+   "open the cage",
+   "a cage door"
+  ],
+  "pattern": "IN a cage",
+  "trap": "The end is a \"j\" sound: \"KAYJ\", not \"kase\" (case).",
+  "ask": "Is it right to keep animals in cages, for example in zoos?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-nest",
+  "word": "nest",
+  "ipa": "/nest/",
+  "say": "NEST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "home that a bird builds",
+    "def": "A home that birds build for their eggs.",
+    "ur": "گھونسلا",
+    "ex": "There's a nest on our air conditioner.",
+    "photo": "small round home of twigs with three blue eggs inside"
+   }
+  ],
+  "implied": "\"An empty nest\" is a home after the children have grown up and left; parents then say, half joking, \"We're empty nesters.\"",
+  "colls": [
+   "build a nest",
+   "a bird's nest",
+   "an empty nest",
+   "leave the nest"
+  ],
+  "pattern": "IN a nest",
+  "trap": "\"Bird's house\" → \"nest\".",
+  "ask": "How do parents in your culture feel when the nest becomes empty?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-insect",
+  "word": "insect",
+  "ipa": "/ˈɪn.sekt/",
+  "say": "IN-sekt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small animal with six legs",
+    "def": "A small creature with six legs, such as an ant or a fly.",
+    "ur": "کیڑا",
+    "ex": "Something bit me, some kind of insect.",
+    "photo": "shiny green beetle with six legs walking on a wide leaf"
+   }
+  ],
+  "implied": "In daily talk everyone says \"bug\" (American) or \"creepy-crawly\" (British, playful, for things that make you shiver).",
+  "colls": [
+   "an insect bite",
+   "a flying insect",
+   "insect spray",
+   "dead insects"
+  ],
+  "pattern": "an insect",
+  "trap": "\"Keera\" is used in Urdu for insects, worms and even snakes; English separates them: insect (six legs), worm (no legs), spider (eight legs).",
+  "ask": "Which insect do you dislike most?",
+  "syn": [
+   {
+    "w": "bug",
+    "diff": "informal, also for a computer error or a light illness"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-cockroach",
+  "word": "cockroach",
+  "ipa": "/ˈkɒk.rəʊtʃ/",
+  "say": "KOK-rohch",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "brown insect in dirty kitchens",
+    "def": "A large brown insect that lives in kitchens and drains.",
+    "ur": "لال بیگ، کاکروچ",
+    "ex": "A cockroach ran under the fridge.",
+    "photo": "brown shiny insect with long feelers on a white kitchen tile"
+   }
+  ],
+  "implied": "In a restaurant this word means disaster, so tell the staff quietly. In a rented flat, call the landlord, who may have to pay for treatment.",
+  "colls": [
+   "a dead cockroach",
+   "kill a cockroach",
+   "cockroach spray",
+   "get rid of cockroaches"
+  ],
+  "pattern": "a cockroach",
+  "trap": "It is not a sign of a dirty person in a hot climate; say \"They come up through the drains\".",
+  "ask": "How do people in your home react to a cockroach?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-sting",
+  "word": "sting",
+  "ipa": "/stɪŋ/",
+  "say": "STING",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hurt with a poisonous point",
+    "def": "Of an insect or plant: to hurt by putting a sharp point into the skin.",
+    "ur": "ڈنک مارنا",
+    "ex": "A bee stung me on the foot.",
+    "photo": "striped bee resting on the skin of a bare hand"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "feel a sharp burning pain",
+    "def": "To feel or cause a sudden burning pain.",
+    "ur": "جلن ہونا، چبھنا",
+    "ex": "This might sting a bit."
+   }
+  ],
+  "implied": "\"This might sting\" is what a nurse says before it certainly stings. A comment can sting too: it hurts because it is partly true.",
+  "colls": [
+   "a bee sting",
+   "get stung",
+   "sting a bit",
+   "a stinging pain"
+  ],
+  "pattern": "sting someone; past: stung; be/get stung BY something",
+  "trap": "Bees and wasps STING (tail); mosquitoes, dogs and snakes BITE (mouth). \"A bee bit me\" → \"A bee stung me\".",
+  "ask": "What do you do when somebody is stung by a bee?",
+  "syn": [],
+  "opp": [],
+  "link": "The cream stung more than the bee that had stung me."
+ },
+ {
+  "id": "lf-pets-animals-scared-of",
+  "word": "scared of",
+  "ipa": "/ˈskeəd əv/",
+  "say": "SKAIRD uv",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "afraid of",
+    "def": "Afraid of something or someone.",
+    "ur": "ڈرا ہوا، ڈرنے والا",
+    "ex": "My sister's scared of lizards.",
+    "photo": "girl standing on a chair and pointing at a small lizard"
+   }
+  ],
+  "implied": "Less serious than \"terrified\". Telling a dog owner \"I'm scared of dogs\" is not rude; it helps them to act.",
+  "colls": [
+   "scared of dogs",
+   "scared of the dark",
+   "scared to death",
+   "get scared"
+  ],
+  "pattern": "be scared OF + noun/-ing; scared TO + verb",
+  "trap": "\"I scare from dogs\" or \"I'm afraid from dogs\" → \"I'm scared of dogs\". And \"The dog is scary\" = it frightens people; \"The dog is scared\" = it feels fear.",
+  "ask": "Which animals are you scared of, and since when?",
+  "syn": [
+   {
+    "w": "afraid of",
+    "diff": "the same, a little more formal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-allergic-to",
+  "word": "allergic to",
+  "ipa": "/əˈlɜː.dʒɪk tə/",
+  "say": "uh-LUR-jik tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "becoming ill because of something",
+    "def": "Having a bad reaction, such as sneezing, when near something.",
+    "ur": "الرجی والا",
+    "ex": "I'm allergic to cats, they make me sneeze.",
+    "photo": "woman sneezing into a tissue while a fluffy cat sits nearby"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "strongly disliking (joking)",
+    "def": "Having a strong dislike of something.",
+    "ur": "سخت ناپسند کرنے والا",
+    "ex": "He's allergic to housework."
+   }
+  ],
+  "implied": "The perfect polite reason to keep a pet away from you, and one that nobody questions. Tell a host before you visit, not at the door.",
+  "colls": [
+   "allergic to cats",
+   "allergic to dust",
+   "mildly allergic",
+   "an allergic reaction"
+  ],
+  "pattern": "allergic TO something",
+  "trap": "\"I have allergy from cats\" → \"I'm allergic to cats\".",
+  "ask": "Are you or is anyone in your family allergic to something?",
+  "syn": [],
+  "opp": [],
+  "link": "My husband says he is allergic to the cat, but really he is only allergic to cleaning up after it.",
+  "family": [
+   {
+    "form": "allergy",
+    "pos": "noun",
+    "ex": "I've got a cat allergy."
+   }
+  ]
+ },
+ {
+  "id": "lf-pets-animals-can-i-stroke-him",
+  "word": "Can I stroke him?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to touch someone's pet",
+    "def": "You ask an owner if you may touch their animal.",
+    "ur": "کیا میں اسے پیار کر سکتا ہوں؟",
+    "ex": "\"Can I stroke him?\" \"Of course, he loves it. Just let him smell your hand first.\""
+   }
+  ],
+  "implied": "Always ask, and teach children to ask. Use \"he\" or \"she\", because \"it\" sounds cold to an owner.",
+  "colls": [
+   "What's his name?",
+   "How old is she?",
+   "Is he friendly?",
+   "She's gorgeous!"
+  ],
+  "pattern": "can I + verb; stroke (British) / pet (American)",
+  "trap": "\"Can I touch it?\" sounds as if the animal were dangerous → \"Can I stroke him?\"",
+  "ask": "You meet a neighbour with a new puppy. Ask three friendly questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-dont-worry-he-wont-hurt-you",
+  "word": "Don't worry, he won't hurt you.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "owner calms a nervous person",
+    "def": "The owner tells you that the animal is not dangerous.",
+    "ur": "گھبرائیں نہیں، یہ کچھ نہیں کہتا",
+    "ex": "\"Don't worry, he won't hurt you.\" \"I'm sure he's lovely, but could you hold him, please?\""
+   }
+  ],
+  "implied": "Owners always believe this. You have every right to ask again: \"I'm just not used to dogs\" keeps it friendly.",
+  "colls": [
+   "He's just being friendly.",
+   "He only wants to play.",
+   "Could you hold him, please?",
+   "I'm not used to dogs."
+  ],
+  "pattern": "won't + verb",
+  "trap": "\"He says nothing\" (kuch nahin kehta) → \"He won't hurt you\". In English a dog that \"says nothing\" is just quiet.",
+  "ask": "A big dog runs up to you in a park. Talk to its owner.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-im-a-bit-nervous-around-dogs",
+  "word": "I'm a bit nervous around dogs.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say politely that dogs worry you",
+    "def": "You explain that you do not feel safe near dogs.",
+    "ur": "مجھے کتوں سے ذرا گھبراہٹ ہوتی ہے",
+    "ex": "\"I'm a bit nervous around dogs.\" \"No problem, I'll put him in the other room.\""
+   }
+  ],
+  "implied": "Better than \"I hate dogs\" or \"Dogs are dirty\", which hurt the owner. You can add \"I didn't grow up with them.\"",
+  "colls": [
+   "I didn't grow up with them.",
+   "Would you mind putting him outside?",
+   "I've got to keep my clothes clean for prayer.",
+   "No offence!"
+  ],
+  "pattern": "nervous AROUND + animals/people",
+  "trap": "\"Dog is not allowed in my religion\" may sound like an attack → \"I try to keep my clothes clean for prayer, so I don't really touch dogs\".",
+  "ask": "You are invited to a home with two dogs. What do you say before the visit?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-whats-he-called",
+  "word": "What's he called?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask an animal's name",
+    "def": "You ask the name of someone's pet.",
+    "ur": "اس کا نام کیا ہے؟",
+    "ex": "\"What's he called?\" \"She, actually. This is Daisy.\""
+   }
+  ],
+  "implied": "If you guess wrong about he or she, just say \"Oh, sorry, Daisy!\" and move on. Nobody minds.",
+  "colls": [
+   "How old is she?",
+   "What breed is he?",
+   "Aww, she's lovely.",
+   "How long have you had him?"
+  ],
+  "pattern": "what + is + he/she + called?",
+  "trap": "\"How is he called?\" → \"What's he called?\" or \"What's his name?\"",
+  "ask": "Make small talk with a dog owner at a bus stop for one minute.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-could-you-feed-the-cat-while-were",
+  "word": "Could you feed the cat while we're away?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone to look after your pet",
+    "def": "You ask a neighbour to give your pet food during your trip.",
+    "ur": "ہم باہر ہوں تو بلی کو کھانا دے دیں گے؟",
+    "ex": "\"Could you feed the cat while we're away?\" \"Sure. Where do you keep the food?\""
+   }
+  ],
+  "implied": "Offer exact instructions and a small thank-you gift. People who refuse usually say that they have an allergy.",
+  "colls": [
+   "Twice a day is fine.",
+   "I'll leave you a key.",
+   "Ring me if there's a problem.",
+   "I'll bring you something back."
+  ],
+  "pattern": "while + present tense",
+  "trap": "\"In my absence kindly feed the cat\" is a school letter → \"Could you feed the cat while we're away?\"",
+  "ask": "Explain to a neighbour how to look after your pet or plants for a week.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-hes-not-eating-properly",
+  "word": "He's not eating properly.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell the vet what is wrong",
+    "def": "You describe a problem with your animal to the vet.",
+    "ur": "یہ ٹھیک سے کھا نہیں رہا",
+    "ex": "\"What seems to be the trouble?\" \"He's not eating properly, and he's been very quiet.\""
+   }
+  ],
+  "implied": "Vets speak about animals as they would about children, so it is normal to describe moods: \"She's not herself.\"",
+  "colls": [
+   "She's not herself.",
+   "He's been sick twice.",
+   "Since when?",
+   "Is it serious?"
+  ],
+  "pattern": "be + not + -ing + properly; has been + adjective + SINCE/FOR",
+  "trap": "\"He is not taking food since two days\" → \"He hasn't eaten for two days\".",
+  "ask": "Your cat is ill. Tell the vet what is wrong and since when.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-theres-a-lizard-on-the-wall",
+  "word": "There's a lizard on the wall!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "warn about a creature in the room",
+    "def": "You tell others that you have seen a small animal in the room.",
+    "ur": "دیوار پر چھپکلی ہے!",
+    "ex": "\"There's a lizard on the wall!\" \"Leave it, it eats the mosquitoes.\""
+   }
+  ],
+  "implied": "Visitors from cold countries may scream or be delighted: they have only seen geckos in zoos. \"It's harmless\" is the word they need.",
+  "colls": [
+   "It's harmless.",
+   "Get it out!",
+   "Where did it go?",
+   "Don't kill it."
+  ],
+  "pattern": "there's + a + noun + place",
+  "trap": "\"Lizard is there on the wall\" → \"There's a lizard on the wall\". Start with \"there's\" for something new.",
+  "ask": "A foreign guest sees a lizard in the bedroom. Calm them down.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-we-had-to-have-her-put-to",
+  "word": "We had to have her put to sleep.",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that a sick pet was gently killed",
+    "def": "You say that a vet ended the life of a very ill animal without pain.",
+    "ur": "بیمار جانور کو تکلیف سے نجات کے لیے مروانا پڑا",
+    "ex": "\"How's your old cat?\" \"We had to have her put to sleep last month.\" \"Oh, I'm so sorry.\""
+   }
+  ],
+  "implied": "A soft phrase for something very sad: never answer lightly or ask \"So will you buy a new one?\" Say \"I'm so sorry, she had a good life with you.\"",
+  "colls": [
+   "I'm so sorry.",
+   "She was fifteen.",
+   "It was the kindest thing.",
+   "The house feels empty."
+  ],
+  "pattern": "have + animal + put to sleep; also \"put down\"",
+  "trap": "It has nothing to do with bedtime. For a child say \"put her to bed\", never \"put her to sleep\" near the word \"vet\".",
+  "ask": "A colleague's dog has died. What do you say, and what do you avoid?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-im-more-of-a-cat-person",
+  "word": "I'm more of a cat person.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say which animal you prefer",
+    "def": "You say that you like cats more than dogs.",
+    "ur": "مجھے بلیاں زیادہ پسند ہیں",
+    "ex": "\"Do you like dogs?\" \"They're fine, but I'm more of a cat person.\""
+   }
+  ],
+  "implied": "A kind way to say no to dogs. The pattern works for everything: \"a tea person\", \"a morning person\", \"not really a party person\".",
+  "colls": [
+   "Are you a dog person or a cat person?",
+   "I like all animals.",
+   "Cats look after themselves.",
+   "Dogs are too much work."
+  ],
+  "pattern": "be (more of) a + noun + person",
+  "trap": "\"I am cat lover type\" → \"I'm a cat person\".",
+  "ask": "Are you a cat person, a dog person or neither? Explain with an example.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-pets-animals-is-he-friendly",
+  "word": "Is he friendly?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check that an animal is safe",
+    "def": "You ask an owner whether the animal is calm with strangers.",
+    "ur": "یہ کاٹتا تو نہیں؟",
+    "ex": "\"Is he friendly?\" \"Very! He's a bit jumpy with children, though.\""
+   }
+  ],
+  "implied": "It asks \"Will he bite?\" without insulting the pet. Listen for the word after \"very\": a \"though\" or \"but\" is the real answer.",
+  "colls": [
+   "Does he bite?",
+   "Is he good with children?",
+   "He's a bit jumpy.",
+   "Let him come to you."
+  ],
+  "pattern": "is he/she + adjective + WITH + people",
+  "trap": "\"Does it cut?\" → \"Does he bite?\" or, more kindly, \"Is he friendly?\"",
+  "ask": "Your child wants to run to a strange dog. What do you say to the child and to the owner?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

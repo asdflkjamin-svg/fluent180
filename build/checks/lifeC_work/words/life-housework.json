@@ -1,0 +1,1584 @@
+[
+ {
+  "id": "lf-housework-housework",
+  "word": "housework",
+  "ipa": "/ˈhaʊs.wɜːk/",
+  "say": "HOWSS-wurk",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cleaning and other jobs at home",
+    "def": "The regular work of keeping a home clean and tidy.",
+    "ur": "گھر کا کام کاج",
+    "ex": "We share the housework equally.",
+    "photo": "man vacuuming while a woman wipes the table in a bright living room"
+   }
+  ],
+  "implied": "Who does it is a sensitive subject. \"He helps with the housework\" can annoy people, because \"helps\" suggests it is really someone else's job.",
+  "colls": [
+   "do the housework",
+   "share the housework",
+   "hate housework",
+   "a bit of housework"
+  ],
+  "pattern": "do (the) housework (uncountable, never \"a housework\")",
+  "trap": "\"I have many houseworks\" → \"I've got a lot of housework to do\". Homework is from school; housework is cleaning.",
+  "ask": "Who does most of the housework in your home, and is it fair?",
+  "syn": [
+   {
+    "w": "chores",
+    "diff": "the separate small jobs, countable: \"three chores\""
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-chore",
+  "word": "chore",
+  "ipa": "/tʃɔːr/",
+  "say": "CHOR",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "regular small job at home",
+    "def": "A small job that you have to do regularly at home.",
+    "ur": "گھر کا معمول کا کام",
+    "ex": "Taking out the bins is my least favourite chore.",
+    "photo": "teenager carrying a full rubbish bag out of the kitchen door"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something boring to do",
+    "def": "Something you must do that is dull and annoying.",
+    "ur": "بیزار کن کام",
+    "ex": "Filling in those forms was a real chore.",
+    "photo": "tired woman filling in a tall pile of papers at a desk"
+   }
+  ],
+  "implied": "The word already says \"I would rather not\", so nobody calls a job they enjoy a chore. Children in Britain and America often do chores for pocket money.",
+  "colls": [
+   "do the chores",
+   "household chores",
+   "a daily chore",
+   "a bit of a chore"
+  ],
+  "pattern": "do chores; it's a chore to + verb",
+  "trap": "\"Make the chores\" → \"do the chores\". DO goes with cleaning jobs; MAKE goes with the bed and food.",
+  "ask": "Which chore do you hate most, and which one do you not mind?",
+  "syn": [],
+  "opp": [],
+  "link": "Washing up is an easy chore, but persuading my brother to do it is a chore."
+ },
+ {
+  "id": "lf-housework-clean",
+  "word": "clean",
+  "ipa": "/kliːn/",
+  "say": "KLEEN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "remove dirt",
+    "def": "To make something free of dirt.",
+    "ur": "صاف کرنا",
+    "ex": "I clean the bathroom every Saturday.",
+    "photo": "gloved hand scrubbing a white bathroom basin with a yellow sponge"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not dirty",
+    "def": "With no dirt on it.",
+    "ur": "صاف ستھرا",
+    "ex": "Are your hands clean?",
+    "photo": "child holding up two freshly washed wet hands beside a basin"
+   }
+  ],
+  "implied": "Clean and tidy are different things: a room can be clean but messy, or tidy but dirty. A house-proud host apologises even when everything is perfect.",
+  "colls": [
+   "clean the windows",
+   "a clean plate",
+   "spotlessly clean",
+   "clean something off"
+  ],
+  "pattern": "clean something; clean something OFF/FROM a surface",
+  "trap": "\"Neat and clean\" is said constantly in Pakistan; elsewhere say \"clean and tidy\" or simply \"clean\".",
+  "ask": "What do you clean every day, and what do you clean only for guests?",
+  "syn": [
+   {
+    "w": "tidy",
+    "diff": "put things in their places"
+   },
+   {
+    "w": "wipe",
+    "diff": "clean with a cloth"
+   }
+  ],
+  "opp": [
+   "dirty"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "cleaner",
+    "pos": "noun",
+    "ex": "The cleaner comes to the office at six."
+   }
+  ]
+ },
+ {
+  "id": "lf-housework-tidy-up",
+  "word": "tidy up",
+  "ipa": "/ˌtaɪ.di ˈʌp/",
+  "say": "TY-dee UP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put things in their places",
+    "def": "To put things back where they belong so that a place looks neat.",
+    "ur": "چیزیں سمیٹنا، ترتیب سے رکھنا",
+    "ex": "Let's tidy up before your parents get here.",
+    "photo": "children putting toys into a box in a messy living room"
+   }
+  ],
+  "implied": "Parents say it all day long. Said to an adult flatmate it can sound like a parent talking, so \"Shall we have a quick tidy-up?\" is softer.",
+  "colls": [
+   "tidy up the kitchen",
+   "tidy up after yourself",
+   "tidy your room",
+   "a quick tidy-up"
+  ],
+  "pattern": "tidy up; tidy something up; tidy up AFTER someone",
+  "trap": "\"Set your room\" → \"Tidy your room\". \"Set the room\" is not used this way in English.",
+  "ask": "How often do you tidy up, and who makes the mess?",
+  "syn": [
+   {
+    "w": "clean up",
+    "diff": "the usual American choice; in Britain it also means removing dirt"
+   }
+  ],
+  "opp": [
+   "mess up"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-mess",
+  "word": "mess",
+  "ipa": "/mes/",
+  "say": "MESS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dirty or untidy state",
+    "def": "A situation where a place is dirty or everything is out of place.",
+    "ur": "گند، بکھری ہوئی چیزیں",
+    "ex": "Who made this mess?",
+    "photo": "kitchen worktop covered in spilt flour, dirty bowls and eggshells"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "situation full of problems",
+    "def": "A situation full of problems and confusion.",
+    "ur": "گڑبڑ، الجھا ہوا معاملہ",
+    "ex": "The paperwork was a complete mess."
+   }
+  ],
+  "implied": "\"Sorry about the mess\" is what nearly every host says at the door, even in a perfect house. The right answer is \"Don't be silly, it's lovely.\"",
+  "colls": [
+   "make a mess",
+   "clear up the mess",
+   "what a mess",
+   "in a mess"
+  ],
+  "pattern": "make a mess; be a mess / be in a mess",
+  "trap": "\"The house is messed\" → \"The house is a mess\". And \"mess\" for a hostel dining hall → \"canteen\" in ordinary English.",
+  "ask": "What makes the biggest mess in your kitchen?",
+  "syn": [],
+  "opp": [],
+  "link": "The builders left a mess in the kitchen, and their bill was a mess too.",
+  "family": [
+   {
+    "form": "messy",
+    "pos": "adjective",
+    "ex": "His room is always messy."
+   }
+  ]
+ },
+ {
+  "id": "lf-housework-sweep",
+  "word": "sweep",
+  "ipa": "/swiːp/",
+  "say": "SWEEP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "clean with a brush",
+    "def": "To clean a floor by pushing dirt together with a brush.",
+    "ur": "جھاڑو دینا",
+    "ex": "I sweep the kitchen floor after every meal.",
+    "photo": "woman pushing dust across a tiled floor with a long brush"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "win or move across completely",
+    "def": "To move or spread quickly across a place, or win everything.",
+    "ur": "تیزی سے پھیل جانا، سب جیت لینا",
+    "ex": "A new craze is sweeping the country."
+   }
+  ],
+  "implied": "Sweeping is dry and quick; if the floor is sticky, somebody will say \"It needs mopping\".",
+  "colls": [
+   "sweep the floor",
+   "sweep up the crumbs",
+   "sweep the leaves",
+   "sweep under the bed"
+  ],
+  "pattern": "sweep something; sweep something UP; past: swept",
+  "trap": "\"Give jharoo to the floor\" or \"broom the floor\" → \"sweep the floor\". The past is \"swept\", not \"sweeped\".",
+  "ask": "How often is the floor swept in your home, and by whom?",
+  "syn": [
+   {
+    "w": "brush",
+    "diff": "also used in Britain for a small area"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-broom",
+  "word": "broom",
+  "ipa": "/bruːm/",
+  "say": "BROOM",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long-handled brush for floors",
+    "def": "A brush with a long handle for sweeping floors.",
+    "ur": "لمبے ہینڈل والا جھاڑو",
+    "ex": "The broom is behind the kitchen door.",
+    "photo": "long-handled brush leaning on a wall beside a small heap of dust"
+   }
+  ],
+  "implied": "The short, soft South Asian jharoo is unknown abroad, so be ready to explain: \"a soft broom without a long handle\".",
+  "colls": [
+   "a kitchen broom",
+   "a broom and dustpan",
+   "a broom cupboard",
+   "sweep with a broom"
+  ],
+  "pattern": "sweep WITH a broom",
+  "trap": "The word rhymes with \"room\". \"Do the brooming\" → \"do the sweeping\".",
+  "ask": "What do you use to sweep the floor in your home?",
+  "syn": [
+   {
+    "w": "dustpan and brush",
+    "diff": "a small brush with a flat pan, for little amounts of dirt"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "hook": "\"A new broom sweeps clean\": a new manager changes everything."
+ },
+ {
+  "id": "lf-housework-mop",
+  "word": "mop",
+  "ipa": "/mɒp/",
+  "say": "MOP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "wash the floor with a wet mop",
+    "def": "To wash a floor with water using a long tool with a soft wet end.",
+    "ur": "پوچا لگانا",
+    "ex": "Mind out, I've just mopped the floor.",
+    "photo": "person pushing a wet floor cleaner across shiny kitchen tiles beside a bucket"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tool for washing floors",
+    "def": "A tool with a long handle and a soft end for washing floors.",
+    "ur": "پوچا",
+    "ex": "Wring the mop out before you use it.",
+    "photo": "floor-washing tool standing in a red bucket of soapy water"
+   }
+  ],
+  "implied": "\"I've just mopped the floor\" is not information; it means \"Do not walk there.\"",
+  "colls": [
+   "mop the floor",
+   "a mop and bucket",
+   "mop up the water",
+   "a wet mop"
+  ],
+  "pattern": "mop something; mop UP + liquid",
+  "trap": "\"Do pocha on the floor\" → \"mop the floor\". First you sweep, then you mop.",
+  "ask": "Which rooms in your home need mopping most often?",
+  "syn": [],
+  "opp": [],
+  "link": "I got the mop and mopped the whole hall."
+ },
+ {
+  "id": "lf-housework-bucket",
+  "word": "bucket",
+  "ipa": "/ˈbʌk.ɪt/",
+  "say": "BUK-it",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "container with a handle for water",
+    "def": "An open container with a handle, used for carrying water.",
+    "ur": "بالٹی",
+    "ex": "Fill the bucket with warm water.",
+    "photo": "blue plastic container with a handle filling under a running tap"
+   }
+  ],
+  "implied": "It is also in playful idioms: \"a bucket list\" is the things you want to do before you die (\"kick the bucket\" = die, humorous and never for a real loss).",
+  "colls": [
+   "a bucket of water",
+   "fill a bucket",
+   "a mop and bucket",
+   "a bucket list"
+  ],
+  "pattern": "a bucket OF water",
+  "trap": "\"Balti\" in Britain is a kind of curry, so do not ask for one to wash the floor.",
+  "ask": "What do you use a bucket for at home?",
+  "syn": [
+   {
+    "w": "pail",
+    "diff": "an older or American word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-hoover",
+  "word": "hoover",
+  "ipa": "/ˈhuː.vər/",
+  "say": "HOO-vur",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "clean with an electric suction machine",
+    "def": "To clean a carpet or floor with an electric machine that sucks up dirt.",
+    "ur": "ویکیوم کلینر سے صفائی کرنا",
+    "ex": "I'll hoover the stairs while you do the dishes.",
+    "photo": "man cleaning a living room carpet with an electric cleaning machine"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "electric machine for cleaning floors",
+    "def": "An electric machine that sucks up dust.",
+    "ur": "ویکیوم کلینر",
+    "ex": "The hoover's making a funny noise.",
+    "photo": "red electric floor cleaner with a long hose standing on a carpet"
+   }
+  ],
+  "implied": "British people say it for any brand. Hoovering early on Sunday morning or late at night annoys the neighbours downstairs.",
+  "colls": [
+   "hoover the carpet",
+   "do the hoovering",
+   "run the hoover round",
+   "the hoover bag"
+  ],
+  "pattern": "hoover something; do the hoovering",
+  "trap": "In America say \"vacuum\": many Americans do not use \"hoover\" as a verb.",
+  "ask": "Do you hoover, sweep or both? How often?",
+  "syn": [
+   {
+    "w": "vacuum",
+    "diff": "the same verb, understood everywhere and normal in America"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-dust",
+  "word": "dust",
+  "ipa": "/dʌst/",
+  "say": "DUST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dry dirt like powder",
+    "def": "Very small dry bits of dirt that settle on things.",
+    "ur": "گرد، دھول",
+    "ex": "The shelves were covered in dust.",
+    "photo": "sunlight showing a thick grey layer on an old wooden shelf"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "remove dust from surfaces",
+    "def": "To clean dry dirt off furniture with a soft cloth.",
+    "ur": "گرد جھاڑنا",
+    "ex": "Could you dust the shelves, please?",
+    "photo": "hand wiping a wooden shelf with a yellow cloth beside framed pictures"
+   }
+  ],
+  "implied": "One of the strange English verbs that means to take away the thing it names: to dust a table is to REMOVE the dust.",
+  "colls": [
+   "a layer of dust",
+   "dust the furniture",
+   "gather dust",
+   "a dust allergy"
+  ],
+  "pattern": "dust something; covered IN dust",
+  "trap": "\"Do the dusting of the sofa\" → \"dust the furniture\". And \"a dustbin\" is for rubbish, not for dust.",
+  "ask": "Why do some rooms get dusty faster than others?",
+  "syn": [],
+  "opp": [],
+  "link": "I dust every week, but by Friday the dust is back.",
+  "family": [
+   {
+    "form": "dusty",
+    "pos": "adjective",
+    "ex": "The books were old and dusty."
+   }
+  ]
+ },
+ {
+  "id": "lf-housework-wipe",
+  "word": "wipe",
+  "ipa": "/waɪp/",
+  "say": "WYP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "clean with a cloth or tissue",
+    "def": "To pass a cloth or tissue over something to clean or dry it.",
+    "ur": "پونچھنا",
+    "ex": "Wipe the table before you put the plates down.",
+    "photo": "hand passing a damp cloth over a wooden dining table"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small wet cloth you throw away",
+    "def": "A small wet piece of paper or cloth for cleaning, used once.",
+    "ur": "گیلا ٹشو",
+    "ex": "Have you got any baby wipes?",
+    "photo": "parent cleaning a toddler's messy face with a soft wet tissue"
+   }
+  ],
+  "implied": "\"Wipe your feet\" at the door means clean your shoes on the mat, a very common request in Britain where shoes often stay on.",
+  "colls": [
+   "wipe the table",
+   "wipe your feet",
+   "wipe down the worktop",
+   "wipe away the crumbs"
+  ],
+  "pattern": "wipe something (DOWN); wipe something OFF/UP",
+  "trap": "\"Clear the table with cloth\" → \"wipe the table\". Clearing the table means taking the plates away.",
+  "ask": "What do you wipe down after cooking?",
+  "syn": [
+   {
+    "w": "rub",
+    "diff": "press and move hard; wipe is light and quick"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-scrub",
+  "word": "scrub",
+  "ipa": "/skrʌb/",
+  "say": "SKRUB",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "rub hard to clean",
+    "def": "To rub something hard, usually with a brush and soap, to clean it.",
+    "ur": "رگڑ کر صاف کرنا",
+    "ex": "I had to scrub the pan to get the rice off.",
+    "photo": "wet hands rubbing a burnt pan hard with a stiff brush"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "product for rubbing the skin",
+    "def": "A rough cream that you rub on the skin to clean it.",
+    "ur": "اسکرب",
+    "ex": "She uses a sugar scrub on her feet.",
+    "photo": "fingers rubbing a grainy sugar cream onto a bare foot beside a towel"
+   }
+  ],
+  "implied": "Suggests effort and stubborn dirt: \"I scrubbed it\" asks for a little sympathy or praise.",
+  "colls": [
+   "scrub the floor",
+   "scrub the pan",
+   "scrub something clean",
+   "a good scrub"
+  ],
+  "pattern": "scrub something (clean)",
+  "trap": "\"Rub the pot\" → \"scrub the pan\". Rubbing alone does not suggest soap or cleaning.",
+  "ask": "What is the hardest thing to scrub clean in a kitchen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-stain",
+  "word": "stain",
+  "ipa": "/steɪn/",
+  "say": "STAYN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "mark that is hard to remove",
+    "def": "A dirty mark on something that is difficult to remove.",
+    "ur": "داغ، دھبا",
+    "ex": "I can't get this tea stain out of the carpet.",
+    "photo": "brown spilt tea mark spreading on a pale living room carpet"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "leave a mark",
+    "def": "To leave a mark that is difficult to remove.",
+    "ur": "داغ لگ جانا",
+    "ex": "Turmeric stains everything.",
+    "photo": "yellow spice powder marks on fingers and a white cotton cloth"
+   }
+  ],
+  "implied": "A stain is worse than a mark: it suggests it may never come out. \"A stain on his character\" is a formal, serious criticism.",
+  "colls": [
+   "a coffee stain",
+   "remove a stain",
+   "a stubborn stain",
+   "a stain on the carpet"
+  ],
+  "pattern": "a stain ON something; get a stain OUT (OF something)",
+  "trap": "\"Haldi spot\" → \"turmeric stain\". A \"spot\" is often a pimple in Britain.",
+  "ask": "What is the best way you know to get a tea stain out?",
+  "syn": [],
+  "opp": [],
+  "link": "Turmeric stains cotton, and the stain never quite leaves."
+ },
+ {
+  "id": "lf-housework-bleach",
+  "word": "bleach",
+  "ipa": "/bliːtʃ/",
+  "say": "BLEECH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong cleaning chemical",
+    "def": "A strong chemical that kills germs and makes things white.",
+    "ur": "بلیچ",
+    "ex": "Never mix bleach with other cleaners.",
+    "photo": "gloved hand pouring liquid from a plain bottle into a toilet bowl"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make lighter in colour",
+    "def": "To make cloth, hair or wood lighter with chemicals or sunlight.",
+    "ur": "رنگ اڑانا، سفید کرنا",
+    "ex": "The sun has bleached our curtains.",
+    "photo": "faded pale curtain beside its original darker fabric at a sunny window"
+   }
+  ],
+  "implied": "People respect it and fear it: the smell says \"hospital clean\". Mixing it with acidic cleaners makes a poisonous gas, so read the back of the bottle.",
+  "colls": [
+   "a drop of bleach",
+   "bleach the toilet",
+   "household bleach",
+   "bleach your hair"
+  ],
+  "pattern": "bleach something; WITH bleach",
+  "trap": "The vowel is long: \"BLEECH\", not \"blich\". Do not use it on coloured clothes unless you want white spots.",
+  "ask": "Which cleaning products do you keep at home, and which are dangerous?",
+  "syn": [
+   {
+    "w": "disinfectant",
+    "diff": "kills germs but does not remove colour"
+   }
+  ],
+  "opp": [],
+  "link": "I bleached my black shirt by accident when I spilt bleach on it."
+ },
+ {
+  "id": "lf-housework-filthy",
+  "word": "filthy",
+  "ipa": "/ˈfɪl.θi/",
+  "say": "FIL-thee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "extremely dirty",
+    "def": "Very, very dirty.",
+    "ur": "بہت گندا، غلیظ",
+    "ex": "Your football boots are filthy!",
+    "photo": "muddy boots and socks dropped on a clean kitchen floor"
+   }
+  ],
+  "implied": "Strong. Fine for your own oven or a child's shoes; calling someone's home filthy is an insult that they will remember.",
+  "colls": [
+   "filthy hands",
+   "absolutely filthy",
+   "a filthy oven",
+   "filthy dirty"
+  ],
+  "pattern": "absolutely filthy (not \"very filthy\")",
+  "trap": "\"Dirty\" is often a safer choice. The first vowel is short: \"FIL\", not \"FEEL\".",
+  "ask": "What gets filthy quickest in your home?",
+  "syn": [
+   {
+    "w": "grubby",
+    "diff": "a bit dirty, lighter and almost friendly"
+   },
+   {
+    "w": "dirty",
+    "diff": "the general word"
+   }
+  ],
+  "opp": [
+   "spotless"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-grease",
+  "word": "grease",
+  "ipa": "/ɡriːs/",
+  "say": "GREESS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick oily dirt or fat",
+    "def": "Fat or oil that sticks to cookers, pans and hands.",
+    "ur": "چکنائی",
+    "ex": "You need hot water to cut through the grease.",
+    "photo": "oily brown splashes on a cooker top beside a dirty frying pan"
+   }
+  ],
+  "implied": "Cooking with a lot of oil leaves grease on walls and cupboards, a common complaint from landlords, so use the extractor fan when you fry.",
+  "colls": [
+   "a grease stain",
+   "cut through grease",
+   "covered in grease",
+   "wipe off the grease"
+  ],
+  "pattern": "covered IN grease",
+  "trap": "\"Oiliness is stuck on stove\" → \"There's grease on the cooker\".",
+  "ask": "How do you clean the grease off your cooker?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "greasy",
+    "pos": "adjective",
+    "ex": "The oven door is really greasy."
+   }
+  ]
+ },
+ {
+  "id": "lf-housework-washing-up-liquid",
+  "word": "washing-up liquid",
+  "ipa": "/ˌwɒʃ.ɪŋ ˈʌp ˌlɪk.wɪd/",
+  "say": "wosh-ing-UP LIK-wid",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "soap for dishes",
+    "def": "Liquid soap for washing plates and pans.",
+    "ur": "برتن دھونے کا لیکویڈ",
+    "ex": "We're nearly out of washing-up liquid.",
+    "photo": "green soap being squeezed from a bottle onto a wet sponge"
+   }
+  ],
+  "implied": "A small squeeze is enough. In a shared flat, whose turn it is to buy it is a classic quiet argument.",
+  "colls": [
+   "a squirt of washing-up liquid",
+   "run out of washing-up liquid",
+   "a bottle of washing-up liquid"
+  ],
+  "pattern": "uncountable: some washing-up liquid",
+  "trap": "\"Dishwash\" or a brand name such as \"Vim\" → \"washing-up liquid\". A foreign shop assistant will not know Pakistani brand names.",
+  "ask": "What do you use to wash the dishes at home?",
+  "syn": [
+   {
+    "w": "dish soap",
+    "diff": "the American name for the same thing"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-do-the-dishes",
+  "word": "do the dishes",
+  "ipa": "/ˌduː ðə ˈdɪʃ.ɪz/",
+  "say": "doo thuh DISH-iz",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "wash plates and pans",
+    "def": "To wash the plates, cups and pans after a meal.",
+    "ur": "برتن دھونا",
+    "ex": "You cooked, so I'll do the dishes.",
+    "photo": "man at a kitchen basin washing plates while a friend dries them"
+   }
+  ],
+  "implied": "\"You cooked, I'll wash up\" is the normal deal between couples and flatmates. A guest should offer; the host usually refuses once.",
+  "colls": [
+   "do the dishes after dinner",
+   "leave the dishes",
+   "dry the dishes",
+   "a pile of dirty dishes"
+  ],
+  "pattern": "do the dishes (past: did the dishes)",
+  "trap": "\"Wash the utensils\" → \"do the dishes\". In English \"utensils\" are spoons, knives and cooking tools, not plates.",
+  "ask": "Who does the dishes in your home, and do they mind?",
+  "syn": [
+   {
+    "w": "wash up",
+    "diff": "the same in Britain, but in America it means wash your hands and face"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-sponge",
+  "word": "sponge",
+  "ipa": "/spʌndʒ/",
+  "say": "SPUNJ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "soft thing that holds water",
+    "def": "A soft piece of material full of holes that holds water, for washing things.",
+    "ur": "اسفنج",
+    "ex": "This sponge smells, let's throw it out.",
+    "photo": "yellow kitchen cleaning pad covered in white foam on a wet plate"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "take money from others",
+    "def": "To keep getting money or food from people without giving back.",
+    "ur": "مفت خوری کرنا",
+    "ex": "He's thirty and still sponging off his parents."
+   }
+  ],
+  "implied": "The verb is an insult about laziness, so use it carefully. The noun is also a kind of light cake in Britain.",
+  "colls": [
+   "a kitchen sponge",
+   "a damp sponge",
+   "a sponge cake",
+   "sponge off your parents"
+  ],
+  "pattern": "sponge OFF someone",
+  "trap": "The \"o\" is pronounced like \"u\" in \"sun\": \"SPUNJ\", not \"SPONJ\".",
+  "ask": "How often do you change your kitchen sponge?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-cloth",
+  "word": "cloth",
+  "ipa": "/klɒθ/",
+  "say": "KLOTH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "piece of material for cleaning",
+    "def": "A piece of material that you use for wiping or drying.",
+    "ur": "صفائی کا کپڑا",
+    "ex": "Wipe it with a damp cloth.",
+    "photo": "folded blue cleaning rag beside a spray bottle on a table"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "material for making things",
+    "def": "Material made by weaving cotton, wool and so on.",
+    "ur": "کپڑا (تھان کا)",
+    "ex": "The shirt is made of soft cotton cloth.",
+    "photo": "rolls of colourful woven material stacked on shop shelves"
+   }
+  ],
+  "implied": "\"A damp cloth\" is the usual advice for anything that must not get too wet.",
+  "colls": [
+   "a damp cloth",
+   "a dry cloth",
+   "wipe with a cloth",
+   "cotton cloth"
+  ],
+  "pattern": "WITH a cloth; plural: cloths",
+  "trap": "\"I wear new cloths\" → \"I'm wearing new clothes\". Clothes (say \"KLOHZ\") are what you wear; cloths are for wiping.",
+  "ask": "What do you do with old clothes: throw them away or use them as cloths?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-bin",
+  "word": "bin",
+  "ipa": "/bɪn/",
+  "say": "BIN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "container for rubbish",
+    "def": "A container where you put things you do not want.",
+    "ur": "کوڑے دان",
+    "ex": "Put it in the bin, please.",
+    "photo": "hand dropping a banana skin into a kitchen waste container with a lid"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "throw something away",
+    "def": "To throw something away.",
+    "ur": "پھینک دینا",
+    "ex": "I binned those old magazines.",
+    "photo": "woman tipping a pile of old magazines into a waste container"
+   }
+  ],
+  "implied": "As a verb it is informal British and quick. \"It belongs in the bin\" is a harsh joke about bad work.",
+  "colls": [
+   "the kitchen bin",
+   "empty the bin",
+   "a bin bag",
+   "the recycling bin"
+  ],
+  "pattern": "put something in the bin; bin something",
+  "trap": "\"Dustbin\" is understood in Britain for the outdoor one, but Americans say \"trash can\" or \"garbage can\".",
+  "ask": "How often does your kitchen bin need emptying?",
+  "syn": [
+   {
+    "w": "trash can",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": "That bin is broken, so let's bin it."
+ },
+ {
+  "id": "lf-housework-rubbish",
+  "word": "rubbish",
+  "ipa": "/ˈrʌb.ɪʃ/",
+  "say": "RUB-ish",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "things you throw away",
+    "def": "Things that you do not want and throw away.",
+    "ur": "کوڑا کرکٹ",
+    "ex": "Whose turn is it to take the rubbish out?",
+    "photo": "tied black bags of household waste beside a gate in the morning"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "nonsense or something bad",
+    "def": "Something untrue, silly or of very low quality.",
+    "ur": "بکواس، فضول",
+    "ex": "That film was rubbish.",
+    "photo": "bored couple on a sofa yawning in front of a television"
+   }
+  ],
+  "implied": "\"Rubbish!\" as an answer means \"I don't believe that!\" Among friends it is playful; to a manager it is rude.",
+  "colls": [
+   "take the rubbish out",
+   "a pile of rubbish",
+   "a load of rubbish",
+   "household rubbish"
+  ],
+  "pattern": "uncountable: some rubbish; be rubbish AT something (informal)",
+  "trap": "\"Throw the kachra\" and \"wastage\" → \"Take the rubbish out\". \"Rubbish\" is British; Americans say \"trash\" or \"garbage\".",
+  "ask": "What happens to the rubbish in your street?",
+  "syn": [
+   {
+    "w": "litter",
+    "diff": "rubbish dropped in public places"
+   },
+   {
+    "w": "trash",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": "I threw the script out with the rubbish, because the script was rubbish."
+ },
+ {
+  "id": "lf-housework-recycle",
+  "word": "recycle",
+  "ipa": "/ˌriːˈsaɪ.kəl/",
+  "say": "ree-SY-kul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "use waste material again",
+    "def": "To treat used paper, glass or plastic so that it can be used again.",
+    "ur": "دوبارہ قابلِ استعمال بنانا، ری سائیکل کرنا",
+    "ex": "We recycle all our glass and cardboard.",
+    "photo": "person sorting bottles, cans and cardboard into separate coloured boxes"
+   }
+  ],
+  "implied": "In many countries this is a rule, not a hobby: the wrong thing in the wrong bin can mean a fine or an annoyed neighbour. Ask \"Which bin does this go in?\"",
+  "colls": [
+   "recycle plastic",
+   "the recycling bin",
+   "recycled paper",
+   "recycle bottles and cans"
+  ],
+  "pattern": "recycle something",
+  "trap": "\"We give it to the raddi man\" is hard for foreigners to picture → \"We sell old newspapers for recycling\".",
+  "ask": "What do people in your city recycle, officially or unofficially?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "recycling",
+    "pos": "noun",
+    "ex": "The recycling is collected on Tuesdays."
+   }
+  ]
+ },
+ {
+  "id": "lf-housework-take-out",
+  "word": "take out",
+  "ipa": "/ˌteɪk ˈaʊt/",
+  "say": "tayk OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "carry the rubbish outside",
+    "def": "To carry something, such as the rubbish, out of the house.",
+    "ur": "باہر رکھ کر آنا",
+    "ex": "Can you take the bins out tonight?",
+    "photo": "man in slippers pulling a wheeled waste bin to the pavement"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "invite and pay for someone",
+    "def": "To take someone to a restaurant or the cinema and pay.",
+    "ur": "باہر گھمانے یا کھلانے لے جانا",
+    "ex": "He took his parents out for dinner.",
+    "photo": "son and older parents smiling over dinner in a restaurant"
+   }
+  ],
+  "implied": "In Britain the bins go out on one fixed day a week, and forgetting \"bin day\" is a small household disaster.",
+  "colls": [
+   "take the bins out",
+   "take the rubbish out",
+   "take out the recycling",
+   "take someone out for dinner"
+  ],
+  "pattern": "take something out; take someone out FOR + meal",
+  "trap": "\"Throw the dustbin outside\" → \"take the bin out\". You throw the rubbish, not the bin.",
+  "ask": "Who takes the rubbish out in your home, and when?",
+  "syn": [],
+  "opp": [],
+  "link": "He took the bins out and then took his wife out for dinner."
+ },
+ {
+  "id": "lf-housework-make-the-bed",
+  "word": "make the bed",
+  "ipa": "/ˌmeɪk ðə ˈbed/",
+  "say": "mayk thuh BED",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "arrange the sheets neatly",
+    "def": "To arrange the sheets and covers neatly after sleeping.",
+    "ur": "بستر ٹھیک کرنا",
+    "ex": "I make the bed as soon as I get up.",
+    "photo": "woman pulling a white cover straight over a large bed in morning light"
+   }
+  ],
+  "implied": "Many people see it as a sign of an organised life. It never means building a bed.",
+  "colls": [
+   "make the bed every morning",
+   "an unmade bed",
+   "make your own bed",
+   "change the bed"
+  ],
+  "pattern": "make the/your bed",
+  "trap": "\"Do the bed\" or \"set the bed\" → \"make the bed\".",
+  "ask": "Do you make your bed in the morning? Why or why not?",
+  "syn": [
+   {
+    "w": "change the bed",
+    "diff": "put clean sheets on it"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "hook": "\"You've made your bed, now lie in it\": you caused the problem, so you must live with it."
+ },
+ {
+  "id": "lf-housework-spring-clean",
+  "word": "spring clean",
+  "ipa": "/ˌsprɪŋ ˈkliːn/",
+  "say": "spring KLEEN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "big yearly clean of the house",
+    "def": "A thorough cleaning of the whole house, traditionally in spring.",
+    "ur": "پورے گھر کی مکمل صفائی",
+    "ex": "The flat needs a good spring clean before Eid.",
+    "photo": "family emptying cupboards and washing windows together on a sunny day"
+   }
+  ],
+  "implied": "Can happen in any month. It is the nearest English idea to the big cleaning before Eid.",
+  "colls": [
+   "a good spring clean",
+   "have a spring clean",
+   "do a spring clean",
+   "spring cleaning"
+  ],
+  "pattern": "have/do a spring clean",
+  "trap": "\"Detail cleaning\" or \"thorough washing of house\" → \"a big spring clean\".",
+  "ask": "What does your family clean before Eid that you ignore for the rest of the year?",
+  "syn": [
+   {
+    "w": "deep clean",
+    "diff": "very careful cleaning of one place, often by professionals"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-pick-up-after",
+  "word": "pick up after",
+  "ipa": "/ˌpɪk ˈʌp ˌɑːf.tər/",
+  "say": "pik UP ahf-tur",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "tidy someone else's mess",
+    "def": "To tidy up the things that another person leaves around.",
+    "ur": "کسی کا پھیلایا ہوا سمیٹنا",
+    "ex": "I'm tired of picking up after you!",
+    "photo": "annoyed mother lifting dropped socks and toys from a bedroom floor"
+   }
+  ],
+  "implied": "Always a complaint: it says the other person behaves like a child.",
+  "colls": [
+   "pick up after the kids",
+   "pick up after yourself",
+   "tired of picking up after him"
+  ],
+  "pattern": "pick up after + person",
+  "trap": "\"I am collecting your things behind you\" → \"I'm always picking up after you\".",
+  "ask": "Have you ever lived with someone you had to pick up after?",
+  "syn": [
+   {
+    "w": "clean up after",
+    "diff": "the same, but also for dirt and for dogs"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-clear-out",
+  "word": "clear out",
+  "ipa": "/ˌklɪər ˈaʊt/",
+  "say": "kleer OWT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "empty and tidy by throwing things away",
+    "def": "To empty a cupboard or room and get rid of what you do not need.",
+    "ur": "فالتو چیزیں نکال کر صاف کرنا",
+    "ex": "I cleared out the wardrobe and gave six bags to charity.",
+    "photo": "person sorting old clothes into bags in front of an open cupboard"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "leave quickly",
+    "def": "To leave a place quickly.",
+    "ur": "فوراً نکل جانا",
+    "ex": "Everyone cleared out when the alarm rang."
+   }
+  ],
+  "implied": "\"Having a clear-out\" sounds healthy and satisfying. As an order, \"Clear out!\" is rude.",
+  "colls": [
+   "clear out a cupboard",
+   "clear out the garage",
+   "have a clear-out",
+   "clear out old clothes"
+  ],
+  "pattern": "clear something out",
+  "trap": "\"Empty the extra things\" → \"clear out the cupboard\".",
+  "ask": "What would you find if you cleared out your oldest drawer?",
+  "syn": [],
+  "opp": [],
+  "link": "We cleared out the shop, locked the door and cleared out."
+ },
+ {
+  "id": "lf-housework-domestic-help",
+  "word": "domestic help",
+  "ipa": "/dəˌmes.tɪk ˈhelp/",
+  "say": "duh-MES-tik HELP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person paid to do housework",
+    "def": "A person or people paid to clean or cook in your home.",
+    "ur": "گھریلو ملازم، کام والی",
+    "ex": "Many families in Lahore have some domestic help.",
+    "photo": "woman in an apron being handed keys by a smiling homeowner at a door"
+   }
+  ],
+  "implied": "\"Servant\" shocks people abroad: it suggests a master from another century. In Britain most people have no one, or a cleaner for two hours a week, whom they call by first name.",
+  "colls": [
+   "hire domestic help",
+   "paid domestic help",
+   "part-time domestic help",
+   "have domestic help"
+  ],
+  "pattern": "uncountable: some domestic help",
+  "trap": "\"Our servant\", \"our maid\", \"my kaam wali\" → \"our cleaner\" or \"the woman who helps us at home\".",
+  "ask": "How would you explain to a British friend who helps in Pakistani homes and why?",
+  "syn": [
+   {
+    "w": "cleaner",
+    "diff": "the everyday British word for someone who cleans for you"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-whose-turn-is-it-to-do-the",
+  "word": "Whose turn is it to do the dishes?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask who should wash up",
+    "def": "You ask which person should do the job this time.",
+    "ur": "آج برتن دھونے کی باری کس کی ہے؟",
+    "ex": "\"Whose turn is it to do the dishes?\" \"Yours. I did them last night.\""
+   }
+  ],
+  "implied": "In shared homes this is a gentle way to say \"It is not mine\". The tone decides if it is a question or a complaint.",
+  "colls": [
+   "It's your turn.",
+   "I did it last time.",
+   "Let's take turns.",
+   "I'll wash, you dry."
+  ],
+  "pattern": "whose turn is it + to + verb",
+  "trap": "\"Who has the turn?\" → \"Whose turn is it?\" \"Whose\" = belonging to whom; \"who's\" = who is.",
+  "ask": "Two flatmates disagree about the dishes. Act out both sides in four sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-sorry-about-the-mess",
+  "word": "Sorry about the mess.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "apologise for an untidy home",
+    "def": "A host says sorry that the home is not tidy.",
+    "ur": "معاف کیجیے، گھر بکھرا ہوا ہے",
+    "ex": "\"Sorry about the mess.\" \"Don't be silly, you should see mine!\""
+   }
+  ],
+  "implied": "A ritual, not a confession: said even in tidy homes. Never agree with it. Reassure or joke about your own home.",
+  "colls": [
+   "Excuse the mess.",
+   "Don't mind the toys.",
+   "I haven't had time to tidy up.",
+   "You should see mine!"
+  ],
+  "pattern": "sorry ABOUT + noun/-ing",
+  "trap": "\"Sorry for my dirty house\" sounds far too serious → \"Sorry about the mess\".",
+  "ask": "A friend arrives without warning. What do you say as you open the door?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-could-you-give-me-a-hand-with",
+  "word": "Could you give me a hand with the cleaning?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "ask someone to help you clean",
+    "def": "You politely ask someone to help you with the housework.",
+    "ur": "صفائی میں ذرا میری مدد کر دیں گے؟",
+    "ex": "\"Could you give me a hand with the cleaning?\" \"Sure, shall I start with the kitchen?\""
+   }
+  ],
+  "implied": "Friendlier than \"Help me\". Naming one small job (\"just the windows\") makes a yes more likely.",
+  "colls": [
+   "Shall I do the bathroom?",
+   "Where do I start?",
+   "Can you do the floor?",
+   "Many hands make light work."
+  ],
+  "pattern": "give someone a hand WITH + noun/-ing",
+  "trap": "\"Please do the needful\" is unknown to most people abroad → \"Could you give me a hand with this?\"",
+  "ask": "Ask a lazy brother or sister to help you, first politely, then a little more firmly.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-leave-it-ill-do-it-later",
+  "word": "Leave it, I'll do it later.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone not to do a job now",
+    "def": "You tell someone not to worry about a job because you will do it.",
+    "ur": "رہنے دو، میں بعد میں کر لوں گا",
+    "ex": "\"Shall I wash these?\" \"No, leave it, I'll do it later.\""
+   }
+  ],
+  "implied": "Kind when said to a guest. Said for the tenth time by a teenager, \"I'll do it later\" means \"probably never\".",
+  "colls": [
+   "Don't worry about it.",
+   "I'll do it in a minute.",
+   "You're a guest!",
+   "Just leave them in the sink."
+  ],
+  "pattern": "leave + it/them",
+  "trap": "\"Leave it\" with a hard voice can sound angry → say it softly and add \"honestly\" or \"don't worry\".",
+  "ask": "A guest starts washing your dishes. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-can-you-take-your-shoes-off-please",
+  "word": "Can you take your shoes off, please?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask guests to remove shoes",
+    "def": "You ask someone to remove their shoes before coming in.",
+    "ur": "جوتے اتار دیں گے، پلیز؟",
+    "ex": "\"Can you take your shoes off, please? We've just had the carpet cleaned.\" \"Of course, sorry!\""
+   }
+  ],
+  "implied": "In Britain and America customs differ from house to house, so guests ask \"Shoes off?\" at the door. Giving the reason keeps the request friendly.",
+  "colls": [
+   "Shoes off or on?",
+   "Just leave them by the door.",
+   "Don't worry, keep them on.",
+   "Wipe your feet."
+  ],
+  "pattern": "take something off",
+  "trap": "\"Open your shoes\" → \"Take your shoes off\". You undo the laces, then take the shoes off.",
+  "ask": "You have just mopped the floor and a friend arrives. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-mind-the-floors-wet",
+  "word": "Mind, the floor's wet.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "warn that the floor is slippery",
+    "def": "You warn someone that they could slip.",
+    "ur": "دھیان سے، فرش گیلا ہے",
+    "ex": "\"Mind, the floor's wet.\" \"Oh, thanks. I'll go round.\""
+   }
+  ],
+  "implied": "Short on purpose: a warning must be fast. It also means \"please do not leave footprints\".",
+  "colls": [
+   "Watch your step.",
+   "It's slippery.",
+   "Careful!",
+   "Let it dry first."
+  ],
+  "pattern": "Mind, + short sentence (British); \"Watch out\" also works everywhere",
+  "trap": "\"Be careful, you will slip down\" → \"Careful, it's slippery\".",
+  "ask": "What do you call out if someone is about to walk across a wet floor?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-it-wont-come-off",
+  "word": "It won't come off.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say a mark cannot be removed",
+    "def": "You say that dirt or a stain does not go away when you clean it.",
+    "ur": "یہ اتر نہیں رہا",
+    "ex": "\"It won't come off.\" \"Have you tried a bit of vinegar?\""
+   }
+  ],
+  "implied": "\"Won't\" here means refuses to, as if the stain were stubborn. English gives objects a will of their own: \"The door won't open\".",
+  "colls": [
+   "Try hot water.",
+   "Leave it to soak.",
+   "I've tried everything.",
+   "It's come off!"
+  ],
+  "pattern": "come off (a surface); come out (of cloth)",
+  "trap": "\"It is not going\" or \"It is not removing\" → \"It won't come off\" for a surface, \"It won't come out\" for clothes.",
+  "ask": "Describe a stain that would not come off and what you tried.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-ill-just-run-the-hoover-round",
+  "word": "I'll just run the hoover round.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say you will clean the floor quickly",
+    "def": "You say that you will hoover quickly, without much effort.",
+    "ur": "میں ذرا جلدی سے ویکیوم کر لوں",
+    "ex": "\"They'll be here in ten minutes!\" \"It's fine, I'll just run the hoover round.\""
+   }
+  ],
+  "implied": "\"Just\" and \"run round\" make the job sound tiny. British speakers often shrink their work like this.",
+  "colls": [
+   "a quick once-over",
+   "give it a wipe",
+   "They're nearly here!",
+   "Hide it in the cupboard!"
+  ],
+  "pattern": "run the hoover round / over the carpet",
+  "trap": "\"I will do vacuum\" → \"I'll hoover\" or \"I'll do the hoovering\".",
+  "ask": "Guests arrive in ten minutes and the house is a mess. Talk through what you will do.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-which-bin-does-this-go-in",
+  "word": "Which bin does this go in?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask where to throw something",
+    "def": "You ask which container is right for a kind of rubbish.",
+    "ur": "یہ کس کوڑے دان میں جائے گا؟",
+    "ex": "\"Which bin does this go in?\" \"The blue one. Rinse it first.\""
+   }
+  ],
+  "implied": "A very useful question in any foreign home or office; people are pleased that you asked, because mistakes there spoil the whole bin.",
+  "colls": [
+   "Is this recyclable?",
+   "The green one's for food.",
+   "Rinse it first.",
+   "When's bin day?"
+  ],
+  "pattern": "which + noun + does this go IN?",
+  "trap": "\"In which bin I should throw it?\" → \"Which bin does this go in?\" The question needs \"does\" or \"should I\".",
+  "ask": "You are staying with a family in London. Ask three questions about their rubbish and recycling.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-housework-it-could-do-with-a-good-clean",
+  "word": "It could do with a good clean.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say something is dirty, gently",
+    "def": "You say that something needs cleaning, without sounding too critical.",
+    "ur": "اسے اچھی صفائی کی ضرورت ہے",
+    "ex": "\"What do you think of the oven?\" \"It could do with a good clean.\""
+   }
+  ],
+  "implied": "Softer than \"It's dirty\", because it talks about what would help and blames no one. Still, do not say it about your host's kitchen.",
+  "colls": [
+   "It needs a good clean.",
+   "It's seen better days.",
+   "Give it a quick wipe.",
+   "When was it last cleaned?"
+  ],
+  "pattern": "could do with + a + noun; need + -ing (\"It needs cleaning\")",
+  "trap": "\"It needs to clean\" → \"It needs cleaning\" or \"It needs to be cleaned\".",
+  "ask": "Name three things in your home that could do with a good clean.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

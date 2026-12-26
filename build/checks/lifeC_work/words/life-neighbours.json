@@ -1,0 +1,1372 @@
+[
+ {
+  "id": "lf-neighbours-neighbour",
+  "word": "neighbour",
+  "ipa": "/ˈneɪ.bər/",
+  "say": "NAY-bur",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who lives near you",
+    "def": "A person who lives next to you or near you.",
+    "ur": "پڑوسی، ہمسایہ",
+    "ex": "Our neighbours are away until Friday.",
+    "photo": "two women chatting and laughing over a low garden wall"
+   }
+  ],
+  "implied": "In Britain good neighbours are friendly but keep a distance: a wave, a chat at the door, help in an emergency. Coming in without calling first is unusual, so do not feel rejected.",
+  "colls": [
+   "a next-door neighbour",
+   "a noisy neighbour",
+   "get on with the neighbours",
+   "the upstairs neighbours"
+  ],
+  "pattern": "a neighbour OF mine; my neighbour",
+  "trap": "\"My neighbourer\" or \"He is in my neighbour\" → \"He's my neighbour\" or \"He lives next door\". The American spelling is \"neighbor\".",
+  "ask": "What does being a good neighbour mean in your culture?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-next-door",
+  "word": "next door",
+  "ipa": "/ˌnekst ˈdɔːr/",
+  "say": "nekst DOR",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in the house or flat beside yours",
+    "def": "In or to the building or room beside yours.",
+    "ur": "ساتھ والے گھر میں",
+    "ex": "The people next door have a new baby.",
+    "photo": "two identical front doors side by side with plants outside each"
+   }
+  ],
+  "implied": "\"Next door\" can also mean the people: \"Next door are having a party\" (British). \"The boy next door\" is an ordinary, likeable young man.",
+  "colls": [
+   "live next door",
+   "the people next door",
+   "next door to the bank",
+   "the flat next door"
+  ],
+  "pattern": "live next door (TO someone)",
+  "trap": "\"He lives in next door\" → \"He lives next door\". No \"in\" and no \"the\".",
+  "ask": "Who lives next door to you, and how well do you know them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-block-of-flats",
+  "word": "block of flats",
+  "ipa": "/ˌblɒk əv ˈflæts/",
+  "say": "BLOK uv FLATS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "building with many flats",
+    "def": "A large building divided into many flats.",
+    "ur": "فلیٹوں کی عمارت",
+    "ex": "There are forty families in our block of flats.",
+    "photo": "tall building with rows of balconies and washing hanging outside"
+   }
+  ],
+  "implied": "In Britain some such blocks are cheap council housing and some are very expensive; the word itself says nothing about money.",
+  "colls": [
+   "live in a block of flats",
+   "a ten-storey block of flats",
+   "a new block of flats",
+   "a modern block of flats"
+  ],
+  "pattern": "a block OF flats; IN a block of flats",
+  "trap": "\"Plaza\" or \"apartments\" → \"block of flats\". In English a \"plaza\" is an open square or a shopping centre.",
+  "ask": "What are the good and bad sides of living in a block of flats?",
+  "syn": [
+   {
+    "w": "apartment building",
+    "diff": "the American name"
+   },
+   {
+    "w": "tower block",
+    "diff": "a very tall one, British"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-caretaker",
+  "word": "caretaker",
+  "ipa": "/ˈkeəˌteɪ.kər/",
+  "say": "KAIR-tay-kur",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who looks after a building",
+    "def": "A person whose job is to look after a building.",
+    "ur": "عمارت کا نگران، چوکیدار",
+    "ex": "Ask the caretaker, he's got a spare key.",
+    "photo": "man in overalls mopping the entrance hall of an apartment building"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "in charge for a short time",
+    "def": "Of a government or manager: in charge only until a new one is chosen.",
+    "ur": "نگران، عبوری",
+    "ex": "A caretaker government ran the country until the election."
+   }
+  ],
+  "implied": "The most useful person in the building: learn the caretaker's name, say hello every day and thank them at the holidays.",
+  "colls": [
+   "the building caretaker",
+   "ask the caretaker",
+   "a school caretaker",
+   "a caretaker government"
+  ],
+  "pattern": "the caretaker OF a building",
+  "trap": "\"Chowkidar\" is mostly a guard; a \"caretaker\" cleans and repairs too. For a guard say \"security guard\".",
+  "ask": "Who looks after your building or street, and what do they do?",
+  "syn": [
+   {
+    "w": "janitor",
+    "diff": "American"
+   },
+   {
+    "w": "porter",
+    "diff": "British, for a smart block of flats"
+   }
+  ],
+  "opp": [],
+  "link": "The caretaker of our building jokes that he has lasted longer than any caretaker government."
+ },
+ {
+  "id": "lf-neighbours-entrance",
+  "word": "entrance",
+  "ipa": "/ˈen.trəns/",
+  "say": "EN-trunss",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "door or way in",
+    "def": "A door or gate by which you go into a building.",
+    "ur": "داخلی راستہ",
+    "ex": "I'll wait for you at the main entrance.",
+    "photo": "wide glass front door of an apartment block with steps and plants"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "right to go in",
+    "def": "Permission to go into a place or school.",
+    "ur": "داخلہ",
+    "ex": "Entrance to the museum is free."
+   }
+  ],
+  "implied": "\"Main entrance or side entrance?\" is what a delivery driver wants to know, so mention it in your directions.",
+  "colls": [
+   "the main entrance",
+   "the back entrance",
+   "an entrance hall",
+   "an entrance exam"
+  ],
+  "pattern": "the entrance TO a building",
+  "trap": "\"Entry gate\" → \"entrance\". \"Entry test\" (Pakistani English) → \"entrance exam\".",
+  "ask": "How would you explain to a visitor where the entrance to your building is?",
+  "syn": [],
+  "opp": [
+   "exit"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-staircase",
+  "word": "staircase",
+  "ipa": "/ˈsteə.keɪs/",
+  "say": "STAIR-kayss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "set of stairs inside a building",
+    "def": "A set of stairs with its sides and rails, inside a building.",
+    "ur": "زینہ، سیڑھیاں",
+    "ex": "Don't leave your bike on the staircase.",
+    "photo": "winding stairs with an iron rail seen from the ground floor"
+   }
+  ],
+  "implied": "In a shared building it belongs to everyone, so shoes, bikes and rubbish left there cause complaints: they block the way out in a fire.",
+  "colls": [
+   "a narrow staircase",
+   "a spiral staircase",
+   "up the staircase",
+   "a shared staircase"
+  ],
+  "pattern": "ON the staircase",
+  "trap": "\"Ladder\" → \"stairs\" or \"staircase\". A ladder is moved about; stairs stay in place.",
+  "ask": "What do people leave on the staircase in your building that they should not?",
+  "syn": [
+   {
+    "w": "stairs",
+    "diff": "the steps themselves, the everyday word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-intercom",
+  "word": "intercom",
+  "ipa": "/ˈɪn.tə.kɒm/",
+  "say": "IN-tuh-kom",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "speaker at the door of a building",
+    "def": "A system with a button and speaker for talking to people inside a building.",
+    "ur": "انٹرکام",
+    "ex": "The intercom's broken, ring me when you're outside.",
+    "photo": "finger pressing a button on a small silver speaker panel by a door"
+   }
+  ],
+  "implied": "The words said into it are always the same: \"Hi, it's me\", and then \"Come on up\". \"Buzz me in\" means press the button that opens the door.",
+  "colls": [
+   "ring the intercom",
+   "speak through the intercom",
+   "the intercom's broken",
+   "buzz someone in"
+  ],
+  "pattern": "ON/THROUGH the intercom",
+  "trap": "\"Give me a bell from down\" → \"Ring me when you're downstairs\".",
+  "ask": "How do visitors tell you that they have arrived?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-doorbell",
+  "word": "doorbell",
+  "ipa": "/ˈdɔː.bel/",
+  "say": "DOR-bel",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "button that makes a sound at a door",
+    "def": "A button at a door that makes a sound inside.",
+    "ur": "گھنٹی",
+    "ex": "The doorbell went just as we sat down to eat.",
+    "photo": "child stretching on tiptoes to press a round button beside a door"
+   }
+  ],
+  "implied": "In British and American homes people usually send a message first, so an unexpected ring makes them think of a delivery or a problem.",
+  "colls": [
+   "ring the doorbell",
+   "the doorbell rings",
+   "answer the door",
+   "a broken doorbell"
+  ],
+  "pattern": "ring the doorbell; the doorbell rings / goes",
+  "trap": "\"Someone is giving bell\" → \"Someone's ringing the doorbell\". Then you \"answer the door\", you do not \"see the door\".",
+  "ask": "What do you think when your doorbell rings late in the evening?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-pop-round",
+  "word": "pop round",
+  "ipa": "/ˌpɒp ˈraʊnd/",
+  "say": "pop ROWND",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "visit someone's home for a short time",
+    "def": "To go to someone's home for a short, informal visit.",
+    "ur": "تھوڑی دیر کے لیے آ جانا",
+    "ex": "I'll pop round with your parcel after work.",
+    "photo": "woman at an open front door handing over a small box with a smile"
+   }
+  ],
+  "implied": "\"Pop\" promises that the visit will be short and easy, which is why it is so polite. Really do leave after ten minutes, unless you are asked to sit down.",
+  "colls": [
+   "pop round for a cup of tea",
+   "pop round later",
+   "pop round to a friend's",
+   "pop in"
+  ],
+  "pattern": "pop round (TO someone's); pop round FOR + noun",
+  "trap": "\"I will come to your home just now\" → \"Can I pop round for a minute?\"",
+  "ask": "Which people can pop round to your home without calling first?",
+  "syn": [
+   {
+    "w": "drop by",
+    "diff": "American and British: visit without a plan"
+   },
+   {
+    "w": "come over",
+    "diff": "visit, for longer"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "pop in",
+    "pos": "verb",
+    "ex": "Pop in whenever you like."
+   }
+  ]
+ },
+ {
+  "id": "lf-neighbours-fall-out-with",
+  "word": "fall out with",
+  "ipa": "/ˌfɔːl ˈaʊt wɪð/",
+  "say": "fawl OWT with",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "quarrel and stop being friendly",
+    "def": "To have a quarrel with someone and stop being friendly.",
+    "ur": "ناراضی ہو جانا، ان بن ہونا",
+    "ex": "They fell out with next door over a parking space.",
+    "photo": "two men turning their backs on each other across a garden fence"
+   }
+  ],
+  "implied": "Milder than \"hate\": people who fall out can make up again. British neighbours are famous for falling out over trees, fences and parking.",
+  "colls": [
+   "fall out with a neighbour",
+   "fall out over money",
+   "they've fallen out",
+   "have a falling-out"
+  ],
+  "pattern": "fall out WITH someone OVER something; past: fell out",
+  "trap": "\"We are not on talking terms\" is understood → \"We've fallen out\". To \"fall out of\" a window is something quite different!",
+  "ask": "What do neighbours usually fall out over in your area?",
+  "syn": [
+   {
+    "w": "argue",
+    "diff": "only the angry talk, which may end in five minutes"
+   }
+  ],
+  "opp": [
+   "make up"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-keep-yourself-to-yourself",
+  "word": "keep yourself to yourself",
+  "ipa": "/ˌkiːp jəˈself tə jəˈself/",
+  "say": "keep yuh-SELF tuh yuh-SELF",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "avoid mixing with others",
+    "def": "To live quietly and not talk much to other people.",
+    "ur": "اپنے کام سے کام رکھنا",
+    "ex": "The man at number six keeps himself to himself.",
+    "photo": "lonely man watering a single plant behind a half-closed window"
+   }
+  ],
+  "implied": "Not really an insult in Britain, where privacy is respected; often it means \"polite but we know nothing about him\".",
+  "colls": [
+   "keep yourself to yourself",
+   "keep themselves to themselves",
+   "they mostly keep themselves to themselves"
+  ],
+  "pattern": "change the pronoun: he keeps HIMself to HIMself",
+  "trap": "\"He is a reserve person\" → \"He's quite reserved\" or \"He keeps himself to himself\".",
+  "ask": "Do you know everybody in your street, or do you keep yourself to yourself?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-nosy",
+  "word": "nosy",
+  "ipa": "/ˈnəʊ.zi/",
+  "say": "NOH-zee",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "too interested in others' business",
+    "def": "Wanting to know too much about other people's private lives.",
+    "ur": "ٹوہ لینے والا، تجسس کرنے والا",
+    "ex": "Our nosy neighbour knows who visits us before we do.",
+    "photo": "older man peeping through a gap in his window blinds"
+   }
+  ],
+  "implied": "To apologise before a personal question, say \"I don't mean to be nosy, but ...\" Questions common in Pakistan, such as salary, marriage and children, sound nosy abroad.",
+  "colls": [
+   "a nosy neighbour",
+   "don't be nosy",
+   "a bit nosy",
+   "I don't mean to be nosy"
+  ],
+  "pattern": "be nosy (ABOUT something)",
+  "trap": "\"He interferes in our matters\" → \"He's so nosy\".",
+  "ask": "Which questions do you find too nosy when a neighbour asks them?",
+  "syn": [
+   {
+    "w": "curious",
+    "diff": "interested in a good way"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-chatty",
+  "word": "chatty",
+  "ipa": "/ˈtʃæt.i/",
+  "say": "CHAT-ee",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "liking to talk",
+    "def": "Liking to talk a lot in a friendly way.",
+    "ur": "باتونی، گپ شپ کا شوقین",
+    "ex": "The lady downstairs is very chatty, so leave five minutes early.",
+    "photo": "cheerful older woman talking with both hands to a man holding shopping"
+   }
+  ],
+  "implied": "Friendly, with a small smile inside: a chatty neighbour is nice, unless you are in a hurry. \"Talkative\" is neutral, and \"She never stops\" is a complaint.",
+  "colls": [
+   "a chatty neighbour",
+   "very chatty",
+   "in a chatty mood",
+   "a chatty message"
+  ],
+  "pattern": "be chatty",
+  "trap": "\"He is a gappi\" → \"He's very chatty\". If the person invents stories, say \"He makes things up\".",
+  "ask": "How do you escape politely from a very chatty neighbour?",
+  "syn": [],
+  "opp": [
+   "quiet"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-noisy-neighbours",
+  "word": "noisy neighbours",
+  "ipa": "/ˌnɔɪ.zi ˈneɪ.bəz/",
+  "say": "NOY-zee NAY-buz",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people near you who make too much noise",
+    "def": "People living near you who make too much noise.",
+    "ur": "شور مچانے والے پڑوسی",
+    "ex": "We've had noisy neighbours ever since we moved in.",
+    "photo": "tired woman with a pillow over her ears in a dark bedroom"
+   }
+  ],
+  "implied": "In Britain you try a friendly word first, then a note, and only then the council. Knocking on the wall counts as angry.",
+  "colls": [
+   "complain about noisy neighbours",
+   "noisy neighbours upstairs",
+   "put up with noisy neighbours",
+   "have noisy neighbours"
+  ],
+  "pattern": "noisy neighbours; \"The neighbours are so noisy\"",
+  "trap": "\"They do much noise\" → \"They make a lot of noise\". MAKE noise, not DO.",
+  "ask": "Tell us about the noisiest neighbours you have ever had.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-thin-walls",
+  "word": "thin walls",
+  "ipa": "/ˌθɪn ˈwɔːlz/",
+  "say": "THIN WAWLZ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "walls that let sound through",
+    "def": "Walls through which you can hear your neighbours.",
+    "ur": "پتلی دیواریں جن سے آواز آتی ہے",
+    "ex": "The walls are so thin that we can hear them sneeze.",
+    "photo": "person with an ear pressed against a wall and a surprised face"
+   }
+  ],
+  "implied": "Saying \"The walls are quite thin\" to a neighbour is the most tactful complaint in English: it blames the building.",
+  "colls": [
+   "have thin walls",
+   "paper-thin walls",
+   "hear through the wall",
+   "the walls are thin"
+  ],
+  "pattern": "hear something THROUGH the wall",
+  "trap": "\"The voice comes from the wall\" → \"I can hear them through the wall\". Say \"noise\" or \"sound\"; \"voice\" is only from a person's mouth.",
+  "ask": "What sounds do you hear through your walls?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-complain",
+  "word": "complain",
+  "ipa": "/kəmˈpleɪn/",
+  "say": "kum-PLAYN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say you are not happy with something",
+    "def": "To say that you are annoyed or not satisfied.",
+    "ur": "شکایت کرنا",
+    "ex": "Someone's complained about the noise again.",
+    "photo": "annoyed man in a dressing gown pointing upwards in a hallway"
+   }
+  ],
+  "implied": "\"I can't complain\" and \"Mustn't grumble\" are British answers to \"How are you?\", and they mean that life is quite good.",
+  "colls": [
+   "complain about the noise",
+   "complain to the landlord",
+   "I can't complain",
+   "complain loudly"
+  ],
+  "pattern": "complain TO someone ABOUT something",
+  "trap": "\"He did a complain against me\" → \"He complained about me\". The noun is \"complaint\".",
+  "ask": "When is it right to complain about a neighbour, and to whom?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "complaint",
+    "pos": "noun",
+    "ex": "We've had two complaints this week."
+   }
+  ]
+ },
+ {
+  "id": "lf-neighbours-keep-it-down",
+  "word": "keep it down",
+  "ipa": "/ˌkiːp ɪt ˈdaʊn/",
+  "say": "KEEP it DOWN",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make less noise",
+    "def": "To make less noise.",
+    "ur": "آواز آہستہ رکھنا",
+    "ex": "Could you keep it down a bit? The baby's asleep.",
+    "photo": "young woman in a doorway with one finger held to her lips"
+   }
+  ],
+  "implied": "Between \"Could you be a bit quieter?\" (polite) and \"Shut up!\" (rude). With \"could\" and \"a bit\" it is fine for neighbours; without them it is an order.",
+  "colls": [
+   "keep it down a bit",
+   "keep the noise down",
+   "try to keep it down",
+   "keep your voice down"
+  ],
+  "pattern": "keep it down; keep the noise / your voice down",
+  "trap": "\"Slow your voice\" → \"Keep your voice down\". And never \"Shut up\" to a neighbour.",
+  "ask": "Your upstairs neighbour is moving furniture at midnight. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-courtyard",
+  "word": "courtyard",
+  "ipa": "/ˈkɔːt.jɑːd/",
+  "say": "KORT-yahd",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "open space inside a building",
+    "def": "An open area surrounded by buildings or walls.",
+    "ur": "صحن",
+    "ex": "The children play cricket in the courtyard.",
+    "photo": "open paved square between old houses with a tree in the middle"
+   }
+  ],
+  "implied": "Traditional Pakistani homes are built around one, and describing \"sleeping in the courtyard in summer\" gives an IELTS speaking answer real colour.",
+  "colls": [
+   "a shared courtyard",
+   "in the courtyard",
+   "an inner courtyard",
+   "a shady courtyard"
+  ],
+  "pattern": "IN the courtyard",
+  "trap": "\"Veranda\" is a covered space along the house; the \"courtyard\" (sehn) is open to the sky.",
+  "ask": "Describe a courtyard that you remember from your childhood.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-shared",
+  "word": "shared",
+  "ipa": "/ʃeəd/",
+  "say": "SHAIRD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "used by more than one home",
+    "def": "Used by two or more people or homes.",
+    "ur": "مشترکہ",
+    "ex": "There's a shared garden behind the building.",
+    "photo": "several families relaxing on benches in one small green yard"
+   }
+  ],
+  "implied": "In advertisements \"shared\" means you will meet your neighbours, and also their habits: ask who cleans it.",
+  "colls": [
+   "a shared kitchen",
+   "a shared entrance",
+   "shared washing machines",
+   "shared responsibility"
+  ],
+  "pattern": "shared WITH others; a shared + noun",
+  "trap": "\"Common stairs\" is an old legal phrase; everyday English is \"shared stairs\". \"Common\" also means low-class in British English.",
+  "ask": "What would you find difficult about a shared kitchen?",
+  "syn": [
+   {
+    "w": "communal",
+    "diff": "formal, for buildings: \"the communal areas\""
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-maintenance-fee",
+  "word": "maintenance fee",
+  "ipa": "/ˈmeɪn.tən.əns ˌfiː/",
+  "say": "MAYN-tun-unss fee",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money for looking after a building",
+    "def": "Money that residents pay for cleaning and repairs in a building.",
+    "ur": "عمارت کی دیکھ بھال کا خرچہ",
+    "ex": "The maintenance fee covers the lift and the cleaning.",
+    "photo": "caretaker changing a lamp in a tidy lift lobby"
+   }
+  ],
+  "implied": "A reliable cause of arguments at residents' meetings: those on the ground floor never want to pay for the lift.",
+  "colls": [
+   "a monthly maintenance fee",
+   "pay the maintenance fee",
+   "a high maintenance fee",
+   "the fee covers the lift"
+  ],
+  "pattern": "a maintenance fee FOR something",
+  "trap": "\"Maintainance\" is a spelling mistake: the verb is \"maintain\", but the noun is \"maintenance\".",
+  "ask": "What should residents pay for together, and what alone?",
+  "syn": [
+   {
+    "w": "service charge",
+    "diff": "the usual British name for the same payment"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-residents-meeting",
+  "word": "residents' meeting",
+  "ipa": "/ˈrez.ɪ.dənts ˌmiː.tɪŋ/",
+  "say": "REZ-i-dunts MEE-ting",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "meeting of people living in a building",
+    "def": "A meeting of the people who live in a building or street.",
+    "ur": "رہائشیوں کا اجلاس",
+    "ex": "There's a residents' meeting about the parking on Tuesday.",
+    "photo": "small group of adults sitting in a circle of chairs in a hall"
+   }
+  ],
+  "implied": "People go because of one problem and leave with three. Speaking briefly and suggesting a solution earns quick respect.",
+  "colls": [
+   "go to a residents' meeting",
+   "hold a residents' meeting",
+   "a residents' meeting about parking",
+   "the residents' association"
+  ],
+  "pattern": "a residents' meeting (apostrophe after the s)",
+  "trap": "\"Society meeting\" → \"residents' meeting\". A \"society\" in English is a club or all the people of a country.",
+  "ask": "What would you suggest at a meeting about your building?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-take-in",
+  "word": "take in",
+  "ipa": "/ˌteɪk ˈɪn/",
+  "say": "tayk IN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "accept a delivery for someone",
+    "def": "To accept something delivered for a person who is not at home.",
+    "ur": "کسی کی چیز وصول کر کے رکھ لینا",
+    "ex": "Next door took it in for me.",
+    "photo": "neighbour handing over a brown box at a flat door in the evening"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "understand and remember",
+    "def": "To understand fully what you hear or read.",
+    "ur": "ذہن میں بٹھانا، سمجھنا",
+    "ex": "It was too much to take in at once."
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "deceive",
+    "def": "To make someone believe something false.",
+    "ur": "دھوکا دینا",
+    "ex": "We were completely taken in by his story."
+   }
+  ],
+  "implied": "Taking things in for one another is how many British neighbours learn each other's names, so do it gladly the first time.",
+  "colls": [
+   "take in a parcel",
+   "take in the news",
+   "a lot to take in",
+   "be taken in by someone"
+  ],
+  "pattern": "take something in (FOR someone); be taken in BY someone",
+  "trap": "\"He received my courier\" → \"He took in a parcel for me\". \"Courier\" is the driver or the company, not the thing.",
+  "ask": "Would you take something in for a neighbour whom you do not know?",
+  "syn": [],
+  "opp": [],
+  "link": "I took in the neighbour's post for weeks before I took in that he had moved."
+ },
+ {
+  "id": "lf-neighbours-do-someone-a-favour",
+  "word": "do someone a favour",
+  "ipa": "/ˌduː sʌm.wʌn ə ˈfeɪ.vər/",
+  "say": "doo sum-wun uh FAY-vur",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "help someone with something small",
+    "def": "To do something kind to help someone.",
+    "ur": "کسی کا کام کر دینا، احسان کرنا",
+    "ex": "Could you do me a favour and hold the door?",
+    "photo": "young man carrying heavy bags upstairs for an older neighbour"
+   }
+  ],
+  "implied": "\"Do me a favour\" before the request prepares the listener. Said alone with a flat voice (\"Oh, do me a favour!\"), it means \"I don't believe that\".",
+  "colls": [
+   "do me a favour",
+   "ask a favour",
+   "a big favour",
+   "owe someone a favour"
+  ],
+  "pattern": "do someone a favour; ask someone FOR a favour",
+  "trap": "\"Make me a favour\" or \"give me favour\" → \"do me a favour\". DO, never \"make\".",
+  "ask": "What was the last favour you did for a neighbour?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-return-the-favour",
+  "word": "return the favour",
+  "ipa": "/rɪˌtɜːn ðə ˈfeɪ.vər/",
+  "say": "ri-TURN thuh FAY-vur",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "help someone who helped you",
+    "def": "To help someone because they helped you before.",
+    "ur": "احسان کا بدلہ اتارنا",
+    "ex": "She fed our cat, so we returned the favour in August.",
+    "photo": "woman offering a plate of homemade biscuits at a neighbour's door"
+   }
+  ],
+  "implied": "Neighbours keep a quiet balance: British people feel uneasy when they only receive, so let them do something for you too.",
+  "colls": [
+   "return the favour",
+   "happy to return the favour",
+   "a chance to return the favour",
+   "one day I'll return the favour"
+  ],
+  "pattern": "return the favour (BY + -ing)",
+  "trap": "\"I will give back your favour\" → \"I'll return the favour\". Counting favours aloud sounds cold in both languages.",
+  "ask": "How could you return the favour if a neighbour looked after your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-welcoming",
+  "word": "welcoming",
+  "ipa": "/ˈwel.kə.mɪŋ/",
+  "say": "WEL-kuh-ming",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "friendly to new people",
+    "def": "Friendly to people who are new or visiting.",
+    "ur": "خوش اخلاق، گرم جوشی سے ملنے والا",
+    "ex": "Everyone on our street was so welcoming when we arrived.",
+    "photo": "smiling neighbours bringing a cake to a family with moving boxes"
+   }
+  ],
+  "implied": "A strong compliment to a place or its people, and the perfect word for describing hospitality in Pakistan.",
+  "colls": [
+   "a welcoming neighbour",
+   "a warm and welcoming place",
+   "feel welcoming",
+   "a welcoming smile"
+  ],
+  "pattern": "be welcoming (TO someone)",
+  "trap": "\"They did much hospitality\" → \"They were so welcoming\" or \"so hospitable\".",
+  "ask": "How do people welcome a new family in your area?",
+  "syn": [],
+  "opp": [
+   "unfriendly"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-community",
+  "word": "community",
+  "ipa": "/kəˈmjuː.nə.ti/",
+  "say": "kuh-MYOO-nuh-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people who live in the same area",
+    "def": "All the people who live in a place or share something.",
+    "ur": "برادری، محلے دار",
+    "ex": "It's a small community, everyone knows everyone.",
+    "photo": "street party with neighbours of all ages at long tables with food"
+   }
+  ],
+  "implied": "\"A real sense of community\" is one of the highest compliments for an area. \"The Pakistani community in Bradford\" is a neutral, normal phrase.",
+  "colls": [
+   "a close community",
+   "the local community",
+   "a sense of community",
+   "a community centre"
+  ],
+  "pattern": "IN the community; a community OF + people",
+  "trap": "\"Biradari\" means relatives by family line; \"community\" is anyone living together or sharing an interest.",
+  "ask": "What gives your area a sense of community, or what is missing?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-look-out-for-each-other",
+  "word": "look out for each other",
+  "ipa": "/ˌlʊk ˈaʊt fər iːtʃ ˌʌð.ər/",
+  "say": "luuk OWT fur eech UTH-ur",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "protect and help one another",
+    "def": "To make sure that the people around you are safe and well.",
+    "ur": "ایک دوسرے کا خیال رکھنا",
+    "ex": "We've got old neighbours, so we all look out for each other.",
+    "photo": "young woman carrying shopping bags for an elderly neighbour on stairs"
+   }
+  ],
+  "implied": "Warm and quiet: it is care without interfering, like noticing that somebody's curtains are still closed at noon.",
+  "colls": [
+   "look out for each other",
+   "look out for your neighbours",
+   "look out for older people",
+   "always look out for him"
+  ],
+  "pattern": "look out FOR someone",
+  "trap": "\"Look after\" means full care, as for a child; \"look out for\" is just keeping a friendly eye.",
+  "ask": "How do people in your street look out for each other?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-anti-social",
+  "word": "anti-social",
+  "ipa": "/ˌæn.tiˈsəʊ.ʃəl/",
+  "say": "AN-tee-SOH-shul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "bothering or harming other people",
+    "def": "Bothering or harming the people around you.",
+    "ur": "دوسروں کو تنگ کرنے والا",
+    "ex": "Loud music at 3 a.m. is just anti-social.",
+    "photo": "teenagers with a loud speaker sitting on dark stairs beside litter"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not wanting company",
+    "def": "Not wanting to spend time with others.",
+    "ur": "میل جول سے گریز کرنے والا",
+    "ex": "I'm feeling a bit anti-social tonight, I'll stay in."
+   }
+  ],
+  "implied": "\"Anti-social behaviour\" is the official British phrase for noise, rubbish and trouble in the street. In the second sense it is a light excuse about yourself.",
+  "colls": [
+   "anti-social behaviour",
+   "an anti-social neighbour",
+   "anti-social hours",
+   "feel anti-social"
+  ],
+  "pattern": "anti-social + noun",
+  "trap": "The word does not mean shy: a shy person is \"shy\" or \"quiet\".",
+  "ask": "What anti-social behaviour annoys you most in your area?",
+  "syn": [],
+  "opp": [],
+  "link": "I'm not anti-social, I just hate anti-social neighbours."
+ },
+ {
+  "id": "lf-neighbours-hold-the-lift",
+  "word": "hold the lift",
+  "ipa": "/ˌhəʊld ðə ˈlɪft/",
+  "say": "HOHLD thuh LIFT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "keep the lift doors open",
+    "def": "To keep the lift doors open for someone.",
+    "ur": "لفٹ روکے رکھنا",
+    "ex": "Hold the lift! I'm coming!",
+    "photo": "hand stopping closing metal doors as a man with bags runs up"
+   }
+  ],
+  "implied": "Doing it for a stranger is basic manners; pretending that you did not hear is a small crime that everybody commits once.",
+  "colls": [
+   "hold the lift for someone",
+   "hold the door",
+   "hold the lift, please",
+   "call the lift"
+  ],
+  "pattern": "hold the lift (FOR someone)",
+  "trap": "\"Stop the lift\" sounds like an emergency → \"Hold the lift, please!\" Americans say \"Hold the elevator!\"",
+  "ask": "What do you talk about with neighbours in the lift?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-weve-just-moved-in-upstairs",
+  "word": "We've just moved in upstairs.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "introduce yourself to neighbours",
+    "def": "You tell your new neighbours who you are.",
+    "ur": "ہم اوپر والی منزل پر نئے آئے ہیں",
+    "ex": "\"Hi, we've just moved in upstairs.\" \"Oh, welcome! I'm Sue, by the way.\""
+   }
+  ],
+  "implied": "Two minutes at the door on the first weekend save months of silence. A plate of sweets is a charming Pakistani touch that works everywhere.",
+  "colls": [
+   "Welcome!",
+   "I'm at number twelve.",
+   "If you need anything, just knock.",
+   "These are for you."
+  ],
+  "pattern": "have just + past participle",
+  "trap": "\"We are shifted here newly\" → \"We've just moved in\".",
+  "ask": "Introduce yourself and your family to a new neighbour in five sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-if-you-need-anything-just-knock",
+  "word": "If you need anything, just knock.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offer help to a neighbour",
+    "def": "You tell a neighbour that they can ask you for help.",
+    "ur": "کسی چیز کی ضرورت ہو تو بس دروازہ کھٹکھٹا دیں",
+    "ex": "\"If you need anything, just knock.\" \"That's so kind, thank you.\""
+   }
+  ],
+  "implied": "Partly politeness, partly real. Small things (sugar, a drill, a question about bins) are truly welcome; big favours need a closer friendship.",
+  "colls": [
+   "That's so kind.",
+   "You've got my number.",
+   "We're at number four.",
+   "Don't be shy."
+  ],
+  "pattern": "if + present, + imperative",
+  "trap": "\"Without any hesitation you can disturb me\" → \"Just knock any time\".",
+  "ask": "An old neighbour lives alone. Offer help without making them feel weak.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-sorry-to-bother-you",
+  "word": "Sorry to bother you.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "start a request to a neighbour",
+    "def": "You say sorry before you ask someone for something.",
+    "ur": "معاف کیجیے، آپ کو زحمت دی",
+    "ex": "\"Sorry to bother you. Have you got a minute?\" \"Of course, what's up?\""
+   }
+  ],
+  "implied": "The key that opens every British door. After it, ask quickly: five apologies in a row become tiring.",
+  "colls": [
+   "Have you got a minute?",
+   "It won't take long.",
+   "Is this a bad time?",
+   "I hate to ask, but ..."
+  ],
+  "pattern": "sorry to + verb",
+  "trap": "\"Sorry for disturb\" → \"Sorry to disturb you\" or \"Sorry to bother you\".",
+  "ask": "Knock on a neighbour's door and ask to use their phone.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-did-a-parcel-come-for-me",
+  "word": "Did a parcel come for me?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask a neighbour about a delivery",
+    "def": "You ask whether a neighbour received something for you.",
+    "ur": "کیا میرا کوئی پارسل آیا تھا؟",
+    "ex": "\"Did a parcel come for me?\" \"Yes, hang on, it's in the hall.\""
+   }
+  ],
+  "implied": "Bring the small card that the driver left, and do not stay to chat unless you are asked in.",
+  "colls": [
+   "Hang on, I'll get it.",
+   "They left a card.",
+   "Thanks for taking it in.",
+   "I'll do the same for you."
+  ],
+  "pattern": "come FOR someone",
+  "trap": "\"Has my parcel been reached?\" → \"Did a parcel come for me?\"",
+  "ask": "Collect a parcel from a neighbour whom you have never met.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-would-you-mind-turning-the-music-down",
+  "word": "Would you mind turning the music down?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask politely for less noise",
+    "def": "You politely ask a neighbour to make their music quieter.",
+    "ur": "آواز ذرا کم کر دیں گے؟",
+    "ex": "\"Would you mind turning the music down? I'm up at five.\" \"Oh, sorry, of course!\""
+   }
+  ],
+  "implied": "\"Would you mind ...?\" is asked as a question about feelings, so the good answer is \"No, not at all\". Give a reason, smile, and thank them at once.",
+  "colls": [
+   "It's just a bit loud.",
+   "I'm up early.",
+   "Thanks, I appreciate it.",
+   "Sorry, we didn't realise."
+  ],
+  "pattern": "would you mind + -ing",
+  "trap": "\"Would you mind to turn it down?\" → \"Would you mind turning it down?\" A \"Yes\" here means \"I do mind\".",
+  "ask": "It is midnight and your neighbours have guests. What exactly do you say at the door?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-were-having-a-few-people-over-tonight",
+  "word": "We're having a few people over tonight.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "warn neighbours about a party",
+    "def": "You tell the neighbours that you will have guests, so there may be noise.",
+    "ur": "آج رات ہمارے ہاں کچھ مہمان آ رہے ہیں",
+    "ex": "\"We're having a few people over tonight. Let us know if it's too loud.\" \"No worries, have fun!\""
+   }
+  ],
+  "implied": "Good manners in shared buildings. \"A few\" is flexible: it can mean four or twenty-five.",
+  "colls": [
+   "Let us know if it's too loud.",
+   "We'll finish by eleven.",
+   "You're welcome to join us.",
+   "Have fun!"
+  ],
+  "pattern": "have people over / round",
+  "trap": "\"We have a function at our home\" → \"We're having people over\" or \"We're having a party\". \"Function\" for a party is South Asian English.",
+  "ask": "You have a mehndi at home on Friday. Tell a British neighbour what to expect.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-is-this-your-car-youve-blocked-me",
+  "word": "Is this your car? You've blocked me in.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone to move their car",
+    "def": "You tell a neighbour that their car stops yours from leaving.",
+    "ur": "یہ آپ کی گاڑی ہے؟ میرا راستہ رک گیا ہے",
+    "ex": "\"Is this your car? You've blocked me in.\" \"So sorry, I'll move it right now.\""
+   }
+  ],
+  "implied": "Direct but fair. Leave off any lecture: once the car has moved, \"Thanks, no problem\" keeps the peace.",
+  "colls": [
+   "I'll move it now.",
+   "I'm in a bit of a hurry.",
+   "That's my space, I think.",
+   "Could you park a bit further up?"
+  ],
+  "pattern": "block someone in",
+  "trap": "\"Your car is standing before my car\" → \"You've blocked me in\". Cars are \"parked\", they do not \"stand\".",
+  "ask": "A visitor's car is in front of your gate and you are late. Speak to the owner.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-the-lifts-out-of-order-again",
+  "word": "The lift's out of order again.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain that the lift is broken",
+    "def": "You tell a neighbour that the lift is not working, not for the first time.",
+    "ur": "لفٹ پھر خراب ہے",
+    "ex": "\"The lift's out of order again.\" \"Brilliant. Six floors with the shopping.\""
+   }
+  ],
+  "implied": "\"Again\" holds all the anger, and \"Brilliant\" is sarcasm. Complaining together is a very British way to become friends.",
+  "colls": [
+   "Has anyone rung them?",
+   "That's the third time.",
+   "I'll need a rest halfway.",
+   "Good exercise, I suppose."
+  ],
+  "pattern": "be out of order (for public machines)",
+  "trap": "\"Lift is not in working\" → \"The lift's not working\" or \"out of order\".",
+  "ask": "Complain about something in your building with humour and then suggest a solution.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-we-should-have-you-round-for-dinner",
+  "word": "We should have you round for dinner.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "suggest inviting a neighbour",
+    "def": "You say that you want to invite someone to eat at your home.",
+    "ur": "کسی دن آپ ہمارے ہاں کھانے پر آئیں",
+    "ex": "\"We should have you round for dinner.\" \"We'd love that!\""
+   }
+  ],
+  "implied": "Without a day it may only be friendliness, as with \"We must have lunch\". If you mean it, add a date: \"Are you free on Sunday?\"",
+  "colls": [
+   "We'd love that!",
+   "Are you free on Sunday?",
+   "Is there anything you don't eat?",
+   "Can I bring something?"
+  ],
+  "pattern": "have someone round/over FOR + meal",
+  "trap": "\"You must come to our home\" can sound like an order → \"We'd love to have you round. How about Sunday?\"",
+  "ask": "Invite your British neighbours to a Pakistani dinner. Ask about their food and explain the plan.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-neighbours-mind-if-i-squeeze-past",
+  "word": "Mind if I squeeze past?",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to pass someone in a narrow place",
+    "def": "You ask someone on the stairs or in a corridor to let you pass.",
+    "ur": "ذرا گزرنے دیں گے؟",
+    "ex": "\"Mind if I squeeze past?\" \"Sorry, let me move this pushchair.\""
+   }
+  ],
+  "implied": "Short for \"Do you mind if I ...?\" Pushing past without a word is very rude in Britain, even in a hurry.",
+  "colls": [
+   "Can I just get past?",
+   "Sorry, coming through.",
+   "After you.",
+   "Let me get the door for you."
+  ],
+  "pattern": "(Do you) mind if I + present verb?",
+  "trap": "\"Give me side\" or \"side please\" → \"Excuse me, can I just get past?\"",
+  "ask": "You are carrying shopping, and three neighbours are chatting on the stairs. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

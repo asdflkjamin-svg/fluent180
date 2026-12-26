@@ -1,0 +1,345 @@
+# rent | /rent/ | RENT | A2
+= verb | L | pay to live somewhere or use something | To pay regularly to live in or use something that belongs to someone else. | کرائے پر لینا | We're renting until we can afford to buy. | young couple holding keys in the empty living room of a flat
+= noun | L | money paid for a home | The money that you pay to live in a home that is not yours. | کرایہ | The rent is due on the first of the month. | hand counting banknotes on a table beside a set of door keys
+i In big cities abroad renting is normal at any age and not a sign of failure. Asking friends "How much rent do you pay?" is a bit personal, so say "Are rents high round here?"
+c pay the rent; rent a flat; the rent goes up; three months' rent
+p rent something FROM someone; rent something (OUT) TO someone
+t "I took a house on rent" → "I rented a house" or "I'm renting". "Fare" is for buses and taxis, not for homes.
+a What share of a normal salary goes on rent in your city?
+s let = British: what the OWNER does; hire = British, for cars and halls, for a short time
+o buy
+l I rent a small flat, and the rent goes up every year.
+
+# to let | /tə ˈlet/ | tuh LET | B1
+= adjective | L | available for rent (British) | Of a house or flat: available for someone to rent. | کرائے کے لیے خالی | There's a flat to let above the bakery. | empty flat with bare windows above a small row of shops
+i Seen on boards outside houses in Britain. Visitors famously read it as "toilet" with a letter missing.
+c a flat to let; a room to let; rooms to let; let a flat
+p a flat TO LET; let something (OUT) TO someone
+t "To-let is available" → "There's a flat to let" or "a flat for rent".
+a How do people in your area find out that a house is empty?
+s for rent = the American form, understood everywhere
+
+# landlord | /ˈlænd.lɔːd/ | LAND-lord | B1
+= noun | L | owner who rents out a home | A person who owns a house or flat and rents it to others. | مالک مکان | The landlord lives downstairs. | man handing a set of keys to a new tenant at a doorway
+i A woman is a "landlady", though "landlord" is now often used for both. Everyone has a landlord story, so it is an easy topic with other renters.
+c a good landlord; ring the landlord; a private landlord; the landlord put the rent up
+p a landlord; my landlord
+t "House owner" or "malik" → "landlord". In Pakistani news a "landlord" is a big landowner with villages; abroad it is just a person with a flat to rent.
+a What makes a good landlord?
+s owner = the person who has it, rented out or not
+o tenant
+
+# tenant | /ˈten.ənt/ | TEN-unt | B1
+= noun | L | person who rents a home | A person who pays rent to live in a home. | کرایہ دار | The new tenants are moving in on Saturday. | young family standing with boxes outside the front door of a house
+i "We're looking for a quiet, professional tenant" in an advertisement means: a good job, no parties, probably no children.
+c a new tenant; the previous tenant; a good tenant; a tenant's rights
+p a tenant IN/OF a building
+t "Renter" is American → "tenant" in Britain. The stress is on the first part: TEN-unt, not "ten-ANT".
+a Would you rather be a tenant or an owner? Why?
+o landlord
+
+# letting agent | /ˈlet.ɪŋ ˌeɪ.dʒənt/ | LET-ing AY-junt | B2
+= noun | L | company that rents homes for owners | A person or company that finds tenants and looks after homes for landlords. | پراپرٹی ڈیلر (کرائے کا) | We found the flat through a letting agent. | agent in a suit showing a couple round an empty bright flat
+i Remember who pays the agent: the landlord. So smile, but check every sentence they say, especially "very sought-after area".
+c a local letting agent; go through a letting agent; ring the letting agent; the agent's fee
+p THROUGH a letting agent
+t "Property dealer" → "letting agent" (renting) or "estate agent" (buying and selling). "Dealer" alone can suggest drugs.
+a What questions would you ask an agent on the phone?
+s estate agent = sells homes, and often rents them too; realtor = American
+
+# viewing | /ˈvjuː.ɪŋ/ | VYOO-ing | B2
+= noun | L | visit to see a home before renting | An arranged visit to look at a house or flat that you may rent or buy. | مکان دیکھنے جانا | I've got three viewings on Saturday. | couple looking up at the ceiling of an empty room with an agent
+i Be on time and well dressed: the agent is viewing you too. Popular flats go within a day, so take your documents with you.
+c book a viewing; arrange a viewing; go to a viewing; a second viewing
+p a viewing OF the flat; have/book a viewing
+t "I want to see the flat visit" → "I'd like to book a viewing".
+a What do you check first when you view a home?
+
+# contract | /ˈkɒn.trækt/ | KON-trakt | B1
+= noun | L | written legal agreement | A written legal agreement between people or companies. | معاہدہ، ایگریمنٹ | Read the contract before you sign it. | hand holding a pen over the last page of a thick document
+i For a home the exact word is "tenancy agreement". Asking for a day to read it is sensible and never rude; pressure to sign at once is a warning.
+c sign a contract; a twelve-month contract; break a contract; read the contract
+p a contract WITH someone; UNDER the contract
+t "Do the agreement" → "sign the contract". Noun: KON-trakt; the verb is kun-TRAKT and can mean catch an illness.
+a What would you look for in a rental contract?
+s lease = the usual American word, and used in Britain for long contracts
+
+# notice | /ˈnəʊ.tɪs/ | NOH-tiss | B1
+= noun | L | warning before leaving | A formal warning that you will leave a home or job after a certain time. | پیشگی اطلاع، نوٹس | You have to give a month's notice. | envelope with a letter lying beside door keys on a kitchen table
+= verb | L | see and become aware | To see something and become aware of it. | غور کرنا، نظر آنا | Did you notice the damp on the wall? | woman pointing at a dark damp patch in the corner of a room
+i "I've handed in my notice" means I am leaving my job or flat. "At short notice" means with little time to prepare.
+c give notice; a month's notice; hand in your notice; at short notice
+p give (someone) a month's notice; notice something / notice that ...
+t "Give notice of one month" → "give a month's notice" (with 's). To "notice" someone is just to see them, not to warn them.
+a How much notice should a tenant give before leaving, in your opinion?
+l When he gave me notice, I noticed that he was almost crying.
+
+# move in | /ˌmuːv ˈɪn/ | moov IN | B1
+= verb | L | start living in a new home | To start living in a new home. | نئے گھر میں منتقل ہونا | When can we move in? | family carrying boxes and plants through an open front door
+i "They've moved in together" usually means a couple now share a home, married or not. The first evening among boxes with a takeaway is a loved tradition.
+c move in on Saturday; move in with friends; ready to move in; move in together
+p move in; move IN WITH someone; move INTO a flat
+t "We shifted to new house" → "We moved into a new house". "Shift" for changing homes is Pakistani and Indian English.
+a Describe the day your family moved into your present home.
+o move out
+
+# move out | /ˌmuːv ˈaʊt/ | moov OWT | B1
+= verb | L | leave a home for good | To leave the place where you live and go to live somewhere else. | گھر چھوڑ کر جانا | My son moved out when he got a job in Leeds. | young man waving from a loaded van outside his parents' house
+i In Britain and America moving out of your parents' home at eighteen or twenty is a proud step, not a family quarrel. Living with parents as an adult may need a short, relaxed explanation there.
+c move out of a flat; move out of your parents' house; ask someone to move out; move out by Friday
+p move out (OF somewhere)
+t "He left us and became separate" sounds like a fight → "He's moved out and has his own place".
+a When do people usually move out of their parents' home in your culture?
+o move in
+
+# move house | /ˌmuːv ˈhaʊs/ | moov HOWSS | B1
+= verb | L | change the home you live in | To leave one home and go to live in another. | گھر بدلنا | We're moving house in June. | removal van with open doors full of furniture outside a brick house
+i Often called one of the three most stressful events in life, so people offer sympathy and boxes. A small "new home" gift is usual afterwards.
+c move house twice; hate moving house; since we moved house; help someone move house
+p move house (no "the", no "a")
+t "We are shifting our house" sounds as if you push the building → "We're moving house".
+a How many times has your family moved house, and why?
+s relocate = formal: move for work, or of a company
+
+# pack up | /ˌpæk ˈʌp/ | pak UP | B1
+= verb | L | put everything into boxes | To put all your things into boxes or bags before leaving. | سامان باندھنا | We packed up the whole flat in one weekend. | woman wrapping plates in paper beside open cardboard boxes
+= verb | F | stop working (informal) | Of a machine: to stop working. | خراب ہو جانا، جواب دے جانا | The fridge packed up last night.
+i "Pack up and go home" also means stop trying. Write on each box which room it belongs to: the traditional advice from everybody.
+c pack up the kitchen; pack up your things; pack up and leave; the boiler's packed up
+p pack something up
+t "Do packing of house" → "pack up the house" or "do the packing".
+a Which things would you pack last, and which would you leave behind?
+o unpack
+l Just as we were packing up the kitchen, the kettle packed up.
+
+# unpack | /ˌʌnˈpæk/ | un-PAK | B1
+= verb | L | take things out of boxes | To take things out of boxes or bags. | سامان کھولنا | It took us a month to unpack everything. | man lifting books out of a cardboard box in a new living room
+= verb | F | explain part by part | To explain an idea in small parts. | کھول کر بیان کرنا | Let's unpack that question a little.
+i Everyone has one box that is never unpacked and moves from home to home.
+c unpack a box; unpack your suitcase; finish unpacking; start unpacking
+p unpack something
+t "Open the luggage" → "unpack". You can open a suitcase and still not unpack it.
+a What do you unpack first in a new place?
+o pack
+
+# removal van | /rɪˈmuː.vəl ˌvæn/ | ri-MOO-vul van | B2
+= noun | L | large van for moving furniture | A large vehicle used to carry furniture to a new home. | گھریلو سامان منتقل کرنے والی گاڑی | The removal van's coming at eight. | two workers lifting a wrapped sofa into a big white vehicle
+i The workers are "removal men" or "movers". Tea, biscuits and sometimes a tip keep your furniture safe.
+c hire a removal van; the removal men; load the removal van; a removal company
+p hire a removal van
+t "Shifting truck" → "removal van". In America: "moving truck".
+a How do people in your city move their furniture?
+
+# cardboard box | /ˌkɑːd.bɔːd ˈbɒks/ | KAHD-bord BOKS | B1
+= noun | L | strong brown paper box | A box made from thick, stiff brown paper. | گتے کا ڈبا، کارٹن | Ask the shop for some empty cardboard boxes. | pile of plain brown boxes with tape in an empty hallway
+i Shops are often happy to give them away: "Have you got any spare boxes? I'm moving" works well with a smile.
+c an empty cardboard box; tape up a cardboard box; flatten the boxes; a pile of cardboard boxes
+p a cardboard box; made OF cardboard
+t "Carton" → "cardboard box". In Britain a carton usually holds milk, juice or eggs.
+a What would you write on the sides of your boxes when you move?
+
+# studio flat | /ˌstjuː.di.əʊ ˈflæt/ | STYOO-dee-oh FLAT | B2
+= noun | L | home with one main room | A small flat with one room for sleeping, living and cooking, and a separate bathroom. | ایک کمرے کا فلیٹ | A studio flat is enough for me, I'm hardly ever home. | small single room home with a bed, sofa and tiny kitchen together
+i The usual first home of a single person in a big city, and nothing to be ashamed of. "Compact studio" in an advert means very, very small.
+c a tiny studio flat; rent a studio flat; a studio flat near the centre; live in a studio flat
+p in a studio flat
+t "One-room flat" makes people ask about a bedroom → "a studio" (no bedroom) or "a one-bedroom flat" (bedroom and living room).
+a Could you live happily in a studio flat? What would you miss?
+s one-bedroom flat = has a separate bedroom; studio apartment = the American name
+
+# furnished | /ˈfɜː.nɪʃt/ | FUR-nisht | B1
+= adjective | L | rented with furniture inside | Of a home for rent: with furniture already in it. | فرنیچر سمیت | Is it furnished or unfurnished? | ready flat with a bed, wardrobe, table and chairs all in place
+i Furnished may mean a lovely home or an old bed and one chair, so ask for a list. The list, called an "inventory", protects your deposit.
+c a furnished flat; fully furnished; partly furnished; well furnished
+p furnished WITH something
+t In Pakistan "furnished" can mean only cupboards and fans; abroad it means beds, sofa and table.
+a Would you rent a furnished or an unfurnished place? Why?
+o unfurnished
+
+# flatmate | /ˈflæt.meɪt/ | FLAT-mayt | B1
+= noun | L | person you share a flat with | A person who shares a flat with you but is not family. | فلیٹ کا ساتھی | My flatmate never washes his plates. | two young people cooking and laughing in a small shared kitchen
+i It says clearly "not my partner". Men and women commonly share flats as flatmates abroad, and nobody assumes a romance.
+c a new flatmate; look for a flatmate; get on with your flatmate; my old flatmate
+p share a flat WITH someone
+t "My room partner" → "my flatmate" or "my roommate". "Partner" means husband, wife, boyfriend or girlfriend.
+a What qualities would you want in a flatmate?
+s roommate = American for a flatmate; in Britain, someone in the same bedroom; housemate = shares a house
+
+# share | /ʃeər/ | SHAIR | A2
+= verb | L | use together with others | To have or use something at the same time as another person. | مل کر استعمال کرنا | We share a kitchen with two other students. | four students cooking side by side in one small kitchen
+= verb | F | tell your feelings or news | To tell other people your ideas, feelings or news. | دوسروں کو بتانا | Thanks for sharing that with us.
+= noun | L | one person's part | The part of something that belongs to one person. | حصہ | My share of the rent is four hundred.
+i In a shared house most quarrels are about three things: food, dishes and bills. Labelled shelves in the fridge are normal, not unfriendly.
+c share a room; share the bills; a fair share; share the cost
+p share something WITH someone
+t "We do sharing of rent" → "We share the rent" or "We split the rent".
+a What would you happily share with a flatmate, and what never?
+s split = divide the cost: "Let's split the bill"
+l We share the flat equally, so everyone pays an equal share.
+
+# wear and tear | /ˌweər ən ˈteər/ | WAIR un TAIR | C1
+= noun | L | normal damage from daily use | Small damage that happens through normal use over time. | روزمرہ استعمال سے ہونے والی گھسائی | You can't charge me for that, it's just wear and tear. | faded carpet and scuffed paint along a well-used hallway
+i The magic phrase when you leave a rented home: a landlord may charge for real damage, but not for ordinary use.
+c normal wear and tear; fair wear and tear; signs of wear and tear; wear and tear on the carpet
+p uncountable: some wear and tear ON something
+t "Tear" here sounds like "air", not like the tears that you cry.
+a What shows wear and tear in your home?
+s damage = something broken by an accident or carelessness
+
+# area | /ˈeə.ri.ə/ | AIR-ee-uh | A2
+= noun | L | part of a town | A part of a town or country. | علاقہ | Is this a safe area to live in? | quiet leafy street with houses, parked bicycles and children playing
+i "Up-and-coming area" in an advert means cheap now but improving; "lively" means noisy. "What's the area like?" is the question that brings honest answers.
+c a quiet area; a safe area; a residential area; live in the area
+p IN an area
+t "Locality", "colony" and "society" (Pakistani English) → "area" or "neighbourhood". "Colony" sounds like history or ants.
+a How would you describe your area to someone who wants to move there?
+
+# location | /ləʊˈkeɪ.ʃən/ | loh-KAY-shun | B1
+= noun | L | place where something is | The place where a building or person is. | جگہ، محلِ وقوع | It's tiny, but the location is perfect. | apartment building beside a park and a busy tram stop
+i "Location, location, location" is the famous rule of buying a home: you can change the kitchen, but not the street.
+c a great location; a central location; the exact location; share your location
+p IN a good location
+t "It is on very posh location" → "It's in a very good location". You are IN a location, not ON it.
+a Which matters more to you: the location, the size or the price?
+
+# terraced house | /ˌter.əst ˈhaʊs/ | TERR-ust HOWSS | B2
+= noun | L | house joined to others in a row | A house in a row of similar houses joined together at the sides. | قطار میں جڑے ہوئے گھروں میں سے ایک | They bought a terraced house near the river. | long row of joined brick houses with coloured front doors
+i British people say the type of house to show size and price: terraced (joined on both sides), semi-detached (joined on one side), detached (stands alone, the most expensive).
+c a small terraced house; a row of terraced houses; a semi-detached house; a detached house
+p a terraced house
+t In Pakistan a "terrace" is an open roof or balcony; a "terraced house" has nothing to do with that.
+a Which type of house is common in your city: joined, semi-detached or standing alone?
+s town house = the usual American name for a joined house
+
+# mortgage | /ˈmɔː.ɡɪdʒ/ | MOR-gij | B2
+= noun | L | loan for buying a home | A large loan from a bank for buying a house or flat. | گھر خریدنے کے لیے بینک کا قرض | They've got twenty years left on their mortgage. | couple signing papers with a banker beside a small model house
+i "We've got a mortgage" means "we own our home, more or less". Many people have one until they are sixty. If you avoid interest, you can simply say "I'd rather not take a loan with interest".
+c pay the mortgage; get a mortgage; pay off the mortgage; a monthly mortgage payment
+p a mortgage ON a house
+t The "t" is silent: "MOR-gij". Rent goes to an owner; a mortgage goes to the bank.
+a Would you take a mortgage or rent for longer? Why?
+h Old French "mort gage" = dead pledge: the promise "dies" when the loan is paid.
+
+# inventory | /ˈɪn.vən.tər.i/ | IN-vun-tree | C1
+= noun | L | list of everything in the home | A list of the furniture and things in a rented home and their condition. | سامان کی فہرست | Check the inventory before you sign it. | person with a clipboard checking chairs and lamps in a furnished room
+i Boring but valuable: add every scratch and stain that you see on the first day, or you may pay for them on the last.
+c check the inventory; sign the inventory; go through the inventory; an inventory of the furniture
+p an inventory OF something; ON the inventory
+t "Samaan ki list" → "the inventory". In a shop, "inventory" (American) means the goods in stock.
+a What would be on the inventory of the room you are in now?
+
+# reference | /ˈref.ər.əns/ | REF-runss | B2
+= noun | L | letter saying you are reliable | A letter or statement from someone who knows you, saying that you are reliable. | سفارشی خط، تصدیقی خط | The agent needs a reference from your last landlord. | woman handing a sealed white envelope across a desk to an agent
+= noun | L | mention of something | An act of mentioning something. | حوالہ، ذکر | He made no reference to the broken window.
+i Normal paperwork, not mistrust. Choose someone who answers emails, because slow references lose flats.
+c ask for a reference; a good reference; write someone a reference; references required
+p a reference FROM someone; make reference TO something
+t In Pakistan "I have a reference" means an influential contact; abroad it is only a letter about your character, and hinting at contacts looks bad.
+a Who could write you a reference, and what would they say about you?
+s referee = the person who writes it (British)
+
+# evict | /ɪˈvɪkt/ | i-VIKT | B2 | neutral | negative
+= verb | L | legally force a tenant out | To force someone to leave a home by law. | زبردستی گھر سے نکالنا، بے دخل کرنا | They were evicted for not paying the rent. | sad family standing on a pavement beside their furniture and bags
+i A serious word with real fear in it. In many countries a landlord cannot evict someone without a court and a long notice.
+c evict a tenant; get evicted; be evicted from; threaten to evict
+p evict someone FROM somewhere; often passive: be evicted
+t "The owner fired us from the house" → "The landlord evicted us". You are fired from a job only.
+a What should happen when a tenant loses their job and cannot pay?
+f eviction = noun = They received an eviction letter.
+s kick out = informal: "He kicked us out"
+
+# settle in | /ˌset.əl ˈɪn/ | SET-ul IN | B2
+= verb | L | become comfortable in a new place | To begin to feel at home in a new house, job or school. | نئی جگہ میں دل لگنا، سیٹ ہونا | Have you settled in yet? | smiling woman placing a plant on the windowsill of her new flat
+i The kind question for anyone new, usually asked for the first month or two. Answer "Getting there, thanks!"
+c settle in quickly; settle in nicely; help someone settle in; take time to settle in
+p settle in; settle INTO + place
+t "I am set here now" → "I've settled in". "Settle" with children and a job can also mean a calm family life: "settle down".
+a What helped you settle in the last time you started somewhere new?
+
+# pet-friendly | /ˈpet ˌfrend.li/ | PET FREND-lee | B2
+= adjective | L | where animals are allowed | Of a home or hotel: allowing animals. | جہاں پالتو جانور رکھنے کی اجازت ہو | We can't find a pet-friendly flat anywhere. | woman with a small dog sitting on a sofa in a rented flat
+i The pattern "-friendly" is very productive: family-friendly, budget-friendly, user-friendly. Many contracts say "no pets", and a hidden cat can cost you your deposit.
+c a pet-friendly flat; pet-friendly hotels; is it pet-friendly?; family-friendly
+p noun + -friendly
+t "Pets are allow" → "Pets are allowed" or "It's pet-friendly".
+a Which "-friendly" word describes the ideal home for you?
+
+# Is the flat still available? | | | A2
+= phrase | L | ask if a home is still free | You ask by phone or message whether a home has been rented yet. | کیا فلیٹ ابھی خالی ہے؟ | "Hi, is the flat still available?" "Yes, when would you like to see it?"
+i The first sentence of every call or message about a rental. Add your name, your job and when you could come, and you will get more replies.
+c When could I see it?; It's just gone, I'm afraid.; I'm calling about the flat.; I'm looking for something from June.
+p be available (FROM + date)
+t "Is flat vacant for rent?" → "Is the flat still available?"
+a Leave a message for a landlord: who you are, which flat you mean and when you can visit.
+
+# Are bills included? | | | B1
+= phrase | L | ask what the rent covers | You ask whether gas, electricity and water are part of the rent. | کیا بل کرائے میں شامل ہیں؟ | "Are bills included?" "Water is, but not gas or electricity."
+i A vital question: the same rent can be cheap or expensive depending on this answer. "Bills included" often means "up to a limit".
+c How much are the bills roughly?; Is there any council tax?; What about the internet?; That's extra.
+p be included (IN the rent)
+t "Rent is with bills?" → "Are bills included in the rent?"
+a Ask an agent four questions about money before you say yes.
+
+# How far is it from the station? | | | A2
+= phrase | L | ask about the distance to transport | You ask how long it takes to reach the station from the home. | یہ اسٹیشن سے کتنی دور ہے؟ | "How far is it from the station?" "About ten minutes on foot."
+i Agents walk fast in their advertisements: "five minutes away" is often ten. Ask "How long is the walk?" to test it.
+c Is it on a bus route?; Is there parking?; Where's the nearest supermarket?; It's walking distance.
+p how far is it FROM ... (TO ...)?
+t "How much far is it?" → "How far is it?"
+a Tell someone how far your home is from three useful places.
+
+# Could we have it in writing? | | | B2
+= phrase | L | ask for a written promise | You politely ask that a promise be written down. | کیا یہ ہمیں لکھ کر مل سکتا ہے؟ | "I'll paint it before you move in." "Great. Could we have it in writing, please?"
+i Business-like, not suspicious. The soft way: "Could you just put that in an email for us?" An honest landlord will not mind.
+c Could you email me that?; Just so we both have it.; Is that in the contract?; I'd like to read it first.
+p have something IN writing (not "in written")
+t "Give me in written" → "in writing".
+a The landlord promises a new fridge. Ask for proof in a friendly way.
+
+# When can I pick up the keys? | | | A2
+= phrase | L | ask when to collect the keys | You ask when you will be able to collect the keys to your new home. | چابیاں کب مل جائیں گی؟ | "When can I pick up the keys?" "Any time after twelve on Friday."
+i The moment when a flat really becomes yours. Check that every key works while the agent is still there.
+c Any time after twelve.; Is there a spare set?; I'll meet you at the flat.; Just sign here.
+p when can I + verb; pick up / collect the keys
+t "When I can take keys?" → "When can I pick up the keys?" In a question the helping verb comes first.
+a Arrange with an agent to collect your keys: time, place and what you must bring.
+
+# The heating isn't working. | | | A2
+= phrase | L | report a fault to the landlord | You tell the landlord that the heating has stopped. | ہیٹنگ کام نہیں کر رہی | "Hi, it's flat 6. The heating isn't working." "I'll get someone round this afternoon."
+i Say who you are, what is wrong and since when. Follow the call with a message, so that there is a record.
+c It's been off since yesterday.; Could you send someone round?; We've got a baby here.; It's quite urgent.
+p isn't working / has stopped working
+t "Heater is out of order" → "The heating isn't working". "Out of order" is mainly for public machines.
+a Phone your landlord about a problem. Give the problem, the time it began and what you want.
+
+# Could you send someone to have a look? | | | B1
+= phrase | L | ask for a repair person | You ask the landlord to send a worker to check a problem. | کیا آپ کسی کو دیکھنے کے لیے بھیج سکتے ہیں؟ | "The ceiling's leaking. Could you send someone to have a look?" "I'll ring the plumber now."
+i "Have a look" sounds small, but you mean "repair it". If nothing happens, write: "I'm just following up on my message."
+c When suits you?; I'm in all day.; I'm just following up.; It's getting worse.
+p send someone (ROUND) + to + verb
+t "Kindly do the needful" → "Could you send someone to have a look, please?"
+a Your landlord ignored your first message. Write and say the second one: polite but firm.
+
+# We're moving out at the end of the month. | | | B1
+= phrase | L | tell the landlord you are leaving | You inform the landlord of the date when you will leave. | ہم مہینے کے آخر میں جا رہے ہیں | "We're moving out at the end of the month." "Oh, sorry to hear that. Could you put it in writing?"
+i Say thank you for the good things: you may need the landlord to write you a good reference for your next flat.
+c Could you write me a reference?; When will I get my deposit back?; We've found somewhere bigger.; Is a month's notice OK?
+p AT the end of; present continuous for a fixed plan
+t "We will vacate in the end of the month" → "We're moving out at the end of the month". "In the end" = finally.
+a Tell your landlord that you are leaving, say why, and ask about your deposit.
+
+# When will I get my deposit back? | | | B1
+= phrase | L | ask for your deposit | You ask when the money you left will be returned. | میری سیکیورٹی کی رقم کب واپس ملے گی؟ | "When will I get my deposit back?" "Within ten days, once we've checked the flat."
+i Say it as a normal question, not an accusation. If they take money for damage, ask for a written list and photos.
+c Within ten days.; There was already a mark there.; I've got photos.; Could I have a list of the costs?
+p get something back
+t "When you will return my security?" → "When will I get my deposit back?"
+a The agent wants to keep half of your deposit for "cleaning". Reply calmly with facts.
+
+# We're having a housewarming on Saturday. | | | B2
+= phrase | L | invite people to see the new home | You invite people to a party in your new home. | ہفتے کو نئے گھر کی دعوت ہے | "We're having a housewarming on Saturday. Can you make it?" "I'd love to! Shall I bring anything?"
+i A small gift is usual: a plant, sweets or something for the kitchen. "Just bring yourselves" is kind, but still bring something small.
+c Can you make it?; Just bring yourselves.; What a lovely place!; We brought you a plant.
+p have a housewarming (party)
+t "New house party function" → "a housewarming". In Pakistan it may be a Quran reading with food; explain it as "prayers and a meal for the new home".
+a Invite a colleague to your new home, and say when, where and what to bring.

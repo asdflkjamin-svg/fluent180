@@ -1,0 +1,377 @@
+# mobile | /ˈməʊ.baɪl/ | MOH-byl | A2
+= noun | L | phone you carry | A telephone that you can carry with you. | موبائل فون | Have you got my mobile number? | hand holding a plain black smartphone on a sunny street
+= adjective | L | able to move | Able to move or be moved easily. | چلنے پھرنے کے قابل، متحرک | Gran's ninety, but she's still very mobile. | cheerful old woman walking briskly through a park with a stick
+i In Britain "phone" is now the commonest word, and "mobile" is used mainly to separate it from a home or office number.
+c a mobile number; on my mobile; a mobile phone; mobile data; ring my mobile
+p on my mobile; ring/call somebody's mobile
+t "Call on my mobile" → "Call my mobile" or "Call me on my mobile". British MOH-byl, American MOH-bul.
+a How many hours a day is your mobile in your hand?
+s cell phone = the American word; smartphone = a phone with apps and internet; landline = a phone fixed at home
+
+# SIM card | /ˈsɪm ˌkɑːd/ | SIM kahd | A2
+= noun | L | small card with your number | A small plastic card in a phone that connects it to a network and holds your number. | سم کارڈ | You can buy a SIM card at the airport. | tiny plastic chip held between finger and thumb next to an open phone
+i The first thing most travellers buy. In many European countries you need your passport for it; in Britain usually not.
+c a new SIM card; put in a SIM card; a prepaid SIM; swap SIM cards; an eSIM
+p a SIM card FOR + network/phone
+t It is "SIM", like the first part of "simple", not "seem". "My sim is closed" → "My SIM's been blocked".
+a How did you get your first SIM card?
+s eSIM = built into the phone, with no card to put in
+
+# network | /ˈnet.wɜːk/ | NET-wurk | B1
+= noun | L | phone company or its system | A company whose system your phone uses to make calls. | نیٹ ورک، موبائل کمپنی | Which network are you on? | tall phone mast on a green hill against a clear sky
+= noun | F | group of useful contacts | A group of people who know and help each other. | تعلقات کا حلقہ | She has a great network of friends abroad. | group of professionals chatting with drinks at an evening event
+i Asking a neighbour "Which network's good round here?" is the best way to choose one in a new area.
+c switch networks; which network are you on?; a mobile network; network coverage; a network of friends
+p be ON a network; a network OF + people
+t "Network is not coming" → "I've got no signal".
+a Which network has the best coverage in your area?
+s provider = the company you pay, also for home internet; operator = formal and technical
+l My network of friends all use the same phone network.
+
+# signal | /ˈsɪɡ.nəl/ | SIG-nul | B1
+= noun | L | strength of phone connection | The radio waves that your phone needs to make calls or go online. | سگنل | I'll ring you back, the signal's terrible here. | hiker on a hilltop holding a phone up high towards the sky
+i "I had no signal" is an acceptable, and sometimes convenient, excuse for not answering.
+c no signal; a weak signal; lose the signal; get a signal; a strong signal
+p have/get no signal; the signal is + adjective
+t "Signals are not coming" → "There's no signal" or "I can't get a signal". Singular in English.
+a Where in your home is the signal worst?
+s reception = the same thing, a little more formal; coverage = the whole area where a network works
+
+# contract | /ˈkɒn.trækt/ | KON-trakt | B1
+= noun | L | monthly phone agreement | An agreement to pay a phone company a fixed amount each month for a set time. | معاہدہ، ماہانہ کنٹریکٹ | I'm stuck in this contract until March. | customer signing papers beside a new boxed phone at a shop counter
+i The "free" phone is not free: you pay for it month by month. Leaving early costs money, so ask how long the contract is before you sign.
+c a two-year contract; sign a contract; end a contract; a phone on contract; tied into a contract
+p on (a) contract; a contract WITH + company
+t In Pakistan nearly everyone is on prepaid, so a contract surprises newcomers: it needs a bank account and a credit check.
+a Would you prefer a contract or paying as you go? Why?
+s plan = what the contract gives you: minutes, texts and data
+o pay as you go
+
+# pay as you go | /ˌpeɪ əz juː ˈɡəʊ/ | pay uz yoo GOH | B1
+= adjective | L | paid before use, no contract | Of a phone: paid for in advance, with no contract. | پری پیڈ | I'm on pay as you go, so I never get a bill. | shop assistant handing a customer a small card and change at a till
+i Ideal for visitors and careful spenders. In Britain some people see it as the choice for children and grandparents.
+c a pay-as-you-go SIM; be on pay as you go; switch to pay as you go; a pay-as-you-go phone
+p be ON pay as you go; hyphens before a noun
+t "Prepaid" is understood; "postpaid" is not common in Britain → "on contract" or "pay monthly".
+a What is good and bad about pay as you go?
+s prepaid = the American and international word; pay monthly = the British opposite
+o on contract
+
+# credit | /ˈkred.ɪt/ | KRED-it | B1
+= noun | L | money on a phone | Money you have paid in advance to use for calls and texts. | بیلنس (موبائل کا) | I've run out of credit. Can I use your phone? | teenager frowning at a phone while waiting alone outside a school
+= noun | F | praise for something good | Praise or approval for something you did. | داد، کریڈٹ | Give her some credit, she fixed it herself. | boss shaking hands with a proud smiling worker as others clap
+i "I've got no credit" is the common explanation for not calling back. A missed call used as a free signal is not a British habit, so people may simply ring back confused.
+c run out of credit; have no credit; phone credit; take the credit; give him credit for
+p have credit ON your phone; credit FOR something
+t "My balance is finished" → "I've run out of credit". "Give me a missed call" → "Give me a ring so I've got your number".
+a What do you do when you run out of credit?
+s balance = the exact amount left; data = the internet part only
+
+# top up | /ˌtɒp ˈʌp/ | top UP | B1
+= verb | L | add phone credit | To add more money to a phone or card so you can use it. | لوڈ کرانا، ریچارج کرنا | I need to top up before I can ring home. | customer paying a shopkeeper at a corner shop while holding a phone
+i Shops, cash machines and apps all do it. You can also top up a relative's phone in Pakistan from abroad.
+c top up my phone; top up online; top up by ten pounds; a top-up card
+p top something up (BY/WITH + amount); top IT up
+t "Load" and "easyload" are only Pakistani: "I want load of 100" → "I'd like to top up by ten pounds, please".
+a How do you usually top up, and how often?
+s recharge = South Asian for this; in Britain you recharge a battery
+
+# data | /ˈdeɪ.tə/ | DAY-tuh | B1
+= noun | L | mobile internet allowance | The amount of internet you can use on your phone without wifi. | موبائل ڈیٹا، انٹرنیٹ | Don't play videos, I've hardly any data left. | group of teenagers watching something on one phone at a bus stop
+= noun | L | facts and numbers | Facts or numbers collected to be studied. | اعداد و شمار، معلومات | The data shows that prices are falling. | scientist writing numbers in a notebook beside laboratory equipment
+i "Can I use your wifi? I'm low on data" is a normal request in a friend's house or café.
+c run out of data; mobile data; unlimited data; use up your data; turn off your data
+p use up / run out of data; uncountable in everyday speech
+t "My MBs are finished" → "I've run out of data". "MBs" and "GBs" are said "megs" and "gigs".
+a What uses most of your data?
+s wifi = internet from a box in a building, usually free to you
+
+# minutes | /ˈmɪn.ɪts/ | MIN-its | B1
+= noun | L | call time in a plan | The amount of calling time included in a phone plan. | کال کے منٹ | I get unlimited minutes but only five gigs. | woman laughing in a long phone conversation on a comfortable sofa
+i Few people count them now, since most plans are unlimited, but calls abroad are nearly always extra: ask.
+c unlimited minutes; free minutes; use up your minutes; minutes and texts; international minutes
+p minutes TO + country/network
+t "Free call packages" → "unlimited minutes" or "free calls". "Package" is understood, but "plan" or "deal" is usual.
+a Do you still make long phone calls, or do you send voice messages?
+s call time = the same thing in general terms
+
+# deal | /diːl/ | DEEL | B1
+= noun | L | offer with a good price | An offer to buy something at a special price. | پیشکش، ڈیل | I got a great deal on this phone. | smiling salesman showing two phones to a young couple in a shop
+= noun | L | agreement | An agreement between people or companies. | سودا، معاہدہ | We made a deal: I cook, you wash up. | two people shaking hands firmly across a table
+i "Is that the best deal you can do?" is accepted bargaining with phone companies; saying you may leave often brings a better one.
+c a good deal; a better deal; a SIM-only deal; do a deal; it's a deal; no big deal
+p a deal ON + thing; a deal WITH + person
+t "Deal with" is different: "I'll deal with it" means "I'll take care of it".
+a What is the best deal you have ever got?
+s plan = what you get each month; offer = a special price for a short time
+l It was no big deal, but I got a good deal.
+
+# switch | /swɪtʃ/ | SWICH | B1
+= verb | L | change company or plan | To change from one thing to another. | بدلنا، دوسری کمپنی پر جانا | I'm thinking of switching to a cheaper network. | man removing a tiny card from one phone and holding another
+= noun | L | button for turning on | A small button that turns a light or machine on or off. | بٹن، سوئچ | The light switch is behind the door. | finger pressing a white wall button beside a door frame
+i Tell your company you want to switch and they will suddenly be generous. You can keep your old number in Britain.
+c switch networks; switch to a new plan; switch it off; a light switch; switch over
+p switch (FROM A) TO B; switch something on/off
+t "I shifted to another network" → "I switched to another network". "Shift" for changing house is also South Asian: say "move".
+a Have you ever switched networks? What made you do it?
+s change = the general word; upgrade = change to a better one
+l I switched off my phone and switched to another company.
+
+# upgrade | /ˌʌpˈɡreɪd/ | up-GRAYD | B1
+= verb | L | get a newer version | To change to a newer or better phone, seat or service. | بہتر یا نیا ماڈل لینا | I can upgrade for free in January. | person comparing a cracked old phone with a shiny new one
+= noun | L | newer version | A change to something newer or better; here the stress is on the first part. | اپ گریڈ | My upgrade is due next month. | hands lifting a new phone out of a clean white box
+i Phone companies ring to offer you one just when your contract ends. "Free" usually means two more years with them.
+c due an upgrade; upgrade your phone; a free upgrade; upgrade to business class
+p upgrade (FROM A) TO B
+t Verb up-GRAYD, noun UP-grayd. For software say "update": "I upgraded the app" → "I updated the app", if it is the same app.
+a Do you upgrade as soon as you can, or keep a phone until it dies?
+s update = new version of the same software; replace = change for another one, for any reason
+o downgrade
+
+# charger | /ˈtʃɑː.dʒə/ | CHAH-juh | A2
+= noun | L | thing that fills a battery | A wire and plug used to put electricity into a battery. | چارجر | Has anybody got a charger I could borrow? | white cable and plug connected to a phone on a bedside table
+i One of the few things you can ask complete strangers for in a café or airport. Give it back before you leave!
+c a phone charger; borrow a charger; a portable charger; plug in the charger
+p a charger FOR + phone
+t "Charge" and "charger" have a long AH: CHAH-juh. British plugs have three pins, so take an adapter.
+a How many chargers do you have, and where do they disappear to?
+s adapter = lets a plug fit a foreign socket; power bank = a battery you carry
+
+# charge | /tʃɑːdʒ/ | CHAHJ | A2
+= verb | L | fill a battery | To put electricity into a battery. | چارج کرنا | I forgot to charge my phone last night. | phone lying on a kitchen worktop connected to a wall socket
+= verb | L | ask for money | To ask an amount of money for something. | قیمت لینا | They charged me five pounds for one call! | shocked man reading a long paper bill at a kitchen table
+i "On charge" and "on two per cent" are everyday explanations for a short or missed call.
+c charge my phone; on charge; fully charged; charge for calls; free of charge; in charge of
+p charge something; charge somebody + amount FOR something
+t "My phone is on charging" → "My phone's on charge" or "It's charging".
+a How often do you charge your phone, and where?
+s plug in = connect to electricity
+l They charge a pound to charge your phone here.
+
+# run out | /ˌrʌn ˈaʊt/ | run OWT | B1
+= verb | L | be used up or end | To be completely used, or to reach the end of the allowed time. | ختم ہو جانا | My contract runs out next week. | empty hourglass with all its sand at the bottom on a desk
+i For things and time: "The data's run out", "Time's running out". "My patience is running out" is a clear warning.
+c my data ran out; the contract runs out; time is running out; the battery's running out
+p something runs out; somebody runs out OF something
+t "My phone's validity is finished" → "My plan has run out" or "has expired".
+a What usually runs out first: your data, your battery or your money?
+s expire = formal, reach the end date; run low = have only a little left
+
+# battery life | /ˈbæt.ər.i ˌlaɪf/ | BAT-uh-ree lyf | B1
+= noun | L | how long the battery lasts | How long a battery works before you must charge it again. | بیٹری کا دورانیہ | The camera's great, but the battery life is awful. | traveller sitting on an airport floor beside a wall socket with phone
+i The most common complaint about any phone older than two years.
+c good battery life; long battery life; poor battery life; improve the battery life
+p battery life (uncountable): good battery life, no "a"
+t "Battery timing is good" is Pakistani English → "The battery life is good" or "The battery lasts all day".
+a How is the battery life on your phone?
+s power = the electricity itself: "I'm low on power"
+
+# screen | /skriːn/ | SKREEN | A2
+= noun | L | front of a phone or TV | The flat glass part of a phone, computer or television that shows pictures. | اسکرین | My screen's cracked, but it still works. | smartphone with spider-web cracks across its dark glass lying on concrete
+i A cracked one is so normal that nobody judges it. "Screen time" is how long you look at one, and a common family argument.
+c a cracked screen; a touch screen; screen time; tap the screen; a screen protector
+p on the screen
+t The cluster SKR has no vowel before it: "skreen", not "iss-creen".
+a What is your average screen time? Are you happy with it?
+s display = technical, in shops and adverts
+
+# crack | /kræk/ | KRAK | B1
+= verb | L | break without falling apart | To break so that lines appear, but not into pieces. | تڑخ جانا، دراڑ پڑنا | I dropped it once and the glass cracked. | phone falling from a hand towards a hard stone pavement
+= noun | L | thin line where broken | A thin line on something that is broken. | دراڑ | There's a tiny crack in the corner. | ceramic mug with one thin dark line running down its side
+= verb | F | solve | To find the answer to a difficult problem. | حل کر لینا | I've finally cracked the password.
+i "It's only a small crack" is a seller's sentence: ask for a lower price.
+c crack the screen; a cracked screen; a crack in the glass; crack a code; crack a joke; crack an egg
+p something cracks; a crack IN + thing
+t "The screen is broken from the corner" → "The screen's cracked at the corner".
+a What have you cracked by accident?
+s break = into pieces or no longer working; shatter = into many tiny pieces
+l The screen cracked just as I cracked the code.
+
+# ringtone | /ˈrɪŋ.təʊn/ | RING-tohn | B1
+= noun | L | sound of an incoming call | The sound or music your phone makes when someone calls. | رنگ ٹون، گھنٹی کی آواز | Is that your ringtone or mine? | people in a quiet waiting room all checking their pockets
+i A loud one in a meeting, cinema or mosque is embarrassing; many younger British people keep their phones silent all day.
+c change your ringtone; a loud ringtone; an annoying ringtone; set a ringtone
+p set something AS your ringtone
+t "My bell is ringing" → "My phone's ringing". A "bell" is on a door, a bike or in a school.
+a What does your ringtone say about you?
+s notification = the short sound or message from an app
+
+# on silent | /ɒn ˈsaɪ.lənt/ | on SY-lunt | B1
+= adverb | L | making no sound | Of a phone: set so that it makes no sound. | خاموش موڈ پر | Sorry I missed you, my phone was on silent. | phone lying face down beside a notebook during a quiet meeting
+i The most believable excuse for a missed call. In a meeting put it on silent AND face down; looking at it is still rude.
+c put your phone on silent; on silent; leave it on silent; switch it to silent
+p put something ON silent; be on silent
+t "Put your phone on silence" → "on silent".
+a When do you put your phone on silent, and do you remember to turn it back?
+s on vibrate = shakes but makes no ring; airplane mode = no connection at all
+
+# ring | /rɪŋ/ | RING | A2
+= verb | L | call by phone | To call someone by telephone. | فون کرنا | I'll ring you when I get there. | woman walking along a street with a phone to her ear, smiling
+= verb | L | make a bell sound | To make the sound of a bell or phone. | بجنا، گھنٹی بجنا | The phone rang just as I got into the bath. | old-fashioned red telephone shaking on a small table
+= noun | L | jewellery for a finger | A round piece of jewellery worn on a finger. | انگوٹھی | He bought the ring before he asked her. | gold band with a small stone in an open velvet box
+i Very British and warm; Americans say "call". "Give me a ring" to a friend means a phone call, though it makes a good joke about marriage.
+c ring me later; give me a ring; the phone's ringing; ring the doctor; a wedding ring
+p ring somebody (no "to"); ring - rang - rung
+t "I will ring to you" → "I'll ring you". "Do me a call" → "Give me a call".
+a Who do you ring most often?
+s call = used everywhere; phone = the same, neutral British
+l I'll ring you tonight about the ring you lost.
+
+# answer | /ˈɑːn.sə/ | AHN-suh | A2
+= verb | L | pick up a phone call | To pick up the phone when it rings. | فون اٹھانا | He never answers his phone before ten. | man in an apron lifting a phone with floury fingers
+= noun | L | reply | What you say or write when someone asks you something. | جواب | I texted her, but I got no answer. | student raising a hand eagerly in a bright classroom
+i Many younger people do not answer unknown numbers at all; a text first, "Is it OK to call?", is now polite.
+c answer the phone; answer a call; no answer; get an answer; answer the door
+p answer something (no "to"): answer the phone; an answer TO a question
+t "Attend the call" → "answer" or "take the call". "Attend" is for events.
+a Do you answer calls from numbers you do not know?
+s pick up = informal, the same for calls: "She's not picking up"
+o hang up
+
+# hang up | /ˌhæŋ ˈʌp/ | hang UP | B1
+= verb | L | end a phone call | To end a phone call. | فون کاٹ دینا، بند کرنا | Don't hang up, I'm just finding a pen. | hand placing an old telephone receiver back on its base
+= verb | L | put on a hook | To put clothes on a hook or hanger. | لٹکانا، ٹانگنا | Hang your coat up behind the door. | row of coats on wooden wall hooks in a narrow hall
+i "She hung up on me" means she ended the call in anger or rudely, in the middle.
+c hang up the phone; hang up on somebody; don't hang up; hang up your coat
+p hang up; hang up ON somebody (rude)
+t "He cut my call" or "cut the phone" → "He hung up on me", or "We got cut off" if the line failed.
+a Have you ever hung up on someone? What happened?
+s ring off = British and neutral, finish the call
+o pick up; answer
+h Old telephones hung on the wall: to finish, you hung the receiver up on its hook.
+
+# get cut off | /ˌɡet kʌt ˈɒf/ | get kut OFF | B2
+= verb | L | lose the call | To lose the connection during a phone call. | لائن کٹ جانا | We got cut off just as she gave me the address. | annoyed woman looking at her phone after a call on a train
+i It blames the line, not the person, so start the next call with "Sorry, we got cut off" even if you are not sure whose fault it was.
+c we got cut off; I got cut off; keep getting cut off; get cut off in a tunnel
+p get cut off (passive, no person to blame)
+t "The call got cut" → "We got cut off".
+a What do you say when you ring back after being cut off?
+s hang up = one person ends the call on purpose
+
+# voicemail | /ˈvɔɪs.meɪl/ | VOYSS-mayl | B1
+= noun | L | spoken message system | A system that records a spoken message when you cannot answer the phone. | وائس میل، صوتی پیغام | It went straight to voicemail. | businesswoman listening to her phone while writing on a small pad
+i Leave your name, number and reason in under twenty seconds. Friends rarely listen to them, but offices, doctors and employers do.
+c leave a voicemail; check your voicemail; go to voicemail; a voicemail message
+p leave (somebody) a voicemail; go to voicemail
+t "It is going on voice mail" → "It goes to voicemail".
+a Leave a short voicemail for a landlord who did not answer.
+s voice message = the recording you send in a chat app
+
+# text | /tekst/ | TEKST | A2
+= verb | L | send a written message | To send someone a written message by phone. | پیغام بھیجنا، میسج کرنا | Text me when you're outside. | thumbs typing on a phone held above a cup of coffee
+= noun | L | written phone message | A written message sent by phone. | میسج، پیغام | I got a text saying the parcel's here. | woman smiling down at her phone on a crowded bus
+i Fine for being late, saying thanks or making plans; bad news and long arguments deserve a call.
+c text me; send a text; get a text; a quick text; reply to a text
+p text somebody (no "to"); the past is "texted"
+t "Do me a message" or "message me on SMS" → "Text me". The ending KST needs practice: "texts", "texted".
+a What would you never say by text?
+s message = the same, and any chat app; DM = a private message on social media
+
+# landline | /ˈlænd.laɪn/ | LAND-lyn | B1
+= noun | L | fixed home phone | A telephone connected by a wire in a building. | گھر کا فون، لینڈ لائن | Only my gran still rings the landline. | cream-coloured telephone with a curly wire on a hall table
+i Mostly used by older people and for home internet lines. Many forms still ask for a "daytime number"; a mobile is fine there.
+c ring the landline; a landline number; still have a landline; call from a landline
+p on the landline
+t "PTCL number" means nothing abroad → "landline number".
+a When did your family last have a landline?
+s mobile = the phone you carry
+
+# area code | /ˈeə.ri.ə ˌkəʊd/ | AIR-ee-uh kohd | B1
+= noun | L | first figures of a number | The numbers at the beginning of a phone number that show the city or region. | شہر کا کوڈ | What's the area code for Leeds? | old telephone with a round dial and open address book beside it
+i For a call from abroad you need the country code, +92 or +44, and drop the first zero, which many people forget.
+c the area code for; dial the area code; the country code; leave off the zero
+p the area code FOR + place
+t In phone numbers British people say "oh" for 0 and "double three" for 33.
+a Say your phone number aloud with the country code.
+s country code = for the whole country: +44 is Britain
+
+# spam call | /ˈspæm ˌkɔːl/ | SPAM kawl | B2 | informal | negative
+= noun | L | unwanted sales or fake call | A phone call you do not want, from someone selling something or trying to cheat you. | فضول یا دھوکے والی کال | I get three spam calls a day. | irritated man at dinner rejecting a call on his phone
+i You owe such callers no politeness beyond "No, thank you. Goodbye." A caller who says "your bank" and hurries you is a thief.
+c get spam calls; block spam calls; another spam call; report a spam call
+p a spam call FROM + number
+t "Fraud call came to me" → "I got a scam call".
+a How do you deal with spam calls?
+s cold call = a sales call from a real company; scam call = the caller wants to steal from you
+
+# roaming | /ˈrəʊ.mɪŋ/ | ROH-ming | B2
+= noun | L | using your phone abroad | Using your mobile phone in another country through a foreign network. | رومنگ | Turn roaming off or you'll get a huge bill. | tourist in a foreign square checking a phone beside a suitcase
+i Everybody knows a horror story about a giant bill after a holiday, so people ask "Is roaming included?" before they fly.
+c turn off roaming; roaming charges; data roaming; free roaming
+p be ON roaming; roaming IN + country
+t "My roaming is open" → "My roaming's on" or "I've got roaming switched on".
+a What do you do about your phone when you travel abroad?
+s local SIM = the cheaper choice for a long stay
+
+# Can you hear me? | | | A2
+= phrase | L | check the phone connection | You check whether the other person can hear you on the phone. | میری آواز آ رہی ہے؟ | "Hello? Can you hear me?" "Just about. You're a bit faint."
+i "Just about" means "only with difficulty". Say it once or twice, then ring again.
+c You're breaking up.; I can't hear you very well.; Is that better?; Let me ring you back.
+p Can you hear + person?
+t "Is my voice coming?" or "Am I audible?" → "Can you hear me?" "Am I audible?" is correct grammar but strange in conversation.
+a Your call has a bad line. What three things could you say?
+
+# You're breaking up. | | | B1
+= phrase | F | say the sound keeps stopping | You tell the caller that you hear only pieces of what they say. | آپ کی آواز کٹ رہی ہے | "And then he said ..." "Sorry, you're breaking up. Say that again?"
+i About the line, not a relationship, though "They're breaking up" about a couple means they are separating.
+c You cut out for a second.; Are you in a tunnel?; Try moving to the window.; I missed that.
+p be breaking up (continuous)
+t "Your voice is cutting" → "You're breaking up".
+a Tell a friend on a bad line what you heard and what you missed.
+
+# Who's calling, please? | | | B1 | formal | neutral
+= phrase | L | ask the caller's name | You ask politely who is on the phone. | کون بات کر رہا ہے؟ | "Could I speak to Mr Lewis?" "Who's calling, please?" "It's Ayesha, from the clinic."
+i Standard in offices. To answer, say "It's ..." or "This is ...". "Who are you?" is rude on the phone.
+c Can I ask who's calling?; It's Bilal here.; Speaking.; I'll just put you through.
+p This is / It's + name (not "I am")
+t "I am Bilal speaking" or "Myself Bilal" → "It's Bilal" or "This is Bilal".
+a Ring an office and introduce yourself in one sentence.
+
+# Can I call you back in five minutes? | | | A2
+= phrase | L | say you cannot talk now | You tell the caller you are busy but will ring soon. | میں پانچ منٹ میں فون کروں؟ | "Have you got a minute?" "Can I call you back in five minutes? I'm just paying."
+i Much kinder than not answering, but then do ring. "I'll call you later" with no time often means never.
+c I'm in the middle of something.; Is it urgent?; Now's not a good time.; Speak in a bit.
+p call somebody back IN + time from now
+t "After five minutes I will call you" → "I'll call you back IN five minutes".
+a A friend rings while you are cooking. What do you say?
+
+# I'm looking for a SIM-only deal. | | | B1
+= phrase | L | ask for a plan without a phone | You tell the shop that you want a plan but already have a phone. | مجھے صرف سم والا پیکج چاہیے | "I'm looking for a SIM-only deal." "How much data do you use in a month?"
+i It shows you know what you want and stops the seller pushing an expensive phone. "I'd like something with no contract" is useful too.
+c How much is it a month?; Is there a contract?; Does it include calls abroad?; Can I keep my number?
+p a deal WITH + amount of data
+t "I want package without mobile" → "I'm after a SIM-only deal".
+a You arrive in Britain and enter a phone shop. Say what you need and ask three questions.
+
+# Can I keep my old number? | | | B1
+= phrase | L | ask about changing networks | You ask whether your phone number can stay the same with a new company. | کیا میرا پرانا نمبر رہ سکتا ہے؟ | "Can I keep my old number?" "Yes, just ask your old network for a code."
+i Always possible in Britain and usually done in one working day, so nobody should tell you it is difficult.
+c How long does it take?; Will I lose my credit?; I need a code from my network.; When will it start working?
+p keep = not lose; keep my number
+t "I want to port my number in" is technical → "I'd like to keep my number".
+a Why is it important for you to keep the same number?
+
+# My phone's about to die. | | | A2 | informal | neutral
+= phrase | F | say the battery is nearly empty | You warn someone that your battery will finish very soon. | میرے فون کی بیٹری ختم ہونے والی ہے | "My phone's about to die." "OK, quick: meet me by the clock at six."
+i Give the important information first, then chat. Dramatic words for a small problem are normal in English.
+c I'm on two per cent.; My battery's dead.; Can I charge it somewhere?; If I disappear, that's why.
+p be about to + verb = very soon
+t "My mobile is going to off" → "My phone's about to die" or "about to switch off".
+a Your phone is on one per cent. What do you say to your mother in one sentence?
+
+# Sorry, wrong number. | | | A2
+= phrase | L | say the caller made a mistake | You tell a caller that they have reached the wrong person. | غلط نمبر ہے | "Is that Dr Shah?" "Sorry, wrong number." "Oh, sorry to bother you."
+i Short and polite is best. Do not give your name or answer more questions. If it is your mistake: "Sorry, I think I've got the wrong number."
+c I think you've got the wrong number.; There's no one here by that name.; Sorry to bother you.; No problem.
+p have/get the wrong number
+t "Wrong number, don't call again!" is rude → "Sorry, you've got the wrong number".
+a Someone keeps ringing you by mistake. Stay polite and end it.
+
+# How do I set up the wifi? | | | B1
+= phrase | L | ask for help connecting | You ask someone to help you connect a phone or other thing to the internet. | وائی فائی کیسے لگاؤں؟ | "How do I set up the wifi on this?" "Go into settings and pick our network. I'll read you the password."
+i "How do I ...?" is the most natural way to ask for instructions; the "I" means anybody.
+c Where do I find the password?; It won't connect.; Try turning it off and on.; Which one's yours?
+p How do I + verb?; set something up
+t "How to set the wifi?" is only a title, not a question → "How do I set up the wifi?"
+a Explain to an older relative how to connect a phone to wifi.

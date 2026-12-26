@@ -68,7 +68,7 @@ def parse(topic):
         elif key in "co":
             w["colls" if key == "c" else "opp"] = [x.strip() for x in rest.split(";") if x.strip()]
         elif key == "s":
-            for x in rest.split(";"):
+            for x in re.split(r";\s*(?=[^;=]+=)", rest):
                 a, _, b = x.partition("=")
                 w["syn"].append({"w": a.strip(), "diff": b.strip()})
         elif key == "f":
