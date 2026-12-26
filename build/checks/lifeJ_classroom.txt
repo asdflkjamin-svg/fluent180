@@ -95,7 +95,7 @@ l After an hour in school detention he felt he understood police detention.
 i In Britain it is usually inside, on the floor of the hall, with news and a small moral story. In Pakistan people picture lines in the sun and the national anthem.
 c morning assembly; in assembly; the National Assembly; assembly hall
 p IN assembly (school); THE assembly (politics)
-t It has only one "assembly" a day: "in the assembly time" → "in assembly".
+t "At the assembly time" → "in assembly". Meeting friends is not an "assembly" but "getting together".
 a What happened every morning in your school assembly?
 s meeting = for adults at work
 l Our head teacher ran assembly as if it were the National Assembly.
@@ -310,13 +310,13 @@ p be ON page + number
 t "Which page number we are at?" → "What page ARE WE ON?".
 a You were daydreaming. Find out quietly what the class is doing.
 
-# How do you spell that? |  |  | A2
-= phrase | L | ask for the letters of a word | You ask someone to tell you the letters of a word. | اس کے ہجے کیا ہیں؟ | "It's called photosynthesis." "How do you spell that?"
-i Works for names too, and nobody minds: British people ask each other all the time.
-c Is that with a C or a K?; Double L?; Could you write it on the board?
-p How do you spell + word?
-t "What is the spelling of this?" is fine; "What are its spellings?" → one word has one SPELLING.
-a Spell your full name, your street and your city aloud, without stopping.
+# Have I got this right? |  |  | B1
+= phrase | L | check your understanding | You ask someone whether your answer or idea is correct. | کیا میں نے یہ ٹھیک سمجھا ہے؟ | "Have I got this right? The heat comes first, then the light?" "Almost. It's the other way round."
+i It shows that you have tried first, so teachers love it. In a disagreement it can sound sharp: "Have I got this right? You want me to pay?"
+c Am I on the right track?; Is this what you meant?; It's the other way round.
+p get something right / wrong
+t "Is it correct that I did?" → "Is this right?" or "Have I got this right?".
+a Explain a rule of cricket or cooking in your own words, then check with "Have I got this right?".
 
 # What does this word mean? |  |  | A2
 = phrase | L | ask for a meaning | You ask someone to explain a word. | اس لفظ کا کیا مطلب ہے؟ | "What does this word mean?" "Which one? Oh, 'scarce'. It means there isn't much of it."

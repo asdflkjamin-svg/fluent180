@@ -447,7 +447,7 @@
    "assembly hall"
   ],
   "pattern": "IN assembly (school); THE assembly (politics)",
-  "trap": "It has only one \"assembly\" a day: \"in the assembly time\" → \"in assembly\".",
+  "trap": "\"At the assembly time\" → \"in assembly\". Meeting friends is not an \"assembly\" but \"getting together\".",
   "ask": "What happened every morning in your school assembly?",
   "syn": [
    {
@@ -1375,30 +1375,30 @@
   "link": ""
  },
  {
-  "id": "lf-classroom-how-do-you-spell-that",
-  "word": "How do you spell that?",
-  "level": "A2",
+  "id": "lf-classroom-have-i-got-this-right",
+  "word": "Have I got this right?",
+  "level": "B1",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "phrase",
     "kind": "literal",
-    "gloss": "ask for the letters of a word",
-    "def": "You ask someone to tell you the letters of a word.",
-    "ur": "اس کے ہجے کیا ہیں؟",
-    "ex": "\"It's called photosynthesis.\" \"How do you spell that?\""
+    "gloss": "check your understanding",
+    "def": "You ask someone whether your answer or idea is correct.",
+    "ur": "کیا میں نے یہ ٹھیک سمجھا ہے؟",
+    "ex": "\"Have I got this right? The heat comes first, then the light?\" \"Almost. It's the other way round.\""
    }
   ],
-  "implied": "Works for names too, and nobody minds: British people ask each other all the time.",
+  "implied": "It shows that you have tried first, so teachers love it. In a disagreement it can sound sharp: \"Have I got this right? You want me to pay?\"",
   "colls": [
-   "Is that with a C or a K?",
-   "Double L?",
-   "Could you write it on the board?"
+   "Am I on the right track?",
+   "Is this what you meant?",
+   "It's the other way round."
   ],
-  "pattern": "How do you spell + word?",
-  "trap": "\"What is the spelling of this?\" is fine; \"What are its spellings?\" → one word has one SPELLING.",
-  "ask": "Spell your full name, your street and your city aloud, without stopping.",
+  "pattern": "get something right / wrong",
+  "trap": "\"Is it correct that I did?\" → \"Is this right?\" or \"Have I got this right?\".",
+  "ask": "Explain a rule of cricket or cooking in your own words, then check with \"Have I got this right?\".",
   "syn": [],
   "opp": [],
   "link": ""

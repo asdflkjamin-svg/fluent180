@@ -1,0 +1,374 @@
+# add | /æd/ | AD | A2
+= verb | L | put numbers together | To put numbers together to get a total. | جمع کرنا | Add seven and five, then double it. | child counting two groups of apples on a table
+= verb | L | put in something extra | To put something with something else. | شامل کرنا | Add a pinch of salt.
+i "It doesn't add up" means that a story sounds false, even when no number is in it.
+c add the numbers; add seven and five; add it up; add salt; add to the total
+p add A AND B; add A TO B
+t "Plus these two numbers" → "ADD these two numbers". "Plus" is the word between them, not the verb.
+a Add the ages of the people in your home, aloud, in English.
+s total = add everything, also a noun; combine = put things together
+o subtract
+l Add up the bill, then add a little for the waiter.
+
+# subtract | /səbˈtrækt/ | sub-TRAKT | B1
+= verb | L | take one number from another | To take one number away from another. | تفریق کرنا، منہا کرنا | Subtract the discount before you add the tax. | teacher taking three oranges away from a row of ten
+i A school word. In shops and kitchens people say "take away" or "take off".
+c subtract the cost; subtract ten from fifty; add and subtract; subtract the tax
+p subtract A FROM B (50 − 10 = subtract ten from fifty)
+t "Subtract fifty by ten" → "subtract ten FROM fifty". "Minus the discount" as a verb → "take off the discount".
+a Subtract your bus fare from a thousand rupees and tell me what is left.
+s take away = the everyday words; deduct = official, for money
+o add
+
+# multiply | /ˈmʌl.tɪ.plaɪ/ | MUL-ti-ply | B1
+= verb | L | add a number to itself many times | To increase a number by a number of times. | ضرب دینا | Multiply the price by twelve to get the cost for a year. | rows of eggs in large trays, six across and five down
+= verb | L | increase a lot in number | To increase quickly in number. | تیزی سے بڑھنا | Germs multiply fast in warm food.
+i In speech people say "times": "six times eight". "Multiplied by" is for school and reports.
+c multiply by ten; multiply six by eight; multiply the cost; problems multiply; germs multiply
+p multiply A BY B
+t "Multiply with ten" → "multiply BY ten". "Do into" for ×: "five into four" → "five TIMES four".
+a How much do you spend on tea a week? Multiply it by fifty-two.
+s times = everyday: "three times four"; increase = general
+o divide
+l Multiply one mistake by ten workers and your problems multiply too.
+
+# divide | /dɪˈvaɪd/ | di-VYD | B1
+= verb | L | split a number into equal parts | To find how many times one number goes into another. | تقسیم کرنا | Divide the bill by six, and don't forget the tip. | friends at a table each putting coins beside the bill
+= verb | F | make people disagree | To make people have opposite opinions. | تقسیم کر دینا، پھوٹ ڈالنا | The new road has divided the village.
+i For bills, friends say "split": "Shall we split it six ways?".
+c divide by six; divide the bill; divide into groups; divide the money equally; a divided family
+p divide A BY B; divide something INTO parts / BETWEEN people
+t "Divide it on six persons" → "divide it BETWEEN six people" or "BY six".
+a You have 5,000 rupees for seven days. Divide it, aloud.
+s split = informal, for bills and groups; share = each person gets a part
+o multiply
+l They divided the land by four, and it divided the brothers.
+
+# equals | /ˈiː.kwəlz/ | EE-kwulz | A2
+= verb | L | is the same as | To be the same in amount as something else. | برابر ہونا | Twelve times three equals thirty-six. | old brass balance with the same weight on both sides
+i In quick speech people just say "is": "Two and two is four". Figuratively: "Less sleep equals more mistakes."
+c equals ten; two plus two equals four; equal parts; equal rights; without equal
+p A + sum + equals B
+t "Is equals to" → "equals" or "is equal to": choose one.
+a Finish this with your own ideas: "Money plus time equals…".
+s is = everyday; makes = informal: "Five and five makes ten"
+
+# fraction | /ˈfræk.ʃən/ | FRAK-shun | B1
+= noun | L | part of a whole number | A part of a whole number, such as a half or two thirds. | کسر | Two thirds is a bigger fraction than a half. | round pizza cut into eight slices with three taken
+= noun | F | very small part | A very small amount of something. | ذرا سا حصہ | It costs a fraction of the price online.
+i For most adults the word brings back school fear; in adverts "a fraction of the price" brings joy.
+c a fraction of the cost; a tiny fraction; a fraction of a second; learn fractions
+p a fraction OF + noun
+t Say 2/3 "two thirds", 3/4 "three quarters", 1/2 "a half": not "two by three" or "three upon four".
+a What fraction of your day do you spend on your phone?
+s part = general; percentage = part out of a hundred
+l A fraction like one hundredth of a second is a fraction of the time you need to blink.
+
+# decimal point | /ˈdes.ɪ.məl ˌpɔɪnt/ | DESS-i-mul poynt | B1
+= noun | L | dot in a number | The dot in a number such as 3.75. | اعشاریہ | You've put the decimal point in the wrong place. | hand pointing at a small dot on a chalk-covered board
+i One wrong dot can turn a small bill into a fortune, so bank staff repeat numbers slowly.
+c the decimal point; two decimal places; move the decimal point; after the decimal point
+p "point" + each digit alone: 3.75 = three point seven five
+t "Three point seventy-five" → "three point SEVEN FIVE". Money is different: £3.75 = "three pounds seventy-five".
+a Read these aloud: 2.5, 0.08, 6.75, £6.75.
+s full stop = the same dot at the end of a sentence
+
+# odd number | /ˌɒd ˈnʌm.bə/ | od NUM-buh | B1
+= noun | L | number like 1, 3, 5 | A number that cannot be divided exactly by two. | طاق عدد | We're an odd number, so one group will have three people. | five friends trying to sit in pairs on a bus
+i "Odd" also means strange, and "the odd one out" is the one that does not fit. All three ideas are "without a partner".
+c an odd number; an odd number of people; odd numbers only; odd and even numbers
+p an odd number OF + plural
+t "It's odd" about a person is unkind; about a number it is only maths.
+a Do you feel comfortable in a group with an odd number of people?
+s uneven = not the same on both sides
+o even number
+
+# even number | /ˌiː.vən ˈnʌm.bə/ | ee-vun NUM-buh | B1
+= noun | L | number like 2, 4, 6 | A number that can be divided exactly by two. | جفت عدد | The houses with even numbers are on the other side. | row of matching pairs of shoes on a hall floor
+i In British streets odd numbers are usually on one side and even ones opposite. This saves you a long walk.
+c an even number; an even number of players; even numbers on the left
+p an even number OF + plural
+t Do not mix up "even" (2, 4, 6) with "event" or "evening". "Now we're even" means nobody owes anything.
+a Which side of the street are the even numbers on where you live?
+s round number = ends in zero, such as 50 or 100
+o odd number
+
+# average | /ˈæv.ər.ɪdʒ/ | AV-rij | B1
+= noun | L | total divided by the number of things | The result when you add amounts and divide by how many there are. | اوسط | I sleep six hours a night on average. | row of children of different heights standing against a wall
+= adjective | F | not special | Ordinary, not very good and not very bad. | درمیانہ، عام سا | The food was average and the bill wasn't.
+i Calling someone's cooking "average" is an insult in polite British clothes. "The average person" is neutral.
+c on average; above average; below average; the average age; an average day; pretty average
+p ON average; the average + noun
+t "In average" → "ON average". The strong beat is first, and it has only two: AV-rij.
+a How many hours a day, on average, do you speak English?
+s typical = like most others; mean = the mathematical word
+l His average score is high, but his singing is very average.
+
+# percentage | /pəˈsen.tɪdʒ/ | puh-SEN-tij | B1
+= noun | L | amount out of every hundred | An amount shown as part of a hundred. | فیصد، شرح | What percentage of your pay goes on rent? | round pie with one large slice pulled apart from the rest
+i It belongs to news, shops and IELTS charts, where "a small percentage" is safer than a guess.
+c a high percentage; what percentage; a small percentage of people; a percentage of the profits
+p a percentage OF + noun; but number + per cent
+t "Twenty percentage" → "twenty PER CENT". "Percentage" goes without a number: "a large percentage". And "I got 80 percentage" → "I got 80 per cent".
+a What percentage of your friends speak three languages?
+s proportion = more formal, no number needed; per cent = after a number
+
+# calculate | /ˈkæl.kjə.leɪt/ | KAL-kyuh-layt | B1
+= verb | L | find a number using maths | To find an amount by using numbers. | حساب لگانا | Let me calculate how much paint we need. | person on the floor measuring a wall and pressing calculator buttons
+i Slightly formal: friends say "work out". "Calculating" as an adjective describes a cold person who plans everything for their own good.
+c calculate the cost; calculate the distance; calculate the tip; carefully calculate; a calculated risk
+p calculate + noun; calculate HOW MUCH + sentence
+t "Do the calculations of the bill" → "calculate the bill" or "work it out".
+a Calculate how many hours you have been awake today.
+s work out = everyday; estimate = find an approximate number
+
+# calculator | /ˈkæl.kjə.leɪ.tə/ | KAL-kyuh-lay-tuh | A2
+= noun | L | small machine for maths | A small device or app for doing maths. | کیلکولیٹر | Can I borrow your calculator for a second? | shopkeeper pressing keys on a small calculator beside vegetables
+i Reaching for it to add eight and seven gets friendly laughter, so people joke "I'm bad at maths" while doing it.
+c use a calculator; a pocket calculator; without a calculator; the calculator on my phone
+p ON/WITH a calculator
+t "Calculate it from calculator" → "work it out ON a calculator".
+a Could you do your weekly shopping sums without a calculator?
+s till = the shop machine that adds up and holds the money
+
+# digit | /ˈdɪdʒ.ɪt/ | DIJ-it | B1
+= noun | L | any number from 0 to 9 | One of the signs from 0 to 9. | ہندسہ | What are the last four digits of your card? | thumb pressing buttons on an old telephone
+i Call centres ask for "the last four digits" again and again. Real banks never ask for all of them, nor for the PIN.
+c the last four digits; a six-digit code; double digits; the first digit
+p a + number + -digit + noun: a six-digit code (no -s)
+t "A six digits code" → "a six-DIGIT code". 
+a Say the last four digits of your phone number, one by one.
+s number = the whole amount; figure = also a price or result
+
+# angle | /ˈæŋ.ɡəl/ | ANG-gul | B1
+= noun | L | space between two meeting lines | The space between two lines that meet, measured in degrees. | زاویہ | Hold the ladder at a safe angle. | ladder leaning against a brick wall in bright light
+= noun | F | way of looking at something | A particular way of thinking about something. | پہلو، نقطۂ نظر | Let's look at it from another angle.
+i Photographers and people taking selfies all have "a good angle"; joking about it is normal.
+c a right angle; at an angle; from every angle; a good angle; from another angle
+p AT an angle; FROM a different angle
+t "Angle" and "angel" are a famous mix-up: AN-gul with a hard G is maths, AYN-jul has wings.
+a Look at a problem in your life from a completely different angle. What do you see?
+s corner = where two walls meet; point of view = opinion
+l The photo was taken at an odd angle, and that gave the story a new angle.
+
+# graph | /ɡrɑːf/ | GRAHF | B1
+= noun | L | drawing that shows numbers | A drawing with lines or bars that shows how numbers change. | گراف | The graph shows a sharp rise in March. | hand drawing a rising line across squared paper
+i In IELTS writing you describe what you see, not why it happened: "rises", "falls", "stays the same".
+c a line graph; the graph shows; draw a graph; a bar graph; look at the graph
+p the graph SHOWS + noun / HOW + sentence; IN the graph
+t "In this graph it is showing" → "The graph SHOWS". 
+a Imagine a graph of your energy during one day. Describe it.
+s chart = wider: bars, circles and lines; diagram = a drawing that explains how something works
+
+# go down | /ˌɡəʊ ˈdaʊn/ | goh DOWN | A2
+= verb | L | become lower | To become less or lower. | کم ہونا، گرنا | My temperature's gone down, thank goodness. | mother checking a sleeping child's forehead and smiling
+= verb | F | be received in some way | With "well" or "badly": to get a good or bad reaction. | پذیرائی ملنا | My joke didn't go down well.
+i The safe everyday verb for prices, numbers and swelling. In an IELTS report use "fall" or "decrease".
+c prices go down; go down by ten per cent; go down to fifty; go down well; the swelling's gone down
+p go down BY (the difference) / TO (the new number)
+t "The rates are became less" → "The prices have GONE DOWN". "Decreased from 10%" when you mean the difference → "BY 10%".
+a What has gone down in price in your lifetime?
+s drop = suddenly; decrease = formal
+o go up
+l The news that prices had gone down went down very well.
+
+# weigh | /weɪ/ | WAY | A2
+= verb | L | have a certain weight | To have a particular weight. | وزن ہونا | The baby weighs nearly four kilos already. | nurse placing a baby gently on hospital scales
+= verb | F | think carefully about both sides | With "up": to consider the good and bad points before deciding. | سوچ سمجھ کر پرکھنا | Weigh up the pros and cons first.
+i Never ask an adult in Britain "How much do you weigh?" unless you are a doctor. Britons may answer in "stones": one stone is about 6.4 kilos.
+c weigh ten kilos; weigh a ton; weigh yourself; weigh up the pros and cons
+p weigh + amount (no "is weighing"); weigh something UP
+t "My weight is 70 kg" is fine; "I am weighing 70 kg" → "I WEIGH 70 kilos". The GH is silent: WAY.
+a What is the heaviest thing you have ever carried, and what did it weigh?
+s measure = for length and size
+l He weighed up the advice while the shopkeeper weighed the rice.
+
+# experiment | /ɪkˈsper.ɪ.mənt/ | ik-SPERR-i-munt | B1
+= noun | L | scientific test | A scientific test to find out if something is true. | تجربہ (سائنسی) | We did an experiment with salt and ice. | children in goggles watching foam rise from a glass bottle
+= verb | F | try new things | To try new things to see what happens. | نئے تجربات کرنا | She loves experimenting with spices.
+i "Let's call it an experiment" is what you say when the cake has gone wrong.
+c do an experiment; carry out an experiment; a science experiment; experiment with colours; a failed experiment
+p do an experiment (ON something); experiment WITH + noun
+t "Experience" is what you have lived through: "I did an experience in the lab" → "I did an EXPERIMENT". Urdu uses one word, "tajurba", for both.
+a What cooking experiment of yours went wrong?
+s test = checks one thing; trial = for medicines and new products
+l His experiment with the soup began as an experiment in chemistry.
+
+# lab | /læb/ | LAB | B1 | informal | neutral
+= noun | L | room for scientific work | A room for scientific work or tests; short for laboratory. | لیبارٹری | The blood sample's gone to the lab. | technician holding a small glass tube up to the light
+i Everybody says "lab", even scientists. The full word is luh-BORR-uh-tree in Britain and LAB-ruh-taw-ree in America.
+c a science lab; in the lab; send it to the lab; lab results; a lab coat
+p IN the lab; send something TO the lab
+t "Lab test report has come" → "My test results are back". "Lab" is also a dog: a Labrador!
+a What do you remember from the science lab at school?
+s laboratory = the full, formal word; clinic = where patients are seen
+
+# chemical | /ˈkem.ɪ.kəl/ | KEM-i-kul | B1
+= noun | L | substance used in or made by chemistry | A substance made by or used in chemistry. | کیمیائی مادہ | Don't mix cleaning chemicals, it's dangerous. | gloved hands closing plastic bottles under a kitchen sink
+= adjective | L | of chemistry | Connected with chemistry. | کیمیائی | There was a strange chemical smell.
+i "Full of chemicals" is a fearful everyday phrase; a scientist will answer that water is a chemical too.
+c dangerous chemicals; household chemicals; chemical reaction; a chemical smell; full of chemicals
+p chemicals (often plural); chemical + noun
+t The CH is /k/: KEM, as in "chemist" and "school", never "chem" as in "cheese".
+a Which chemicals are there in your kitchen and bathroom right now?
+s substance = any kind of material; medicine = to make you well
+l The chemical smell came from a chemical under the sink.
+
+# solid | /ˈsɒl.ɪd/ | SOL-id | B1
+= adjective | L | hard, not liquid or gas | Hard and firm; not a liquid or a gas. | ٹھوس | The lake was frozen solid. | people walking on a thick white frozen lake
+= adjective | F | strong and reliable | Good, strong and able to be trusted. | مضبوط، قابلِ بھروسا | He's got a solid reason for being late.
+i A young, informal use: "That's a solid film" means good but not amazing.
+c frozen solid; solid wood; solid ground; solid food; a solid reason; a solid friendship
+p solid + noun; go/freeze solid
+t "Solid" about a person in Pakistani slang means strong or impressive; in Britain it means reliable.
+a Name three solids, three liquids and a gas in your kitchen.
+s hard = difficult to break or press; firm = hard but a little soft
+o liquid
+l The table's made of solid oak, just like our solid friendship.
+
+# liquid | /ˈlɪk.wɪd/ | LIK-wid | B1
+= noun | L | substance that flows | A substance such as water or oil that flows and can be poured. | مائع | Drink plenty of liquids if you've got a fever. | clear honey being poured slowly from a spoon into a jar
+i At the airport it is a magic word: "Any liquids in your bag?" includes cream, yoghurt and chutney.
+c drink plenty of liquids; a clear liquid; washing-up liquid; hot liquid; liquid soap
+p a liquid; liquid + noun
+t "Liquid" is not "juice": medicine, petrol and blood are liquids too. 
+a What liquids would you carry in your hand luggage, and which would they take away?
+s fluid = medical and technical; drink = something you swallow for pleasure
+o solid
+
+# melt | /melt/ | MELT | A2
+= verb | L | change from solid to liquid because of heat | To change from solid to liquid when warm. | پگھلنا | The snow melted before the children woke up. | small snowman losing its shape in morning sun
+= verb | F | make someone feel tender | To make someone suddenly feel love or sympathy. | دل پگھل جانا | One look at that puppy and I melted.
+i "My heart melted" is soft and sweet, used mostly about babies, animals and kind words.
+c the snow melted; melt in the sun; melt butter; my heart melted; melt away
+p melt (no object); melt something
+t "The ice became water" → "The ice MELTED". Sugar in tea does not melt, it "dissolves".
+a What makes your heart melt?
+s dissolve = disappear into a liquid; thaw = for frozen food and ground
+o freeze
+l Her ice cream melted while my heart melted.
+
+# gravity | /ˈɡræv.ə.ti/ | GRAV-uh-tee | B2
+= noun | L | force that pulls things down | The force that makes things fall to the ground. | کششِ ثقل | Drop a phone and gravity does the rest. | red apple falling from a branch towards green grass
+= noun | F | seriousness | Formal: how serious a situation is. | سنگینی | He didn't understand the gravity of the problem.
+i People blame it as a joke: "I didn't fall, I was testing gravity."
+c the force of gravity; zero gravity; the gravity of the situation; pulled down by gravity
+p gravity (no "the"); the gravity OF + situation
+t It is not "gravitation" in daily talk, and there is no "the": "The gravity pulls" → "Gravity pulls".
+a What would you do first in a room with no gravity?
+s weight = how heavy a thing is because of gravity
+l Halfway down the stairs, he felt both kinds of gravity.
+
+# oxygen | /ˈɒk.sɪ.dʒən/ | OK-si-jun | B1
+= noun | L | gas we need to breathe | The gas in the air that people and animals need to live. | آکسیجن | There's less oxygen high in the mountains, so go slowly. | climber resting with a mask on a snowy mountain
+i In hospital talk "He's on oxygen" is serious news.
+c breathe oxygen; an oxygen mask; short of oxygen; oxygen level; on oxygen
+p oxygen (no plural)
+t "Fresh oxygen" for a walk → "fresh AIR". We breathe air; oxygen is one part of it.
+a How do you feel in a crowded room without enough fresh air?
+s air = the mixture we breathe; carbon dioxide = the gas we breathe out
+
+# germ | /dʒɜːm/ | JURM | B1
+= noun | L | tiny thing that causes illness | A very small living thing that can make you ill. | جراثیم | Wash your hands, they're covered in germs. | child scrubbing soapy hands at a kitchen tap
+= noun | F | beginning of an idea | The first small beginning of an idea. | آغاز، بیج | That joke was the germ of a good film.
+i A word for children and adverts; doctors say "bacteria" or "a virus".
+c kill germs; spread germs; covered in germs; full of germs; the germ of an idea
+p germs (usually plural)
+t Say JURM, with J, not "garm" or "jrasim". "Germs" are not insects: you cannot see them.
+a What rules did your family have about germs?
+s bacteria = the scientific word; bug = informal: a small illness
+l The germ of his book was a documentary about germs.
+
+# magnet | /ˈmæɡ.nət/ | MAG-nut | B1
+= noun | L | metal that attracts iron | A piece of metal that pulls iron towards it. | مقناطیس | The magnet on the fridge is holding up her drawing. | child's drawing held on a white fridge by a red magnet
+= noun | F | something that attracts people | A person or place that attracts many people or things. | کشش کا مرکز | The new beach is a magnet for tourists.
+i British people bring home fridge magnets from every holiday: a cheap and perfectly acceptable present.
+c a fridge magnet; a strong magnet; a magnet for tourists; act like a magnet
+p a magnet; a magnet FOR + people
+t The word does not end in "-ate": "magnate" is a very rich businessman.
+a What place in your country is a magnet for visitors?
+s attraction = place that people visit; draw = something that pulls a crowd
+l With its fridge magnets and cheap tea, the shop was a magnet for tourists.
+
+# react | /riˈækt/ | ree-AKT | B1
+= verb | L | behave because of something | To do or feel something because of what has happened. | ردِعمل ظاہر کرنا | How did your dad react when you told him? | surprised father with both hands on his cheeks
+= verb | L | change chemically | Of substances: to change when they are mixed. | کیمیائی عمل کرنا | Iron reacts with water and air.
+i "Don't overreact" makes most people react even more, so choose kinder words.
+c react badly; react to the news; react quickly; react with water; react angrily
+p react TO + news; react WITH + substance
+t "He gave a reaction on me" → "He reacted badly TO me". In Pakistani slang "Don't give reaction" → "Don't overreact".
+a How do you react when a plan changes at the last minute?
+s respond = more thoughtful; answer = with words
+l I didn't know how he'd react, but he reacted calmly.
+
+# What's fifteen per cent of eighty? |  |  | A2
+= phrase | L | ask for a quick calculation | You ask someone to work out part of a number. | اسی کا پندرہ فیصد کتنا بنتا ہے؟ | "What's fifteen per cent of eighty?" "Twelve. Ten per cent is eight, and half of that's four."
+i Saying the steps aloud is normal and helpful. Used at restaurants, in sales and when tipping.
+c How much is that each?; What's that in pounds?; Half of that is…
+p What's + number + per cent OF + number?
+t "How much becomes fifteen percent of eighty?" → "WHAT'S fifteen per cent of eighty?".
+a Work out ten, fifteen and twenty per cent of 240 aloud.
+
+# I'm hopeless at maths. |  |  | B1 | informal | negative
+= phrase | F | admit that you are bad with numbers | You say, half joking, that you cannot do maths well. | میں حساب میں بالکل نکما ہوں | "Can you work out the tip?" "Don't ask me, I'm hopeless at maths."
+i Britons say this without shame, almost with pride. Saying "I'm good at maths" sounds more boastful than you expect.
+c I'm no good with numbers.; My brain's gone to sleep.; Let me get my phone.
+p be good/bad/hopeless AT + subject
+t "I am weak in maths" is South Asian → "I'm bad AT maths". American: "math", with no -s.
+a What are you hopeless at, and what are you surprisingly good at?
+
+# Let me work it out. |  |  | A2
+= phrase | L | ask for a moment to calculate | You tell someone you need a moment to find the answer. | ذرا مجھے حساب لگانے دیں | "How much do I owe you?" "Let me work it out. Four coffees, two cakes… nine pounds each."
+i It buys you time politely in shops, meetings and exams. You may count aloud; nobody minds.
+c Give me a second.; Let me think.; Have you got a pen?
+p let me + verb without "to"; work something out
+t "Let me to calculate" → "Let me CALCULATE" or "Let me work it out".
+a Three friends had a meal for 57 pounds. Work out what each of them pays, aloud.
+
+# That doesn't add up. |  |  | B1
+= phrase | F | say something seems wrong | You say that numbers or a story do not make sense. | یہ بات ہضم نہیں ہوتی | "He says he was at work, but the office was closed." "That doesn't add up."
+i Softer than "He's lying", but everybody hears that meaning. For a bill it is only about the numbers.
+c Something's not right.; It makes no sense.; Can we check it again?
+p something doesn't add up
+t "This is not matching" → "That doesn't add up".
+a A bill says four coffees, but you had three. Tell the waiter politely.
+
+# Shall we round it up? |  |  | B1
+= phrase | L | suggest an easier, higher number | You suggest making a number up to the nearest whole one. | پورے نوٹ کر لیں؟ | "It's forty-seven fifty." "Shall we round it up? Fifty's easier."
+i A friendly way to leave a tip or settle between friends without counting coins.
+c Call it fifty.; Let's say twenty each.; Keep the change.
+p round something up/down (TO + number)
+t "Let's make it round figure" is South Asian → "Let's round it up to fifty".
+a A taxi costs 18.60. What do you say to the driver?
+
+# How does it work? |  |  | A2
+= phrase | L | ask for an explanation | You ask someone to explain how a thing or system functions. | یہ کام کیسے کرتا ہے؟ | "It charges in the sun." "That's clever. How does it work?"
+i Works for machines, visas, games and family rules. It shows interest, and people like explaining things.
+c What does this bit do?; What's it for?; What happens if I press this?
+p How + does + it + work? (no -s on "work")
+t "How it works?" → "How DOES it WORK?".
+a Explain how a fridge, a bicycle or a pressure cooker works.
+
+# Is it scientifically proven? |  |  | B2
+= phrase | L | ask for evidence | You ask if a claim has been tested by scientists. | کیا یہ سائنسی طور پر ثابت ہے؟ | "Onions in your socks cure colds." "Is it scientifically proven?" "My nan swears by it."
+i With a smile it teases; with a straight face it can embarrass an older relative. "She swears by it" means she fully believes it.
+c Says who?; Is there any evidence?; It worked for me.
+p be proven / be proved (both are used)
+t "It is proved by science" is fine; "Science has prooved it" → the verb is "prove" (PROOV) with one O.
+a Which home remedy in your family works, proven or not?
+
+# It's roughly the size of a football. |  |  | B1
+= phrase | L | describe size by comparing | You explain how big something is by comparing it with a well-known thing. | یہ تقریباً فٹ بال جتنا ہے | "How big is the hole?" "It's roughly the size of a football."
+i Pictures beat numbers in conversation. British newspapers measure big things in "football pitches" and "double-decker buses".
+c About as big as my hand.; It's twice the size of this.; It's half as long.
+p the size OF + noun; roughly/about + size
+t "It is equal to football" → "It's THE SIZE OF a football" or "as big as a football".
+a Describe the size of your room, your phone and your dream house without any numbers.
+
+# It's not rocket science. |  |  | B2 | informal | mixed
+= phrase | F | say that something is easy | You say that something is not difficult to understand. | یہ کوئی مشکل کام نہیں | "I can't work this oven." "It's one button. It's not rocket science!"
+i Friendly about your own work, insulting to someone who is struggling. The older joke is "It's not brain surgery."
+c There's nothing to it.; Anyone can do it.; You'll pick it up.
+p it's not rocket science
+t Do not say it to a customer or a student who asked for help: it means "How can you not understand?".
+a What do people think is difficult that really is not rocket science?
