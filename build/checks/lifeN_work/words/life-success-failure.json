@@ -1203,11 +1203,11 @@
   "senses": [
    {
     "pos": "phrase",
-    "kind": "literal",
-    "gloss": "tell how hard something was",
-    "def": "You say that you almost stopped before you succeeded.",
-    "ur": "میں تو ہمت ہارنے ہی والا تھا",
-    "ex": "\"How long did it take to learn to drive?\" \"Two years. I nearly gave up, but my sister wouldn't let me.\""
+    "kind": "figurative",
+    "gloss": "hope to succeed on the third try",
+    "def": "You say this before trying something for the third time.",
+    "ur": "تیسری بار تو قسمت ساتھ دے گی!",
+    "ex": "\"I've failed my driving test twice.\" \"Third time lucky! When's the next one?\""
    }
   ],
   "implied": "A cheerful British saying after two failures. Americans say \"Third time's the charm\".",
@@ -1233,11 +1233,11 @@
   "senses": [
    {
     "pos": "phrase",
-    "kind": "figurative",
-    "gloss": "hope to succeed on the third try",
-    "def": "You say this before trying something for the third time.",
-    "ur": "تیسری بار تو قسمت ساتھ دے گی!",
-    "ex": "\"I've failed my driving test twice.\" \"Third time lucky! When's the next one?\""
+    "kind": "literal",
+    "gloss": "tell how hard something was",
+    "def": "You say that you almost stopped before you succeeded.",
+    "ur": "میں تو ہمت ہارنے ہی والا تھا",
+    "ex": "\"How long did it take to learn to drive?\" \"Two years. I nearly gave up, but my sister wouldn't let me.\""
    }
   ],
   "implied": "It makes a success story honest and human, so people like you more for it.",

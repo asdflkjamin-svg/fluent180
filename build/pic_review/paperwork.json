@@ -1,0 +1,130 @@
+{
+ "img/w/lf-paperwork-paperwork_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-form_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-fill-in_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-block-capitals_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-tick_0.jpg": {
+  "v": "redo",
+  "prompt": "one large green check mark painted on a plain white wall, close-up, simple bold shape"
+ },
+ "img/w/lf-paperwork-tick_1.jpg": {
+  "v": "redo",
+  "prompt": "hand with a red pen drawing a check mark inside an empty square on white paper, close-up"
+ },
+ "img/w/lf-paperwork-leave-blank_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-surname_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-signature_0.jpg": {
+  "v": "redo",
+  "prompt": "hand signing one flowing signature with a fountain pen on a plain white page, close-up"
+ },
+ "img/w/lf-paperwork-date-of-birth_0.jpg": {
+  "v": "redo",
+  "prompt": "newborn baby wrapped in a white blanket in a hospital cot minutes after birth, close-up"
+ },
+ "img/w/lf-paperwork-next-of-kin_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-marital-status_0.jpg": {
+  "v": "redo",
+  "prompt": "hands of a bride and groom side by side, each with a plain gold wedding ring, close-up"
+ },
+ "img/w/lf-paperwork-proof-of-address_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-birth-certificate_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-photocopy_0.jpg": {
+  "v": "redo",
+  "prompt": "office photocopier with its lid raised and a sheet of paper lying on the glass, close-up, front view"
+ },
+ "img/w/lf-paperwork-photocopy_1.jpg": {
+  "v": "redo",
+  "prompt": "woman standing at a large office photocopier pressing a button while copies come out, side view, medium shot"
+ },
+ "img/w/lf-paperwork-original_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-original_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-valid_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-renew_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-in-person_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-on-behalf-of_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-take-a-number_0.jpg": {
+  "v": "redo",
+  "prompt": "hand pulling a small paper ticket from a red round ticket dispenser on a wall, close-up"
+ },
+ "img/w/lf-paperwork-clerk_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-official_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-official_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-approve_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling manager at a desk giving a clear thumbs up to an employee, medium shot"
+ },
+ "img/w/lf-paperwork-reject_0.jpg": {
+  "v": "redo",
+  "prompt": "stern official at a desk pushing a document back with one hand and shaking his head, medium shot"
+ },
+ "img/w/lf-paperwork-process_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-process_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-eligible_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-paperwork-eligible_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-witness_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-witness_1.jpg": {
+  "v": "redo",
+  "prompt": "shocked woman on a pavement with her hand over her mouth, two crashed cars behind her"
+ },
+ "img/w/lf-paperwork-red-tape_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-paperwork-bribe_0.jpg": {
+  "v": "redo",
+  "prompt": "hand secretly passing folded banknotes to another man's hand under a table, close-up"
+ },
+ "img/w/lf-paperwork-bribe_1.jpg": {
+  "v": "redo",
+  "prompt": "man in a suit sliding an envelope full of banknotes across a desk to an official, side view"
+ },
+ "img/w/lf-paperwork-translate_0.jpg": {
+  "v": "drop"
+ },
+ "missing": []
+}

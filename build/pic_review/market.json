@@ -1,0 +1,146 @@
+{
+ "img/w/lf-market-market_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-market_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-stall_0.jpg": {
+  "v": "redo",
+  "prompt": "one small wooden market stall with a plain striped canopy and fruit on its table, seller behind, front view"
+ },
+ "img/w/lf-market-stall_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-stallholder_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-browse_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-bargain_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-bargain_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-haggle_0.jpg": {
+  "v": "redo",
+  "prompt": "buyer and carpet seller arguing over a rolled carpet, one holding up two fingers, bazaar shop, medium shot"
+ },
+ "img/w/lf-market-price_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-knock-off_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-knock-off_1.jpg": {
+  "v": "redo",
+  "prompt": "tired shop worker taking off an apron at the end of the day, lights dim behind, medium shot"
+ },
+ "img/w/lf-market-half-price_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-afford_0.jpg": {
+  "v": "redo",
+  "prompt": "sad man showing his completely empty open wallet, plain background, medium shot"
+ },
+ "img/w/lf-market-worth_0.jpg": {
+  "v": "redo",
+  "prompt": "jeweller examining a sparkling diamond ring through a small eyepiece, close-up"
+ },
+ "img/w/lf-market-reasonable_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-reasonable_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-rip-off_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-overcharge_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-weigh_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-weigh_1.jpg": {
+  "v": "redo",
+  "prompt": "woman holding a different bag of rice in each hand, looking from one to the other, thinking, front view"
+ },
+ "img/w/lf-market-dozen_0.jpg": {
+  "v": "redo",
+  "prompt": "open egg carton with twelve brown eggs in two rows of six, seen from above, close-up"
+ },
+ "img/w/lf-market-dozen_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-change_0.jpg": {
+  "v": "redo",
+  "prompt": "seller handing a few coins and a banknote back to a customer over a fruit stall, close-up"
+ },
+ "img/w/lf-market-change_1.jpg": {
+  "v": "redo",
+  "prompt": "green caterpillar and an orange butterfly side by side on one leafy branch, close-up"
+ },
+ "img/w/lf-market-cash_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a fan of banknotes with a few coins in the other palm, close-up, plain background"
+ },
+ "img/w/lf-market-fresh-produce_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-second-hand_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-genuine_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-genuine_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-fake_0.jpg": {
+  "v": "redo",
+  "prompt": "mannequin hand and a real human hand side by side on a white table, close-up"
+ },
+ "img/w/lf-market-fake_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-bulk_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-pile_0.jpg": {
+  "v": "redo",
+  "prompt": "neat pyramid pile of red apples stacked on a wooden table, side view, plain background"
+ },
+ "img/w/lf-market-crowded_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-pickpocket_0.jpg": {
+  "v": "redo",
+  "prompt": "thief's hand pulling a wallet out of the back pocket of a person's jeans, close-up"
+ },
+ "img/w/lf-market-street-food_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-market-sample_0.jpg": {
+  "v": "redo",
+  "prompt": "small cubes of cheese with wooden toothpicks stuck in them on a white plate, close-up"
+ },
+ "img/w/lf-market-sample_1.jpg": {
+  "v": "redo",
+  "prompt": "woman tasting a small piece of cheese from a toothpick at a market stall, close-up"
+ },
+ "img/w/lf-market-throw-in_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-market-sell-out_0.jpg": {
+  "v": "redo",
+  "prompt": "bakery shelves with completely empty baskets and only one last loaf of bread left, front view"
+ },
+ "img/w/lf-market-early-bird_0.jpg": {
+  "v": "redo",
+  "prompt": "man alone at the front of a closed market gate at sunrise, waiting with an empty shopping basket"
+ },
+ "missing": []
+}

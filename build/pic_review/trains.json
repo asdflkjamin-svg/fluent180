@@ -1,0 +1,126 @@
+{
+ "img/w/lf-trains-railway-station_0.jpg": {
+  "v": "redo",
+  "prompt": "railway station with a train stopped beside the platform and passengers waiting safely behind the yellow line, wide view"
+ },
+ "img/w/lf-trains-ticket-office_0.jpg": {
+  "v": "redo",
+  "prompt": "ticket clerk sitting behind a glass window in a station, traveller standing at the counter, medium shot"
+ },
+ "img/w/lf-trains-single-ticket_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trains-return-ticket_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trains-fare_0.jpg": {
+  "v": "redo",
+  "prompt": "bus passenger dropping coins into a metal fare box beside the driver, close-up"
+ },
+ "img/w/lf-trains-off-peak_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trains-timetable_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trains-platform_0.jpg": {
+  "v": "redo",
+  "prompt": "people with bags standing on a raised concrete station platform behind a yellow line, train arriving alongside, side view"
+ },
+ "img/w/lf-trains-track_0.jpg": {
+  "v": "redo",
+  "prompt": "two parallel steel railway rails with wooden sleepers stretching straight into the distance, countryside, low centre view"
+ },
+ "img/w/lf-trains-track_1.jpg": {
+  "v": "redo",
+  "prompt": "hunter crouching and following clear animal footprints in fresh snow, medium shot, side view"
+ },
+ "img/w/lf-trains-carriage_0.jpg": {
+  "v": "redo",
+  "prompt": "single blue passenger train carriage standing on rails, full side view, windows and doors visible, plain background"
+ },
+ "img/w/lf-trains-seat_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trains-change-trains_0.jpg": {
+  "v": "redo",
+  "prompt": "passengers walking across a station platform from one train with open doors to another train opposite, wide view"
+ },
+ "img/w/lf-trains-connection_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trains-on-time_0.jpg": {
+  "v": "redo",
+  "prompt": "train standing at a platform under a large round station clock, passengers boarding calmly, medium shot"
+ },
+ "img/w/lf-trains-passenger_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trains-conductor_0.jpg": {
+  "v": "redo",
+  "prompt": "train conductor in uniform and cap checking a seated passenger's small ticket inside a train carriage, medium shot"
+ },
+ "img/w/lf-trains-conductor_1.jpg": {
+  "v": "redo",
+  "prompt": "orchestra conductor in a black suit raising a thin white baton with both arms up, musicians in front"
+ },
+ "img/w/lf-trains-ticket-barrier_0.jpg": {
+  "v": "redo",
+  "prompt": "row of automatic ticket gates with small glass doors in a metro station, one commuter walking through, front view"
+ },
+ "img/w/lf-trains-underground_0.jpg": {
+  "v": "redo",
+  "prompt": "metro train arriving from a dark round tunnel at an underground station platform with tiled walls, no windows"
+ },
+ "img/w/lf-trains-underground_1.jpg": {
+  "v": "redo",
+  "prompt": "underground car park with low concrete ceiling, thick pillars and rows of parked cars, artificial light"
+ },
+ "img/w/lf-trains-tunnel_0.jpg": {
+  "v": "redo",
+  "prompt": "train coming out of a dark round tunnel opening in a green mountainside, front view"
+ },
+ "img/w/lf-trains-sleeper-train_0.jpg": {
+  "v": "redo",
+  "prompt": "narrow night train compartment with upper and lower bunk beds, white sheets and a small ladder, front view"
+ },
+ "img/w/lf-trains-commuter_0.jpg": {
+  "v": "redo",
+  "prompt": "office worker in a suit with a laptop bag standing and holding a rail in a morning train"
+ },
+ "img/w/lf-trains-crowded_0.jpg": {
+  "v": "redo",
+  "prompt": "train carriage packed tight with standing passengers shoulder to shoulder, holding overhead rails, front view"
+ },
+ "img/w/lf-trains-rush-hour_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trains-catch-a-train_0.jpg": {
+  "v": "redo",
+  "prompt": "man with a briefcase running along the platform to the open doors of a train, side view"
+ },
+ "img/w/lf-trains-get-off_0.jpg": {
+  "v": "redo",
+  "prompt": "passenger with a bag stepping down from an open train door onto the platform, front view, medium shot"
+ },
+ "img/w/lf-trains-waiting-room_0.jpg": {
+  "v": "redo",
+  "prompt": "station waiting room with rows of benches, several seated travellers with suitcases, bright window, wide view"
+ },
+ "img/w/lf-trains-escalator_0.jpg": {
+  "v": "redo",
+  "prompt": "one long moving escalator with metal steps and black handrails, people standing on it, front view"
+ },
+ "img/w/lf-trains-railcard_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trains-strike_0.jpg": {
+  "v": "redo",
+  "prompt": "group of railway workers in orange vests standing together with raised fists outside a closed gate, medium shot"
+ },
+ "img/w/lf-trains-strike_1.jpg": {
+  "v": "redo",
+  "prompt": "hand swinging a hammer and hitting a nail hard into a wooden board, close-up"
+ },
+ "missing": []
+}

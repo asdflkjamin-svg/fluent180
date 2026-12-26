@@ -223,7 +223,7 @@ a What does the trick when you can't sleep?
 
 # run into | /ˌrʌn ˈɪn.tuː/ | run IN-too | B2
 = verb | L | hit with a vehicle or body | To hit something by accident while moving. | ٹکرا جانا | A trolley ran into the back of my legs. | shopper holding her leg beside a full supermarket trolley
-= noun | L | hard choice between two things | A situation in which you must choose between two things and neither is easy. | مخمصہ، کشمکش | I'm in a dilemma: my sister's wedding is on my exam day. | young woman at a desk looking from a wedding dress to a pile of books
+= verb | F | start to have problems | To begin to have difficulties. | مشکل میں پڑنا | Ring me if you run into any problems. | young man beside a steaming car making a phone call
 i "Let me know if you run into any problems" is a standard friendly ending to instructions at work.
 c run into problems; run into trouble; run into difficulties; run into debt; run into a wall
 p run into + noun
@@ -231,7 +231,7 @@ t With a person it means meet by chance: "I ran into Asad" does not mean you hur
 a What problems do people run into when they move abroad?
 
 # dilemma | /dɪˈlem.ə/ | di-LEM-uh | B2 | neutral | negative
-= noun | L | thing blocking your way | An object that you have to go round or over. | راستے کی رکاوٹ | The horse jumped every obstacle. | brown horse and rider jumping over a wooden fence
+= noun | L | hard choice between two things | A situation in which you must choose between two things and neither is easy. | مخمصہ، کشمکش | I'm in a dilemma: my sister's wedding is on my exam day. | young woman at a desk looking from a wedding dress to a pile of books
 i It is more than a problem: both answers cost you something. For soup or salad it is a joke.
 c face a dilemma; be in a dilemma; a moral dilemma; a real dilemma
 p a dilemma ABOUT / OVER something; be IN a dilemma
@@ -239,7 +239,7 @@ t It is not just "a problem": → use "dilemma" only when there are two hard cho
 a Describe a dilemma you once faced. What did you choose?
 
 # obstacle | /ˈɒb.stə.kəl/ | OB-stuh-kul | B2 | neutral | negative
-= verb | F | start to have problems | To begin to have difficulties. | مشکل میں پڑنا | Ring me if you run into any problems. | young man beside a steaming car making a phone call
+= noun | L | thing blocking your way | An object that you have to go round or over. | راستے کی رکاوٹ | The horse jumped every obstacle. | brown horse and rider jumping over a wooden fence
 = noun | F | something that makes success hard | Something that makes it difficult to do what you want. | مشکل، رکاوٹ | Money was the biggest obstacle to studying abroad. | young woman counting a few coins beside university papers
 i Good for IELTS and interviews: name the obstacle, then say how you got past it.
 c overcome an obstacle; the main obstacle; an obstacle to success; face obstacles

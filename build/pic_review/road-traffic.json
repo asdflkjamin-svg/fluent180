@@ -1,0 +1,136 @@
+{
+ "img/w/lf-road-traffic-traffic_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-traffic-jam_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-congestion_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-motorway_0.jpg": {
+  "v": "redo",
+  "prompt": "wide motorway with three lanes of cars in each direction and a central barrier, high view, daylight"
+ },
+ "img/w/lf-road-traffic-lane_0.jpg": {
+  "v": "redo",
+  "prompt": "straight multi-lane road divided by white dashed lines, one car in each lane, seen from above"
+ },
+ "img/w/lf-road-traffic-lane_1.jpg": {
+  "v": "redo",
+  "prompt": "narrow single-track country lane between low green hedges and fields, no cars, daylight"
+ },
+ "img/w/lf-road-traffic-speed-limit_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-road-traffic-speeding_0.jpg": {
+  "v": "redo",
+  "prompt": "police officer standing at the roadside pointing a handheld radar speed gun at passing cars, side view"
+ },
+ "img/w/lf-road-traffic-speed-camera_0.jpg": {
+  "v": "redo",
+  "prompt": "grey speed camera box with a round lens on a tall pole beside a road, close-up, clear sky"
+ },
+ "img/w/lf-road-traffic-speed-bump_0.jpg": {
+  "v": "redo",
+  "prompt": "black and yellow striped rubber speed bump across a street, car wheel rolling over it, close-up"
+ },
+ "img/w/lf-road-traffic-junction_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-exit_0.jpg": {
+  "v": "redo",
+  "prompt": "motorway exit ramp curving off to the side from the main lanes, seen from above, daylight"
+ },
+ "img/w/lf-road-traffic-exit_1.jpg": {
+  "v": "redo",
+  "prompt": "open glass exit doors of a building with people walking out into daylight, seen from inside"
+ },
+ "img/w/lf-road-traffic-bend_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-bend_1.jpg": {
+  "v": "redo",
+  "prompt": "hands bending a thin metal rod into a curved shape, close-up, plain background"
+ },
+ "img/w/lf-road-traffic-flyover_0.jpg": {
+  "v": "redo",
+  "prompt": "elevated flyover road on tall concrete pillars passing over another busy road below, side view, daylight"
+ },
+ "img/w/lf-road-traffic-merge_0.jpg": {
+  "v": "redo",
+  "prompt": "two motorway lanes of cars narrowing into one single line beside orange cones, elevated view"
+ },
+ "img/w/lf-road-traffic-give-way_0.jpg": {
+  "v": "redo",
+  "prompt": "car stopped at a white dashed line waiting while another car passes on the main road, elevated view"
+ },
+ "img/w/lf-road-traffic-one-way-street_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-u-turn_0.jpg": {
+  "v": "redo",
+  "prompt": "car turning in a tight half circle on an empty road, curved tyre marks behind it, aerial view"
+ },
+ "img/w/lf-road-traffic-diversion_0.jpg": {
+  "v": "redo",
+  "prompt": "road closed by red and white barriers, cars turning off onto a side road, elevated view"
+ },
+ "img/w/lf-road-traffic-roadworks_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-pothole_0.jpg": {
+  "v": "redo",
+  "prompt": "deep round pothole with broken edges in a grey asphalt road, close-up, car wheel beside it"
+ },
+ "img/w/lf-road-traffic-pedestrian_0.jpg": {
+  "v": "redo",
+  "prompt": "one woman walking on a city pavement with a shopping bag, cars passing on the road beside her"
+ },
+ "img/w/lf-road-traffic-jaywalking_0.jpg": {
+  "v": "redo",
+  "prompt": "man stepping into the middle of a busy road between moving cars, no crossing markings, side view"
+ },
+ "img/w/lf-road-traffic-signal_0.jpg": {
+  "v": "redo",
+  "prompt": "cyclist on a road stretching one arm straight out to the side to show a turn, rear view"
+ },
+ "img/w/lf-road-traffic-signal_1.jpg": {
+  "v": "redo",
+  "prompt": "woman on a hill holding her phone high above her head, looking up at it, frustrated, medium shot"
+ },
+ "img/w/lf-road-traffic-amber_0.jpg": {
+  "v": "redo",
+  "prompt": "traffic light on a pole with only the middle amber lamp glowing, red and green dark, close-up"
+ },
+ "img/w/lf-road-traffic-amber_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-hard-shoulder_0.jpg": {
+  "v": "redo",
+  "prompt": "car stopped on the empty edge strip of a motorway outside the solid white line, side view, daylight"
+ },
+ "img/w/lf-road-traffic-toll_0.jpg": {
+  "v": "redo",
+  "prompt": "row of motorway toll booths with barriers and cars waiting in lanes, front view, daylight"
+ },
+ "img/w/lf-road-traffic-fine_0.jpg": {
+  "v": "redo",
+  "prompt": "police officer writing a ticket on a small pad beside a car with an unhappy driver, medium shot"
+ },
+ "img/w/lf-road-traffic-drink-driving_0.jpg": {
+  "v": "redo",
+  "prompt": "car keys lying beside a full glass of beer on a dark bar table, close-up"
+ },
+ "img/w/lf-road-traffic-careless_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-road-traffic-lollipop-lady_0.jpg": {
+  "v": "redo",
+  "prompt": "school crossing woman in a bright yellow coat holding a tall pole with a round sign, children crossing behind"
+ },
+ "img/w/lf-road-traffic-car-park_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

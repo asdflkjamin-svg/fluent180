@@ -1,0 +1,101 @@
+{
+ "img/w/lf-neighbours-neighbour_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-next-door_0.jpg": {
+  "v": "redo",
+  "prompt": "two small attached houses side by side, one with a red front door, one with a blue front door"
+ },
+ "img/w/lf-neighbours-block-of-flats_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-caretaker_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-entrance_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-staircase_0.jpg": {
+  "v": "redo",
+  "prompt": "straight wooden staircase with a handrail going up inside a house hallway, full view from the bottom"
+ },
+ "img/w/lf-neighbours-intercom_0.jpg": {
+  "v": "redo",
+  "prompt": "man speaking into a small silver door intercom with a speaker grille and one button beside a door"
+ },
+ "img/w/lf-neighbours-doorbell_0.jpg": {
+  "v": "redo",
+  "prompt": "finger pressing a small round white doorbell button on a brick wall beside a front door, close-up"
+ },
+ "img/w/lf-neighbours-pop-round_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-fall-out-with_0.jpg": {
+  "v": "redo",
+  "prompt": "two angry men standing back to back with crossed arms in a garden, not looking at each other"
+ },
+ "img/w/lf-neighbours-keep-yourself-to-yourself_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-neighbours-nosy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-chatty_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-noisy-neighbours_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-thin-walls_0.jpg": {
+  "v": "redo",
+  "prompt": "annoyed man pressing his ear against a plain bedroom wall to listen, side view, medium shot"
+ },
+ "img/w/lf-neighbours-complain_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-keep-it-down_0.jpg": {
+  "v": "redo",
+  "prompt": "woman holding one straight finger upright against her closed lips, asking for silence, close-up portrait"
+ },
+ "img/w/lf-neighbours-courtyard_0.jpg": {
+  "v": "redo",
+  "prompt": "square paved courtyard with a tree in the centre, surrounded on all four sides by apartment windows, from above"
+ },
+ "img/w/lf-neighbours-shared_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-maintenance-fee_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-neighbours-residents-meeting_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-take-in_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-do-someone-a-favour_0.jpg": {
+  "v": "redo",
+  "prompt": "young man carrying shopping bags for an old woman with a walking stick, walking beside her, medium shot"
+ },
+ "img/w/lf-neighbours-return-the-favour_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-welcoming_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-community_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-look-out-for-each-other_0.jpg": {
+  "v": "redo",
+  "prompt": "young woman bringing a bowl of hot soup to an ill elderly neighbour sitting in an armchair"
+ },
+ "img/w/lf-neighbours-anti-social_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-neighbours-hold-the-lift_0.jpg": {
+  "v": "redo",
+  "prompt": "person inside a lift holding the metal sliding doors open with one arm, front view, medium shot"
+ },
+ "missing": []
+}

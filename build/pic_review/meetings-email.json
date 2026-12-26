@@ -1,0 +1,133 @@
+{
+ "img/w/lf-meetings-email-meeting_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-agenda_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-minutes_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-attend_0.jpg": {
+  "v": "redo",
+  "prompt": "audience sitting in full rows of chairs at a conference, listening to a speaker on stage, back view"
+ },
+ "img/w/lf-meetings-email-chair_0.jpg": {
+  "v": "redo",
+  "prompt": "one simple wooden chair with four legs and a straight back on a plain white background, full view"
+ },
+ "img/w/lf-meetings-email-chair_1.jpg": {
+  "v": "redo",
+  "prompt": "woman standing at the head of a long meeting table leading a discussion, colleagues seated and looking at her"
+ },
+ "img/w/lf-meetings-email-presentation_0.jpg": {
+  "v": "redo",
+  "prompt": "woman standing beside a large screen with a simple coloured pie chart, speaking to a seated audience"
+ },
+ "img/w/lf-meetings-email-presentation_1.jpg": {
+  "v": "redo",
+  "prompt": "beautifully decorated restaurant dish with neat colourful sauce dots and herbs on a white plate, close-up"
+ },
+ "img/w/lf-meetings-email-put-off_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-bring-forward_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-reschedule_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-available_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-catch-up_0.jpg": {
+  "v": "redo",
+  "prompt": "runner in second place sprinting close behind the leader on a track, almost level, side view"
+ },
+ "img/w/lf-meetings-email-catch-up_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-follow-up_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-get-back-to_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-touch-base_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-wrap-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-wrap-up_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-feedback_0.jpg": {
+  "v": "redo",
+  "prompt": "teacher sitting beside a teenage student, pointing at the student's painting and giving friendly advice, medium shot"
+ },
+ "img/w/lf-meetings-email-point_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-point_1.jpg": {
+  "v": "redo",
+  "prompt": "boy pointing with one straight arm and index finger at a bird in the sky, side view"
+ },
+ "img/w/lf-meetings-email-point_2.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-mute_0.jpg": {
+  "v": "redo",
+  "prompt": "hand pressing the mute button on a television remote control, close-up, plain sofa behind"
+ },
+ "img/w/lf-meetings-email-email_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-email_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-subject-line_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-attachment_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-attachment_1.jpg": {
+  "v": "redo",
+  "prompt": "small child tightly hugging an old worn teddy bear with eyes closed, close-up"
+ },
+ "img/w/lf-meetings-email-copy-in_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-reply-all_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-inbox_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-draft_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-draft_1.jpg": {
+  "v": "redo",
+  "prompt": "writer at a wooden desk with a pen, many crumpled paper balls around on the desk and floor"
+ },
+ "img/w/lf-meetings-email-sign-off_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meetings-email-sign-off_1.jpg": {
+  "v": "redo",
+  "prompt": "manager pressing a large wooden rubber stamp onto a document on a desk, close-up, side view"
+ },
+ "img/w/lf-meetings-email-urgent_0.jpg": {
+  "v": "redo",
+  "prompt": "ambulance driving fast along a city street with flashing blue lights, slight motion blur, side view"
+ },
+ "img/w/lf-meetings-email-asap_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meetings-email-out-of-office_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

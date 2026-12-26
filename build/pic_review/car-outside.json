@@ -1,0 +1,134 @@
+{
+ "img/w/lf-car-outside-bonnet_0.jpg": {
+  "v": "redo",
+  "prompt": "red car with its front bonnet raised wide open, engine visible underneath, front view, no people"
+ },
+ "img/w/lf-car-outside-bonnet_1.jpg": {
+  "v": "redo",
+  "prompt": "woman wearing an old-fashioned straw bonnet hat with wide brim, ribbon tied in a bow under her chin, portrait"
+ },
+ "img/w/lf-car-outside-boot_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-car-outside-boot_1.jpg": {
+  "v": "redo",
+  "prompt": "pair of tall brown leather ankle boots with laces and thick soles on a wooden floor, close-up"
+ },
+ "img/w/lf-car-outside-windscreen_0.jpg": {
+  "v": "redo",
+  "prompt": "car windscreen seen from the front outside, large clean curved glass above the bonnet, close-up, daylight"
+ },
+ "img/w/lf-car-outside-wipers_0.jpg": {
+  "v": "redo",
+  "prompt": "two black wiper blades on a wet car windscreen covered with raindrops, close-up, front view"
+ },
+ "img/w/lf-car-outside-headlights_0.jpg": {
+  "v": "redo",
+  "prompt": "front of a car with two bright headlights switched on in the dark, front view, close-up"
+ },
+ "img/w/lf-car-outside-number-plate_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-car-outside-bumper_0.jpg": {
+  "v": "redo",
+  "prompt": "front bumper of a silver car below the headlights and grille, close-up, front view, daylight"
+ },
+ "img/w/lf-car-outside-wing-mirror_0.jpg": {
+  "v": "redo",
+  "prompt": "wing mirror on the outside of a car door reflecting the road behind, close-up, no people"
+ },
+ "img/w/lf-car-outside-tyre_0.jpg": {
+  "v": "redo",
+  "prompt": "single black rubber car tyre with deep tread pattern standing upright on a garage floor, close-up"
+ },
+ "img/w/lf-car-outside-spare-wheel_0.jpg": {
+  "v": "redo",
+  "prompt": "open car boot with a full-size spare wheel lying inside its round floor compartment, close-up, from above"
+ },
+ "img/w/lf-car-outside-engine_0.jpg": {
+  "v": "redo",
+  "prompt": "clean car engine under an open bonnet, metal block, hoses and caps visible, close-up from above"
+ },
+ "img/w/lf-car-outside-battery_0.jpg": {
+  "v": "redo",
+  "prompt": "black rectangular car battery with red and black terminals on top, on a workshop table, close-up"
+ },
+ "img/w/lf-car-outside-petrol_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a fuel nozzle inserted in the open fuel cap of a blue car, close-up"
+ },
+ "img/w/lf-car-outside-petrol-station_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-car-outside-pump_0.jpg": {
+  "v": "redo",
+  "prompt": "tall petrol pump machine with hanging black hose and nozzle at a filling station, front view"
+ },
+ "img/w/lf-car-outside-pump_1.jpg": {
+  "v": "redo",
+  "prompt": "person pushing down the handle of an upright floor pump connected to a bicycle tyre, medium shot"
+ },
+ "img/w/lf-car-outside-oil_0.jpg": {
+  "v": "redo",
+  "prompt": "golden motor oil poured from a plastic bottle into a car engine opening, close-up"
+ },
+ "img/w/lf-car-outside-oil_1.jpg": {
+  "v": "redo",
+  "prompt": "clear glass bottle pouring golden cooking oil into a frying pan on a stove, close-up"
+ },
+ "img/w/lf-car-outside-exhaust_0.jpg": {
+  "v": "redo",
+  "prompt": "round metal exhaust pipe under the back bumper of a car with grey smoke coming out, close-up"
+ },
+ "img/w/lf-car-outside-indicator_0.jpg": {
+  "v": "redo",
+  "prompt": "orange indicator light glowing at the front corner of a white car, close-up, daylight"
+ },
+ "img/w/lf-car-outside-roof_0.jpg": {
+  "v": "redo",
+  "prompt": "bright red car seen from above showing its flat metal roof with roof rack bars, elevated side view"
+ },
+ "img/w/lf-car-outside-hatchback_0.jpg": {
+  "v": "redo",
+  "prompt": "small yellow hatchback car with its rear door lifted wide open, back three-quarter view, whole car visible"
+ },
+ "img/w/lf-car-outside-scratch_0.jpg": {
+  "v": "redo",
+  "prompt": "long thin white scratch line across the shiny blue paint of a car door, close-up"
+ },
+ "img/w/lf-car-outside-scratch_1.jpg": {
+  "v": "redo",
+  "prompt": "dog sitting and scratching its neck with a raised back leg, side view, living room floor"
+ },
+ "img/w/lf-car-outside-dent_0.jpg": {
+  "v": "redo",
+  "prompt": "white car door with one deep round dent pushed into the metal, close-up, side light showing the hollow"
+ },
+ "img/w/lf-car-outside-rust_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-car-outside-second-hand_0.jpg": {
+  "v": "redo",
+  "prompt": "row of older used cars parked on a dealer's lot, buyer inspecting one small car, medium shot"
+ },
+ "img/w/lf-car-outside-pump-attendant_0.jpg": {
+  "v": "redo",
+  "prompt": "petrol station worker in uniform holding a fuel nozzle in a car's side while the driver sits inside"
+ },
+ "img/w/lf-car-outside-lock_0.jpg": {
+  "v": "redo",
+  "prompt": "hand turning a key in the lock of a wooden front door, close-up, side view"
+ },
+ "img/w/lf-car-outside-lock_1.jpg": {
+  "v": "redo",
+  "prompt": "brass padlock with a small key in its keyhole on a plain wooden door, close-up"
+ },
+ "img/w/lf-car-outside-electric-car_0.jpg": {
+  "v": "redo",
+  "prompt": "white electric car with a charging cable plugged into its side, connected to a charging post, side view"
+ },
+ "img/w/lf-car-outside-mileage_0.jpg": {
+  "v": "drop"
+ },
+ "missing": []
+}

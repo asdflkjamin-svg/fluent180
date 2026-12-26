@@ -1,39 +1,33 @@
 [
  {
-  "id": "lf-not-understanding-catch",
-  "word": "catch",
-  "ipa": "/kætʃ/",
-  "say": "KATCH",
-  "level": "B1",
+  "id": "lf-not-understanding-hard-of-hearing",
+  "word": "hard of hearing",
+  "ipa": "/ˌhɑːd əv ˈhɪə.rɪŋ/",
+  "say": "hard uv HEER-ing",
+  "level": "B2",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
-    "pos": "verb",
-    "kind": "figurative",
-    "gloss": "hear what someone said",
-    "def": "To hear and understand words that someone says.",
-    "ur": "سن پانا، بات پکڑنا",
-    "ex": "I didn't catch the platform number. Did you?",
-    "photo": "passenger with a hand behind one ear on a noisy station platform"
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not able to hear well",
+    "def": "Not able to hear very well, but not completely deaf.",
+    "ur": "اونچا سننے والا",
+    "ex": "My grandad's a bit hard of hearing, so face him when you speak.",
+    "photo": "old man with a small hearing aid leaning towards a smiling girl"
    }
   ],
-  "implied": "Saying \"I didn't catch that\" blames the noise or the moment, not the speaker, so it is the politest way to ask for a repeat.",
+  "implied": "A respectful phrase, kinder than \"deaf\" for older people who only hear badly. Joking \"Are you deaf?\" at someone is rude.",
   "colls": [
-   "catch what she said",
-   "catch your name",
-   "didn't quite catch that",
-   "catch every word"
+   "a bit hard of hearing",
+   "become hard of hearing",
+   "people who are hard of hearing"
   ],
-  "pattern": "catch + noun / WHAT someone said; usually negative",
-  "trap": "\"I didn't listen your name\" → \"I didn't catch your name\". Not listening means you did not try.",
-  "ask": "Whose English is hardest for you to catch, and why?",
-  "syn": [
-   {
-    "w": "hear",
-    "diff": "simply receive the sound"
-   }
-  ],
+  "pattern": "be hard of hearing",
+  "trap": "\"He listens less\" → \"He's hard of hearing\" or \"He can't hear very well\".",
+  "ask": "How do you help someone who is hard of hearing to follow a conversation?",
+  "syn": [],
   "opp": [],
   "link": ""
  },
@@ -321,34 +315,33 @@
   "link": ""
  },
  {
-  "id": "lf-not-understanding-misunderstand",
-  "word": "misunderstand",
-  "ipa": "/ˌmɪs.ʌn.dəˈstænd/",
-  "say": "mis-un-duh-STAND",
-  "level": "B1",
+  "id": "lf-not-understanding-take-something-the-wrong-way",
+  "word": "take something the wrong way",
+  "ipa": "/ˌteɪk ˌsʌm.θɪŋ ðə ˌrɒŋ ˈweɪ/",
+  "say": "tayk sum-thing thuh rong WAY",
+  "level": "B2",
   "register": "neutral",
   "tone": "negative",
   "senses": [
    {
     "pos": "verb",
-    "kind": "literal",
-    "gloss": "understand wrongly",
-    "def": "To think that someone means one thing when they mean another.",
-    "ur": "غلط سمجھنا",
-    "ex": "Sorry, I misunderstood; I thought you meant next Friday.",
-    "photo": "woman arriving with flowers at a dark closed restaurant and checking her watch"
+    "kind": "figurative",
+    "gloss": "be hurt by words not meant to hurt",
+    "def": "To be offended because you think a remark was unkind when it was not.",
+    "ur": "بات کا برا مان جانا",
+    "ex": "Don't take this the wrong way, but is that shirt clean?",
+    "photo": "man looking down at his stained shirt while his friend points"
    }
   ],
-  "implied": "\"Sorry, I misunderstood\" ends many problems quickly. \"You misunderstood me\" can sound like blame, so try \"Maybe I didn't explain it well\".",
+  "implied": "\"Don't take this the wrong way, but...\" always warns that criticism is coming, so people get ready to be hurt.",
   "colls": [
-   "misunderstand the question",
-   "completely misunderstand",
-   "misunderstand someone",
-   "don't misunderstand me"
+   "don't take this the wrong way",
+   "take it the wrong way",
+   "took it completely the wrong way"
   ],
-  "pattern": "misunderstand + noun; past: misunderstood",
-  "trap": "\"I took you wrong\" → \"I misunderstood you\".",
-  "ask": "Tell a story about a time you misunderstood someone.",
+  "pattern": "take + it / this / a remark + the wrong way",
+  "trap": "\"Don't mind it\" for a hurtful remark → \"Don't take it the wrong way\".",
+  "ask": "Tell about a remark that someone took the wrong way.",
   "syn": [],
   "opp": [],
   "link": ""
@@ -588,34 +581,33 @@
   "link": ""
  },
  {
-  "id": "lf-not-understanding-gist",
-  "word": "gist",
-  "ipa": "/dʒɪst/",
-  "say": "JIST",
-  "level": "B2",
-  "register": "informal",
-  "tone": "neutral",
+  "id": "lf-not-understanding-at-cross-purposes",
+  "word": "at cross purposes",
+  "ipa": "/ət ˌkrɒs ˈpɜː.pə.sɪz/",
+  "say": "ut kross PUR-puh-siz",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
   "senses": [
    {
-    "pos": "noun",
-    "kind": "literal",
-    "gloss": "main idea without details",
-    "def": "The general meaning of something, without the small parts.",
-    "ur": "خلاصہ، لبِ لباب",
-    "ex": "I missed a few words, but I got the gist.",
-    "photo": "woman wearing earphones on a bus and nodding while looking outside"
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "talking about different things without knowing it",
+    "def": "Used when two people misunderstand each other because each is thinking of a different subject.",
+    "ur": "دونوں کا الگ الگ بات سمجھنا",
+    "ex": "We were talking at cross purposes: she meant the cat, not her son.",
+    "photo": "two confused women at a table while a cat sits between them"
    }
   ],
-  "implied": "\"I got the gist\" is honest and confident: you need not understand everything. Great for films, news and fast talkers.",
+  "implied": "A pleasant way to end a muddle, because both people share the mistake: \"Hang on, I think we're at cross purposes.\"",
   "colls": [
-   "get the gist",
-   "the gist of it",
-   "give me the gist",
-   "the general gist"
+   "talk at cross purposes",
+   "be at cross purposes",
+   "I think we're at cross purposes"
   ],
-  "pattern": "the gist OF something",
-  "trap": "It starts with a \"j\" sound, not a hard \"g\". \"I got the summary\" → \"I got the gist\".",
-  "ask": "Give the gist of the last film you saw in two sentences.",
+  "pattern": "be / talk AT cross purposes",
+  "trap": "It has nothing to do with being cross (angry).",
+  "ask": "Tell a story in which two people were talking at cross purposes.",
   "syn": [],
   "opp": [],
   "link": ""
@@ -1025,8 +1017,8 @@
   "link": ""
  },
  {
-  "id": "lf-not-understanding-could-you-speak-a-bit-more-slowly",
-  "word": "Could you speak a bit more slowly, please?",
+  "id": "lf-not-understanding-could-you-write-that-down-for-me",
+  "word": "Could you write that down for me?",
   "level": "A2",
   "register": "neutral",
   "tone": "neutral",
@@ -1034,21 +1026,21 @@
    {
     "pos": "phrase",
     "kind": "literal",
-    "gloss": "ask someone to slow down",
-    "def": "You ask a fast speaker to go more slowly.",
-    "ur": "ذرا آہستہ بولیں گے؟",
-    "ex": "\"Could you speak a bit more slowly, please? English isn't my first language.\" \"Oh, of course. Sorry!\""
+    "gloss": "ask for something in writing",
+    "def": "You ask someone to write a word, address or number.",
+    "ur": "کیا آپ یہ لکھ دیں گے؟",
+    "ex": "\"You need to go to Loughborough.\" \"Could you write that down for me?\" \"Sure, have you got a pen?\""
    }
   ],
-  "implied": "Adding \"English isn't my first language\" makes most people kinder. They forget again after a minute, so do not be shy to repeat it.",
+  "implied": "Excellent with place names and medicine, where one wrong sound matters. Offering your phone to type on is just as good.",
   "colls": [
-   "Could you slow down a bit?",
-   "You're going a bit fast for me.",
-   "A bit slower, please?"
+   "Could you type it in here?",
+   "Can you text me the address?",
+   "Could you spell it, please?"
   ],
-  "pattern": "speak more slowly (informal: slower)",
-  "trap": "\"Speak slow\" is an order → \"Could you speak a bit more slowly?\"",
-  "ask": "You are on the phone to a bank. Ask the person to slow down.",
+  "pattern": "write something down (FOR someone)",
+  "trap": "\"Write me it\" → \"Write it down for me\".",
+  "ask": "A doctor says the name of a medicine. Ask for it in writing.",
   "syn": [],
   "opp": [],
   "link": ""

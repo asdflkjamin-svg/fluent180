@@ -9,7 +9,13 @@ for f in ['data/staging/%s.json' % a for a in sys.argv[1:]]:
     name = os.path.basename(f)[:-5]
     if name.startswith('merged-'): continue
     kind = name.rsplit('-', 1)[0]
-    if name.startswith('life-'):                      # one daily-life topic deck: gets picture paths and goes live as it is
+    if name.startswith('lifex-'):                     # extra entries for an existing daily-life deck
+        main = 'data/words/life-%s.json' % name[6:]; a = L(main); have = {w['id'] for w in a} | {str(w['word']).lower() for w in a}
+        ws = [w for w in L(f) if w['id'] not in have and str(w['word']).lower() not in have]
+        for w in ws:
+            w['imgs'] = ['img/w/%s_%d.jpg' % (w['id'], k) if s.get('photo') else None for k, s in enumerate(w['senses'])]
+        W(main, a + ws); print(name, '+', len(ws))
+    elif name.startswith('life-'):                      # one daily-life topic deck: gets picture paths and goes live as it is
         ws = L(f)
         for w in ws:
             w['imgs'] = ['img/w/%s_%d.jpg' % (w['id'], k) if s.get('photo') else None for k, s in enumerate(w['senses'])]

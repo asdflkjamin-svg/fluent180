@@ -1,11 +1,10 @@
-# catch | /kætʃ/ | KATCH | B1
-= verb | F | hear what someone said | To hear and understand words that someone says. | سن پانا، بات پکڑنا | I didn't catch the platform number. Did you? | passenger with a hand behind one ear on a noisy station platform
-i Saying "I didn't catch that" blames the noise or the moment, not the speaker, so it is the politest way to ask for a repeat.
-c catch what she said; catch your name; didn't quite catch that; catch every word
-p catch + noun / WHAT someone said; usually negative
-t "I didn't listen your name" → "I didn't catch your name". Not listening means you did not try.
-a Whose English is hardest for you to catch, and why?
-s hear = simply receive the sound
+# hard of hearing | /ˌhɑːd əv ˈhɪə.rɪŋ/ | hard uv HEER-ing | B2
+= adjective | L | not able to hear well | Not able to hear very well, but not completely deaf. | اونچا سننے والا | My grandad's a bit hard of hearing, so face him when you speak. | old man with a small hearing aid leaning towards a smiling girl
+i A respectful phrase, kinder than "deaf" for older people who only hear badly. Joking "Are you deaf?" at someone is rude.
+c a bit hard of hearing; become hard of hearing; people who are hard of hearing
+p be hard of hearing
+t "He listens less" → "He's hard of hearing" or "He can't hear very well".
+a How do you help someone who is hard of hearing to follow a conversation?
 
 # make out | /ˌmeɪk ˈaʊt/ | mayk OWT | B2
 = verb | F | manage to see, hear or read | To be able to see, hear or read something with difficulty. | مشکل سے سمجھ پانا | I can't make out his handwriting at all. | man squinting at a handwritten note held close to a lamp
@@ -75,13 +74,13 @@ p something is confusing; a person is confusED
 t "I am confusing" means that you confuse others → "I'm confused".
 a What do you find confusing about English spelling?
 
-# misunderstand | /ˌmɪs.ʌn.dəˈstænd/ | mis-un-duh-STAND | B1 | neutral | negative
-= verb | L | understand wrongly | To think that someone means one thing when they mean another. | غلط سمجھنا | Sorry, I misunderstood; I thought you meant next Friday. | woman arriving with flowers at a dark closed restaurant and checking her watch
-i "Sorry, I misunderstood" ends many problems quickly. "You misunderstood me" can sound like blame, so try "Maybe I didn't explain it well".
-c misunderstand the question; completely misunderstand; misunderstand someone; don't misunderstand me
-p misunderstand + noun; past: misunderstood
-t "I took you wrong" → "I misunderstood you".
-a Tell a story about a time you misunderstood someone.
+# take something the wrong way | /ˌteɪk ˌsʌm.θɪŋ ðə ˌrɒŋ ˈweɪ/ | tayk sum-thing thuh rong WAY | B2 | neutral | negative
+= verb | F | be hurt by words not meant to hurt | To be offended because you think a remark was unkind when it was not. | بات کا برا مان جانا | Don't take this the wrong way, but is that shirt clean? | man looking down at his stained shirt while his friend points
+i "Don't take this the wrong way, but..." always warns that criticism is coming, so people get ready to be hurt.
+c don't take this the wrong way; take it the wrong way; took it completely the wrong way
+p take + it / this / a remark + the wrong way
+t "Don't mind it" for a hurtful remark → "Don't take it the wrong way".
+a Tell about a remark that someone took the wrong way.
 
 # mishear | /ˌmɪsˈhɪə/ | mis-HEER | B2
 = verb | L | hear the wrong words | To hear something wrongly, so that you think different words were said. | غلط سننا | I misheard "fifteen" as "fifty" and paid too much. | shopper handing over many banknotes to a surprised market seller
@@ -140,13 +139,13 @@ p obvious (TO someone) THAT ...
 t "It is oblivious" is a different word: oblivious = not noticing → "It's obvious".
 a What is obvious to locals in your city but not to visitors?
 
-# gist | /dʒɪst/ | JIST | B2 | informal
-= noun | L | main idea without details | The general meaning of something, without the small parts. | خلاصہ، لبِ لباب | I missed a few words, but I got the gist. | woman wearing earphones on a bus and nodding while looking outside
-i "I got the gist" is honest and confident: you need not understand everything. Great for films, news and fast talkers.
-c get the gist; the gist of it; give me the gist; the general gist
-p the gist OF something
-t It starts with a "j" sound, not a hard "g". "I got the summary" → "I got the gist".
-a Give the gist of the last film you saw in two sentences.
+# at cross purposes | /ət ˌkrɒs ˈpɜː.pə.sɪz/ | ut kross PUR-puh-siz | C1 | neutral | negative
+= adverb | F | talking about different things without knowing it | Used when two people misunderstand each other because each is thinking of a different subject. | دونوں کا الگ الگ بات سمجھنا | We were talking at cross purposes: she meant the cat, not her son. | two confused women at a table while a cat sits between them
+i A pleasant way to end a muddle, because both people share the mistake: "Hang on, I think we're at cross purposes."
+c talk at cross purposes; be at cross purposes; I think we're at cross purposes
+p be / talk AT cross purposes
+t It has nothing to do with being cross (angry).
+a Tell a story in which two people were talking at cross purposes.
 
 # context | /ˈkɒn.tekst/ | KON-tekst | B2
 = noun | L | situation or words around something | The words or events around something that help you understand it. | سیاق و سباق | You can often guess a new word from the context. | student with a chin on one hand reading a thick novel by a window
@@ -246,13 +245,13 @@ p Could you say that again (, please)?
 t "Again say please" → "Could you say that again?"
 a Someone tells you their address too fast. Ask for it again politely.
 
-# Could you speak a bit more slowly, please? | | | A2 | neutral
-= phrase | L | ask someone to slow down | You ask a fast speaker to go more slowly. | ذرا آہستہ بولیں گے؟ | "Could you speak a bit more slowly, please? English isn't my first language." "Oh, of course. Sorry!"
-i Adding "English isn't my first language" makes most people kinder. They forget again after a minute, so do not be shy to repeat it.
-c Could you slow down a bit?; You're going a bit fast for me.; A bit slower, please?
-p speak more slowly (informal: slower)
-t "Speak slow" is an order → "Could you speak a bit more slowly?"
-a You are on the phone to a bank. Ask the person to slow down.
+# Could you write that down for me? | | | A2 | neutral
+= phrase | L | ask for something in writing | You ask someone to write a word, address or number. | کیا آپ یہ لکھ دیں گے؟ | "You need to go to Loughborough." "Could you write that down for me?" "Sure, have you got a pen?"
+i Excellent with place names and medicine, where one wrong sound matters. Offering your phone to type on is just as good.
+c Could you type it in here?; Can you text me the address?; Could you spell it, please?
+p write something down (FOR someone)
+t "Write me it" → "Write it down for me".
+a A doctor says the name of a medicine. Ask for it in writing.
 
 # What do you mean by that? | | | B1 | neutral
 = phrase | L | ask for the exact meaning | You ask someone to explain a word or idea. | اس سے آپ کی کیا مراد ہے؟ | "It's a bit of a fixer-upper." "What do you mean by that?" "It needs a lot of work."

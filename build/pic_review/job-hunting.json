@@ -1,0 +1,125 @@
+{
+ "img/w/lf-job-hunting-job-hunting_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-unemployed_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-vacancy_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-job-advert_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-apply_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-apply_1.jpg": {
+  "v": "redo",
+  "prompt": "hand spreading thick white cream on the back of the other hand, close-up, plain background"
+ },
+ "img/w/lf-job-hunting-application-form_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-cv_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-cover-letter_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-qualification_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-experience_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-experience_1.jpg": {
+  "v": "redo",
+  "prompt": "excited woman doing a parachute jump with an instructor, sky and clouds behind them, arms spread wide"
+ },
+ "img/w/lf-job-hunting-skill_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-referee_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-referee_1.jpg": {
+  "v": "redo",
+  "prompt": "football referee in a black shirt and shorts blowing a whistle and pointing, green pitch, medium shot"
+ },
+ "img/w/lf-job-hunting-shortlist_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-shortlist_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-interview_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-interview_1.jpg": {
+  "v": "redo",
+  "prompt": "journalist holding a microphone towards a man and asking him a question in the street, medium shot"
+ },
+ "img/w/lf-job-hunting-candidate_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-strength_0.jpg": {
+  "v": "redo",
+  "prompt": "muscular woman lifting a heavy barbell above her head in a gym, front view, medium shot"
+ },
+ "img/w/lf-job-hunting-weakness_0.jpg": {
+  "v": "redo",
+  "prompt": "weak thin old man leaning on a walking frame, struggling to stand up from a chair, side view"
+ },
+ "img/w/lf-job-hunting-weakness_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-hard-working_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-reliable_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-salary_0.jpg": {
+  "v": "redo",
+  "prompt": "office worker smiling and holding an open envelope with a stack of banknotes inside, medium shot"
+ },
+ "img/w/lf-job-hunting-full-time_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-part-time_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-internship_0.jpg": {
+  "v": "redo",
+  "prompt": "young woman of twenty watching an older engineer show her how to use a machine, medium shot"
+ },
+ "img/w/lf-job-hunting-job-offer_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-turn-down_0.jpg": {
+  "v": "redo",
+  "prompt": "fingers turning down a round heating dial on a white radiator, close-up, side view"
+ },
+ "img/w/lf-job-hunting-turn-down_1.jpg": {
+  "v": "redo",
+  "prompt": "man shaking his head and holding up one flat palm to refuse a plate of cake, medium shot"
+ },
+ "img/w/lf-job-hunting-hire_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-job-hunting-hire_1.jpg": {
+  "v": "redo",
+  "prompt": "tourist couple taking two identical city bicycles from a row of hire bikes, medium shot, sunny street"
+ },
+ "img/w/lf-job-hunting-start-date_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-probation_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-job-hunting-overqualified_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

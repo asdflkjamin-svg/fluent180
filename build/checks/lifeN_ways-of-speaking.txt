@@ -26,13 +26,13 @@ t "They were doing whispering" → "They were whispering".
 a Where do people whisper in your city?
 o shout
 
-# mumble | /ˈmʌm.bəl/ | MUM-bul | B2 | neutral | negative
-= verb | L | speak unclearly | To speak quietly and not clearly, so that people cannot understand. | بڑبڑانا، منہ میں بولنا | Don't mumble; I can't hear a word. | teenage boy looking at his shoes while his teacher leans closer
-i It comes from shyness, tiredness or not wanting to answer. In interviews, slow and clear is better than fast and perfect.
-c mumble an answer; mumble something; stop mumbling; mumble into your scarf
-p mumble (something) (TO someone)
-t Mumble = unclear; mutter = quiet and often cross.
-a Who mumbles in your family?
+# slur | /slɜː/ | SLUR | C1 | neutral | negative
+= verb | L | speak with sounds running together | To speak unclearly, with words running into each other. | لڑکھڑاتی زبان میں بولنا | He was so tired that he was slurring his words. | exhausted man with half-closed eyes talking to a worried friend
+i It suggests drink, great tiredness or illness. If someone suddenly slurs their words and one side of the face drops, call an ambulance: it may be a stroke.
+c slur your words; slurred speech; start to slur; slur slightly
+p slur + words / speech
+t "His tongue was slipping" → "He was slurring his words". As a noun, "a slur" is an insult against a group.
+a What would you do if a relative suddenly began to slur their words?
 
 # mutter | /ˈmʌt.ə/ | MUT-uh | B2 | neutral | negative
 = verb | L | complain quietly to yourself | To speak in a low voice, often because you are annoyed. | آہستہ آہستہ بڑبڑانا | He walked off muttering something about the price. | cross old man walking away from a shop with moving lips

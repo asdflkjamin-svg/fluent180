@@ -1,0 +1,133 @@
+{
+ "img/w/lf-money-bank-bank-account_0.jpg": {
+  "v": "redo",
+  "prompt": "bank worker behind a glass counter smiling at a customer who hands over money, side view, medium shot"
+ },
+ "img/w/lf-money-bank-banking-app_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-statement_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-statement_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-coin_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-note_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-note_1.jpg": {
+  "v": "redo",
+  "prompt": "small yellow sticky note stuck on a fridge door, blank, held by a magnet, close-up"
+ },
+ "img/w/lf-money-bank-cash-machine_0.jpg": {
+  "v": "redo",
+  "prompt": "man standing at a cash machine in an outside wall, putting in his card, side view, medium shot"
+ },
+ "img/w/lf-money-bank-take-out_0.jpg": {
+  "v": "redo",
+  "prompt": "hand pulling several banknotes out of the slot of a cash machine, close-up"
+ },
+ "img/w/lf-money-bank-take-out_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-pay-in_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-transfer_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-transfer_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-balance_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-balance_1.jpg": {
+  "v": "redo",
+  "prompt": "girl balancing on one leg on a narrow wooden beam with both arms stretched out sideways, full body"
+ },
+ "img/w/lf-money-bank-savings_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-save-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-spend_0.jpg": {
+  "v": "redo",
+  "prompt": "woman paying a market seller with one banknote and taking a bag of vegetables, side view, medium shot"
+ },
+ "img/w/lf-money-bank-spend_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-owe_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-borrow_0.jpg": {
+  "v": "redo",
+  "prompt": "girl at a school desk taking one pencil from the open hand of a smiling classmate, medium shot"
+ },
+ "img/w/lf-money-bank-lend_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-pay-back_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-debt_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-loan_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-interest_0.jpg": {
+  "v": "redo",
+  "prompt": "four stacks of gold coins side by side, each taller than the one before, like steps, close-up"
+ },
+ "img/w/lf-money-bank-interest_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-credit-card_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a plain blue plastic bank card with a gold chip above a payment terminal, close-up"
+ },
+ "img/w/lf-money-bank-pin_0.jpg": {
+  "v": "redo",
+  "prompt": "one finger pressing the number keypad of a card machine while the other hand covers it, close-up"
+ },
+ "img/w/lf-money-bank-get-paid_0.jpg": {
+  "v": "redo",
+  "prompt": "boss handing a thick envelope of banknotes to a smiling builder in a hard hat, side view"
+ },
+ "img/w/lf-money-bank-make-ends-meet_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-overdraft_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-fee_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-broke_0.jpg": {
+  "v": "redo",
+  "prompt": "sad young man pulling both empty white trouser pockets inside out, front view, medium shot, plain background"
+ },
+ "img/w/lf-money-bank-rich_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-money-bank-rich_1.jpg": {
+  "v": "redo",
+  "prompt": "thick slice of dark chocolate cake with creamy glossy chocolate layers on a plate, close-up"
+ },
+ "img/w/lf-money-bank-payday_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-cheque_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-money-bank-identity-theft_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

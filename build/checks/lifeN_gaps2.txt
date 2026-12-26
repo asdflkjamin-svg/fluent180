@@ -1,0 +1,106 @@
+- **trip-planning**: package holiday, low season, brochure, stay, weekend break, half board
+- **market**: seller, flea market, farmers' market, weighing scales, change money, try before you buy
+- **neighbours**: key, dog barking, welcome
+- **daily-routine**: go to work, have breakfast, come home, evening
+- **shopping**: shop, buy, sell, shopping bag, window shop
+- **post-delivery**: registered post, tracking number, airmail, recipient, next-day delivery
+- **phone-plans**: contact, phone case, screen protector, data roaming
+- **computers**: computer, internet, tab, spreadsheet, USB stick, restart, homepage
+- **job-hunting**: agency, recruiter, shift work, notice period, job centre, panel, strengths
+- **meetings-email**: calendar, slides, action point, recipient
+- **paperwork**: ID card, online form
+- **pharmacy**: cough sweets, repeat prescription, ear drops, nasal spray, overdose, syringe
+- **dentist-optician**: tooth, teeth, mouth, crown, whitening, reading glasses, hearing aid
+- **gym**: yoga, protein shake, rowing machine, exercise bike, bench press, skipping rope
+- **salon**: hair, nails, massage, facial, eyebrows, perm, layers, hair dye, hair gel
+- **friends-dating**: boyfriend, girlfriend, kiss, best friend, blind date, breakup, chat up
+- **children**: baby, toy, doll, birth, high chair, bib, baby bottle, nursery rhyme, playgroup, bottle-feed
+- **city-places**: shop, bank, hospital, bridge, building, law court, job centre, sports centre
+- **hobbies**: drawing, gardening, reading, sewing, jigsaw, sudoku, snooker, darts, baking, birdwatching, camping, dancing
+- **screen-music**: TV, music, volume, singer, radio, podcast
+- **social-media**: friend request, hashtag, video, unfollow, unfriend, timeline, direct message, status, podcast, clickbait, content creator, go live
+- **celebrations**: birthday cake, balloon, dance, best man, bridesmaid, wedding dress, vows, engagement, hen night, stag do
+- **faith-festivals**: God, synagogue, gurdwara, Bible, Quran, Buddhist, Christian, Muslim, Hindu, heaven, soul, blessing
+- **small-talk**: hello, goodbye, good morning, How are you?, see you later, small world, have a good weekend
+- **visa-border**: biometric, asylum, settled status, naturalisation, citizenship
+- **sea-travel**: sea, sailor, submarine, raft, canoe
+- **sightseeing**: brochure, theme park, national park, excursion
+- **camping-hiking**: caravan, cool box, walking stick, binoculars, gas bottle, campervan, picnic, cagoule
+- **beach-pool**: sea, bucket and spade, crab, rubber ring, diving board, windbreak, wetsuit
+- **countries**: Pakistan, India, Europe, Asia, Africa, language, south, east, west, hemisphere, equator, kingdom, ethnic
+- **fuel-station**: petrol pump, loyalty points, attendant, shop
+- **buying-a-car**: dealer, car hire
+- **parking-fines**: valet parking, charging bay, emissions zone
+- **learning-to-drive**: learner, instructor, driving test, dashcam, clutch control, eyesight test, book a test
+- **accidents-first-aid**: poisoning, bee sting, blood, fracture, black eye
+- **luggage-packing**: passport wallet, laundry bag
+- **desserts-baking**: chocolate, sugar, cheesecake, marshmallow, whipped cream, meringue, trifle
+- **breakfast-snacks**: egg, coffee, muesli, cornflakes, poached egg, rice cake, chewing gum
+- **south-asian-food**: chai, bhaji, vindaloo, poppadom, mint sauce, halwa, butter chicken
+- **diet-nutrition**: sugar, salt, carbohydrate, wholegrain, energy, cholesterol
+- **hosting-guests**: dinner party, welcome, bring a bottle, spare bed, coaster
+- **specialist-shops**: shop, baker, chemist, pet shop, garden centre, sweet shop, market stall, pawnshop
+- **electronics-shop**: computer, router, hard drive, games console, remote control
+- **home-store**: bed, table, curtain, duvet cover, delivery slot
+- **stationery-books**: pen, pencil, paper, ruler, pencil case, drawing pin
+- **hardware-store**: key, dust mask, safety goggles
+- **quantities-containers**: barrel
+- **prices-deals**: tax, student discount, flash sale
+- **house-parts**: kitchen, door, window, skirting board, fire escape, caravan, villa
+- **doors-locks**: door, key, screen door
+- **heating-cooling**: heater, gas fire, humidifier, electricity, cold snap
+- **plumbing-problems**: hot water, limescale, squeaky
+- **pests-damp**: slug, trap, wasps' nest, insecticide, smell, ventilate, woodlouse, headlice
+- **rubbish-recycling**: recycling, paper, garbage, recycling centre, skip hire, food caddy, reuse
+- **materials**: paper, steel, nylon
+- **senses**: hear, look, smell, feel, noise, stare, gaze
+- **body-movement**: walk, dance, sit, kick
+- **hand-actions**: put down, write, slap
+- **mess-tidy**: behind, under, above, below
+- **trades-services**: dog walker, cash job
+- **construction-factory**: bricks, safety boots, ear defenders, cement mixer, plasterer, packing
+- **farm-village**: horse, donkey, sugar cane, scarecrow, hay, livestock
+- **business**: money, product, merger, entrepreneur, logo, shareholder
+- **pay-contracts**: tax, holiday pay, national insurance, employer, hourly, notice period, pay cut
+- **loans-insurance**: bank, home insurance
+- **buying-a-home**: stamp duty, surveyor, show home, parking
+- **exams-studying**: learn, question, certificate, exam paper
+- **classroom**: desk, pen, lesson, question, school bag, headteacher, field trip
+- **library-research**: read, newspaper, catalogue, footnote, e-book
+- **everyday-maths-science**: sum, minus, sums, science, energy, electricity, atom, theory, ruler
+- **appearance**: hair, eyes, ugly, blonde, straight
+- **life-stages**: baby, birth, divorce, grandparent, middle age
+- **stress-mental-health**: worry, sad, happy, counselling, meditation, mindfulness, phobia, addiction, self-esteem
+- **pregnancy-birth**: baby, mother, hospital, birth plan, paternity leave, stretch marks, adoption, foetus, kick, crib
+- **body-reactions**: laugh, smile, frown, stare, heartbeat
+- **making-plans**: meet, time, calendar, change of plan
+- **gossip-stories**: truth, hear, exaggeration, anecdote, once upon a time, keep a secret, blab
+- **news-politics**: newspaper, law, tax
+- **law-crime**: police
+- **environment**: renewable, solar, fossil fuel, energy
+- **charity-community**: collection box, committee
+- **art-museums**: drawing
+- **books-reading**: read, page
+- **video-games**: online
+- **music-concerts**: music, singer
+- **wildlife**: bird, animal
+- **plants-trees**: tree, flower
+- **space-sky**: sun, space
+- **living-abroad**: 
+- **apps-accounts**: email address, cloud
+- **gadgets-ai**: robot, virtual reality, 3D printer
+- **photos-video**: photo, video, zoom, tripod, memory card
+- **online-safety**: antivirus, firewall, consent
+- **tv-streaming**: TV, aerial, quiz show
+- **comedy-jokes**: laugh, irony, slapstick
+- **nightlife-going-out**: dance, DJ, music, hangover, bowling
+- **holidays-festive**: New Year, Santa, snowman, reindeer, parade, Remembrance Day, Lent
+- **gifts-cards**: sympathy card, toy
+- **languages-accents**: language, word, speak, dictionary, pronunciation, alphabet, sign language
+- **frequency-degree**: often, sometimes, never, very, perhaps, totally, seldom, a lot, too
+- **fillers-reactions**: oh, OK, cool, whatever, gosh, yuck
+- **phone-calls**: wrong number, receiver, switchboard, crossed line, directory
+- **manners**: thank you, gratitude, good manners, tolerant, beg your pardon, welcome
+- **opinions**: think, believe, fact, idea, sure, certain, issue, strongly, criticise
+- **arguments**: angry, tension, provoke, reconcile, temper, fall out
+- **death-condolences**: cancer, graveyard, suicide, autopsy, undertaker, obituary, inheritance

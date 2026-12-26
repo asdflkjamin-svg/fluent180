@@ -1,0 +1,176 @@
+{
+ "img/w/lf-clothes-clothes_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-outfit_0.jpg": {
+  "v": "redo",
+  "prompt": "one complete outfit laid flat on a bed: white shirt, blue jeans, brown belt and brown shoes, seen from above"
+ },
+ "img/w/lf-clothes-wear_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-wear_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-put-on_0.jpg": {
+  "v": "redo",
+  "prompt": "boy putting on a red coat, one arm in the sleeve, the other sleeve hanging empty, front view"
+ },
+ "img/w/lf-clothes-take-off_0.jpg": {
+  "v": "redo",
+  "prompt": "woman pulling off her coat, one arm already out of the sleeve, side view, plain hallway"
+ },
+ "img/w/lf-clothes-get-changed_0.jpg": {
+  "v": "redo",
+  "prompt": "man in an office shirt pulling a plain sports T-shirt over his head beside a locker, medium shot"
+ },
+ "img/w/lf-clothes-shirt_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-trousers_0.jpg": {
+  "v": "redo",
+  "prompt": "pair of plain grey trousers with two full legs hanging from a wooden hanger against a white wall"
+ },
+ "img/w/lf-clothes-jumper_0.jpg": {
+  "v": "redo",
+  "prompt": "thick red knitted jumper with long sleeves and round neck laid flat on a white background, whole garment"
+ },
+ "img/w/lf-clothes-coat_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-coat_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-suit_0.jpg": {
+  "v": "redo",
+  "prompt": "man wearing a matching navy blue suit jacket and trousers with a tie, full body, plain background"
+ },
+ "img/w/lf-clothes-suit_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-fit_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling man buttoning a jacket that fits his shoulders perfectly, looking in a shop mirror, medium shot"
+ },
+ "img/w/lf-clothes-fit_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-fit_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-size_0.jpg": {
+  "v": "redo",
+  "prompt": "three identical white T-shirts side by side, small, medium and very large, laid flat, seen from above"
+ },
+ "img/w/lf-clothes-try-on_0.jpg": {
+  "v": "redo",
+  "prompt": "woman wearing a new jacket with the shop tag hanging, looking at herself in a clothes shop mirror"
+ },
+ "img/w/lf-clothes-changing-room_0.jpg": {
+  "v": "redo",
+  "prompt": "clothes shop fitting room with an open curtain, mirror, stool and wall hooks inside, front view"
+ },
+ "img/w/lf-clothes-tight_0.jpg": {
+  "v": "redo",
+  "prompt": "large man in a too small tight shirt, buttons pulling and gaps opening over his stomach, close-up"
+ },
+ "img/w/lf-clothes-tight_1.jpg": {
+  "v": "redo",
+  "prompt": "empty open wallet held upside down with one small coin falling out, close-up, plain background"
+ },
+ "img/w/lf-clothes-loose_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-loose_1.jpg": {
+  "v": "redo",
+  "prompt": "shirt button hanging down from blue cloth on one long loose thread, close-up, plain background"
+ },
+ "img/w/lf-clothes-baggy_0.jpg": {
+  "v": "redo",
+  "prompt": "teenager wearing very wide baggy jeans and a huge oversized hoodie, full body, plain wall"
+ },
+ "img/w/lf-clothes-sleeve_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-collar_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-collar_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-button_0.jpg": {
+  "v": "redo",
+  "prompt": "four round plastic buttons in a row down the front of a blue shirt, macro close-up"
+ },
+ "img/w/lf-clothes-button_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-zip_0.jpg": {
+  "v": "redo",
+  "prompt": "metal zip half open on a red jacket, two rows of metal teeth and a slider, macro close-up"
+ },
+ "img/w/lf-clothes-zip_1.jpg": {
+  "v": "redo",
+  "prompt": "woman pulling up the front zip of her blue jacket with one hand, close-up on chest"
+ },
+ "img/w/lf-clothes-pocket_0.jpg": {
+  "v": "redo",
+  "prompt": "back pocket of blue jeans with stitching, a hand halfway inside it, close-up"
+ },
+ "img/w/lf-clothes-pocket_1.jpg": {
+  "v": "redo",
+  "prompt": "man taking a plain brown wallet out of his own trouser pocket to pay, close-up"
+ },
+ "img/w/lf-clothes-do-up_0.jpg": {
+  "v": "redo",
+  "prompt": "fingers pushing a big button through the buttonhole of a brown wool coat, close-up"
+ },
+ "img/w/lf-clothes-do-up_1.jpg": {
+  "v": "redo",
+  "prompt": "woman sanding and painting an old wooden chair white in a garage, half old, half newly painted"
+ },
+ "img/w/lf-clothes-go-with_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-smart_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-casual_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-scruffy_0.jpg": {
+  "v": "redo",
+  "prompt": "man with messy hair, wrinkled stained shirt hanging out and torn dirty jeans, full body, plain wall"
+ },
+ "img/w/lf-clothes-dress-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-dress-up_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-clothes-wear-out_0.jpg": {
+  "v": "redo",
+  "prompt": "bottom of an old shoe with a large hole worn through the sole, toe showing, close-up"
+ },
+ "img/w/lf-clothes-wear-out_1.jpg": {
+  "v": "redo",
+  "prompt": "exhausted woman asleep on a sofa still in her coat and shoes, shopping bags on the floor"
+ },
+ "img/w/lf-clothes-rip_0.jpg": {
+  "v": "redo",
+  "prompt": "blue jeans with a big ragged rip across the knee, bare knee showing through, close-up"
+ },
+ "img/w/lf-clothes-rip_1.jpg": {
+  "v": "redo",
+  "prompt": "two hands tearing a piece of white cloth apart, ragged torn edge in the middle, close-up"
+ },
+ "img/w/lf-clothes-take-up_0.jpg": {
+  "v": "redo",
+  "prompt": "tailor pinning up the bottom hem of trousers that are too long, pins and tape measure, close-up"
+ },
+ "img/w/lf-clothes-take-up_1.jpg": {
+  "v": "redo",
+  "prompt": "older man learning to play an acoustic guitar at home, looking carefully at his fingers, medium shot"
+ },
+ "missing": []
+}

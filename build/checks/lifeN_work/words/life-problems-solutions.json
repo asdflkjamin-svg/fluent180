@@ -963,13 +963,13 @@
     "photo": "shopper holding her leg beside a full supermarket trolley"
    },
    {
-    "pos": "noun",
-    "kind": "literal",
-    "gloss": "hard choice between two things",
-    "def": "A situation in which you must choose between two things and neither is easy.",
-    "ur": "مخمصہ، کشمکش",
-    "ex": "I'm in a dilemma: my sister's wedding is on my exam day.",
-    "photo": "young woman at a desk looking from a wedding dress to a pile of books"
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "start to have problems",
+    "def": "To begin to have difficulties.",
+    "ur": "مشکل میں پڑنا",
+    "ex": "Ring me if you run into any problems.",
+    "photo": "young man beside a steaming car making a phone call"
    }
   ],
   "implied": "\"Let me know if you run into any problems\" is a standard friendly ending to instructions at work.",
@@ -999,11 +999,11 @@
    {
     "pos": "noun",
     "kind": "literal",
-    "gloss": "thing blocking your way",
-    "def": "An object that you have to go round or over.",
-    "ur": "راستے کی رکاوٹ",
-    "ex": "The horse jumped every obstacle.",
-    "photo": "brown horse and rider jumping over a wooden fence"
+    "gloss": "hard choice between two things",
+    "def": "A situation in which you must choose between two things and neither is easy.",
+    "ur": "مخمصہ، کشمکش",
+    "ex": "I'm in a dilemma: my sister's wedding is on my exam day.",
+    "photo": "young woman at a desk looking from a wedding dress to a pile of books"
    }
   ],
   "implied": "It is more than a problem: both answers cost you something. For soup or salad it is a joke.",
@@ -1030,13 +1030,13 @@
   "tone": "negative",
   "senses": [
    {
-    "pos": "verb",
-    "kind": "figurative",
-    "gloss": "start to have problems",
-    "def": "To begin to have difficulties.",
-    "ur": "مشکل میں پڑنا",
-    "ex": "Ring me if you run into any problems.",
-    "photo": "young man beside a steaming car making a phone call"
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thing blocking your way",
+    "def": "An object that you have to go round or over.",
+    "ur": "راستے کی رکاوٹ",
+    "ex": "The horse jumped every obstacle.",
+    "photo": "brown horse and rider jumping over a wooden fence"
    },
    {
     "pos": "noun",

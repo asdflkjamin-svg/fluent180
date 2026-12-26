@@ -1,0 +1,123 @@
+{
+ "img/w/lf-other-vehicles-vehicle_0.jpg": {
+  "v": "redo",
+  "prompt": "a car, a bus, a lorry and a motorbike standing side by side on an empty road, front view"
+ },
+ "img/w/lf-other-vehicles-bicycle_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-cycle_0.jpg": {
+  "v": "redo",
+  "prompt": "student with a backpack riding a bicycle along a riverside path, full side view, both wheels visible"
+ },
+ "img/w/lf-other-vehicles-ride_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-ride_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-motorbike_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-scooter_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-scooter_1.jpg": {
+  "v": "redo",
+  "prompt": "child riding a small two-wheeled kick scooter with tall handlebars, one foot pushing the ground, side view"
+ },
+ "img/w/lf-other-vehicles-helmet_0.jpg": {
+  "v": "redo",
+  "prompt": "shiny red motorbike helmet with a clear visor on a plain table, close-up"
+ },
+ "img/w/lf-other-vehicles-pillion_0.jpg": {
+  "v": "redo",
+  "prompt": "two people riding one motorbike, the passenger sitting behind and holding the rider's waist, full side view"
+ },
+ "img/w/lf-other-vehicles-pedal_0.jpg": {
+  "v": "redo",
+  "prompt": "shoe pressing on a bicycle pedal, crank and chain beside it, close-up, side view"
+ },
+ "img/w/lf-other-vehicles-pedal_1.jpg": {
+  "v": "redo",
+  "prompt": "cyclist pedalling hard up a steep road, legs pushing the pedals, side view, whole bicycle visible"
+ },
+ "img/w/lf-other-vehicles-handlebars_0.jpg": {
+  "v": "redo",
+  "prompt": "bicycle handlebars with black rubber grips, brake levers and a small bell, close-up, front view"
+ },
+ "img/w/lf-other-vehicles-saddle_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-chain_0.jpg": {
+  "v": "redo",
+  "prompt": "thick steel chain of joined oval metal links lying on a wooden table, close-up"
+ },
+ "img/w/lf-other-vehicles-chain_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-other-vehicles-puncture-kit_0.jpg": {
+  "v": "redo",
+  "prompt": "bicycle repair kit on a table with round black rubber patches, small glue tube and plastic tyre levers, from above"
+ },
+ "img/w/lf-other-vehicles-bike-lane_0.jpg": {
+  "v": "redo",
+  "prompt": "green-painted bike lane beside a road with one cyclist riding in it, white line separating cars, rear view"
+ },
+ "img/w/lf-other-vehicles-lock-up_0.jpg": {
+  "v": "redo",
+  "prompt": "bicycle locked to a metal post with a thick black U-shaped lock through the wheel, close-up"
+ },
+ "img/w/lf-other-vehicles-lorry_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-van_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-tractor_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-trailer_0.jpg": {
+  "v": "redo",
+  "prompt": "car pulling a small open two-wheeled trailer loaded with garden branches, side view on a road"
+ },
+ "img/w/lf-other-vehicles-trailer_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-other-vehicles-ambulance_0.jpg": {
+  "v": "redo",
+  "prompt": "white ambulance with blue lights and open back doors, paramedic pulling out a stretcher bed, rear view"
+ },
+ "img/w/lf-other-vehicles-fire-engine_0.jpg": {
+  "v": "redo",
+  "prompt": "bright red modern fire engine with a long ladder on its roof and blue lights, side view"
+ },
+ "img/w/lf-other-vehicles-rickshaw_0.jpg": {
+  "v": "redo",
+  "prompt": "green three-wheeled auto rickshaw with open sides and a black roof, driver inside, side view, plain street"
+ },
+ "img/w/lf-other-vehicles-cart_0.jpg": {
+  "v": "redo",
+  "prompt": "donkey harnessed in front of a wooden two-wheeled cart loaded with hay, full side view, dirt road"
+ },
+ "img/w/lf-other-vehicles-ferry_0.jpg": {
+  "v": "redo",
+  "prompt": "large white car ferry at a harbour with its front ramp down and cars driving on board, wide view"
+ },
+ "img/w/lf-other-vehicles-boat_0.jpg": {
+  "v": "redo",
+  "prompt": "small wooden rowing boat with two oars floating on a calm lake, side view"
+ },
+ "img/w/lf-other-vehicles-helicopter_0.jpg": {
+  "v": "redo",
+  "prompt": "helicopter with large spinning rotor blades on top and a long tail flying in a clear sky, side view"
+ },
+ "img/w/lf-other-vehicles-wheelchair_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-other-vehicles-get-on-your-bike_0.jpg": {
+  "v": "redo",
+  "prompt": "woman swinging one leg over the seat of a bicycle while holding the handlebars, full side view"
+ },
+ "missing": []
+}

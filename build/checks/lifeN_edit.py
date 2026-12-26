@@ -15,6 +15,7 @@ for e in re.split(r"(?m)^@ ",sys.stdin.read())[1:]:
     if d: B.pop(i[0])
     else: B[i[0]]=new
 # literal senses first
+B=[b.strip() for b in re.split(r"\n\s*\n","\n\n".join(B)) if b.strip()]
 for i,b in enumerate(B):
     L=b.split("\n"); s=[x for x in L if x.startswith("= ")]
     t=sorted(s,key=lambda x:x.split("|")[1].strip()!="L")

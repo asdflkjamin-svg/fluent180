@@ -1,0 +1,127 @@
+{
+ "img/w/lf-directions-directions_0.jpg": {
+  "v": "redo",
+  "prompt": "woman on a pavement pointing down the street to show a lost driver the way through his car window"
+ },
+ "img/w/lf-directions-directions_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-directions-street_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-pavement_0.jpg": {
+  "v": "redo",
+  "prompt": "pedestrians walking on a raised paved footpath beside a road with cars, buildings on the other side"
+ },
+ "img/w/lf-directions-kerb_0.jpg": {
+  "v": "redo",
+  "prompt": "raised grey stone kerb edge between a pavement and a road, close-up, low side view"
+ },
+ "img/w/lf-directions-corner_0.jpg": {
+  "v": "redo",
+  "prompt": "street corner where two city streets meet, corner building with pavement curving around it, elevated view"
+ },
+ "img/w/lf-directions-crossroads_0.jpg": {
+  "v": "redo",
+  "prompt": "two paved roads crossing each other at right angles, cars on them, seen straight from above"
+ },
+ "img/w/lf-directions-roundabout_0.jpg": {
+  "v": "redo",
+  "prompt": "small roundabout with a round grass island and cars driving around it, four roads joining, aerial view"
+ },
+ "img/w/lf-directions-traffic-lights_0.jpg": {
+  "v": "redo",
+  "prompt": "one traffic light on a pole with red, amber and green round lamps, red lit, close-up, daylight"
+ },
+ "img/w/lf-directions-zebra-crossing_0.jpg": {
+  "v": "redo",
+  "prompt": "pedestrian walking across thick black and white zebra stripes on a road, a car waiting, front view"
+ },
+ "img/w/lf-directions-cross_0.jpg": {
+  "v": "redo",
+  "prompt": "elderly couple walking across a city road from one pavement to the other, side view, cars stopped"
+ },
+ "img/w/lf-directions-straight-on_0.jpg": {
+  "v": "redo",
+  "prompt": "perfectly straight empty road running ahead to the horizon with no bends, centre view, daylight"
+ },
+ "img/w/lf-directions-turn_0.jpg": {
+  "v": "redo",
+  "prompt": "car turning left at a street corner, front wheels angled, orange indicator light on, daylight, front view"
+ },
+ "img/w/lf-directions-turn_1.jpg": {
+  "v": "redo",
+  "prompt": "board game on a table, one player throwing a dice while two others watch and wait, medium shot"
+ },
+ "img/w/lf-directions-block_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-block_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-block_2.jpg": {
+  "v": "redo",
+  "prompt": "fallen tree lying across a country road, cars stopped behind it, unable to pass, front view"
+ },
+ "img/w/lf-directions-landmark_0.jpg": {
+  "v": "redo",
+  "prompt": "Eiffel Tower standing tall above the city roofs under a clear sky, wide view"
+ },
+ "img/w/lf-directions-opposite_0.jpg": {
+  "v": "redo",
+  "prompt": "two houses facing each other across a narrow street, front doors directly opposite, view along the street"
+ },
+ "img/w/lf-directions-next-to_0.jpg": {
+  "v": "redo",
+  "prompt": "red front door house standing side by side with a blue front door house, touching walls, front view"
+ },
+ "img/w/lf-directions-distance_0.jpg": {
+  "v": "redo",
+  "prompt": "long straight road stretching over flat land to a tiny house far away on the horizon, daylight"
+ },
+ "img/w/lf-directions-dead-end_0.jpg": {
+  "v": "redo",
+  "prompt": "short street ending completely at a high brick wall, no way through, front view, daylight"
+ },
+ "img/w/lf-directions-shortcut_0.jpg": {
+  "v": "redo",
+  "prompt": "narrow dirt path worn diagonally across a grass lawn beside a paved right-angled footpath, elevated view"
+ },
+ "img/w/lf-directions-get-lost_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-find-your-way_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-signpost_0.jpg": {
+  "v": "redo",
+  "prompt": "wooden signpost with several blank pointed arms in different directions at a countryside path, clear sky, close-up"
+ },
+ "img/w/lf-directions-main-road_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-neighbourhood_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-town-centre_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-square_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-square_1.jpg": {
+  "v": "redo",
+  "prompt": "one flat red paper square with four equal sides on a white table, seen straight from above"
+ },
+ "img/w/lf-directions-address_0.jpg": {
+  "v": "redo",
+  "prompt": "row of house front doors with a letterbox and a large brass number seven on one door, close-up"
+ },
+ "img/w/lf-directions-map_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-directions-drop-a-pin_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

@@ -1,0 +1,131 @@
+{
+ "img/w/lf-plane-cabin-crew_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-pilot_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-row_0.jpg": {
+  "v": "redo",
+  "prompt": "three empty blue aeroplane seats side by side in one row, front view, small oval window at the end"
+ },
+ "img/w/lf-plane-row_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-aisle_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-window-seat_0.jpg": {
+  "v": "redo",
+  "prompt": "passenger sitting in the seat beside a small oval aeroplane window, looking out at white clouds below, side view"
+ },
+ "img/w/lf-plane-overhead-locker_0.jpg": {
+  "v": "redo",
+  "prompt": "passenger reaching up to push a small suitcase into the open overhead compartment above aeroplane seats, medium shot"
+ },
+ "img/w/lf-plane-seat-belt_0.jpg": {
+  "v": "redo",
+  "prompt": "grey aeroplane seat belt with a metal buckle fastened across the lap of a seated passenger, close-up"
+ },
+ "img/w/lf-plane-fasten_0.jpg": {
+  "v": "redo",
+  "prompt": "hands pushing a car seat belt metal tongue into its buckle beside the seat, close-up"
+ },
+ "img/w/lf-plane-take-off_0.jpg": {
+  "v": "redo",
+  "prompt": "white aeroplane just leaving the runway, nose pointing up, wheels off the ground, side view, clear sky"
+ },
+ "img/w/lf-plane-take-off_1.jpg": {
+  "v": "redo",
+  "prompt": "man sitting on a sofa pulling one brown shoe off his foot with both hands, sock visible, medium shot"
+ },
+ "img/w/lf-plane-land_0.jpg": {
+  "v": "redo",
+  "prompt": "white aeroplane touching down on a runway, back wheels on the ground with tyre smoke, side view"
+ },
+ "img/w/lf-plane-land_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-runway_0.jpg": {
+  "v": "redo",
+  "prompt": "long straight empty airport runway with white painted stripes and edge lights, seen from the centre, daylight"
+ },
+ "img/w/lf-plane-runway_1.jpg": {
+  "v": "redo",
+  "prompt": "fashion model walking along a raised white catwalk between two rows of seated spectators, full length, front view"
+ },
+ "img/w/lf-plane-turbulence_0.jpg": {
+  "v": "redo",
+  "prompt": "frightened passengers gripping their armrests in a tilted aeroplane cabin, orange tea spilling from a cup, medium shot"
+ },
+ "img/w/lf-plane-bumpy_0.jpg": {
+  "v": "redo",
+  "prompt": "bumpy dirt road full of deep holes and stones, small car bouncing over it, side view"
+ },
+ "img/w/lf-plane-tray-table_0.jpg": {
+  "v": "redo",
+  "prompt": "folded-down grey plastic tray table on the back of an aeroplane seat, a plastic cup on it, close-up"
+ },
+ "img/w/lf-plane-recline_0.jpg": {
+  "v": "redo",
+  "prompt": "passenger lying back in an aeroplane seat tilted far backwards, side view, eyes closed, relaxed"
+ },
+ "img/w/lf-plane-legroom_0.jpg": {
+  "v": "redo",
+  "prompt": "tall man squeezed in an aeroplane seat, his knees pressed hard against the seat in front, side view"
+ },
+ "img/w/lf-plane-blanket_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-headphones_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-in-flight-meal_0.jpg": {
+  "v": "redo",
+  "prompt": "airline meal in a foil tray with rice, chicken, bread roll and small salad on an aeroplane tray table"
+ },
+ "img/w/lf-plane-economy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-economy_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-captain_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-captain_1.jpg": {
+  "v": "redo",
+  "prompt": "cricket team captain in white clothes holding up a silver trophy, happy teammates standing behind, medium shot"
+ },
+ "img/w/lf-plane-life-jacket_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-plane-emergency-exit_0.jpg": {
+  "v": "redo",
+  "prompt": "aeroplane emergency exit door with a large red handle and small oval window beside empty seats, front view"
+ },
+ "img/w/lf-plane-airsick_0.jpg": {
+  "v": "redo",
+  "prompt": "pale sick passenger in an aeroplane seat bending over a small white paper bag, hand on stomach"
+ },
+ "img/w/lf-plane-blocked-ears_0.jpg": {
+  "v": "redo",
+  "prompt": "passenger in an aeroplane seat pressing both palms over the ears with a painful face, close-up"
+ },
+ "img/w/lf-plane-time-difference_0.jpg": {
+  "v": "redo",
+  "prompt": "two identical round wall clocks side by side on a plain wall, one showing three, one showing nine"
+ },
+ "img/w/lf-plane-landing-card_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-plane-disembark_0.jpg": {
+  "v": "redo",
+  "prompt": "passengers with bags walking down the steps from an open aeroplane door to the ground, front view"
+ },
+ "img/w/lf-plane-seat-back_0.jpg": {
+  "v": "redo",
+  "prompt": "back side of an aeroplane seat seen from behind, with a magazine pocket and folded tray, close-up"
+ },
+ "missing": []
+}

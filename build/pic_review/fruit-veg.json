@@ -1,0 +1,135 @@
+{
+ "img/w/lf-fruit-veg-veg_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-aubergine_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-courgette_0.jpg": {
+  "v": "redo",
+  "prompt": "three whole long smooth green courgettes and a few pale round slices on a wooden board, close-up"
+ },
+ "img/w/lf-fruit-veg-okra_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-coriander_0.jpg": {
+  "v": "redo",
+  "prompt": "bunch of fresh green coriander with flat lacy leaves and thin stems on a chopping board, close-up"
+ },
+ "img/w/lf-fruit-veg-coriander_1.jpg": {
+  "v": "redo",
+  "prompt": "tiny round pale brown coriander seeds in a small spoon on a white table, close-up"
+ },
+ "img/w/lf-fruit-veg-spinach_0.jpg": {
+  "v": "redo",
+  "prompt": "pile of fresh dark green baby spinach leaves in a white bowl, close-up"
+ },
+ "img/w/lf-fruit-veg-cauliflower_0.jpg": {
+  "v": "redo",
+  "prompt": "one whole creamy white cauliflower head surrounded by green leaves on a wooden table, close-up"
+ },
+ "img/w/lf-fruit-veg-cabbage_0.jpg": {
+  "v": "redo",
+  "prompt": "one whole round pale green cabbage beside a cabbage half showing tight layers, on a wooden table"
+ },
+ "img/w/lf-fruit-veg-lettuce_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-cucumber_0.jpg": {
+  "v": "redo",
+  "prompt": "one whole long green cucumber with several round slices cut from it on a white board, close-up"
+ },
+ "img/w/lf-fruit-veg-spring-onion_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-garlic_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-clove_0.jpg": {
+  "v": "redo",
+  "prompt": "single peeled white garlic clove lying in front of a whole garlic bulb, close-up, plain table"
+ },
+ "img/w/lf-fruit-veg-ginger_0.jpg": {
+  "v": "redo",
+  "prompt": "fresh knobbly beige ginger root with branching fingers and three yellow slices beside it, close-up, white background"
+ },
+ "img/w/lf-fruit-veg-ginger_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-chilli_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-pepper_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-pepper_1.jpg": {
+  "v": "redo",
+  "prompt": "ground black pepper powder in a small white bowl with a few whole black peppercorns beside it, close-up"
+ },
+ "img/w/lf-fruit-veg-pomegranate_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-guava_0.jpg": {
+  "v": "redo",
+  "prompt": "green guava cut in half showing smooth pink flesh with small seeds in the centre, whole guava beside it"
+ },
+ "img/w/lf-fruit-veg-peach_0.jpg": {
+  "v": "redo",
+  "prompt": "whole fuzzy pink and orange peach with a green leaf beside a half showing one brown stone"
+ },
+ "img/w/lf-fruit-veg-date_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-berry_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-lime_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-bunch_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-bunch_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-peel_0.jpg": {
+  "v": "redo",
+  "prompt": "hand using a metal vegetable peeler on a potato, thin strips of skin falling on a board, close-up"
+ },
+ "img/w/lf-fruit-veg-peel_1.jpg": {
+  "v": "redo",
+  "prompt": "long spiral of orange peel lying on a white table beside a completely peeled orange, close-up"
+ },
+ "img/w/lf-fruit-veg-stone_0.jpg": {
+  "v": "redo",
+  "prompt": "half a peach with one large brown wrinkled stone in its centre, close-up from above"
+ },
+ "img/w/lf-fruit-veg-ripe_0.jpg": {
+  "v": "redo",
+  "prompt": "one bunch of bright yellow ripe bananas beside a hard green unripe banana, plain table, close-up"
+ },
+ "img/w/lf-fruit-veg-rotten_0.jpg": {
+  "v": "redo",
+  "prompt": "rotten apple with brown wrinkled skin and white fuzzy mould beside one fresh red apple, close-up"
+ },
+ "img/w/lf-fruit-veg-rotten_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-fruit-veg-bruised_0.jpg": {
+  "v": "redo",
+  "prompt": "apple with one large soft brown bruise on its red skin, close-up, plain white background"
+ },
+ "img/w/lf-fruit-veg-seedless_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-in-season_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-fresh_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-fruit-veg-fresh_1.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

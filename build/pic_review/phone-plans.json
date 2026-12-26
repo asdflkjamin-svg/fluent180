@@ -1,0 +1,153 @@
+{
+ "img/w/lf-phone-plans-mobile_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-mobile_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-sim-card_0.jpg": {
+  "v": "redo",
+  "prompt": "tiny white SIM card with a gold metal chip lying on a fingertip, macro close-up, plain background"
+ },
+ "img/w/lf-phone-plans-network_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-network_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-signal_0.jpg": {
+  "v": "redo",
+  "prompt": "hiker on a hilltop holding one smartphone up high in the air with one arm, looking for signal"
+ },
+ "img/w/lf-phone-plans-contract_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-pay-as-you-go_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-credit_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-credit_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-top-up_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-data_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-data_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-minutes_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-deal_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-deal_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-switch_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-switch_1.jpg": {
+  "v": "redo",
+  "prompt": "finger pressing a white rectangular light switch on a plain wall, close-up, side view"
+ },
+ "img/w/lf-phone-plans-upgrade_0.jpg": {
+  "v": "redo",
+  "prompt": "old scratched button phone and a new shiny smartphone lying side by side on a white table, close-up"
+ },
+ "img/w/lf-phone-plans-upgrade_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-charger_0.jpg": {
+  "v": "redo",
+  "prompt": "white phone charger plug with two metal pins and a coiled white cable lying on a table, close-up"
+ },
+ "img/w/lf-phone-plans-charge_0.jpg": {
+  "v": "redo",
+  "prompt": "smartphone lying on a table with a charging cable plugged into its bottom edge, dark blank screen, close-up"
+ },
+ "img/w/lf-phone-plans-charge_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-run-out_0.jpg": {
+  "v": "redo",
+  "prompt": "hourglass with the top half completely empty and all the sand lying in the bottom half, close-up"
+ },
+ "img/w/lf-phone-plans-battery-life_0.jpg": {
+  "v": "redo",
+  "prompt": "traveller sitting on an airport floor beside a wall socket, phone connected by a white cable, medium shot"
+ },
+ "img/w/lf-phone-plans-screen_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-crack_0.jpg": {
+  "v": "redo",
+  "prompt": "smartphone hitting a stone floor and its glass cracking, small pieces flying, close-up, side view"
+ },
+ "img/w/lf-phone-plans-crack_1.jpg": {
+  "v": "redo",
+  "prompt": "white ceramic mug with one long dark jagged crack running from the rim to the bottom, close-up"
+ },
+ "img/w/lf-phone-plans-ringtone_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-on-silent_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-ring_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-ring_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-ring_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-answer_0.jpg": {
+  "v": "redo",
+  "prompt": "woman lifting the receiver of an old red telephone to her ear and smiling, side view, medium shot"
+ },
+ "img/w/lf-phone-plans-answer_1.jpg": {
+  "v": "redo",
+  "prompt": "schoolboy with one hand raised in class, looking at the teacher, front view, medium shot"
+ },
+ "img/w/lf-phone-plans-hang-up_0.jpg": {
+  "v": "redo",
+  "prompt": "hand putting the receiver down onto an old black desk telephone, close-up, side view"
+ },
+ "img/w/lf-phone-plans-hang-up_1.jpg": {
+  "v": "redo",
+  "prompt": "two winter coats and a scarf hanging on wall hooks in a hallway, front view"
+ },
+ "img/w/lf-phone-plans-get-cut-off_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-voicemail_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-text_0.jpg": {
+  "v": "redo",
+  "prompt": "two thumbs typing on a smartphone held in both hands, close-up, side view, screen not visible"
+ },
+ "img/w/lf-phone-plans-text_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-landline_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-area-code_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-phone-plans-spam-call_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-phone-plans-roaming_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

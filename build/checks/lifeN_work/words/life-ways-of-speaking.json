@@ -126,34 +126,34 @@
   "link": ""
  },
  {
-  "id": "lf-ways-of-speaking-mumble",
-  "word": "mumble",
-  "ipa": "/ˈmʌm.bəl/",
-  "say": "MUM-bul",
-  "level": "B2",
+  "id": "lf-ways-of-speaking-slur",
+  "word": "slur",
+  "ipa": "/slɜː/",
+  "say": "SLUR",
+  "level": "C1",
   "register": "neutral",
   "tone": "negative",
   "senses": [
    {
     "pos": "verb",
     "kind": "literal",
-    "gloss": "speak unclearly",
-    "def": "To speak quietly and not clearly, so that people cannot understand.",
-    "ur": "بڑبڑانا، منہ میں بولنا",
-    "ex": "Don't mumble; I can't hear a word.",
-    "photo": "teenage boy looking at his shoes while his teacher leans closer"
+    "gloss": "speak with sounds running together",
+    "def": "To speak unclearly, with words running into each other.",
+    "ur": "لڑکھڑاتی زبان میں بولنا",
+    "ex": "He was so tired that he was slurring his words.",
+    "photo": "exhausted man with half-closed eyes talking to a worried friend"
    }
   ],
-  "implied": "It comes from shyness, tiredness or not wanting to answer. In interviews, slow and clear is better than fast and perfect.",
+  "implied": "It suggests drink, great tiredness or illness. If someone suddenly slurs their words and one side of the face drops, call an ambulance: it may be a stroke.",
   "colls": [
-   "mumble an answer",
-   "mumble something",
-   "stop mumbling",
-   "mumble into your scarf"
+   "slur your words",
+   "slurred speech",
+   "start to slur",
+   "slur slightly"
   ],
-  "pattern": "mumble (something) (TO someone)",
-  "trap": "Mumble = unclear; mutter = quiet and often cross.",
-  "ask": "Who mumbles in your family?",
+  "pattern": "slur + words / speech",
+  "trap": "\"His tongue was slipping\" → \"He was slurring his words\". As a noun, \"a slur\" is an insult against a group.",
+  "ask": "What would you do if a relative suddenly began to slur their words?",
   "syn": [],
   "opp": [],
   "link": ""

@@ -1,0 +1,121 @@
+{
+ "img/w/lf-hotel-reception_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-reception_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-check-in_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling couple with suitcases standing at a hotel front desk while the receptionist hands them a key, medium shot"
+ },
+ "img/w/lf-hotel-check-out_0.jpg": {
+  "v": "redo",
+  "prompt": "hotel guest with a packed suitcase putting a room key down on the front desk, receptionist smiling, medium shot"
+ },
+ "img/w/lf-hotel-lobby_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-single-room_0.jpg": {
+  "v": "redo",
+  "prompt": "small hotel room with only one narrow single bed with one pillow against the wall, wide view"
+ },
+ "img/w/lf-hotel-double-room_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-twin-room_0.jpg": {
+  "v": "redo",
+  "prompt": "hotel room with two identical narrow single beds side by side, small table and lamp between them, front view"
+ },
+ "img/w/lf-hotel-suite_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-en-suite_0.jpg": {
+  "v": "redo",
+  "prompt": "hotel bedroom with a bed and an open door beside it showing a white bathroom with sink and shower"
+ },
+ "img/w/lf-hotel-reservation_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-hotel-vacancy_0.jpg": {
+  "v": "redo",
+  "prompt": "empty hotel room with one neatly made bed and wide open door, seen from the corridor, no people"
+ },
+ "img/w/lf-hotel-key-card_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a blank white plastic card against a black electronic lock on a hotel room door, close-up"
+ },
+ "img/w/lf-hotel-deposit_0.jpg": {
+  "v": "redo",
+  "prompt": "hotel guest handing several banknotes to a receptionist across a wooden front desk, suitcase beside, medium shot"
+ },
+ "img/w/lf-hotel-deposit_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-shower_0.jpg": {
+  "v": "redo",
+  "prompt": "chrome shower head with water pouring down in a white tiled bathroom, close-up"
+ },
+ "img/w/lf-hotel-towel_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-pillow_0.jpg": {
+  "v": "redo",
+  "prompt": "one plump white pillow on a neatly made bed, sharp close-up, plain background"
+ },
+ "img/w/lf-hotel-housekeeping_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-room-service_0.jpg": {
+  "v": "redo",
+  "prompt": "waiter in uniform carrying a tray with a covered silver dish into a hotel bedroom, medium shot"
+ },
+ "img/w/lf-hotel-lift_0.jpg": {
+  "v": "redo",
+  "prompt": "open elevator with shiny metal doors showing the small empty cabin inside, call button on the wall, front view"
+ },
+ "img/w/lf-hotel-lift_1.jpg": {
+  "v": "redo",
+  "prompt": "man bending his knees and lifting a heavy cardboard box off the floor with both arms, side view"
+ },
+ "img/w/lf-hotel-lift_2.jpg": {
+  "v": "redo",
+  "prompt": "driver in a car smiling and holding the passenger door open for a friend getting in, medium shot"
+ },
+ "img/w/lf-hotel-ground-floor_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-view_0.jpg": {
+  "v": "redo",
+  "prompt": "wide blue sea and mountains seen from a hotel balcony with open doors, chair in the foreground"
+ },
+ "img/w/lf-hotel-air-conditioning_0.jpg": {
+  "v": "redo",
+  "prompt": "white wall-mounted air conditioner unit high on a plain bedroom wall, close-up, front view"
+ },
+ "img/w/lf-hotel-noisy_0.jpg": {
+  "v": "redo",
+  "prompt": "annoyed man in bed pressing a pillow tightly over both ears, eyes shut, close-up"
+ },
+ "img/w/lf-hotel-spotless_0.jpg": {
+  "v": "redo",
+  "prompt": "gleaming spotless white bathroom with shining taps, mirror and polished tiles, bright light, wide view"
+ },
+ "img/w/lf-hotel-amenities_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-guest-house_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-hostel_0.jpg": {
+  "v": "redo",
+  "prompt": "hostel dormitory with several metal bunk beds in rows and backpacks on the floor, young traveller on one bed"
+ },
+ "img/w/lf-hotel-self-catering_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-hotel-all-inclusive_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

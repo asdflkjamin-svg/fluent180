@@ -1,0 +1,137 @@
+{
+ "img/w/lf-bills-electricity-bill_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-utilities_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-gas_0.jpg": {
+  "v": "redo",
+  "prompt": "ring of small blue gas flames burning on a kitchen cooker, close-up, dark background, no pan"
+ },
+ "img/w/lf-bills-gas_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-water-supply_0.jpg": {
+  "v": "redo",
+  "prompt": "clean water running from a kitchen tap into a clear glass, close-up, bright kitchen"
+ },
+ "img/w/lf-bills-unit_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bills-unit_1.jpg": {
+  "v": "redo",
+  "prompt": "one plain white kitchen cupboard unit with two doors standing alone against an empty wall, full view"
+ },
+ "img/w/lf-bills-due_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bills-due_1.jpg": {
+  "v": "redo",
+  "prompt": "smiling pregnant woman with a large round belly holding a tiny baby shirt, side view, medium shot"
+ },
+ "img/w/lf-bills-overdue_0.jpg": {
+  "v": "redo",
+  "prompt": "worried man with his head in one hand sitting behind a tall pile of unopened plain envelopes"
+ },
+ "img/w/lf-bills-pay-the-bills_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-direct-debit_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bills-power-cut_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-generator_0.jpg": {
+  "v": "redo",
+  "prompt": "portable petrol generator with a metal frame, engine and pull cord standing on the ground outside, close-up"
+ },
+ "img/w/lf-bills-solar-panel_0.jpg": {
+  "v": "redo",
+  "prompt": "large dark blue solar panels with thin white grid lines mounted on a red tiled house roof, blue sky"
+ },
+ "img/w/lf-bills-boiler_0.jpg": {
+  "v": "redo",
+  "prompt": "white rectangular gas boiler fixed on a wall with copper pipes coming out underneath, front view"
+ },
+ "img/w/lf-bills-heating_0.jpg": {
+  "v": "redo",
+  "prompt": "woman in a jumper warming both hands over a white ribbed radiator under a window, side view"
+ },
+ "img/w/lf-bills-radiator_0.jpg": {
+  "v": "redo",
+  "prompt": "white ribbed metal radiator fixed on a wall under a window, full front view, plain room"
+ },
+ "img/w/lf-bills-radiator_1.jpg": {
+  "v": "redo",
+  "prompt": "car engine radiator with thin metal fins and a black fan behind it, under an open bonnet, close-up"
+ },
+ "img/w/lf-bills-save_0.jpg": {
+  "v": "redo",
+  "prompt": "woman switching off a wall light switch while leaving a room, one hand on the door, medium shot"
+ },
+ "img/w/lf-bills-save_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-save_2.jpg": {
+  "v": "redo",
+  "prompt": "child putting a coin into a pink piggy bank on a table, close-up, side view"
+ },
+ "img/w/lf-bills-waste_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-waste_1.jpg": {
+  "v": "redo",
+  "prompt": "full plate of good fresh food being scraped into a rubbish bin, close-up"
+ },
+ "img/w/lf-bills-waste_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-switch-off_0.jpg": {
+  "v": "redo",
+  "prompt": "finger pressing a plain white light switch on a wall, close-up, dim room"
+ },
+ "img/w/lf-bills-appliance_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bills-extension-lead_0.jpg": {
+  "v": "redo",
+  "prompt": "white extension lead with a long cable and a row of four sockets, two black plugs in it, close-up"
+ },
+ "img/w/lf-bills-charge_0.jpg": {
+  "v": "redo",
+  "prompt": "smartphone with a dark blank screen charging on a table, white cable plugged into its bottom, close-up"
+ },
+ "img/w/lf-bills-supplier_0.jpg": {
+  "v": "redo",
+  "prompt": "delivery worker unloading crates of vegetables from a van and handing one to a shop owner, medium shot"
+ },
+ "img/w/lf-bills-tariff_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bills-broadband_0.jpg": {
+  "v": "redo",
+  "prompt": "white home internet router with two antennas and small green lights on a shelf, close-up, front view"
+ },
+ "img/w/lf-bills-proof-of-payment_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bills-meter-reading_0.jpg": {
+  "v": "redo",
+  "prompt": "woman bending to look closely at a round electricity meter on a wall with a torch, side view"
+ },
+ "img/w/lf-bills-fuse-box_0.jpg": {
+  "v": "redo",
+  "prompt": "open grey fuse box on a wall showing one neat row of small black switches, front view, close-up"
+ },
+ "img/w/lf-bills-cut-off_0.jpg": {
+  "v": "redo",
+  "prompt": "family sitting in a dark kitchen with a torch, man trying a dead light switch, medium shot"
+ },
+ "img/w/lf-bills-estimate_0.jpg": {
+  "v": "redo",
+  "prompt": "woman looking closely at a big glass jar full of coloured sweets, guessing how many, finger on chin"
+ },
+ "missing": []
+}

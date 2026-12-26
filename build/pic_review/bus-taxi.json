@@ -1,0 +1,130 @@
+{
+ "img/w/lf-bus-taxi-bus-stop_0.jpg": {
+  "v": "redo",
+  "prompt": "people waiting at a roadside bus shelter with a bench while a bus arrives, daylight, medium shot"
+ },
+ "img/w/lf-bus-taxi-bus-lane_0.jpg": {
+  "v": "redo",
+  "prompt": "red bus driving alone in its own red-painted road lane beside a long line of stopped cars, elevated view"
+ },
+ "img/w/lf-bus-taxi-single-decker_0.jpg": {
+  "v": "redo",
+  "prompt": "single-level green city bus with one row of windows, full side view on an empty street"
+ },
+ "img/w/lf-bus-taxi-double-decker_0.jpg": {
+  "v": "redo",
+  "prompt": "tall red double-decker bus with two rows of windows, full side view on a city street"
+ },
+ "img/w/lf-bus-taxi-coach_0.jpg": {
+  "v": "redo",
+  "prompt": "modern long white travel coach with open luggage compartment full of suitcases underneath, side view"
+ },
+ "img/w/lf-bus-taxi-coach_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-minibus_0.jpg": {
+  "v": "redo",
+  "prompt": "small white minibus with three side windows and open sliding door, passengers' seats visible inside, side view"
+ },
+ "img/w/lf-bus-taxi-route_0.jpg": {
+  "v": "redo",
+  "prompt": "paper map with one thick red line drawn from a round dot to another dot, close-up, from above"
+ },
+ "img/w/lf-bus-taxi-hail_0.jpg": {
+  "v": "redo",
+  "prompt": "woman standing on the pavement raising one arm towards an approaching yellow taxi, side view"
+ },
+ "img/w/lf-bus-taxi-hail_1.jpg": {
+  "v": "redo",
+  "prompt": "many small white ice pellets lying on green grass after a hailstorm, a few in an open palm, close-up"
+ },
+ "img/w/lf-bus-taxi-cab_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-cab_1.jpg": {
+  "v": "redo",
+  "prompt": "front cab of a big red lorry with high windscreen, door and mirrors, close-up outside view"
+ },
+ "img/w/lf-bus-taxi-taxi-rank_0.jpg": {
+  "v": "redo",
+  "prompt": "row of yellow taxis parked one behind another at the kerb, a driver standing beside the first, daylight"
+ },
+ "img/w/lf-bus-taxi-meter_0.jpg": {
+  "v": "redo",
+  "prompt": "small black taxi meter box with a few glowing red digits fixed on a car dashboard, close-up"
+ },
+ "img/w/lf-bus-taxi-meter_1.jpg": {
+  "v": "redo",
+  "prompt": "grey household electricity meter box with a spinning disc and small dials on an outside wall, close-up"
+ },
+ "img/w/lf-bus-taxi-flat-fare_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bus-taxi-tip_0.jpg": {
+  "v": "redo",
+  "prompt": "diner leaving a few banknotes and coins on a small plate beside an empty coffee cup, close-up"
+ },
+ "img/w/lf-bus-taxi-tip_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-change_0.jpg": {
+  "v": "redo",
+  "prompt": "shopkeeper's hand dropping a few coins into a customer's open palm across a counter, close-up"
+ },
+ "img/w/lf-bus-taxi-travel-card_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a plain blue plastic card on a round yellow card reader at a bus door, close-up"
+ },
+ "img/w/lf-bus-taxi-tap_0.jpg": {
+  "v": "redo",
+  "prompt": "hand touching a plain bank card on a small black payment terminal on a shop counter, close-up"
+ },
+ "img/w/lf-bus-taxi-tap_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-ride-hailing-app_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-bus-taxi-driver_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-rating_0.jpg": {
+  "v": "redo",
+  "prompt": "five golden stars in a row on a plain dark blue background, last star empty outline, close-up"
+ },
+ "img/w/lf-bus-taxi-get-in_0.jpg": {
+  "v": "redo",
+  "prompt": "woman bending down and stepping into the open back door of a yellow taxi, side view"
+ },
+ "img/w/lf-bus-taxi-get-on_0.jpg": {
+  "v": "redo",
+  "prompt": "passengers stepping up through the open front door of a bus from the pavement, seen from outside"
+ },
+ "img/w/lf-bus-taxi-drop-off_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-pick-up_0.jpg": {
+  "v": "redo",
+  "prompt": "driver in a stopped car at the kerb, woman with a suitcase opening the passenger door, smiling, medium shot"
+ },
+ "img/w/lf-bus-taxi-pick-up_1.jpg": {
+  "v": "redo",
+  "prompt": "person bending down and picking up a red ball from the ground with one hand, side view"
+ },
+ "img/w/lf-bus-taxi-share-a-ride_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-bus-taxi-the-back-seat_0.jpg": {
+  "v": "redo",
+  "prompt": "empty back seat of a car with three seat belts and headrests, seen from the open side door"
+ },
+ "img/w/lf-bus-taxi-stuck-in-traffic_0.jpg": {
+  "v": "redo",
+  "prompt": "bored driver resting his head on his hand behind the wheel, rows of stopped cars ahead, daylight"
+ },
+ "img/w/lf-bus-taxi-night-bus_0.jpg": {
+  "v": "redo",
+  "prompt": "single-level city bus with brightly lit windows driving through a dark empty street at night, side view"
+ },
+ "missing": []
+}

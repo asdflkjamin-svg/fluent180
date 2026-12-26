@@ -1,0 +1,162 @@
+{
+ "img/w/lf-housework-housework_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-chore_0.jpg": {
+  "v": "redo",
+  "prompt": "teenage boy carrying a plain full black rubbish bag out of a kitchen door, medium shot, side view"
+ },
+ "img/w/lf-housework-chore_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-clean_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-clean_1.jpg": {
+  "v": "redo",
+  "prompt": "stack of spotless shining white plates and sparkling clear glasses on a clean kitchen worktop, bright light"
+ },
+ "img/w/lf-housework-tidy-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-mess_0.jpg": {
+  "v": "redo",
+  "prompt": "very messy kitchen worktop piled with dirty plates, spilt flour, food scraps and empty packets, medium shot"
+ },
+ "img/w/lf-housework-sweep_0.jpg": {
+  "v": "redo",
+  "prompt": "woman sweeping dust across a tiled floor with one long-handled broom, full body, side view"
+ },
+ "img/w/lf-housework-broom_0.jpg": {
+  "v": "redo",
+  "prompt": "long-handled broom with wide straw bristles leaning against a plain wall, whole broom visible, small dust heap beside it"
+ },
+ "img/w/lf-housework-mop_0.jpg": {
+  "v": "redo",
+  "prompt": "person mopping a kitchen floor with a wet white string mop, shiny wet tiles, bucket behind, side view"
+ },
+ "img/w/lf-housework-mop_1.jpg": {
+  "v": "redo",
+  "prompt": "white string mop with a long handle standing upright in a blue bucket, full view, plain tiled floor"
+ },
+ "img/w/lf-housework-bucket_0.jpg": {
+  "v": "redo",
+  "prompt": "empty blue plastic bucket with a metal carrying handle standing on a tiled floor, close-up, whole bucket visible"
+ },
+ "img/w/lf-housework-hoover_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-hoover_1.jpg": {
+  "v": "redo",
+  "prompt": "red vacuum cleaner with round body, wheels, long hose and floor head standing on a carpet, full view"
+ },
+ "img/w/lf-housework-dust_0.jpg": {
+  "v": "redo",
+  "prompt": "thick grey dust on a dark wooden table with a clean line drawn through it by one finger, close-up"
+ },
+ "img/w/lf-housework-dust_1.jpg": {
+  "v": "redo",
+  "prompt": "hand wiping grey dust off a dark wooden shelf with a yellow cloth, clean streak left behind, close-up"
+ },
+ "img/w/lf-housework-wipe_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-wipe_1.jpg": {
+  "v": "redo",
+  "prompt": "white wet wipe being pulled out of a plain open plastic packet by one hand, close-up"
+ },
+ "img/w/lf-housework-scrub_0.jpg": {
+  "v": "redo",
+  "prompt": "hand scrubbing a burnt black metal pan hard with a stiff brush and soap foam, close-up, kitchen sink"
+ },
+ "img/w/lf-housework-scrub_1.jpg": {
+  "v": "redo",
+  "prompt": "open glass jar of grainy brown sugar body scrub with a small wooden spoon beside a rolled towel, close-up"
+ },
+ "img/w/lf-housework-stain_0.jpg": {
+  "v": "redo",
+  "prompt": "large dark coffee stain on a pale cream carpet beside a tipped over cup, seen from above"
+ },
+ "img/w/lf-housework-stain_1.jpg": {
+  "v": "redo",
+  "prompt": "white shirt front with a bright red tomato sauce splash spreading into the cloth, close-up"
+ },
+ "img/w/lf-housework-bleach_0.jpg": {
+  "v": "redo",
+  "prompt": "hand in a rubber glove pouring liquid from a plain white bottle into a toilet bowl, close-up"
+ },
+ "img/w/lf-housework-bleach_1.jpg": {
+  "v": "redo",
+  "prompt": "dark blue jeans with large uneven pale white bleached patches lying flat on a floor, seen from above"
+ },
+ "img/w/lf-housework-filthy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-grease_0.jpg": {
+  "v": "redo",
+  "prompt": "kitchen cooker top covered in thick shiny brown grease and oily drips around the gas rings, close-up"
+ },
+ "img/w/lf-housework-washing-up-liquid_0.jpg": {
+  "v": "redo",
+  "prompt": "green washing-up liquid being squeezed from a clear plastic bottle onto a yellow sponge over dirty plates, close-up"
+ },
+ "img/w/lf-housework-do-the-dishes_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-sponge_0.jpg": {
+  "v": "redo",
+  "prompt": "one rectangular yellow kitchen sponge with green rough side and visible holes, white soap foam on top, close-up"
+ },
+ "img/w/lf-housework-cloth_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-cloth_1.jpg": {
+  "v": "redo",
+  "prompt": "rolls of smooth colourful cotton fabric stacked on shop shelves, one roll partly unrolled on a counter"
+ },
+ "img/w/lf-housework-bin_0.jpg": {
+  "v": "redo",
+  "prompt": "kitchen pedal bin with its lid open, hand dropping an empty banana peel into it, medium shot"
+ },
+ "img/w/lf-housework-bin_1.jpg": {
+  "v": "redo",
+  "prompt": "woman dropping crumpled paper into a small round waste bin beside a desk, medium shot, side view"
+ },
+ "img/w/lf-housework-rubbish_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-rubbish_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-housework-recycle_0.jpg": {
+  "v": "redo",
+  "prompt": "woman putting an empty glass bottle into a green recycling box beside boxes of cans and flat cardboard"
+ },
+ "img/w/lf-housework-take-out_0.jpg": {
+  "v": "redo",
+  "prompt": "man pulling a plain green wheeled rubbish bin along a garden path towards the street, full body"
+ },
+ "img/w/lf-housework-take-out_1.jpg": {
+  "v": "redo",
+  "prompt": "waiter bringing the bill to a man paying by card while the woman opposite smiles, restaurant table"
+ },
+ "img/w/lf-housework-make-the-bed_0.jpg": {
+  "v": "redo",
+  "prompt": "woman bending over a bed and smoothing a white duvet flat with both hands, tidy pillows, morning light"
+ },
+ "img/w/lf-housework-spring-clean_0.jpg": {
+  "v": "redo",
+  "prompt": "woman cleaning a big window with a cloth and spray, sunny room, bucket and piled up boxes behind her"
+ },
+ "img/w/lf-housework-pick-up-after_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-clear-out_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-housework-domestic-help_0.jpg": {
+  "v": "redo",
+  "prompt": "housekeeper in a plain apron and rubber gloves dusting a shelf in a large smart living room, medium shot"
+ },
+ "missing": []
+}

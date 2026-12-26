@@ -1,0 +1,134 @@
+{
+ "img/w/lf-meat-fish-dairy-butcher_0.jpg": {
+  "v": "redo",
+  "prompt": "butcher in a white apron holding a large cleaver behind a counter, big cuts of red meat hanging behind"
+ },
+ "img/w/lf-meat-fish-dairy-butcher_1.jpg": {
+  "v": "redo",
+  "prompt": "woman looking shocked in a mirror at her very uneven badly cut short hair, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-halal_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meat-fish-dairy-beef_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-beef_1.jpg": {
+  "v": "redo",
+  "prompt": "two angry neighbours arguing face to face, pointing fingers, plain street, medium shot, side view"
+ },
+ "img/w/lf-meat-fish-dairy-mutton_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-lamb_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-poultry_0.jpg": {
+  "v": "redo",
+  "prompt": "whole raw plucked chicken, duck and turkey lying side by side on a butcher's counter, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-drumstick_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-breast_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-mince_0.jpg": {
+  "v": "redo",
+  "prompt": "heap of raw red minced beef in thin strands on a white plate, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-mince_1.jpg": {
+  "v": "redo",
+  "prompt": "knife finely mincing an onion into very tiny pieces on a wooden board, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-steak_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-fillet_0.jpg": {
+  "v": "redo",
+  "prompt": "two flat boneless white fish fillets without head or tail on a white plate, close-up from above"
+ },
+ "img/w/lf-meat-fish-dairy-fillet_1.jpg": {
+  "v": "redo",
+  "prompt": "hand sliding a long thin knife along the backbone of a whole raw fish on a board, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-boneless_0.jpg": {
+  "v": "redo",
+  "prompt": "raw boneless chicken cut into smooth pink cubes on a white plate, no bones visible, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-lean_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-lean_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-fatty_0.jpg": {
+  "v": "redo",
+  "prompt": "thick raw pork belly slices with wide white fat layers and thin red meat stripes on a board, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-liver_0.jpg": {
+  "v": "redo",
+  "prompt": "raw smooth dark reddish-brown liver slices on a white plate, close-up from above"
+ },
+ "img/w/lf-meat-fish-dairy-pork_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-sausage_0.jpg": {
+  "v": "redo",
+  "prompt": "five long browned sausages lying side by side in a black frying pan, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-fishmonger_0.jpg": {
+  "v": "redo",
+  "prompt": "fishmonger in a rubber apron standing behind a shop counter of whole fish on crushed ice, medium shot"
+ },
+ "img/w/lf-meat-fish-dairy-prawn_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-shellfish_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-raw_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-raw_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meat-fish-dairy-defrost_0.jpg": {
+  "v": "redo",
+  "prompt": "frozen chicken covered in white frost on a plate, water puddle melting around it, kitchen worktop, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-dairy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-yoghurt_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-cream_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-skimmed-milk_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-meat-fish-dairy-cottage-cheese_0.jpg": {
+  "v": "redo",
+  "prompt": "small white bowl filled with soft wet white lumps of cottage cheese, spoon beside it, close-up"
+ },
+ "img/w/lf-meat-fish-dairy-yolk_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-free-range_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-go-off_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-meat-fish-dairy-go-off_1.jpg": {
+  "v": "redo",
+  "prompt": "woman turning her face away and pushing a plate of meat away with one hand, disgusted, medium shot"
+ },
+ "img/w/lf-meat-fish-dairy-lactose-intolerant_0.jpg": {
+  "v": "redo",
+  "prompt": "woman bending over holding her painful stomach with both hands, glass of milk on the table beside her"
+ },
+ "missing": []
+}

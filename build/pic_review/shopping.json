@@ -1,0 +1,121 @@
+{
+ "img/w/lf-shopping-shopping-centre_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-high-street_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-department-store_0.jpg": {
+  "v": "redo",
+  "prompt": "inside a huge department store with several open floors, escalators in the middle, clothes and cosmetics counters, wide view"
+ },
+ "img/w/lf-shopping-go-shopping_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-shop-assistant_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-customer_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-window-shopping_0.jpg": {
+  "v": "redo",
+  "prompt": "woman standing outside on the street looking at dresses in a lit shop window, seen from behind, evening"
+ },
+ "img/w/lf-shopping-brand_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-sale_0.jpg": {
+  "v": "redo",
+  "prompt": "clothes shop window with mannequins and big plain red discount tags hanging, excited shoppers going in, front view"
+ },
+ "img/w/lf-shopping-sale_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-cost-a-fortune_0.jpg": {
+  "v": "redo",
+  "prompt": "sparkling diamond necklace on a black velvet stand inside a locked glass display case, spotlight, close-up"
+ },
+ "img/w/lf-shopping-pick-out_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-shop-around_0.jpg": {
+  "v": "redo",
+  "prompt": "woman in an electronics shop looking back and forth between two different kettles on a shelf, medium shot"
+ },
+ "img/w/lf-shopping-value-for-money_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-shopping-splash-out_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-shopping-impulse-buy_0.jpg": {
+  "v": "redo",
+  "prompt": "woman at a supermarket checkout suddenly grabbing a chocolate bar from the sweets rack, side view, medium shot"
+ },
+ "img/w/lf-shopping-in-stock_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-take-back_0.jpg": {
+  "v": "redo",
+  "prompt": "unhappy customer handing a jumper with a hole back to a shop assistant over a counter, side view"
+ },
+ "img/w/lf-shopping-exchange_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-exchange_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-faulty_0.jpg": {
+  "v": "redo",
+  "prompt": "broken electric toaster with black smoke coming out on a kitchen worktop, worried woman stepping back"
+ },
+ "img/w/lf-shopping-guarantee_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-shopping-gift-voucher_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-gift-wrap_0.jpg": {
+  "v": "redo",
+  "prompt": "hands wrapping a square box in red patterned paper with a ribbon and scissors on the table, close-up"
+ },
+ "img/w/lf-shopping-basket_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-click-and-collect_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-discount-code_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-shopping-place-an-order_0.jpg": {
+  "v": "redo",
+  "prompt": "woman at a kitchen table holding a plain bank card and tapping her smartphone, smiling, medium shot"
+ },
+ "img/w/lf-shopping-cash-on-delivery_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-review_0.jpg": {
+  "v": "redo",
+  "prompt": "five shiny gold stars in a straight row on a plain blue background, close-up"
+ },
+ "img/w/lf-shopping-review_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-shopping-customer-service_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-shopping-scam_0.jpg": {
+  "v": "redo",
+  "prompt": "shocked old man holding a telephone to his ear and a plain bank card in his other hand"
+ },
+ "img/w/lf-shopping-scam_1.jpg": {
+  "v": "redo",
+  "prompt": "shocked man looking into an open cardboard box that contains only one red brick, brick clearly visible"
+ },
+ "img/w/lf-shopping-opening-hours_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

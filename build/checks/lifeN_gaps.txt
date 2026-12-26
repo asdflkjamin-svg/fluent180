@@ -1,0 +1,50 @@
+- **airport**: flight, departure gate, standby, security, airline, information desk, boarding time, missed connection
+- **plane**: oxygen mask, nervous flyer, aeroplane, altitude, armrest, eye mask, touch down
+- **hotel**: bed and breakfast, hotel, minibar, bellboy, wake-up call, double bed, luxury, stay
+- **trains**: station, seat reservation, buffet car, quiet carriage, season ticket, level crossing, tram, engineering works, replacement bus
+- **bus-taxi**: bus driver, bus pass, pick-up point, surge pricing
+- **directions**: left, street corner, traffic island, avenue, footbridge, bridge, bypass
+- **car-outside**: hubcap, aerial, sunroof, mudguard, door, convertible, bodywork
+- **car-driving**: passenger seat, gearstick, airbag, cruise control, demister
+- **car-trouble**: toolkit, hazard lights, warning triangle, recovery truck, alternator, flat battery, skid, jump-start, seize up
+- **road-traffic**: street light, cat's eyes, ring road, bypass, slip road, central reservation, crash barrier, level crossing
+- **other-vehicles**: tram, quad bike, caravan, motorhome, pick-up truck, horse-drawn, kick scooter, e-bike, bell, tandem, unicycle
+- **fruit-veg**: apple, banana, orange, grape, strawberry, mango, potato, onion, tomato, carrot, peas, sweetcorn, watermelon
+- **meat-fish-dairy**: fish, egg, cheese, salmon, tuna, cod, crab, veal
+- **staples-spices**: salt, sugar, pasta, noodles, oats, bay leaf, soy sauce, mustard, cloves, bean, cornflour
+- **cooking**: heat, stir-fry, poach, strain, carve
+- **kitchen**: plate, cup, spoon, fork, knife, pan, oven glove, corkscrew
+- **restaurant**: table, wine list, dish of the day, house special, highchair, walk in, specials board, outdoor seating
+- **cafe-fast-food**: coffee, espresso, iced coffee, hot chocolate, bagel, pizza, takeaway cup, oat milk, onion rings
+- **taste-texture**: smell, smoky, nutty, burnt, overcooked, crumbly, watery, heavenly
+- **drinks**: coffee, wine, beer, cocktail, lemonade, energy drink, hot chocolate, hangover, drunk
+- **supermarket**: deli counter, household goods, ready meal, trolley token, plastic bag, price per kilo, sell-by date, petrol points, clubcard
+- **mealtimes**: meal, eat, plate, spoon, fork, knife, chopsticks, teaspoon, say grace, place mat
+- **rooms-furniture**: room, kitchen, dining room, table, bed, desk, window, door, conservatory
+- **housework**: vacuum cleaner, dustpan, rubber gloves, duster, cleaning products, limescale, do the ironing, scouring pad
+- **laundry**: wash, laundry basket, fabric softener, ironing board, tumble dry, whites, static, wrinkle, clothes horse, airing cupboard, crease
+- **bathroom**: bath, bath mat, shower curtain, conditioner, cotton wool, mouthwash, tweezers, bubble bath, toilet brush
+- **sleep**: bed, wide awake, jet lag, sleepwalk, night light, dressing gown, doze off, drift off, bedside lamp
+- **diy**: axe, wallpaper, varnish, chisel, staple gun, workbench
+- **renting**: tenancy agreement, bedsit, rent increase, tenancy, lodger, unfurnished, eviction notice, house share, housing association, council flat
+- **bills**: electricity, internet, water bill, heating bill, socket, smart meter, line rental, TV licence, price cap, top-up card, final demand
+- **garden**: flower, tree, lawnmower, rake, patio, trowel, decking
+- **pets-animals**: cat, rabbit, hamster, horse, donkey, bird, fish, litter tray, kennel, tortoise, guinea pig
+- **clothes**: dress, skirt, shorts, underwear, tracksuit, waistcoat
+- **shoes-accessories**: shoe, bracelet, high heels, brooch, cufflinks, shoelace, headband, keyring, wellington boots, hairband
+- **money-bank**: money, bank, bank card, sort code, pocket money, penny, investment, piggy bank
+- **workplace**: employee, employer, desk, staffroom, flexitime
+- **campus**: school, university, headteacher, gap year, undergraduate, postgraduate
+- **body**: head, face, hair, eye, ear, nose, mouth, lip, tooth, tongue, arm, finger, leg
+- **illness**: health, pain, chickenpox, ache all over, indigestion, heartburn, high temperature, sweats
+- **doctor**: hospital, cancer, walk-in centre, waiting list, urine sample, stethoscope, vaccination, private healthcare
+- **family**: mother, father, parents, brother, sister, son, daughter, husband, wife, grandparents, uncle, father-in-law, grandson, foster
+- **feelings**: happy, sad, angry, scared, surprised, hopeful, heartbroken, content, impatient, miserable
+- **personality**: brave, friendly, clever, cruel, helpful, greedy, optimistic, pessimistic, childish, caring, impulsive, competitive
+- **weather**: rain, sun, cloud, warm, cool, frost, summer, winter
+- **nature**: sea, rock, cave, canyon, marsh
+- **sport**: football, tennis, basketball, hockey, swimming, race, medal, trophy, kit, half-time, substitute, volleyball, wicket
+- **jobs**: scientist, factory worker
+- **time-numbers**: second, minute, hour, day, week, month, year, today, tomorrow, yesterday, once
+- **colours-shapes**: red, yellow, white, orange, pink, grey, cube, heart, hexagon
+- **emergencies**: police, bomb, gun, knife, hostage, 999, fire alarm, drowning, flood warning

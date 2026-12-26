@@ -1,0 +1,140 @@
+{
+ "img/w/lf-cafe-fast-food-takeaway_0.jpg": {
+  "v": "redo",
+  "prompt": "open takeaway boxes of noodles and rice with wooden chopsticks beside a paper carrier bag on a home table"
+ },
+ "img/w/lf-cafe-fast-food-takeaway_1.jpg": {
+  "v": "redo",
+  "prompt": "small street food takeaway shop with an open serving window, customer receiving a paper bag, plain wall, daylight"
+ },
+ "img/w/lf-cafe-fast-food-fast-food_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-chips_0.jpg": {
+  "v": "redo",
+  "prompt": "paper cone filled with thick golden fried potato chips, small wooden fork, close-up"
+ },
+ "img/w/lf-cafe-fast-food-crisps_0.jpg": {
+  "v": "redo",
+  "prompt": "open plain silver bag with thin round potato crisps coming out onto a white table, close-up"
+ },
+ "img/w/lf-cafe-fast-food-biscuit_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-burger_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-kebab_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-sandwich_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-sachet_0.jpg": {
+  "v": "redo",
+  "prompt": "small flat rectangular paper sachets of sugar in a white bowl on a café table, one torn open, close-up"
+ },
+ "img/w/lf-cafe-fast-food-self-service_0.jpg": {
+  "v": "redo",
+  "prompt": "customer filling a paper cup alone at a self-service drinks machine in a fast-food restaurant, medium shot"
+ },
+ "img/w/lf-cafe-fast-food-wrap_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-wrap_1.jpg": {
+  "v": "redo",
+  "prompt": "hands folding brown paper around a gift box on a table, ribbon beside it, close-up"
+ },
+ "img/w/lf-cafe-fast-food-filling_0.jpg": {
+  "v": "redo",
+  "prompt": "sandwich cut in half and held to the camera showing thick egg and salad filling inside, close-up"
+ },
+ "img/w/lf-cafe-fast-food-filling_1.jpg": {
+  "v": "redo",
+  "prompt": "man leaning back in a chair with both hands on his full stomach, large empty bowl in front"
+ },
+ "img/w/lf-cafe-fast-food-topping_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-napkin_0.jpg": {
+  "v": "redo",
+  "prompt": "stack of folded white paper napkins on a café table beside a plate, close-up"
+ },
+ "img/w/lf-cafe-fast-food-counter_0.jpg": {
+  "v": "redo",
+  "prompt": "café counter with a coffee machine and cakes, customer standing in front speaking to the worker behind, medium shot"
+ },
+ "img/w/lf-cafe-fast-food-queue_0.jpg": {
+  "v": "redo",
+  "prompt": "single-file line of eight people waiting in front of a small coffee kiosk, side view, daylight"
+ },
+ "img/w/lf-cafe-fast-food-queue_1.jpg": {
+  "v": "redo",
+  "prompt": "three people with umbrellas standing one behind another in a straight line outside a shop door, side view"
+ },
+ "img/w/lf-cafe-fast-food-barista_0.jpg": {
+  "v": "redo",
+  "prompt": "barista in a brown apron standing behind an espresso machine pouring milk into a cup, face visible, medium shot"
+ },
+ "img/w/lf-cafe-fast-food-latte_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-decaf_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-cafe-fast-food-straw_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-straw_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-tray_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-meal-deal_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-drive-through_0.jpg": {
+  "v": "redo",
+  "prompt": "car stopped beside a restaurant drive-through window, worker leaning out to hand the driver a paper bag, medium shot"
+ },
+ "img/w/lf-cafe-fast-food-delivery_0.jpg": {
+  "v": "redo",
+  "prompt": "delivery rider in a helmet handing a paper food bag to a smiling woman at her front door, medium shot"
+ },
+ "img/w/lf-cafe-fast-food-loyalty-card_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-cafe-fast-food-ketchup_0.jpg": {
+  "v": "redo",
+  "prompt": "small white bowl of thick red tomato ketchup with one golden potato chip dipped in it, close-up"
+ },
+ "img/w/lf-cafe-fast-food-pastry_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-pastry_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-jacket-potato_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-refill_0.jpg": {
+  "v": "redo",
+  "prompt": "waitress pouring coffee from a glass pot into a customer's half empty mug, close-up"
+ },
+ "img/w/lf-cafe-fast-food-eat-in_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-eat-in_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-cafe-fast-food-grab_0.jpg": {
+  "v": "redo",
+  "prompt": "woman hurrying past a café counter, quickly picking up a paper coffee cup, side view, medium shot"
+ },
+ "img/w/lf-cafe-fast-food-grab_1.jpg": {
+  "v": "redo",
+  "prompt": "hand quickly snatching a handbag from a woman's shoulder in the street, side view, medium shot"
+ },
+ "missing": []
+}

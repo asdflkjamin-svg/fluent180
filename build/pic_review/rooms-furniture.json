@@ -1,0 +1,125 @@
+{
+ "img/w/lf-rooms-furniture-living-room_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-bedroom_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-hall_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-hall_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-upstairs_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-ceiling_0.jpg": {
+  "v": "redo",
+  "prompt": "white bedroom ceiling seen from below with a wooden ceiling fan and a round light, low angle looking straight up"
+ },
+ "img/w/lf-rooms-furniture-floor_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-floor_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-furniture_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-sofa_0.jpg": {
+  "v": "redo",
+  "prompt": "long grey three-seat sofa with cushions standing against a plain wall in a living room, full front view"
+ },
+ "img/w/lf-rooms-furniture-armchair_0.jpg": {
+  "v": "redo",
+  "prompt": "one empty soft green armchair with two padded arms standing beside a window, full view, plain room"
+ },
+ "img/w/lf-rooms-furniture-armchair_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-rooms-furniture-cushion_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-coffee-table_0.jpg": {
+  "v": "redo",
+  "prompt": "low wooden coffee table standing on a rug in front of a sofa, whole table visible, one mug on top"
+ },
+ "img/w/lf-rooms-furniture-bookcase_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-wardrobe_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-wardrobe_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-chest-of-drawers_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-cupboard_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-rug_0.jpg": {
+  "v": "redo",
+  "prompt": "small patterned red rug lying flat in the middle of a wooden floor, whole rug visible from above"
+ },
+ "img/w/lf-rooms-furniture-curtains_0.jpg": {
+  "v": "redo",
+  "prompt": "long pale curtains hanging on both sides of a sunny bedroom window, full view, half open"
+ },
+ "img/w/lf-rooms-furniture-lamp_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-plug-socket_0.jpg": {
+  "v": "redo",
+  "prompt": "white electrical wall socket with a black plug halfway pushed in, close-up on a plain painted wall"
+ },
+ "img/w/lf-rooms-furniture-mirror_0.jpg": {
+  "v": "redo",
+  "prompt": "round mirror on a hallway wall clearly showing the reflection of a smiling woman standing in front of it"
+ },
+ "img/w/lf-rooms-furniture-cosy_0.jpg": {
+  "v": "redo",
+  "prompt": "small warm living room at night with a glowing lamp, soft blankets, armchair and a burning fireplace"
+ },
+ "img/w/lf-rooms-furniture-spacious_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-cramped_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-cluttered_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-decorate_0.jpg": {
+  "v": "redo",
+  "prompt": "woman in old clothes painting a bedroom wall bright blue with a paint roller, half the wall still white"
+ },
+ "img/w/lf-rooms-furniture-decorate_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-assemble_0.jpg": {
+  "v": "redo",
+  "prompt": "man kneeling on the floor building a wooden bookshelf with a screwdriver, loose panels lying around him"
+ },
+ "img/w/lf-rooms-furniture-assemble_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-rearrange_0.jpg": {
+  "v": "redo",
+  "prompt": "woman pushing an armchair across a living room floor to a new place beside the window, side view"
+ },
+ "img/w/lf-rooms-furniture-take-up_0.jpg": {
+  "v": "redo",
+  "prompt": "tiny narrow bedroom where one huge double bed touches both walls and leaves no floor space, wide view"
+ },
+ "img/w/lf-rooms-furniture-take-up_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-rooms-furniture-get-rid-of_0.jpg": {
+  "v": "redo",
+  "prompt": "man putting an old worn torn armchair out on the pavement beside rubbish bags, medium shot"
+ },
+ "missing": []
+}

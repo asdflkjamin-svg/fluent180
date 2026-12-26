@@ -1,0 +1,149 @@
+{
+ "img/w/lf-campus-campus_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-term_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-term_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-degree_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling graduate in a black gown and square cap holding a rolled diploma with a red ribbon, portrait"
+ },
+ "img/w/lf-campus-degree_1.jpg": {
+  "v": "redo",
+  "prompt": "glass thermometer with a red liquid column hanging on an outside wall in bright sun, close-up"
+ },
+ "img/w/lf-campus-subject_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-subject_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-lecture_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-seminar_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-lecturer_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-tutor_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-enrol_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-tuition-fees_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-scholarship_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-fresher_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-halls_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-society_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-society_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-canteen_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-assignment_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-hand-in_0.jpg": {
+  "v": "redo",
+  "prompt": "student handing a stapled stack of papers to a teacher sitting at a desk, side view, medium shot"
+ },
+ "img/w/lf-campus-extension_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-extension_1.jpg": {
+  "v": "redo",
+  "prompt": "modern glass and brick extension built onto the back of an old brick house, seen from the garden"
+ },
+ "img/w/lf-campus-plagiarism_0.jpg": {
+  "v": "redo",
+  "prompt": "student secretly looking sideways at a classmate's paper and copying it during a test, medium shot"
+ },
+ "img/w/lf-campus-mark_0.jpg": {
+  "v": "redo",
+  "prompt": "clean white shirt with one small round dark brown stain on the front, close-up"
+ },
+ "img/w/lf-campus-mark_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-mark_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-revise_0.jpg": {
+  "v": "redo",
+  "prompt": "girl studying at a desk with open books, coloured note cards and highlighter pens, side view, medium shot"
+ },
+ "img/w/lf-campus-cram_0.jpg": {
+  "v": "redo",
+  "prompt": "woman sitting on an overfull suitcase trying to close it, clothes sticking out at the sides"
+ },
+ "img/w/lf-campus-cram_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-resit_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-resit_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-campus-pass_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-pass_1.jpg": {
+  "v": "redo",
+  "prompt": "girl passing a bowl of salad across a dinner table to her brother, side view, medium shot"
+ },
+ "img/w/lf-campus-pass_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-fail_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-skip_0.jpg": {
+  "v": "redo",
+  "prompt": "girl skipping with a skipping rope in a playground, both feet in the air, rope overhead, full body"
+ },
+ "img/w/lf-campus-skip_1.jpg": {
+  "v": "redo",
+  "prompt": "empty school desk and chair in the middle of a classroom full of students, view from the front"
+ },
+ "img/w/lf-campus-drop-out_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-graduate_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-graduate_1.jpg": {
+  "v": "redo",
+  "prompt": "young woman in a black graduation gown and square cap hugging her proud mother, medium shot"
+ },
+ "img/w/lf-campus-classmate_0.jpg": {
+  "v": "redo",
+  "prompt": "two teenage students sitting side by side at one classroom desk, smiling over the same book"
+ },
+ "img/w/lf-campus-head-teacher_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-campus-secondary-school_0.jpg": {
+  "v": "redo",
+  "prompt": "group of teenagers in school blazers and ties with backpacks outside a large school building, front view"
+ },
+ "missing": []
+}

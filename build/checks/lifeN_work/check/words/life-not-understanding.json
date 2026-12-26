@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "lf-not-understanding-hard-of-hearing",
+  "word": "hard of hearing",
+  "ipa": "/ˌhɑːd əv ˈhɪə.rɪŋ/",
+  "say": "hard uv HEER-ing",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not able to hear well",
+    "def": "Not able to hear very well, but not completely deaf.",
+    "ur": "اونچا سننے والا",
+    "ex": "My grandad's a bit hard of hearing, so face him when you speak.",
+    "photo": "old man with a small hearing aid leaning towards a smiling girl"
+   }
+  ],
+  "implied": "A respectful phrase, kinder than \"deaf\" for older people who only hear badly. Joking \"Are you deaf?\" at someone is rude.",
+  "colls": [
+   "a bit hard of hearing",
+   "become hard of hearing",
+   "people who are hard of hearing"
+  ],
+  "pattern": "be hard of hearing",
+  "trap": "\"He listens less\" → \"He's hard of hearing\" or \"He can't hear very well\".",
+  "ask": "How do you help someone who is hard of hearing to follow a conversation?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-make-out",
+  "word": "make out",
+  "ipa": "/ˌmeɪk ˈaʊt/",
+  "say": "mayk OWT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "manage to see, hear or read",
+    "def": "To be able to see, hear or read something with difficulty.",
+    "ur": "مشکل سے سمجھ پانا",
+    "ex": "I can't make out his handwriting at all.",
+    "photo": "man squinting at a handwritten note held close to a lamp"
+   }
+  ],
+  "implied": "It shows effort: the thing is unclear, not your ability. Be careful with American slang, where \"making out\" is long kissing.",
+  "colls": [
+   "make out the words",
+   "can't make out",
+   "just make out a shape",
+   "make out what he's saying"
+  ],
+  "pattern": "make out + noun / WHAT ...; can / can't make something out",
+  "trap": "\"I can't understand his writing\" is fine; for unclear letters say → \"I can't make out his writing\".",
+  "ask": "When was it hard to make out what someone was saying?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-repeat",
+  "word": "repeat",
+  "ipa": "/rɪˈpiːt/",
+  "say": "ri-PEET",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say or do again",
+    "def": "To say or do something one more time.",
+    "ur": "دہرانا، دوبارہ کہنا",
+    "ex": "Could you repeat the last part, please?",
+    "photo": "teacher speaking with a hand cupped near her mouth to an adult class"
+   }
+  ],
+  "implied": "As a question it is polite and slightly formal. \"Repeat!\" alone is an order that teachers give to children.",
+  "colls": [
+   "repeat the question",
+   "repeat yourself",
+   "repeat after me",
+   "keep repeating"
+  ],
+  "pattern": "repeat something (TO someone)",
+  "trap": "\"Please repeat again\" → \"Please repeat that\" or \"Please say that again\". \"Repeat\" already means again.",
+  "ask": "What do you often have to repeat on the phone?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-rephrase",
+  "word": "rephrase",
+  "ipa": "/ˌriːˈfreɪz/",
+  "say": "ree-FRAYZ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say in different words",
+    "def": "To say something again in another way so that it is clearer.",
+    "ur": "دوسرے لفظوں میں کہنا",
+    "ex": "Let me rephrase that: is it free or not?",
+    "photo": "man at a table raising one hand and explaining patiently to two listeners"
+   }
+  ],
+  "implied": "\"Let me rephrase that\" also saves you when your words came out rude or wrong. Speakers use it all the time.",
+  "colls": [
+   "rephrase the question",
+   "let me rephrase that",
+   "could you rephrase that?"
+  ],
+  "pattern": "rephrase + noun",
+  "trap": "\"Tell me in other wordings\" → \"Could you rephrase that?\" or \"Could you put it another way?\"",
+  "ask": "Rephrase this for a child: \"Smoking is prohibited on the premises.\"",
+  "syn": [
+   {
+    "w": "repeat",
+    "diff": "the same words again"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-explain",
+  "word": "explain",
+  "ipa": "/ɪkˈspleɪn/",
+  "say": "ik-SPLAYN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make something clear",
+    "def": "To tell someone about something so that they can understand it.",
+    "ur": "سمجھانا، وضاحت کرنا",
+    "ex": "Can you explain how the heating works?",
+    "photo": "woman showing a young man the dial on a wall heater"
+   }
+  ],
+  "implied": "Neutral, but \"Explain yourself!\" is an angry order from a parent or boss.",
+  "colls": [
+   "explain the rules",
+   "explain why",
+   "explain clearly",
+   "explain how it works"
+  ],
+  "pattern": "explain something TO someone; explain HOW / WHY ...",
+  "trap": "\"Explain me this\" → \"Explain this to me\". This is one of the most common mistakes of all learners.",
+  "ask": "Explain to a visitor how to make tea the way you like it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-clarify",
+  "word": "clarify",
+  "ipa": "/ˈklær.ɪ.faɪ/",
+  "say": "KLARR-i-fy",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make clearer",
+    "def": "To make something easier to understand by giving more detail.",
+    "ur": "واضح کرنا",
+    "ex": "Could you clarify what \"flexible hours\" means?",
+    "photo": "woman in a meeting pointing at a page and asking her manager"
+   }
+  ],
+  "implied": "The right word for work, contracts and official emails. With friends it sounds stiff; say \"What do you mean exactly?\"",
+  "colls": [
+   "clarify a point",
+   "clarify what you mean",
+   "clarify the situation",
+   "just to clarify"
+  ],
+  "pattern": "clarify + noun / WHAT, WHETHER ...",
+  "trap": "\"Clear my doubt, please\" is Pakistani and Indian English → \"Could you clarify something for me?\"",
+  "ask": "What would you want to clarify before signing a contract?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-clear",
+  "word": "clear",
+  "ipa": "/klɪə/",
+  "say": "KLEER",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "easy to see through",
+    "def": "Clean and easy to see through, like glass or pure water.",
+    "ur": "شفاف",
+    "ex": "The water was so clear that you could see the fish.",
+    "photo": "small fish visible above stones in very clear shallow river water"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "easy to understand",
+    "def": "Easy to understand, with no doubt about the meaning.",
+    "ur": "واضح، صاف",
+    "ex": "Her directions were so clear that we found it at once.",
+    "photo": "old woman pointing down a road while a driver nods happily"
+   }
+  ],
+  "implied": "\"Is that clear?\" from a boss is sharp, almost a threat. To check kindly, ask \"Does that make sense?\"",
+  "colls": [
+   "crystal clear",
+   "make it clear",
+   "a clear answer",
+   "clear instructions",
+   "clear water"
+  ],
+  "pattern": "clear TO someone; make it clear THAT ...",
+  "trap": "\"It is not clearing to me\" → \"It isn't clear to me\".",
+  "ask": "Who gives the clearest explanations you have heard?",
+  "syn": [],
+  "opp": [
+   "unclear"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-vague",
+  "word": "vague",
+  "ipa": "/veɪɡ/",
+  "say": "VAYG",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "not clear or detailed",
+    "def": "Not giving enough detail to be useful or clear.",
+    "ur": "مبہم، غیر واضح",
+    "ex": "He was very vague about when he'd pay me back.",
+    "photo": "man shrugging and looking away while his friend holds out a hand"
+   }
+  ],
+  "implied": "Being vague is sometimes a polite way to hide a \"no\" or a secret. Friends notice it: \"You're being very vague!\"",
+  "colls": [
+   "a vague answer",
+   "a vague idea",
+   "vague about the details",
+   "a vague memory"
+  ],
+  "pattern": "vague ABOUT something",
+  "trap": "\"His answer was not proper\" → \"His answer was vague\".",
+  "ask": "When are you deliberately vague?",
+  "syn": [],
+  "opp": [
+   "clear",
+   "specific"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-confusing",
+  "word": "confusing",
+  "ipa": "/kənˈfjuː.zɪŋ/",
+  "say": "kun-FYOO-zing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "hard to understand",
+    "def": "Difficult to understand because it is not clear or simple.",
+    "ur": "الجھا دینے والا",
+    "ex": "The ticket machine is really confusing.",
+    "photo": "puzzled traveller with a finger in the air before a ticket machine"
+   }
+  ],
+  "implied": "Useful for criticising a thing, not a person: \"The form is confusing\" is safer than \"You are confusing me\".",
+  "colls": [
+   "a confusing form",
+   "really confusing",
+   "find it confusing",
+   "confusing instructions"
+  ],
+  "pattern": "something is confusing; a person is confusED",
+  "trap": "\"I am confusing\" means that you confuse others → \"I'm confused\".",
+  "ask": "What do you find confusing about English spelling?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-take-something-the-wrong-way",
+  "word": "take something the wrong way",
+  "ipa": "/ˌteɪk ˌsʌm.θɪŋ ðə ˌrɒŋ ˈweɪ/",
+  "say": "tayk sum-thing thuh rong WAY",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "be hurt by words not meant to hurt",
+    "def": "To be offended because you think a remark was unkind when it was not.",
+    "ur": "بات کا برا مان جانا",
+    "ex": "Don't take this the wrong way, but is that shirt clean?",
+    "photo": "man looking down at his stained shirt while his friend points"
+   }
+  ],
+  "implied": "\"Don't take this the wrong way, but...\" always warns that criticism is coming, so people get ready to be hurt.",
+  "colls": [
+   "don't take this the wrong way",
+   "take it the wrong way",
+   "took it completely the wrong way"
+  ],
+  "pattern": "take + it / this / a remark + the wrong way",
+  "trap": "\"Don't mind it\" for a hurtful remark → \"Don't take it the wrong way\".",
+  "ask": "Tell about a remark that someone took the wrong way.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-mishear",
+  "word": "mishear",
+  "ipa": "/ˌmɪsˈhɪə/",
+  "say": "mis-HEER",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hear the wrong words",
+    "def": "To hear something wrongly, so that you think different words were said.",
+    "ur": "غلط سننا",
+    "ex": "I misheard \"fifteen\" as \"fifty\" and paid too much.",
+    "photo": "shopper handing over many banknotes to a surprised market seller"
+   }
+  ],
+  "implied": "It is a gentle excuse for both people: \"Maybe I misheard\" lets the speaker correct themselves without shame.",
+  "colls": [
+   "mishear a name",
+   "I must have misheard",
+   "misheard the time",
+   "mishear the lyrics"
+  ],
+  "pattern": "mishear something (AS something else); past: misheard",
+  "trap": "\"I heard wrongly\" is fine, but → \"I misheard\" is what people say.",
+  "ask": "Which English numbers or names do you often mishear?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-explanation",
+  "word": "explanation",
+  "ipa": "/ˌek.spləˈneɪ.ʃən/",
+  "say": "ek-spluh-NAY-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "words that make something clear",
+    "def": "What someone says or writes to make something easy to understand or to give a reason.",
+    "ur": "وضاحت، سبب بیان کرنا",
+    "ex": "Nobody gave us an explanation for the delay.",
+    "photo": "travellers sitting on suitcases and staring at an empty airline desk"
+   }
+  ],
+  "implied": "Asking for \"an explanation\" is firm: it suggests someone has to justify themselves. For learning, just say \"Could you explain?\"",
+  "colls": [
+   "give an explanation",
+   "a simple explanation",
+   "demand an explanation",
+   "a clear explanation"
+  ],
+  "pattern": "an explanation FOR (a reason) / OF (a meaning)",
+  "trap": "\"He is taking my explanation\" is office English at home → \"He's asked me to explain myself\".",
+  "ask": "When did you last demand an explanation?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-misleading",
+  "word": "misleading",
+  "ipa": "/ˌmɪsˈliː.dɪŋ/",
+  "say": "mis-LEE-ding",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "giving the wrong idea",
+    "def": "Making people believe something that is not true.",
+    "ur": "گمراہ کن",
+    "ex": "The photos were misleading; the room was tiny.",
+    "photo": "disappointed couple squeezed beside a bed in a very small hotel room"
+   }
+  ],
+  "implied": "It accuses the message, not directly the person, so it is safer than \"You lied\". It is a strong word in complaints about adverts.",
+  "colls": [
+   "a misleading advert",
+   "misleading information",
+   "slightly misleading",
+   "deliberately misleading"
+  ],
+  "pattern": "misleading (TO someone)",
+  "trap": "\"The advert was a fraud\" is a crime word → \"The advert was misleading\".",
+  "ask": "What misleading advert have you seen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-figure-out",
+  "word": "figure out",
+  "ipa": "/ˌfɪɡ.ər ˈaʊt/",
+  "say": "fig-er OWT",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "find the answer by thinking",
+    "def": "To understand or solve something after thinking about it.",
+    "ur": "سمجھ جانا، پتا لگانا",
+    "ex": "I finally figured out how to work the shower.",
+    "photo": "man in a bathroom smiling with one hand under running shower water"
+   }
+  ],
+  "implied": "It suggests a small victory after some effort. Americans say it all the time; the British also say \"work out\".",
+  "colls": [
+   "figure out how",
+   "figure it out",
+   "can't figure out why",
+   "figure out the answer"
+  ],
+  "pattern": "figure out + noun / HOW, WHY, WHAT ...",
+  "trap": "\"I could not reach to the answer\" → \"I couldn't figure it out\".",
+  "ask": "What took you a long time to figure out on your phone?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-get-the-point",
+  "word": "get the point",
+  "ipa": "/ˌɡet ðə ˈpɔɪnt/",
+  "say": "get thuh POYNT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "understand the main idea",
+    "def": "To understand the most important part of what someone is trying to say.",
+    "ur": "اصل بات سمجھنا",
+    "ex": "You don't need every word to get the point.",
+    "photo": "young woman nodding with a sudden smile while an older man talks"
+   }
+  ],
+  "implied": "\"I get the point!\" with a tired voice means \"Stop, you have said enough\". \"Get TO the point\" is different: it means stop talking around it.",
+  "colls": [
+   "get the point",
+   "miss the point",
+   "I get your point",
+   "the whole point is"
+  ],
+  "pattern": "get THE point (OF something); miss the point",
+  "trap": "\"I understood your motive\" → \"I get your point\". A \"motive\" is a secret reason.",
+  "ask": "Do you get the point of modern art? Explain.",
+  "syn": [],
+  "opp": [
+   "miss the point"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-assume",
+  "word": "assume",
+  "ipa": "/əˈsjuːm/",
+  "say": "uh-SYOOM",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "believe without checking",
+    "def": "To think that something is true although nobody has told you.",
+    "ur": "فرض کر لینا",
+    "ex": "I assumed breakfast was included, but it wasn't.",
+    "photo": "surprised hotel guest looking at a bill with an empty plate beside him"
+   }
+  ],
+  "implied": "Admitting \"I just assumed\" is honest and shares the blame. \"Don't assume\" is common advice at work: ask instead.",
+  "colls": [
+   "assume that",
+   "just assumed",
+   "let's assume",
+   "don't assume anything",
+   "safe to assume"
+  ],
+  "pattern": "assume (THAT) + sentence",
+  "trap": "\"I supposed that you will come\" → \"I assumed you were coming\".",
+  "ask": "What do people wrongly assume about your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-obvious",
+  "word": "obvious",
+  "ipa": "/ˈɒb.vi.əs/",
+  "say": "OB-vee-us",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "very easy to see or understand",
+    "def": "So clear that everyone can see or understand it.",
+    "ur": "ظاہر، صاف نظر آنے والا",
+    "ex": "It was obvious that he hadn't read the email.",
+    "photo": "embarrassed man at a meeting table while colleagues look at him"
+   }
+  ],
+  "implied": "\"Isn't it obvious?\" makes the other person feel stupid. If something is obvious to you, explain it kindly anyway.",
+  "colls": [
+   "an obvious mistake",
+   "it's obvious that",
+   "obvious to everyone",
+   "state the obvious"
+  ],
+  "pattern": "obvious (TO someone) THAT ...",
+  "trap": "\"It is oblivious\" is a different word: oblivious = not noticing → \"It's obvious\".",
+  "ask": "What is obvious to locals in your city but not to visitors?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-at-cross-purposes",
+  "word": "at cross purposes",
+  "ipa": "/ət ˌkrɒs ˈpɜː.pə.sɪz/",
+  "say": "ut kross PUR-puh-siz",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "talking about different things without knowing it",
+    "def": "Used when two people misunderstand each other because each is thinking of a different subject.",
+    "ur": "دونوں کا الگ الگ بات سمجھنا",
+    "ex": "We were talking at cross purposes: she meant the cat, not her son.",
+    "photo": "two confused women at a table while a cat sits between them"
+   }
+  ],
+  "implied": "A pleasant way to end a muddle, because both people share the mistake: \"Hang on, I think we're at cross purposes.\"",
+  "colls": [
+   "talk at cross purposes",
+   "be at cross purposes",
+   "I think we're at cross purposes"
+  ],
+  "pattern": "be / talk AT cross purposes",
+  "trap": "It has nothing to do with being cross (angry).",
+  "ask": "Tell a story in which two people were talking at cross purposes.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-context",
+  "word": "context",
+  "ipa": "/ˈkɒn.tekst/",
+  "say": "KON-tekst",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "situation or words around something",
+    "def": "The words or events around something that help you understand it.",
+    "ur": "سیاق و سباق",
+    "ex": "You can often guess a new word from the context.",
+    "photo": "student with a chin on one hand reading a thick novel by a window"
+   }
+  ],
+  "implied": "When someone says their words were \"taken out of context\", they mean that a part was repeated unfairly.",
+  "colls": [
+   "from the context",
+   "in context",
+   "out of context",
+   "give some context"
+  ],
+  "pattern": "IN context; OUT OF context; the context OF something",
+  "trap": "\"According to the reference to context\" is exam language → \"from the context\".",
+  "ask": "Give a funny sentence that is confusing out of context.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-literally",
+  "word": "literally",
+  "ipa": "/ˈlɪt.ər.əl.i/",
+  "say": "LIT-er-uh-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in the exact meaning",
+    "def": "With the exact, basic meaning of the words.",
+    "ur": "لفظی طور پر، حقیقتاً",
+    "ex": "\"Break a leg\" isn't meant literally; it means good luck.",
+    "photo": "actor behind a stage curtain getting a friendly thumbs up from a colleague"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "used to make a point stronger",
+    "def": "Used in informal talk to stress something, even if it is not exactly true.",
+    "ur": "سچ مچ، بالکل",
+    "ex": "I'm literally dying of hunger.",
+    "photo": "hungry young man lying across a kitchen table beside an empty plate"
+   }
+  ],
+  "implied": "Young people use the second meaning constantly; older people love to complain about it. Keep it out of formal writing.",
+  "colls": [
+   "take it literally",
+   "mean it literally",
+   "literally everyone",
+   "translate literally"
+  ],
+  "pattern": "take something literally; literally + verb / noun",
+  "trap": "\"He took it seriously\" is not the same: seriously = not as a joke; literally = word for word.",
+  "ask": "Which Urdu expression sounds strange if you translate it literally?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-get-the-wrong-end-of-the-stick",
+  "word": "get the wrong end of the stick",
+  "ipa": "/ˌɡet ðə rɒŋ ˌend əv ðə ˈstɪk/",
+  "say": "get thuh rong end uv thuh STIK",
+  "level": "C1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "completely misunderstand",
+    "def": "To understand a situation in the wrong way.",
+    "ur": "الٹا مطلب لینا",
+    "ex": "You've got the wrong end of the stick; they're brother and sister.",
+    "photo": "embarrassed woman covering her mouth while a man and woman laugh"
+   }
+  ],
+  "implied": "Light and friendly British English. Said about yourself, it is a charming apology.",
+  "colls": [
+   "got the wrong end of the stick",
+   "get hold of the wrong end of the stick",
+   "have the wrong end of the stick"
+  ],
+  "pattern": "get (HOLD OF) the wrong end of the stick",
+  "trap": "Do not change the words: \"caught the wrong side of the stick\" → \"got the wrong end of the stick\".",
+  "ask": "Tell a story in which someone got the wrong end of the stick.",
+  "syn": [
+   {
+    "w": "misunderstand",
+    "diff": "neutral, for any situation"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-puzzled",
+  "word": "puzzled",
+  "ipa": "/ˈpʌz.əld/",
+  "say": "PUZ-uld",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "confused and wanting to know why",
+    "def": "Unable to understand something and thinking hard about it.",
+    "ur": "الجھن میں، حیران",
+    "ex": "She looked puzzled when I said I was \"going to the loo\".",
+    "photo": "woman with raised eyebrows and tilted head looking at a friend"
+   }
+  ],
+  "implied": "Quieter than \"confused\": you see it on a face. If your listener looks puzzled, say it another way before they need to ask.",
+  "colls": [
+   "look puzzled",
+   "a puzzled look",
+   "puzzled by",
+   "a bit puzzled"
+  ],
+  "pattern": "puzzled BY / ABOUT something",
+  "trap": "\"I am puzzling\" → \"I'm puzzled\".",
+  "ask": "What still puzzles you about British or American life?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-clue",
+  "word": "clue",
+  "ipa": "/kluː/",
+  "say": "KLOO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fact that helps you find an answer",
+    "def": "A piece of information that helps you solve or understand something.",
+    "ur": "سراغ، اشارہ",
+    "ex": "The picture gives you a clue about the meaning.",
+    "photo": "child following small wet footprints across a wooden floor"
+   }
+  ],
+  "implied": "\"I haven't got a clue\" means \"I have no idea at all\". It is informal, cheerful and very common.",
+  "colls": [
+   "not have a clue",
+   "give someone a clue",
+   "a useful clue",
+   "look for clues"
+  ],
+  "pattern": "a clue TO / ABOUT something; not have a clue + WHAT, HOW ...",
+  "trap": "\"I have no any clue\" → \"I haven't got a clue\".",
+  "ask": "What subject do you not have a clue about?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-over-my-head",
+  "word": "over my head",
+  "ipa": "/ˌəʊ.və maɪ ˈhed/",
+  "say": "oh-vuh my HED",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "too difficult for me",
+    "def": "Too hard or technical for someone to understand.",
+    "ur": "سمجھ سے باہر",
+    "ex": "The lecture was great, but half of it went over my head.",
+    "photo": "student staring blankly at a board covered with drawings of atoms"
+   }
+  ],
+  "implied": "It is honest and modest, and often makes people explain more simply. About a joke, it means you did not notice it.",
+  "colls": [
+   "go over my head",
+   "way over my head",
+   "go right over her head"
+  ],
+  "pattern": "go OVER someone's head; be over someone's head",
+  "trap": "\"It passed from above my head\" is Urdu in English words → \"It went over my head\".",
+  "ask": "What topic goes completely over your head?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-sink-in",
+  "word": "sink in",
+  "ipa": "/ˌsɪŋk ˈɪn/",
+  "say": "singk IN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "slowly become understood or real",
+    "def": "To be fully understood or felt after some time.",
+    "ur": "آہستہ آہستہ سمجھ میں آنا",
+    "ex": "I got the job, but it hasn't sunk in yet.",
+    "photo": "young woman sitting still with a phone in her lap and wide eyes"
+   }
+  ],
+  "implied": "Used for big news, good or bad. \"Let it sink in\" means give someone quiet time.",
+  "colls": [
+   "hasn't sunk in yet",
+   "let it sink in",
+   "take time to sink in",
+   "finally sink in"
+  ],
+  "pattern": "the news sinks in (no object); past: sank, sunk",
+  "trap": "\"I have not believed it yet\" → \"It hasn't sunk in yet\".",
+  "ask": "What news took a long time to sink in for you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-get-the-message",
+  "word": "get the message",
+  "ipa": "/ˌɡet ðə ˈmes.ɪdʒ/",
+  "say": "get thuh MES-ij",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "understand an indirect hint",
+    "def": "To understand what someone really wants, although they do not say it directly.",
+    "ur": "اشارہ سمجھ جانا",
+    "ex": "I yawned twice, and he finally got the message and left.",
+    "photo": "host yawning on a sofa while a guest stands up and takes his coat"
+   }
+  ],
+  "implied": "Useful in a culture of hints. British hosts rarely say \"Please go\"; they say \"Well, it's getting late...\".",
+  "colls": [
+   "get the message",
+   "finally got the message",
+   "I got the message",
+   "didn't get the message"
+  ],
+  "pattern": "get THE message",
+  "trap": "\"I got the message\" can also mean that a text arrived; the situation shows which one.",
+  "ask": "What hints do hosts use in your culture when they want guests to leave?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-plain-english",
+  "word": "plain English",
+  "ipa": "/ˌpleɪn ˈɪŋ.ɡlɪʃ/",
+  "say": "playn ING-glish",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "simple, clear language",
+    "def": "Clear and simple language without technical words.",
+    "ur": "آسان زبان، سادہ الفاظ",
+    "ex": "Could you tell me in plain English what's wrong with my knee?",
+    "photo": "doctor holding a plastic knee model and talking to a patient"
+   }
+  ],
+  "implied": "Asking for plain English is respected, even by native speakers, with doctors, lawyers and mechanics. It is not a sign of weak English.",
+  "colls": [
+   "in plain English",
+   "say it in plain English",
+   "written in plain English"
+  ],
+  "pattern": "IN plain English",
+  "trap": "\"Tell me in easy English\" sounds like a class → \"Could you say that in plain English?\"",
+  "ask": "Explain what your job or subject is in plain English.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-go-over",
+  "word": "go over",
+  "ipa": "/ˌɡəʊ ˈəʊ.və/",
+  "say": "goh OH-vuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "explain or check again from start to end",
+    "def": "To explain, read or check something carefully, often once more.",
+    "ur": "دوبارہ سمجھانا، دہرانا",
+    "ex": "Can we go over the plan once more before we leave?",
+    "photo": "two friends leaning over a paper map spread on a car bonnet"
+   }
+  ],
+  "implied": "Asking to \"go over it again\" is normal at work. It shows you want to get it right, not that you were asleep.",
+  "colls": [
+   "go over the plan",
+   "go over it again",
+   "go over the details",
+   "go over your notes"
+  ],
+  "pattern": "go over + noun; go over it WITH someone",
+  "trap": "\"Let's revise the plan\" in Britain means change or study it → \"Let's go over the plan\".",
+  "ask": "What do you go over in your head before an interview?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-have-no-idea",
+  "word": "have no idea",
+  "ipa": "/ˌhæv nəʊ aɪˈdɪə/",
+  "say": "hav noh eye-DEER",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "not know at all",
+    "def": "To not know anything about something.",
+    "ur": "بالکل معلوم نہ ہونا",
+    "ex": "I have no idea what this button does.",
+    "photo": "man holding a finger over a button on a strange old machine"
+   }
+  ],
+  "implied": "Stronger and friendlier than \"I don't know\". With a customer or boss, add help: \"I have no idea, but I'll find out.\"",
+  "colls": [
+   "have no idea why",
+   "have absolutely no idea",
+   "have no idea how",
+   "no idea, sorry"
+  ],
+  "pattern": "have no idea + WHAT, WHY, HOW ... (normal word order)",
+  "trap": "\"I have no idea what is he saying\" → \"I have no idea what he's saying\".",
+  "ask": "What do you have no idea how to do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-sorry-could-you-say-that-again",
+  "word": "Sorry, could you say that again?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone to repeat",
+    "def": "You ask politely to hear something one more time.",
+    "ur": "معاف کیجیے، دوبارہ کہیں گے؟",
+    "ex": "\"It's forty-two fifty.\" \"Sorry, could you say that again?\" \"Forty-two pounds fifty.\""
+   }
+  ],
+  "implied": "Safe with everyone. A quick \"Sorry?\" with a rising voice does the same job. \"What?\" alone sounds rough.",
+  "colls": [
+   "Sorry?",
+   "Pardon?",
+   "Come again?",
+   "What was that, sorry?"
+  ],
+  "pattern": "Could you say that again (, please)?",
+  "trap": "\"Again say please\" → \"Could you say that again?\"",
+  "ask": "Someone tells you their address too fast. Ask for it again politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-could-you-write-that-down-for-me",
+  "word": "Could you write that down for me?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for something in writing",
+    "def": "You ask someone to write a word, address or number.",
+    "ur": "کیا آپ یہ لکھ دیں گے؟",
+    "ex": "\"You need to go to Loughborough.\" \"Could you write that down for me?\" \"Sure, have you got a pen?\""
+   }
+  ],
+  "implied": "Excellent with place names and medicine, where one wrong sound matters. Offering your phone to type on is just as good.",
+  "colls": [
+   "Could you type it in here?",
+   "Can you text me the address?",
+   "Could you spell it, please?"
+  ],
+  "pattern": "write something down (FOR someone)",
+  "trap": "\"Write me it\" → \"Write it down for me\".",
+  "ask": "A doctor says the name of a medicine. Ask for it in writing.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-what-do-you-mean-by-that",
+  "word": "What do you mean by that?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the exact meaning",
+    "def": "You ask someone to explain a word or idea.",
+    "ur": "اس سے آپ کی کیا مراد ہے؟",
+    "ex": "\"It's a bit of a fixer-upper.\" \"What do you mean by that?\" \"It needs a lot of work.\""
+   }
+  ],
+  "implied": "Tone is everything: with a friendly voice it is a question; with a hard voice it is the start of a fight. Adding \"exactly\" or \"sorry\" softens it.",
+  "colls": [
+   "How do you mean?",
+   "Meaning what?",
+   "In what way?"
+  ],
+  "pattern": "What do you mean BY + noun / that?",
+  "trap": "\"What does you mean?\" / \"What is mean by this?\" → \"What does this mean?\" or \"What do you mean by this?\"",
+  "ask": "Your landlord says the rent is \"flexible\". Ask what they mean.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-so-just-to-check-were-meeting-at",
+  "word": "So, just to check, we're meeting at six?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "make sure you understood",
+    "def": "You repeat the plan in your own words to see if it is right.",
+    "ur": "یعنی چھ بجے مل رہے ہیں، ٹھیک؟",
+    "ex": "\"So, just to check, we're meeting at six?\" \"Half past six, actually.\""
+   }
+  ],
+  "implied": "Repeating back is a sign of care, not of weak English. Pilots and nurses are trained to do it.",
+  "colls": [
+   "So you mean ...?",
+   "Let me see if I've got this right.",
+   "Is that right?"
+  ],
+  "pattern": "So, just to check, + statement with a rising voice",
+  "trap": "\"Means we are meeting at six?\" → \"So we're meeting at six?\" \"Means\" cannot begin the question.",
+  "ask": "Check these with a friend: the time, the place and who is paying.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-sorry-youve-lost-me",
+  "word": "Sorry, you've lost me.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that you stopped understanding",
+    "def": "You tell a speaker that you cannot follow any more.",
+    "ur": "معاف کریں، میں سمجھ نہیں پایا",
+    "ex": "\"...and then you divide it by the monthly rate.\" \"Sorry, you've lost me. Can you go back a bit?\""
+   }
+  ],
+  "implied": "Friendly and common even between experts. It asks the speaker to go back, not to start again.",
+  "colls": [
+   "You lost me at the second step.",
+   "I'm a bit lost.",
+   "I'm not following."
+  ],
+  "pattern": "you've lost me (AT + point)",
+  "trap": "\"I have lost you\" on the phone means the line went dead. Here it is → \"You've lost me\".",
+  "ask": "A friend explains a card game too quickly. Stop them politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-is-that-one-three-or-three-oh",
+  "word": "Is that one-three or three-oh?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check a number you half heard",
+    "def": "You ask which of two similar numbers someone said.",
+    "ur": "تیرہ کہا یا تیس؟",
+    "ex": "\"It's on platform thirteen.\" \"Sorry, is that one-three or three-oh?\" \"One-three.\""
+   }
+  ],
+  "implied": "Thirteen and thirty, fifteen and fifty: even native speakers check these on the phone. Saying the digits one by one solves it.",
+  "colls": [
+   "One-five or five-oh?",
+   "Did you say fifteen or fifty?",
+   "Thirteen, as in one-three?"
+  ],
+  "pattern": "Is that A OR B?",
+  "trap": "The stress tells you: thirTEEN is strong at the end, THIRty at the start. Do not guess; ask.",
+  "ask": "Someone says the bill is \"sixteen pounds\". Check that it isn't sixty.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-whats-the-word-for-the-thing-you",
+  "word": "What's the word for the thing you open bottles with?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for a missing word",
+    "def": "You describe a thing because you do not know its name.",
+    "ur": "وہ چیز کیا کہلاتی ہے جس سے بوتل کھولتے ہیں؟",
+    "ex": "\"What's the word for the thing you open bottles with?\" \"A bottle opener!\""
+   }
+  ],
+  "implied": "Describing beats silence. \"Thing\", \"stuff\" and \"a kind of\" keep you talking until the word arrives; native speakers do this too.",
+  "colls": [
+   "What do you call it when ...?",
+   "It's a kind of ...",
+   "You know, the thing for ..."
+  ],
+  "pattern": "the word FOR + noun; the thing you + verb + WITH",
+  "trap": "\"What we say this in English?\" → \"What do you call this in English?\"",
+  "ask": "Describe a stapler, a plunger and a ladle without their names.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-do-you-know-what-i-mean",
+  "word": "Do you know what I mean?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check that someone follows you",
+    "def": "You ask if the listener understands your feeling or idea.",
+    "ur": "سمجھ رہے ہیں نا میری بات؟",
+    "ex": "\"It's not bad, just a bit boring. Do you know what I mean?\" \"Yeah, totally.\""
+   }
+  ],
+  "implied": "Speakers want a small \"Yeah\", not a real answer. \"Did you understand?\" sounds like a teacher testing you.",
+  "colls": [
+   "You know what I mean?",
+   "Does that make sense?",
+   "Are you with me?",
+   "If you see what I mean."
+  ],
+  "pattern": "Do you know what I mean?",
+  "trap": "\"Do you understand what I am saying?\" can sound angry → \"Do you know what I mean?\" or \"Does that make sense?\"",
+  "ask": "Describe a strange feeling and end with this question.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-not-understanding-oh-i-see-that-makes-sense-now",
+  "word": "Oh, I see. That makes sense now.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "show that you have understood",
+    "def": "You tell someone that their explanation worked.",
+    "ur": "اچھا، اب سمجھ آیا",
+    "ex": "\"The museum's closed because it's Monday.\" \"Oh, I see. That makes sense now.\""
+   }
+  ],
+  "implied": "Give this signal, because the speaker is waiting for it. Do not say it if you are still lost: polite pretending causes bigger problems.",
+  "colls": [
+   "Ah, right.",
+   "Got it.",
+   "Now I get it.",
+   "That explains it."
+  ],
+  "pattern": "that makes sense; it makes sense TO me",
+  "trap": "\"Now I am understanding\" → \"Now I understand\" or \"Now I get it\".",
+  "ask": "Someone explains why the bus is late. React in two ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

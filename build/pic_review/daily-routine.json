@@ -1,0 +1,119 @@
+{
+ "img/w/lf-daily-routine-routine_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-weekday_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-weekend_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-usually_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-daily-routine-leave-the-house_0.jpg": {
+  "v": "redo",
+  "prompt": "woman with a bag and coat stepping out of her front door and closing it behind her, full body"
+ },
+ "img/w/lf-daily-routine-commute_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-get-home_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-errand_0.jpg": {
+  "v": "redo",
+  "prompt": "woman putting a letter into a red post box while holding a shopping bag, side view, medium shot"
+ },
+ "img/w/lf-daily-routine-school-run_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-busy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-busy_1.jpg": {
+  "v": "redo",
+  "prompt": "crowded city shopping street packed with many people walking in both directions, seen from slightly above"
+ },
+ "img/w/lf-daily-routine-free-time_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-rush_0.jpg": {
+  "v": "redo",
+  "prompt": "man in a suit running fast along a street with a briefcase, tie flying, full body, side view"
+ },
+ "img/w/lf-daily-routine-running-late_0.jpg": {
+  "v": "redo",
+  "prompt": "worried man in a suit running and looking at his wrist watch, medium shot, city street"
+ },
+ "img/w/lf-daily-routine-in-time_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-daily-routine-get-ready_0.jpg": {
+  "v": "redo",
+  "prompt": "woman putting on lipstick in front of a bathroom mirror, dressed to go out, side view, medium shot"
+ },
+ "img/w/lf-daily-routine-get-dressed_0.jpg": {
+  "v": "redo",
+  "prompt": "small boy pulling a T-shirt down over his head in his bedroom, arms halfway in, front view"
+ },
+ "img/w/lf-daily-routine-have-a-break_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-wind-down_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-scroll-through_0.jpg": {
+  "v": "redo",
+  "prompt": "woman lying on a sofa moving her thumb on a smartphone held in one hand, face lit, side view"
+ },
+ "img/w/lf-daily-routine-have-an-early-night_0.jpg": {
+  "v": "redo",
+  "prompt": "woman in pyjamas in bed reaching to switch off a bedside lamp, window with evening sky behind"
+ },
+ "img/w/lf-daily-routine-work-out_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-go-for-a-walk_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-every-other-day_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-daily-routine-once-a-week_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-daily-routine-first-thing_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-daily-routine-habit_0.jpg": {
+  "v": "redo",
+  "prompt": "young woman nervously biting her fingernails, fingertips between her teeth, close-up portrait, plain background"
+ },
+ "img/w/lf-daily-routine-lazy_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-lazy_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-exhausted_0.jpg": {
+  "v": "redo",
+  "prompt": "exhausted nurse asleep on a chair with her head leaning back against a wall, eyes closed, medium shot"
+ },
+ "img/w/lf-daily-routine-productive_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling woman at a tidy desk beside a tall stack of finished folders, arms raised happily, medium shot"
+ },
+ "img/w/lf-daily-routine-juggle_0.jpg": {
+  "v": "redo",
+  "prompt": "juggler with both hands open and three coloured balls in the air above them, front view, plain background"
+ },
+ "img/w/lf-daily-routine-juggle_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-daily-routine-put-off_0.jpg": {
+  "v": "redo",
+  "prompt": "teenager on a sofa playing a video game with a controller, pile of unopened schoolbooks beside him"
+ },
+ "missing": []
+}

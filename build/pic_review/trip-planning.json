@@ -1,0 +1,132 @@
+{
+ "img/w/lf-trip-planning-trip_0.jpg": {
+  "v": "redo",
+  "prompt": "family packing suitcases into the open boot of a car outside their house, ready to travel, medium shot"
+ },
+ "img/w/lf-trip-planning-trip_1.jpg": {
+  "v": "redo",
+  "prompt": "man stumbling forward, his foot caught on a bag lying on the floor, arms out, full length side view"
+ },
+ "img/w/lf-trip-planning-journey_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-holiday_0.jpg": {
+  "v": "redo",
+  "prompt": "happy family sitting under a colourful beach umbrella beside a calm blue sea, buckets and towels, medium shot"
+ },
+ "img/w/lf-trip-planning-destination_0.jpg": {
+  "v": "redo",
+  "prompt": "traveller with a backpack standing on a hill looking at a town with a tall tower ahead, back view"
+ },
+ "img/w/lf-trip-planning-book_0.jpg": {
+  "v": "redo",
+  "prompt": "woman at a laptop holding a bank card in one hand, small suitcase beside her desk, medium shot"
+ },
+ "img/w/lf-trip-planning-book_1.jpg": {
+  "v": "redo",
+  "prompt": "one thick open book lying on a wooden table, pages spread, close-up, seen from above"
+ },
+ "img/w/lf-trip-planning-itinerary_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-travel-agent_0.jpg": {
+  "v": "redo",
+  "prompt": "travel agent at a desk with a globe and model aeroplane talking to a smiling couple, medium shot"
+ },
+ "img/w/lf-trip-planning-round-trip_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-visa_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-expire_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-travel-insurance_0.jpg": {
+  "v": "redo",
+  "prompt": "traveller with one leg in a white plaster cast sitting in a wheelchair, suitcase beside, airport hall"
+ },
+ "img/w/lf-trip-planning-pack_0.jpg": {
+  "v": "redo",
+  "prompt": "person folding shirts and placing them neatly in an open suitcase on a bed, medium shot"
+ },
+ "img/w/lf-trip-planning-pack_1.jpg": {
+  "v": "redo",
+  "prompt": "small pack of chewing gum sticks in plain silver foil, one stick pulled out, close-up on a table"
+ },
+ "img/w/lf-trip-planning-backpack_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-backpack_1.jpg": {
+  "v": "redo",
+  "prompt": "two happy young travellers with tall hiking backpacks walking along a mountain road, back view, sunny day"
+ },
+ "img/w/lf-trip-planning-sightseeing_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-tourist-attraction_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-high-season_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-budget_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-budget_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-exchange-rate_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-currency_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-souvenir_0.jpg": {
+  "v": "redo",
+  "prompt": "souvenir stall with small Eiffel Tower models, painted magnets, snow globes and carved wooden elephants, close-up"
+ },
+ "img/w/lf-trip-planning-local_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-local_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-nearby_0.jpg": {
+  "v": "redo",
+  "prompt": "small café with outdoor tables right next door to a hotel entrance on one street, front view"
+ },
+ "img/w/lf-trip-planning-nearby_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-guided-tour_0.jpg": {
+  "v": "redo",
+  "prompt": "tour guide raising one arm to point at an old castle while a group of tourists listens, medium shot"
+ },
+ "img/w/lf-trip-planning-cancel_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-trip-planning-refund_0.jpg": {
+  "v": "redo",
+  "prompt": "shopkeeper handing banknotes back to a customer across a shop counter, a returned jacket lying between them"
+ },
+ "img/w/lf-trip-planning-refund_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-in-advance_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-trip-planning-last-minute_0.jpg": {
+  "v": "redo",
+  "prompt": "woman running with an open suitcase, clothes hanging out, towards a train with open doors, side view"
+ },
+ "img/w/lf-trip-planning-go-abroad_0.jpg": {
+  "v": "redo",
+  "prompt": "young woman with suitcase hugging her parents goodbye outside airport glass doors, medium shot"
+ },
+ "img/w/lf-trip-planning-homesick_0.jpg": {
+  "v": "redo",
+  "prompt": "sad student sitting alone on a bed holding a framed family photograph, window behind, medium shot"
+ },
+ "missing": []
+}

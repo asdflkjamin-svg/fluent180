@@ -1,0 +1,134 @@
+{
+ "img/w/lf-sleep-go-to-bed_0.jpg": {
+  "v": "redo",
+  "prompt": "woman in pyjamas lifting the covers and getting into bed at night, bedside lamp on, side view, medium shot"
+ },
+ "img/w/lf-sleep-fall-asleep_0.jpg": {
+  "v": "redo",
+  "prompt": "man sitting on a sofa with his head dropping to one side, eyes closing, warm lamp light, medium shot"
+ },
+ "img/w/lf-sleep-asleep_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-asleep_1.jpg": {
+  "v": "redo",
+  "prompt": "man sitting on a sofa holding and rubbing his limp numb arm with the other hand, uncomfortable face"
+ },
+ "img/w/lf-sleep-sleepy_0.jpg": {
+  "v": "redo",
+  "prompt": "tired child in pyjamas rubbing one eye with a fist, half-closed eyes, holding a teddy bear, close-up"
+ },
+ "img/w/lf-sleep-sleepy_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-yawn_0.jpg": {
+  "v": "redo",
+  "prompt": "young woman yawning with mouth wide open, eyes closed, one hand near her mouth, plain background, close-up"
+ },
+ "img/w/lf-sleep-nap_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-nap_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-lie-down_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-lie-in_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling woman lying under white covers in bed, very bright midday sunlight through the window, relaxed, medium shot"
+ },
+ "img/w/lf-sleep-oversleep_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-wake-up_0.jpg": {
+  "v": "redo",
+  "prompt": "child sitting up in bed stretching both arms high with eyes just open, bright morning sunlight"
+ },
+ "img/w/lf-sleep-get-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-get-up_1.jpg": {
+  "v": "redo",
+  "prompt": "man standing up from a wooden chair, hands pushing on the armrests, half risen, side view, plain room"
+ },
+ "img/w/lf-sleep-alarm_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-alarm_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-snooze_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-snooze_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-mattress_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-duvet_0.jpg": {
+  "v": "redo",
+  "prompt": "thick puffy white duvet folded back on a neat double bed with two pillows, full view"
+ },
+ "img/w/lf-sleep-sheet_0.jpg": {
+  "v": "redo",
+  "prompt": "thin smooth plain white cotton sheet stretched flat over a mattress, one corner loose, no blankets, close-up"
+ },
+ "img/w/lf-sleep-sheet_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-pillowcase_0.jpg": {
+  "v": "redo",
+  "prompt": "white pillow half inside a pale blue cotton pillowcase, open end visible, lying on a bed, close-up"
+ },
+ "img/w/lf-sleep-bunk-bed_0.jpg": {
+  "v": "redo",
+  "prompt": "wooden bunk bed with one bed above the other and a ladder in a children's room, front view"
+ },
+ "img/w/lf-sleep-pyjamas_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling child standing in matching striped pyjamas, long-sleeved buttoned top and trousers, full body, bedroom"
+ },
+ "img/w/lf-sleep-snore_0.jpg": {
+  "v": "redo",
+  "prompt": "man asleep on his back snoring with mouth wide open, wife beside him covering her ears with a pillow"
+ },
+ "img/w/lf-sleep-dream_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-dream_1.jpg": {
+  "v": "redo",
+  "prompt": "small child wearing a toy pilot hat and goggles, arms spread like wings, looking up at the sky"
+ },
+ "img/w/lf-sleep-nightmare_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-nightmare_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-sleep-insomnia_0.jpg": {
+  "v": "redo",
+  "prompt": "woman lying awake in bed at night with wide open tired eyes staring at the ceiling, dim blue light"
+ },
+ "img/w/lf-sleep-toss-and-turn_0.jpg": {
+  "v": "redo",
+  "prompt": "frustrated man awake in bed, twisted in messy crumpled sheets, hand on forehead, seen from above"
+ },
+ "img/w/lf-sleep-light-sleeper_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-sleep-stay-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-early-riser_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-good-nights-sleep_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-sleep-spare-room_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

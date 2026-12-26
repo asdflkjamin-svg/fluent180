@@ -1,0 +1,162 @@
+{
+ "img/w/lf-restaurant-restaurant_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-eat-out_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-book_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling woman talking on a phone, pointing at an empty laid restaurant table beside her, medium shot"
+ },
+ "img/w/lf-restaurant-book_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-reservation_0.jpg": {
+  "v": "redo",
+  "prompt": "empty restaurant table laid for two with a small blank folded card standing in the centre, close-up"
+ },
+ "img/w/lf-restaurant-reservation_1.jpg": {
+  "v": "redo",
+  "prompt": "man with a raised eyebrow and hand on his chin, looking unsure, plain background, close-up portrait"
+ },
+ "img/w/lf-restaurant-waiter_0.jpg": {
+  "v": "redo",
+  "prompt": "waiter in white shirt and black apron carrying two plates of food towards a table, face visible, medium shot"
+ },
+ "img/w/lf-restaurant-menu_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-cuisine_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-dish_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-dish_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-chef_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-order_0.jpg": {
+  "v": "redo",
+  "prompt": "woman at a restaurant table speaking to a waiter who is writing on a small notepad, medium shot"
+ },
+ "img/w/lf-restaurant-order_1.jpg": {
+  "v": "redo",
+  "prompt": "waiter putting a plate with a burger in front of a waiting happy customer, medium shot"
+ },
+ "img/w/lf-restaurant-order_2.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-course_0.jpg": {
+  "v": "redo",
+  "prompt": "three plates in a row on a table: soup on the left, steak in the middle, cake on the right"
+ },
+ "img/w/lf-restaurant-course_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-starter_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-main-course_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-side-dish_0.jpg": {
+  "v": "redo",
+  "prompt": "small bowl of golden chips next to a large plate with a grilled steak, restaurant table, close-up"
+ },
+ "img/w/lf-restaurant-dessert_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-portion_0.jpg": {
+  "v": "redo",
+  "prompt": "one plate with a small neat single serving of rice, chicken and vegetables, close-up from above"
+ },
+ "img/w/lf-restaurant-vegetarian_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-vegetarian_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-vegan_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-allergy_0.jpg": {
+  "v": "redo",
+  "prompt": "woman with red itchy rash on her face and neck scratching her arm, close-up"
+ },
+ "img/w/lf-restaurant-rare_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-rare_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-medium_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-medium_1.jpg": {
+  "v": "redo",
+  "prompt": "three plain paper cups in a row, small, medium and large, on a white table, front view"
+ },
+ "img/w/lf-restaurant-well-done_0.jpg": {
+  "v": "redo",
+  "prompt": "thick steak cut open showing completely brown grey meat inside with no pink, close-up, white plate"
+ },
+ "img/w/lf-restaurant-well-done_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-special_0.jpg": {
+  "v": "redo",
+  "prompt": "waiter lifting a silver dome lid off a plate of grilled fish at a restaurant table, medium shot"
+ },
+ "img/w/lf-restaurant-special_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-buffet_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-fully-booked_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-bill_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-restaurant-bill_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-restaurant-service-charge_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-restaurant-tip_0.jpg": {
+  "v": "redo",
+  "prompt": "few coins and one banknote left on a small plate beside an empty coffee cup, close-up"
+ },
+ "img/w/lf-restaurant-tip_1.jpg": {
+  "v": "redo",
+  "prompt": "seated customer handing a banknote to a smiling waiter in a black apron, medium shot"
+ },
+ "img/w/lf-restaurant-tip_2.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-restaurant-split-the-bill_0.jpg": {
+  "v": "redo",
+  "prompt": "four friends at a restaurant table each putting banknotes into the middle, medium shot"
+ },
+ "img/w/lf-restaurant-treat_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-restaurant-treat_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-restaurant-send-back_0.jpg": {
+  "v": "redo",
+  "prompt": "unhappy customer pointing at the plate of food while the waiter takes it away, restaurant, medium shot"
+ },
+ "img/w/lf-restaurant-doggy-bag_0.jpg": {
+  "v": "redo",
+  "prompt": "leftover pizza slices in an open cardboard takeaway box on a restaurant table beside an empty plate, close-up"
+ },
+ "missing": []
+}

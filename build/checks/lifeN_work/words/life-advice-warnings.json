@@ -477,34 +477,35 @@
   "link": ""
  },
  {
-  "id": "lf-advice-warnings-warn",
-  "word": "warn",
-  "ipa": "/wɔːn/",
-  "say": "WORN",
+  "id": "lf-advice-warnings-take-a-risk",
+  "word": "take a risk",
+  "ipa": "/ˌteɪk ə ˈrɪsk/",
+  "say": "tayk uh RISK",
   "level": "B1",
   "register": "neutral",
-  "tone": "negative",
+  "tone": "neutral",
   "senses": [
    {
     "pos": "verb",
-    "kind": "literal",
-    "gloss": "tell someone about a danger",
-    "def": "To tell someone that something bad may happen so that they can be careful.",
-    "ur": "خبردار کرنا",
-    "ex": "They warned us not to swim there.",
-    "photo": "man on a beach waving his arms at swimmers near big waves"
+    "kind": "figurative",
+    "gloss": "do something that may go badly",
+    "def": "To do something although it may have a bad result.",
+    "ur": "خطرہ مول لینا",
+    "ex": "It's a cheap flight, but I wouldn't take the risk in winter.",
+    "photo": "traveller looking doubtfully at a small plane on a snowy runway"
    }
   ],
-  "implied": "Between friends, \"I'm warning you\" is anger. \"I should warn you...\" is kind: \"I should warn you, my cooking is terrible.\"",
+  "implied": "\"I wouldn't risk it\" is clear, friendly advice against something. In business talk, taking risks can be praise.",
   "colls": [
-   "warn someone about",
-   "warn someone not to",
-   "I warned you",
-   "I'm warning you"
+   "take a risk",
+   "take the risk",
+   "not worth the risk",
+   "a big risk",
+   "run the risk of"
   ],
-  "pattern": "warn someone ABOUT something; warn someone (NOT) TO do; warn THAT ...",
-  "trap": "\"He warned me to not go\" is heard, but better → \"He warned me not to go\". It sounds like \"worn\", with no \"a\" as in \"bar\".",
-  "ask": "What do people warn visitors about in your area?",
+  "pattern": "take a risk (BY -ing / ON something)",
+  "trap": "\"I took risk\" → \"I took a risk\". It needs \"a\" or \"the\".",
+  "ask": "What is the biggest risk you have ever taken?",
   "syn": [],
   "opp": [],
   "link": ""

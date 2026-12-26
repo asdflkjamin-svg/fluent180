@@ -1,0 +1,138 @@
+{
+ "img/w/lf-kitchen-saucepan_0.jpg": {
+  "v": "redo",
+  "prompt": "small deep steel saucepan with one long straight handle on a kitchen worktop, side view, close-up"
+ },
+ "img/w/lf-kitchen-frying-pan_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-pressure-cooker_0.jpg": {
+  "v": "redo",
+  "prompt": "stainless steel pressure cooker with locked lid, long black handles and a weight valve on top hissing steam, close-up"
+ },
+ "img/w/lf-kitchen-lid_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a round glass lid with a knob above a steaming cooking pot, close-up side view"
+ },
+ "img/w/lf-kitchen-handle_0.jpg": {
+  "v": "redo",
+  "prompt": "hand gripping the long wooden handle of a black frying pan, close-up, side view"
+ },
+ "img/w/lf-kitchen-handle_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-chopping-board_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-blunt_0.jpg": {
+  "v": "redo",
+  "prompt": "old knife with a dull rounded edge pressing and squashing a soft tomato without cutting it, close-up"
+ },
+ "img/w/lf-kitchen-blunt_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-kitchen-peeler_0.jpg": {
+  "v": "redo",
+  "prompt": "hand holding a Y-shaped metal vegetable peeler against a carrot, thin orange strips curling off, close-up"
+ },
+ "img/w/lf-kitchen-grater_0.jpg": {
+  "v": "redo",
+  "prompt": "standing metal box grater with a handle on top and many small sharp holes, grated cheese beside it"
+ },
+ "img/w/lf-kitchen-sieve_0.jpg": {
+  "v": "redo",
+  "prompt": "round fine mesh sieve with a handle held above a bowl, white flour falling through it, close-up"
+ },
+ "img/w/lf-kitchen-colander_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-rolling-pin_0.jpg": {
+  "v": "redo",
+  "prompt": "wooden rolling pin with two handles lying on a flat round sheet of dough, close-up from above"
+ },
+ "img/w/lf-kitchen-ladle_0.jpg": {
+  "v": "redo",
+  "prompt": "deep round metal ladle with a long handle full of soup held above a pot, close-up side view"
+ },
+ "img/w/lf-kitchen-spatula_0.jpg": {
+  "v": "redo",
+  "prompt": "flat black plastic spatula with a long handle sliding under a pancake in a frying pan, close-up"
+ },
+ "img/w/lf-kitchen-tongs_0.jpg": {
+  "v": "redo",
+  "prompt": "pair of long metal kitchen tongs gripping one piece of grilled chicken above a barbecue, close-up"
+ },
+ "img/w/lf-kitchen-measuring-jug_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-scales_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-scales_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-tin-opener_0.jpg": {
+  "v": "redo",
+  "prompt": "metal tin opener with a turning handle clamped on the rim of a plain unlabelled tin can, close-up"
+ },
+ "img/w/lf-kitchen-kettle_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-hob_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-oven_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-microwave_0.jpg": {
+  "v": "redo",
+  "prompt": "white microwave oven with its door open and a bowl of food on the glass plate inside, front view"
+ },
+ "img/w/lf-kitchen-microwave_1.jpg": {
+  "v": "redo",
+  "prompt": "hand putting a bowl of soup into an open microwave oven, close-up, kitchen worktop"
+ },
+ "img/w/lf-kitchen-fridge_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-sink_0.jpg": {
+  "v": "redo",
+  "prompt": "clean steel kitchen sink with a tap above and a few plates inside, view from above"
+ },
+ "img/w/lf-kitchen-sink_1.jpg": {
+  "v": "redo",
+  "prompt": "grey stone sinking down through clear water in a tall glass tank, bubbles rising above it, side view"
+ },
+ "img/w/lf-kitchen-worktop_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-drawer_0.jpg": {
+  "v": "redo",
+  "prompt": "open wooden kitchen drawer with forks, knives and spoons lying in separate compartments, view from above"
+ },
+ "img/w/lf-kitchen-tap_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-tap_1.jpg": {
+  "v": "redo",
+  "prompt": "finger lightly tapping a sleeping man's shoulder from behind, close-up, plain background"
+ },
+ "img/w/lf-kitchen-dishwasher_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-blender_0.jpg": {
+  "v": "redo",
+  "prompt": "electric blender with a tall jug, lid and visible blades, full of fruit pieces, on a worktop, front view"
+ },
+ "img/w/lf-kitchen-pestle-and-mortar_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-tea-towel_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-kitchen-cling-film_0.jpg": {
+  "v": "redo",
+  "prompt": "hands pulling clear plastic cling film from a roll over a bowl of food, close-up"
+ },
+ "missing": []
+}

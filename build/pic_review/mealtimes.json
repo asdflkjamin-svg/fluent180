@@ -1,0 +1,141 @@
+{
+ "img/w/lf-mealtimes-breakfast_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-lunch_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-dinner_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-snack_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-snack_1.jpg": {
+  "v": "redo",
+  "prompt": "woman at a desk eating a biscuit with one hand while working on a laptop, medium shot"
+ },
+ "img/w/lf-mealtimes-packed-lunch_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-starving_0.jpg": {
+  "v": "redo",
+  "prompt": "very hungry boy with open mouth holding a knife and fork before an empty plate, front view"
+ },
+ "img/w/lf-mealtimes-starving_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-peckish_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-full_0.jpg": {
+  "v": "redo",
+  "prompt": "satisfied man leaning back in his chair patting his stomach, clean empty plate in front, medium shot"
+ },
+ "img/w/lf-mealtimes-full_1.jpg": {
+  "v": "redo",
+  "prompt": "suitcase so full of clothes that it cannot close, clothes bulging out, close-up"
+ },
+ "img/w/lf-mealtimes-stuffed_0.jpg": {
+  "v": "redo",
+  "prompt": "man lying on a sofa holding his very swollen stomach, unbuttoned trousers, empty dishes on the table beside"
+ },
+ "img/w/lf-mealtimes-stuffed_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-appetite_0.jpg": {
+  "v": "redo",
+  "prompt": "hungry smiling man holding knife and fork, looking eagerly at a big plate of food, front view"
+ },
+ "img/w/lf-mealtimes-appetite_1.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-mealtimes-lay-the-table_0.jpg": {
+  "v": "redo",
+  "prompt": "child placing a fork beside a plate on a neatly set dining table with glasses, medium shot"
+ },
+ "img/w/lf-mealtimes-clear-the-table_0.jpg": {
+  "v": "redo",
+  "prompt": "woman carrying a stack of dirty plates away from a dining table with used glasses, medium shot, sharp"
+ },
+ "img/w/lf-mealtimes-cutlery_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-tablespoon_0.jpg": {
+  "v": "redo",
+  "prompt": "one large metal tablespoon filled with white sugar held level above a bowl, close-up side view"
+ },
+ "img/w/lf-mealtimes-helping_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-seconds_0.jpg": {
+  "v": "redo",
+  "prompt": "boy holding out his empty plate while grandmother serves him more rice from a pot, medium shot"
+ },
+ "img/w/lf-mealtimes-help-yourself_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-leftovers_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-heat-up_0.jpg": {
+  "v": "redo",
+  "prompt": "bowl of food steaming inside an open microwave oven, hand taking it out with a cloth, close-up"
+ },
+ "img/w/lf-mealtimes-bite_0.jpg": {
+  "v": "redo",
+  "prompt": "man taking a big bite of a sandwich, teeth in the bread, eyes on it, close-up side view"
+ },
+ "img/w/lf-mealtimes-bite_1.jpg": {
+  "v": "redo",
+  "prompt": "woman biting into a whole red apple with her teeth, close-up side view"
+ },
+ "img/w/lf-mealtimes-chew_0.jpg": {
+  "v": "redo",
+  "prompt": "man with closed lips and one bulging cheek chewing food, fork in hand, close-up portrait"
+ },
+ "img/w/lf-mealtimes-swallow_0.jpg": {
+  "v": "redo",
+  "prompt": "woman with head tilted back swallowing a pill with a glass of water, close-up side view"
+ },
+ "img/w/lf-mealtimes-choke_0.jpg": {
+  "v": "redo",
+  "prompt": "man choking at a dinner table, both hands gripping his throat, eyes wide with panic, front view"
+ },
+ "img/w/lf-mealtimes-picky-eater_0.jpg": {
+  "v": "redo",
+  "prompt": "small boy with crossed arms and turned head refusing a plate of broccoli, unhappy face, front view"
+ },
+ "img/w/lf-mealtimes-skip_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-mealtimes-skip_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-home-made_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-table-manners_0.jpg": {
+  "v": "redo",
+  "prompt": "family sitting straight at a dining table, using knives and forks politely, napkins on laps, medium shot"
+ },
+ "img/w/lf-mealtimes-do-the-washing-up_0.jpg": {
+  "v": "redo",
+  "prompt": "hands in rubber gloves washing a dirty plate with a sponge in a soapy kitchen sink, close-up"
+ },
+ "img/w/lf-mealtimes-guest_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-host_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-mealtimes-host_1.jpg": {
+  "v": "redo",
+  "prompt": "woman in a party dress welcoming guests at her open front door, balloons behind her, medium shot"
+ },
+ "img/w/lf-mealtimes-break-your-fast_0.jpg": {
+  "v": "redo",
+  "prompt": "Muslim family at a table at sunset eating dates and drinking water, plate of dates in front"
+ },
+ "missing": []
+}

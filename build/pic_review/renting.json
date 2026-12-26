@@ -1,0 +1,104 @@
+{
+ "img/w/lf-renting-rent_0.jpg": {
+  "v": "redo",
+  "prompt": "smiling young couple in an empty flat, woman holding up a new door key, cardboard boxes behind them"
+ },
+ "img/w/lf-renting-rent_1.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-to-let_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-renting-landlord_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-tenant_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-letting-agent_0.jpg": {
+  "v": "redo",
+  "prompt": "agent in a suit opening a front door and showing a young couple into an empty bright flat"
+ },
+ "img/w/lf-renting-viewing_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-contract_0.jpg": {
+  "v": "redo",
+  "prompt": "hand signing the bottom of a blank white document with a black pen on a desk, close-up, side view"
+ },
+ "img/w/lf-renting-notice_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-renting-notice_1.jpg": {
+  "v": "redo",
+  "prompt": "surprised woman pointing at a large dark damp stain on a white wall, side view, medium shot"
+ },
+ "img/w/lf-renting-move-in_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-move-out_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-move-house_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-pack-up_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-unpack_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-removal-van_0.jpg": {
+  "v": "redo",
+  "prompt": "two workers carrying a sofa into the open back of a large white removal van, side view"
+ },
+ "img/w/lf-renting-cardboard-box_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-studio-flat_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-furnished_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-flatmate_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-share_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-wear-and-tear_0.jpg": {
+  "v": "redo",
+  "prompt": "old armchair with worn faded fabric, threadbare arms and small holes from years of use, close-up"
+ },
+ "img/w/lf-renting-area_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-location_0.jpg": {
+  "v": "redo",
+  "prompt": "one big red map pin standing on a green model of streets and small houses, close-up"
+ },
+ "img/w/lf-renting-terraced-house_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-mortgage_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-inventory_0.jpg": {
+  "v": "redo",
+  "prompt": "woman with a clipboard and pen checking a lamp and chairs in a furnished living room, medium shot"
+ },
+ "img/w/lf-renting-reference_0.jpg": {
+  "v": "drop"
+ },
+ "img/w/lf-renting-evict_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-settle-in_0.jpg": {
+  "v": "keep"
+ },
+ "img/w/lf-renting-pet-friendly_0.jpg": {
+  "v": "keep"
+ },
+ "missing": []
+}

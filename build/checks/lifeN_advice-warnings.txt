@@ -110,13 +110,13 @@ t "You will be more better by train" → "You'd be better off taking the train".
 a Would you be better off living in a village or a city?
 o worse off
 
-# warn | /wɔːn/ | WORN | B1 | neutral | negative
-= verb | L | tell someone about a danger | To tell someone that something bad may happen so that they can be careful. | خبردار کرنا | They warned us not to swim there. | man on a beach waving his arms at swimmers near big waves
-i Between friends, "I'm warning you" is anger. "I should warn you..." is kind: "I should warn you, my cooking is terrible."
-c warn someone about; warn someone not to; I warned you; I'm warning you
-p warn someone ABOUT something; warn someone (NOT) TO do; warn THAT ...
-t "He warned me to not go" is heard, but better → "He warned me not to go". It sounds like "worn", with no "a" as in "bar".
-a What do people warn visitors about in your area?
+# take a risk | /ˌteɪk ə ˈrɪsk/ | tayk uh RISK | B1
+= verb | F | do something that may go badly | To do something although it may have a bad result. | خطرہ مول لینا | It's a cheap flight, but I wouldn't take the risk in winter. | traveller looking doubtfully at a small plane on a snowy runway
+i "I wouldn't risk it" is clear, friendly advice against something. In business talk, taking risks can be praise.
+c take a risk; take the risk; not worth the risk; a big risk; run the risk of
+p take a risk (BY -ing / ON something)
+t "I took risk" → "I took a risk". It needs "a" or "the".
+a What is the biggest risk you have ever taken?
 
 # warning | /ˈwɔː.nɪŋ/ | WOR-ning | B1 | neutral | negative
 = noun | L | words or sign about danger | Something that tells you that a danger or problem is coming. | انتباہ، خبردار کرنا | The dog bit him without any warning. | man jumping back from a barking dog behind a low gate
