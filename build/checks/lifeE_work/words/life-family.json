@@ -1,0 +1,1280 @@
+[
+ {
+  "id": "lf-family-relative",
+  "word": "relative",
+  "ipa": "/ˈrel.ə.tɪv/",
+  "say": "REL-uh-tiv",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "member of your family",
+    "def": "A person in your family, near or far.",
+    "ur": "رشتہ دار",
+    "ex": "We've got relatives in Birmingham and Toronto.",
+    "photo": "large family of all ages sitting together for a group photo"
+   }
+  ],
+  "implied": "In Britain \"family\" usually means parents and children, and \"relatives\" the rest. A visit of \"relatives\" there needs an invitation; people do not simply arrive.",
+  "colls": [
+   "a close relative",
+   "a distant relative",
+   "visit relatives",
+   "friends and relatives"
+  ],
+  "pattern": "a relative OF mine",
+  "trap": "\"He is my relation\" is old-fashioned → \"He's a relative of mine\" or \"We're related\".",
+  "ask": "How many of your relatives do you see every month?",
+  "syn": [
+   {
+    "w": "relation",
+    "diff": "the same, more old-fashioned"
+   },
+   {
+    "w": "family",
+    "diff": "the group: \"my family is\", or \"are\" in Britain"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-related",
+  "word": "related",
+  "ipa": "/rɪˈleɪ.tɪd/",
+  "say": "ri-LAY-tid",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "in the same family",
+    "def": "Belonging to the same family.",
+    "ur": "رشتے میں، آپس میں رشتہ دار",
+    "ex": "Are you two related? You've got the same smile.",
+    "photo": "two men with very similar faces laughing side by side"
+   }
+  ],
+  "implied": "\"Are you two related?\" is a friendly question, but asking it of a couple by mistake is an embarrassing classic.",
+  "colls": [
+   "closely related",
+   "distantly related",
+   "related by marriage",
+   "related to him"
+  ],
+  "pattern": "related TO somebody",
+  "trap": "\"He is in my relation\" → \"We're related\" or \"He's related to me\".",
+  "ask": "Are you related to anybody interesting?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-sibling",
+  "word": "sibling",
+  "ipa": "/ˈsɪb.lɪŋ/",
+  "say": "SIB-ling",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "brother or sister",
+    "def": "A brother or a sister.",
+    "ur": "بہن بھائی",
+    "ex": "Do you have any siblings?",
+    "photo": "three children of different ages playing together on a carpet"
+   }
+  ],
+  "implied": "Common in forms, articles and on first dates. At home people say \"brothers and sisters\".",
+  "colls": [
+   "younger siblings",
+   "an older sibling",
+   "sibling rivalry",
+   "have no siblings"
+  ],
+  "pattern": "have siblings",
+  "trap": "\"I have two real siblings\" → \"I have two brothers\" (or a brother and a sister). \"Cousin brother\" → \"cousin\". Never add \"real\".",
+  "ask": "What did you and your siblings fight about as children?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-only-child",
+  "word": "only child",
+  "ipa": "/ˌəʊn.li ˈtʃaɪld/",
+  "say": "ohn-lee CHYLD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "child with no brothers or sisters",
+    "def": "A person who has no brothers or sisters.",
+    "ur": "اکلوتا بچہ",
+    "ex": "I'm an only child, so I got all the attention.",
+    "photo": "one child sitting between two parents on a park bench"
+   }
+  ],
+  "implied": "Adults use it about themselves too: \"I'm an only child\" is fine at fifty. Common in Western cities, so nobody asks why.",
+  "colls": [
+   "be an only child",
+   "an only son",
+   "an only daughter"
+  ],
+  "pattern": "be AN only child",
+  "trap": "\"I am the single child\" → \"I'm an only child\". \"I am only one child\" is not right either.",
+  "ask": "What is good and bad about being an only child?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-twins",
+  "word": "twins",
+  "ipa": "/twɪnz/",
+  "say": "TWINZ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "two babies born together",
+    "def": "Two children born to the same mother at the same time.",
+    "ur": "جڑواں بچے",
+    "ex": "My cousin's just had twins.",
+    "photo": "two identical little girls in matching dresses holding hands"
+   }
+  ],
+  "implied": "Twins hear \"Which one are you?\" all their lives, so ask their names and learn one difference.",
+  "colls": [
+   "identical twins",
+   "have twins",
+   "a twin brother",
+   "twin girls",
+   "expecting twins"
+  ],
+  "pattern": "one twin, two twins; my twin sister",
+  "trap": "\"They are twin\" → \"They're twins\".",
+  "ask": "Do you know any twins? How do you tell them apart?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-cousin",
+  "word": "cousin",
+  "ipa": "/ˈkʌz.ən/",
+  "say": "KUZ-un",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "child of your aunt or uncle",
+    "def": "The son or daughter of your aunt or uncle.",
+    "ur": "کزن، چچا زاد، خالہ زاد",
+    "ex": "I grew up with my cousins next door.",
+    "photo": "group of teenage cousins laughing on a rooftop in evening light"
+   }
+  ],
+  "implied": "One word covers all of them, on both sides and of both sexes. Marriage between cousins is legal in Britain but surprises many people there, so choose who you tell it to.",
+  "colls": [
+   "a close cousin",
+   "a second cousin",
+   "a distant cousin",
+   "my cousin's wedding"
+  ],
+  "pattern": "my cousin; a cousin OF mine",
+  "trap": "\"Cousin brother\" and \"cousin sister\" are Pakistani English → \"my cousin\". To show the sex, use \"he\" or \"she\".",
+  "ask": "How many cousins do you have, and which one are you closest to?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-nephew",
+  "word": "nephew",
+  "ipa": "/ˈnef.juː/",
+  "say": "NEF-yoo",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "son of your brother or sister",
+    "def": "Your brother's or sister's son.",
+    "ur": "بھتیجا، بھانجا",
+    "ex": "My nephew calls me at six in the morning!",
+    "photo": "uncle playing football with a small boy in a garden"
+   }
+  ],
+  "implied": "English has one word where Urdu has two, so if it matters, say \"my sister's son\". The girl is a \"niece\".",
+  "colls": [
+   "my little nephew",
+   "nieces and nephews",
+   "a baby nephew"
+  ],
+  "pattern": "my nephew",
+  "trap": "\"My bhatija\" → \"my nephew\". The \"ph\" is F: NEF-yoo.",
+  "ask": "Do you have any nephews? What do you do together?",
+  "syn": [
+   {
+    "w": "niece",
+    "diff": "a daughter of your brother or sister"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-in-laws",
+  "word": "in-laws",
+  "ipa": "/ˈɪn.lɔːz/",
+  "say": "IN-lawz",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "parents of your husband or wife",
+    "def": "The parents and close family of your husband or wife.",
+    "ur": "سسرال والے",
+    "ex": "We're spending Eid with my in-laws.",
+    "photo": "young couple greeting older parents at a front door with a gift"
+   }
+  ],
+  "implied": "Jokes about the mother-in-law are old British humour; most people quite like theirs. In the West, couples normally live on their own, so \"I live with my in-laws\" will surprise people.",
+  "colls": [
+   "visit the in-laws",
+   "get on with your in-laws",
+   "mother-in-law",
+   "brother-in-law"
+  ],
+  "pattern": "plural: my in-laws are; one person: my father-in-law",
+  "trap": "\"My in-law's house\" is where they live → \"my in-laws' house\". Plural of mother-in-law: \"mothers-in-law\".",
+  "ask": "What makes someone get on well with their in-laws?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-extended-family",
+  "word": "extended family",
+  "ipa": "/ɪkˌsten.dɪd ˈfæm.əl.i/",
+  "say": "ik-sten-did FAM-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "grandparents, aunts, uncles and all",
+    "def": "Your family including grandparents, aunts, uncles and cousins.",
+    "ur": "وسیع خاندان",
+    "ex": "The whole extended family came to the airport.",
+    "photo": "grandparents, aunts and children eating together on a long floor cloth"
+   }
+  ],
+  "implied": "This is the English term to use when explaining Pakistani life. Most Western people live in a \"nuclear family\", only parents and children.",
+  "colls": [
+   "the whole extended family",
+   "live with your extended family",
+   "a large extended family"
+  ],
+  "pattern": "my extended family",
+  "trap": "\"We live in joint family system\" is not understood abroad → \"We live with my extended family\" or \"with my grandparents and uncles\".",
+  "ask": "Would you rather live with an extended family or in your own home? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-relationship",
+  "word": "relationship",
+  "ipa": "/rɪˈleɪ.ʃən.ʃɪp/",
+  "say": "ri-LAY-shun-ship",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "how two people get on",
+    "def": "The way two people or groups feel and behave towards each other.",
+    "ur": "تعلق، رشتہ",
+    "ex": "She has a great relationship with her stepmother.",
+    "photo": "mother and teenage daughter laughing together over tea"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "romantic connection",
+    "def": "A romantic connection between two people.",
+    "ur": "رومانوی تعلق",
+    "ex": "They've been in a relationship for three years.",
+    "photo": "couple walking hand in hand on a quiet beach"
+   }
+  ],
+  "implied": "Careful: \"I'm in a relationship\" with nothing more always means a romantic one.",
+  "colls": [
+   "a good relationship",
+   "a relationship with",
+   "in a relationship",
+   "a long-distance relationship",
+   "end a relationship"
+  ],
+  "pattern": "a relationship WITH somebody / BETWEEN two people",
+  "trap": "\"I have relationship with him\" (for a business or family friend) can be misunderstood → \"I know him well\" or \"We're close\".",
+  "ask": "Describe your relationship with your father or mother.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-close-knit",
+  "word": "close-knit",
+  "ipa": "/ˌkləʊsˈnɪt/",
+  "say": "klohss-NIT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "supporting each other a lot",
+    "def": "Of a family or group: caring a lot about each other and spending much time together.",
+    "ur": "آپس میں بہت جڑے ہوئے",
+    "ex": "We're a close-knit family; we eat together every night.",
+    "photo": "family of all ages cooking together in a small kitchen"
+   }
+  ],
+  "implied": "Warm and positive, and just what an IELTS examiner likes to hear in answer to questions about your family.",
+  "colls": [
+   "a close-knit family",
+   "a close-knit community",
+   "a close-knit team"
+  ],
+  "pattern": "a close-knit + group",
+  "trap": "\"Close\" here ends in an S sound, not Z. \"We are very attached family\" → \"We're a close-knit family\".",
+  "ask": "Is your family close-knit? What keeps it together?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-eldest",
+  "word": "eldest",
+  "ipa": "/ˈel.dɪst/",
+  "say": "EL-dist",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "oldest of the children",
+    "def": "Oldest of the brothers and sisters in a family.",
+    "ur": "سب سے بڑا (بہن بھائیوں میں)",
+    "ex": "I'm the eldest of five.",
+    "photo": "tall teenager standing behind four younger brothers and sisters"
+   }
+  ],
+  "implied": "Only for people in a family; \"oldest\" is right for everything. In Pakistan being the eldest means real duty, and it is worth explaining that when you say it.",
+  "colls": [
+   "the eldest son",
+   "the eldest daughter",
+   "the eldest of six",
+   "my eldest sister"
+  ],
+  "pattern": "the eldest OF + number",
+  "trap": "\"He is elder than me\" → \"He's older than me\". \"Elder\" goes only before a noun: \"my elder brother\".",
+  "ask": "Are you the eldest, a middle child or the youngest? How does it feel?",
+  "syn": [],
+  "opp": [
+   "youngest"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-family-grow-up",
+  "word": "grow up",
+  "ipa": "/ˌɡrəʊ ˈʌp/",
+  "say": "groh UP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become an adult",
+    "def": "To change from a child into an adult.",
+    "ur": "بڑا ہونا، پلنا بڑھنا",
+    "ex": "I grew up in a small town near Sialkot.",
+    "photo": "boy measuring his height against a pencil mark on a wall"
+   }
+  ],
+  "implied": "\"Where did you grow up?\" is a gentle, popular question. \"Oh, grow up!\" means \"Stop behaving like a child.\"",
+  "colls": [
+   "grow up in",
+   "grow up with",
+   "grow up fast",
+   "when I grow up"
+  ],
+  "pattern": "grow up (no object; past: grew up)",
+  "trap": "\"I grew up my children\" → \"I brought up my children\". Children grow up; parents bring them up.",
+  "ask": "Where did you grow up, and what was it like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-bring-up",
+  "word": "bring up",
+  "ipa": "/ˌbrɪŋ ˈʌp/",
+  "say": "bring UP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "look after a child until adult",
+    "def": "To look after a child and teach them how to behave until they grow up.",
+    "ur": "پرورش کرنا",
+    "ex": "Her grandmother brought her up.",
+    "photo": "grandmother reading with a small girl on her knee"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "begin to talk about",
+    "def": "To start talking about a subject.",
+    "ur": "ذکر چھیڑنا، بات اٹھانا",
+    "ex": "Don't bring up money at the dinner table.",
+    "photo": "man at a dinner table raising a hand as others look uneasy"
+   }
+  ],
+  "implied": "\"I was brought up to say thank you\" is a dignified way to speak about manners and values.",
+  "colls": [
+   "bring up children",
+   "well brought up",
+   "brought up in",
+   "bring up a subject"
+  ],
+  "pattern": "bring somebody up; be brought up IN + place / TO + verb",
+  "trap": "\"I was grown up by my aunt\" → \"I was brought up by my aunt\".",
+  "ask": "How were you brought up to treat guests?",
+  "syn": [
+   {
+    "w": "raise",
+    "diff": "the same, more American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-aunt",
+  "word": "aunt",
+  "ipa": "/ɑːnt/",
+  "say": "AHNT (US: ANT)",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sister of your parent, or uncle's wife",
+    "def": "The sister of your mother or father, or the wife of your uncle.",
+    "ur": "خالہ، پھوپھی، چچی، ممانی",
+    "ex": "My aunt always sends us mangoes from Multan.",
+    "photo": "cheerful middle-aged woman handing a basket of mangoes to her nieces"
+   }
+  ],
+  "implied": "One English word covers khala, phupho, chachi and mumani. \"Auntie\" is the warm form for your own aunt. Calling a woman you do not know \"Auntie\" is respectful in Pakistan, but in the West it tells her that she looks old.",
+  "colls": [
+   "my favourite aunt",
+   "an aunt on my mother's side",
+   "aunts and uncles",
+   "visit my aunt"
+  ],
+  "pattern": "my aunt; Aunt/Auntie + name (Auntie Sara)",
+  "trap": "\"Thank you, aunty\" to a shopkeeper or a friend's mother abroad → just \"Thank you\", or use the name she gives you.",
+  "ask": "Tell me about one of your aunts. What is she like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-on-my-mothers-side",
+  "word": "on my mother's side",
+  "ipa": "/ɒn maɪ ˈmʌð.əz saɪd/",
+  "say": "on my MUTH-uz side",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "from my mother's family",
+    "def": "Belonging to your mother's part of the family.",
+    "ur": "ننھیال کی طرف سے",
+    "ex": "My cousins on my mother's side all live in Quetta.",
+    "photo": "young woman surrounded by her mother's sisters and their children"
+   }
+  ],
+  "implied": "Because English has only one word for each kind of aunt, uncle and cousin, this short phrase does the job when the side matters. Most listeners do not need it, so add it only if it helps the story.",
+  "colls": [
+   "an uncle on my mother's side",
+   "on my father's side",
+   "relatives on both sides"
+  ],
+  "pattern": "a relative ON my mother's/father's side",
+  "trap": "\"My maternal uncle\" is correct but sounds like a legal paper → \"my uncle on my mother's side\" or \"my mum's brother\".",
+  "ask": "Which side of your family do you see more often?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-family-tree",
+  "word": "family tree",
+  "ipa": "/ˌfæm.əl.i ˈtriː/",
+  "say": "fam-lee TREE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "plan of family members",
+    "def": "A drawing that shows all the people in a family and how they are connected.",
+    "ur": "شجرۂ نسب",
+    "ex": "My uncle has drawn our family tree back to 1850.",
+    "photo": "grandfather and child looking at old family photographs on a table"
+   }
+  ],
+  "implied": "Tracing it is a popular hobby in Britain and America. Having yours in your head, as many families in South Asia do, impresses people.",
+  "colls": [
+   "draw a family tree",
+   "trace your family tree",
+   "our family tree goes back to"
+  ],
+  "pattern": "IN your family tree",
+  "trap": "\"Our shajra\" → \"our family tree\".",
+  "ask": "How far back does your family tree go?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-partner",
+  "word": "partner",
+  "ipa": "/ˈpɑːt.nə/",
+  "say": "PART-nuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "husband, wife, boyfriend or girlfriend",
+    "def": "The person you are married to or live with as a couple.",
+    "ur": "شریکِ حیات، ساتھی",
+    "ex": "You're welcome to bring your partner.",
+    "photo": "couple cooking dinner together in a small bright kitchen"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person you work or play with",
+    "def": "A person you do an activity or business with.",
+    "ur": "شراکت دار، ساتھی",
+    "ex": "Find a partner and practise the dialogue.",
+    "photo": "two students facing each other and practising a conversation"
+   }
+  ],
+  "implied": "A very common, careful word in Britain, because it says nothing about marriage or sex. Do not then ask \"So, are you married or not?\"",
+  "colls": [
+   "my partner",
+   "a business partner",
+   "a tennis partner",
+   "bring your partner"
+  ],
+  "pattern": "my partner; a partner IN + business",
+  "trap": "If you mean business, say so: \"my business partner\". \"My partner\" alone will sound like your husband or wife.",
+  "ask": "What makes someone a good life partner?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-divorced",
+  "word": "divorced",
+  "ipa": "/dɪˈvɔːst/",
+  "say": "di-VORST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "no longer married by law",
+    "def": "Having ended a marriage by law.",
+    "ur": "طلاق یافتہ",
+    "ex": "His parents are divorced, but they're still friends.",
+    "photo": "two people sitting apart at a table with papers between them"
+   }
+  ],
+  "implied": "In the West it is common and not shameful. \"I'm sorry to hear that\" is safe if it is recent; do not ask for the reason.",
+  "colls": [
+   "get divorced",
+   "a divorced woman",
+   "divorced parents",
+   "get a divorce"
+  ],
+  "pattern": "get divorced (FROM somebody)",
+  "trap": "\"He gave her divorce\" → \"They got divorced\" or \"He divorced her\". Say di-VORST, not \"die-vorst\".",
+  "ask": "How do families in your country react when a couple gets divorced?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-separated",
+  "word": "separated",
+  "ipa": "/ˈsep.ə.reɪ.tɪd/",
+  "say": "SEP-uh-ray-tid",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "married but not living together",
+    "def": "Still married, but living apart from your husband or wife.",
+    "ur": "علیحدہ رہنے والا (میاں بیوی)",
+    "ex": "They've been separated for a year.",
+    "photo": "man carrying a suitcase away from a house while a woman watches"
+   }
+  ],
+  "implied": "It often comes just before a divorce, but not always, so do not guess the end of the story.",
+  "colls": [
+   "legally separated",
+   "recently separated",
+   "separated from her husband"
+  ],
+  "pattern": "separated FROM somebody",
+  "trap": "\"They are living separate\" → \"They're separated\" or \"They're living apart\".",
+  "ask": "What helps children most when their parents are separated?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-widow",
+  "word": "widow",
+  "ipa": "/ˈwɪd.əʊ/",
+  "say": "WID-oh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "woman whose husband has died",
+    "def": "A woman whose husband has died and who has not married again.",
+    "ur": "بیوہ",
+    "ex": "My aunt was left a widow with four children.",
+    "photo": "older woman in black holding a framed picture and looking out"
+   }
+  ],
+  "implied": "A plain, respectful word. For a man it is \"widower\". In conversation, \"She lost her husband\" is gentler.",
+  "colls": [
+   "a young widow",
+   "left a widow",
+   "a rich widow"
+  ],
+  "pattern": "be a widow; be left a widow",
+  "trap": "\"Widow lady\" → \"a widow\". \"Her husband expired\" → \"Her husband died\" or \"passed away\". Milk expires, people do not.",
+  "ask": "What help do widows get from families and the state in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-single-parent",
+  "word": "single parent",
+  "ipa": "/ˌsɪŋ.ɡəl ˈpeə.rənt/",
+  "say": "sing-gul PAIR-unt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one parent alone with children",
+    "def": "A mother or father who brings up children without a partner.",
+    "ur": "اکیلی ماں یا اکیلا باپ",
+    "ex": "She raised three kids as a single parent.",
+    "photo": "mother walking two small children to school in morning light"
+   }
+  ],
+  "implied": "Very common in Britain and America, and usually said with respect. Do not ask where the other parent is.",
+  "colls": [
+   "a single parent",
+   "a single mother",
+   "a single dad",
+   "bring up kids as a single parent"
+  ],
+  "pattern": "be a single parent",
+  "trap": "\"She is alone with children\" → \"She's a single parent\" or \"a single mum\".",
+  "ask": "What is hardest about being a single parent?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-stepmother",
+  "word": "stepmother",
+  "ipa": "/ˈstepˌmʌð.ə/",
+  "say": "STEP-muth-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "father's new wife",
+    "def": "The woman who married your father but is not your own mother.",
+    "ur": "سوتیلی ماں",
+    "ex": "I get on really well with my stepmother.",
+    "photo": "woman and smiling teenage girl baking a cake together"
+   }
+  ],
+  "implied": "Fairy tales made stepmothers wicked, but many modern ones are loved, and children just use their first name.",
+  "colls": [
+   "a wicked stepmother",
+   "my stepmother",
+   "stepfather",
+   "stepchildren"
+  ],
+  "pattern": "my stepmother",
+  "trap": "A \"half-brother\" shares one parent with you; a \"stepbrother\" shares none. Urdu \"sautela\" covers both.",
+  "ask": "Why are stepmothers always bad in stories?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-get-together",
+  "word": "get-together",
+  "ipa": "/ˈɡet.təˌɡeð.ə/",
+  "say": "GET-tuh-geth-uh",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "friendly informal meeting",
+    "def": "A small, informal meeting of family or friends.",
+    "ur": "چھوٹی محفل، ملنا جلنا",
+    "ex": "We're having a little family get-together on Sunday.",
+    "photo": "relatives chatting and eating snacks in a garden at sunset"
+   }
+  ],
+  "implied": "\"Little\" and \"just a few people\" tell guests that they need no fancy clothes. Still bring something small.",
+  "colls": [
+   "a family get-together",
+   "a little get-together",
+   "have a get-together"
+  ],
+  "pattern": "have a get-together",
+  "trap": "\"We have a gathering of family\" is more formal → \"We're having a family get-together\". The verb is two words: \"get together\".",
+  "ask": "Describe the last family get-together you went to.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-take-care-of",
+  "word": "take care of",
+  "ipa": "/ˌteɪk ˈkeər əv/",
+  "say": "tayk KAIR uv",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "look after",
+    "def": "To give someone what they need and keep them safe.",
+    "ur": "خیال رکھنا، دیکھ بھال کرنا",
+    "ex": "In our culture, children take care of their old parents.",
+    "photo": "middle-aged son helping his elderly father put on a coat"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "deal with",
+    "def": "To deal with or pay for something.",
+    "ur": "نمٹانا، ذمہ لینا",
+    "ex": "Don't worry about the bill; I've taken care of it.",
+    "photo": "man quietly handing a card to a waiter at a family meal"
+   }
+  ],
+  "implied": "\"Take care!\" at the end of a chat is only a friendly goodbye. Many Western old people prefer care homes or living alone, and do not see that as being thrown away.",
+  "colls": [
+   "take care of my parents",
+   "take good care of",
+   "take care of yourself",
+   "take care of the bill"
+  ],
+  "pattern": "take care OF + person/thing",
+  "trap": "\"Take care to your mother\" → \"Take care OF your mother\".",
+  "ask": "How do families take care of old people in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-look-up-to",
+  "word": "look up to",
+  "ipa": "/lʊk ˈʌp tə/",
+  "say": "look UP tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "admire and respect",
+    "def": "To admire and respect someone.",
+    "ur": "عزت و احترام کرنا، مثالی سمجھنا",
+    "ex": "I've always looked up to my eldest sister.",
+    "photo": "small boy gazing in admiration at his older brother in uniform"
+   }
+  ],
+  "implied": "Mostly for older or more experienced people, and a lovely thing to be told.",
+  "colls": [
+   "look up to my father",
+   "someone to look up to",
+   "look up to a teacher"
+  ],
+  "pattern": "look up to + person (never split)",
+  "trap": "\"I look him up\" means that you search for him in a list or online! → \"I look up to him\".",
+  "ask": "Who do you look up to, and why?",
+  "syn": [],
+  "opp": [
+   "look down on"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-family-ancestor",
+  "word": "ancestor",
+  "ipa": "/ˈæn.ses.tə/",
+  "say": "AN-ses-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "family member from long ago",
+    "def": "A person in your family who lived a long time ago.",
+    "ur": "آباؤ اجداد، جدِ امجد",
+    "ex": "My ancestors came from Kashmir.",
+    "photo": "old black-and-white family photo of a stern group in old clothes"
+   }
+  ],
+  "implied": "Many people in Britain and America spend money on finding theirs, so your knowledge of your family's village may impress them.",
+  "colls": [
+   "my ancestors",
+   "a distant ancestor",
+   "ancestors from",
+   "trace your ancestors"
+  ],
+  "pattern": "usually plural: my ancestors",
+  "trap": "\"My forefathers\" sounds like a speech → \"my ancestors\" or \"my family originally came from...\".",
+  "ask": "What do you know about your ancestors?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-inherit",
+  "word": "inherit",
+  "ipa": "/ɪnˈher.ɪt/",
+  "say": "in-HERR-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "receive from someone who has died",
+    "def": "To receive money, land or things from someone who has died.",
+    "ur": "وراثت میں ملنا",
+    "ex": "He inherited a small house from his uncle.",
+    "photo": "young man standing at the gate of an old empty house"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "get from your parents by birth",
+    "def": "To be born with a quality that your parents have.",
+    "ur": "ماں باپ سے پانا",
+    "ex": "I've inherited my mum's terrible memory.",
+    "photo": "mother and son with the same curly red hair smiling"
+   }
+  ],
+  "implied": "Used as a light joke about good or bad qualities. About money, it is a private subject.",
+  "colls": [
+   "inherit a house",
+   "inherit money from",
+   "inherit my father's nose",
+   "inherit a problem"
+  ],
+  "pattern": "inherit something FROM somebody",
+  "trap": "\"I got it in inheritance\" → \"I inherited it\".",
+  "ask": "What have you inherited from your parents, good or bad?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-upbringing",
+  "word": "upbringing",
+  "ipa": "/ˈʌpˌbrɪŋ.ɪŋ/",
+  "say": "UP-bring-ing",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "way you were raised",
+    "def": "The way your parents or family looked after you and taught you.",
+    "ur": "تربیت، پرورش",
+    "ex": "He had a strict upbringing in a village.",
+    "photo": "father teaching a young son to serve water to guests"
+   }
+  ],
+  "implied": "Used to explain habits and values without blaming anyone: \"It's just my upbringing.\"",
+  "colls": [
+   "a strict upbringing",
+   "a happy upbringing",
+   "a religious upbringing",
+   "have an upbringing"
+  ],
+  "pattern": "have a(n) + adjective + upbringing",
+  "trap": "\"His training is not good\" (about manners) → \"He wasn't very well brought up\" — but this is rude to say in any language!",
+  "ask": "Did you have a strict or an easy upbringing?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-how-many-of-you-are-there",
+  "word": "How many of you are there?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about family size",
+    "def": "You ask how many people are in someone's family.",
+    "ur": "آپ لوگ کتنے بہن بھائی ہیں؟",
+    "ex": "\"How many of you are there?\" \"Six. Four boys and two girls.\" \"Wow, a big family!\""
+   }
+  ],
+  "implied": "A friendly question. \"Wow\" about a big family is surprise, not criticism, because two children is usual in Europe.",
+  "colls": [
+   "Do you have any brothers or sisters?",
+   "There are six of us.",
+   "I'm the middle one."
+  ],
+  "pattern": "There are + number + OF us.",
+  "trap": "\"We are six brothers and sisters\" leaves people counting → \"There are six of us\".",
+  "ask": "Answer for your own family.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-where-do-you-come-in-the-family",
+  "word": "Where do you come in the family?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask your place among siblings",
+    "def": "You ask if someone is the eldest, middle or youngest.",
+    "ur": "آپ کا کون سا نمبر ہے؟",
+    "ex": "\"Where do you come in the family?\" \"I'm the youngest. Spoilt, they say!\""
+   }
+  ],
+  "implied": "Good small talk, because everybody has something to say about it.",
+  "colls": [
+   "I'm the eldest.",
+   "I'm the baby of the family.",
+   "I'm stuck in the middle."
+  ],
+  "pattern": "Where do you come IN the family?",
+  "trap": "\"What is your number in brothers?\" → \"Where do you come in the family?\"",
+  "ask": "Say where you come in the family and what it was like.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-were-not-that-close",
+  "word": "We're not that close.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "we do not have a warm relationship",
+    "def": "You say politely that you do not see or trust a relative much.",
+    "ur": "ہم زیادہ قریب نہیں ہیں",
+    "ex": "\"Is your brother coming?\" \"I doubt it. We're not that close, to be honest.\""
+   }
+  ],
+  "implied": "Polite and careful: it says there is distance without telling the whole story. Good manners say: do not ask further.",
+  "colls": [
+   "We don't see much of each other.",
+   "We've never been close.",
+   "We get on really well."
+  ],
+  "pattern": "be close TO somebody",
+  "trap": "\"I have no relation with him\" sounds like a legal break → \"We're not that close\".",
+  "ask": "Who in your family are you closest to?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-you-look-just-like-your-mum",
+  "word": "You look just like your mum.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "comment on a family face",
+    "def": "You say that someone's face is very similar to their mother's.",
+    "ur": "آپ بالکل اپنی امی جیسے لگتے ہیں",
+    "ex": "\"You look just like your mum.\" \"Everyone says that. I've got Dad's nose, though.\""
+   }
+  ],
+  "implied": "Safe praise in most families, but remember that nobody wants to be told they look like their uncle with the big ears.",
+  "colls": [
+   "You've got your dad's eyes.",
+   "I can see the resemblance.",
+   "You two could be sisters!"
+  ],
+  "pattern": "look like + person",
+  "trap": "\"Your face is matching with your mother\" → \"You look just like your mum\".",
+  "ask": "Who do you look like in your family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-how-long-have-you-been-married",
+  "word": "How long have you been married?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about the length of a marriage",
+    "def": "You ask how many years someone has been married.",
+    "ur": "آپ کی شادی کو کتنا عرصہ ہوا؟",
+    "ex": "\"How long have you been married?\" \"Twenty years in May.\" \"Congratulations!\""
+   }
+  ],
+  "implied": "Fine once you know they are married. A big number gets a \"Wow, what's your secret?\"",
+  "colls": [
+   "How did you two meet?",
+   "Since 2015.",
+   "It'll be ten years in June."
+  ],
+  "pattern": "How long have you been + adjective? FOR/SINCE",
+  "trap": "\"Since how long you are married?\" → \"How long have you been married?\"",
+  "ask": "Ask an older couple three polite questions about their marriage.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-hes-like-a-brother-to-me",
+  "word": "He's like a brother to me.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "a very close friend",
+    "def": "You say that a friend is as close as family.",
+    "ur": "وہ میرے بھائی جیسا ہے",
+    "ex": "\"How do you two know each other?\" \"We grew up together. He's like a brother to me.\""
+   }
+  ],
+  "implied": "Explains the \"bhai\" idea in natural English. Calling strangers \"brother\" is less common in Britain, though many communities do it.",
+  "colls": [
+   "She's like family.",
+   "We grew up together.",
+   "I've known him for ever."
+  ],
+  "pattern": "be like a + relative + TO somebody",
+  "trap": "\"He is my brother\" when he is a friend will confuse people → \"He's like a brother to me\".",
+  "ask": "Who is \"like family\" to you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-family-comes-first",
+  "word": "Family comes first.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "family matters most",
+    "def": "You say that family is more important than anything else.",
+    "ur": "سب سے پہلے خاندان",
+    "ex": "\"You turned down the job?\" \"Mum's ill. Family comes first.\""
+   }
+  ],
+  "implied": "A respected reason for missing work or a party. It closes the discussion kindly.",
+  "colls": [
+   "Of course, family first.",
+   "Blood is thicker than water.",
+   "They need me at home."
+  ],
+  "pattern": "Family comes first.",
+  "trap": "\"First is family then others\" → \"Family comes first\".",
+  "ask": "Tell about a time when you put your family first.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-it-runs-in-the-family",
+  "word": "It runs in the family.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "many of us have it",
+    "def": "You say that a quality or illness is common in your family.",
+    "ur": "یہ ہمارے خاندان میں چلا آ رہا ہے",
+    "ex": "\"You're really tall!\" \"It runs in the family. My brothers are even taller.\""
+   }
+  ],
+  "implied": "Works for talents, noses, tempers and illnesses. It is a modest reply to a compliment.",
+  "colls": [
+   "It's in our genes.",
+   "We're all like that.",
+   "Bad eyesight runs in the family."
+  ],
+  "pattern": "something runs in the family",
+  "trap": "\"It is our family thing from generations\" → \"It runs in the family\".",
+  "ask": "What runs in your family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-family-say-hello-to-your-parents-for-me",
+  "word": "Say hello to your parents for me.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "send greetings through someone",
+    "def": "You ask someone to give your greetings to their family.",
+    "ur": "اپنے امی ابو کو میرا سلام کہنا",
+    "ex": "\"Right, I'm off. Say hello to your parents for me.\" \"I will. They'll be pleased.\""
+   }
+  ],
+  "implied": "The natural English for \"salaam kehna\". \"Give them my love\" is warmer, for people you know well.",
+  "colls": [
+   "Give my love to your mum.",
+   "Send my best to your family.",
+   "I'll pass it on."
+  ],
+  "pattern": "say hello TO somebody (FOR me)",
+  "trap": "\"Give my salam to your parents\" → \"Say hello to your parents for me\". \"Say my hello\" is wrong.",
+  "ask": "End a phone call with a friend and send greetings to their family.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

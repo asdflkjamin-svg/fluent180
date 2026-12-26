@@ -1,0 +1,1663 @@
+[
+ {
+  "id": "lf-sport-sport",
+  "word": "sport",
+  "ipa": "/spɔːt/",
+  "say": "SPORT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "physical games",
+    "def": "Games and activities such as cricket, football and running.",
+    "ur": "کھیل",
+    "ex": "Do you do any sport these days?",
+    "photo": "teenagers playing football on a grass field with coloured bibs"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "good-natured person",
+    "def": "A person who agrees to help or takes a joke cheerfully.",
+    "ur": "خوش دلی سے ساتھ دینے والا",
+    "ex": "Thanks for wearing the silly hat; you're a good sport.",
+    "photo": "smiling father wearing a paper crown while his children laugh"
+   }
+  ],
+  "implied": "\"Are you into sport?\" is a common way to look for a shared topic. If you are not, \"Not really, but my brother is\" keeps things friendly.",
+  "colls": [
+   "do sport",
+   "play sport",
+   "team sports",
+   "a good sport"
+  ],
+  "pattern": "do/play sport (British, uncountable); play sports (American)",
+  "trap": "\"I like to do games\" → \"I like playing sport\". \"Games\" alone often means video or board games.",
+  "ask": "What sport do you play or watch, and since when?",
+  "syn": [
+   {
+    "w": "game",
+    "diff": "one particular sport or match"
+   },
+   {
+    "w": "exercise",
+    "diff": "moving to stay healthy, without competing"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-match",
+  "word": "match",
+  "ipa": "/mætʃ/",
+  "say": "MATCH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sports contest",
+    "def": "A game between two players or teams.",
+    "ur": "میچ",
+    "ex": "Are you watching the match tonight?",
+    "photo": "two football teams playing under floodlights in front of a crowd"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "stick for making fire",
+    "def": "A small stick that makes fire when you rub it.",
+    "ur": "ماچس کی تیلی",
+    "ex": "Has anyone got a match for the candles?",
+    "photo": "hand striking a small wooden stick with a bright yellow flame"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go well together",
+    "def": "To be the same colour or style as something.",
+    "ur": "میل کھانا",
+    "ex": "That scarf matches your team's shirt.",
+    "photo": "supporter wearing a green scarf and a green shirt outside a stadium"
+   }
+  ],
+  "implied": "\"The match\" with no name means the one everybody is talking about. Offices and families plan around it.",
+  "colls": [
+   "watch the match",
+   "win a match",
+   "a football match",
+   "a cricket match"
+  ],
+  "pattern": "a match AGAINST/BETWEEN; watch the match",
+  "trap": "Americans say \"game\" for most sports: \"the baseball game\", not \"match\".",
+  "ask": "Tell me about the best match you have ever watched.",
+  "syn": [
+   {
+    "w": "fixture",
+    "diff": "a match that is planned for a certain date"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-team",
+  "word": "team",
+  "ipa": "/tiːm/",
+  "say": "TEEM",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "group playing together",
+    "def": "A group of people who play or work together.",
+    "ur": "ٹیم",
+    "ex": "Which team do you support?",
+    "photo": "players in matching shirts standing in a circle with arms on shoulders"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "join with someone",
+    "def": "To work together with somebody (team up).",
+    "ur": "مل کر کام کرنا",
+    "ex": "We teamed up with the neighbours to clean the park.",
+    "photo": "neighbours in gloves collecting rubbish together on a green park lawn"
+   }
+  ],
+  "implied": "In Britain the name of your football team tells people about your family and home town, so expect jokes when you answer.",
+  "colls": [
+   "support a team",
+   "the home team",
+   "the national team",
+   "team up with"
+  ],
+  "pattern": "be in a team (British) / on a team (American); the team is or are",
+  "trap": "\"I am in cricket team\" → \"I'm in the cricket team\".",
+  "ask": "What makes a team work well together?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-player",
+  "word": "player",
+  "ipa": "/ˈpleɪ.ə/",
+  "say": "PLAY-uh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who plays",
+    "def": "A person who plays a sport or game.",
+    "ur": "کھلاڑی",
+    "ex": "She's the best player in the side.",
+    "photo": "young woman in sports kit holding a hockey stick on a pitch"
+   }
+  ],
+  "implied": "A \"team player\" at work is a compliment. Calling a man \"a player\" in slang means that he has many girlfriends, so take care.",
+  "colls": [
+   "a cricket player",
+   "a key player",
+   "a promising young player",
+   "a team player"
+  ],
+  "pattern": "a + sport + player: a tennis player",
+  "trap": "\"Sportsman\" for a woman sounds odd: say \"player\" or \"athlete\".",
+  "ask": "Who is your favourite player, and what is special about them?",
+  "syn": [
+   {
+    "w": "athlete",
+    "diff": "in Britain mostly runners and jumpers, in America any sports person"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-captain",
+  "word": "captain",
+  "ipa": "/ˈkæp.tɪn/",
+  "say": "KAP-tin",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "leader of a team",
+    "def": "The player who leads a team.",
+    "ur": "کپتان",
+    "ex": "The captain won the toss and chose to bat.",
+    "photo": "two cricketers in blazers watching a coin in the air"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lead a team",
+    "def": "To be the captain of a team.",
+    "ur": "کپتانی کرنا",
+    "ex": "He captained the side for six years.",
+    "photo": "player with an armband pointing and calling to his teammates"
+   }
+  ],
+  "implied": "Fans argue about the captain more than anyone else. Use \"captain\" as a word of address only inside the team; \"skipper\" is the friendly form.",
+  "colls": [
+   "the team captain",
+   "captain the side",
+   "vice-captain",
+   "the former captain"
+  ],
+  "pattern": "captain OF + team",
+  "trap": "\"He did captaincy of the team\" → \"He captained the team\".",
+  "ask": "What makes a good captain: skill, calmness or courage?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-coach",
+  "word": "coach",
+  "ipa": "/kəʊtʃ/",
+  "say": "KOHCH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who trains players",
+    "def": "A person who trains a team or player.",
+    "ur": "کوچ، تربیت دینے والا",
+    "ex": "The coach wants us there by seven.",
+    "photo": "older man with a whistle talking to young players sitting on grass"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "train someone",
+    "def": "To teach a person or team a sport or skill.",
+    "ur": "تربیت دینا",
+    "ex": "She coaches the under-twelves on Saturdays.",
+    "photo": "woman showing a girl how to hold a tennis racket"
+   }
+  ],
+  "implied": "A coach is respected but usually called by first name in Britain. \"Sir\" sounds like school.",
+  "colls": [
+   "a football coach",
+   "the head coach",
+   "coach a team",
+   "a life coach"
+  ],
+  "pattern": "coach somebody IN/FOR + noun",
+  "trap": "\"Coaching centre\" for school lessons → \"tutoring\" or \"extra lessons\" abroad.",
+  "ask": "Describe a coach or teacher who pushed you to do better.",
+  "syn": [
+   {
+    "w": "trainer",
+    "diff": "helps with fitness"
+   },
+   {
+    "w": "manager",
+    "diff": "in British football, the person who picks the team"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-referee",
+  "word": "referee",
+  "ipa": "/ˌref.əˈriː/",
+  "say": "ref-uh-REE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who controls the game",
+    "def": "The person who makes sure that players follow the rules.",
+    "ur": "ریفری",
+    "ex": "The referee showed him a red card.",
+    "photo": "official in black holding up a red card to a football player"
+   }
+  ],
+  "implied": "Blaming the referee is the oldest excuse in sport, so \"I'm not blaming the ref, but ...\" always makes people smile.",
+  "colls": [
+   "blame the referee",
+   "the referee's decision",
+   "blow the whistle",
+   "shout at the referee"
+  ],
+  "pattern": "the referee (short: the ref)",
+  "trap": "Cricket and tennis have an \"umpire\", not a referee.",
+  "ask": "Should referees use video to check every decision?",
+  "syn": [
+   {
+    "w": "umpire",
+    "diff": "the same job in cricket, tennis and baseball"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-pitch",
+  "word": "pitch",
+  "ipa": "/pɪtʃ/",
+  "say": "PICH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "field for a game",
+    "def": "The area of ground where a match is played.",
+    "ur": "میدان؛ کرکٹ میں پچ",
+    "ex": "The fans ran onto the pitch at the end.",
+    "photo": "striped green football field with white lines and empty goals"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "talk to persuade",
+    "def": "A short talk that tries to sell an idea or product.",
+    "ur": "قائل کرنے کی مختصر تقریر",
+    "ex": "She gave a five-minute pitch to the investors.",
+    "photo": "young woman presenting confidently to three listeners at a table"
+   }
+  ],
+  "implied": "In cricket it means only the hard strip in the middle, and in football the whole field, so the sport decides the meaning.",
+  "colls": [
+   "a football pitch",
+   "on the pitch",
+   "a flat pitch",
+   "a sales pitch"
+  ],
+  "pattern": "ON the pitch",
+  "trap": "\"We played in the ground\" → \"on the pitch\". Americans say \"field\".",
+  "ask": "Is there a pitch near you where anyone can play?",
+  "syn": [
+   {
+    "w": "court",
+    "diff": "for tennis, basketball or badminton"
+   },
+   {
+    "w": "field",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-score",
+  "word": "score",
+  "ipa": "/skɔː/",
+  "say": "SKOR",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "points in a game",
+    "def": "The number of points or goals each side has.",
+    "ur": "اسکور",
+    "ex": "What's the score?",
+    "photo": "two friends leaning towards a television, tense, with snacks on the table"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "win a point or goal",
+    "def": "To get a point, goal or run.",
+    "ur": "گول یا رن بنانا",
+    "ex": "She scored in the last minute.",
+    "photo": "footballer sliding on her knees with arms wide after a goal"
+   }
+  ],
+  "implied": "Asking \"What's the score?\" is a safe way to start talking to strangers watching a match. In football, zero is \"nil\": two-nil.",
+  "colls": [
+   "the final score",
+   "keep score",
+   "score a goal",
+   "the score was two-all"
+  ],
+  "pattern": "score a goal/point/run; score AGAINST + team",
+  "trap": "\"Pakistan made 300 scores\" → \"Pakistan scored 300\" or \"made 300 runs\".",
+  "ask": "Describe a time when your team scored at the very last moment.",
+  "syn": [
+   {
+    "w": "result",
+    "diff": "how the match ended"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-goal",
+  "word": "goal",
+  "ipa": "/ɡəʊl/",
+  "say": "GOHL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "point in football",
+    "def": "A point you win when the ball goes into the net.",
+    "ur": "گول",
+    "ex": "What a goal! Did you see that?",
+    "photo": "football hitting the back of the net past a diving goalkeeper"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "aim",
+    "def": "Something that you want to achieve.",
+    "ur": "مقصد، ہدف",
+    "ex": "My goal is to run ten kilometres by June.",
+    "photo": "runner tying shoelaces at sunrise on an empty road"
+   }
+  ],
+  "implied": "Commentators and fans shout it long and loud. An \"own goal\" is a mistake that hurts your own side, also outside sport.",
+  "colls": [
+   "score a goal",
+   "an own goal",
+   "set a goal",
+   "achieve a goal"
+  ],
+  "pattern": "a goal FOR/AGAINST; the goal IS to + verb",
+  "trap": "\"He did a goal\" → \"He scored a goal\".",
+  "ask": "What is one goal you have set yourself this year?",
+  "syn": [
+   {
+    "w": "target",
+    "diff": "a number or level you want to reach"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-goalkeeper",
+  "word": "goalkeeper",
+  "ipa": "/ˈɡəʊlˌkiː.pə/",
+  "say": "GOHL-kee-puh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "player who guards the goal",
+    "def": "The player who stops the ball from going into the goal.",
+    "ur": "گول کیپر",
+    "ex": "The goalkeeper saved two penalties.",
+    "photo": "player with big gloves diving sideways to stop a ball"
+   }
+  ],
+  "implied": "Fans say \"keeper\" or \"goalie\". People half joke that you must be a little mad to want the job.",
+  "colls": [
+   "a brilliant goalkeeper",
+   "the goalkeeper saved it",
+   "reserve goalkeeper"
+  ],
+  "pattern": "the goalkeeper; play in goal",
+  "trap": "\"He stands on the goal\" → \"He plays in goal\" or \"He's the goalkeeper\".",
+  "ask": "Would you rather score goals or save them? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-penalty",
+  "word": "penalty",
+  "ipa": "/ˈpen.əl.ti/",
+  "say": "PEN-ul-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "free shot at goal",
+    "def": "A free kick at goal, given when the other side breaks a rule near it.",
+    "ur": "پینلٹی",
+    "ex": "They lost on penalties again.",
+    "photo": "footballer about to kick a ball with only the goalkeeper in front"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "punishment",
+    "def": "A punishment for breaking a rule or law.",
+    "ur": "سزا، جرمانہ",
+    "ex": "There's a penalty for paying late.",
+    "photo": "worried man reading a letter at a kitchen table with coins beside"
+   }
+  ],
+  "implied": "\"Losing on penalties\" is an English national sadness and a safe joke with English fans.",
+  "colls": [
+   "take a penalty",
+   "miss a penalty",
+   "win on penalties",
+   "a heavy penalty"
+  ],
+  "pattern": "a penalty FOR + noun/-ing",
+  "trap": "The stress is first: \"pe-NAL-ty\" → \"PEN-ul-tee\".",
+  "ask": "How would you feel if you had to take the last penalty?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-foul",
+  "word": "foul",
+  "ipa": "/faʊl/",
+  "say": "FOWL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "action against the rules",
+    "def": "An action in a game that breaks the rules, often hurting a player.",
+    "ur": "فاؤل",
+    "ex": "That was never a foul! He didn't touch him.",
+    "photo": "footballer falling over another player's outstretched leg on grass"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "break the rules against a player",
+    "def": "To do something in a game that is not allowed.",
+    "ur": "فاؤل کرنا",
+    "ex": "He was fouled just outside the box.",
+    "photo": "referee blowing a whistle beside a player holding his ankle"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "very unpleasant",
+    "def": "Dirty, bad-smelling or horrible.",
+    "ur": "بدبودار، گندا",
+    "ex": "There was a foul smell in the changing room.",
+    "photo": "man holding his nose beside an open old sports bag"
+   }
+  ],
+  "implied": "\"Foul play\" outside sport means that the police suspect a crime. \"Foul language\" is swearing.",
+  "colls": [
+   "commit a foul",
+   "a clear foul",
+   "a foul smell",
+   "foul language"
+  ],
+  "pattern": "a foul ON/BY + player",
+  "trap": "\"He did foul with me\" → \"He fouled me\".",
+  "ask": "What do you do when someone fouls you in a friendly game?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-cricket",
+  "word": "cricket",
+  "ipa": "/ˈkrɪk.ɪt/",
+  "say": "KRIK-it",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "game with bat, ball and wickets",
+    "def": "A game for two teams of eleven, with a bat, a ball and wickets.",
+    "ur": "کرکٹ",
+    "ex": "We used to play cricket in the street till dark.",
+    "photo": "boys playing in a narrow lane with a taped ball and bat"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "jumping insect",
+    "def": "A small brown insect that makes a loud noise at night.",
+    "ur": "جھینگر",
+    "ex": "I couldn't sleep for the crickets outside.",
+    "photo": "small brown insect with long legs sitting on a green leaf"
+   }
+  ],
+  "implied": "A quick way to make friends in Britain, Australia and South Asia, but most Americans and Europeans know nothing about it. \"It's just not cricket\" is an old phrase for unfair.",
+  "colls": [
+   "play cricket",
+   "a cricket bat",
+   "a cricket ground",
+   "test cricket"
+  ],
+  "pattern": "play cricket (no \"the\")",
+  "trap": "\"I play the cricket\" → \"I play cricket\". No article before sports.",
+  "ask": "Explain cricket to an American in four simple sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-bat",
+  "word": "bat",
+  "ipa": "/bæt/",
+  "say": "BAT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "stick for hitting a ball",
+    "def": "A wooden stick used to hit the ball in cricket or table tennis.",
+    "ur": "بلا",
+    "ex": "He got a new bat for his birthday.",
+    "photo": "boy holding a new wooden cricket bat in both hands proudly"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take your turn to hit",
+    "def": "To take a turn at hitting the ball.",
+    "ur": "بیٹنگ کرنا",
+    "ex": "We're batting first.",
+    "photo": "cricketer in pads and helmet playing a shot on green grass"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flying night animal",
+    "def": "A small animal like a mouse with wings, active at night.",
+    "ur": "چمگادڑ",
+    "ex": "A bat flew over the pitch as it got dark.",
+    "photo": "small dark winged animal flying across an evening sky"
+   }
+  ],
+  "implied": "\"Off your own bat\" means that you did it without being asked, and \"right off the bat\" is American for immediately.",
+  "colls": [
+   "a cricket bat",
+   "bat first",
+   "open the batting",
+   "a table-tennis bat"
+  ],
+  "pattern": "bat first/second; be in to bat",
+  "trap": "\"He did good batting\" → \"He batted well\". Tennis and badminton use a \"racket\", not a bat.",
+  "ask": "Would you rather bat or bowl? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-bowl",
+  "word": "bowl",
+  "ipa": "/bəʊl/",
+  "say": "BOHL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "throw the ball in cricket",
+    "def": "To throw the ball towards the person with the bat, with a straight arm.",
+    "ur": "گیند کرانا، بولنگ کرنا",
+    "ex": "Can you bowl spin?",
+    "photo": "cricketer with a high arm about to release a red ball"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "deep round dish",
+    "def": "A round, open dish for food.",
+    "ur": "پیالہ",
+    "ex": "Grab a bowl of nuts and sit down; they're starting.",
+    "photo": "round dish of mixed nuts on a low table before a sofa"
+   }
+  ],
+  "implied": "To be \"bowled over\" by something means to be delighted and surprised by it.",
+  "colls": [
+   "bowl an over",
+   "bowl fast",
+   "bowled out",
+   "a bowl of soup"
+  ],
+  "pattern": "bowl (the ball) TO somebody; be bowled BY somebody",
+  "trap": "\"Bowl\" rhymes with \"hole\", not with \"howl\". \"He balled well\" → \"He bowled well\".",
+  "ask": "Who is the best bowler you have seen, and what made them hard to face?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-out",
+  "word": "out",
+  "ipa": "/aʊt/",
+  "say": "OWT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "no longer batting",
+    "def": "In cricket: having lost your turn to bat.",
+    "ur": "آؤٹ",
+    "ex": "He was out for a duck.",
+    "photo": "cricketer walking off with a bat under his arm, head down"
+   },
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "not at home",
+    "def": "Away from home, often having fun.",
+    "ur": "باہر، گھر پر نہیں",
+    "ex": "She's out at the moment; try her mobile.",
+    "photo": "closed front door with an empty porch and one lamp on"
+   }
+  ],
+  "implied": "\"Out for a duck\" means out with no runs. Players appeal by shouting \"How's that?\", which sounds like \"Howzat?\".",
+  "colls": [
+   "be out",
+   "bowled out",
+   "caught out",
+   "all out for 150"
+  ],
+  "pattern": "be out (FOR + number of runs)",
+  "trap": "\"He got outed\" → \"He was out\" or \"He got out\". \"Outed\" means someone's private secret was made public.",
+  "ask": "How do you react when the umpire says you are out and you disagree?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-win",
+  "word": "win",
+  "ipa": "/wɪn/",
+  "say": "WIN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "be first or best",
+    "def": "To beat the others in a game or competition.",
+    "ur": "جیتنا",
+    "ex": "Who won last night?",
+    "photo": "team jumping and hugging round a silver cup in confetti"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "victory",
+    "def": "A time when you win a game.",
+    "ur": "جیت، فتح",
+    "ex": "That's their fifth win in a row.",
+    "photo": "runner crossing a finishing line first with both arms raised"
+   }
+  ],
+  "implied": "Good winners are quiet: \"We were a bit lucky\" is admired. Loud celebration in front of the losers looks rude in a friendly game.",
+  "colls": [
+   "win a match",
+   "win the cup",
+   "win by two goals",
+   "a narrow win"
+  ],
+  "pattern": "win something; win BY + number; NOT win a person",
+  "trap": "\"We won them\" → \"We beat them\". You win a match and beat a team.",
+  "ask": "What was the best thing you ever won?",
+  "syn": [],
+  "opp": [
+   "lose"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-beat",
+  "word": "beat",
+  "ipa": "/biːt/",
+  "say": "BEET",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "defeat",
+    "def": "To win against a person or team.",
+    "ur": "ہرانا، شکست دینا",
+    "ex": "They beat us four-one.",
+    "photo": "chess player smiling as an opponent tips over the king piece"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hit many times",
+    "def": "To hit a person or thing again and again.",
+    "ur": "مارنا، پیٹنا",
+    "ex": "She was beating the dust out of the rug.",
+    "photo": "woman hitting a hanging carpet with a stick in a yard"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rhythm",
+    "def": "The regular rhythm of music.",
+    "ur": "تال، دھن کی تھاپ",
+    "ex": "I love this song; it's got a great beat.",
+    "photo": "drummer's hands hitting a drum in warm stage light"
+   }
+  ],
+  "implied": "In sport it is not violent at all: \"We beat them easily\" is normal and friendly.",
+  "colls": [
+   "beat someone easily",
+   "beat the champions",
+   "beat a record",
+   "beat an egg"
+  ],
+  "pattern": "beat somebody AT + game; beat, beat, beaten",
+  "trap": "\"Pakistan won India\" → \"Pakistan beat India\". Say a long \"ee\", not \"bit\".",
+  "ask": "Which team do you most enjoy beating?",
+  "syn": [
+   {
+    "w": "defeat",
+    "diff": "more formal, used in the news"
+   },
+   {
+    "w": "thrash",
+    "diff": "beat by a lot, informal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-lose",
+  "word": "lose",
+  "ipa": "/luːz/",
+  "say": "LOOZ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "not win",
+    "def": "To fail to win a game.",
+    "ur": "ہارنا",
+    "ex": "We lost, but it was a great match.",
+    "photo": "football players sitting on the grass with heads in hands"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "not be able to find",
+    "def": "To no longer have something.",
+    "ur": "کھو دینا",
+    "ex": "I always lose my keys.",
+    "photo": "woman emptying a handbag onto a table, searching anxiously"
+   }
+  ],
+  "implied": "\"A bad loser\" gets angry when they lose, which is strongly disliked. \"Well played\" is the right thing to say to the winner.",
+  "colls": [
+   "lose a match",
+   "lose badly",
+   "lose by a goal",
+   "a bad loser"
+  ],
+  "pattern": "lose TO + team; lose BY + number",
+  "trap": "\"We lost from them\" → \"We lost to them\". \"Lose\" (LOOZ) is not \"loose\" (LOOSS).",
+  "ask": "How do you behave when you lose? Be honest.",
+  "syn": [],
+  "opp": [
+   "win"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-draw",
+  "word": "draw",
+  "ipa": "/drɔː/",
+  "say": "DROR",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "game with equal scores",
+    "def": "The result when both sides have the same score.",
+    "ur": "برابر میچ",
+    "ex": "It finished in a draw.",
+    "photo": "two tired football captains shaking hands on a muddy pitch"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "finish level",
+    "def": "To finish a game with the same score as the other side.",
+    "ur": "میچ برابر کرنا",
+    "ex": "We drew two-two with them.",
+    "photo": "players from both teams swapping shirts with shy smiles after a match"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a picture",
+    "def": "To make a picture with a pencil or pen.",
+    "ur": "تصویر بنانا",
+    "ex": "He drew the whole team from memory.",
+    "photo": "child's hand making a pencil picture of footballers on paper"
+   }
+  ],
+  "implied": "A draw is a small success for the weaker side and a disappointment for the stronger one.",
+  "colls": [
+   "end in a draw",
+   "a goalless draw",
+   "draw one-all",
+   "draw a picture"
+  ],
+  "pattern": "draw WITH/AGAINST; draw, drew, drawn",
+  "trap": "\"Match was equal\" → \"It was a draw\". Americans say \"tie\".",
+  "ask": "Is a draw a fair result, or should there always be a winner?",
+  "syn": [
+   {
+    "w": "tie",
+    "diff": "the American word; in cricket, exactly equal scores at the end"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-final",
+  "word": "final",
+  "ipa": "/ˈfaɪ.nəl/",
+  "say": "FY-nul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "last match of a competition",
+    "def": "The last game, which decides the winner.",
+    "ur": "فائنل",
+    "ex": "They're through to the final!",
+    "photo": "two teams lined up beside a gold cup on a stage"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "last",
+    "def": "Last, or not to be changed.",
+    "ur": "آخری، حتمی",
+    "ex": "That's my final answer.",
+    "photo": "runner on the last bend of a track with finish line ahead"
+   }
+  ],
+  "implied": "\"And that's final!\" ends an argument, usually by a parent. Said to an equal, it is rude.",
+  "colls": [
+   "reach the final",
+   "the World Cup final",
+   "the final score",
+   "a final decision"
+  ],
+  "pattern": "be in / get through to the final",
+  "trap": "\"They won the finals\" (one match) → \"They won the final\". Outside America the deciding match is singular.",
+  "ask": "Where did you watch the last big final, and who was with you?",
+  "syn": [
+   {
+    "w": "semi-final",
+    "diff": "the round before the final"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-league",
+  "word": "league",
+  "ipa": "/liːɡ/",
+  "say": "LEEG",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "group of teams that play each other",
+    "def": "A group of teams that play each other during a season.",
+    "ur": "لیگ",
+    "ex": "They're third in the league.",
+    "photo": "many small teams in different coloured shirts gathered on one big field"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "level of quality",
+    "def": "A level of ability or quality.",
+    "ur": "معیار، درجہ",
+    "ex": "Her cooking is in a different league.",
+    "photo": "elegant plated dish beside a plain bowl of instant noodles"
+   }
+  ],
+  "implied": "\"Out of my league\" means too good or too attractive for me; it is modest and a little sad.",
+  "colls": [
+   "the Premier League",
+   "top of the league",
+   "a league match",
+   "in a different league"
+  ],
+  "pattern": "in the league; top OF the league",
+  "trap": "\"Leeg\", with a long ee: not \"lee-ag\".",
+  "ask": "Do you follow a league? Who will win it this year?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-tournament",
+  "word": "tournament",
+  "ipa": "/ˈtʊə.nə.mənt/",
+  "say": "TOOR-nuh-munt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "competition with many matches",
+    "def": "A competition in which winners go on until one is left.",
+    "ur": "ٹورنامنٹ",
+    "ex": "We're organising a badminton tournament for charity.",
+    "photo": "several badminton games going on side by side in a sports hall"
+   }
+  ],
+  "implied": "It feels more serious than \"a few games\". Volunteering to organise one at college is a good way to meet people.",
+  "colls": [
+   "a tennis tournament",
+   "win a tournament",
+   "enter a tournament",
+   "knocked out of the tournament"
+  ],
+  "pattern": "in a tournament; get knocked out OF + tournament",
+  "trap": "\"Our team was out from the tournament\" → \"Our team was knocked out of the tournament\".",
+  "ask": "If you organised a tournament for your street, what would you play?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-support",
+  "word": "support",
+  "ipa": "/səˈpɔːt/",
+  "say": "suh-PORT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "want a team to win",
+    "def": "To like a team and want it to win.",
+    "ur": "حمایت کرنا، حامی ہونا",
+    "ex": "Who do you support?",
+    "photo": "fans with green scarves and painted faces cheering in the stands"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "help someone",
+    "def": "To help or encourage a person.",
+    "ur": "سہارا دینا، ساتھ دینا",
+    "ex": "My family supported me when I was out of work.",
+    "photo": "father with a hand on his adult son's shoulder on a sofa"
+   }
+  ],
+  "implied": "In Britain you should support a team for life; changing sides is a joke crime. Asking \"Who do you support?\" means football unless another sport is on.",
+  "colls": [
+   "support a team",
+   "support Liverpool",
+   "lifelong supporter",
+   "support each other"
+  ],
+  "pattern": "support + team (no preposition)",
+  "trap": "\"I am supporting to Lahore Qalandars\" → \"I support Lahore Qalandars\".",
+  "ask": "Which team do you support, and how did that start?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-fan",
+  "word": "fan",
+  "ipa": "/fæn/",
+  "say": "FAN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine that moves air",
+    "def": "A machine with turning blades that makes a room cooler.",
+    "ur": "پنکھا",
+    "ex": "Put the fan on, it's boiling in here.",
+    "photo": "white ceiling blades turning above a bed in a hot room"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "person who loves a team or star",
+    "def": "A person who likes a team, singer or actor very much.",
+    "ur": "مداح، پرستار",
+    "ex": "I'm a huge fan of his bowling.",
+    "photo": "young supporter waving a flag and shouting in a crowd"
+   }
+  ],
+  "implied": "\"I'm not a big fan of ...\" is a soft, polite way to say that you dislike something, from food to films.",
+  "colls": [
+   "a big fan",
+   "football fans",
+   "a fan club",
+   "not a fan of"
+  ],
+  "pattern": "a fan OF + person/thing",
+  "trap": "\"I am a die-hard fan from him\" → \"I'm a huge fan of his\".",
+  "ask": "Who or what are you a big fan of? Explain why.",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "From \"fanatic\": a person with extreme enthusiasm."
+ },
+ {
+  "id": "lf-sport-cheer",
+  "word": "cheer",
+  "ipa": "/tʃɪə/",
+  "say": "CHEER",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "shout with joy",
+    "def": "To shout to show that you are happy or want a team to win.",
+    "ur": "نعرے لگا کر حوصلہ بڑھانا",
+    "ex": "The whole street cheered when the last wicket fell.",
+    "photo": "crowd jumping up from their seats with open mouths and raised fists"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make happier (cheer up)",
+    "def": "To become or make someone happier.",
+    "ur": "خوش کرنا، دل بہلانا",
+    "ex": "Come on, cheer up, it's only a game!",
+    "photo": "girl putting an arm round a sad friend on a bench"
+   }
+  ],
+  "implied": "\"Cheer up!\" is friendly for a lost match but hurtful for real sorrow. \"Cheers\" in Britain means thanks.",
+  "colls": [
+   "cheer loudly",
+   "cheer for a team",
+   "cheer someone on",
+   "cheer up"
+  ],
+  "pattern": "cheer FOR somebody; cheer somebody ON; cheer (somebody) UP",
+  "trap": "\"Do cheering for us\" → \"Cheer us on!\" or \"Come and cheer for us!\"",
+  "ask": "Who came to cheer you on at school events?",
+  "syn": [],
+  "opp": [
+   "boo"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-train",
+  "word": "train",
+  "ipa": "/treɪn/",
+  "say": "TRAYN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "practise for a sport",
+    "def": "To exercise and practise to get better at a sport.",
+    "ur": "تربیت لینا، مشق کرنا",
+    "ex": "We train twice a week, rain or shine.",
+    "photo": "footballers running between orange cones in light rain at dusk"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "railway vehicle",
+    "def": "A line of connected carriages on rails.",
+    "ur": "ریل گاڑی",
+    "ex": "We took the train to the match.",
+    "photo": "fans in scarves stepping into a railway carriage at a station"
+   }
+  ],
+  "implied": "It suggests a regular plan with a purpose. For one casual game with friends, use \"play\" or \"practise\".",
+  "colls": [
+   "train hard",
+   "train for a race",
+   "training session",
+   "train three times a week"
+  ],
+  "pattern": "train FOR + event; train to be + job",
+  "trap": "\"I do practice daily of cricket\" → \"I train every day\" or \"I practise every day\".",
+  "ask": "If you trained for something for six months, what would it be?",
+  "syn": [
+   {
+    "w": "practise",
+    "diff": "repeat one skill to improve it"
+   },
+   {
+    "w": "work out",
+    "diff": "exercise for health"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-injury",
+  "word": "injury",
+  "ipa": "/ˈɪn.dʒər.i/",
+  "say": "IN-juh-ree",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "harm to the body",
+    "def": "Damage to the body, for example in sport or an accident.",
+    "ur": "چوٹ",
+    "ex": "She's out for three months with a knee injury.",
+    "photo": "physiotherapist bandaging a player's knee at the side of a field"
+   }
+  ],
+  "implied": "\"Out with an injury\" sounds professional; \"I hurt my knee\" is what ordinary people say about themselves.",
+  "colls": [
+   "a knee injury",
+   "a serious injury",
+   "pick up an injury",
+   "injury time"
+  ],
+  "pattern": "an injury TO + body part; be out WITH an injury",
+  "trap": "\"Wound\" is a cut from a weapon or operation: \"I got a wound in football\" → \"I got injured playing football\".",
+  "ask": "Have you ever had an injury from sport? What happened?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-row",
+  "word": "row",
+  "ipa": "/rəʊ/",
+  "say": "ROH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move a boat with oars",
+    "def": "To move a boat through water using long poles.",
+    "ur": "چپو چلانا",
+    "ex": "We rowed right across the lake.",
+    "photo": "two people pulling oars in a small boat on calm water"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "series without a break",
+    "def": "One after another, without a break (in a row).",
+    "ur": "لگاتار",
+    "ex": "They've won six matches in a row.",
+    "photo": "six gold medals lying side by side on a dark cloth"
+   }
+  ],
+  "implied": "\"In a row\" adds emphasis: three wins in a row means something is going on. The same spelling said \"ROW\" (as in cow) is a noisy quarrel in Britain.",
+  "colls": [
+   "row a boat",
+   "three in a row",
+   "for the third day in a row"
+  ],
+  "pattern": "number + noun + in a row",
+  "trap": "\"They won continuously five matches\" → \"They won five matches in a row\".",
+  "ask": "What have you done every day for a week in a row?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-fair",
+  "word": "fair",
+  "ipa": "/feə/",
+  "say": "FAIR",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "following the rules, equal",
+    "def": "Treating everybody in the same, right way.",
+    "ur": "منصفانہ",
+    "ex": "Come on, that's not fair, you had two turns!",
+    "photo": "two children sharing a cake cut exactly into equal halves"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "outdoor event with rides",
+    "def": "An event with rides, games and stalls.",
+    "ur": "میلہ",
+    "ex": "The fair's in town this weekend.",
+    "photo": "bright big wheel and stalls with crowds at night in a field"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "light in colour",
+    "def": "Of skin or hair: light.",
+    "ur": "گورا، ہلکے رنگ کا",
+    "ex": "The captain's the tall one with fair hair.",
+    "photo": "tall player with light blond hair laughing on a sports field"
+   }
+  ],
+  "implied": "\"Fair play\" and \"fair enough\" matter in British life. \"Fair enough\" means \"I accept your reason\", even if you do not fully agree.",
+  "colls": [
+   "a fair result",
+   "play fair",
+   "that's not fair",
+   "fair enough"
+  ],
+  "pattern": "be fair TO/ON somebody",
+  "trap": "Praising a person's \"fair complexion\" sounds racist to many people abroad. Avoid commenting on skin colour.",
+  "ask": "Describe a decision in sport that you thought was not fair.",
+  "syn": [],
+  "opp": [
+   "unfair"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-whos-playing",
+  "word": "Who's playing?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask which teams",
+    "def": "You ask which teams are in the match on TV.",
+    "ur": "کس کا میچ ہے؟",
+    "ex": "\"Who's playing?\" \"Pakistan and New Zealand. We need forty off thirty.\""
+   }
+  ],
+  "implied": "The best question when you walk into a room with a match on. It shows interest without pretending to know.",
+  "colls": [
+   "Who's winning?",
+   "What's the score?",
+   "Who are you supporting?"
+  ],
+  "pattern": "Who's playing? (Who is the subject: no \"do\")",
+  "trap": "\"Whose match is it?\" → \"Who's playing?\" or \"Who's on?\"",
+  "ask": "You walk in during a match. Ask three quick questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-did-you-see-the-match-last-night",
+  "word": "Did you see the match last night?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "start a chat about sport",
+    "def": "You open a conversation about last night's game.",
+    "ur": "کل رات کا میچ دیکھا؟",
+    "ex": "\"Did you see the match last night?\" \"Don't! I can't even talk about it.\""
+   }
+  ],
+  "implied": "A classic workplace opener. \"Don't!\" or \"Don't ask!\" is a humorous way to say that your team did badly.",
+  "colls": [
+   "What a match!",
+   "I only caught the end.",
+   "Don't tell me the score!"
+  ],
+  "pattern": "Did you see + the + event?",
+  "trap": "\"Have you seen the match yesterday?\" → \"Did you see the match yesterday?\" With a finished time use the past.",
+  "ask": "Tell a friend about a match you watched, in five sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-we-were-robbed",
+  "word": "We were robbed!",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say the result was unfair",
+    "def": "You complain that your side deserved to win.",
+    "ur": "ہمارے ساتھ زیادتی ہوئی!",
+    "ex": "\"Two-one? We were robbed!\" \"Oh, come on, you were lucky to get one.\""
+   }
+  ],
+  "implied": "A half-joking exaggeration among fans. Nobody took anything; the referee or luck gets the blame.",
+  "colls": [
+   "It was never a penalty!",
+   "The ref was blind.",
+   "We deserved a draw."
+  ],
+  "pattern": "be robbed (passive)",
+  "trap": "With the police, \"I was robbed\" is literal: someone took your things. Only the sports setting makes it a joke.",
+  "ask": "When did your team last get robbed? Complain about it!",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-fancy-a-game",
+  "word": "Fancy a game?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "invite someone to play",
+    "def": "You ask someone whether they would like to play.",
+    "ur": "ایک گیم ہو جائے؟",
+    "ex": "\"Fancy a game?\" \"Go on, then. But I'm rubbish at table tennis.\""
+   }
+  ],
+  "implied": "\"Go on, then\" means yes, with pretended reluctance. \"I'm rubbish at it\" is British modesty and may not be true at all.",
+  "colls": [
+   "Do you want to join in?",
+   "We're one short.",
+   "Are you any good?"
+  ],
+  "pattern": "(Do you) fancy a + noun / -ing?",
+  "trap": "\"Will you do one game with me?\" → \"Fancy a game?\" Americans say \"Want to play?\"",
+  "ask": "Invite a new colleague to play something with you after work.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-can-i-join-in",
+  "word": "Can I join in?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to play with others",
+    "def": "You ask a group if you may play with them.",
+    "ur": "کیا میں بھی کھیل سکتا ہوں؟",
+    "ex": "\"Can I join in?\" \"Course you can. You're on our side.\""
+   }
+  ],
+  "implied": "Direct and friendly; at a park game people nearly always say yes. Stand near and watch for a minute first.",
+  "colls": [
+   "Have you got room for one more?",
+   "Whose side am I on?",
+   "Shall I go in goal?"
+  ],
+  "pattern": "join in (something); join in WITH somebody",
+  "trap": "\"Can I also play with you people?\" → \"Can I join in?\" \"You people\" sounds hostile abroad.",
+  "ask": "You see people playing football in a park abroad. How do you get into the game?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-well-played",
+  "word": "Well played!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "praise after a game",
+    "def": "You congratulate someone on how they played.",
+    "ur": "بہت خوب کھیلے!",
+    "ex": "\"Well played! You were too good for me today.\" \"Thanks. You nearly had me, though.\""
+   }
+  ],
+  "implied": "Say it whether you won or lost, with a handshake. Outside sport it can be admiring or sarcastic about a clever move.",
+  "colls": [
+   "Good game!",
+   "Bad luck!",
+   "Congratulations!",
+   "Same time next week?"
+  ],
+  "pattern": "Well + past participle: Well done! Well played!",
+  "trap": "\"Good played\" → \"Well played\". Use the adverb.",
+  "ask": "You have just lost a close game. What do you say to the winner?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-bad-luck",
+  "word": "Bad luck!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "comfort someone who failed",
+    "def": "You show sympathy when someone just misses or loses.",
+    "ur": "قسمت نے ساتھ نہیں دیا!",
+    "ex": "\"Bad luck! You nearly had it.\" \"I know, it hit the post!\""
+   }
+  ],
+  "implied": "Kind, because it blames luck and not the player. \"Hard luck\" and \"unlucky!\" are used in the same way.",
+  "colls": [
+   "Unlucky!",
+   "Better luck next time.",
+   "So close!",
+   "Never mind."
+  ],
+  "pattern": "Bad luck! (no verb)",
+  "trap": "\"Bad luck to you\" would be a curse → just \"Bad luck!\"",
+  "ask": "A friend misses an easy goal. Say something kind.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-im-not-really-into-football",
+  "word": "I'm not really into football.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say you are not interested",
+    "def": "You say politely that a sport does not interest you.",
+    "ur": "مجھے فٹ بال میں خاص دلچسپی نہیں",
+    "ex": "\"Are you watching the final?\" \"I'm not really into football, but I'll come for the snacks.\""
+   }
+  ],
+  "implied": "\"Not really into\" is softer than \"I don't like\". Adding \"but ...\" shows that you still want to be with people.",
+  "colls": [
+   "It's not my thing.",
+   "I don't follow it.",
+   "I only watch the World Cup."
+  ],
+  "pattern": "be into + noun / -ing",
+  "trap": "\"I have no interest to football\" → \"I'm not really into football\" or \"I'm not interested in football\".",
+  "ask": "Which popular thing are you not really into? Say it politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-sport-how-long-have-you-been-playing",
+  "word": "How long have you been playing?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about experience",
+    "def": "You ask when someone started a sport or game.",
+    "ur": "آپ کتنے عرصے سے کھیل رہے ہیں؟",
+    "ex": "\"How long have you been playing?\" \"Since I was about six. My dad taught me.\""
+   }
+  ],
+  "implied": "A good compliment in disguise: it suggests that the person plays well.",
+  "colls": [
+   "Where did you learn?",
+   "Do you play for a club?",
+   "You're really good!"
+  ],
+  "pattern": "How long have you been + -ing? SINCE + start, FOR + period",
+  "trap": "\"Since how long are you playing?\" → \"How long have you been playing?\"",
+  "ask": "Answer the question about your own favourite activity.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

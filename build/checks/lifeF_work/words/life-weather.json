@@ -1,0 +1,1592 @@
+[
+ {
+  "id": "lf-weather-weather",
+  "word": "weather",
+  "ipa": "/ˈweð.ə/",
+  "say": "WETH-uh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sun, rain, wind and so on",
+    "def": "What it is like outside: hot, cold, wet, dry or windy.",
+    "ur": "موسم",
+    "ex": "The weather was awful, so we stayed in and watched a film.",
+    "photo": "dark rain clouds on one side and bright sunshine on the other over fields"
+   }
+  ],
+  "implied": "The safest topic in Britain. A comment about the weather is really an invitation to be friendly, not a request for information, so agree and add a little.",
+  "colls": [
+   "nice weather",
+   "awful weather",
+   "the weather forecast",
+   "weather permitting"
+  ],
+  "pattern": "uncountable: What's the weather like?; in this weather",
+  "trap": "\"What a nice weather!\" → \"What nice weather!\" Weather has no \"a\" and no plural.",
+  "ask": "What is the weather like today, and how does it change your plans?",
+  "syn": [
+   {
+    "w": "climate",
+    "diff": "the usual weather of a place over many years"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-forecast",
+  "word": "forecast",
+  "ipa": "/ˈfɔː.kɑːst/",
+  "say": "FOR-kahst",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "what the weather will be",
+    "def": "A report that says what weather is expected.",
+    "ur": "موسم کی پیش گوئی",
+    "ex": "The forecast says rain by four, so take a coat.",
+    "photo": "family looking at grey clouds from a window while holding coats and umbrellas"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "say what is likely to happen",
+    "def": "To say what you expect in the future, using facts you have now.",
+    "ur": "پیش گوئی کرنا، اندازہ لگانا",
+    "ex": "The company has forecast a drop in sales next year.",
+    "photo": "businesswoman pointing at a falling line on a plain chart in an office"
+   }
+  ],
+  "implied": "People quote the forecast but joke that it is always wrong. \"According to the forecast\" keeps the blame off you if the picnic gets wet.",
+  "colls": [
+   "check the forecast",
+   "the weather forecast",
+   "forecast rain",
+   "a five-day forecast"
+  ],
+  "pattern": "the forecast says/is for + noun; forecast (past: forecast)",
+  "trap": "\"Weather department told rain\" → \"The forecast says it's going to rain\" or \"Rain is forecast\".",
+  "ask": "Do you check the forecast before you go out? Has it ever let you down?",
+  "syn": [
+   {
+    "w": "prediction",
+    "diff": "any statement about the future, not only weather"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-temperature",
+  "word": "temperature",
+  "ipa": "/ˈtem.prə.tʃə/",
+  "say": "TEM-pruh-chuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "how hot or cold it is",
+    "def": "How hot or cold a place or thing is, measured in degrees.",
+    "ur": "درجہ حرارت",
+    "ex": "The temperature dropped to two degrees last night.",
+    "photo": "outdoor thermometer on a wooden post covered with frost on a winter morning"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fever",
+    "def": "A body heat that is higher than normal because you are ill.",
+    "ur": "بخار",
+    "ex": "He's got a temperature, so he's staying off school.",
+    "photo": "mother feeling the forehead of a child lying in bed under a blanket"
+   }
+  ],
+  "implied": "Britain and Pakistan use Celsius, America uses Fahrenheit: an American who says \"It's in the eighties\" means a warm day, about 28 degrees.",
+  "colls": [
+   "the temperature drops",
+   "the temperature rises",
+   "high temperatures",
+   "have a temperature"
+  ],
+  "pattern": "a temperature of 30 degrees; have a temperature = have a fever",
+  "trap": "\"Today temperature is 40 degree\" → \"It's 40 degrees today\". Use \"it\" and the plural \"degrees\".",
+  "ask": "What temperature do you find most comfortable, and why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-sunny",
+  "word": "sunny",
+  "ipa": "/ˈsʌn.i/",
+  "say": "SUN-ee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with a lot of sunshine",
+    "def": "Bright because the sun is shining.",
+    "ur": "دھوپ والا، چمکیلا",
+    "ex": "It's lovely and sunny; let's eat outside.",
+    "photo": "people relaxing on park grass under a clear blue sky and bright sun"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "cheerful",
+    "def": "Happy and friendly by nature.",
+    "ur": "خوش مزاج، ہنس مکھ",
+    "ex": "She's got such a sunny personality that everyone likes her.",
+    "photo": "young woman laughing warmly with friends around an outdoor table"
+   }
+  ],
+  "implied": "In Britain \"sunny\" is always good news and people rush outdoors. Someone from a very hot country may prefer clouds, which is a fun thing to say in small talk.",
+  "colls": [
+   "a sunny day",
+   "warm and sunny",
+   "sunny spells",
+   "a sunny personality"
+  ],
+  "pattern": "It's sunny; sunny + noun",
+  "trap": "\"Today is sun\" → \"It's sunny today\". \"There is too much sunlight\" → \"The sun's really strong\".",
+  "ask": "What do you like doing on a sunny day in winter?",
+  "syn": [],
+  "opp": [
+   "cloudy",
+   "overcast"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-overcast",
+  "word": "overcast",
+  "ipa": "/ˈəʊ.və.kɑːst/",
+  "say": "OH-vuh-kahst",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "covered with cloud",
+    "def": "Grey, with the whole sky covered by cloud.",
+    "ur": "ابر آلود",
+    "ex": "It was overcast all morning, but it never actually rained.",
+    "photo": "flat grey sky covering a quiet seaside town with no sun visible"
+   }
+  ],
+  "implied": "It describes a dull, flat sky and usually a slightly flat mood. It does not mean that rain is certain.",
+  "colls": [
+   "an overcast sky",
+   "an overcast day",
+   "grey and overcast",
+   "stay overcast"
+  ],
+  "pattern": "It's overcast; an overcast + noun",
+  "trap": "\"Weather is cloudy cloudy\" → \"It's a bit overcast\". English does not repeat adjectives as Urdu does.",
+  "ask": "Do you like overcast days, or do they make you feel low?",
+  "syn": [
+   {
+    "w": "cloudy",
+    "diff": "has clouds, but there may be blue sky between them"
+   },
+   {
+    "w": "dull",
+    "diff": "grey and not bright, said with disappointment"
+   }
+  ],
+  "opp": [
+   "clear"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-drizzle",
+  "word": "drizzle",
+  "ipa": "/ˈdrɪz.əl/",
+  "say": "DRIZ-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "very light rain",
+    "def": "Light rain in tiny drops.",
+    "ur": "بوندا باندی، پھوار",
+    "ex": "It's only drizzle; you won't need an umbrella.",
+    "photo": "tiny raindrops on a coat sleeve with a grey misty street behind"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "rain very lightly",
+    "def": "To rain in tiny drops.",
+    "ur": "ہلکی بارش ہونا",
+    "ex": "It started to drizzle just as we lit the barbecue.",
+    "photo": "people at a garden barbecue looking up as fine rain begins falling"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "pour a thin line of liquid",
+    "def": "To pour a small, thin line of oil or sauce over food.",
+    "ur": "ہلکا ہلکا چھڑکنا",
+    "ex": "Drizzle some olive oil over the salad.",
+    "photo": "hand pouring a thin stream of olive oil over a green salad"
+   }
+  ],
+  "implied": "\"Only a bit of drizzle\" is British understatement: people carry on as normal. In Pakistan light rain is a treat; in Britain it is a small grumble.",
+  "colls": [
+   "light drizzle",
+   "a bit of drizzle",
+   "it's drizzling",
+   "drizzle with olive oil"
+  ],
+  "pattern": "It's drizzling (always \"it\"); drizzle something OVER something",
+  "trap": "\"Rain is coming slowly slowly\" → \"It's drizzling\".",
+  "ask": "What do people in your city do when it starts to drizzle?",
+  "syn": [
+   {
+    "w": "shower",
+    "diff": "a short fall of rain that soon stops"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-pour",
+  "word": "pour",
+  "ipa": "/pɔː/",
+  "say": "POR",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "rain very hard",
+    "def": "To rain heavily.",
+    "ur": "موسلا دھار بارش ہونا",
+    "ex": "Don't go now, it's pouring out there.",
+    "photo": "heavy rain bouncing off a dark street while people run for shelter"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make liquid flow",
+    "def": "To make a liquid flow out of a container.",
+    "ur": "انڈیلنا",
+    "ex": "Shall I pour the tea while we wait for the rain to stop?",
+    "photo": "hand tilting a white teapot and filling a cup on a table"
+   }
+  ],
+  "implied": "\"It's pouring\" is what people really say. \"It's raining cats and dogs\" is known by everyone but sounds like an old textbook.",
+  "colls": [
+   "it's pouring",
+   "pouring with rain",
+   "pour down",
+   "pour the tea"
+  ],
+  "pattern": "It's pouring (with rain) (American: pouring rain)",
+  "trap": "\"Heavy rain is happening\" → \"It's pouring\" or \"It's raining really hard\".",
+  "ask": "What happens to the roads near you when it pours?",
+  "syn": [
+   {
+    "w": "bucket down",
+    "diff": "the same, more informal and very British"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-soaked",
+  "word": "soaked",
+  "ipa": "/səʊkt/",
+  "say": "SOHKT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "completely wet",
+    "def": "Very wet right through your clothes.",
+    "ur": "بالکل بھیگا ہوا",
+    "ex": "I forgot my umbrella and got absolutely soaked.",
+    "photo": "man with dripping hair and wet shirt standing in a doorway"
+   }
+  ],
+  "implied": "It asks for sympathy or a laugh. Pair it with \"absolutely\" or \"completely\", because \"very soaked\" sounds wrong.",
+  "colls": [
+   "get soaked",
+   "absolutely soaked",
+   "soaked through",
+   "soaked to the skin"
+  ],
+  "pattern": "get/be soaked",
+  "trap": "\"I became full wet\" → \"I got soaked\".",
+  "ask": "When did you last get soaked in the rain, and what did you do afterwards?",
+  "syn": [
+   {
+    "w": "drenched",
+    "diff": "the same, slightly stronger"
+   }
+  ],
+  "opp": [
+   "bone dry"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-puddle",
+  "word": "puddle",
+  "ipa": "/ˈpʌd.əl/",
+  "say": "PUD-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small pool of rain",
+    "def": "A small pool of water on the ground after rain.",
+    "ur": "بارش کا جمع پانی، چھوٹا سا جوہڑ",
+    "ex": "A car went through a puddle and splashed my trousers.",
+    "photo": "child in red boots jumping into a rain puddle on a path"
+   }
+  ],
+  "implied": "A puddle is small enough to step over. For water covering a whole street, say the road is flooded.",
+  "colls": [
+   "step in a puddle",
+   "a muddy puddle",
+   "jump in puddles",
+   "splash through a puddle"
+  ],
+  "pattern": "step IN a puddle; a puddle OF water",
+  "trap": "\"Water is standing on the road\" → \"There are puddles everywhere\" or \"The road's flooded\".",
+  "ask": "Did you jump in puddles as a child? What did your parents say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-thunderstorm",
+  "word": "thunderstorm",
+  "ipa": "/ˈθʌn.də.stɔːm/",
+  "say": "THUN-duh-storm",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "storm with thunder and lightning",
+    "def": "Heavy rain with loud noise and flashes in the sky.",
+    "ur": "گرج چمک کے ساتھ طوفان",
+    "ex": "We lost our electricity in last night's thunderstorm.",
+    "photo": "bright lightning striking from black clouds above the lights of a city"
+   }
+  ],
+  "implied": "Said with some excitement as well as worry. In hot weather people often add that it will \"clear the air\", meaning make it cooler and fresher.",
+  "colls": [
+   "a heavy thunderstorm",
+   "a thunderstorm breaks",
+   "get caught in a thunderstorm",
+   "thunderstorms are forecast"
+  ],
+  "pattern": "in/during a thunderstorm",
+  "trap": "\"Clouds are thundering\" → \"There's thunder\" or \"It's thundering\".",
+  "ask": "How do you feel about thunderstorms: excited or nervous?",
+  "syn": [
+   {
+    "w": "storm",
+    "diff": "any very bad weather with strong wind, with or without thunder"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-lightning",
+  "word": "lightning",
+  "ipa": "/ˈlaɪt.nɪŋ/",
+  "say": "LYT-ning",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flash in the sky",
+    "def": "A bright flash of electricity in the sky during a storm.",
+    "ur": "آسمانی بجلی",
+    "ex": "Lightning struck a tree at the end of our road.",
+    "photo": "single jagged white flash above a lone tree on a dark hillside"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "extremely fast",
+    "def": "Very quick or sudden.",
+    "ur": "بجلی جیسا تیز، برق رفتار",
+    "ex": "She made a lightning visit to Karachi, there and back in a day.",
+    "photo": "runner sprinting past in a motion blur on a red track"
+   }
+  ],
+  "implied": "\"At lightning speed\" and \"quick as lightning\" praise someone's speed. The flash comes first and the thunder after it.",
+  "colls": [
+   "a flash of lightning",
+   "struck by lightning",
+   "thunder and lightning",
+   "lightning speed"
+  ],
+  "pattern": "uncountable: a flash/bolt OF lightning",
+  "trap": "Spelling: \"lightening\" → \"lightning\". And \"the light is shining in the clouds\" → \"There's lightning\".",
+  "ask": "What safety advice would you give someone caught outside in lightning?",
+  "syn": [
+   {
+    "w": "thunder",
+    "diff": "the noise, not the flash"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-hail",
+  "word": "hail",
+  "ipa": "/heɪl/",
+  "say": "HAYL",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "balls of ice from the sky",
+    "def": "Small hard balls of ice that fall like rain.",
+    "ur": "اولے، ژالہ باری",
+    "ex": "The hail was so big that it dented the car.",
+    "photo": "white ice balls covering green grass with one held in an open palm"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "fall as balls of ice",
+    "def": "When it hails, balls of ice fall from the sky.",
+    "ur": "اولے پڑنا",
+    "ex": "It hailed for ten minutes in the middle of April.",
+    "photo": "white ice stones bouncing off a car roof during a spring storm"
+   }
+  ],
+  "implied": "People talk about it with surprise, because it is short, loud and odd, especially in spring. Farmers fear it, since it can destroy a wheat crop.",
+  "colls": [
+   "a hail storm",
+   "it's hailing",
+   "hail damage",
+   "hail the size of golf balls"
+  ],
+  "pattern": "uncountable; one piece is a hailstone; It's hailing",
+  "trap": "\"Snow balls are falling\" → \"It's hailing\". A snowball is one you make to throw.",
+  "ask": "Have you ever seen a really bad hail storm? What did it damage?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-snow",
+  "word": "snow",
+  "ipa": "/snəʊ/",
+  "say": "SNOH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "white frozen rain",
+    "def": "Soft white pieces of ice that fall from the sky.",
+    "ur": "برف",
+    "ex": "The snow was up to our knees in Murree.",
+    "photo": "children throwing snowballs beside pine trees on a white hillside"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "fall as white flakes",
+    "def": "When it snows, snow falls from the sky.",
+    "ur": "برف باری ہونا",
+    "ex": "It hardly ever snows here before January.",
+    "photo": "large white flakes falling past a street lamp onto a quiet road"
+   }
+  ],
+  "implied": "In Britain even a little snow closes schools and stops trains, and people joke about it. Children hope for a \"snow day\", a day off because of snow.",
+  "colls": [
+   "heavy snow",
+   "snow falls",
+   "it's snowing",
+   "a snow day"
+  ],
+  "pattern": "uncountable; It's snowing",
+  "trap": "\"Snowfalling is going on\" → \"It's snowing\". And snow is not ice: ice is hard and clear.",
+  "ask": "Have you ever travelled to see snow? Describe what it was like.",
+  "syn": [
+   {
+    "w": "ice",
+    "diff": "hard frozen water"
+   },
+   {
+    "w": "sleet",
+    "diff": "snow and rain mixed"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-icy",
+  "word": "icy",
+  "ipa": "/ˈaɪ.si/",
+  "say": "EYE-see",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "covered with ice",
+    "def": "Covered with ice, or extremely cold.",
+    "ur": "برفیلا، پھسلن والا",
+    "ex": "Careful on the steps, they're really icy.",
+    "photo": "person stepping carefully down frozen stone steps while holding a handrail"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "unfriendly",
+    "def": "Cold and unfriendly in manner.",
+    "ur": "سرد مہر، روکھا",
+    "ex": "She gave him an icy look and carried on eating.",
+    "photo": "woman staring coldly across a dinner table at a nervous man"
+   }
+  ],
+  "implied": "On a road it is a real warning: \"black ice\" is ice you cannot see. An icy voice is quiet anger, not shouting.",
+  "colls": [
+   "icy roads",
+   "an icy wind",
+   "an icy stare",
+   "cold and icy"
+  ],
+  "pattern": "be icy; icy + noun",
+  "trap": "\"Floor is slippy because of snow\" → \"It's icy out there, watch your step\".",
+  "ask": "How would you walk or drive differently on an icy road?",
+  "syn": [
+   {
+    "w": "slippery",
+    "diff": "easy to fall on for any reason: ice, water, oil"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-breeze",
+  "word": "breeze",
+  "ipa": "/briːz/",
+  "say": "BREEZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "light, pleasant wind",
+    "def": "A gentle wind.",
+    "ur": "ہلکی ہوا، نسیم",
+    "ex": "There's a lovely breeze up here on the roof.",
+    "photo": "light curtains blowing gently at an open window with sea beyond"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something very easy",
+    "def": "A thing that is easy to do.",
+    "ur": "بہت آسان کام",
+    "ex": "The first half of the test was a breeze.",
+    "photo": "relaxed student smiling and putting down a pen before the others finish"
+   }
+  ],
+  "implied": "Always pleasant: a wind that annoys you is not a breeze. \"It was a breeze\" can sound like boasting if others found the thing hard.",
+  "colls": [
+   "a cool breeze",
+   "a sea breeze",
+   "a gentle breeze",
+   "it was a breeze"
+  ],
+  "pattern": "in the breeze; be a breeze",
+  "trap": "\"Air is coming nicely\" → \"There's a nice breeze\". Moving air outdoors is wind or a breeze, not \"air\".",
+  "ask": "Where do you go in summer to catch a cool breeze?",
+  "syn": [
+   {
+    "w": "wind",
+    "diff": "any moving air, gentle or strong"
+   },
+   {
+    "w": "draught",
+    "diff": "cold air coming in through a gap indoors"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-gust",
+  "word": "gust",
+  "ipa": "/ɡʌst/",
+  "say": "GUST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sudden strong wind",
+    "def": "A sudden, strong rush of wind.",
+    "ur": "ہوا کا تیز جھونکا",
+    "ex": "A gust of wind turned my umbrella inside out.",
+    "photo": "pedestrian struggling with an umbrella blown inside out on a windy street"
+   }
+  ],
+  "implied": "It is the sudden push, not the steady wind. Forecasts give \"gusts of 60 miles an hour\" as a warning.",
+  "colls": [
+   "a gust of wind",
+   "strong gusts",
+   "a sudden gust",
+   "gusts of up to 60 miles an hour"
+  ],
+  "pattern": "a gust OF wind",
+  "trap": "\"Speedy air came\" → \"There was a sudden gust of wind\".",
+  "ask": "Has a gust of wind ever blown something of yours away?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-fog",
+  "word": "fog",
+  "ipa": "/fɒɡ/",
+  "say": "FOG",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick cloud near the ground",
+    "def": "Thick cloud close to the ground that makes it hard to see.",
+    "ur": "دھند، کہر",
+    "ex": "Our flight was diverted because of the fog in Lahore.",
+    "photo": "car headlights shining dimly through thick white cloud on a winter road"
+   }
+  ],
+  "implied": "Fog delays planes and closes motorways, so it is accepted as an excuse for being late. \"I haven't the foggiest\" means I have no idea.",
+  "colls": [
+   "thick fog",
+   "dense fog",
+   "the fog lifts",
+   "fog lights"
+  ],
+  "pattern": "in the fog; the fog lifts/clears = goes away",
+  "trap": "\"Fog is falling\" → \"It's foggy\" or \"The fog's come down\".",
+  "ask": "How does winter fog affect travel where you live?",
+  "syn": [
+   {
+    "w": "mist",
+    "diff": "thinner; you can still see through it"
+   },
+   {
+    "w": "smog",
+    "diff": "dirty air from smoke and traffic, not a natural cloud"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-smog",
+  "word": "smog",
+  "ipa": "/smɒɡ/",
+  "say": "SMOG",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dirty, smoky air",
+    "def": "Dirty air like fog, caused by smoke and traffic.",
+    "ur": "سموگ، آلودہ دھند",
+    "ex": "The schools were closed for a week because of the smog.",
+    "photo": "city skyline half hidden by brown haze with traffic crowded below"
+   }
+  ],
+  "implied": "It points at pollution, so it often leads to a complaint about factories, farmers or the government. It can become political, unlike fog.",
+  "colls": [
+   "thick smog",
+   "winter smog",
+   "smog levels",
+   "choking smog"
+  ],
+  "pattern": "in the smog; because of the smog",
+  "trap": "\"Smoke is in the weather\" → \"The smog's really bad today\".",
+  "ask": "What could your city do to reduce smog in winter?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "smoke + fog = smog."
+ },
+ {
+  "id": "lf-weather-humid",
+  "word": "humid",
+  "ipa": "/ˈhjuː.mɪd/",
+  "say": "HYOO-mid",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "hot with wet air",
+    "def": "With a lot of water in the air, so you feel hot and sticky.",
+    "ur": "حبس والا، مرطوب",
+    "ex": "It's so humid that my shirt's stuck to my back.",
+    "photo": "sweating man wiping his neck beside a slow fan in a hot room"
+   }
+  ],
+  "implied": "A slightly factual word. In everyday British talk people say \"It's so sticky\" or \"It's really close today\" and mean the same.",
+  "colls": [
+   "hot and humid",
+   "humid air",
+   "a humid climate",
+   "unbearably humid"
+  ],
+  "pattern": "It's humid",
+  "trap": "\"There is too much suffocation today\" → \"It's really humid\" or \"It's so muggy\". \"Suffocation\" means dying from lack of air.",
+  "ask": "Which is worse for you: dry heat or humid heat?",
+  "syn": [
+   {
+    "w": "muggy",
+    "diff": "the everyday word for warm, wet, unpleasant air"
+   },
+   {
+    "w": "damp",
+    "diff": "slightly wet, usually cold"
+   }
+  ],
+  "opp": [
+   "dry"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-boiling",
+  "word": "boiling",
+  "ipa": "/ˈbɔɪ.lɪŋ/",
+  "say": "BOY-ling",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "very hot",
+    "def": "Far too hot, of weather, a room or a person.",
+    "ur": "سخت گرم، شدید گرمی والا",
+    "ex": "Can we open a window? It's boiling in here.",
+    "photo": "office worker fanning himself beside a closed window in strong summer sun"
+   }
+  ],
+  "implied": "An everyday exaggeration used as a hint: \"It's boiling in here\" often means \"Please open the window\". Britons say it at 28 degrees, so do not laugh.",
+  "colls": [
+   "it's boiling",
+   "absolutely boiling",
+   "boiling hot",
+   "I'm boiling"
+  ],
+  "pattern": "It's boiling; I'm boiling (say \"absolutely\", not \"very\")",
+  "trap": "\"I am feeling hotness\" → \"I'm boiling\" or \"I'm really hot\". Avoid \"I'm so hot\" with strangers, as it can sound like \"I'm attractive\".",
+  "ask": "How do you keep cool when it's boiling and the electricity goes off?",
+  "syn": [
+   {
+    "w": "roasting",
+    "diff": "the same, equally informal"
+   }
+  ],
+  "opp": [
+   "freezing"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-freezing",
+  "word": "freezing",
+  "ipa": "/ˈfriː.zɪŋ/",
+  "say": "FREE-zing",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "zero degrees",
+    "def": "The temperature at which water becomes ice.",
+    "ur": "نقطۂ انجماد",
+    "ex": "It stayed below freezing all day, so the pipes burst.",
+    "photo": "icicles hanging from a frozen water pipe on an outside wall"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "very cold",
+    "def": "Extremely cold, of weather, a room or a person.",
+    "ur": "سخت سرد، یخ",
+    "ex": "Shut the door, it's freezing out there!",
+    "photo": "woman in a thick coat rubbing her gloved hands with visible breath"
+   }
+  ],
+  "implied": "A friendly complaint that expects agreement: \"I know, it's awful!\" It rarely means a true zero degrees.",
+  "colls": [
+   "absolutely freezing",
+   "freezing cold",
+   "below freezing",
+   "I'm freezing"
+  ],
+  "pattern": "It's freezing; I'm freezing; above/below freezing (no \"the\")",
+  "trap": "\"I am feeling cold too much\" → \"I'm freezing\". \"Too much cold\" → \"really cold\".",
+  "ask": "What do you put on when it's freezing at home?",
+  "syn": [
+   {
+    "w": "chilly",
+    "diff": "a little cold"
+   },
+   {
+    "w": "nippy",
+    "diff": "a little cold, informal British"
+   }
+  ],
+  "opp": [
+   "boiling"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-mild",
+  "word": "mild",
+  "ipa": "/maɪld/",
+  "say": "MYLD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not cold",
+    "def": "Of winter weather: warmer than expected.",
+    "ur": "معتدل، ہلکی سردی والا",
+    "ex": "It's very mild for December, isn't it?",
+    "photo": "person in a light jacket walking through a winter park without gloves"
+   }
+  ],
+  "implied": "It is praise for winter weather. In summer nobody says mild, because then it would be a disappointment.",
+  "colls": [
+   "a mild winter",
+   "mild for the time of year",
+   "mild weather",
+   "fairly mild"
+  ],
+  "pattern": "mild FOR + month/season",
+  "trap": "\"Winter is light this year\" → \"It's been a mild winter\".",
+  "ask": "Was last winter mild or harsh in your area?",
+  "syn": [],
+  "opp": [
+   "harsh"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-heatwave",
+  "word": "heatwave",
+  "ipa": "/ˈhiːt.weɪv/",
+  "say": "HEET-wayv",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "days of very hot weather",
+    "def": "A period of days when it is much hotter than usual.",
+    "ur": "گرمی کی لہر",
+    "ex": "Keep drinking water; this heatwave's going to last all week.",
+    "photo": "dry cracked ground and wilted plants under a blazing afternoon sun"
+   }
+  ],
+  "implied": "In Britain three days above about 28 degrees can count, and houses there have no fans or air conditioning. In Pakistan the word signals real danger to life.",
+  "colls": [
+   "a summer heatwave",
+   "during the heatwave",
+   "a heatwave warning",
+   "a deadly heatwave"
+  ],
+  "pattern": "in/during a heatwave",
+  "trap": "\"Hot waves are blowing\" → \"We're having a heatwave\". The hot wind itself is just \"a hot wind\".",
+  "ask": "How should people look after older relatives in a heatwave?",
+  "syn": [],
+  "opp": [
+   "cold snap"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-monsoon",
+  "word": "monsoon",
+  "ipa": "/mɒnˈsuːn/",
+  "say": "mon-SOON",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "season of heavy rain",
+    "def": "The season of heavy rain in South Asia, or the winds that bring it.",
+    "ur": "مون سون، ساون بھادوں",
+    "ex": "The monsoon usually reaches Lahore in early July.",
+    "photo": "crowded street with people under umbrellas walking through heavy summer rain"
+   }
+  ],
+  "implied": "Foreigners picture romance or disaster. Explain both sides: relief from the heat, and flooding.",
+  "colls": [
+   "the monsoon season",
+   "monsoon rains",
+   "the monsoon arrives",
+   "a late monsoon"
+  ],
+  "pattern": "the monsoon; in/during the monsoon",
+  "trap": "\"In the rainy days\" → \"during the monsoon\" or \"in the rainy season\".",
+  "ask": "What is the best and the worst thing about the monsoon?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "Arabic mausim = season, the same root as Urdu موسم."
+ },
+ {
+  "id": "lf-weather-flood",
+  "word": "flood",
+  "ipa": "/flʌd/",
+  "say": "FLUD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "water covering dry land",
+    "def": "A lot of water covering land that is usually dry.",
+    "ur": "سیلاب",
+    "ex": "Thousands of families lost their homes in the floods.",
+    "photo": "houses half under brown water with a rescue boat moving between them"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "cover with water",
+    "def": "To cover a place with water, or to become covered.",
+    "ur": "پانی بھر جانا، زیرِ آب آنا",
+    "ex": "Our street floods every time it rains.",
+    "photo": "car driving slowly through knee-deep brown water on a city street"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "arrive in large numbers",
+    "def": "To come in great numbers or amounts.",
+    "ur": "بڑی تعداد میں آنا، تانتا بندھنا",
+    "ex": "Messages of support flooded in after the storm.",
+    "photo": "volunteers sorting huge piles of donated boxes and blankets in a hall"
+   }
+  ],
+  "implied": "Do not use it lightly with people who have lost homes. The figurative sense is neutral: help, tears and memories can all \"flood\".",
+  "colls": [
+   "a flash flood",
+   "flood damage",
+   "flood water",
+   "the river flooded",
+   "flood in"
+  ],
+  "pattern": "be flooded; a place floods; flood IN",
+  "trap": "Pronounce it \"flud\", like \"blood\", not like \"food\".",
+  "ask": "What should be done to protect people from floods?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-season",
+  "word": "season",
+  "ipa": "/ˈsiː.zən/",
+  "say": "SEE-zun",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "spring, summer, autumn or winter",
+    "def": "One of the main parts of the year, each with its own weather.",
+    "ur": "موسم، رُت",
+    "ex": "Spring's my favourite season; everything's in flower.",
+    "photo": "same tree shown in blossom, green leaves, orange leaves and bare snow"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "time of year for an activity",
+    "def": "The part of the year when something usually happens.",
+    "ur": "سیزن، دورانیہ",
+    "ex": "Book early, because it's wedding season.",
+    "photo": "decorated wedding hall entrance with coloured lights and arriving guests at night"
+   }
+  ],
+  "implied": "One Urdu word covers both ideas, but English keeps them apart: \"season\" is a part of the year, \"weather\" is today.",
+  "colls": [
+   "the rainy season",
+   "the four seasons",
+   "wedding season",
+   "high season"
+  ],
+  "pattern": "in/during the ... season; In spring, in summer (no \"the\" needed)",
+  "trap": "\"The season is good today\" → \"The weather's nice today\".",
+  "ask": "Which season suits you best, and what do you do in it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-spring",
+  "word": "spring",
+  "ipa": "/sprɪŋ/",
+  "say": "SPRING",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "season after winter",
+    "def": "The season between winter and summer, when flowers come out.",
+    "ur": "بہار",
+    "ex": "The parks are full of flowers in spring.",
+    "photo": "park path lined with pink blossom trees and yellow flowers"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "twisted metal that bounces",
+    "def": "A twisted piece of metal that returns to its shape when you press it.",
+    "ur": "اسپرنگ",
+    "ex": "One of the springs in this mattress has gone.",
+    "photo": "close view of a shiny coiled metal spring on a workbench"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "jump suddenly",
+    "def": "To move or jump quickly and suddenly.",
+    "ur": "اچھلنا، کودنا",
+    "ex": "He sprang out of bed when he heard the storm.",
+    "photo": "ginger cat leaping from a garden wall with its legs stretched out"
+   }
+  ],
+  "implied": "It suggests hope and new starts. In Britain the \"first day of spring\" makes people talk about light evenings.",
+  "colls": [
+   "in spring",
+   "early spring",
+   "spring flowers",
+   "spring to your feet"
+  ],
+  "pattern": "in (the) spring; spring, sprang, sprung",
+  "trap": "\"In spring season\" → \"in spring\". The word \"season\" is not needed.",
+  "ask": "What changes in your city when spring comes?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-autumn",
+  "word": "autumn",
+  "ipa": "/ˈɔː.təm/",
+  "say": "OR-tum",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "season after summer",
+    "def": "The season between summer and winter, when leaves fall.",
+    "ur": "خزاں",
+    "ex": "The evenings start getting cool in autumn.",
+    "photo": "park bench under trees with orange and red leaves covering the ground"
+   }
+  ],
+  "implied": "It has a gentle, slightly sad feeling. Say the American \"fall\" to Americans if you like, but British people say \"autumn\".",
+  "colls": [
+   "in autumn",
+   "autumn leaves",
+   "early autumn",
+   "autumn colours"
+  ],
+  "pattern": "in (the) autumn",
+  "trap": "The \"n\" is silent: OR-tum, not \"aw-tum-un\". In spelling keep it.",
+  "ask": "Do you notice autumn where you live, or does summer turn straight into winter?",
+  "syn": [
+   {
+    "w": "fall",
+    "diff": "the American word for the same season"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-clear-up",
+  "word": "clear up",
+  "ipa": "/ˌklɪər ˈʌp/",
+  "say": "kleer UP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become dry and bright",
+    "def": "Of weather: to stop being wet or cloudy.",
+    "ur": "موسم صاف ہو جانا",
+    "ex": "If it clears up, we'll walk to the park.",
+    "photo": "sun breaking through dark clouds over a wet shining road"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a place tidy",
+    "def": "To put things away and clean after an activity.",
+    "ur": "سمیٹنا، صاف کرنا",
+    "ex": "You go; I'll clear up in the kitchen.",
+    "photo": "man collecting plates and cups from a messy table after a meal"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "explain, end confusion",
+    "def": "To solve a misunderstanding.",
+    "ur": "غلط فہمی دور کرنا",
+    "ex": "Let me clear up one thing: I never said that.",
+    "photo": "two colleagues talking calmly and smiling with relief across a desk"
+   }
+  ],
+  "implied": "\"I hope it clears up\" is a stock line of small talk, and a kind thing to say to anyone with an outdoor plan.",
+  "colls": [
+   "hope it clears up",
+   "clear up later",
+   "clear up a misunderstanding",
+   "clear up the mess"
+  ],
+  "pattern": "it clears up; clear something up",
+  "trap": "\"Weather became clear\" → \"It's cleared up\".",
+  "ask": "Tell me about a day when it cleared up just in time.",
+  "syn": [
+   {
+    "w": "brighten up",
+    "diff": "the sun starts to come out"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-degree",
+  "word": "degree",
+  "ipa": "/dɪˈɡriː/",
+  "say": "di-GREE",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "unit of temperature",
+    "def": "The unit used to measure heat and cold.",
+    "ur": "ڈگری، درجہ",
+    "ex": "It was forty-five degrees in Jacobabad yesterday.",
+    "photo": "man shading his eyes from fierce sun on an empty dusty street"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "university qualification",
+    "def": "What you get when you finish a university course.",
+    "ur": "یونیورسٹی کی ڈگری",
+    "ex": "She's got a degree in physics.",
+    "photo": "graduate in black gown and cap holding a rolled paper with ribbon"
+   }
+  ],
+  "implied": "In talk the word is often dropped: \"It's nearly forty\". Say \"minus five\", not \"negative five\", in Britain.",
+  "colls": [
+   "forty degrees",
+   "a few degrees warmer",
+   "minus five degrees",
+   "ten degrees below zero"
+  ],
+  "pattern": "number + degrees (plural except 1)",
+  "trap": "\"It is 40 degree centigrade\" → \"It's forty degrees\". Celsius is understood.",
+  "ask": "How many degrees was it on the hottest day you remember?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-whats-it-like-out",
+  "word": "What's it like out?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about the weather now",
+    "def": "You ask someone who has been outside about the weather.",
+    "ur": "باہر موسم کیسا ہے؟",
+    "ex": "\"What's it like out?\" \"Chilly. You'll want a jumper.\""
+   }
+  ],
+  "implied": "\"Like\" here asks for a description, not for likes and dislikes. The answer is one or two adjectives and often some advice about clothes.",
+  "colls": [
+   "Is it cold out?",
+   "Is it still raining?",
+   "Do I need a coat?"
+  ],
+  "pattern": "What's it like + place/time?",
+  "trap": "\"How is the weather outside?\" is correct but slower; \"How is the weather like?\" is wrong → \"What's the weather like?\"",
+  "ask": "Your flatmate has just come in. Ask about the weather, then decide what to wear.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-lovely-day-isnt-it",
+  "word": "Lovely day, isn't it?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "friendly opening remark",
+    "def": "You start a short chat with a stranger or neighbour.",
+    "ur": "کتنا اچھا دن ہے، ہے نا؟",
+    "ex": "\"Lovely day, isn't it?\" \"Gorgeous. Makes a change!\""
+   }
+  ],
+  "implied": "It is a greeting, not a question. Always agree and add something small; disagreeing (\"No, it's too hot\") sounds unfriendly.",
+  "colls": [
+   "Nice out, isn't it?",
+   "Bit chilly, isn't it?",
+   "Horrible weather, isn't it?"
+  ],
+  "pattern": "adjective + day, isn't it?",
+  "trap": "\"Nice day, no?\" or \"na?\" → \"isn't it?\" with a falling voice.",
+  "ask": "A neighbour says \"Lovely day, isn't it?\" Give two different friendly answers.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-it-looks-like-rain",
+  "word": "It looks like rain.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say that rain is probable",
+    "def": "You look at the sky and expect rain soon.",
+    "ur": "لگتا ہے بارش ہوگی",
+    "ex": "\"It looks like rain.\" \"Let's get the washing in, then.\""
+   }
+  ],
+  "implied": "Often a gentle hint: let us hurry, or let us not go out.",
+  "colls": [
+   "It's clouding over.",
+   "It's going to pour.",
+   "I think it'll hold off."
+  ],
+  "pattern": "looks like + noun; looks like it's going to + verb",
+  "trap": "\"It is looking like rain will come\" → \"It looks like rain\" or \"It looks like it's going to rain\".",
+  "ask": "Look out of a window now. What does it look like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-take-an-umbrella-just-in-case",
+  "word": "Take an umbrella, just in case.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "advise being ready",
+    "def": "You tell someone to carry an umbrella although rain is not certain.",
+    "ur": "احتیاطاً چھتری لے جاؤ",
+    "ex": "\"Take an umbrella, just in case.\" \"I'll be fine, Mum, I've got a hood.\""
+   }
+  ],
+  "implied": "It is how families show care. \"Just in case\" softens the advice so that it does not sound like an order.",
+  "colls": [
+   "Take a coat, just in case.",
+   "You'll need a hat.",
+   "Wrap up warm!"
+  ],
+  "pattern": "do something, just in case",
+  "trap": "\"Take umbrella, may be rain comes\" → \"Take an umbrella in case it rains\". After \"in case\" use the present.",
+  "ask": "What do you always carry, just in case?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-wrap-up-warm",
+  "word": "Wrap up warm!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone to wear warm clothes",
+    "def": "You tell a person to put on enough clothes for the cold.",
+    "ur": "گرم کپڑے پہن کر جانا!",
+    "ex": "\"It's minus two out there. Wrap up warm!\" \"I will. I've got two pairs of socks on.\""
+   }
+  ],
+  "implied": "Affectionate, like something a mother says. To a colleague it sounds kind; to a boss it is a little too motherly.",
+  "colls": [
+   "Put a scarf on.",
+   "Do your coat up.",
+   "You'll catch cold.",
+   "Mind the ice."
+  ],
+  "pattern": "wrap up warm (warmly is less common in speech)",
+  "trap": "\"Wear warm clothes otherwise cold will catch you\" → \"Wrap up warm or you'll catch a cold\".",
+  "ask": "Tell a visitor how to dress for winter in your area.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-i-cant-stand-this-heat",
+  "word": "I can't stand this heat.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain about hot weather",
+    "def": "You say that the heat is too much for you.",
+    "ur": "مجھ سے یہ گرمی برداشت نہیں ہوتی",
+    "ex": "\"I can't stand this heat.\" \"Same here. I didn't sleep at all last night.\""
+   }
+  ],
+  "implied": "Complaining together about the weather builds friendship. Keep it light and short, and let the other person complain too.",
+  "colls": [
+   "It's too hot to do anything.",
+   "I'm melting.",
+   "I can't take much more of this."
+  ],
+  "pattern": "can't stand + noun / -ing",
+  "trap": "\"I can't bear up this hotness\" → \"I can't stand this heat\". The noun of hot is \"heat\".",
+  "ask": "What kind of weather can't you stand, and why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-at-least-its-not-raining",
+  "word": "At least it's not raining.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "find something good",
+    "def": "You cheer people up when the day is not perfect.",
+    "ur": "شکر ہے بارش تو نہیں ہو رہی",
+    "ex": "\"It's a bit grey for a picnic.\" \"Well, at least it's not raining.\""
+   }
+  ],
+  "implied": "Very British: finding the one good point in a poor situation, half joking. It also works for things that have nothing to do with weather.",
+  "colls": [
+   "Could be worse.",
+   "Mustn't grumble.",
+   "It'll brighten up later."
+  ],
+  "pattern": "At least + sentence",
+  "trap": "\"Atleast\" is two words: \"at least\". It does not mean \"at last\", which means finally.",
+  "ask": "Think of a bad day you had. Finish the sentence: \"At least ...\"",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-is-it-always-this-hot-here",
+  "word": "Is it always this hot here?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if the weather is normal",
+    "def": "A visitor asks whether the weather is usual.",
+    "ur": "کیا یہاں ہمیشہ اتنی گرمی ہوتی ہے؟",
+    "ex": "\"Is it always this hot here?\" \"No, this is nothing. Wait until June!\""
+   }
+  ],
+  "implied": "A good question for a visitor, because local people love to answer it. The usual reply is a proud exaggeration.",
+  "colls": [
+   "Does it get very cold here?",
+   "When's the best time to visit?",
+   "How long does the summer last?"
+  ],
+  "pattern": "Is it always this + adjective?",
+  "trap": "\"Is always here so much hot?\" → \"Is it always this hot here?\" Do not forget \"it\".",
+  "ask": "A visitor asks you this question in May. Answer in three sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-the-match-has-been-rained-off",
+  "word": "The match has been rained off.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "event stopped by rain",
+    "def": "You report that rain has stopped an outdoor event.",
+    "ur": "بارش کی وجہ سے میچ منسوخ ہو گیا",
+    "ex": "\"How was the cricket?\" \"It was rained off after six overs.\""
+   }
+  ],
+  "implied": "Said with a sigh, because it is nobody's fault. Weather is the one excuse that everybody accepts.",
+  "colls": [
+   "It's been called off.",
+   "Rain stopped play.",
+   "We'll have to do it indoors."
+  ],
+  "pattern": "be rained off (American: be rained out)",
+  "trap": "\"Match was cancelled due to the reason of rain\" → \"The match was rained off\".",
+  "ask": "Has rain ever spoiled a plan of yours? What did you do instead?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-weather-whens-it-supposed-to-clear-up",
+  "word": "When's it supposed to clear up?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask when the weather will improve",
+    "def": "You ask what the forecast says about better weather.",
+    "ur": "موسم کب صاف ہونے کی امید ہے؟",
+    "ex": "\"When's it supposed to clear up?\" \"Not till Thursday, apparently.\""
+   }
+  ],
+  "implied": "\"Supposed to\" means \"according to the forecast\" and shows a little doubt. \"Apparently\" in the answer does the same work.",
+  "colls": [
+   "It's supposed to snow tonight.",
+   "Is it going to last?",
+   "What's the forecast for the weekend?"
+  ],
+  "pattern": "be supposed to + verb",
+  "trap": "\"It is suppose to rain\" → \"It's supposed to rain\". Write and say the \"d\".",
+  "ask": "What is the weather supposed to do this weekend?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]
