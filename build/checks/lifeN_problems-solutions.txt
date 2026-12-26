@@ -310,3 +310,11 @@ c That's sorted, then.; All done.; That was easy!; Sorted!
 p (short for "The problem is solved")
 t "Problem is finished" → "Problem solved!" or "That's sorted."
 a Name three small problems and end each with this phrase.
+
+# Let's not make a big deal out of it. | | | B2 | informal
+= phrase | F | keep a small problem small | You ask people not to treat something as very serious. | اسے اتنا بڑا مسئلہ نہ بنائیں | "He forgot to invite us!" "It was a mistake. Let's not make a big deal out of it."
+i It calms your own side. If you hurt someone, do not say it to them: it sounds as if their feelings do not matter.
+c It's no big deal.; It's not worth arguing about.; Let's just move on.
+p make a big deal (OUT) OF something
+t "Don't make it an issue" → "Don't make a big deal out of it".
+a Your sister is angry about a broken cup. Calm her.

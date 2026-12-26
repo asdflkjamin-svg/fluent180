@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "lf-fillers-reactions-well",
+  "word": "well",
+  "ipa": "/wel/",
+  "say": "WEL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "time to think, or a soft start",
+    "def": "A small word at the start of an answer that gives you time or softens what comes next.",
+    "ur": "اچھا، دیکھیں، بات یہ ہے",
+    "ex": "\"Did you like my cake?\" \"Well, it was very ... unusual.\"",
+    "photo": "woman chewing slowly with a polite, uncertain smile"
+   },
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "start or restart a story",
+    "def": "Used to begin a story or go on after a stop.",
+    "ur": "تو ہوا یوں کہ",
+    "ex": "Well, I got to the station and there was nobody there.",
+    "photo": "man telling a story with open hands over tea"
+   }
+  ],
+  "implied": "\"Well ...\" before an answer often warns: the reply is not a simple yes. If a friend says it slowly, get ready for a \"but\".",
+  "colls": [
+   "well, actually",
+   "well, I think",
+   "oh well",
+   "well, you know"
+  ],
+  "pattern": "at the start, followed by a tiny pause",
+  "trap": "Silence makes people think you did not hear. Fill it with \"Well ...\", not with \"Actually\" in every sentence.",
+  "ask": "Answer a difficult question, and begin with \"Well, ...\".",
+  "syn": [],
+  "opp": [],
+  "link": "Well, you asked for the story. Well, it all began with a goat."
+ },
+ {
+  "id": "lf-fillers-reactions-um",
+  "word": "um",
+  "ipa": "/ʌm/",
+  "say": "UM",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "sound made while thinking",
+    "def": "The sound people make when they pause to think.",
+    "ur": "اَم، سوچنے کی آواز",
+    "ex": "It's on, um, the second floor, I think.",
+    "photo": "receptionist looking up at the ceiling with a finger on her chin"
+   }
+  ],
+  "implied": "It holds your turn: \"I haven't finished.\" A few are natural; one in every sentence sounds nervous. In speeches, use a silent pause.",
+  "colls": [
+   "um, let me see",
+   "um, I'm not sure",
+   "um and er"
+  ],
+  "pattern": "anywhere in a sentence; British writing also uses \"er\"",
+  "trap": "Urdu fillers such as \"matlab\" and \"woh\" are not understood. Change them for \"um\", \"I mean\" or \"well\".",
+  "ask": "Tell me about your street for one minute. Count your \"ums\".",
+  "syn": [
+   {
+    "w": "er",
+    "diff": "the usual British spelling of the same kind of sound; \"uh\" is American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-so",
+  "word": "so",
+  "ipa": "/səʊ/",
+  "say": "SOH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "conjunction",
+    "kind": "literal",
+    "gloss": "therefore",
+    "def": "For this reason; with this result.",
+    "ur": "اس لیے",
+    "ex": "It was late, so I took a taxi.",
+    "photo": "woman getting into a taxi on an empty night street"
+   },
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "start a topic or question",
+    "def": "Used to open a conversation or move to a new subject.",
+    "ur": "تو، ہاں تو",
+    "ex": "So, how was your first week?",
+    "photo": "two friends sitting down with cups and leaning in"
+   }
+  ],
+  "implied": "\"So ...\" wakes everybody up: a new subject is coming. \"So?\" alone, with a flat voice, is rude: \"Why should I care?\"",
+  "colls": [
+   "so, anyway",
+   "so, what's new?",
+   "so what?",
+   "so, tell me"
+  ],
+  "pattern": "So, + question; clause + so + clause",
+  "trap": "\"Because it was late, so I left\" → \"It was late, SO I left\" or \"BECAUSE it was late, I left\". Use only one of them.",
+  "ask": "Start three conversations with \"So, ...\".",
+  "syn": [],
+  "opp": [],
+  "link": "So, where were we? Oh yes, I was hungry, so I ate your sandwich."
+ },
+ {
+  "id": "lf-fillers-reactions-right",
+  "word": "right",
+  "ipa": "/raɪt/",
+  "say": "RYTE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "correct",
+    "def": "True or correct.",
+    "ur": "درست",
+    "ex": "That's the right answer.",
+    "photo": "child beaming as a teacher smiles at her drawing"
+   },
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "getting attention to begin or change",
+    "def": "Used to show that you are ready to start or move on.",
+    "ur": "ٹھیک ہے، چلیں",
+    "ex": "Right, let's get started.",
+    "photo": "teacher clapping his hands once before a class"
+   },
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "I am listening, I understand",
+    "def": "Said while someone talks, to show that you follow.",
+    "ur": "اچھا، جی",
+    "ex": "\"Turn left at the bank.\" \"Right.\" \"Then straight on.\"",
+    "photo": "woman nodding as an old man points down the road"
+   }
+  ],
+  "implied": "A British person who stands up and says \"Right!\" is about to leave or wants you to. \"Right ...\" said slowly means \"I don't believe you\".",
+  "colls": [
+   "right, then",
+   "right, let's go",
+   "that's right",
+   "right, I'm off"
+  ],
+  "pattern": "Right, + let's/I'll ...; at the end as a check: \"You're Ali, right?\"",
+  "trap": "\"Right?\" after every sentence can sound pushy. Use \"isn't it?\", \"don't you?\" and so on for variety.",
+  "ask": "You are the leader of a group trip. Start the day with \"Right, ...\".",
+  "syn": [],
+  "opp": [],
+  "link": "Right, is that the right address? Right. Let's go."
+ },
+ {
+  "id": "lf-fillers-reactions-i-mean",
+  "word": "I mean",
+  "ipa": "/ˌaɪ ˈmiːn/",
+  "say": "eye MEEN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "correct or explain what you just said",
+    "def": "Used to fix, explain or soften your last words.",
+    "ur": "میرا مطلب ہے",
+    "ex": "It's on Tuesday. I mean Thursday, sorry.",
+    "photo": "woman crossing out a day on a wall calendar"
+   }
+  ],
+  "implied": "Everybody makes mistakes while speaking; \"I mean\" repairs them without stopping. It can also begin an opinion: \"I mean, who does that?\"",
+  "colls": [
+   "I mean, come on",
+   "I mean, honestly",
+   "what I mean is",
+   "you know what I mean?"
+  ],
+  "pattern": "mistake + I mean + correct word",
+  "trap": "\"My meaning is\" or \"mean to say\" → \"I mean\" or \"What I mean is ...\".",
+  "ask": "Say a sentence with a wrong day, name or number, and repair it with \"I mean\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-you-know",
+  "word": "you know",
+  "ipa": "/jə ˈnəʊ/",
+  "say": "yuh NOH",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "checking that we share the idea",
+    "def": "Used to invite the listener to share your idea or fill a gap for you.",
+    "ur": "آپ جانتے ہی ہیں، وہی نا",
+    "ex": "It was just, you know, a bit awkward.",
+    "photo": "two friends exchanging a knowing look across a table"
+   }
+  ],
+  "implied": "It says \"I trust you to understand\". It builds closeness with friends, but in an interview more than two or three sound unprepared.",
+  "colls": [
+   "you know what I mean",
+   "you know, that shop",
+   "you know what?",
+   "it's, you know, complicated"
+  ],
+  "pattern": "in the middle or at the end of a sentence",
+  "trap": "It is not a question, so do not answer \"No, I don't know\". Just nod.",
+  "ask": "Describe a strange feeling using \"you know\" once, not five times.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-like",
+  "word": "like",
+  "ipa": "/laɪk/",
+  "say": "LYKE",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "preposition",
+    "kind": "literal",
+    "gloss": "similar to",
+    "def": "Similar to someone or something.",
+    "ur": "کی طرح",
+    "ex": "You sound just like your dad.",
+    "photo": "father and son with the same smile side by side"
+   },
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "approximately, or for example",
+    "def": "Used before a number, an example or a word you are not sure about.",
+    "ur": "جیسے کہ، کوئی",
+    "ex": "It took, like, three hours.",
+    "photo": "bored traveller lying asleep across three airport seats"
+   }
+  ],
+  "implied": "Very common under forty, all over the English-speaking world. Older people may find it careless. Leave it out of interviews and exams.",
+  "colls": [
+   "like, really good",
+   "like, ten minutes",
+   "feel like",
+   "look like"
+  ],
+  "pattern": "like + number/example (filler); be/sound/look like + noun",
+  "trap": "One \"like\" sounds young; one in every sentence is tiring. As a filler it has little pauses around it.",
+  "ask": "Tell me about your last trip, first with and then without \"like\".",
+  "syn": [],
+  "opp": [],
+  "link": "It was, like, midnight, and he was singing like a bird."
+ },
+ {
+  "id": "lf-fillers-reactions-sort-of",
+  "word": "sort of",
+  "ipa": "/ˈsɔːt əv/",
+  "say": "SORT uv",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "in a way, not exactly",
+    "def": "Used when something is partly true or you want to be less direct.",
+    "ur": "ایک طرح سے، کچھ کچھ",
+    "ex": "I sort of promised I'd help him.",
+    "photo": "man rubbing his neck and smiling guiltily at a friend"
+   }
+  ],
+  "implied": "The British love it because it softens everything: \"I sort of disagree\" is a real disagreement in a soft coat.",
+  "colls": [
+   "sort of",
+   "sort of tired",
+   "a sort of cake",
+   "sort of like"
+  ],
+  "pattern": "sort of + verb/adjective; a sort of + noun; as an answer: \"Sort of.\"",
+  "trap": "Said fast: SOR-tuh. \"Some type of tired\" → \"sort of tired\". Americans prefer \"kind of\".",
+  "ask": "Are you a good cook? Are you busy? Answer with \"sort of\" and explain.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-basically",
+  "word": "basically",
+  "ipa": "/ˈbeɪ.sɪ.kli/",
+  "say": "BAY-sik-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "in simple words",
+    "def": "Used to give the main point without details.",
+    "ur": "مختصراً، بنیادی طور پر",
+    "ex": "Basically, we need more time.",
+    "photo": "man drawing one simple circle in the sand with a stick"
+   }
+  ],
+  "implied": "Promises a short version. If a long speech follows, listeners smile. At the start of every answer it becomes a bad habit.",
+  "colls": [
+   "basically, yes",
+   "it's basically free",
+   "basically the same",
+   "so, basically"
+  ],
+  "pattern": "Basically, + clause; be basically + adjective",
+  "trap": "In Pakistan many people begin with \"Basically I am from Multan\". Drop it: \"I'm from Multan.\"",
+  "ask": "Explain your job or studies in one sentence that starts with \"Basically\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-the-thing-is",
+  "word": "the thing is",
+  "ipa": "/ðə ˈθɪŋ ɪz/",
+  "say": "thuh THING iz",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "here comes the problem",
+    "def": "Used just before you explain a problem or a reason.",
+    "ur": "بات یہ ہے کہ",
+    "ex": "I'd love to come. The thing is, I've got no money.",
+    "photo": "young man pulling out his empty trouser pockets"
+   }
+  ],
+  "implied": "The listener hears \"no\" before you say it. It is a gentle way to refuse or confess.",
+  "colls": [
+   "the thing is",
+   "but the thing is",
+   "the funny thing is",
+   "the trouble is"
+  ],
+  "pattern": "The thing is, + clause (a tiny pause after \"is\")",
+  "trap": "\"Actually the matter is that\" → \"The thing is, ...\".",
+  "ask": "Refuse an invitation, a job and a second plate of food using \"The thing is, ...\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-to-be-fair",
+  "word": "to be fair",
+  "ipa": "/tə ˌbi ˈfeə/",
+  "say": "tuh bee FAIR",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "adding a point on the other side",
+    "def": "Used to say something good about a person or thing that is being criticised.",
+    "ur": "انصاف کی بات یہ ہے کہ",
+    "ex": "He was late, but to be fair, he'd rung to warn us.",
+    "photo": "man in a wet coat arriving late and holding up his phone"
+   }
+  ],
+  "implied": "It balances the talk and makes you sound reasonable. In Britain it is also used just to mean \"honestly\".",
+  "colls": [
+   "to be fair",
+   "but to be fair",
+   "to be fair to him",
+   "in all fairness"
+  ],
+  "pattern": "To be fair, + clause; to be fair TO + person",
+  "trap": "Not the same as \"to be honest\": \"to be fair\" defends somebody; \"to be honest\" gives your own frank opinion.",
+  "ask": "Complain about a neighbour, then add one \"to be fair\" sentence.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-mind-you",
+  "word": "mind you",
+  "ipa": "/ˈmaɪnd juː/",
+  "say": "MYND yoo",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "but I should add",
+    "def": "Used to add something that changes what you have just said.",
+    "ur": "ویسے یہ بھی ہے کہ",
+    "ex": "The flat's tiny. Mind you, the view's amazing.",
+    "photo": "tiny room with a huge window over a shining bay"
+   }
+  ],
+  "implied": "Very British and a bit older in feeling. It works like \"but on second thoughts\" and often adds a small surprise.",
+  "colls": [
+   "mind you",
+   "mind you, he's only six",
+   "expensive, mind you"
+  ],
+  "pattern": "Mind you, + clause; or clause + , mind you",
+  "trap": "It is not an order and has nothing to do with \"Do you mind?\" There is no \"that\" after it.",
+  "ask": "Describe a place with a bad point, then use \"Mind you, ...\" for a good one.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-anyway",
+  "word": "anyway",
+  "ipa": "/ˈen.i.weɪ/",
+  "say": "EN-ee-way",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "back to the main subject",
+    "def": "Used to return to your subject after saying something else.",
+    "ur": "خیر، بہرحال",
+    "ex": "Anyway, as I was saying, the car wouldn't start.",
+    "photo": "woman waving a hand past her head while telling a story"
+   },
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "time to end the talk",
+    "def": "Used to show that a conversation is coming to an end.",
+    "ur": "اچھا جی، چلتے ہیں",
+    "ex": "Anyway, I'd better let you get on.",
+    "photo": "man standing up and picking his coat off a chair"
+   }
+  ],
+  "implied": "Listen to the voice. \"Anyway!\" with energy goes back to the story; \"Anyway ...\" falling, with a small sigh, means \"Goodbye\".",
+  "colls": [
+   "anyway, as I was saying",
+   "so anyway",
+   "anyway, I must go",
+   "anyway, back to"
+  ],
+  "pattern": "Anyway, + clause",
+  "trap": "\"Anyways\" is heard in America but is not standard. \"Leave it, come to the point\" is rude → \"Anyway, ...\".",
+  "ask": "Start a story, leave it for a small detail, and come back with \"Anyway\".",
+  "syn": [],
+  "opp": [],
+  "link": "Anyway, that is the end of my story. Anyway, it was lovely to see you."
+ },
+ {
+  "id": "lf-fillers-reactions-though",
+  "word": "though",
+  "ipa": "/ðəʊ/",
+  "say": "THOH (soft th, as in \"the\")",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "but, at the end of a sentence",
+    "def": "Used at the end of a sentence to mean \"but\".",
+    "ur": "مگر، ویسے",
+    "ex": "It's expensive. It's really good, though.",
+    "photo": "couple sharing a tiny beautiful dessert on a large plate"
+   }
+  ],
+  "implied": "The most natural way to say \"but\" in speech. \"Thanks, though\" after a \"no\" keeps it friendly.",
+  "colls": [
+   "nice, though",
+   "not today, though",
+   "thanks, though",
+   "even though"
+  ],
+  "pattern": "sentence + , though",
+  "trap": "Learners put every \"but\" first. Try \"It's small. I like it, though.\" Do not mix it up with \"through\" or \"thought\".",
+  "ask": "Say two bad things about your city, each followed by a good one with \"though\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-as-i-was-saying",
+  "word": "as I was saying",
+  "ipa": "/əz aɪ wəz ˈseɪ.ɪŋ/",
+  "say": "az eye wuz SAY-ing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "returning after an interruption",
+    "def": "Used to continue after someone or something stopped you.",
+    "ur": "ہاں تو میں کہہ رہا تھا",
+    "ex": "As I was saying, we need to leave by six.",
+    "photo": "man continuing to talk after a waiter puts down plates"
+   }
+  ],
+  "implied": "With a smile it is smooth. With a hard look at the person who interrupted, it is a clear complaint.",
+  "colls": [
+   "as I was saying",
+   "anyway, as I was saying",
+   "like I was saying"
+  ],
+  "pattern": "As I was saying, + clause",
+  "trap": "\"I was telling that\" → \"As I was saying, ...\".",
+  "ask": "I will interrupt you twice. Get back to your story each time.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-speaking-of",
+  "word": "speaking of",
+  "ipa": "/ˈspiː.kɪŋ əv/",
+  "say": "SPEE-king uv",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "linking to a new topic",
+    "def": "Used to join a new subject to something that was just mentioned.",
+    "ur": "بات چلی ہے تو",
+    "ex": "Speaking of food, have you eaten yet?",
+    "photo": "two people looking at a clock and then a restaurant door"
+   }
+  ],
+  "implied": "A polite bridge. It lets you change the subject without seeming to ignore the other person.",
+  "colls": [
+   "speaking of which",
+   "speaking of food",
+   "speaking of holidays"
+  ],
+  "pattern": "Speaking of + noun, + clause/question; \"Speaking of which, ...\"",
+  "trap": "\"Talking about food, so ...\" needs no \"so\" → \"Speaking of food, have you eaten?\"",
+  "ask": "Move from the weather to films to food, using \"Speaking of ...\" each time.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-or-something",
+  "word": "or something",
+  "ipa": "/ɔː ˈsʌm.θɪŋ/",
+  "say": "or SUM-thing",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "or a similar thing",
+    "def": "Added when you are not exact or do not want to push.",
+    "ur": "یا ایسا ہی کچھ",
+    "ex": "Shall we get a coffee or something?",
+    "photo": "two friends pointing at a row of small cafés"
+   }
+  ],
+  "implied": "It makes an invitation light: the other person can choose. \"Are you deaf or something?\" is an insult, so be careful.",
+  "colls": [
+   "a coffee or something",
+   "Dave or something",
+   "or something like that"
+  ],
+  "pattern": "noun/verb + or something",
+  "trap": "\"Coffee-shoffee\" doubling does not work in English → \"coffee or something\" or \"coffee and stuff\".",
+  "ask": "Suggest three plans to a friend with \"or something\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-and-so-on",
+  "word": "and so on",
+  "ipa": "/ænd ˌsəʊ ˈɒn/",
+  "say": "and soh ON",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "and other similar things",
+    "def": "Used at the end of a list to show that there is more.",
+    "ur": "وغیرہ وغیرہ",
+    "ex": "Bring warm clothes: gloves, a hat and so on.",
+    "photo": "woollen gloves, hat and scarf laid out on a bed"
+   }
+  ],
+  "implied": "Neutral and safe in class, at work and in writing. With friends people say \"and stuff\" or \"and that sort of thing\".",
+  "colls": [
+   "and so on",
+   "and so on and so forth",
+   "hats, gloves and so on"
+  ],
+  "pattern": "list + and so on",
+  "trap": "\"Etc etc\" in speech sounds impatient. \"And so on\" needs two examples or more before it.",
+  "ask": "What do you need for a day at the beach? End your list with \"and so on\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-after-all",
+  "word": "after all",
+  "ipa": "/ˌɑːf.tər ˈɔːl/",
+  "say": "ahf-tuh ORL",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "remember this reason",
+    "def": "Used to add a reason that the listener should remember.",
+    "ur": "آخر",
+    "ex": "Let her sleep. After all, it's Sunday.",
+    "photo": "girl sleeping under a duvet in late morning light"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "in spite of what we expected",
+    "def": "Used when something turns out different from what was planned.",
+    "ur": "آخرکار، توقع کے برعکس",
+    "ex": "It didn't rain after all.",
+    "photo": "people folding unused umbrellas under a blue sky"
+   }
+  ],
+  "implied": "The first use gently wins an argument: \"You know this already.\" The second one shows a change of plan.",
+  "colls": [
+   "after all",
+   "after all, it's only",
+   "came after all",
+   "not so bad after all"
+  ],
+  "pattern": "After all, + clause (reason); clause + after all (surprise)",
+  "trap": "It does not mean \"finally\": \"After all, we reached home\" → \"Finally, we got home\" or \"In the end\".",
+  "ask": "Give a reason to eat cake today, starting with \"After all, ...\".",
+  "syn": [],
+  "opp": [],
+  "link": "We went out after all; it was, after all, my birthday."
+ },
+ {
+  "id": "lf-fillers-reactions-i-see",
+  "word": "I see",
+  "ipa": "/aɪ ˈsiː/",
+  "say": "eye SEE",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "now I understand",
+    "def": "Said when you understand something that was explained.",
+    "ur": "اچھا، سمجھ گیا",
+    "ex": "\"You press this one first.\" \"Ah, I see.\"",
+    "photo": "old man nodding as a girl shows him a radio"
+   }
+  ],
+  "implied": "Friendly with \"Ah\" or \"Oh\" before it. A flat \"I see.\" from a boss or parent means trouble.",
+  "colls": [
+   "oh, I see",
+   "ah, I see",
+   "I see what you mean",
+   "I see, thanks"
+  ],
+  "pattern": "a reply by itself",
+  "trap": "\"Acha acha\" is not understood → \"I see\", \"right\" or \"OK\". Vary them while you listen.",
+  "ask": "I will explain a card game. React naturally at each step.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-uh-huh",
+  "word": "uh-huh",
+  "ipa": "/ʌˈhʌ/",
+  "say": "uh-HUH",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "yes, go on",
+    "def": "A sound that means \"yes\" or \"I'm listening\".",
+    "ur": "ہوں، جی ہاں",
+    "ex": "\"So I opened the door ...\" \"Uh-huh.\" \"And there he was!\"",
+    "photo": "woman on the phone nodding while stirring a pot"
+   }
+  ],
+  "implied": "On the phone it is essential: with no sounds from you, they will ask \"Are you still there?\" To a judge or examiner, say \"yes\".",
+  "colls": [
+   "uh-huh, go on",
+   "uh-huh, I see",
+   "mm-hm"
+  ],
+  "pattern": "a reply by itself; the second part goes up",
+  "trap": "\"Uh-uh\", with the first part higher, means NO. Listen to the tune.",
+  "ask": "Listen to my story and use three different listening sounds.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-really",
+  "word": "really?",
+  "ipa": "/ˈrɪə.li/",
+  "say": "REE-uh-lee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "showing interest or surprise",
+    "def": "Said to show that you are interested or surprised.",
+    "ur": "واقعی؟",
+    "ex": "\"I grew up on a boat.\" \"Really? What was that like?\"",
+    "photo": "wide-eyed woman leaning forward across a café table"
+   }
+  ],
+  "implied": "It is a sign of interest, not of doubt. Follow it with a question. \"Oh, really.\" going down is cold or sarcastic.",
+  "colls": [
+   "oh, really?",
+   "really? why?",
+   "did he really?",
+   "no, really?"
+  ],
+  "pattern": "a reply; or an echo: \"Did you?\", \"Have you?\", \"Is she?\"",
+  "trap": "No need to swear that it is true: \"Really?\" \"Yes!\" is enough. No \"By God\" or \"promise\".",
+  "ask": "I will tell you four facts. React with \"Really?\" and one question each time.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-wow",
+  "word": "wow",
+  "ipa": "/waʊ/",
+  "say": "WOW",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "great surprise or admiration",
+    "def": "Said when something is surprising or impressive.",
+    "ur": "واہ",
+    "ex": "Wow, look at that view!",
+    "photo": "hikers with open mouths above a sea of clouds"
+   }
+  ],
+  "implied": "Energy matters: a flat \"Wow\" sounds bored or shocked. British people often use less: \"That's not bad at all\" may be high praise.",
+  "colls": [
+   "wow, amazing",
+   "oh wow",
+   "wow, really?",
+   "the wow factor"
+  ],
+  "pattern": "a reply by itself, or Wow, + clause",
+  "trap": "Use it for something real. A \"wow\" for every small thing sounds false.",
+  "ask": "React to: a friend's new baby, a £900 dinner bill, a lost tooth.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-oops",
+  "word": "oops",
+  "ipa": "/ʊps/",
+  "say": "UUPS",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "I made a small mistake",
+    "def": "Said when you drop something or make a small mistake.",
+    "ur": "اوہ، غلطی ہو گئی",
+    "ex": "Oops, I've sent it to the wrong person!",
+    "photo": "boy staring at a dropped ice cream on the pavement"
+   }
+  ],
+  "implied": "Only for small things. If someone is hurt or it is expensive, \"oops\" sounds heartless; say \"Oh no, I'm so sorry!\"",
+  "colls": [
+   "oops, sorry",
+   "oops, my mistake",
+   "whoops"
+  ],
+  "pattern": "Oops, + clause",
+  "trap": "\"O teri!\" and \"Hai Allah!\" do not travel → \"Oops!\" for yourself, \"Oh no!\" for others.",
+  "ask": "What do you say when you drop a cup at home, and at a friend's house?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-ouch",
+  "word": "ouch",
+  "ipa": "/aʊtʃ/",
+  "say": "OWCH",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "literal",
+    "gloss": "that hurts",
+    "def": "Said when you feel sudden pain.",
+    "ur": "آہ، اوئی",
+    "ex": "Ouch! I've burnt my finger.",
+    "photo": "cook shaking a red finger beside a hot pan"
+   },
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "that sounds painful or expensive",
+    "def": "Said about unkind words or a high price.",
+    "ur": "اُف، یہ تو چبھ گیا",
+    "ex": "\"She said your singing was like a sick cow.\" \"Ouch!\"",
+    "photo": "man clutching his chest and laughing at a table"
+   }
+  ],
+  "implied": "The second use is humorous sympathy. For real bad news say \"I'm sorry to hear that\".",
+  "colls": [
+   "ouch, that hurt",
+   "ouch, that's expensive",
+   "ouch, my toe"
+  ],
+  "pattern": "a cry by itself, or Ouch, + clause",
+  "trap": "In English \"Ow!\" and \"Ouch!\" are automatic. Urdu \"Ooi!\" will not be recognised as pain.",
+  "ask": "What was your last \"ouch\" moment, for your body or for your wallet?",
+  "syn": [],
+  "opp": [],
+  "link": "Ouch! The door hit my hand, and the repair cost £200. Ouch again."
+ },
+ {
+  "id": "lf-fillers-reactions-phew",
+  "word": "phew",
+  "ipa": "/fjuː/",
+  "say": "FYOO",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "I am relieved",
+    "def": "Said when you are glad that something bad did not happen, or when you are hot or tired.",
+    "ur": "شکر ہے، اُف",
+    "ex": "Phew, that was close!",
+    "photo": "driver wiping his forehead beside a car stopped at a wall"
+   }
+  ],
+  "implied": "In real speech it is a breath out, not a clear word. It tells people that you were truly worried.",
+  "colls": [
+   "phew, that was close",
+   "phew, it's hot",
+   "phew, just in time"
+  ],
+  "pattern": "Phew, + clause",
+  "trap": "It sounds like \"few\". It is relief, not disgust: that is \"ugh\" or \"yuck\".",
+  "ask": "Tell a short story that ends with \"Phew!\"",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-ugh",
+  "word": "ugh",
+  "ipa": "/ʌɡ/",
+  "say": "UG",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "disgust or annoyance",
+    "def": "Said when something is unpleasant or annoying.",
+    "ur": "اُف، چھی",
+    "ex": "Ugh, there's a hair in my soup.",
+    "photo": "woman pulling a face over a bowl of soup"
+   }
+  ],
+  "implied": "Never use it about food that somebody cooked for you, or about a person's body. For Mondays and traffic it is perfect.",
+  "colls": [
+   "ugh, not again",
+   "ugh, Mondays",
+   "ugh, that's disgusting"
+  ],
+  "pattern": "Ugh, + clause/noun",
+  "trap": "In Urdu \"uff\" can mean pain, heat or admiration; \"ugh\" is only negative.",
+  "ask": "What makes you say \"ugh\" in the morning?",
+  "syn": [],
+  "opp": [
+   "yum"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-oh-dear",
+  "word": "oh dear",
+  "ipa": "/ˌəʊ ˈdɪə/",
+  "say": "oh DEER",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "mild worry or sympathy",
+    "def": "Said when something is slightly bad or sad.",
+    "ur": "ارے، اوہو",
+    "ex": "\"I've lost my glasses again.\" \"Oh dear. Have you looked on your head?\"",
+    "photo": "old woman searching a bag with glasses on her head"
+   }
+  ],
+  "implied": "Gentle and British, a little old-fashioned. For a death or a serious illness it is too small: say \"I'm so sorry\".",
+  "colls": [
+   "oh dear, poor you",
+   "oh dear, what happened?",
+   "oh dear me"
+  ],
+  "pattern": "a reply by itself, often + question",
+  "trap": "It is not calling anyone \"dear\". And do not begin messages to strangers with \"Dear\" alone, or call a colleague \"dear\".",
+  "ask": "React to small bad news three times, each with a helpful question.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-hang-on",
+  "word": "hang on",
+  "ipa": "/ˌhæŋ ˈɒn/",
+  "say": "hang ON",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hold tightly",
+    "def": "To hold something so that you do not fall.",
+    "ur": "مضبوطی سے پکڑنا",
+    "ex": "Hang on to the rail, the bus is moving!",
+    "photo": "child gripping a yellow pole inside a bus"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "wait a moment",
+    "def": "Said to ask someone to wait, or when you notice a problem.",
+    "ur": "ذرا ٹھہرو",
+    "ex": "Hang on, that's not my coat.",
+    "photo": "man in a hallway looking at a coat that is too small"
+   }
+  ],
+  "implied": "\"Hang on ...\" in a discussion means \"Something is wrong with what you said\". To a customer say \"One moment, please\".",
+  "colls": [
+   "hang on a minute",
+   "hang on a second",
+   "hang on tight",
+   "hang on, what?"
+  ],
+  "pattern": "hang on (+ a minute); hang on TO + thing",
+  "trap": "\"Wait, wait!\" with a raised hand can look rude → \"Hang on a second\".",
+  "ask": "You notice a mistake on a restaurant bill. Start with \"Hang on, ...\".",
+  "syn": [],
+  "opp": [],
+  "link": "Hang on, I said hang on to the dog!"
+ },
+ {
+  "id": "lf-fillers-reactions-no-wonder",
+  "word": "no wonder",
+  "ipa": "/ˌnəʊ ˈwʌn.də/",
+  "say": "noh WUN-duh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "now I see why",
+    "def": "Used when you learn the reason for something and it makes sense.",
+    "ur": "تبھی تو، کوئی حیرت نہیں",
+    "ex": "You've had no lunch? No wonder you're grumpy!",
+    "photo": "hungry child frowning with an empty lunch box"
+   }
+  ],
+  "implied": "It shows sympathy together with sudden understanding. With a sharp voice it blames: \"No wonder you failed.\"",
+  "colls": [
+   "no wonder",
+   "it's no wonder that",
+   "no wonder he's tired",
+   "little wonder"
+  ],
+  "pattern": "No wonder + clause",
+  "trap": "\"That's why no wonder\" → choose one: \"That's why you're tired\" or \"No wonder you're tired\".",
+  "ask": "I didn't sleep, I missed breakfast and my bus was late. React with \"No wonder ...\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-believe-it-or-not",
+  "word": "believe it or not",
+  "ipa": "/bɪˌliːv ɪt ɔː ˈnɒt/",
+  "say": "bi-leev it or NOT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "filler",
+    "kind": "figurative",
+    "gloss": "this is surprising but true",
+    "def": "Used before a fact that people will find hard to believe.",
+    "ur": "مانیں یا نہ مانیں",
+    "ex": "Believe it or not, I used to be shy.",
+    "photo": "confident woman dancing on a table at a party"
+   }
+  ],
+  "implied": "It asks for attention and a reaction, so the polite listener says \"Really?\" or \"No!\"",
+  "colls": [
+   "believe it or not",
+   "believe it or not, he's 80",
+   "and, believe it or not"
+  ],
+  "pattern": "Believe it or not, + clause",
+  "trap": "\"You will not believe but\" → \"Believe it or not, ...\" or \"You won't believe this, but ...\".",
+  "ask": "Tell me two surprising true facts about yourself with this phrase.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-fair-enough",
+  "word": "fair enough",
+  "ipa": "/ˌfeər ɪˈnʌf/",
+  "say": "fair i-NUF",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "I accept that, but not everything",
+    "def": "Used to admit that one point is reasonable before you disagree with another.",
+    "ur": "چلو یہ بات تو ٹھیک ہے، لیکن",
+    "ex": "Fair enough, he's busy, but he could still send a message.",
+    "photo": "two friends talking on a sofa, one with an open palm"
+   }
+  ],
+  "implied": "It closes a point without a fight and keeps the friendship. Followed by \"but\", it says \"One point to you, now listen to mine\".",
+  "colls": [
+   "fair enough, but",
+   "that's fair enough",
+   "OK, fair enough",
+   "seems fair enough"
+  ],
+  "pattern": "Fair enough, + clause + BUT ...; or alone as a reply",
+  "trap": "It does not mean \"very beautiful\" or \"enough money\". With your boss, \"I understand\" is more suitable.",
+  "ask": "A friend refuses your plan with a good reason. Accept it, then suggest something else.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-no-way",
+  "word": "no way",
+  "ipa": "/ˌnəʊ ˈweɪ/",
+  "say": "noh WAY",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "interjection",
+    "kind": "figurative",
+    "gloss": "absolutely not",
+    "def": "A strong refusal, or a way of saying that something is impossible.",
+    "ur": "ہرگز نہیں، ناممکن",
+    "ex": "\"Will you jump first?\" \"No way!\"",
+    "photo": "boy backing away from the edge of a high diving board"
+   }
+  ],
+  "implied": "To friends it is playful and strong; to a boss, a teacher or an official it is rude. Then say \"I'm afraid I can't\".",
+  "colls": [
+   "no way!",
+   "there's no way",
+   "no way am I going",
+   "in no way"
+  ],
+  "pattern": "No way! / There's no way (that) + clause / No way + am I + verb-ing",
+  "trap": "The voice decides: high and long means surprise (\"Tell me more!\"), low and short means refusal.",
+  "ask": "Refuse three crazy suggestions with \"No way!\", then refuse the same things politely to a boss.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-that-makes-sense",
+  "word": "That makes sense.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that you understand the reason",
+    "def": "You say that an explanation is clear and reasonable.",
+    "ur": "بات سمجھ میں آتی ہے",
+    "ex": "\"We leave at five to miss the traffic.\" \"That makes sense.\""
+   }
+  ],
+  "implied": "A calm, intelligent-sounding reply for work and study. It agrees with the logic, not always with the plan.",
+  "colls": [
+   "That explains it.",
+   "Oh, now I get it.",
+   "It doesn't make sense to me."
+  ],
+  "pattern": "something makes sense (TO somebody)",
+  "trap": "\"It is making sense\" → \"It makes sense\" (no -ing).",
+  "ask": "I will explain three odd rules. Say if they make sense and why.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-how-do-you-mean",
+  "word": "How do you mean?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for more explanation",
+    "def": "You ask someone to explain what they have just said.",
+    "ur": "یعنی؟ کیا مطلب؟",
+    "ex": "\"He's a bit difficult.\" \"How do you mean?\" \"Well, he never says no, he just doesn't do it.\""
+   }
+  ],
+  "implied": "Softer than \"What do you mean?\", which can sound angry when the stress falls on \"mean\".",
+  "colls": [
+   "In what way?",
+   "Such as?",
+   "What makes you say that?"
+  ],
+  "pattern": "a fixed British question; Americans say \"What do you mean?\"",
+  "trap": "\"What is your meaning?\" → \"How do you mean?\" or \"What do you mean?\"",
+  "ask": "Someone says your English is \"interesting\". Ask them politely to explain.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-that-reminds-me-i-need-to-call",
+  "word": "That reminds me, I need to call Mum.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that something made you remember",
+    "def": "You say that the talk has just made you think of another thing.",
+    "ur": "اس سے یاد آیا، امی کو فون کرنا ہے",
+    "ex": "\"It's Sara's birthday soon.\" \"That reminds me, I need to call Mum.\""
+   }
+  ],
+  "implied": "A smooth way to change the subject or even to leave: nobody can argue with a memory.",
+  "colls": [
+   "Before I forget, ...",
+   "While I remember, ...",
+   "Oh, that reminds me!"
+  ],
+  "pattern": "that reminds me (OF + thing); remind somebody TO + verb",
+  "trap": "\"I remembered from this\" → \"That reminds me\". A person reminds you; you remember.",
+  "ask": "Change the subject three times in a chat using \"That reminds me\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-what-was-i-saying",
+  "word": "What was I saying?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "admit that you lost your place",
+    "def": "You ask yourself or others what you were talking about.",
+    "ur": "میں کیا کہہ رہی تھی؟",
+    "ex": "\"Sorry, that was my neighbour. What was I saying?\" \"You'd just got off the bus.\""
+   }
+  ],
+  "implied": "It happens to everybody and shows no weakness. A good listener helps you back into the story.",
+  "colls": [
+   "Where was I?",
+   "I've lost my thread.",
+   "Oh yes, the bus!"
+  ],
+  "pattern": "question word + was I + verb-ing?",
+  "trap": "\"What I was saying?\" → \"What WAS I saying?\"",
+  "ask": "Tell a story, stop in the middle to answer the phone, and find your way back.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-lucky-you",
+  "word": "Lucky you!",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "react to someone's good luck",
+    "def": "You say that somebody is fortunate, with friendly envy.",
+    "ur": "تمہاری تو موج ہے!",
+    "ex": "\"I've got the whole week off.\" \"Lucky you! I'm working till Saturday.\""
+   }
+  ],
+  "implied": "Warm when you smile. For something they worked hard for, say \"Well done!\" instead, because luck had nothing to do with it.",
+  "colls": [
+   "I'm so jealous!",
+   "Good for you!",
+   "All right for some!"
+  ],
+  "pattern": "Lucky + you/him/her/them",
+  "trap": "\"You are so lucky, mashallah\" can be shortened to \"Lucky you!\" with people who do not know the word.",
+  "ask": "React to: a free ticket, a new house after years of saving, a day off.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-poor-you",
+  "word": "Poor you!",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "show sympathy for a small problem",
+    "def": "You say you are sorry about someone's bad day or cold.",
+    "ur": "بے چارے!",
+    "ex": "\"I've had toothache all night.\" \"Poor you! Have you taken anything for it?\""
+   }
+  ],
+  "implied": "For colds, bad sleep and long journeys. For death or real tragedy it is much too light, and with a flat voice it mocks.",
+  "colls": [
+   "Oh no, poor thing!",
+   "That sounds horrible.",
+   "You poor thing!"
+  ],
+  "pattern": "Poor + you/him/her/thing",
+  "trap": "It has nothing to do with money here. \"Poor fellow\" and \"bechara\" → \"Poor thing!\"",
+  "ask": "I have a cold, I missed my train and my boss is angry. Comfort me.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-oh-well-never-mind",
+  "word": "Oh well, never mind.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "accept a small disappointment",
+    "def": "You say that something is a pity but not important.",
+    "ur": "چلو، کوئی بات نہیں",
+    "ex": "\"They've sold out of tickets.\" \"Oh well, never mind. Let's go for a walk instead.\""
+   }
+  ],
+  "implied": "Very British: disappointment lasts one second and then a new plan comes. Said by the person who lost something, it is brave; said to them, it may seem cold.",
+  "colls": [
+   "It can't be helped.",
+   "Maybe next time.",
+   "It's not the end of the world."
+  ],
+  "pattern": "Oh well, + new plan",
+  "trap": "\"What can be done now?\" sounds hopeless → \"Oh well, never mind\".",
+  "ask": "Your picnic is rained off. Accept it cheerfully and make another plan.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-let-me-think-about-that-for-a",
+  "word": "Let me think about that for a second.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for time before answering",
+    "def": "You tell someone that you need a moment to find an answer.",
+    "ur": "ذرا سوچنے دیں",
+    "ex": "\"What would you change about your city?\" \"Hmm, let me think about that for a second.\""
+   }
+  ],
+  "implied": "Excellent in interviews and speaking exams: it sounds thoughtful, not weak. Use it once, then really answer.",
+  "colls": [
+   "That's a good question.",
+   "Let me see.",
+   "How can I put this?"
+  ],
+  "pattern": "let + me + bare verb (no \"to\")",
+  "trap": "\"Give me time to think it\" → \"Let me think about it\". You think ABOUT something.",
+  "ask": "Answer three hard questions, each beginning with a different time-winner.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-not-again",
+  "word": "Not again!",
+  "level": "A2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain about a repeated problem",
+    "def": "You show that you are tired of the same bad thing happening.",
+    "ur": "پھر سے؟ حد ہو گئی!",
+    "ex": "\"The lift's broken.\" \"Not again! That's the third time this month.\""
+   }
+  ],
+  "implied": "It complains about the situation, not the listener. Said to a child who has spilled milk, it does blame.",
+  "colls": [
+   "Here we go again.",
+   "You must be joking.",
+   "That's typical!"
+  ],
+  "pattern": "Not + again! / Not + noun + again! (Not rain again!)",
+  "trap": "\"Again the light has gone\" → \"Not another power cut!\" or \"The power's gone again!\"",
+  "ask": "Think of three things that make you say \"Not again!\" in your daily life.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-fillers-reactions-good-for-you",
+  "word": "Good for you!",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "praise someone's decision or success",
+    "def": "You tell someone that you admire what they have done.",
+    "ur": "شاباش! بہت اچھا کیا!",
+    "ex": "\"I've finally stopped smoking.\" \"Good for you! That can't have been easy.\""
+   }
+  ],
+  "implied": "Sincere with energy. Slow and flat, \"Good for you\" means \"I don't care\", so give your voice some life.",
+  "colls": [
+   "Well done!",
+   "I'm proud of you!",
+   "Nice one!"
+  ],
+  "pattern": "good FOR + person",
+  "trap": "\"Congratulations\" is for events such as weddings and exams; \"Good for you!\" is for effort and brave choices.",
+  "ask": "A friend has left a bad job, another has learned to swim at sixty. React to both.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

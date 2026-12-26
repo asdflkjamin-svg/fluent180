@@ -1297,5 +1297,34 @@
   "syn": [],
   "opp": [],
   "link": ""
+ },
+ {
+  "id": "lf-problems-solutions-lets-not-make-a-big-deal-out",
+  "word": "Let's not make a big deal out of it.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "keep a small problem small",
+    "def": "You ask people not to treat something as very serious.",
+    "ur": "اسے اتنا بڑا مسئلہ نہ بنائیں",
+    "ex": "\"He forgot to invite us!\" \"It was a mistake. Let's not make a big deal out of it.\""
+   }
+  ],
+  "implied": "It calms your own side. If you hurt someone, do not say it to them: it sounds as if their feelings do not matter.",
+  "colls": [
+   "It's no big deal.",
+   "It's not worth arguing about.",
+   "Let's just move on."
+  ],
+  "pattern": "make a big deal (OUT) OF something",
+  "trap": "\"Don't make it an issue\" → \"Don't make a big deal out of it\".",
+  "ask": "Your sister is angry about a broken cup. Calm her.",
+  "syn": [],
+  "opp": [],
+  "link": ""
  }
 ]
