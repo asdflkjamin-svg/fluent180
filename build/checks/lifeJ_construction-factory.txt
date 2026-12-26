@@ -54,7 +54,7 @@ s ladder = one simple tool to climb; platform = the flat part you stand on
 
 # crane | /kreɪn/ | KRAYN | B1
 = noun | L | tall machine for lifting | A tall machine that lifts heavy things and moves them through the air. | کرین | Three huge cranes are standing over the new hospital. | yellow crane lifting a steel beam high above a half-built tower
-= verb | F | stretch your neck to see | To stretch your neck in order to see something. | گردن اونچی کر کے دیکھنا | He craned his neck to see over the crowd.
+= verb | F | stretch your neck to see | To stretch your neck in order to see something. | گردن اونچی کر کے دیکھنا | He craned his neck to see over the crowd. | man on tiptoe stretching his neck above a crowd
 i "Cranes everywhere" is how people describe a city that is growing fast.
 c a tower crane; a crane driver; lift by crane; operate a crane; crane your neck
 p a crane; crane your neck TO see
@@ -114,7 +114,7 @@ o completed
 
 # demolish | /dɪˈmɒl.ɪʃ/ | di-MOL-ish | B2
 = verb | L | destroy a building on purpose | To knock down a building completely. | گرانا، منہدم کرنا | They demolished the old cinema in one weekend. | machine tearing down an old building in clouds of dust
-= verb | F | eat it all very fast | To eat all of something very quickly. | چٹ کر جانا | The boys demolished two whole pizzas.
+= verb | F | eat it all very fast | To eat all of something very quickly. | چٹ کر جانا | The boys demolished two whole pizzas. | two boys grabbing the last slices from empty pizza boxes
 i For buildings it is often said with regret. For food it is a cheerful exaggeration, usually about children.
 c demolish a building; demolish an old house; be demolished; demolish an argument; demolish a pizza
 p demolish something; be demolished
@@ -138,7 +138,7 @@ l As the towers go up, the rents go up too.
 
 # load | /ləʊd/ | LOHD | B1
 = verb | L | put goods into a vehicle | To put heavy things into or onto a vehicle. | لادنا، مال چڑھانا | It took an hour to load the lorry. | workers passing heavy boxes into the back of a lorry
-= noun | F | a large amount | Informal: a lot of something. | ڈھیر سارا | We've got loads of time.
+= noun | F | a large amount | Informal: a lot of something. | ڈھیر سارا | We've got loads of time. | enormous pile of colourful clothes covering a whole bed
 i "Loads of" is friendly British chat, perfect for speaking and wrong for an essay.
 c load a lorry; load the van; a heavy load; loads of people; load up the car
 p load something INTO/ONTO + vehicle; load something WITH; loads OF
@@ -205,7 +205,7 @@ s pallet truck = small one that you pull by hand
 
 # machine | /məˈʃiːn/ | muh-SHEEN | A2
 = noun | L | equipment that does a job | A piece of equipment with moving parts that does work. | مشین | Don't put your hand in while the machine's running. | worker pressing a button beside a large metal press
-= noun | F | person who works without stopping | Someone who works or performs very hard without getting tired. | مشین کی طرح کام کرنے والا | She's a machine: three jobs and still cooks every night.
+= noun | F | person who works without stopping | Someone who works or performs very hard without getting tired. | مشین کی طرح کام کرنے والا | She's a machine: three jobs and still cooks every night. | sweating athlete doing push-ups while others lie on the floor
 i "He's a machine!" is admiring in sport and at the gym; "like a machine" can also mean without feeling.
 c a washing machine; operate a machine; the machine broke down; machine operator; by machine
 p a machine FOR + -ing; BY machine
@@ -257,7 +257,7 @@ o clock off
 
 # union | /ˈjuː.njən/ | YOO-nyun | B2
 = noun | L | organisation that protects workers | An organisation of workers that asks for better pay and conditions. | مزدور یونین، ٹریڈ یونین | The union's asking for a five per cent rise. | workers with raised hands voting together in a crowded hall
-= noun | F | joining together | The act of two or more people or groups joining together. | اتحاد، ملاپ | A marriage is a union of two families.
+= noun | F | joining together | The act of two or more people or groups joining together. | اتحاد، ملاپ | A marriage is a union of two families. | two families smiling and hugging together at a wedding
 i People feel strongly for or against unions, so listen first before you give an opinion at work.
 c join a union; a trade union; a union member; union leaders; the European Union
 p join/be in a union

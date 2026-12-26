@@ -1,6 +1,6 @@
 # earn | /ɜːn/ | URN | A2
 = verb | L | get money for work | To receive money for the work you do. | کمانا | She earns more than her older brother. | cook receiving an envelope of cash at the end of the week
-= verb | F | get because you deserve it | To get something good because you worked or behaved well. | حق دار بننا، حاصل کرنا | You've earned a rest after all that.
+= verb | F | get because you deserve it | To get something good because you worked or behaved well. | حق دار بننا، حاصل کرنا | You've earned a rest after all that. | tired gardener resting in a chair beside a finished flower bed
 i "How much do you earn?" is one of the most personal questions in Britain, even between brothers. "Well-earned" is warm praise.
 c earn money; earn a salary; earn a fortune; earn respect; a well-earned rest
 p earn + amount + a month / an hour
@@ -11,7 +11,7 @@ l She earns a small wage, but she has earned everybody's respect.
 
 # wage | /weɪdʒ/ | WAYJ | B1
 = noun | L | pay by the hour, day or week | Money paid for work, usually by the hour, day or week. | اجرت، مزدوری | The wages are low, but the tips help. | worker counting banknotes beside a parked lorry in evening sun
-= verb | F | carry on a war or campaign | To fight a war or campaign over a period of time. | جنگ جاری رکھنا | She's waging war on the ants in the kitchen.
+= verb | F | carry on a war or campaign | To fight a war or campaign over a period of time. | جنگ جاری رکھنا | She's waging war on the ants in the kitchen. | woman on her knees chasing ants with a cloth in a kitchen
 i "Wages" suggests manual or hourly jobs; "salary" suggests offices and a fixed monthly sum.
 c low wages; weekly wages; a daily wage; earn a decent wage; wage war on something
 p a wage OF + amount; wages (often plural)
@@ -40,7 +40,7 @@ s bank statement = shows what came in and went out of your account
 
 # gross | /ɡrəʊs/ | GROHSS | B2
 = adjective | L | before tax | Of pay: the total amount before tax and other money is taken off. | مجموعی، کٹوتی سے پہلے کی | That's forty thousand gross, not in your pocket. | person at a kitchen table with papers, coins and a calculator
-= adjective | F | disgusting | Informal: very unpleasant to look at, smell or taste. | گھناؤنا | There's hair in the sink. That's gross!
+= adjective | F | disgusting | Informal: very unpleasant to look at, smell or taste. | گھناؤنا | There's hair in the sink. That's gross! | person holding their nose beside a sink full of dirty dishes
 i Job adverts in Britain always give the gross figure, so your real money will be clearly less.
 c gross salary; gross income; earn 30,000 gross; that's gross!; gross profit
 p gross + salary/income; amount + gross
@@ -100,7 +100,7 @@ s savings = money you kept yourself; benefits = help from the state
 
 # bonus | /ˈbəʊ.nəs/ | BOH-nuss | B1 | neutral | positive
 = noun | L | extra pay | Extra money given to workers, usually for good work or at a holiday. | بونس، اضافی رقم | We each got a bonus before Eid. | smiling workers opening envelopes together beside their desks
-= noun | F | extra good thing | Something nice that you did not expect. | اضافی فائدہ | The hotel was cheap, and the sea view was a bonus.
+= noun | F | extra good thing | Something nice that you did not expect. | اضافی فائدہ | The hotel was cheap, and the sea view was a bonus. | surprised couple opening hotel curtains to a wide sea view
 i At work a bonus is a thank-you, not a right, unless the contract says so.
 c a Christmas bonus; get a bonus; pay a bonus; an added bonus; a cash bonus
 p a bonus OF + amount; an added bonus
@@ -111,7 +111,7 @@ l The bonus was welcome, and being home by four was an added bonus.
 
 # commission | /kəˈmɪʃ.ən/ | kuh-MISH-un | B2
 = noun | L | pay for each sale | Money a seller gets for each thing they sell. | کمیشن | He gets five per cent commission on every car. | car seller smiling and holding out keys to a couple
-= verb | L | order a piece of work | To ask an artist or writer to make something for you. | فرمائش پر بنوانا | They commissioned a painting of the old mill.
+= verb | L | order a piece of work | To ask an artist or writer to make something for you. | فرمائش پر بنوانا | They commissioned a painting of the old mill. | artist painting a large picture while the buyer watches
 i If you know someone is on commission, you hear their "This would look great on you!" differently.
 c on commission; earn commission; ten per cent commission; paid by commission; commission a painting
 p commission ON + sale; work ON commission
@@ -177,7 +177,7 @@ s catch = the hidden problem itself: "What's the catch?"
 
 # entitled to | /ɪnˈtaɪ.təld tə/ | in-TY-tuld tuh | B2
 = adjective | L | having a right to | Having the legal or official right to something. | حق دار | You're entitled to twenty-eight days' holiday a year. | worker pointing at a wall calendar while talking to a manager
-= adjective | F | thinking you deserve special treatment | Of a person: behaving as if they deserve more than others. | خود کو حق دار سمجھنے والا، نخریلا | He never says thank you. He's so entitled.
+= adjective | F | thinking you deserve special treatment | Of a person: behaving as if they deserve more than others. | خود کو حق دار سمجھنے والا، نخریلا | He never says thank you. He's so entitled. | man snapping his fingers at a waiter without looking up
 i "You're entitled to it" is encouraging: go and ask. "Entitled" alone about a person is an insult.
 c be entitled to a refund; entitled to sick pay; you're entitled to your opinion; so entitled
 p be entitled TO + noun; be entitled TO + verb
@@ -215,7 +215,7 @@ s benefit = more formal: insurance, pension, car
 
 # expenses | /ɪkˈspen.sɪz/ | ik-SPEN-siz | B2
 = noun | L | money spent for work and paid back | Money you spend while working that your employer pays back. | اخراجات (جو واپس ملیں) | Keep the taxi receipt and claim it on expenses. | traveller tucking a receipt into a wallet at a hotel desk
-= noun | L | money you spend on living | The money you spend on food, rent and other things. | خرچے | Our living expenses doubled when the twins arrived.
+= noun | L | money you spend on living | The money you spend on food, rent and other things. | خرچے | Our living expenses doubled when the twins arrived. | mother paying for a full trolley of food at a till
 i "It's on expenses!" is said happily when the company, not you, is paying for dinner.
 c claim expenses; travel expenses; on expenses; living expenses; keep your expenses down
 p claim something ON expenses
@@ -235,7 +235,7 @@ s off the books = American, clearly illegal
 
 # breach | /briːtʃ/ | BREECH | C1 | formal | negative
 = noun | L | breaking of a rule or contract | An act that breaks a law, promise or contract. | خلاف ورزی | Telling the newspapers was a breach of contract. | manager and employee in a tense talk over a document
-= noun | L | hole in a wall or defence | An opening made in a wall or line of defence. | شگاف | Water poured through a breach in the river wall.
+= noun | L | hole in a wall or defence | An opening made in a wall or line of defence. | شگاف | Water poured through a breach in the river wall. | brown water rushing through a broken earth wall by a river
 i A cold legal word: when it appears in a letter, stop arguing by yourself and get advice.
 c breach of contract; a security breach; in breach of the rules; a serious breach
 p a breach OF + rule; be IN breach OF
@@ -245,7 +245,7 @@ s violation = also formal, more American
 
 # sign | /saɪn/ | SYN | A2
 = verb | L | write your name to agree | To write your name on a document to show that you agree. | دستخط کرنا | Don't sign anything you haven't read. | hand holding a pen over the bottom of a printed page
-= noun | F | something that shows a fact | Something that shows what is true or may happen. | علامت، نشانی | It's a good sign that they called you back.
+= noun | F | something that shows a fact | Something that shows what is true or may happen. | علامت، نشانی | It's a good sign that they called you back. | dark heavy clouds gathering over a sunny field
 i Once you sign, "I didn't understand" is no excuse. Asking for a day to read it is normal and respected.
 c sign a contract; sign here; sign on the dotted line; a good sign; a sign of trouble
 p sign + document; a sign OF + noun / THAT + sentence
@@ -256,7 +256,7 @@ l He signed without reading, which was not a good sign.
 
 # decent | /ˈdiː.sənt/ | DEE-sunt | B1 | neutral | positive
 = adjective | L | good enough | Of a good enough standard; not amazing, but not bad. | معقول، اچھی خاصی | It's decent money for a student job. | happy student in apron receiving pay from a café owner
-= adjective | L | honest and kind | Behaving in a kind, fair and honest way. | شریف، بھلا مانس | He's a decent man and he pays on time.
+= adjective | L | honest and kind | Behaving in a kind, fair and honest way. | شریف، بھلا مانس | He's a decent man and he pays on time. | man helping an elderly stranger carry heavy bags upstairs
 i British people use it a lot: "decent" about pay or food is real praise, not a complaint.
 c a decent salary; decent money; a decent meal; a decent person; half-decent
 p a decent + noun; it's decent OF somebody TO do

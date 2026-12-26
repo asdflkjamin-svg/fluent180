@@ -1,0 +1,1529 @@
+[
+ {
+  "id": "lf-news-politics-news",
+  "word": "news",
+  "ipa": "/njuːz/",
+  "say": "NYOOZ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "reports of recent events",
+    "def": "Information about things that have just happened in the world, on TV, online or in a paper.",
+    "ur": "خبریں",
+    "ex": "I listen to the news on the way to work.",
+    "photo": "family on a sofa watching a television presenter behind a desk"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something new about someone's life",
+    "def": "New information about a person you know.",
+    "ur": "خبر، اطلاع",
+    "ex": "I've got some good news: Sana passed!",
+    "photo": "young woman on the phone jumping with joy in her kitchen"
+   }
+  ],
+  "implied": "\"The news\" is the programme or the reports; \"news\" alone is any new information. \"I've got some news\" makes people stop and listen, so say quickly whether it is good or bad.",
+  "colls": [
+   "watch the news",
+   "good news",
+   "a piece of news",
+   "hear the news",
+   "local news"
+  ],
+  "pattern": "the news + IS (singular); some news; a piece of news",
+  "trap": "\"The news are bad\" and \"a news\" → \"The news is bad\", \"some news\". It looks plural but takes a singular verb.",
+  "ask": "What was the last good news you heard?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-headline",
+  "word": "headline",
+  "ipa": "/ˈhed.laɪn/",
+  "say": "HED-line",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "title of a news story",
+    "def": "The large words above a news story that tell you what it is about.",
+    "ur": "سرخی، شہ سرخی",
+    "ex": "I only read the headlines on busy mornings.",
+    "photo": "man at breakfast looking closely at the front page of a folded newspaper"
+   }
+  ],
+  "implied": "Headlines leave out small words and use the present tense for the past: \"Minister quits\" means \"A minister has quit\". People complain about headlines that promise more than the story gives.",
+  "colls": [
+   "read the headlines",
+   "hit the headlines",
+   "a front-page headline",
+   "make headlines"
+  ],
+  "pattern": "the headline says (that) ...; hit/make the headlines",
+  "trap": "\"I saw in headings\" → \"I saw it in the headlines\". A heading is the title of a section in a document.",
+  "ask": "What headline would you love to read tomorrow morning?",
+  "syn": [
+   {
+    "w": "title",
+    "diff": "the name of a book, film or article"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-breaking-news",
+  "word": "breaking news",
+  "ipa": "/ˌbreɪ.kɪŋ ˈnjuːz/",
+  "say": "bray-king NYOOZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "news happening right now",
+    "def": "News that has only just arrived and is still developing.",
+    "ur": "تازہ ترین خبر، بریکنگ نیوز",
+    "ex": "They stopped the film for breaking news about the earthquake.",
+    "photo": "television reporter speaking into a microphone at night with rescue lights behind"
+   }
+  ],
+  "implied": "Early reports are often wrong, so careful people say \"It's still coming in\". Friends also use it as a joke: \"Breaking news: Ali has washed a plate.\"",
+  "colls": [
+   "breaking news from",
+   "interrupt for breaking news",
+   "a breaking story"
+  ],
+  "pattern": "breaking news ABOUT/FROM ...",
+  "trap": "\"A breaking news came\" → \"There was some breaking news\". It cannot be counted.",
+  "ask": "Where do you hear breaking news first, and do you trust it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-journalist",
+  "word": "journalist",
+  "ipa": "/ˈdʒɜː.nə.lɪst/",
+  "say": "JUR-nuh-list",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who reports the news",
+    "def": "A person whose job is to find, write or present news stories.",
+    "ur": "صحافی",
+    "ex": "A journalist rang to ask about the flood.",
+    "photo": "woman with a notebook interviewing a farmer beside a flooded field"
+   }
+  ],
+  "implied": "A neutral, respectful word. \"The media\" or \"the press\" is used when people complain about them all together.",
+  "colls": [
+   "a freelance journalist",
+   "a political journalist",
+   "talk to a journalist"
+  ],
+  "pattern": "a journalist WITH/FOR + newspaper or channel",
+  "trap": "\"He is a media person\" → \"He's a journalist\" or \"He works in the media\".",
+  "ask": "What question would you ask if you were a journalist in your town?",
+  "syn": [
+   {
+    "w": "reporter",
+    "diff": "a journalist who goes out to the event and describes it"
+   },
+   {
+    "w": "presenter",
+    "diff": "the person who reads or hosts the programme"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-article",
+  "word": "article",
+  "ipa": "/ˈɑː.tɪ.kəl/",
+  "say": "AH-ti-kul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "piece of writing in a paper or online",
+    "def": "One piece of writing about a subject in a newspaper, magazine or website.",
+    "ur": "مضمون",
+    "ex": "I read an interesting article about sleep.",
+    "photo": "person on a train reading a magazine spread with a large photo"
+   }
+  ],
+  "implied": "\"I read an article that said ...\" is a very common way to bring a topic into a chat. It also shows that the idea is not your own.",
+  "colls": [
+   "read an article",
+   "write an article",
+   "an article about",
+   "a newspaper article",
+   "an online article"
+  ],
+  "pattern": "an article ABOUT/ON something",
+  "trap": "\"I read in one article\" → \"I read in an article\". Use \"a/an\", not \"one\", when the number does not matter.",
+  "ask": "Tell me about an article you read recently.",
+  "syn": [
+   {
+    "w": "essay",
+    "diff": "a piece written for school or university"
+   },
+   {
+    "w": "column",
+    "diff": "a regular piece by the same writer"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-reliable-source",
+  "word": "reliable source",
+  "ipa": "/rɪˌlaɪ.ə.bəl ˈsɔːs/",
+  "say": "ri-ly-uh-bul SORSS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place you can trust for information",
+    "def": "A person, website or paper whose information is usually true.",
+    "ur": "معتبر ذریعہ",
+    "ex": "Check it with a reliable source before you share it.",
+    "photo": "student at a library table comparing two open books carefully"
+   }
+  ],
+  "implied": "Asking \"What's your source?\" can sound like a challenge. \"Where did you see that?\" is friendlier and does the same job.",
+  "colls": [
+   "a reliable source",
+   "according to a reliable source",
+   "check your sources",
+   "an official source"
+  ],
+  "pattern": "from a reliable source",
+  "trap": "\"Authentic news\" is South Asian usage → \"It's from a reliable source\".",
+  "ask": "Which news source do you find most reliable, and why?",
+  "syn": [],
+  "opp": [
+   "unreliable source"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-government",
+  "word": "government",
+  "ipa": "/ˈɡʌv.ən.mənt/",
+  "say": "GUV-un-munt",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the people who run a country",
+    "def": "The group of people who control a country and make its decisions.",
+    "ur": "حکومت",
+    "ex": "The government has promised to build more homes.",
+    "photo": "ministers in dark suits sitting round a long polished table"
+   }
+  ],
+  "implied": "In Britain \"the government\" means the ministers now in power, not the whole state. People blame \"the government\" in chat much as they blame the weather.",
+  "colls": [
+   "the local government",
+   "a new government",
+   "blame the government",
+   "government policy",
+   "bring down the government"
+  ],
+  "pattern": "the government HAS or HAVE + past participle (both are fine in British English)",
+  "trap": "\"He is in government job\" → \"He works for the government\" or \"He's a civil servant\".",
+  "ask": "What would you ask the government to fix first?",
+  "syn": [
+   {
+    "w": "state",
+    "diff": "the country's whole system of offices and services, whoever is in power"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-politics",
+  "word": "politics",
+  "ipa": "/ˈpɒl.ə.tɪks/",
+  "say": "POL-uh-tiks",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the business of power and government",
+    "def": "The ideas and activities connected with running a country.",
+    "ur": "سیاست",
+    "ex": "We never discuss politics at dinner.",
+    "photo": "older men in a tea shop leaning forward in a lively discussion"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "power games between people",
+    "def": "The way people in a group compete for power or favour.",
+    "ur": "اندرونی سیاست، جوڑ توڑ",
+    "ex": "I left that job because of the office politics.",
+    "photo": "two office workers whispering by a window while a colleague walks past"
+   }
+  ],
+  "implied": "Many people abroad avoid politics with new colleagues. In Pakistan it is a common first topic; elsewhere wait until the other person starts it.",
+  "colls": [
+   "talk about politics",
+   "go into politics",
+   "office politics",
+   "local politics",
+   "interested in politics"
+  ],
+  "pattern": "politics + IS (singular in general); go into politics",
+  "trap": "\"He is doing politics with me\" → \"He's playing games with me\".",
+  "ask": "Do people in your family talk about politics? What happens when they do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-politician",
+  "word": "politician",
+  "ipa": "/ˌpɒl.əˈtɪʃ.ən/",
+  "say": "pol-uh-TISH-un",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person whose work is politics",
+    "def": "A person who has been, or wants to be, elected to run things.",
+    "ur": "سیاست دان",
+    "ex": "The politician shook hands with everybody in the market.",
+    "photo": "smiling man in a suit shaking hands with stallholders at a street market"
+   }
+  ],
+  "implied": "The word often carries distrust: \"You sound like a politician\" means you did not answer the question.",
+  "colls": [
+   "a local politician",
+   "a leading politician",
+   "an honest politician",
+   "trust a politician"
+  ],
+  "pattern": "a politician (countable person); politics (the subject)",
+  "trap": "\"He is a politic\" → \"He's a politician\". The stress moves: POL-itics, poli-TI-cian.",
+  "ask": "What makes a good politician?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-party",
+  "word": "party",
+  "ipa": "/ˈpɑː.ti/",
+  "say": "PAH-tee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "political group",
+    "def": "An organised group with the same political ideas that tries to win elections.",
+    "ur": "سیاسی جماعت، پارٹی",
+    "ex": "Which party runs your city?",
+    "photo": "crowd of supporters waving plain green flags in an open field"
+   }
+  ],
+  "implied": "The context makes the difference from a birthday party. Asking \"Which party do you support?\" is quite personal abroad.",
+  "colls": [
+   "join a party",
+   "the ruling party",
+   "a party leader",
+   "support a party",
+   "an opposition party"
+  ],
+  "pattern": "the + name + Party; belong TO a party",
+  "trap": "\"He changed his party\" → \"He switched parties\" or \"He joined another party\".",
+  "ask": "How many main parties does your country have, and how do they differ?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-prime-minister",
+  "word": "prime minister",
+  "ipa": "/ˌpraɪm ˈmɪn.ɪ.stə/",
+  "say": "prime MIN-i-stuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "head of a government",
+    "def": "The leader of the government in countries such as Britain and Pakistan.",
+    "ur": "وزیرِ اعظم",
+    "ex": "The prime minister is speaking at nine tonight.",
+    "photo": "leader in a dark suit walking out of a black door toward cameras"
+   }
+  ],
+  "implied": "Often shortened to \"the PM\" in speech and headlines. The United States has no prime minister; there the president leads.",
+  "colls": [
+   "become prime minister",
+   "the former prime minister",
+   "the prime minister's office",
+   "elect a new prime minister"
+  ],
+  "pattern": "become prime minister (no article); THE prime minister (the person)",
+  "trap": "\"Prime minister said\" → \"The prime minister said\". Drop \"the\" only after \"become\" or \"as\", or before a name.",
+  "ask": "If you were prime minister for one day, what would you do?",
+  "syn": [
+   {
+    "w": "president",
+    "diff": "the head of a republic, with real power in some countries and mostly ceremonies in others"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-parliament",
+  "word": "parliament",
+  "ipa": "/ˈpɑː.lə.mənt/",
+  "say": "PAH-luh-munt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place where laws are made",
+    "def": "The group of elected people who discuss and make a country's laws, or their building.",
+    "ur": "پارلیمنٹ",
+    "ex": "Parliament will vote on the bill next week.",
+    "photo": "large curved hall with rows of green seats filled with people"
+   }
+  ],
+  "implied": "The \"i\" is silent. Usually no \"the\": \"in Parliament\". In America the same body is \"Congress\".",
+  "colls": [
+   "a member of parliament",
+   "in parliament",
+   "dissolve parliament",
+   "the Houses of Parliament"
+  ],
+  "pattern": "in/through parliament (usually without \"the\")",
+  "trap": "\"par-li-YA-ment\" → say PAH-luh-munt. Three beats, not four.",
+  "ask": "What is your country's parliament building like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-mp",
+  "word": "MP",
+  "ipa": "/ˌemˈpiː/",
+  "say": "em-PEE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "elected member of parliament",
+    "def": "A person elected to speak for one area in parliament.",
+    "ur": "رکنِ پارلیمنٹ",
+    "ex": "We wrote to our MP about the hospital closing.",
+    "photo": "woman listening to a local couple across a plain table in a community hall"
+   }
+  ],
+  "implied": "In Britain anyone can write to or meet their MP, and it sometimes helps with visa or housing trouble. Nobody needs a personal connection.",
+  "colls": [
+   "your local MP",
+   "write to your MP",
+   "elect an MP",
+   "a Labour MP"
+  ],
+  "pattern": "an MP (vowel sound, so \"an\"); the MP FOR + area",
+  "trap": "\"MNA\" is only understood in Pakistan → \"MP\" in Britain and Canada, \"congressman\" or \"congresswoman\" in the US. And \"a MP\" → \"an MP\".",
+  "ask": "What would you write to your MP about?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-election",
+  "word": "election",
+  "ipa": "/iˈlek.ʃən/",
+  "say": "i-LEK-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "when people choose leaders by voting",
+    "def": "A time when people vote to choose who will represent or lead them.",
+    "ur": "انتخابات، الیکشن",
+    "ex": "She's standing in the local election.",
+    "photo": "people dropping folded papers into a box in a school hall"
+   }
+  ],
+  "implied": "A \"general election\" is for the whole country; a \"local election\" is for councils. Say \"stand in\" in Britain and \"run in\" in America.",
+  "colls": [
+   "a general election",
+   "hold an election",
+   "win an election",
+   "call an election",
+   "election results"
+  ],
+  "pattern": "stand IN an election; win/lose an election",
+  "trap": "\"He is fighting the elections\" → \"He's standing in the election\". Also one event is singular: \"the election\".",
+  "ask": "What was the mood like in your town at the last election?",
+  "syn": [
+   {
+    "w": "vote",
+    "diff": "the choice each person makes"
+   },
+   {
+    "w": "referendum",
+    "diff": "a vote on one question, not on people"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-vote",
+  "word": "vote",
+  "ipa": "/vəʊt/",
+  "say": "VOHT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "choose in an election",
+    "def": "To show your choice officially, usually on paper or by raising a hand.",
+    "ur": "ووٹ دینا",
+    "ex": "I voted early, before work.",
+    "photo": "older woman putting a folded paper into a ballot box"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one person's choice",
+    "def": "The choice you make in an election or a meeting.",
+    "ur": "ووٹ",
+    "ex": "He won by only twelve votes.",
+    "photo": "hands raised around a meeting table while one person counts"
+   }
+  ],
+  "implied": "Who someone voted for is private in many countries. Among friends you also hear \"I vote we get pizza\", which is just a friendly suggestion.",
+  "colls": [
+   "vote for",
+   "vote against",
+   "cast a vote",
+   "the right to vote",
+   "count the votes"
+  ],
+  "pattern": "vote FOR/AGAINST someone; vote TO do something",
+  "trap": "\"I gave him vote\" and \"I casted my vote\" → \"I voted for him\", \"I cast my vote\".",
+  "ask": "How old were you when you first voted, or when will you vote?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-polling-station",
+  "word": "polling station",
+  "ipa": "/ˈpəʊ.lɪŋ ˌsteɪ.ʃən/",
+  "say": "POH-ling stay-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place where you vote",
+    "def": "The building, often a school, where people go to vote.",
+    "ur": "پولنگ اسٹیشن",
+    "ex": "The polling station is in the primary school.",
+    "photo": "queue of people waiting outside a small brick school building"
+   }
+  ],
+  "implied": "In Britain it opens from seven in the morning until ten at night on a normal working day, usually a Thursday. Americans say \"polling place\" or \"the polls\".",
+  "colls": [
+   "go to the polling station",
+   "the nearest polling station",
+   "queue at the polling station",
+   "polling day"
+  ],
+  "pattern": "at the polling station",
+  "trap": "\"Polling booth\" is the small private space inside; the building is the \"polling station\".",
+  "ask": "Describe what happens inside a polling station, step by step.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-campaign",
+  "word": "campaign",
+  "ipa": "/kæmˈpeɪn/",
+  "say": "kam-PAYN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "planned work to win or change something",
+    "def": "A series of activities to win an election or to change something.",
+    "ur": "مہم",
+    "ex": "The campaign for a new crossing took two years.",
+    "photo": "volunteers handing leaflets to people on a busy pavement"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "work publicly for a change",
+    "def": "To work in an organised way so that people support an idea or person.",
+    "ur": "مہم چلانا",
+    "ex": "Parents are campaigning for safer roads.",
+    "photo": "group of parents with children marching beside a road"
+   }
+  ],
+  "implied": "A positive, active word: ordinary people can campaign, not only politicians.",
+  "colls": [
+   "an election campaign",
+   "run a campaign",
+   "campaign against",
+   "a campaign for",
+   "launch a campaign"
+  ],
+  "pattern": "campaign FOR/AGAINST something",
+  "trap": "\"They are running a movement for\" a small local aim → \"They're campaigning for\". The \"g\" is silent.",
+  "ask": "What would you campaign for in your area?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-landslide",
+  "word": "landslide",
+  "ipa": "/ˈlænd.slaɪd/",
+  "say": "LAND-slide",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "huge election win",
+    "def": "A victory by a very large number of votes.",
+    "ur": "بھاری اکثریت سے کامیابی",
+    "ex": "They won by a landslide.",
+    "photo": "cheering crowd with raised arms and paper streamers falling at night"
+   }
+  ],
+  "implied": "The picture is of earth sweeping down a hill: nothing could stop it. Newspapers love the word.",
+  "colls": [
+   "win by a landslide",
+   "a landslide victory",
+   "a landslide win"
+  ],
+  "pattern": "win BY a landslide; a landslide victory",
+  "trap": "\"He won with heavy mandate\" is Pakistani newspaper English → \"He won by a landslide\".",
+  "ask": "Has any party in your country ever won by a landslide?",
+  "syn": [],
+  "opp": [
+   "a narrow win"
+  ],
+  "link": "",
+  "hook": "Think of a hillside sliding down: everything goes the same way."
+ },
+ {
+  "id": "lf-news-politics-majority",
+  "word": "majority",
+  "ipa": "/məˈdʒɒr.ə.ti/",
+  "say": "muh-JOR-uh-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "more than half",
+    "def": "The larger part of a group, more than half.",
+    "ur": "اکثریت",
+    "ex": "The majority of people here own a phone.",
+    "photo": "classroom where most of the children have their hands raised"
+   }
+  ],
+  "implied": "It sounds more exact and formal than \"most people\". In chat, \"most\" is better.",
+  "colls": [
+   "the majority of",
+   "the vast majority",
+   "a small majority",
+   "win a majority"
+  ],
+  "pattern": "the majority OF + plural noun + plural verb",
+  "trap": "\"Majority of the people\" and \"Mostly people think\" → \"The majority of people\", \"Most people think\".",
+  "ask": "What do the majority of people in your street do for a living?",
+  "syn": [],
+  "opp": [
+   "minority"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-the-opposition",
+  "word": "the opposition",
+  "ipa": "/ði ˌɒp.əˈzɪʃ.ən/",
+  "say": "dhee op-uh-ZISH-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "main parties not in power",
+    "def": "The parties in parliament that are not in the government.",
+    "ur": "حزبِ اختلاف، اپوزیشن",
+    "ex": "The opposition called the plan a waste of money.",
+    "photo": "politician standing and pointing across a hall at people on facing benches"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "disagreement with a plan",
+    "def": "Strong disagreement with an idea or plan.",
+    "ur": "مخالفت",
+    "ex": "There was a lot of opposition to the new motorway.",
+    "photo": "villagers standing together with folded arms in front of a digger"
+   }
+  ],
+  "implied": "Criticising the government is the opposition's normal job, so it is not seen as disloyal. In sport, \"the opposition\" is simply the other team.",
+  "colls": [
+   "the leader of the opposition",
+   "opposition to",
+   "face opposition",
+   "an opposition party"
+  ],
+  "pattern": "opposition TO something; the opposition HAS/HAVE",
+  "trap": "\"Opposition of the plan\" → \"opposition to the plan\".",
+  "ask": "Is there anything in your area that people show strong opposition to?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-democracy",
+  "word": "democracy",
+  "ipa": "/dɪˈmɒk.rə.si/",
+  "say": "di-MOK-ruh-see",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "system where people choose leaders",
+    "def": "A system in which people vote for their leaders and can speak freely, or a country with this system.",
+    "ur": "جمہوریت",
+    "ex": "You can't have a democracy without free elections.",
+    "photo": "long line of men and women waiting to vote in morning sun"
+   }
+  ],
+  "implied": "Used seriously, and also in family jokes: \"This isn't a democracy, go to bed!\"",
+  "colls": [
+   "a parliamentary democracy",
+   "live in a democracy",
+   "believe in democracy",
+   "a threat to democracy"
+  ],
+  "pattern": "democracy (the idea, no article); a democracy (a country)",
+  "trap": "\"The democracy is important\" → \"Democracy is important\". Stress the second part: di-MOK-ruh-see; \"democratic\" is dem-uh-KRAT-ik.",
+  "ask": "What does democracy need besides voting?",
+  "syn": [],
+  "opp": [
+   "dictatorship"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-policy",
+  "word": "policy",
+  "ipa": "/ˈpɒl.ə.si/",
+  "say": "POL-uh-see",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "official plan or rule",
+    "def": "What a government, company or party has decided to do about something.",
+    "ur": "پالیسی، حکمتِ عملی",
+    "ex": "What's their policy on housing?",
+    "photo": "official pointing at a large city model while colleagues listen"
+   }
+  ],
+  "implied": "Shops use it too: \"It's company policy\" means \"I can't change it, please don't argue with me.\"",
+  "colls": [
+   "a policy on",
+   "government policy",
+   "company policy",
+   "change a policy",
+   "an insurance policy"
+  ],
+  "pattern": "a policy ON something; it is our policy TO do something",
+  "trap": "\"Polices\" for the plural → \"policies\". And \"police\" (puh-LEESS) is a different word.",
+  "ask": "What policy at your work or college would you change?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-protest",
+  "word": "protest",
+  "ipa": "/ˈprəʊ.test/",
+  "say": "PROH-test",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "public show of disagreement",
+    "def": "An event where people gather to say they are against something.",
+    "ur": "احتجاج، مظاہرہ",
+    "ex": "There's a protest outside the town hall.",
+    "photo": "large crowd marching down a city street with raised fists"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say publicly that you disagree",
+    "def": "To show in public that you are against something; stressed pruh-TEST.",
+    "ur": "احتجاج کرنا",
+    "ex": "Students protested against the higher fees.",
+    "photo": "students sitting together on the steps of a large building"
+   }
+  ],
+  "implied": "Peaceful protests are legal and common in many countries. People ask about them for a practical reason too: the roads and buses may be blocked.",
+  "colls": [
+   "a peaceful protest",
+   "hold a protest",
+   "protest against",
+   "join a protest",
+   "protest march"
+  ],
+  "pattern": "protest AGAINST/ABOUT something; hold a protest",
+  "trap": "\"Sit-in\", \"dharna\" and \"rally\" are not the same: \"There was a dharna\" → \"There was a sit-in\".",
+  "ask": "Have you ever seen a protest? What was it about?",
+  "syn": [
+   {
+    "w": "march",
+    "diff": "a protest that walks along a route"
+   },
+   {
+    "w": "riot",
+    "diff": "a violent crowd breaking things"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-opinion-poll",
+  "word": "opinion poll",
+  "ipa": "/əˈpɪn.jən ˌpəʊl/",
+  "say": "uh-PIN-yun pohl",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "survey of what people think",
+    "def": "A set of questions put to many people to find out what the public thinks.",
+    "ur": "رائے عامہ کا جائزہ",
+    "ex": "The latest opinion poll puts the two parties level.",
+    "photo": "woman with a clipboard asking a passer-by questions on a pavement"
+   }
+  ],
+  "implied": "Polls are often wrong, and \"The polls say ...\" usually gets the answer \"We'll see\".",
+  "colls": [
+   "the latest opinion poll",
+   "carry out an opinion poll",
+   "ahead in the polls",
+   "the polls suggest"
+  ],
+  "pattern": "an opinion poll ON/ABOUT; ahead/behind IN the polls",
+  "trap": "\"Pole\" is a stick; \"poll\" is a survey. They sound the same, so be careful in writing.",
+  "ask": "If you could run an opinion poll in your city, what would you ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-debate",
+  "word": "debate",
+  "ipa": "/dɪˈbeɪt/",
+  "say": "di-BAYT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "formal discussion of two sides",
+    "def": "A discussion where people with different opinions speak in turn.",
+    "ur": "مباحثہ، بحث",
+    "ex": "The leaders' debate is on TV tonight.",
+    "photo": "two speakers at separate stands facing each other on a lit stage"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "think about whether to do something",
+    "def": "To consider something carefully before you decide.",
+    "ur": "سوچ بچار کرنا",
+    "ex": "I'm debating whether to go to the party.",
+    "photo": "woman holding two coats and looking undecided in a hallway"
+   }
+  ],
+  "implied": "A debate has rules and respect; an argument has raised voices. Calling a fight \"a debate\" is a polite joke.",
+  "colls": [
+   "a heated debate",
+   "a TV debate",
+   "have a debate about",
+   "debate whether to"
+  ],
+  "pattern": "a debate ABOUT/ON; debate WHETHER to do",
+  "trap": "\"We debated on this topic\" → \"We debated this topic\". No preposition after the verb.",
+  "ask": "What are you debating whether to do this year?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-corruption",
+  "word": "corruption",
+  "ipa": "/kəˈrʌp.ʃən/",
+  "say": "kuh-RUP-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dishonest use of power",
+    "def": "Using a public position to get money or favours in a dishonest way.",
+    "ur": "بدعنوانی، کرپشن",
+    "ex": "He lost his job after a corruption inquiry.",
+    "photo": "hand passing a thick envelope to another hand under a desk"
+   }
+  ],
+  "implied": "A heavy accusation. About a named person say \"accused of corruption\" unless a court has decided.",
+  "colls": [
+   "accused of corruption",
+   "fight corruption",
+   "widespread corruption",
+   "a corruption scandal"
+  ],
+  "pattern": "corruption IN + place; accused OF corruption",
+  "trap": "\"He did corruption\" → \"He was corrupt\" or \"He took bribes\". The adjective is \"corrupt\", not \"corrupted\" (that is for files).",
+  "ask": "What helps to stop corruption, in your opinion?",
+  "syn": [],
+  "opp": [
+   "honesty"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-left-wing",
+  "word": "left-wing",
+  "ipa": "/ˌleftˈwɪŋ/",
+  "say": "left-WING",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "wanting more equality and public services",
+    "def": "Supporting political ideas such as higher taxes on the rich and more public services.",
+    "ur": "بائیں بازو کا",
+    "ex": "It's quite a left-wing newspaper.",
+    "photo": "crowd of workers in overalls marching with plain red flags"
+   }
+  ],
+  "implied": "A description, not an insult, but some people use it as one. What counts as left-wing changes from country to country.",
+  "colls": [
+   "a left-wing party",
+   "left-wing views",
+   "quite left-wing",
+   "on the left"
+  ],
+  "pattern": "left-wing + noun; be left-wing",
+  "trap": "\"He is leftist wing\" → \"He's left-wing\" or \"He's on the left\".",
+  "ask": "Would you call the main newspaper in your country left-wing, right-wing or neither?",
+  "syn": [
+   {
+    "w": "centre",
+    "diff": "in the middle, not strongly left or right"
+   }
+  ],
+  "opp": [
+   "right-wing"
+  ],
+  "link": "",
+  "hook": "In the French assembly of 1789, supporters of change sat on the left."
+ },
+ {
+  "id": "lf-news-politics-right-wing",
+  "word": "right-wing",
+  "ipa": "/ˌraɪtˈwɪŋ/",
+  "say": "rite-WING",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "wanting tradition and lower taxes",
+    "def": "Supporting political ideas such as lower taxes, private business and traditional values.",
+    "ur": "دائیں بازو کا",
+    "ex": "My uncle is more right-wing than my dad.",
+    "photo": "older man in a tweed jacket speaking firmly at a village meeting"
+   }
+  ],
+  "implied": "Like \"left-wing\", it can be neutral or a criticism. \"Far right\" and \"far left\" are much stronger and always suggest extreme views.",
+  "colls": [
+   "a right-wing party",
+   "right-wing views",
+   "fairly right-wing",
+   "the far right"
+  ],
+  "pattern": "right-wing + noun; be right-wing",
+  "trap": "\"Right\" here is a side, not \"correct\": \"They are the right party\" means something else → \"They're a right-wing party\".",
+  "ask": "Do people become more right-wing as they get older? What do you think?",
+  "syn": [
+   {
+    "w": "conservative",
+    "diff": "liking tradition and slow change, also outside politics"
+   }
+  ],
+  "opp": [
+   "left-wing"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-turnout",
+  "word": "turnout",
+  "ipa": "/ˈtɜːn.aʊt/",
+  "say": "TURN-owt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "how many people come or vote",
+    "def": "The number of people who vote in an election or come to an event.",
+    "ur": "ووٹ ڈالنے کی شرح، حاضری",
+    "ex": "Turnout was low because of the rain.",
+    "photo": "long queue of voters under umbrellas outside a hall"
+   }
+  ],
+  "implied": "\"A good turnout\" is a friendly thing to say about any event: a match, a school show, a funeral.",
+  "colls": [
+   "a high turnout",
+   "a low turnout",
+   "voter turnout",
+   "a good turnout"
+  ],
+  "pattern": "a turnout OF 60 per cent; turnout was high/low",
+  "trap": "\"Voting ratio was less\" → \"Turnout was low\".",
+  "ask": "What was the turnout like at the last event you went to?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-step-down",
+  "word": "step down",
+  "ipa": "/ˌstep ˈdaʊn/",
+  "say": "step DOWN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "leave an important job",
+    "def": "To leave an important position, by choice or under pressure.",
+    "ur": "عہدہ چھوڑنا، مستعفی ہونا",
+    "ex": "The minister stepped down after the scandal.",
+    "photo": "man in a suit walking away from an empty platform with bowed head"
+   }
+  ],
+  "implied": "Politer than \"was forced out\". News readers use it even when the person was clearly pushed.",
+  "colls": [
+   "step down as leader",
+   "refuse to step down",
+   "be asked to step down",
+   "call on him to step down"
+  ],
+  "pattern": "step down AS + job; step down FROM + post",
+  "trap": "\"He gave resignation\" → \"He resigned\" or \"He stepped down\".",
+  "ask": "When should a leader step down?",
+  "syn": [
+   {
+    "w": "resign",
+    "diff": "the exact word for formally leaving any job"
+   }
+  ],
+  "opp": [
+   "take office"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-crisis",
+  "word": "crisis",
+  "ipa": "/ˈkraɪ.sɪs/",
+  "say": "KRY-siss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "very serious, dangerous time",
+    "def": "A time of great difficulty or danger when something must be done.",
+    "ur": "بحران",
+    "ex": "The country is in the middle of a housing crisis.",
+    "photo": "empty supermarket shelves with one worried shopper standing in the aisle"
+   }
+  ],
+  "implied": "Newspapers use it a lot, so it has lost some of its force. For small problems people joke: \"We have a milk crisis.\"",
+  "colls": [
+   "an economic crisis",
+   "in crisis",
+   "a housing crisis",
+   "deal with a crisis",
+   "a crisis over"
+  ],
+  "pattern": "be IN crisis; a crisis IN/OVER something",
+  "trap": "Plural: \"two crisis\" → \"two crises\" (KRY-seez).",
+  "ask": "What crisis is your country dealing with at the moment?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-ban",
+  "word": "ban",
+  "ipa": "/bæn/",
+  "say": "BAN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "officially forbid",
+    "def": "To say officially that something is not allowed.",
+    "ur": "پابندی لگانا",
+    "ex": "They've banned plastic bags here.",
+    "photo": "shopper loading vegetables into a cloth bag beside a pile of paper bags"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "official order against something",
+    "def": "An official rule that something is not allowed.",
+    "ur": "پابندی",
+    "ex": "There's a ban on fireworks this year.",
+    "photo": "dark empty park at night with a guard standing by the gate"
+   }
+  ],
+  "implied": "Stronger than \"not allowed\": it suggests a rule with a punishment. \"My mum's banned me from the kitchen\" is playful.",
+  "colls": [
+   "ban smoking",
+   "a ban on",
+   "lift a ban",
+   "be banned from",
+   "a total ban"
+  ],
+  "pattern": "ban something; ban someone FROM doing; a ban ON something",
+  "trap": "\"They put ban on it\" → \"They've banned it\" or \"There's a ban on it\".",
+  "ask": "What would you ban if you could?",
+  "syn": [],
+  "opp": [
+   "allow"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-ceasefire",
+  "word": "ceasefire",
+  "ipa": "/ˈsiːs.faɪə/",
+  "say": "SEESS-fy-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "agreement to stop fighting",
+    "def": "An agreement between two sides in a war to stop fighting, often for a time.",
+    "ur": "جنگ بندی",
+    "ex": "The ceasefire held through the night.",
+    "photo": "soldiers sitting quietly beside sandbags in soft morning light"
+   }
+  ],
+  "implied": "It is not peace; it is a pause. Families joke about it after an argument: \"Shall we call a ceasefire?\"",
+  "colls": [
+   "agree a ceasefire",
+   "call for a ceasefire",
+   "break a ceasefire",
+   "the ceasefire is holding"
+  ],
+  "pattern": "a ceasefire BETWEEN A and B; the ceasefire holds/breaks down",
+  "trap": "\"They did the seize fire\" → \"They agreed a ceasefire\". Cease (stop) ends in an \"s\" sound; seize (grab) ends in \"z\".",
+  "ask": "What needs to happen after a ceasefire to make real peace?",
+  "syn": [
+   {
+    "w": "truce",
+    "diff": "a similar pause, also used for friends and children"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-did-you-see-the-news",
+  "word": "Did you see the news?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "start talking about an event",
+    "def": "You ask if someone knows about something important that has happened.",
+    "ur": "خبر دیکھی آپ نے؟",
+    "ex": "\"Did you see the news?\" \"No, what's happened?\""
+   }
+  ],
+  "implied": "It suggests something big, often bad. If they say no, tell them simply and calmly.",
+  "colls": [
+   "Have you heard?",
+   "Did you hear about the fire?",
+   "What's happened?",
+   "Have you seen what's going on?"
+  ],
+  "pattern": "Did you + see/hear + the news?",
+  "trap": "\"Did you saw the news?\" → \"Did you see the news?\" After \"did\", use the base verb.",
+  "ask": "Open a chat about a real news story with this question, then explain the story in two sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-its-all-over-the-news",
+  "word": "It's all over the news.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "everyone is reporting it",
+    "def": "Every channel and paper is talking about it.",
+    "ur": "ہر جگہ یہی خبر چل رہی ہے",
+    "ex": "\"How did you hear about the crash?\" \"It's all over the news.\""
+   }
+  ],
+  "implied": "It can also mean \"How can you not know?\" so say it kindly.",
+  "colls": [
+   "It's everywhere.",
+   "It's all anyone's talking about.",
+   "It was on the front page."
+  ],
+  "pattern": "be + all over + the news / the internet",
+  "trap": "\"It is coming in all news\" → \"It's all over the news\".",
+  "ask": "What story is all over the news this week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-whats-going-on-over-there",
+  "word": "What's going on over there?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about events in a place",
+    "def": "You ask someone to explain the situation in a country or place.",
+    "ur": "وہاں کیا ہو رہا ہے؟",
+    "ex": "\"What's going on over there? Is your family OK?\" \"They're fine, thanks. It's further north.\""
+   }
+  ],
+  "implied": "Colleagues may ask you this when Pakistan is in the news. It is usually concern, not criticism, so begin with \"My family's fine, thanks\".",
+  "colls": [
+   "Is your family all right?",
+   "What's the situation like?",
+   "It's not as bad as it looks.",
+   "Things have calmed down."
+  ],
+  "pattern": "What + be + going on + place?",
+  "trap": "\"What is happening there going?\" → \"What's going on over there?\"",
+  "ask": "A colleague asks this about your country. Answer in two calm sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-i-dont-really-follow-politics",
+  "word": "I don't really follow politics.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you are not interested",
+    "def": "You explain that you do not pay much attention to politics.",
+    "ur": "میں سیاست میں زیادہ دلچسپی نہیں رکھتا",
+    "ex": "\"What do you think of the new minister?\" \"I don't really follow politics, to be honest.\""
+   }
+  ],
+  "implied": "A safe, polite door out of the subject. Most people then change the topic.",
+  "colls": [
+   "I'm not very political.",
+   "I don't know enough about it.",
+   "I try to stay out of it."
+  ],
+  "pattern": "don't really + follow + politics/football/fashion",
+  "trap": "\"I have no interest from politics\" → \"I'm not interested in politics\".",
+  "ask": "Say this politely and then change the subject to something else.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-who-are-you-going-to-vote-for",
+  "word": "Who are you going to vote for?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone's choice",
+    "def": "You ask which party or person someone will choose.",
+    "ur": "آپ کس کو ووٹ دیں گے؟",
+    "ex": "\"Who are you going to vote for?\" \"I haven't made up my mind yet.\""
+   }
+  ],
+  "implied": "Fine with close friends, too personal with new colleagues. \"I'd rather keep that to myself\" is a normal answer and not rude.",
+  "colls": [
+   "I haven't decided yet.",
+   "I'd rather not say.",
+   "I always vote Green.",
+   "Are you going to vote?"
+  ],
+  "pattern": "Who + be going to + vote FOR?",
+  "trap": "\"Whom you will give vote?\" → \"Who are you going to vote for?\" The \"for\" stays at the end.",
+  "ask": "How would you answer this if you did not want to tell the person?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-theyre-all-as-bad-as-each-other",
+  "word": "They're all as bad as each other.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "no politician is better",
+    "def": "You say that every party or politician is equally poor.",
+    "ur": "سب ایک جیسے ہیں",
+    "ex": "\"So who should I vote for?\" \"Don't ask me. They're all as bad as each other.\""
+   }
+  ],
+  "implied": "A tired, very common complaint that people of any party can nod at. It often ends the political chat peacefully.",
+  "colls": [
+   "You can't trust any of them.",
+   "They never keep their promises.",
+   "It makes no difference who wins."
+  ],
+  "pattern": "all + as + adjective + as each other",
+  "trap": "\"They all are same to same\" → \"They're all the same\".",
+  "ask": "Do you agree that they are all as bad as each other? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-lets-not-talk-about-politics",
+  "word": "Let's not talk about politics.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "stop a political chat",
+    "def": "You suggest leaving the topic before it becomes an argument.",
+    "ur": "سیاست کی بات رہنے دیں",
+    "ex": "\"And another thing about that party ...\" \"Let's not talk about politics. Who wants tea?\""
+   }
+  ],
+  "implied": "Said with a smile and a new topic, it saves many family dinners. Without the smile it can sound like an order.",
+  "colls": [
+   "Let's change the subject.",
+   "Let's agree to disagree.",
+   "Not at the table, please."
+  ],
+  "pattern": "Let's not + base verb",
+  "trap": "\"Let's don't talk\" → \"Let's not talk\".",
+  "ask": "Two guests begin to argue about politics. Stop them kindly and offer a new topic.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-where-did-you-read-that",
+  "word": "Where did you read that?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the source",
+    "def": "You ask where some information comes from.",
+    "ur": "یہ آپ نے کہاں پڑھا؟",
+    "ex": "\"Apparently they're closing the airport.\" \"Really? Where did you read that?\""
+   }
+  ],
+  "implied": "With a curious voice it is interest; with a flat voice it means \"I don't believe you\".",
+  "colls": [
+   "Is that true?",
+   "Who told you that?",
+   "Are you sure about that?",
+   "I saw it online."
+  ],
+  "pattern": "Where did you + base verb + that?",
+  "trap": "\"From where you read it?\" → \"Where did you read that?\"",
+  "ask": "A friend shares a strange story. Question it politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-you-cant-believe-everything-you-read",
+  "word": "You can't believe everything you read.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "warn that a story may be false",
+    "def": "You remind someone that news and posts are often untrue.",
+    "ur": "ہر پڑھی ہوئی بات سچ نہیں ہوتی",
+    "ex": "\"It says garlic cures everything.\" \"Well, you can't believe everything you read.\""
+   }
+  ],
+  "implied": "A gentle way to doubt the story and not the person. \"You\" here means \"people in general\".",
+  "colls": [
+   "Take it with a pinch of salt.",
+   "It's probably fake.",
+   "Check it first.",
+   "I'd be careful with that."
+  ],
+  "pattern": "can't + believe + everything + (that) clause",
+  "trap": "\"You can't believe on everything\" → \"You can't believe everything\". \"Believe\" takes a direct object.",
+  "ask": "Tell me about something you read that turned out to be false.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

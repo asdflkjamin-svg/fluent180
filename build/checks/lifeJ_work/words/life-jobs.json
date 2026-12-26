@@ -92,43 +92,42 @@
   "link": ""
  },
  {
-  "id": "lf-jobs-career",
-  "word": "career",
-  "ipa": "/kəˈrɪə/",
-  "say": "kuh-REER",
-  "level": "B1",
+  "id": "lf-jobs-line-of-work",
+  "word": "line of work",
+  "ipa": "/ˌlaɪn əv ˈwɜːk/",
+  "say": "lyn uv WURK",
+  "level": "B2",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
-    "pos": "noun",
-    "kind": "literal",
-    "gloss": "your working life",
-    "def": "The jobs you do over many years, and how they develop.",
-    "ur": "کیریئر، پیشہ ورانہ زندگی",
-    "ex": "He started his career as a driver and now he owns the company.",
-    "photo": "young woman in a suit climbing wide office steps in morning light"
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "type of job",
+    "def": "The kind of work that someone does.",
+    "ur": "کام کی نوعیت، شعبہ",
+    "ex": "In my line of work, you meet all sorts of people.",
+    "photo": "taxi driver laughing with a passenger in the back seat"
    }
   ],
-  "implied": "A job pays this month's bills; a career goes somewhere. \"Career-minded\" praises ambition, but can hint that family comes second.",
+  "implied": "\"What line of work are you in?\" is an older, careful way to ask about a job. \"In my line of work\" often introduces a funny or sad story.",
   "colls": [
-   "a career in law",
-   "career change",
-   "build a career",
-   "career break",
-   "a successful career"
+   "in my line of work",
+   "What line of work are you in?",
+   "a dangerous line of work",
+   "a different line of work"
   ],
-  "pattern": "a career IN + field; a career AS a + job",
-  "trap": "The stress is at the end: kuh-REER. \"CARE-ier\" sounds like \"carrier\". \"I want to make my career in IT\" → \"I want a career in IT\".",
-  "ask": "If you could change career tomorrow, what would you do?",
+  "pattern": "IN + my/this/that + line of work",
+  "trap": "\"What is your line?\" or \"I am in medical line\" → \"What line of work are you in?\" and \"I work in medicine\".",
+  "ask": "What do people in your line of work, or your subject, always complain about?",
   "syn": [
+   {
+    "w": "field",
+    "diff": "more academic or technical"
+   },
    {
     "w": "job",
     "diff": "one particular post"
-   },
-   {
-    "w": "work",
-    "diff": "the general activity"
    }
   ],
   "opp": [],

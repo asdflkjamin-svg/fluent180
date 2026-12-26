@@ -23,7 +23,8 @@
     "gloss": "work on the land",
     "def": "To grow crops or keep animals as a job.",
     "ur": "کاشت کاری کرنا",
-    "ex": "His family have farmed this land for a hundred years."
+    "ex": "His family have farmed this land for a hundred years.",
+    "photo": "family bending over rows of vegetables in a wide field"
    }
   ],
   "implied": "In Britain \"a farm\" is a home, animals, fields and a business in one. A \"farmhouse\" in Pakistan is often a rich family's weekend party place; in Britain it is simply the farmer's house.",
@@ -117,7 +118,8 @@
     "gloss": "subject or area of work",
     "def": "An area of study or work.",
     "ur": "شعبہ، میدان",
-    "ex": "She's well known in her field."
+    "ex": "She's well known in her field.",
+    "photo": "scientist working beside a microscope in a bright laboratory"
    }
   ],
   "implied": "In the British countryside there is one golden rule: leave every gate as you found it.",
@@ -169,7 +171,8 @@
     "gloss": "cut the edges off a photo",
     "def": "To cut parts off a picture.",
     "ur": "تصویر کے کنارے کاٹنا",
-    "ex": "Crop my thumb out before you post it."
+    "ex": "Crop my thumb out before you post it.",
+    "photo": "finger sliding across a holiday picture on a phone screen"
    }
   ],
   "implied": "A good crop is happiness for a whole village; news about crops is news about prices in the city.",
@@ -304,7 +307,8 @@
     "gloss": "farm tool that turns the soil",
     "def": "A large farm tool with blades, pulled by a tractor or animals.",
     "ur": "ہل",
-    "ex": "An old wooden plough hangs on the wall."
+    "ex": "An old wooden plough hangs on the wall.",
+    "photo": "old wooden plough hanging on a white farmhouse wall"
    }
   ],
   "implied": "\"Plough through\" a book or some paperwork means to finish it slowly without joy.",
@@ -350,7 +354,8 @@
     "gloss": "gather crops",
     "def": "To cut or pick crops when they are ready.",
     "ur": "فصل کاٹنا",
-    "ex": "They harvest the mangoes by hand."
+    "ex": "They harvest the mangoes by hand.",
+    "photo": "worker on a ladder picking mangoes into a basket"
    }
   ],
   "implied": "A warm word: work, family, food and thanks. British schools and churches still hold a \"harvest festival\" in autumn.",
@@ -486,7 +491,8 @@
     "gloss": "person who follows others",
     "def": "A person who copies everyone else without thinking.",
     "ur": "بھیڑ چال چلنے والا",
-    "ex": "Don't be a sheep, make up your own mind."
+    "ex": "Don't be a sheep, make up your own mind.",
+    "photo": "line of teenagers all wearing the same jacket and shoes"
    }
   ],
   "implied": "The British countryside is full of sheep, and \"counting sheep\" is what you do when you cannot sleep.",
@@ -579,7 +585,8 @@
     "gloss": "get as much as possible unfairly",
     "def": "To get all the advantage you can from a situation.",
     "ur": "ناجائز فائدہ اٹھانا",
-    "ex": "He's got a cold, and he's really milking it."
+    "ex": "He's got a cold, and he's really milking it.",
+    "photo": "boy in bed smiling while his mother brings ice cream"
    }
   ],
   "implied": "\"Milking it\" is a friendly British tease for someone enjoying their illness, birthday or fame too much.",
@@ -705,7 +712,8 @@
     "gloss": "move people as a group",
     "def": "To make a group of people move somewhere together.",
     "ur": "ہانکنا، اکٹھا لے جانا",
-    "ex": "They herded us into a tiny waiting room."
+    "ex": "They herded us into a tiny waiting room.",
+    "photo": "guards guiding a tight crowd through a narrow airport door"
    }
   ],
   "implied": "When people say they were \"herded\", they are complaining that they were treated like animals.",
@@ -1173,7 +1181,7 @@
    "a rural school"
   ],
   "pattern": "rural + noun",
-  "trap": "A hard word even for natives: ROOR-ul, two parts, with the tongue touching nothing in the first R.",
+  "trap": "\"In the ruler areas\" → \"in rural areas\". A hard word even for natives: say ROOR-ul in two clear parts.",
   "ask": "What are the biggest problems in rural areas of your country?",
   "syn": [
    {

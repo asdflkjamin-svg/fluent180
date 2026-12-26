@@ -99,7 +99,8 @@
     "gloss": "look at something interesting",
     "def": "To look at or try something because it may be good.",
     "ur": "دیکھنا، آزمانا",
-    "ex": "Check out this video, it's hilarious."
+    "ex": "Check out this video, it's hilarious.",
+    "photo": "two friends leaning together over a phone and laughing"
    }
   ],
   "implied": "\"Check it out!\" is friendly and young. Checking OUT a person means looking at them because they are attractive, so be careful.",
@@ -227,7 +228,8 @@
     "gloss": "place where nature is protected",
     "def": "An area of land where animals and plants are protected.",
     "ur": "محفوظ علاقہ",
-    "ex": "We saw deer in the nature reserve."
+    "ex": "We saw deer in the nature reserve.",
+    "photo": "deer standing among tall trees near a quiet lake"
    }
   ],
   "implied": "You wait in a line that nobody can see; then a message says it is ready, and you have a few days to collect it.",
@@ -315,7 +317,8 @@
     "gloss": "word before a name",
     "def": "A word such as Mr, Ms or Dr before someone's name.",
     "ur": "لقب",
-    "ex": "What title shall I put, Mrs or Ms?"
+    "ex": "What title shall I put, Mrs or Ms?",
+    "photo": "doctor shaking hands with a new patient in an office"
    }
   ],
   "implied": "\"The cover's green\" is a famous joke among librarians and booksellers; still, they often find it.",
@@ -340,7 +343,7 @@
    }
   ],
   "opp": [],
-  "link": "With a title like \"Lady\" on the cover, the title sells the book."
+  "link": "Her title is Doctor, but the title of her book is \"Never Ask a Doctor\"."
  },
  {
   "id": "lf-library-research-fiction",
@@ -366,7 +369,8 @@
     "gloss": "something untrue",
     "def": "Something that is not true.",
     "ur": "من گھڑت بات",
-    "ex": "His story about the dog was pure fiction."
+    "ex": "His story about the dog was pure fiction.",
+    "photo": "boy with chocolate on his face shaking his head innocently"
    }
   ],
   "implied": "Libraries are divided into fiction and non-fiction, so knowing this pair halves your search.",
@@ -461,7 +465,8 @@
     "gloss": "period in life",
     "def": "A particular period in someone's life or in history.",
     "ur": "دور",
-    "ex": "Moving here was a new chapter for us."
+    "ex": "Moving here was a new chapter for us.",
+    "photo": "young family waving goodbye with suitcases at an airport"
    }
   ],
   "implied": "\"It's a new chapter\" is a soft, hopeful way to talk about divorce, retirement or moving country.",
@@ -512,7 +517,8 @@
     "gloss": "personal diary",
     "def": "A book in which you write your thoughts and experiences.",
     "ur": "ڈائری، روزنامچہ",
-    "ex": "She's kept a journal since she was twelve."
+    "ex": "She's kept a journal since she was twelve.",
+    "photo": "girl writing in a small notebook on her bed at night"
    }
   ],
   "implied": "\"It was in a journal\" gives a claim weight; \"I saw it on Facebook\" takes it away.",
@@ -563,7 +569,8 @@
     "gloss": "thing, object",
     "def": "A particular object.",
     "ur": "چیز",
-    "ex": "He left several articles of clothing in the gym."
+    "ex": "He left several articles of clothing in the gym.",
+    "photo": "socks, shirt and scarf left on a gym bench"
    }
   ],
   "implied": "\"I read an article that says…\" is a normal way to bring a fact into conversation; someone may ask \"Where?\".",
@@ -658,7 +665,8 @@
     "gloss": "get better",
     "def": "Of a situation: to improve.",
     "ur": "بہتر ہونا",
-    "ex": "Things are looking up at last."
+    "ex": "Things are looking up at last.",
+    "photo": "smiling man opening curtains to bright sun after rain"
    }
   ],
   "implied": "\"Look it up\" can sound impatient when a child asks for the tenth time. \"Let's look it up together\" is much kinder.",
@@ -708,7 +716,8 @@
     "gloss": "take something off the top of a liquid",
     "def": "To remove something floating on a liquid.",
     "ur": "اوپر سے اتارنا",
-    "ex": "Skim the fat off the soup."
+    "ex": "Skim the fat off the soup.",
+    "photo": "spoon lifting yellow fat from the surface of hot soup"
    }
   ],
   "implied": "\"I've only skimmed it\" is the honest British way to say \"I haven't really read it\" in a meeting.",
@@ -758,7 +767,8 @@
     "gloss": "where something starts",
     "def": "The place or thing something comes from.",
     "ur": "منبع",
-    "ex": "Find the source of the leak first."
+    "ex": "Find the source of the leak first.",
+    "photo": "small clear spring running out between mountain rocks"
    }
   ],
   "implied": "\"What's your source?\" can be a real question or a challenge: \"I don't believe you.\"",
@@ -860,7 +870,8 @@
     "gloss": "exact words of another person",
     "def": "Words from a book or speech that you repeat exactly.",
     "ur": "اقتباس",
-    "ex": "Start with a short quote."
+    "ex": "Start with a short quote.",
+    "photo": "speaker on a small stage reading aloud from an old book"
    }
   ],
   "implied": "British teachers want few quotes and many of your own ideas. A page full of quotes looks lazy.",
@@ -1326,8 +1337,8 @@
   "link": ""
  },
  {
-  "id": "lf-library-research-is-anyone-sitting-here",
-  "word": "Is anyone sitting here?",
+  "id": "lf-library-research-is-there-anywhere-quiet-i-can-study",
+  "word": "Is there anywhere quiet I can study?",
   "level": "A2",
   "register": "neutral",
   "tone": "neutral",
@@ -1335,21 +1346,21 @@
    {
     "pos": "phrase",
     "kind": "literal",
-    "gloss": "ask if a seat is free",
-    "def": "You ask whether you can use an empty seat.",
-    "ur": "کیا یہاں کوئی بیٹھا ہوا ہے؟",
-    "ex": "\"Is anyone sitting here?\" \"No, go ahead. Let me move my bag.\""
+    "gloss": "ask for a quiet place",
+    "def": "You ask staff where you can work without noise.",
+    "ur": "کیا یہاں پڑھنے کے لیے کوئی پُرسکون جگہ ہے؟",
+    "ex": "\"Is there anywhere quiet I can study?\" \"Try the third floor. It's silent up there.\""
    }
   ],
-  "implied": "Always ask before you sit, in libraries, cafés and trains. A coat on a chair means \"taken\".",
+  "implied": "Libraries in Britain and America are free to enter, warm and never ask you to buy anything, so this question is always welcome.",
   "colls": [
-   "Is this seat taken?",
-   "Do you mind if I sit here?",
-   "I'm saving it for a friend."
+   "Can I bring a drink in?",
+   "Are there any power points?",
+   "Can I book a study room?"
   ],
-  "pattern": "anyone + singular verb",
-  "trap": "\"Can I sit with you?\" may sound as if you want to chat → \"Is anyone sitting here?\".",
-  "ask": "The library is full except for one chair with a bag on it. What do you say?",
+  "pattern": "anywhere + adjective (quiet, warm, cheap)",
+  "trap": "\"Is there any quiet place for studying purpose?\" → \"Is there anywhere quiet I can study?\".",
+  "ask": "You are new in a city and your flat is noisy. Ask a librarian for a place to work.",
   "syn": [],
   "opp": [],
   "link": ""

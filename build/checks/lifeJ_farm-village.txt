@@ -20,7 +20,7 @@ s landowner = owns land but may not work on it; peasant = historical, and an ins
 
 # field | /fiːld/ | FEELD | A2
 = noun | L | piece of farmland | A piece of land for crops or animals, often with a fence or hedge round it. | کھیت | You can walk through the field if you close the gate. | wide green field with a narrow path under a cloudy sky
-= noun | F | subject or area of work | An area of study or work. | شعبہ، میدان | She's well known in her field.
+= noun | F | subject or area of work | An area of study or work. | شعبہ، میدان | She's well known in her field. | scientist working beside a microscope in a bright laboratory
 i In the British countryside there is one golden rule: leave every gate as you found it.
 c a wheat field; in the fields; an open field; a field of maize; an expert in the field; field of study
 p IN a field (of + crop); in the field OF + subject
@@ -31,7 +31,7 @@ l An expert in the field of farming should spend some time in a field.
 
 # crop | /krɒp/ | KROP | B1
 = noun | L | plant grown in large amounts | A plant that farmers grow in large quantities, or the amount they get. | فصل | The rain came too early and ruined the crop. | farmer's hands holding golden rice plants in a sunny field
-= verb | F | cut the edges off a photo | To cut parts off a picture. | تصویر کے کنارے کاٹنا | Crop my thumb out before you post it.
+= verb | F | cut the edges off a photo | To cut parts off a picture. | تصویر کے کنارے کاٹنا | Crop my thumb out before you post it. | finger sliding across a holiday picture on a phone screen
 i A good crop is happiness for a whole village; news about crops is news about prices in the city.
 c a good crop; grow crops; the wheat crop; crop failure; crop a photo
 p a crop OF + plant; crop something out
@@ -102,7 +102,7 @@ s shed = small and simple; warehouse = for goods in a town
 
 # sheep | /ʃiːp/ | SHEEP | A2
 = noun | L | farm animal with wool | A farm animal kept for wool and meat. | بھیڑ | There was a sheep standing in the middle of the road. | white woolly sheep standing on a quiet country road
-= noun | F | person who follows others | A person who copies everyone else without thinking. | بھیڑ چال چلنے والا | Don't be a sheep, make up your own mind.
+= noun | F | person who follows others | A person who copies everyone else without thinking. | بھیڑ چال چلنے والا | Don't be a sheep, make up your own mind. | line of teenagers all wearing the same jacket and shoes
 i The British countryside is full of sheep, and "counting sheep" is what you do when you cannot sleep.
 c a flock of sheep; keep sheep; count sheep; like sheep; the black sheep of the family
 p one sheep, two sheep; a flock OF sheep
@@ -122,7 +122,7 @@ s cow = lighter build, milk with less fat; bison = the wild American animal
 
 # milk | /mɪlk/ | MILK | B1
 = verb | L | take milk from an animal | To take milk from a cow, buffalo or goat. | دودھ دوہنا | She gets up at five to milk the cows. | woman sitting on a low stool milking a brown cow
-= verb | F | get as much as possible unfairly | To get all the advantage you can from a situation. | ناجائز فائدہ اٹھانا | He's got a cold, and he's really milking it.
+= verb | F | get as much as possible unfairly | To get all the advantage you can from a situation. | ناجائز فائدہ اٹھانا | He's got a cold, and he's really milking it. | boy in bed smiling while his mother brings ice cream
 i "Milking it" is a friendly British tease for someone enjoying their illness, birthday or fame too much.
 c milk the cows; milk by hand; milk it; milk the situation
 p milk + animal; milk it / milk something FOR all it's worth
@@ -151,7 +151,7 @@ s rooster = American, and safe everywhere
 
 # herd | /hɜːd/ | HURD | B2
 = noun | L | large group of animals | A large group of the same kind of animal, such as cows or goats. | ریوڑ، گلہ | We had to wait while a herd of goats crossed. | herd of goats crossing a road in front of a stopped car
-= verb | F | move people as a group | To make a group of people move somewhere together. | ہانکنا، اکٹھا لے جانا | They herded us into a tiny waiting room.
+= verb | F | move people as a group | To make a group of people move somewhere together. | ہانکنا، اکٹھا لے جانا | They herded us into a tiny waiting room. | guards guiding a tight crowd through a narrow airport door
 i When people say they were "herded", they are complaining that they were treated like animals.
 c a herd of cows; a herd of buffaloes; herd the goats; the herd instinct; be herded into a room
 p a herd OF + animals (sheep and birds: a flock)

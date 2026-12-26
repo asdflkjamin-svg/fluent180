@@ -1,6 +1,6 @@
 # add | /æd/ | AD | A2
 = verb | L | put numbers together | To put numbers together to get a total. | جمع کرنا | Add seven and five, then double it. | child counting two groups of apples on a table
-= verb | L | put in something extra | To put something with something else. | شامل کرنا | Add a pinch of salt.
+= verb | L | put in something extra | To put something with something else. | شامل کرنا | Add a pinch of salt. | fingers dropping a pinch of salt into a cooking pot
 i "It doesn't add up" means that a story sounds false, even when no number is in it.
 c add the numbers; add seven and five; add it up; add salt; add to the total
 p add A AND B; add A TO B
@@ -22,7 +22,7 @@ o add
 
 # multiply | /ˈmʌl.tɪ.plaɪ/ | MUL-ti-ply | B1
 = verb | L | add a number to itself many times | To increase a number by a number of times. | ضرب دینا | Multiply the price by twelve to get the cost for a year. | rows of eggs in large trays, six across and five down
-= verb | L | increase a lot in number | To increase quickly in number. | تیزی سے بڑھنا | Germs multiply fast in warm food.
+= verb | L | increase a lot in number | To increase quickly in number. | تیزی سے بڑھنا | Germs multiply fast in warm food. | plate of old food covered in spreading green mould
 i In speech people say "times": "six times eight". "Multiplied by" is for school and reports.
 c multiply by ten; multiply six by eight; multiply the cost; problems multiply; germs multiply
 p multiply A BY B
@@ -34,7 +34,7 @@ l Multiply one mistake by ten workers and your problems multiply too.
 
 # divide | /dɪˈvaɪd/ | di-VYD | B1
 = verb | L | split a number into equal parts | To find how many times one number goes into another. | تقسیم کرنا | Divide the bill by six, and don't forget the tip. | friends at a table each putting coins beside the bill
-= verb | F | make people disagree | To make people have opposite opinions. | تقسیم کر دینا، پھوٹ ڈالنا | The new road has divided the village.
+= verb | F | make people disagree | To make people have opposite opinions. | تقسیم کر دینا، پھوٹ ڈالنا | The new road has divided the village. | two groups of villagers arguing across a new road
 i For bills, friends say "split": "Shall we split it six ways?".
 c divide by six; divide the bill; divide into groups; divide the money equally; a divided family
 p divide A BY B; divide something INTO parts / BETWEEN people
@@ -55,7 +55,7 @@ s is = everyday; makes = informal: "Five and five makes ten"
 
 # fraction | /ˈfræk.ʃən/ | FRAK-shun | B1
 = noun | L | part of a whole number | A part of a whole number, such as a half or two thirds. | کسر | Two thirds is a bigger fraction than a half. | round pizza cut into eight slices with three taken
-= noun | F | very small part | A very small amount of something. | ذرا سا حصہ | It costs a fraction of the price online.
+= noun | F | very small part | A very small amount of something. | ذرا سا حصہ | It costs a fraction of the price online. | one tiny crumb of cake left on a large plate
 i For most adults the word brings back school fear; in adverts "a fraction of the price" brings joy.
 c a fraction of the cost; a tiny fraction; a fraction of a second; learn fractions
 p a fraction OF + noun
@@ -95,7 +95,7 @@ o odd number
 
 # average | /ˈæv.ər.ɪdʒ/ | AV-rij | B1
 = noun | L | total divided by the number of things | The result when you add amounts and divide by how many there are. | اوسط | I sleep six hours a night on average. | row of children of different heights standing against a wall
-= adjective | F | not special | Ordinary, not very good and not very bad. | درمیانہ، عام سا | The food was average and the bill wasn't.
+= adjective | F | not special | Ordinary, not very good and not very bad. | درمیانہ، عام سا | The food was average and the bill wasn't. | plain plate of boiled rice and grey vegetables
 i Calling someone's cooking "average" is an insult in polite British clothes. "The average person" is neutral.
 c on average; above average; below average; the average age; an average day; pretty average
 p ON average; the average + noun
@@ -132,7 +132,7 @@ a Could you do your weekly shopping sums without a calculator?
 s till = the shop machine that adds up and holds the money
 
 # digit | /ˈdɪdʒ.ɪt/ | DIJ-it | B1
-= noun | L | any number from 0 to 9 | One of the signs from 0 to 9. | ہندسہ | What are the last four digits of your card? | thumb pressing buttons on an old telephone
+= noun | L | any number from 0 to 9 | One of the signs from 0 to 9. | ہندسہ | What are the last four digits of your card? | close view of a thumb pressing buttons on an old telephone
 i Call centres ask for "the last four digits" again and again. Real banks never ask for all of them, nor for the PIN.
 c the last four digits; a six-digit code; double digits; the first digit
 p a + number + -digit + noun: a six-digit code (no -s)
@@ -142,7 +142,7 @@ s number = the whole amount; figure = also a price or result
 
 # angle | /ˈæŋ.ɡəl/ | ANG-gul | B1
 = noun | L | space between two meeting lines | The space between two lines that meet, measured in degrees. | زاویہ | Hold the ladder at a safe angle. | ladder leaning against a brick wall in bright light
-= noun | F | way of looking at something | A particular way of thinking about something. | پہلو، نقطۂ نظر | Let's look at it from another angle.
+= noun | F | way of looking at something | A particular way of thinking about something. | پہلو، نقطۂ نظر | Let's look at it from another angle. | photographer lying on the grass to picture a tall building
 i Photographers and people taking selfies all have "a good angle"; joking about it is normal.
 c a right angle; at an angle; from every angle; a good angle; from another angle
 p AT an angle; FROM a different angle
@@ -160,21 +160,21 @@ t "In this graph it is showing" → "The graph SHOWS".
 a Imagine a graph of your energy during one day. Describe it.
 s chart = wider: bars, circles and lines; diagram = a drawing that explains how something works
 
-# go down | /ˌɡəʊ ˈdaʊn/ | goh DOWN | A2
-= verb | L | become lower | To become less or lower. | کم ہونا، گرنا | My temperature's gone down, thank goodness. | mother checking a sleeping child's forehead and smiling
-= verb | F | be received in some way | With "well" or "badly": to get a good or bad reaction. | پذیرائی ملنا | My joke didn't go down well.
-i The safe everyday verb for prices, numbers and swelling. In an IELTS report use "fall" or "decrease".
-c prices go down; go down by ten per cent; go down to fifty; go down well; the swelling's gone down
-p go down BY (the difference) / TO (the new number)
-t "The rates are became less" → "The prices have GONE DOWN". "Decreased from 10%" when you mean the difference → "BY 10%".
-a What has gone down in price in your lifetime?
-s drop = suddenly; decrease = formal
-o go up
-l The news that prices had gone down went down very well.
+# increase | /ɪnˈkriːs/ | in-KREESS | B1
+= verb | L | become or make bigger | To become larger in number or amount, or to make something larger. | بڑھنا، بڑھانا | The number of cyclists has increased by a third. | crowd of cyclists filling a wide city street in morning light
+= noun | L | rise in amount | A rise in number or amount. | اضافہ | There's been a big increase in rents. | tall growing stacks of coins in a row on a table
+i Clear and neutral, perfect for IELTS graphs and reports. In chat people say "go up".
+c increase by ten per cent; increase sharply; a big increase; an increase in prices; on the increase
+p increase BY (the difference) / TO (the new number); an increase IN + noun
+t The stress moves: the verb is in-KREESS, the noun is IN-kreess. "Increase of prices" → "an increase IN prices".
+a What has increased most in your city in the last ten years?
+s rise = never takes an object: "prices rise"; go up = everyday
+o decrease
+l As the price increased, so did complaints about the increase.
 
 # weigh | /weɪ/ | WAY | A2
 = verb | L | have a certain weight | To have a particular weight. | وزن ہونا | The baby weighs nearly four kilos already. | nurse placing a baby gently on hospital scales
-= verb | F | think carefully about both sides | With "up": to consider the good and bad points before deciding. | سوچ سمجھ کر پرکھنا | Weigh up the pros and cons first.
+= verb | F | think carefully about both sides | With "up": to consider the good and bad points before deciding. | سوچ سمجھ کر پرکھنا | Weigh up the pros and cons first. | thoughtful woman holding a different shoe in each hand
 i Never ask an adult in Britain "How much do you weigh?" unless you are a doctor. Britons may answer in "stones": one stone is about 6.4 kilos.
 c weigh ten kilos; weigh a ton; weigh yourself; weigh up the pros and cons
 p weigh + amount (no "is weighing"); weigh something UP
@@ -185,7 +185,7 @@ l He weighed up the advice while the shopkeeper weighed the rice.
 
 # experiment | /ɪkˈsper.ɪ.mənt/ | ik-SPERR-i-munt | B1
 = noun | L | scientific test | A scientific test to find out if something is true. | تجربہ (سائنسی) | We did an experiment with salt and ice. | children in goggles watching foam rise from a glass bottle
-= verb | F | try new things | To try new things to see what happens. | نئے تجربات کرنا | She loves experimenting with spices.
+= verb | F | try new things | To try new things to see what happens. | نئے تجربات کرنا | She loves experimenting with spices. | cook smelling colourful spices in small bowls beside a pan
 i "Let's call it an experiment" is what you say when the cake has gone wrong.
 c do an experiment; carry out an experiment; a science experiment; experiment with colours; a failed experiment
 p do an experiment (ON something); experiment WITH + noun
@@ -205,7 +205,7 @@ s laboratory = the full, formal word; clinic = where patients are seen
 
 # chemical | /ˈkem.ɪ.kəl/ | KEM-i-kul | B1
 = noun | L | substance used in or made by chemistry | A substance made by or used in chemistry. | کیمیائی مادہ | Don't mix cleaning chemicals, it's dangerous. | gloved hands closing plastic bottles under a kitchen sink
-= adjective | L | of chemistry | Connected with chemistry. | کیمیائی | There was a strange chemical smell.
+= adjective | L | of chemistry | Connected with chemistry. | کیمیائی | There was a strange chemical smell. | thin smoke rising from blue liquid in a glass tube
 i "Full of chemicals" is a fearful everyday phrase; a scientist will answer that water is a chemical too.
 c dangerous chemicals; household chemicals; chemical reaction; a chemical smell; full of chemicals
 p chemicals (often plural); chemical + noun
@@ -216,7 +216,7 @@ l The chemical smell came from a chemical under the sink.
 
 # solid | /ˈsɒl.ɪd/ | SOL-id | B1
 = adjective | L | hard, not liquid or gas | Hard and firm; not a liquid or a gas. | ٹھوس | The lake was frozen solid. | people walking on a thick white frozen lake
-= adjective | F | strong and reliable | Good, strong and able to be trusted. | مضبوط، قابلِ بھروسا | He's got a solid reason for being late.
+= adjective | F | strong and reliable | Good, strong and able to be trusted. | مضبوط، قابلِ بھروسا | He's got a solid reason for being late. | two old friends walking arm in arm along a beach
 i A young, informal use: "That's a solid film" means good but not amazing.
 c frozen solid; solid wood; solid ground; solid food; a solid reason; a solid friendship
 p solid + noun; go/freeze solid
@@ -236,21 +236,20 @@ a What liquids would you carry in your hand luggage, and which would they take a
 s fluid = medical and technical; drink = something you swallow for pleasure
 o solid
 
-# melt | /melt/ | MELT | A2
-= verb | L | change from solid to liquid because of heat | To change from solid to liquid when warm. | پگھلنا | The snow melted before the children woke up. | small snowman losing its shape in morning sun
-= verb | F | make someone feel tender | To make someone suddenly feel love or sympathy. | دل پگھل جانا | One look at that puppy and I melted.
-i "My heart melted" is soft and sweet, used mostly about babies, animals and kind words.
-c the snow melted; melt in the sun; melt butter; my heart melted; melt away
-p melt (no object); melt something
-t "The ice became water" → "The ice MELTED". Sugar in tea does not melt, it "dissolves".
-a What makes your heart melt?
-s dissolve = disappear into a liquid; thaw = for frozen food and ground
-o freeze
-l Her ice cream melted while my heart melted.
+# evaporate | /ɪˈvæp.ər.eɪt/ | i-VAP-uh-rayt | B2
+= verb | L | change from liquid to gas | Of a liquid: to change into gas and disappear into the air. | بخارات بن کر اڑ جانا | The puddles evaporate as soon as the sun's out. | thin mist rising from a wet road in bright sun
+= verb | F | disappear | To disappear quickly, of a feeling, hope or money. | ہوا ہو جانا، غائب ہو جانا | All her confidence evaporated on the stage. | nervous singer frozen on stage in front of an audience
+i In the kitchen it is practical; about money or courage it is a neat, slightly funny picture.
+c water evaporates; evaporate quickly; evaporate in the sun; my confidence evaporated; let it evaporate
+p evaporate (usually no object)
+t "The water became dry" → "The water EVAPORATED" or "dried up". Clothes dry; water evaporates.
+a What has evaporated from your life lately: money, time, patience?
+s dry up = everyday, for rivers and wells; boil away = in a hot pan
+l While the soup evaporated on the stove, so did my patience.
 
 # gravity | /ˈɡræv.ə.ti/ | GRAV-uh-tee | B2
 = noun | L | force that pulls things down | The force that makes things fall to the ground. | کششِ ثقل | Drop a phone and gravity does the rest. | red apple falling from a branch towards green grass
-= noun | F | seriousness | Formal: how serious a situation is. | سنگینی | He didn't understand the gravity of the problem.
+= noun | F | seriousness | Formal: how serious a situation is. | سنگینی | He didn't understand the gravity of the problem. | worried family listening to a doctor in a hospital corridor
 i People blame it as a joke: "I didn't fall, I was testing gravity."
 c the force of gravity; zero gravity; the gravity of the situation; pulled down by gravity
 p gravity (no "the"); the gravity OF + situation
@@ -270,7 +269,7 @@ s air = the mixture we breathe; carbon dioxide = the gas we breathe out
 
 # germ | /dʒɜːm/ | JURM | B1
 = noun | L | tiny thing that causes illness | A very small living thing that can make you ill. | جراثیم | Wash your hands, they're covered in germs. | child scrubbing soapy hands at a kitchen tap
-= noun | F | beginning of an idea | The first small beginning of an idea. | آغاز، بیج | That joke was the germ of a good film.
+= noun | F | beginning of an idea | The first small beginning of an idea. | آغاز، بیج | That joke was the germ of a good film. | writer scribbling quickly on a paper napkin in a café
 i A word for children and adverts; doctors say "bacteria" or "a virus".
 c kill germs; spread germs; covered in germs; full of germs; the germ of an idea
 p germs (usually plural)
@@ -281,7 +280,7 @@ l The germ of his book was a documentary about germs.
 
 # magnet | /ˈmæɡ.nət/ | MAG-nut | B1
 = noun | L | metal that attracts iron | A piece of metal that pulls iron towards it. | مقناطیس | The magnet on the fridge is holding up her drawing. | child's drawing held on a white fridge by a red magnet
-= noun | F | something that attracts people | A person or place that attracts many people or things. | کشش کا مرکز | The new beach is a magnet for tourists.
+= noun | F | something that attracts people | A person or place that attracts many people or things. | کشش کا مرکز | The new beach is a magnet for tourists. | crowded sunny beach packed with umbrellas and tourists
 i British people bring home fridge magnets from every holiday: a cheap and perfectly acceptable present.
 c a fridge magnet; a strong magnet; a magnet for tourists; act like a magnet
 p a magnet; a magnet FOR + people
@@ -292,7 +291,7 @@ l With its fridge magnets and cheap tea, the shop was a magnet for tourists.
 
 # react | /riˈækt/ | ree-AKT | B1
 = verb | L | behave because of something | To do or feel something because of what has happened. | ردِعمل ظاہر کرنا | How did your dad react when you told him? | surprised father with both hands on his cheeks
-= verb | L | change chemically | Of substances: to change when they are mixed. | کیمیائی عمل کرنا | Iron reacts with water and air.
+= verb | L | change chemically | Of substances: to change when they are mixed. | کیمیائی عمل کرنا | Iron reacts with water and air. | old iron gate covered in orange rust near the sea
 i "Don't overreact" makes most people react even more, so choose kinder words.
 c react badly; react to the news; react quickly; react with water; react angrily
 p react TO + news; react WITH + substance
@@ -348,6 +347,14 @@ c What does this bit do?; What's it for?; What happens if I press this?
 p How + does + it + work? (no -s on "work")
 t "How it works?" → "How DOES it WORK?".
 a Explain how a fridge, a bicycle or a pressure cooker works.
+
+# Can you do that in your head? |  |  | B1 | informal | positive
+= phrase | F | ask if someone needs no calculator | You ask, often with surprise, if someone can calculate without writing. | کیا آپ یہ زبانی حساب کر سکتے ہیں؟ | "That's 391." "Did you just do that in your head?" "I used to work in a shop."
+i Half question, half admiration. Older shopkeepers get this compliment daily.
+c I need a calculator.; I'll do it on my phone.; You're quick!
+p do something IN your head
+t "By mind calculation" or "orally" → "IN my head".
+a Try in your head: six times fourteen, then half of 370. Say each step.
 
 # Is it scientifically proven? |  |  | B2
 = phrase | L | ask for evidence | You ask if a claim has been tested by scientists. | کیا یہ سائنسی طور پر ثابت ہے؟ | "Onions in your socks cure colds." "Is it scientifically proven?" "My nan swears by it."

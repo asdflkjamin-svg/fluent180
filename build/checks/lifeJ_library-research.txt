@@ -18,7 +18,7 @@ s student card = also works as a library card at most universities
 
 # check out | /ˌtʃek ˈaʊt/ | chek OWT | B1
 = verb | L | borrow from a library | To record that you are borrowing a book. | (کتاب) جاری کروانا | You can check out ten books at a time. | hand placing a book on a self-service machine in library
-= verb | F | look at something interesting | To look at or try something because it may be good. | دیکھنا، آزمانا | Check out this video, it's hilarious.
+= verb | F | look at something interesting | To look at or try something because it may be good. | دیکھنا، آزمانا | Check out this video, it's hilarious. | two friends leaning together over a phone and laughing
 i "Check it out!" is friendly and young. Checking OUT a person means looking at them because they are attractive, so be careful.
 c check out a book; check out three books; check it out; check out the new café
 p check something out
@@ -48,7 +48,7 @@ s extend = make longer: visas, holidays, deadlines
 
 # reserve | /rɪˈzɜːv/ | ri-ZURV | B1
 = verb | L | ask to have a book kept for you | To ask for something to be kept for you. | محفوظ کرانا، مخصوص کرانا | It's out at the moment, but I can reserve it for you. | librarian putting a paper slip into a book on a shelf
-= noun | L | place where nature is protected | An area of land where animals and plants are protected. | محفوظ علاقہ | We saw deer in the nature reserve.
+= noun | L | place where nature is protected | An area of land where animals and plants are protected. | محفوظ علاقہ | We saw deer in the nature reserve. | deer standing among tall trees near a quiet lake
 i You wait in a line that nobody can see; then a message says it is ready, and you have a few days to collect it.
 c reserve a book; reserve a study room; reserve a table; a nature reserve
 p reserve something FOR somebody
@@ -68,18 +68,18 @@ s bookcase = the whole piece of furniture with several shelves
 
 # title | /ˈtaɪ.təl/ | TY-tul | A2
 = noun | L | name of a book, film or article | The name of a book, article, film or song. | عنوان، نام | I can't remember the title, but the cover's green. | reader describing a book with hands to a smiling librarian
-= noun | L | word before a name | A word such as Mr, Ms or Dr before someone's name. | لقب | What title shall I put, Mrs or Ms?
+= noun | L | word before a name | A word such as Mr, Ms or Dr before someone's name. | لقب | What title shall I put, Mrs or Ms? | doctor shaking hands with a new patient in an office
 i "The cover's green" is a famous joke among librarians and booksellers; still, they often find it.
 c the title of the book; a catchy title; the title page; job title; What's the title?
 p the title OF + book; a book CALLED + title
 t "A book with the name of…" → "a book CALLED…".
 a Think of three good titles for a book about your life.
 s name = for people and things, also informal for books; heading = above one part of a text
-l With a title like "Lady" on the cover, the title sells the book.
+l Her title is Doctor, but the title of her book is "Never Ask a Doctor".
 
 # fiction | /ˈfɪk.ʃən/ | FIK-shun | B1
 = noun | L | stories that are not real | Books and stories about invented people and events. | افسانوی ادب، فکشن | Fiction's upstairs, travel's by the window. | reader lost in a thick novel under a blanket
-= noun | F | something untrue | Something that is not true. | من گھڑت بات | His story about the dog was pure fiction.
+= noun | F | something untrue | Something that is not true. | من گھڑت بات | His story about the dog was pure fiction. | boy with chocolate on his face shaking his head innocently
 i Libraries are divided into fiction and non-fiction, so knowing this pair halves your search.
 c read fiction; crime fiction; science fiction; pure fiction; fact or fiction
 p fiction (no plural)
@@ -100,7 +100,7 @@ s contents = list of chapters at the front; bibliography = list of books used
 
 # chapter | /ˈtʃæp.tə/ | CHAP-tuh | A2
 = noun | L | main part of a book | One of the main parts that a book is divided into. | باب | Just one more chapter, then I'll sleep. | person reading in bed under a small lamp late at night
-= noun | F | period in life | A particular period in someone's life or in history. | دور | Moving here was a new chapter for us.
+= noun | F | period in life | A particular period in someone's life or in history. | دور | Moving here was a new chapter for us. | young family waving goodbye with suitcases at an airport
 i "It's a new chapter" is a soft, hopeful way to talk about divorce, retirement or moving country.
 c the first chapter; read a chapter; the final chapter; a new chapter; chapter four
 p IN chapter + number (no "the")
@@ -111,7 +111,7 @@ l She closed the last chapter of the book and began a new chapter of her life.
 
 # journal | /ˈdʒɜː.nəl/ | JUR-nul | B2
 = noun | L | magazine for experts | A magazine with articles written by experts on one subject. | علمی جریدہ | The study was published in a medical journal. | stack of thin academic magazines beside glasses on a library table
-= noun | L | personal diary | A book in which you write your thoughts and experiences. | ڈائری، روزنامچہ | She's kept a journal since she was twelve.
+= noun | L | personal diary | A book in which you write your thoughts and experiences. | ڈائری، روزنامچہ | She's kept a journal since she was twelve. | girl writing in a small notebook on her bed at night
 i "It was in a journal" gives a claim weight; "I saw it on Facebook" takes it away.
 c a medical journal; an academic journal; a journal article; keep a journal; a travel journal
 p IN a journal; keep a journal
@@ -122,7 +122,7 @@ l In her private journal she wrote about the day the journal accepted her articl
 
 # article | /ˈɑː.tɪ.kəl/ | AR-ti-kul | B1
 = noun | L | piece of writing in a paper or journal | A piece of writing about a subject in a newspaper, website or journal. | مضمون | I read an article about sleep, at two in the morning. | person reading a folded newspaper on a train by the window
-= noun | L | thing, object | A particular object. | چیز | He left several articles of clothing in the gym.
+= noun | L | thing, object | A particular object. | چیز | He left several articles of clothing in the gym. | socks, shirt and scarf left on a gym bench
 i "I read an article that says…" is a normal way to bring a fact into conversation; someone may ask "Where?".
 c a newspaper article; read an article; write an article; an online article; an article of clothing
 p an article ABOUT/ON + topic; an article BY + writer
@@ -142,7 +142,7 @@ s look into = informal: try to find the facts; study = one piece of research
 
 # look up | /ˌlʊk ˈʌp/ | luuk UP | A2
 = verb | L | find information in a book or online | To search for a fact in a book, dictionary or on the internet. | (لغت یا انٹرنیٹ پر) ڈھونڈنا | Don't look up every word, just the important ones. | reader flipping a thick dictionary beside an open novel
-= verb | F | get better | Of a situation: to improve. | بہتر ہونا | Things are looking up at last.
+= verb | F | get better | Of a situation: to improve. | بہتر ہونا | Things are looking up at last. | smiling man opening curtains to bright sun after rain
 i "Look it up" can sound impatient when a child asks for the tenth time. "Let's look it up together" is much kinder.
 c look up a word; look it up; look up the address; things are looking up
 p look something up IN + book / ON + internet
@@ -153,7 +153,7 @@ l He looked up the word "luck", and from that day things started looking up.
 
 # skim | /skɪm/ | SKIM | B2
 = verb | L | read quickly for the main idea | To read something quickly to get the general idea. | سرسری پڑھنا | I only skimmed the article, so don't ask me for details. | reader moving a finger quickly down a page on a bus
-= verb | L | take something off the top of a liquid | To remove something floating on a liquid. | اوپر سے اتارنا | Skim the fat off the soup.
+= verb | L | take something off the top of a liquid | To remove something floating on a liquid. | اوپر سے اتارنا | Skim the fat off the soup. | spoon lifting yellow fat from the surface of hot soup
 i "I've only skimmed it" is the honest British way to say "I haven't really read it" in a meeting.
 c skim a text; skim through the pages; skim the headlines; skimmed milk
 p skim (THROUGH) + text; skim something OFF
@@ -164,7 +164,7 @@ l She skimmed the recipe and forgot to skim the fat off.
 
 # source | /sɔːs/ | SAWSS | B2
 = noun | L | where information comes from | A person, book or website that gives you information. | ماخذ، ذریعہ | Never use one source for the whole essay. | student surrounded by open books, papers and a laptop
-= noun | L | where something starts | The place or thing something comes from. | منبع | Find the source of the leak first.
+= noun | L | where something starts | The place or thing something comes from. | منبع | Find the source of the leak first. | small clear spring running out between mountain rocks
 i "What's your source?" can be a real question or a challenge: "I don't believe you."
 c a reliable source; cite your sources; a source of information; the source of the river; a source of income
 p a source OF + noun
@@ -186,7 +186,7 @@ l The essay made reference to three books, but gave no references at all.
 
 # quote | /kwəʊt/ | KWOHT | B1
 = verb | L | repeat someone's exact words | To repeat exactly what someone said or wrote. | حوالہ دینا، من و عن نقل کرنا | You can't quote half a sentence and change its meaning. | student copying a line carefully from an open book
-= noun | L | exact words of another person | Words from a book or speech that you repeat exactly. | اقتباس | Start with a short quote.
+= noun | L | exact words of another person | Words from a book or speech that you repeat exactly. | اقتباس | Start with a short quote. | speaker on a small stage reading aloud from an old book
 i British teachers want few quotes and many of your own ideas. A page full of quotes looks lazy.
 c quote from a book; a famous quote; quote someone; a direct quote; use a quote
 p quote FROM + text; quote somebody
@@ -294,13 +294,13 @@ p take out = borrow; at once = at the same time
 t "How many books you will issue me?" → "How many can I take out?".
 a Join a library: ask about cards, numbers, dates and fines.
 
-# Is anyone sitting here? |  |  | A2
-= phrase | L | ask if a seat is free | You ask whether you can use an empty seat. | کیا یہاں کوئی بیٹھا ہوا ہے؟ | "Is anyone sitting here?" "No, go ahead. Let me move my bag."
-i Always ask before you sit, in libraries, cafés and trains. A coat on a chair means "taken".
-c Is this seat taken?; Do you mind if I sit here?; I'm saving it for a friend.
-p anyone + singular verb
-t "Can I sit with you?" may sound as if you want to chat → "Is anyone sitting here?".
-a The library is full except for one chair with a bag on it. What do you say?
+# Is there anywhere quiet I can study? |  |  | A2
+= phrase | L | ask for a quiet place | You ask staff where you can work without noise. | کیا یہاں پڑھنے کے لیے کوئی پُرسکون جگہ ہے؟ | "Is there anywhere quiet I can study?" "Try the third floor. It's silent up there."
+i Libraries in Britain and America are free to enter, warm and never ask you to buy anything, so this question is always welcome.
+c Can I bring a drink in?; Are there any power points?; Can I book a study room?
+p anywhere + adjective (quiet, warm, cheap)
+t "Is there any quiet place for studying purpose?" → "Is there anywhere quiet I can study?".
+a You are new in a city and your flat is noisy. Ask a librarian for a place to work.
 
 # Would you mind keeping your voice down? |  |  | B1
 = phrase | L | ask someone to be quieter | You politely ask someone to speak more softly. | ذرا آہستہ بات کر لیں گے؟ | "Would you mind keeping your voice down?" "Oh, sorry. We'll go outside."

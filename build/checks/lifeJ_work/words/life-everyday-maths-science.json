@@ -23,7 +23,8 @@
     "gloss": "put in something extra",
     "def": "To put something with something else.",
     "ur": "شامل کرنا",
-    "ex": "Add a pinch of salt."
+    "ex": "Add a pinch of salt.",
+    "photo": "fingers dropping a pinch of salt into a cooking pot"
    }
   ],
   "implied": "\"It doesn't add up\" means that a story sounds false, even when no number is in it.",
@@ -120,7 +121,8 @@
     "gloss": "increase a lot in number",
     "def": "To increase quickly in number.",
     "ur": "تیزی سے بڑھنا",
-    "ex": "Germs multiply fast in warm food."
+    "ex": "Germs multiply fast in warm food.",
+    "photo": "plate of old food covered in spreading green mould"
    }
   ],
   "implied": "In speech people say \"times\": \"six times eight\". \"Multiplied by\" is for school and reports.",
@@ -173,7 +175,8 @@
     "gloss": "make people disagree",
     "def": "To make people have opposite opinions.",
     "ur": "تقسیم کر دینا، پھوٹ ڈالنا",
-    "ex": "The new road has divided the village."
+    "ex": "The new road has divided the village.",
+    "photo": "two groups of villagers arguing across a new road"
    }
   ],
   "implied": "For bills, friends say \"split\": \"Shall we split it six ways?\".",
@@ -269,7 +272,8 @@
     "gloss": "very small part",
     "def": "A very small amount of something.",
     "ur": "ذرا سا حصہ",
-    "ex": "It costs a fraction of the price online."
+    "ex": "It costs a fraction of the price online.",
+    "photo": "one tiny crumb of cake left on a large plate"
    }
   ],
   "implied": "For most adults the word brings back school fear; in adverts \"a fraction of the price\" brings joy.",
@@ -436,7 +440,8 @@
     "gloss": "not special",
     "def": "Ordinary, not very good and not very bad.",
     "ur": "درمیانہ، عام سا",
-    "ex": "The food was average and the bill wasn't."
+    "ex": "The food was average and the bill wasn't.",
+    "photo": "plain plate of boiled rice and grey vegetables"
    }
   ],
   "implied": "Calling someone's cooking \"average\" is an insult in polite British clothes. \"The average person\" is neutral.",
@@ -603,7 +608,7 @@
     "def": "One of the signs from 0 to 9.",
     "ur": "ہندسہ",
     "ex": "What are the last four digits of your card?",
-    "photo": "thumb pressing buttons on an old telephone"
+    "photo": "close view of a thumb pressing buttons on an old telephone"
    }
   ],
   "implied": "Call centres ask for \"the last four digits\" again and again. Real banks never ask for all of them, nor for the PIN.",
@@ -653,7 +658,8 @@
     "gloss": "way of looking at something",
     "def": "A particular way of thinking about something.",
     "ur": "پہلو، نقطۂ نظر",
-    "ex": "Let's look at it from another angle."
+    "ex": "Let's look at it from another angle.",
+    "photo": "photographer lying on the grass to picture a tall building"
    }
   ],
   "implied": "Photographers and people taking selfies all have \"a good angle\"; joking about it is normal.",
@@ -724,57 +730,58 @@
   "link": ""
  },
  {
-  "id": "lf-everyday-maths-science-go-down",
-  "word": "go down",
-  "ipa": "/ˌɡəʊ ˈdaʊn/",
-  "say": "goh DOWN",
-  "level": "A2",
+  "id": "lf-everyday-maths-science-increase",
+  "word": "increase",
+  "ipa": "/ɪnˈkriːs/",
+  "say": "in-KREESS",
+  "level": "B1",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "verb",
     "kind": "literal",
-    "gloss": "become lower",
-    "def": "To become less or lower.",
-    "ur": "کم ہونا، گرنا",
-    "ex": "My temperature's gone down, thank goodness.",
-    "photo": "mother checking a sleeping child's forehead and smiling"
+    "gloss": "become or make bigger",
+    "def": "To become larger in number or amount, or to make something larger.",
+    "ur": "بڑھنا، بڑھانا",
+    "ex": "The number of cyclists has increased by a third.",
+    "photo": "crowd of cyclists filling a wide city street in morning light"
    },
    {
-    "pos": "verb",
-    "kind": "figurative",
-    "gloss": "be received in some way",
-    "def": "With \"well\" or \"badly\": to get a good or bad reaction.",
-    "ur": "پذیرائی ملنا",
-    "ex": "My joke didn't go down well."
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rise in amount",
+    "def": "A rise in number or amount.",
+    "ur": "اضافہ",
+    "ex": "There's been a big increase in rents.",
+    "photo": "tall growing stacks of coins in a row on a table"
    }
   ],
-  "implied": "The safe everyday verb for prices, numbers and swelling. In an IELTS report use \"fall\" or \"decrease\".",
+  "implied": "Clear and neutral, perfect for IELTS graphs and reports. In chat people say \"go up\".",
   "colls": [
-   "prices go down",
-   "go down by ten per cent",
-   "go down to fifty",
-   "go down well",
-   "the swelling's gone down"
+   "increase by ten per cent",
+   "increase sharply",
+   "a big increase",
+   "an increase in prices",
+   "on the increase"
   ],
-  "pattern": "go down BY (the difference) / TO (the new number)",
-  "trap": "\"The rates are became less\" → \"The prices have GONE DOWN\". \"Decreased from 10%\" when you mean the difference → \"BY 10%\".",
-  "ask": "What has gone down in price in your lifetime?",
+  "pattern": "increase BY (the difference) / TO (the new number); an increase IN + noun",
+  "trap": "The stress moves: the verb is in-KREESS, the noun is IN-kreess. \"Increase of prices\" → \"an increase IN prices\".",
+  "ask": "What has increased most in your city in the last ten years?",
   "syn": [
    {
-    "w": "drop",
-    "diff": "suddenly"
+    "w": "rise",
+    "diff": "never takes an object: \"prices rise\""
    },
    {
-    "w": "decrease",
-    "diff": "formal"
+    "w": "go up",
+    "diff": "everyday"
    }
   ],
   "opp": [
-   "go up"
+   "decrease"
   ],
-  "link": "The news that prices had gone down went down very well."
+  "link": "As the price increased, so did complaints about the increase."
  },
  {
   "id": "lf-everyday-maths-science-weigh",
@@ -800,7 +807,8 @@
     "gloss": "think carefully about both sides",
     "def": "With \"up\": to consider the good and bad points before deciding.",
     "ur": "سوچ سمجھ کر پرکھنا",
-    "ex": "Weigh up the pros and cons first."
+    "ex": "Weigh up the pros and cons first.",
+    "photo": "thoughtful woman holding a different shoe in each hand"
    }
   ],
   "implied": "Never ask an adult in Britain \"How much do you weigh?\" unless you are a doctor. Britons may answer in \"stones\": one stone is about 6.4 kilos.",
@@ -846,7 +854,8 @@
     "gloss": "try new things",
     "def": "To try new things to see what happens.",
     "ur": "نئے تجربات کرنا",
-    "ex": "She loves experimenting with spices."
+    "ex": "She loves experimenting with spices.",
+    "photo": "cook smelling colourful spices in small bowls beside a pan"
    }
   ],
   "implied": "\"Let's call it an experiment\" is what you say when the cake has gone wrong.",
@@ -940,7 +949,8 @@
     "gloss": "of chemistry",
     "def": "Connected with chemistry.",
     "ur": "کیمیائی",
-    "ex": "There was a strange chemical smell."
+    "ex": "There was a strange chemical smell.",
+    "photo": "thin smoke rising from blue liquid in a glass tube"
    }
   ],
   "implied": "\"Full of chemicals\" is a fearful everyday phrase; a scientist will answer that water is a chemical too.",
@@ -991,7 +1001,8 @@
     "gloss": "strong and reliable",
     "def": "Good, strong and able to be trusted.",
     "ur": "مضبوط، قابلِ بھروسا",
-    "ex": "He's got a solid reason for being late."
+    "ex": "He's got a solid reason for being late.",
+    "photo": "two old friends walking arm in arm along a beach"
    }
   ],
   "implied": "A young, informal use: \"That's a solid film\" means good but not amazing.",
@@ -1067,57 +1078,56 @@
   "link": ""
  },
  {
-  "id": "lf-everyday-maths-science-melt",
-  "word": "melt",
-  "ipa": "/melt/",
-  "say": "MELT",
-  "level": "A2",
+  "id": "lf-everyday-maths-science-evaporate",
+  "word": "evaporate",
+  "ipa": "/ɪˈvæp.ər.eɪt/",
+  "say": "i-VAP-uh-rayt",
+  "level": "B2",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "verb",
     "kind": "literal",
-    "gloss": "change from solid to liquid because of heat",
-    "def": "To change from solid to liquid when warm.",
-    "ur": "پگھلنا",
-    "ex": "The snow melted before the children woke up.",
-    "photo": "small snowman losing its shape in morning sun"
+    "gloss": "change from liquid to gas",
+    "def": "Of a liquid: to change into gas and disappear into the air.",
+    "ur": "بخارات بن کر اڑ جانا",
+    "ex": "The puddles evaporate as soon as the sun's out.",
+    "photo": "thin mist rising from a wet road in bright sun"
    },
    {
     "pos": "verb",
     "kind": "figurative",
-    "gloss": "make someone feel tender",
-    "def": "To make someone suddenly feel love or sympathy.",
-    "ur": "دل پگھل جانا",
-    "ex": "One look at that puppy and I melted."
+    "gloss": "disappear",
+    "def": "To disappear quickly, of a feeling, hope or money.",
+    "ur": "ہوا ہو جانا، غائب ہو جانا",
+    "ex": "All her confidence evaporated on the stage.",
+    "photo": "nervous singer frozen on stage in front of an audience"
    }
   ],
-  "implied": "\"My heart melted\" is soft and sweet, used mostly about babies, animals and kind words.",
+  "implied": "In the kitchen it is practical; about money or courage it is a neat, slightly funny picture.",
   "colls": [
-   "the snow melted",
-   "melt in the sun",
-   "melt butter",
-   "my heart melted",
-   "melt away"
+   "water evaporates",
+   "evaporate quickly",
+   "evaporate in the sun",
+   "my confidence evaporated",
+   "let it evaporate"
   ],
-  "pattern": "melt (no object); melt something",
-  "trap": "\"The ice became water\" → \"The ice MELTED\". Sugar in tea does not melt, it \"dissolves\".",
-  "ask": "What makes your heart melt?",
+  "pattern": "evaporate (usually no object)",
+  "trap": "\"The water became dry\" → \"The water EVAPORATED\" or \"dried up\". Clothes dry; water evaporates.",
+  "ask": "What has evaporated from your life lately: money, time, patience?",
   "syn": [
    {
-    "w": "dissolve",
-    "diff": "disappear into a liquid"
+    "w": "dry up",
+    "diff": "everyday, for rivers and wells"
    },
    {
-    "w": "thaw",
-    "diff": "for frozen food and ground"
+    "w": "boil away",
+    "diff": "in a hot pan"
    }
   ],
-  "opp": [
-   "freeze"
-  ],
-  "link": "Her ice cream melted while my heart melted."
+  "opp": [],
+  "link": "While the soup evaporated on the stove, so did my patience."
  },
  {
   "id": "lf-everyday-maths-science-gravity",
@@ -1143,7 +1153,8 @@
     "gloss": "seriousness",
     "def": "Formal: how serious a situation is.",
     "ur": "سنگینی",
-    "ex": "He didn't understand the gravity of the problem."
+    "ex": "He didn't understand the gravity of the problem.",
+    "photo": "worried family listening to a doctor in a hospital corridor"
    }
   ],
   "implied": "People blame it as a joke: \"I didn't fall, I was testing gravity.\"",
@@ -1232,7 +1243,8 @@
     "gloss": "beginning of an idea",
     "def": "The first small beginning of an idea.",
     "ur": "آغاز، بیج",
-    "ex": "That joke was the germ of a good film."
+    "ex": "That joke was the germ of a good film.",
+    "photo": "writer scribbling quickly on a paper napkin in a café"
    }
   ],
   "implied": "A word for children and adverts; doctors say \"bacteria\" or \"a virus\".",
@@ -1283,7 +1295,8 @@
     "gloss": "something that attracts people",
     "def": "A person or place that attracts many people or things.",
     "ur": "کشش کا مرکز",
-    "ex": "The new beach is a magnet for tourists."
+    "ex": "The new beach is a magnet for tourists.",
+    "photo": "crowded sunny beach packed with umbrellas and tourists"
    }
   ],
   "implied": "British people bring home fridge magnets from every holiday: a cheap and perfectly acceptable present.",
@@ -1333,7 +1346,8 @@
     "gloss": "change chemically",
     "def": "Of substances: to change when they are mixed.",
     "ur": "کیمیائی عمل کرنا",
-    "ex": "Iron reacts with water and air."
+    "ex": "Iron reacts with water and air.",
+    "photo": "old iron gate covered in orange rust near the sea"
    }
   ],
   "implied": "\"Don't overreact\" makes most people react even more, so choose kinder words.",
@@ -1530,6 +1544,35 @@
   "pattern": "How + does + it + work? (no -s on \"work\")",
   "trap": "\"How it works?\" → \"How DOES it WORK?\".",
   "ask": "Explain how a fridge, a bicycle or a pressure cooker works.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-everyday-maths-science-can-you-do-that-in-your-head",
+  "word": "Can you do that in your head?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "ask if someone needs no calculator",
+    "def": "You ask, often with surprise, if someone can calculate without writing.",
+    "ur": "کیا آپ یہ زبانی حساب کر سکتے ہیں؟",
+    "ex": "\"That's 391.\" \"Did you just do that in your head?\" \"I used to work in a shop.\""
+   }
+  ],
+  "implied": "Half question, half admiration. Older shopkeepers get this compliment daily.",
+  "colls": [
+   "I need a calculator.",
+   "I'll do it on my phone.",
+   "You're quick!"
+  ],
+  "pattern": "do something IN your head",
+  "trap": "\"By mind calculation\" or \"orally\" → \"IN my head\".",
+  "ask": "Try in your head: six times fourteen, then half of 370. Say each step.",
   "syn": [],
   "opp": [],
   "link": ""

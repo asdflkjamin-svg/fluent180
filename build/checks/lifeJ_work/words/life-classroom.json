@@ -65,7 +65,8 @@
     "gloss": "put your name on a list",
     "def": "To put your name on an official list.",
     "ur": "اندراج کرانا",
-    "ex": "You need to register with a doctor."
+    "ex": "You need to register with a doctor.",
+    "photo": "person writing details at a clinic reception desk"
    }
   ],
   "implied": "When your name is called in Britain, say \"Here\" or \"Yes, miss\", not \"Present, sir!\".",
@@ -116,7 +117,8 @@
     "gloss": "black centre of the eye",
     "def": "The small round black part in the middle of your eye.",
     "ur": "آنکھ کی پتلی",
-    "ex": "Your pupils get bigger in the dark."
+    "ex": "Your pupils get bigger in the dark.",
+    "photo": "extreme close view of a brown human eye in soft light"
    }
   ],
   "implied": "In Britain \"pupil\" is for younger children; from about sixteen, and at university, everybody is a \"student\". Americans say \"student\" for all ages.",
@@ -166,7 +168,8 @@
     "gloss": "money or food given to poor people",
     "def": "Something given free to people who have little, often said with disapproval.",
     "ur": "خیرات، امداد",
-    "ex": "He says he wants a job, not a handout."
+    "ex": "He says he wants a job, not a handout.",
+    "photo": "volunteer passing bread and soup to people in a line"
    }
   ],
   "implied": "In class it is a gift: you can stop copying. In politics the word is unkind.",
@@ -338,7 +341,8 @@
     "gloss": "preparation before something important",
     "def": "Finding out about something before you act.",
     "ur": "پہلے سے کی گئی تیاری",
-    "ex": "Do your homework before you buy a car."
+    "ex": "Do your homework before you buy a car.",
+    "photo": "man reading car magazines and making notes before a purchase"
    }
   ],
   "implied": "\"You've done your homework!\" to an adult is praise: they came prepared.",
@@ -389,7 +393,8 @@
     "gloss": "being held by police",
     "def": "When someone is kept in prison or by the police.",
     "ur": "حراست",
-    "ex": "He was held in detention for three days."
+    "ex": "He was held in detention for three days.",
+    "photo": "person sitting alone on a bench behind metal bars"
    }
   ],
   "implied": "The standard British punishment. Hitting pupils has been illegal in British schools for decades, so do not joke about it.",
@@ -436,7 +441,8 @@
     "gloss": "elected group that makes laws",
     "def": "A group of people chosen to make laws.",
     "ur": "قانون ساز اسمبلی",
-    "ex": "She was elected to the National Assembly."
+    "ex": "She was elected to the National Assembly.",
+    "photo": "large round hall with politicians seated in curved rows"
    }
   ],
   "implied": "In Britain it is usually inside, on the floor of the hall, with news and a small moral story. In Pakistan people picture lines in the sun and the national anthem.",
@@ -526,7 +532,8 @@
     "gloss": "the same everywhere",
     "def": "The same in all its parts.",
     "ur": "یکساں",
-    "ex": "The biscuits should be a uniform size."
+    "ex": "The biscuits should be a uniform size.",
+    "photo": "tray of round biscuits all exactly the same size"
    }
   ],
   "implied": "British schools care about it as much as Pakistani ones do, but in most of America and Europe children wear what they like.",
@@ -617,7 +624,8 @@
     "gloss": "pleasant thoughts while awake",
     "def": "Pleasant thoughts you have while you are awake.",
     "ur": "خیالی پلاؤ، سہانا خواب",
-    "ex": "A loud bell ended his daydream."
+    "ex": "A loud bell ended his daydream.",
+    "photo": "office worker smiling at the ceiling with a pen in hand"
    }
   ],
   "implied": "\"Sorry, I was daydreaming\" is honest and charming, much better than \"I was not listening\".",
@@ -756,7 +764,8 @@
     "gloss": "experience something difficult",
     "def": "To experience a difficult time.",
     "ur": "گزرنا (مشکل وقت سے)",
-    "ex": "She's going through a hard time."
+    "ex": "She's going through a hard time.",
+    "photo": "sad woman being comforted by a friend on a sofa"
    }
   ],
   "implied": "\"Let's go through it together\" is a kind offer: nobody will be blamed for mistakes.",
@@ -929,7 +938,8 @@
     "gloss": "move smoothly over a surface",
     "def": "To move smoothly along a surface.",
     "ur": "پھسلنا، سرکنا",
-    "ex": "The book slid off the desk."
+    "ex": "The book slid off the desk.",
+    "photo": "book falling from the edge of a sloping wooden desk"
    }
   ],
   "implied": "\"Will the slides be online?\" is the question every lecturer hears in the first five minutes.",
@@ -1168,57 +1178,46 @@
   "link": ""
  },
  {
-  "id": "lf-classroom-late",
-  "word": "late",
-  "ipa": "/leɪt/",
-  "say": "LAYT",
-  "level": "A2",
-  "register": "neutral",
-  "tone": "neutral",
+  "id": "lf-classroom-bunk-off",
+  "word": "bunk off",
+  "ipa": "/ˌbʌŋk ˈɒf/",
+  "say": "bunk OFF",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
   "senses": [
    {
-    "pos": "adjective",
+    "pos": "verb",
     "kind": "literal",
-    "gloss": "after the right time",
-    "def": "Arriving or happening after the expected time.",
-    "ur": "دیر سے",
-    "ex": "I'm late for class again.",
-    "photo": "student opening a classroom door as heads turn"
-   },
-   {
-    "pos": "adjective",
-    "kind": "literal",
-    "gloss": "dead",
-    "def": "Used politely about a person who has died.",
-    "ur": "مرحوم",
-    "ex": "This ring belonged to my late grandmother."
+    "gloss": "miss school without permission",
+    "def": "British: to stay away from school or leave it without permission.",
+    "ur": "سکول سے بھاگنا، بنک کرنا",
+    "ex": "We bunked off maths and got caught in the park.",
+    "photo": "two teenagers in school uniform sneaking over a low wall"
    }
   ],
-  "implied": "In Britain slip in quietly, whisper \"Sorry\" and sit down. Do not stop the lecture with greetings and reasons.",
+  "implied": "Adults tell these stories with a grin, thirty years later. A teacher's word is \"truancy\", and in Britain parents can be fined for it.",
   "colls": [
-   "late for class",
-   "ten minutes late",
-   "late again",
-   "my late father",
-   "a late start"
+   "bunk off school",
+   "bunk off maths",
+   "bunk off early",
+   "get caught bunking off"
   ],
-  "pattern": "be late FOR + thing; amount of time + late",
-  "trap": "\"I got late\" → \"I WAS late\" or \"I'm running late\". \"Lately\" means recently.",
-  "ask": "What is your most honest reason for being late?",
+  "pattern": "bunk off (+ school/lesson); no \"from\"",
+  "trap": "\"I bunked the class\" is South Asian → \"I bunked OFF\" (UK) or \"I skipped class\" (everywhere).",
+  "ask": "Did you or your friends ever bunk off? What happened?",
   "syn": [
    {
-    "w": "delayed",
-    "diff": "for trains and flights"
+    "w": "skip",
+    "diff": "general and safe everywhere"
    },
    {
-    "w": "tardy",
-    "diff": "American school word"
+    "w": "play truant",
+    "diff": "older and more formal"
    }
   ],
-  "opp": [
-   "early"
-  ],
-  "link": "My late uncle was never late in his life."
+  "opp": [],
+  "link": ""
  },
  {
   "id": "lf-classroom-end-of-term",

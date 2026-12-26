@@ -11,7 +11,7 @@ l She runs a business, and how much it earns is her business.
 
 # run | /rʌn/ | RUN | B1
 = verb | L | manage a business | To manage or be in charge of a business or activity. | چلانا (کاروبار) | My sister runs a bakery with her husband. | woman in apron giving instructions in a small busy bakery
-= verb | F | work, of a machine | Of a machine or service: to work or operate. | چلنا | The machine runs day and night.
+= verb | F | work, of a machine | Of a machine or service: to work or operate. | چلنا | The machine runs day and night. | large factory machine turning at night with bright lights
 i "Runs" says who really does the work, "owns" says whose money it is. They may be two different people.
 c run a business; run a shop; well run; run a course; run smoothly
 p run + business; well/badly run
@@ -60,7 +60,7 @@ o loss
 
 # loss | /lɒs/ | LOSS | B1 | neutral | negative
 = noun | L | money you lose | Money lost by a business when costs are higher than sales. | نقصان، خسارہ | The shop made a loss every winter. | worried owner looking at bills in an empty café
-= noun | F | the sadness of someone's death | The death of someone, or the feeling of no longer having something. | صدمہ، کمی | I'm so sorry for your loss.
+= noun | F | the sadness of someone's death | The death of someone, or the feeling of no longer having something. | صدمہ، کمی | I'm so sorry for your loss. | person placing white flowers on a grave under grey sky
 i "Sorry for your loss" is the fixed phrase after a death. Never use "loss" jokingly near a funeral.
 c make a loss; sell at a loss; a big loss; a sense of loss; at a loss for words
 p make a loss; AT a loss
@@ -81,7 +81,7 @@ s get by = have just enough to live, for a person
 
 # turnover | /ˈtɜːnˌəʊ.və/ | TURN-oh-vuh | B2
 = noun | L | all the money from sales | The total money a business takes in a period, before costs. | کل فروخت، آمدنی | Their turnover is huge, but the profit is tiny. | busy market shop with many customers paying at once
-= noun | L | how often staff leave | The rate at which workers leave and are replaced. | ملازمین کے آنے جانے کی شرح | Staff turnover is high because the pay is awful.
+= noun | L | how often staff leave | The rate at which workers leave and are replaced. | ملازمین کے آنے جانے کی شرح | Staff turnover is high because the pay is awful. | worker carrying a box of belongings out of an office
 i High turnover of money is good; high turnover of staff is a warning sign to anyone applying there.
 c annual turnover; a high turnover; staff turnover; a turnover of two million
 p a turnover OF + amount; staff turnover
@@ -110,7 +110,7 @@ s customer = buys from a shop or company; patient = of a doctor
 
 # deal | /diːl/ | DEEL | B1
 = noun | L | business agreement | An agreement, especially in business. | سودا، معاہدہ | They finally agreed the deal at two in the morning. | two tired smiling people shaking hands across a meeting table
-= verb | F | take action about a problem | With "with": to take action to solve a problem. | نمٹنا | I'll deal with the angry emails after lunch.
+= verb | F | take action about a problem | With "with": to take action to solve a problem. | نمٹنا | I'll deal with the angry emails after lunch. | calm office worker talking on the phone at a messy desk
 i "It's a deal!" with a handshake is a friendly promise. "What's the big deal?" means "Why are you so upset?".
 c do a deal; make a deal; sign a deal; It's a deal!; deal with a problem; no big deal
 p a deal WITH + person; deal WITH + problem
@@ -121,7 +121,7 @@ l The deal was good, but dealing with the lawyers was awful.
 
 # invoice | /ˈɪn.vɔɪs/ | IN-voyss | B2
 = noun | L | request for payment | A document listing work or goods and the money you must pay. | انوائس، بل | I'll send you the invoice at the end of the month. | person putting a printed page into an envelope at a desk
-= verb | L | send a request for payment | To send someone an invoice. | بل بھیجنا | We invoiced them in March and we're still waiting.
+= verb | L | send a request for payment | To send someone an invoice. | بل بھیجنا | We invoiced them in March and we're still waiting. | freelancer typing at a laptop with receipts beside the keyboard
 i "Did you get my invoice?" is the polite British way to say "You haven't paid me".
 c send an invoice; pay an invoice; an unpaid invoice; invoice a client; invoice number
 p an invoice FOR + amount/work; invoice somebody FOR
@@ -171,7 +171,7 @@ s promote = wider: offers, events, posts
 
 # launch | /lɔːntʃ/ | LAWNCH | B2
 = verb | L | start selling something new | To make a new product or service available for the first time. | متعارف کرانا | They're launching their own perfume in spring. | crowd clapping as a cloth is pulled off a new car
-= noun | L | event for something new | An event to celebrate a new product. | تقریبِ رونمائی | Are you coming to the book launch?
+= noun | L | event for something new | An event to celebrate a new product. | تقریبِ رونمائی | Are you coming to the book launch? | author signing books for smiling guests at an evening party
 i It makes even a small start sound important; that is why everyone on social media "launches" things.
 c launch a product; launch a website; a book launch; launch a campaign; a product launch
 p launch something; a launch FOR/OF
@@ -182,7 +182,7 @@ l They launched the phone at a huge launch in Dubai.
 
 # competitor | /kəmˈpet.ɪ.tə/ | kum-PET-i-tuh | B2
 = noun | L | rival company | A company that sells the same kind of thing as you. | حریف، مدِ مقابل | Our biggest competitor has just opened across the road. | two similar cafés facing each other across a narrow street
-= noun | L | person in a competition | Someone who takes part in a sports event or contest. | مقابلے میں حصہ لینے والا | The youngest competitor was only twelve.
+= noun | L | person in a competition | Someone who takes part in a sports event or contest. | مقابلے میں حصہ لینے والا | The youngest competitor was only twelve. | young runner crossing a finish line with arms raised
 i Calm business English: you never say "enemy". Praising a competitor sounds confident.
 c our main competitor; a tough competitor; cheaper than our competitors
 p a competitor OF/TO + company
@@ -192,7 +192,7 @@ s rival = more emotional, also in love and sport; opponent = the person you play
 
 # demand | /dɪˈmɑːnd/ | di-MAHND | B2
 = noun | L | how much people want something | The amount of a product or service that people want. | طلب | There's a huge demand for warm coats this week. | long queue of people in winter clothes outside a shop
-= verb | F | ask very firmly | To ask for something firmly, as if you have a right to it. | مطالبہ کرنا | She demanded to see the manager.
+= verb | F | ask very firmly | To ask for something firmly, as if you have a right to it. | مطالبہ کرنا | She demanded to see the manager. | angry customer slapping a hand on a hotel reception desk
 i The verb is strong and a bit aggressive: say "ask for" about yourself and "demand" about difficult people.
 c in demand; high demand; demand for housing; supply and demand; demand an answer
 p demand FOR + thing; IN demand; demand TO do; demand something (no "for")
@@ -215,7 +215,7 @@ h A sinking ship goes under the water.
 
 # take over | /ˌteɪk ˈəʊ.və/ | tayk OH-vuh | B1
 = verb | L | get control of | To get control of a company, or start doing someone's job. | سنبھالنا، قبضے میں لینا | His daughter's taking over the shop next year. | older shopkeeper handing keys to a young woman behind the counter
-= verb | F | fill all your time or space | To become too important, leaving no time or space for anything else. | حاوی ہو جانا | Wedding plans have completely taken over our lives.
+= verb | F | fill all your time or space | To become too important, leaving no time or space for anything else. | حاوی ہو جانا | Wedding plans have completely taken over our lives. | living room floor completely covered with wedding dresses and boxes
 i Between companies it can sound hostile; inside a family it is a proud and sometimes sad moment.
 c take over a company; take over the family business; take over from someone; a takeover bid
 p take over (something) FROM somebody
@@ -226,7 +226,7 @@ l She took over the business, and now it's taken over her life.
 
 # invest | /ɪnˈvest/ | in-VEST | B2
 = verb | L | put money in to make more | To put money into a business or property, hoping to make a profit. | سرمایہ کاری کرنا | His uncle invested all his savings in the restaurant. | older man handing an envelope to a young chef in an empty restaurant
-= verb | F | spend on something useful | To spend money or time on something that will help you. | خرچ کرنا، لگانا | It's time to invest in a decent pair of boots.
+= verb | F | spend on something useful | To spend money or time on something that will help you. | خرچ کرنا، لگانا | It's time to invest in a decent pair of boots. | person trying on strong leather boots in a shoe shop
 i "It's an investment" is also how people excuse an expensive coat or phone. Everyone smiles.
 c invest in property; invest money; invest wisely; a good investment; invest time in people
 p invest (money/time) IN something
@@ -285,7 +285,7 @@ s remind = gentler, one time; pester = ask again and again, annoying
 
 # complaint | /kəmˈpleɪnt/ | kum-PLAYNT | B1 | neutral | negative
 = noun | L | statement that you are unhappy | When someone says that something is wrong or not good enough. | شکایت | We've had one complaint in five years. | annoyed customer holding a broken shoe at a shop counter
-= noun | L | illness, in medical talk | An illness or problem in part of the body. | تکلیف، عارضہ | He's got a chest complaint.
+= noun | L | illness, in medical talk | An illness or problem in part of the body. | تکلیف، عارضہ | He's got a chest complaint. | doctor listening to an old man's chest with a stethoscope
 i In Britain a complaint works best when it is calm, short and says what you want to happen.
 c make a complaint; a customer complaint; deal with a complaint; a letter of complaint; a formal complaint
 p make a complaint ABOUT + thing TO + person

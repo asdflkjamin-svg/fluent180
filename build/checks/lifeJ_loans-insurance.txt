@@ -20,7 +20,7 @@ o borrower
 
 # repay | /rɪˈpeɪ/ | ri-PAY | B1
 = verb | L | give borrowed money back | To give back money that you borrowed. | واپس کرنا، چکانا | We're repaying it over five years. | hands counting notes into another person's open palm
-= verb | F | do something good in return | To do something kind for someone because they helped you. | احسان کا بدلہ دینا | How can I ever repay you?
+= verb | F | do something good in return | To do something kind for someone because they helped you. | احسان کا بدلہ دینا | How can I ever repay you? | young man bringing a home-cooked meal to an elderly neighbour
 i "How can I ever repay you?" after a big kindness is warm; the answer is "Don't be silly."
 c repay a loan; repay the money; repay in full; repay a kindness; monthly repayments
 p repay money TO somebody; repay somebody FOR something
@@ -32,7 +32,7 @@ l She repaid the money quickly, but she can never repay his kindness.
 
 # pay off | /ˌpeɪ ˈɒf/ | pay OFF | B1
 = verb | L | finish paying a debt | To pay the last part of the money you owe. | پورا قرض چکا دینا | We paid off the car last month. | smiling woman tearing up a paper at a kitchen table
-= verb | F | bring good results | To bring success after a lot of work. | رنگ لانا، فائدہ دینا | All that revision paid off.
+= verb | F | bring good results | To bring success after a lot of work. | رنگ لانا، فائدہ دینا | All that revision paid off. | happy student jumping with a certificate outside a college
 i "We've paid it off!" deserves congratulations: it is a real moment of freedom.
 c pay off a loan; pay off your debts; pay off the mortgage; hard work pays off; finally paid off
 p pay something off; something pays off (no object)
@@ -200,7 +200,7 @@ l Our policy is to read every policy twice.
 
 # cover | /ˈkʌv.ə/ | KUV-uh | B2
 = verb | L | be included in insurance | Of insurance: to pay for a particular kind of loss. | (بیمے میں) شامل ہونا | Does it cover theft? | person staring at an empty parking space with broken glass
-= noun | L | protection by insurance | The protection an insurance policy gives. | تحفظ، کوریج | You've got no cover for jewellery.
+= noun | L | protection by insurance | The protection an insurance policy gives. | تحفظ، کوریج | You've got no cover for jewellery. | gold necklace and rings lying in an open velvet box
 i Do not ask "Is it good?" but "Does it cover…?" and name the thing you are afraid of.
 c cover the cost; cover damage; full cover; be covered for theft; extra cover
 p cover something; be covered FOR/AGAINST + danger
@@ -275,7 +275,7 @@ s for free = without paying; catch = a hidden problem
 
 # broker | /ˈbrəʊ.kə/ | BROH-kuh | B2
 = noun | L | person who finds you a loan or policy | A person who arranges insurance, loans or shares for other people. | بروکر، دلال | A mortgage broker found us a better rate. | friendly adviser comparing papers with a couple at a table
-= verb | F | arrange an agreement | To arrange an agreement between two sides. | معاہدہ کرانا | The UN brokered a ceasefire.
+= verb | F | arrange an agreement | To arrange an agreement between two sides. | معاہدہ کرانا | The UN brokered a ceasefire. | person standing between two leaders as they shake hands
 i Ask "How do you get paid?": some take a fee from you, others get it from the lender.
 c an insurance broker; a mortgage broker; use a broker; broker a deal; broker a peace deal
 p a broker; go THROUGH a broker

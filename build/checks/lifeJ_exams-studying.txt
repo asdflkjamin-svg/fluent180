@@ -1,6 +1,6 @@
 # exam | /ɪɡˈzæm/ | ig-ZAM | A2
 = noun | L | official test | An official test of what you know or can do. | امتحان | I've got a chemistry exam on Monday. | students writing at separate desks in a large quiet hall
-= noun | L | medical check | A check of part of your body by a doctor. | طبی معائنہ | She has an eye exam every two years.
+= noun | L | medical check | A check of part of your body by a doctor. | طبی معائنہ | She has an eye exam every two years. | optician shining a small light into a woman's eye
 i "I've got exams" is a complete excuse in Britain for missing parties, chores and phone calls.
 c take an exam; pass an exam; fail an exam; exam results; an exam in maths; exam nerves
 p take/do/sit an exam IN + subject
@@ -20,7 +20,7 @@ s take = normal everywhere; retake = do it again after failing
 
 # revision | /rɪˈvɪʒ.ən/ | ri-VIZH-un | B1
 = noun | L | studying again for an exam | Studying again what you have learned, before an exam. | دہرائی، امتحان کی تیاری | I've done no revision at all for tomorrow. | teenager with books and coloured notes spread over a bed
-= noun | L | change to a text or plan | A change made to improve something. | نظرِ ثانی، ترمیم | The plan needs a few revisions.
+= noun | L | change to a text or plan | A change made to improve something. | نظرِ ثانی، ترمیم | The plan needs a few revisions. | hand crossing out lines and writing notes on a typed page
 i British students always say they have done less than they really have: "I haven't done any!" is not to be believed.
 c do some revision; revision notes; last-minute revision; a revision timetable; hours of revision
 p do revision FOR + exam (no "a")
@@ -58,7 +58,7 @@ s overall score = the average of the four skills
 
 # guess | /ɡes/ | GESS | A2
 = verb | L | answer without being sure | To give an answer when you do not really know it. | اندازہ لگانا، تکا مارنا | If you don't know, guess. | puzzled student looking at the ceiling with pencil on chin
-= noun | L | answer that may be wrong | An answer you give when you are not sure. | اندازہ | Go on, have a guess.
+= noun | L | answer that may be wrong | An answer you give when you are not sure. | اندازہ | Go on, have a guess. | child choosing between two closed fists held out by father
 i "I guess so" is a weak, unexcited yes. "Guess what!" starts a piece of news, and the right reply is "What?".
 c guess the answer; have a guess; a lucky guess; a wild guess; I guess so; Guess what!
 p guess + noun; have/make a guess AT something
@@ -114,7 +114,7 @@ s aptitude test = checks natural ability, not knowledge
 
 # grade | /ɡreɪd/ | GRAYD | B1
 = noun | L | letter or number for your work | A letter or number that shows how good your work is. | گریڈ، درجہ | She got top grades in everything but art. | girl showing a school report to a proud grandmother
-= verb | L | give marks to work | American: to give marks to students' work. | نمبر لگانا | He spends his Sundays grading essays.
+= verb | L | give marks to work | American: to give marks to students' work. | نمبر لگانا | He spends his Sundays grading essays. | teacher marking a tall pile of essays with a red pen
 i Asking classmates "What did you get?" is common; reading your own top grades aloud is boasting in Britain.
 c a good grade; get a grade; top grades; exam grades; improve my grade
 p a grade IN + subject; a grade A
@@ -125,7 +125,7 @@ l He gave himself a grade before the teacher had graded a single paper.
 
 # full marks | /ˌfʊl ˈmɑːks/ | fuul MAHKS | B1 | neutral | positive
 = noun | L | every point possible | The highest possible number of points in a test. | پورے نمبر | Only one person got full marks. | child holding up a perfect test and jumping with joy
-= expression | F | well done for | Used to praise somebody, sometimes jokingly. | شاباش | Full marks for trying, but the cake's burnt.
+= expression | F | well done for | Used to praise somebody, sometimes jokingly. | شاباش | Full marks for trying, but the cake's burnt. | proud child showing a burnt cake to clapping parents
 i The figurative use is gentle British praise, often for effort and not for the result.
 c get full marks; give someone full marks; full marks for effort; score full marks
 p get full marks IN + test; full marks FOR + noun/-ing
@@ -136,7 +136,7 @@ l She got full marks in the test, and full marks for not boasting about it.
 
 # distinction | /dɪˈstɪŋk.ʃən/ | di-STINK-shun | B2 | neutral | positive
 = noun | L | very high result | A special mark given for very good work in an exam or course. | امتیازی کامیابی | He passed his master's with distinction. | graduate in robe holding a rolled certificate beside smiling teachers
-= noun | L | clear difference | A clear difference between two similar things. | فرق، امتیاز | There's a distinction between a mistake and a lie.
+= noun | L | clear difference | A clear difference between two similar things. | فرق، امتیاز | There's a distinction between a mistake and a lie. | red apple and green apple side by side on a table
 i For British master's degrees the steps are pass, merit, distinction. Put it on your CV, mention it once, then stop.
 c get a distinction; pass with distinction; make a distinction; a clear distinction
 p a distinction IN + subject; a distinction BETWEEN A and B
@@ -177,7 +177,7 @@ s memorise = the same in one word; know inside out = know extremely well
 
 # concentrate | /ˈkɒn.sən.treɪt/ | KON-sun-trayt | B1
 = verb | L | give all your attention | To give all your attention to what you are doing. | توجہ دینا | I can't concentrate with the TV on. | student with hands over ears bent over a book
-= noun | L | thick liquid with water removed | A strong liquid from which water has been taken out. | گاڑھا مشروب، کنسنٹریٹ | This juice is made from concentrate.
+= noun | L | thick liquid with water removed | A strong liquid from which water has been taken out. | گاڑھا مشروب، کنسنٹریٹ | This juice is made from concentrate. | thick orange syrup being poured into a glass of water
 i "I'm trying to concentrate" is a polite but clear way of saying "Please be quiet".
 c concentrate on your work; hard to concentrate; concentrate hard; can't concentrate
 p concentrate ON + noun/-ing

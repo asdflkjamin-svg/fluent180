@@ -9,7 +9,7 @@ s blackboard = the old dark one, used with chalk; screen = shows slides
 
 # register | /ˈredʒ.ɪ.stə/ | REJ-i-stuh | B1
 = noun | L | list of names checked each day | The list of students that a teacher checks to see who is there. | حاضری کا رجسٹر | She takes the register at nine exactly. | teacher with a pen looking up as pupils raise hands
-= verb | L | put your name on a list | To put your name on an official list. | اندراج کرانا | You need to register with a doctor.
+= verb | L | put your name on a list | To put your name on an official list. | اندراج کرانا | You need to register with a doctor. | person writing details at a clinic reception desk
 i When your name is called in Britain, say "Here" or "Yes, miss", not "Present, sir!".
 c take the register; call the register; register for a course; register with a doctor; on the register
 p take the register; register FOR + course / WITH + doctor
@@ -20,7 +20,7 @@ l He registered for the class, but his name was not on the register.
 
 # pupil | /ˈpjuː.pəl/ | PYOO-pul | B1
 = noun | L | child at school | A child who is taught at a school. | شاگرد، طالب علم | The school's got nine hundred pupils. | small children in uniform sitting on a classroom carpet
-= noun | L | black centre of the eye | The small round black part in the middle of your eye. | آنکھ کی پتلی | Your pupils get bigger in the dark.
+= noun | L | black centre of the eye | The small round black part in the middle of your eye. | آنکھ کی پتلی | Your pupils get bigger in the dark. | extreme close view of a brown human eye in soft light
 i In Britain "pupil" is for younger children; from about sixteen, and at university, everybody is a "student". Americans say "student" for all ages.
 c a primary school pupil; a former pupil; pupils and teachers; a bright pupil
 p a pupil AT + school
@@ -31,7 +31,7 @@ l The pupil's pupils grew wide when she saw the exam.
 
 # handout | /ˈhænd.aʊt/ | HAND-owt | B2
 = noun | L | paper given to a class | A sheet of information that a teacher gives to everyone. | ہینڈ آؤٹ، تقسیم شدہ پرچہ | It's all on the handout, so just listen. | teacher passing sheets of paper along a row of students
-= noun | F | money or food given to poor people | Something given free to people who have little, often said with disapproval. | خیرات، امداد | He says he wants a job, not a handout.
+= noun | F | money or food given to poor people | Something given free to people who have little, often said with disapproval. | خیرات، امداد | He says he wants a job, not a handout. | volunteer passing bread and soup to people in a line
 i In class it is a gift: you can stop copying. In politics the word is unkind.
 c read the handout; a spare handout; the handout from last week; live on handouts
 p a handout ON + topic
@@ -69,7 +69,7 @@ s team up = more informal, for any task
 
 # homework | /ˈhəʊm.wɜːk/ | HOHM-wurk | A2
 = noun | L | school work to do at home | Work that a teacher gives you to do at home. | گھر کا کام، ہوم ورک | I'll do my homework after dinner. Probably. | boy at a kitchen table writing while a cat sits on his book
-= noun | F | preparation before something important | Finding out about something before you act. | پہلے سے کی گئی تیاری | Do your homework before you buy a car.
+= noun | F | preparation before something important | Finding out about something before you act. | پہلے سے کی گئی تیاری | Do your homework before you buy a car. | man reading car magazines and making notes before a purchase
 i "You've done your homework!" to an adult is praise: they came prepared.
 c do your homework; set homework; hand in homework; forget your homework; maths homework
 p do homework (no plural, no "a")
@@ -80,7 +80,7 @@ l He did his homework on the teacher first, so he knew she never checked homewor
 
 # detention | /dɪˈten.ʃən/ | di-TEN-shun | B2
 = noun | L | staying at school as a punishment | A punishment in which a pupil must stay at school after the others leave. | سزا کے طور پر سکول میں روکے رکھنا | I got detention for talking in assembly. | bored teenager alone in an empty classroom looking at a clock
-= noun | L | being held by police | When someone is kept in prison or by the police. | حراست | He was held in detention for three days.
+= noun | L | being held by police | When someone is kept in prison or by the police. | حراست | He was held in detention for three days. | person sitting alone on a bench behind metal bars
 i The standard British punishment. Hitting pupils has been illegal in British schools for decades, so do not joke about it.
 c get detention; in detention; give someone detention; an hour's detention; a detention centre
 p be IN detention; get (a) detention FOR + -ing
@@ -91,7 +91,7 @@ l After an hour in school detention he felt he understood police detention.
 
 # assembly | /əˈsem.bli/ | uh-SEM-blee | B1
 = noun | L | meeting of the whole school | A meeting of all the pupils and teachers of a school. | اسمبلی (سکول کی) | We sang the same song in assembly for six years. | rows of schoolchildren sitting on the floor of a big hall
-= noun | L | elected group that makes laws | A group of people chosen to make laws. | قانون ساز اسمبلی | She was elected to the National Assembly.
+= noun | L | elected group that makes laws | A group of people chosen to make laws. | قانون ساز اسمبلی | She was elected to the National Assembly. | large round hall with politicians seated in curved rows
 i In Britain it is usually inside, on the floor of the hall, with news and a small moral story. In Pakistan people picture lines in the sun and the national anthem.
 c morning assembly; in assembly; the National Assembly; assembly hall
 p IN assembly (school); THE assembly (politics)
@@ -112,7 +112,7 @@ o lesson
 
 # uniform | /ˈjuː.nɪ.fɔːm/ | YOO-ni-fawm | A2
 = noun | L | special clothes for school or work | The same clothes that everyone in a school or job wears. | یونیفارم، وردی | My uniform was always two sizes too big. | brother and sister in matching school jumpers at a front door
-= adjective | L | the same everywhere | The same in all its parts. | یکساں | The biscuits should be a uniform size.
+= adjective | L | the same everywhere | The same in all its parts. | یکساں | The biscuits should be a uniform size. | tray of round biscuits all exactly the same size
 i British schools care about it as much as Pakistani ones do, but in most of America and Europe children wear what they like.
 c school uniform; in uniform; wear a uniform; out of uniform; police uniform
 p IN uniform; A uniform (it begins with a Y sound, so not "an")
@@ -133,7 +133,7 @@ o ignore
 
 # daydream | /ˈdeɪ.driːm/ | DAY-dreem | B1
 = verb | L | think of nice things instead of listening | To think about pleasant things and forget what is happening around you. | خیالوں میں کھو جانا | Sorry, I was daydreaming. What page? | girl gazing out of a classroom window with chin on hand
-= noun | L | pleasant thoughts while awake | Pleasant thoughts you have while you are awake. | خیالی پلاؤ، سہانا خواب | A loud bell ended his daydream.
+= noun | L | pleasant thoughts while awake | Pleasant thoughts you have while you are awake. | خیالی پلاؤ، سہانا خواب | A loud bell ended his daydream. | office worker smiling at the ceiling with a pen in hand
 i "Sorry, I was daydreaming" is honest and charming, much better than "I was not listening".
 c daydream about holidays; daydream in class; a pleasant daydream; stop daydreaming
 p daydream ABOUT + noun/-ing
@@ -164,7 +164,7 @@ o collect
 
 # go through | /ˌɡəʊ ˈθruː/ | goh THROO | B1
 = verb | L | look at one by one | To look at or explain something carefully, one part after another. | ایک ایک کر کے دیکھنا | Let's go through the answers together. | teacher and student looking at a page with a pen moving down it
-= verb | F | experience something difficult | To experience a difficult time. | گزرنا (مشکل وقت سے) | She's going through a hard time.
+= verb | F | experience something difficult | To experience a difficult time. | گزرنا (مشکل وقت سے) | She's going through a hard time. | sad woman being comforted by a friend on a sofa
 i "Let's go through it together" is a kind offer: nobody will be blamed for mistakes.
 c go through the answers; go through the homework; go through it again; go through a hard time
 p go through + noun
@@ -202,7 +202,7 @@ s classroom = smaller, flat floor; seminar room = one big table for talk
 
 # slide | /slaɪd/ | SLYD | B1
 = noun | L | one page of a presentation | One page of a presentation on a screen. | سلائیڈ | Sorry, could you go back one slide? | speaker beside a big glowing screen in a dark room
-= verb | L | move smoothly over a surface | To move smoothly along a surface. | پھسلنا، سرکنا | The book slid off the desk.
+= verb | L | move smoothly over a surface | To move smoothly along a surface. | پھسلنا، سرکنا | The book slid off the desk. | book falling from the edge of a sloping wooden desk
 i "Will the slides be online?" is the question every lecturer hears in the first five minutes.
 c the next slide; go back a slide; put the slides online; a slide with a graph; slide off the desk
 p ON the slide; slide, slid, slid
@@ -257,17 +257,14 @@ a When is it hard for you to join in?
 s take part in = a little more formal, for events; participate = formal
 o keep quiet
 
-# late | /leɪt/ | LAYT | A2
-= adjective | L | after the right time | Arriving or happening after the expected time. | دیر سے | I'm late for class again. | student opening a classroom door as heads turn
-= adjective | L | dead | Used politely about a person who has died. | مرحوم | This ring belonged to my late grandmother.
-i In Britain slip in quietly, whisper "Sorry" and sit down. Do not stop the lecture with greetings and reasons.
-c late for class; ten minutes late; late again; my late father; a late start
-p be late FOR + thing; amount of time + late
-t "I got late" → "I WAS late" or "I'm running late". "Lately" means recently.
-a What is your most honest reason for being late?
-s delayed = for trains and flights; tardy = American school word
-o early
-l My late uncle was never late in his life.
+# bunk off | /ˌbʌŋk ˈɒf/ | bunk OFF | B2 | informal | negative
+= verb | L | miss school without permission | British: to stay away from school or leave it without permission. | سکول سے بھاگنا، بنک کرنا | We bunked off maths and got caught in the park. | two teenagers in school uniform sneaking over a low wall
+i Adults tell these stories with a grin, thirty years later. A teacher's word is "truancy", and in Britain parents can be fined for it.
+c bunk off school; bunk off maths; bunk off early; get caught bunking off
+p bunk off (+ school/lesson); no "from"
+t "I bunked the class" is South Asian → "I bunked OFF" (UK) or "I skipped class" (everywhere).
+a Did you or your friends ever bunk off? What happened?
+s skip = general and safe everywhere; play truant = older and more formal
 
 # end-of-term | /ˌend əv ˈtɜːm/ | end uv TURM | B1
 = adjective | L | at the close of a school term | Happening in the last days of a school term. | ٹرم کے آخر کا | There's an end-of-term party on Friday. | children eating cake among paper decorations in a classroom

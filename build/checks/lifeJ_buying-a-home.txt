@@ -1,6 +1,6 @@
 # property | /ˈprɒp.ə.ti/ | PROP-uh-tee | B1
 = noun | L | building or land | A building, or land and the buildings on it. | جائیداد، پراپرٹی | Property is cheaper north of the river. | row of brick houses with small front gardens on a quiet street
-= noun | L | things that belong to someone | Things that a person owns. | ملکیت، ذاتی سامان | This bag is the property of the school.
+= noun | L | things that belong to someone | Things that a person owns. | ملکیت، ذاتی سامان | This bag is the property of the school. | old leather school bag with books beside a classroom chair
 i "Property" is the business word; people live in a "home". House prices are one of Britain's favourite dinner topics.
 c buy property; property prices; a rental property; private property; the property market
 p property (no plural for the general idea); a property = one building
@@ -57,7 +57,7 @@ s deposit = the usual British word for the same thing
 
 # survey | /ˈsɜː.veɪ/ | SUR-vay | B2
 = noun | L | inspection of a building | A careful check of a building by an expert before you buy it. | عمارت کا معائنہ | The survey found damp behind the kitchen units. | person with a torch and notebook examining a damp wall
-= noun | L | questions asked to many people | A set of questions to find out what many people think. | سروے، رائے شماری | It's just a two-minute survey about buses.
+= noun | L | questions asked to many people | A set of questions to find out what many people think. | سروے، رائے شماری | It's just a two-minute survey about buses. | woman with clipboard asking a man questions at a bus stop
 i Paying hundreds for a survey hurts, but British people say it is cheaper than a new roof.
 c get a survey done; a full survey; the survey showed damp; carry out a survey; fill in a survey
 p a survey OF/ON + building; a survey ABOUT + topic
@@ -68,7 +68,7 @@ l In a survey of new owners, half were sorry they had no survey done.
 
 # condition | /kənˈdɪʃ.ən/ | kun-DISH-un | B1
 = noun | L | state something is in | The state of something: how good, bad, clean or broken it is. | حالت | It's an old house, but it's in good condition. | well-kept old brick house with fresh paint and clean windows
-= noun | L | something that must happen first | Something that must be done or accepted before something else can happen. | شرط | I'll sell on one condition: you keep the cat.
+= noun | L | something that must happen first | Something that must be done or accepted before something else can happen. | شرط | I'll sell on one condition: you keep the cat. | father holding up one finger while handing over car keys
 i "In need of some attention" in an advert is a soft way of saying "in terrible condition".
 c in good condition; in poor condition; in perfect condition; on one condition; living conditions
 p IN + adjective + condition; ON condition that…
@@ -137,7 +137,7 @@ o north-facing
 
 # potential | /pəˈten.ʃəl/ | puh-TEN-shul | B2
 = noun | L | chance of becoming better | The possibility of becoming something good in the future. | صلاحیت، امکان | It's a wreck, but it's got potential. | couple with a plan standing hopefully in a ruined kitchen
-= adjective | L | possible but not yet real | Possible in the future. | ممکنہ | We've got three potential buyers.
+= adjective | L | possible but not yet real | Possible in the future. | ممکنہ | We've got three potential buyers. | three couples waiting outside a house to look inside
 i "It's got lots of potential" in an advert means "It needs a lot of money and work".
 c have potential; full of potential; reach your potential; a potential buyer; potential problems
 p potential FOR + noun / TO + verb; a potential + noun
@@ -253,7 +253,7 @@ s ideal home = the same, a little more formal
 
 # completion | /kəmˈpliː.ʃən/ | kum-PLEE-shun | B2
 = noun | L | final day of a house sale | The day when all the money is paid and the buyer gets the keys. | سودے کی تکمیل، قبضے کا دن | Completion's on Friday, so the van's booked for noon. | seller handing house keys to a smiling buyer on the doorstep
-= noun | L | finishing of something | The act or point of finishing something. | تکمیل | The bridge is close to completion.
+= noun | L | finishing of something | The act or point of finishing something. | تکمیل | The bridge is close to completion. | workers placing the last piece in the middle of a bridge
 i "We complete on Friday" is house-buyer talk; other people may ask "Complete what?".
 c completion date; on completion; the day of completion; close to completion; completion of the work
 p ON completion; complete ON + day
@@ -263,7 +263,7 @@ s moving day = the day you carry your things in
 
 # deeds | /diːdz/ | DEEDZ | C1
 = noun | L | papers proving you own a house | The legal papers that show who owns a house or land. | رجسٹری، ملکیتی کاغذات | The deeds are in my brother's name, not mine. | old folded papers with a red wax seal on a dark desk
-= noun | F | actions, good or bad | Things that people do, especially very good or bad things. | اعمال | He's known for his good deeds.
+= noun | F | actions, good or bad | Things that people do, especially very good or bad things. | اعمال | He's known for his good deeds. | teenager helping a blind man across a busy road
 i "In whose name is it?" is a careful question in families. In Britain ownership is now recorded online by the Land Registry.
 c the deeds to the house; sign the deeds; property deeds; a good deed; put her name on the deeds
 p the deeds TO/OF + house
