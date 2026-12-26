@@ -1,5 +1,5 @@
 // Offline support. Code and JSON: answer from the cache, refresh in the background. Pictures and fonts: cache first.
-const CACHE = 'f180-v1';
+const CACHE = 'f180-v2';
 const SHELL = ['./', 'app.css', 'manifest.webmanifest', 'icon-192.png', 'fonts/NotoNastaliqUrdu.ttf',
   'js/core.js', 'js/ai.js', 'js/data.js', 'js/pages/index.js', 'js/pages/today.js', 'js/pages/review.js',
   'js/pages/vocab.js', 'js/pages/progress.js', 'js/pages/settings.js', 'js/pages/about.js',

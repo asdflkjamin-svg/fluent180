@@ -200,7 +200,7 @@ def review(page, size, n):
 
 def vocab(page, size, n, b):
     go(page, "#/vocab")
-    ids = [*b["words"], *b["expr"]]
+    ids = [*b["words"], *b.get("life", []), *b["expr"]]
     check(f"day {n}: {len(ids)} words planned", len(ids) >= 23)
     pics = 0
     for i, wid in enumerate(ids):

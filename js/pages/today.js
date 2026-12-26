@@ -19,7 +19,7 @@ async function contents(b) {
     }
     case 'vocab':
       if (!b.words?.length) return {};
-      return { start: '#/vocab', text: `${b.words.length} words${b.expr?.length ? ` and ${b.expr.length} everyday expressions` : ''}${b.again ? '. Many of them come round a second time' : ''}.` };
+      return { start: '#/vocab', text: `${b.words.length} words${b.life?.length ? `, ${b.life.length} daily-life words` : ''}${b.expr?.length ? ` and ${b.expr.length} everyday expressions` : ''}${b.again ? '. Many of them come round a second time' : ''}.` };
     case 'grammar':
       return b.unit ? { start: `#/grammar/${b.unit}`, text: await title(data.grammar, b.unit) } : {};
     case 'listening':

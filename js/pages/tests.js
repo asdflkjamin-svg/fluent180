@@ -86,7 +86,7 @@ async function buildWeekly() {
   if (!plans.length) return null;
   const all = (id, get) => [...new Set(plans.flatMap(p => { const b = p.blocks.find(x => x.id === id); return (b && get(b)) || []; }))];
   const safe = l => l.filter(w => !data.isAdult(w.id));
-  const [words, expr, light, grammar, lessons, culture] = await Promise.all([data.words(all('vocab', b => b.words)), data.words(all('vocab', b => b.expr)), data.wordIndex(), data.grammar(), data.listening(), data.culture()]);
+  const [words, expr, light, grammar, lessons, culture] = await Promise.all([data.words(all('vocab', b => [...(b.words || []), ...(b.life || [])])), data.words(all('vocab', b => b.expr)), data.wordIndex(), data.grammar(), data.listening(), data.culture()]);
   const pool = safe([...words, ...expr]), glosses = [...pool.flatMap(senseItems), ...mixed(safe(light)).slice(0, 80)];
   const slang = mixed(safe(expr).filter(w => w.safe || w.register === 'slang')), order = mixed(safe(words).concat(safe(expr).filter(w => !slang.includes(w))));
   const units = all('grammar', b => b.unit).map(id => grammar.find(u => u.id === id)).filter(Boolean);

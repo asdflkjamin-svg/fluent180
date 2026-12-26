@@ -63,7 +63,7 @@ export default {
             if (!next.length) { e.target.checked = true; toast('Keep at least one accent.'); return; }
             profile({ accents: next });
           } }), name))))),
-      card('Appearance', field('Theme', select(s.theme, [['auto', 'Same as my device'], ['light', 'Light'], ['dark', 'Dark']], theme => { setting({ theme }); applyTheme(); }))),
+      card('Appearance', field('Theme', select(s.theme, [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Same as my device']], theme => { setting({ theme }); applyTheme(); }))),
       card('Gemini feedback (free, optional)',
         h('p', null, 'With your own free key from ', link('https://aistudio.google.com/apikey', 'Google AI Studio'), ', the app can correct your sentences and act as a speaking partner. Without it, you still get grammar checks and model answers.'),
         field('API key', input({ type: 'password', value: s.geminiKey, placeholder: 'Paste your key', oninput: e => setting({ geminiKey: e.target.value.trim() }) }),

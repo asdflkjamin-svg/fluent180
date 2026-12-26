@@ -157,7 +157,7 @@ const blank = () => ({
   profile: { start: '', level: 'B2', accents: ['en-GB', 'en-US', 'en-AU', 'en-IN'], accent: 'en-GB', voiceRate: 1, u: 0 },
   day: { n: 1, date: '', blocks: {} },
   srs: {}, slips: [], log: {}, tests: [], mine: { words: [], texts: [] }, sweep: {}, pages: {},
-  settings: { geminiKey: '', model: '', gistToken: '', gistId: '', theme: 'auto', adult: false, u: 0 },
+  settings: { geminiKey: '', model: '', gistToken: '', gistId: '', theme: 'light', look: 2, adult: false, u: 0 },
 });
 
 /** The live state. Read it freely; change it through the helpers, or change it and call save(). */
@@ -172,6 +172,8 @@ function adopt(saved) {
     else if (['profile', 'settings', 'mine', 'day'].includes(k)) S[k] = { ...base[k], ...v };
     else S[k] = v;
   }
+  // Look 2 is light by default. A saved 'auto' from before was only the old default, so it moves to light once.
+  if (saved?.settings && !saved.settings.look && S.settings.theme === 'auto') S.settings.theme = 'light';
 }
 
 let saveTimer, saveBy = 0;
@@ -957,7 +959,7 @@ function paintTop() {
 export function applyTheme() {
   const dark = S.settings.theme === 'dark' || (S.settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  document.querySelector('meta[name=theme-color]').content = dark ? '#14131c' : '#f6f6fb';
+  document.querySelector('meta[name=theme-color]').content = dark ? '#1b1815' : '#f8f2e7';
 }
 
 async function startWorker() {

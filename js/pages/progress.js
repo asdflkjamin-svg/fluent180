@@ -31,7 +31,7 @@ function calendar() {
   for (let i = -(28 + weekday); i <= 6 - weekday; i++) {
     const key = addDays(today, i), secs = daySecs(key), xp = S.log[key]?.xp || 0;
     const level = secs >= GOAL / 2 ? 'l2' : secs >= 600 || xp >= 50 ? 'l1' : '';
-    cells.push(h('span', { class: `${level} ${i === 0 ? 'today' : ''}`, title: `${key}: ${duration(secs)}`, style: i > 0 ? { opacity: 0.4 } : null }, String(Number(key.slice(8)))));
+    cells.push(h('span', { class: `${level} ${i === 0 ? 'today' : i > 0 ? 'later' : ''}`, title: `${key}: ${duration(secs)}` }, String(Number(key.slice(8)))));
   }
   return h('div', { class: 'calendar' }, ['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(d => h('span', { class: 'h' }, d)), cells);
 }

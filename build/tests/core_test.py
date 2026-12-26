@@ -454,7 +454,7 @@ def offline(browser):
     watch(page, where)
     page.goto(BASE)
     page.wait_for_selector(".blocks")
-    page.wait_for_function("async () => { const c = await caches.open('f180-v1'); const k = (await c.keys()).map(r => r.url); return navigator.serviceWorker.controller && k.some(u => u.endsWith('days/001.json')) && k.some(u => u.endsWith('pages/vocab.js')); }", timeout=20000)
+    page.wait_for_function("async () => { const c = await caches.open('f180-v2'); const k = (await c.keys()).map(r => r.url); return navigator.serviceWorker.controller && k.some(u => u.endsWith('days/001.json')) && k.some(u => u.endsWith('pages/vocab.js')); }", timeout=20000)
     page.evaluate("location.hash = '#/vocab'")
     page.wait_for_selector(".word-card")
     page.wait_for_timeout(800)

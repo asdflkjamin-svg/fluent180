@@ -421,7 +421,7 @@ function lesson(root, x) {
       const ids = (await todayBlock('listening'))?.lessons || [];
       const left = ids.find(i => !progress('listening', i)?.done);
       if (ids.includes(x.id) && !left) doneBlock('listening');
-      return ids.includes(x.id) ? h('p', null, left ? h('a', { href: `#/listening/${left}` }, 'Go to today’s next lesson') : 'That was the last listening lesson for today.') : null;
+      return ids.includes(x.id) ? h('p', null, left ? h('a', { class: 'test-link', href: `#/listening/${left}` }, 'Go to today’s next lesson') : 'That was the last listening lesson for today.') : null;
     },
   });
 }

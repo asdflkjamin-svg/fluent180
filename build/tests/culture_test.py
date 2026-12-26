@@ -299,7 +299,9 @@ def take_test(page, size, kind, every=5, level=False):
             page.locator(".test-item .field").fill(answer)
             press(page, "Next")
         elif page.locator(".test-item .options").count():
-            page.locator(".test-item .option", has_text=answer).first.click()
+            options = page.locator(".test-item .option")
+            right = item["drill"]["answers"]
+            options.nth(next(i for i, o in enumerate(options.all_inner_texts()) if (o not in right) == wrong)).click()
         elif part["id"] == "vocab" and not wrong and n % 2:
             page.evaluate("s => __say.push(s)", answer)
             page.locator(".test-item .mic").click()
@@ -367,7 +369,7 @@ def weekly(browser, size):
     page.wait_for_selector(".test-item")
     live = state(page)["pages"]["tests"]["live"]
     plans = [read(f"days/{n:03}.json") for n in range(1, 8)]
-    ids = {str(i) for p in plans for b in p["blocks"] for i in b.get("words", []) + b.get("expr", [])}
+    ids = {str(i) for p in plans for b in p["blocks"] for i in b.get("words", []) + b.get("life", []) + b.get("expr", [])}
     units = {u["title"] for u in read("grammar.json") if u["id"] in {b.get("unit") for p in plans for b in p["blocks"]}}
     lines = {s for l in read("listening.json") if l["id"] in {i for p in plans for b in p["blocks"] for i in b.get("lessons", [])} for s in l["dictation"]}
     parts = {p["id"]: p.get("items") for p in live["parts"]}

@@ -101,7 +101,7 @@ export const anyWord = async id => S.mine.words.find(w => w.id === id && !w.gone
 
 async function today(root) {
   const block = await todayBlock('vocab');
-  const list = block ? await data.words([...(block.words || []), ...(block.expr || [])]) : [];
+  const list = block ? await data.words([...(block.words || []), ...(block.life || []), ...(block.expr || [])]) : [];
   if (!list.length) {
     root.append(emptyCard('Today’s words are not here yet', 'You can still browse every deck and learn any word you like.', h('a', { class: 'btn primary', href: '#/vocab/decks' }, 'Open the decks')));
     return;
@@ -176,10 +176,17 @@ async function decks(root) {
   const [info, all] = [await data.index(), await data.wordIndex()];
   if (!info) { root.append(emptyCard('The decks could not be loaded', 'Check your connection and open this page again.')); return; }
   const results = h('div', { class: 'stack' });
-  const list = h('div', { class: 'grid decks' }, info.decks.filter(d => d.id !== 'notorious' || S.settings.adult).map(d => {
+  const tile = d => {
     const own = all.filter(w => w.deck === d.id), met = own.filter(w => srs.get(wordKey(w.id))).length;
     return h('a', { class: 'card', href: `#/vocab/deck/${d.id}`, style: { color: 'inherit', textDecoration: 'none' } },
       h('div', { class: 'row spread' }, h('h3', null, d.title), h('span', { class: 'muted' }, `${met} of ${own.length}`)), bar(met / (own.length || 1), d.title));
+  };
+  const open = info.decks.filter(d => d.id !== 'notorious' || S.settings.adult);
+  const GROUPS = [['life', 'Daily life', 'The words and ready-made sentences for places and activities: the airport, the market, the car, the kitchen, the doctor.'],
+    ['course', 'Course words', 'The main course, from basic to advanced.'], ['extra', 'Expressions, slang and exam words', '']];
+  const list = h('div', { class: 'stack deck-groups' }, GROUPS.map(([id, name, about]) => {
+    const own = open.filter(d => (d.group || 'course') === id);
+    return own.length ? h('section', { class: 'stack', dataset: { group: id } }, h('h2', null, name), about ? h('p', { class: 'note' }, about) : null, h('div', { class: 'grid decks' }, own.map(tile))) : null;
   }));
   const search = h('input', {
     class: 'field', type: 'search', placeholder: `Search all ${all.length} words`, 'aria-label': 'Search all words',
