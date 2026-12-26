@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "lf-desserts-baking-cake",
+  "word": "cake",
+  "ipa": "/keɪk/",
+  "say": "KAYK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sweet baked food",
+    "def": "A soft sweet food baked from flour, eggs, butter and sugar.",
+    "ur": "کیک",
+    "ex": "She cut the cake into twelve neat slices.",
+    "photo": "whole round chocolate cake on a stand with one slice cut out"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something very easy",
+    "def": "In \"a piece of cake\": something very easy to do.",
+    "ur": "بہت آسان کام، بائیں ہاتھ کا کھیل",
+    "ex": "I was worried about the recipe, but it was a piece of cake.",
+    "photo": "relaxed young baker smiling while easily lifting a finished cake from the oven"
+   }
+  ],
+  "implied": "In Britain cake goes with tea in the afternoon, and offices expect you to bring some in on your own birthday.",
+  "colls": [
+   "a slice of cake",
+   "bake a cake",
+   "a birthday cake",
+   "carrot cake",
+   "a piece of cake"
+  ],
+  "pattern": "a cake (whole); some cake / a piece of cake (part)",
+  "trap": "\"Give me one cake\" when you want a slice → \"Can I have a piece of cake?\" One cake is the whole thing.",
+  "ask": "What kind of cake do you like best, and who makes it?",
+  "syn": [
+   {
+    "w": "gateau",
+    "diff": "a rich cream cake, usually in layers, in shops and restaurants"
+   }
+  ],
+  "opp": [],
+  "link": "Baking that cake was a piece of cake."
+ },
+ {
+  "id": "lf-desserts-baking-sponge",
+  "word": "sponge",
+  "ipa": "/spʌndʒ/",
+  "say": "SPUNJ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "light plain cake",
+    "def": "A light, soft cake that forms the base of many birthday cakes.",
+    "ur": "سادہ نرم کیک، اسپنج کیک",
+    "ex": "It's a simple sponge with jam in the middle.",
+    "photo": "two golden layers of plain cake with red jam between them"
+   }
+  ],
+  "implied": "The classic British one is the Victoria sponge: two layers with jam and cream. If someone says \"just a sponge\", they are being modest.",
+  "colls": [
+   "a Victoria sponge",
+   "a light sponge",
+   "a chocolate sponge",
+   "sponge cake"
+  ],
+  "pattern": "a sponge; a (chocolate) sponge cake",
+  "trap": "The vowel is as in \"sun\": \"SPONJ\" → \"SPUNJ\". It is the same word as the washing-up sponge.",
+  "ask": "Would you rather have a plain sponge or a cake covered in cream?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "The cake is full of tiny holes, exactly like a washing sponge."
+ },
+ {
+  "id": "lf-desserts-baking-icing",
+  "word": "icing",
+  "ipa": "/ˈaɪ.sɪŋ/",
+  "say": "EYE-sing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sweet cake covering",
+    "def": "A smooth or creamy layer of sugar spread over a cake.",
+    "ur": "کیک پر لگی آئسنگ، میٹھی تہہ",
+    "ex": "He always eats the cake and leaves the icing.",
+    "photo": "hand spreading white cream over a round cake with a flat knife"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "extra good thing",
+    "def": "In \"the icing on the cake\": something that makes a good situation even better.",
+    "ur": "سونے پہ سہاگا",
+    "ex": "We won, and scoring twice was the icing on the cake.",
+    "photo": "footballer laughing as teammates hug him after scoring a second goal"
+   }
+  ],
+  "implied": "British people say \"icing\" for nearly every kind; Americans call the thick creamy kind \"frosting\".",
+  "colls": [
+   "chocolate icing",
+   "royal icing",
+   "the icing on the cake",
+   "spread the icing"
+  ],
+  "pattern": "icing (uncountable)",
+  "trap": "\"Cream cake\" is often used in Pakistan for any iced cake. Abroad it means a cake with real cream → say \"a cake with icing\".",
+  "ask": "Do you like a lot of icing, or do you scrape it off?",
+  "syn": [
+   {
+    "w": "frosting",
+    "diff": "the American word for thick, creamy icing"
+   }
+  ],
+  "opp": [],
+  "link": "The icing was lovely, and seeing my cousins there was the icing on the cake."
+ },
+ {
+  "id": "lf-desserts-baking-cupcake",
+  "word": "cupcake",
+  "ipa": "/ˈkʌp.keɪk/",
+  "say": "KUP-kayk",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small iced cake",
+    "def": "A small cake baked in a paper case, usually with icing on top.",
+    "ur": "کپ کیک",
+    "ex": "The children decorated their own cupcakes.",
+    "photo": "row of small cakes in paper cases with swirls of pink cream"
+   }
+  ],
+  "implied": "Cupcakes suggest children's parties and gifts. \"Fairy cake\" is the older, smaller British kind with little icing.",
+  "colls": [
+   "a batch of cupcakes",
+   "decorate cupcakes",
+   "a cupcake case",
+   "a box of cupcakes"
+  ],
+  "pattern": "a cupcake; cupcakes",
+  "trap": "The first \"p\" almost disappears: say \"KUP-kayk\", not \"kup-a-kayk\".",
+  "ask": "If you were decorating a cupcake, what would you put on top?",
+  "syn": [
+   {
+    "w": "muffin",
+    "diff": "bigger, less sweet, with no icing, and fine for breakfast"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-doughnut",
+  "word": "doughnut",
+  "ipa": "/ˈdəʊ.nʌt/",
+  "say": "DOH-nut",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fried sweet ring",
+    "def": "A sweet piece of fried dough, shaped like a ring or a ball with jam inside.",
+    "ur": "ڈونٹ",
+    "ex": "There's a box of doughnuts in the staff kitchen.",
+    "photo": "open box of glazed ring doughnuts on an office kitchen table"
+   }
+  ],
+  "implied": "The usual cheap treat to bring to work on a Friday. Americans write \"donut\".",
+  "colls": [
+   "a jam doughnut",
+   "a glazed doughnut",
+   "a box of doughnuts",
+   "a ring doughnut"
+  ],
+  "pattern": "a doughnut",
+  "trap": "The first part is \"doh\", like \"go\" → not \"dow-nut\". It has nothing to do with nuts.",
+  "ask": "What would you bring to share with colleagues on your first day: doughnuts or something from home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-pie",
+  "word": "pie",
+  "ipa": "/paɪ/",
+  "say": "PY (rhymes with \"my\")",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "filled baked pastry",
+    "def": "A baked dish with fruit or meat inside and pastry around or on top.",
+    "ur": "پائی، بھری ہوئی پیسٹری",
+    "ex": "Grandma's apple pie was still warm from the oven.",
+    "photo": "golden fruit pie with criss-cross pastry top cooling by a window"
+   }
+  ],
+  "implied": "In Britain a pie is often savoury, such as chicken pie, and very ordinary comfort food; in America \"pie\" usually means a sweet one. Ask what is inside: many contain pork or beef.",
+  "colls": [
+   "apple pie",
+   "a meat pie",
+   "a slice of pie",
+   "pie crust"
+  ],
+  "pattern": "a pie; some pie; a slice of apple pie",
+  "trap": "\"Pie\" on a menu is not always sweet: check \"Is it a sweet pie or a savoury one?\"",
+  "ask": "Is there a dish from your home that is a little like a pie?",
+  "syn": [
+   {
+    "w": "tart",
+    "diff": "has no pastry on top, so you can see the filling"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-crumble",
+  "word": "crumble",
+  "ipa": "/ˈkrʌm.bəl/",
+  "say": "KRUM-bul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fruit with crunchy top",
+    "def": "A hot British dessert of cooked fruit under a crunchy layer of butter, flour and sugar.",
+    "ur": "پھلوں کی گرم میٹھی ڈش، کرمبل",
+    "ex": "We had apple crumble with custard after lunch.",
+    "photo": "baking dish of hot fruit under a golden crunchy topping"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "break into small bits",
+    "def": "To break into very small pieces.",
+    "ur": "چورا چورا ہونا، ٹوٹ کر بکھرنا",
+    "ex": "The biscuit crumbled as soon as I picked it up.",
+    "photo": "dry biscuit breaking into tiny pieces between two fingers"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "slowly fail",
+    "def": "To become weak and start to fail.",
+    "ur": "بکھر جانا، ٹوٹنے لگنا",
+    "ex": "Her diet crumbled when the dessert trolley arrived.",
+    "photo": "woman giving in and reaching for a large dessert at a restaurant"
+   }
+  ],
+  "implied": "To British people it means childhood, Sunday lunch and cold evenings. It is home food, not fancy food.",
+  "colls": [
+   "apple crumble",
+   "crumble topping",
+   "crumble into pieces",
+   "crumble to dust"
+  ],
+  "pattern": "(an) apple crumble; crumble (into something)",
+  "trap": "\"The biscuit became powder\" → \"The biscuit crumbled\".",
+  "ask": "Which dessert reminds you of cold evenings at home?",
+  "syn": [],
+  "opp": [],
+  "link": "The crumble topping crumbled, and so did my promise to eat less."
+ },
+ {
+  "id": "lf-desserts-baking-custard",
+  "word": "custard",
+  "ipa": "/ˈkʌs.təd/",
+  "say": "KUS-tud",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick yellow sauce",
+    "def": "A sweet yellow sauce made from milk, sugar and eggs or powder.",
+    "ur": "کسٹرڈ",
+    "ex": "Do you want custard or ice cream with your pie?",
+    "photo": "jug pouring thick yellow sauce over a bowl of pudding"
+   }
+  ],
+  "implied": "In Britain it is a hot sauce poured over another dessert. In Pakistan it is a cold dessert on its own with fruit, so a British host may be puzzled if you ask for \"a bowl of custard\".",
+  "colls": [
+   "hot custard",
+   "pour custard over",
+   "fruit custard",
+   "lumpy custard"
+  ],
+  "pattern": "custard (uncountable); custard on/with something",
+  "trap": "The Pakistani dish is \"fruit custard\" or \"cold custard with fruit\": \"I ate custard\" → \"I had fruit custard\".",
+  "ask": "How does your family make custard, and do you eat it hot or cold?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-pudding",
+  "word": "pudding",
+  "ipa": "/ˈpʊd.ɪŋ/",
+  "say": "PUUD-ing (first part like \"good\")",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dessert (British)",
+    "def": "The sweet part at the end of a meal.",
+    "ur": "کھانے کے بعد کا میٹھا",
+    "ex": "What's for pudding?",
+    "photo": "family at a table looking happily at a dessert being served"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "soft cooked sweet dish",
+    "def": "A soft, heavy sweet dish, often steamed, or made with milk.",
+    "ur": "پڈنگ",
+    "ex": "I ordered sticky toffee pudding to share.",
+    "photo": "dark steamed pudding on a plate with warm brown sauce running down"
+   }
+  ],
+  "implied": "British people use it for any dessert, even fruit. In America it only means a soft milky cream like custard. Careful: \"black pudding\" is made from pig's blood and is not a dessert.",
+  "colls": [
+   "for pudding",
+   "Christmas pudding",
+   "rice pudding",
+   "sticky toffee pudding"
+  ],
+  "pattern": "for pudding (no article); a pudding",
+  "trap": "The \"u\" is short as in \"good\" → not \"pudding\" with the \"u\" of \"mud\".",
+  "ask": "What do you usually have for pudding after a big family meal?",
+  "syn": [
+   {
+    "w": "dessert",
+    "diff": "the same thing, used in restaurants and everywhere outside Britain"
+   },
+   {
+    "w": "sweet",
+    "diff": "an older British word for it, as in \"the sweet\""
+   }
+  ],
+  "opp": [],
+  "link": "For pudding we had a steamed chocolate pudding."
+ },
+ {
+  "id": "lf-desserts-baking-ice-cream",
+  "word": "ice cream",
+  "ipa": "/ˌaɪs ˈkriːm/",
+  "say": "ice KREEM",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "frozen sweet food",
+    "def": "A cold, soft, sweet food made from frozen milk or cream.",
+    "ur": "آئس کریم",
+    "ex": "Two chocolate ice creams, please.",
+    "photo": "child holding a cone of melting vanilla on a sunny seaside path"
+   }
+  ],
+  "implied": "Going \"for an ice cream\" is a cheap, friendly outing, good for children and for a relaxed first date.",
+  "colls": [
+   "vanilla ice cream",
+   "an ice-cream van",
+   "go for an ice cream",
+   "a tub of ice cream"
+  ],
+  "pattern": "some ice cream; an ice cream (one serving)",
+  "trap": "\"I want to eat one ice cream cup\" → \"Can I have an ice cream in a tub?\" A small paper pot is a \"tub\".",
+  "ask": "When did you last go out for an ice cream, and what flavour did you have?",
+  "syn": [
+   {
+    "w": "sorbet",
+    "diff": "frozen fruit and sugar with no milk"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-scoop",
+  "word": "scoop",
+  "ipa": "/skuːp/",
+  "say": "SKOOP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "ball of ice cream",
+    "def": "One round ball of ice cream, or the tool used to make it.",
+    "ur": "آئس کریم کا گولا، اسکوپ",
+    "ex": "One scoop or two?",
+    "photo": "metal scoop lifting a round ball of strawberry ice cream"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lift with a curved tool",
+    "def": "To lift something soft or loose with a spoon or a curved hand.",
+    "ur": "چمچ یا ہاتھ سے بھر کر نکالنا",
+    "ex": "She scooped the seeds out of the melon.",
+    "photo": "spoon scooping seeds from half a melon on a board"
+   }
+  ],
+  "implied": "\"One scoop or two?\" is the main question at an ice-cream counter. The price is per scoop.",
+  "colls": [
+   "two scoops of vanilla",
+   "a scoop of ice cream",
+   "scoop out",
+   "an ice-cream scoop"
+  ],
+  "pattern": "a scoop of something; scoop something out/up",
+  "trap": "\"Two balls of ice cream\" → \"two scoops of ice cream\".",
+  "ask": "How many scoops would you order, and which flavours?",
+  "syn": [],
+  "opp": [],
+  "link": "She scooped out the bowl and gave me the last scoop."
+ },
+ {
+  "id": "lf-desserts-baking-cone",
+  "word": "cone",
+  "ipa": "/kəʊn/",
+  "say": "KOHN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "edible ice-cream holder",
+    "def": "A thin crisp biscuit, pointed at the bottom, that holds ice cream.",
+    "ur": "کون",
+    "ex": "In a cone or a tub?",
+    "photo": "empty crisp waffle cones stacked beside an ice-cream counter"
+   }
+  ],
+  "implied": "A cone needs fast eating on a hot day; people choose a tub to stay clean.",
+  "colls": [
+   "an ice-cream cone",
+   "a waffle cone",
+   "in a cone",
+   "a double cone"
+  ],
+  "pattern": "in a cone; a cone of ice cream",
+  "trap": "\"In cone\" → \"in a cone\". Don't drop the article when you order.",
+  "ask": "Cone or tub: which do you choose, and why?",
+  "syn": [],
+  "opp": [
+   "tub"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-jelly",
+  "word": "jelly",
+  "ipa": "/ˈdʒel.i/",
+  "say": "JEL-ee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "clear wobbly dessert",
+    "def": "A clear, cold, wobbly sweet made with gelatine and fruit flavour.",
+    "ur": "جیلی",
+    "ex": "The jelly wobbled when he put the plate down.",
+    "photo": "bright red moulded jelly wobbling on a white plate"
+   }
+  ],
+  "implied": "It belongs to children's parties. Most jelly is made with gelatine, which may come from pigs or non-halal beef, so many Muslims ask or buy a halal or vegetarian one.",
+  "colls": [
+   "jelly and ice cream",
+   "strawberry jelly",
+   "a jelly mould",
+   "make a jelly"
+  ],
+  "pattern": "jelly (uncountable); a jelly (one mould)",
+  "trap": "In America \"jelly\" is smooth jam, and this dessert is \"Jell-O\": check which one the speaker means.",
+  "ask": "Did you like jelly as a child? What did you eat it with?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "It wobbles like a jellyfish."
+ },
+ {
+  "id": "lf-desserts-baking-sweets",
+  "word": "sweets",
+  "ipa": "/swiːts/",
+  "say": "SWEETS",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small sugary things",
+    "def": "Small pieces of sugary food such as toffees and mints.",
+    "ur": "ٹافیاں، گولیاں",
+    "ex": "Don't give the kids sweets before dinner.",
+    "photo": "glass jars full of colourful wrapped sweets on a wooden shelf"
+   }
+  ],
+  "implied": "In Britain sweets are cheap things for children. If you say \"I brought sweets for you\" about a box of mithai, a British friend imagines toffees.",
+  "colls": [
+   "a bag of sweets",
+   "boiled sweets",
+   "a sweet wrapper",
+   "share your sweets"
+  ],
+  "pattern": "a sweet; some sweets",
+  "trap": "For mithai say \"Pakistani sweets\" or \"traditional sweets\": \"We distributed sweets\" → \"We gave out boxes of Pakistani sweets\".",
+  "ask": "Which sweets did you buy with your pocket money as a child?",
+  "syn": [
+   {
+    "w": "candy",
+    "diff": "the American word, uncountable: \"some candy\""
+   },
+   {
+    "w": "chocolates",
+    "diff": "small filled chocolate pieces, often given as a gift in a box"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-lollipop",
+  "word": "lollipop",
+  "ipa": "/ˈlɒl.i.pɒp/",
+  "say": "LOL-ee-pop",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sweet on a stick",
+    "def": "A hard sweet on a thin stick that you lick or suck.",
+    "ur": "لالی پاپ",
+    "ex": "The nurse gave him a lollipop for being brave.",
+    "photo": "small child licking a big round red lollipop outdoors"
+   }
+  ],
+  "implied": "A small bribe for children after the dentist or a haircut. In Britain an \"ice lolly\" is frozen fruit juice on a stick.",
+  "colls": [
+   "suck a lollipop",
+   "lick a lollipop",
+   "a strawberry lollipop",
+   "an ice lolly"
+  ],
+  "pattern": "a lollipop",
+  "trap": "\"Eat a lollipop\" is possible, but \"suck\" or \"lick\" is what people say. American for \"ice lolly\" is \"popsicle\".",
+  "ask": "What did adults give you to stop you crying when you were small?",
+  "syn": [
+   {
+    "w": "ice lolly",
+    "diff": "frozen juice on a stick, not a hard sweet"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-brownie",
+  "word": "brownie",
+  "ipa": "/ˈbraʊ.ni/",
+  "say": "BROW-nee (\"brow\" as in \"now\")",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "soft chocolate square",
+    "def": "A small, flat, heavy square of chocolate cake.",
+    "ur": "براؤنی",
+    "ex": "The brownies were crisp on top and soft inside.",
+    "photo": "stack of dark chocolate squares showing a soft moist middle"
+   }
+  ],
+  "implied": "A good brownie should be slightly soft in the middle, so \"undercooked\" is almost praise here.",
+  "colls": [
+   "a chocolate brownie",
+   "a tray of brownies",
+   "a warm brownie",
+   "a brownie with ice cream"
+  ],
+  "pattern": "a brownie",
+  "trap": "The \"ow\" is as in \"now\", not as in \"low\". And a brownie is a square cut from a tray, not a round biscuit: that is a \"cookie\".",
+  "ask": "Do you like your brownies soft in the middle or cooked right through?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-batter",
+  "word": "batter",
+  "ipa": "/ˈbæt.ə/",
+  "say": "BAT-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "runny flour mixture",
+    "def": "A wet mixture of flour, eggs and milk, used for cakes and pancakes or to coat food before frying.",
+    "ur": "کیک یا پکوڑوں کا آمیزہ، پتلا گھولا ہوا آٹا",
+    "ex": "Pour the batter into the tin and tap out the air.",
+    "photo": "smooth pale mixture pouring from a bowl into a round baking tin"
+   }
+  ],
+  "implied": "Batter is runny and you pour it; dough is thick and you knead it. Mixing up the two is the first sign of a new baker.",
+  "colls": [
+   "cake batter",
+   "pancake batter",
+   "pour the batter",
+   "fish in batter"
+  ],
+  "pattern": "the batter; in batter (= coated and fried)",
+  "trap": "\"Mix the dough of the cake\" → \"Mix the cake batter\".",
+  "ask": "How do you make the batter for pakoras or pancakes?",
+  "syn": [
+   {
+    "w": "dough",
+    "diff": "thick enough to hold in your hands, for bread and roti"
+   },
+   {
+    "w": "mixture",
+    "diff": "the everyday word for either"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-beat",
+  "word": "beat",
+  "ipa": "/biːt/",
+  "say": "BEET",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "mix fast and hard",
+    "def": "To mix eggs, butter or cream quickly with a fork or a machine.",
+    "ur": "پھینٹنا",
+    "ex": "Beat the eggs before you add the sugar.",
+    "photo": "fork mixing yellow eggs quickly in a glass bowl"
+   }
+  ],
+  "implied": "In a recipe it means \"mix with energy\", so don't be gentle. To put air in, recipes say \"whisk\"; to stay gentle they say \"fold\".",
+  "colls": [
+   "beat the eggs",
+   "beat until smooth",
+   "beat the butter and sugar",
+   "well beaten"
+  ],
+  "pattern": "beat something (together) until + adjective",
+  "trap": "Past forms: \"I beated the eggs\" → \"I beat the eggs\", \"the eggs are beaten\".",
+  "ask": "What do you beat first when you make a cake or an omelette?",
+  "syn": [
+   {
+    "w": "fold in",
+    "diff": "mix very gently so the air stays inside"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-sift",
+  "word": "sift",
+  "ipa": "/sɪft/",
+  "say": "SIFT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "shake through a sieve",
+    "def": "To pass flour or sugar through a sieve to remove lumps.",
+    "ur": "چھاننا",
+    "ex": "Sift the flour and baking powder into a bowl.",
+    "photo": "white flour falling through a round metal sieve into a bowl"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "examine carefully",
+    "def": "To look through a lot of things to find what matters.",
+    "ur": "چھان بین کرنا",
+    "ex": "I sifted through fifty recipes to find an easy one.",
+    "photo": "person at a table looking through a tall heap of loose papers"
+   }
+  ],
+  "implied": "Recipes always say it; many home bakers quietly skip it. The figurative sense is common at work and in the news.",
+  "colls": [
+   "sift the flour",
+   "sift together",
+   "sift through papers",
+   "sifted icing sugar"
+  ],
+  "pattern": "sift something (into something); sift through something",
+  "trap": "\"Filter the flour\" → \"Sift the flour\". Filter is for liquids.",
+  "ask": "Do you bother to sift flour at home?",
+  "syn": [],
+  "opp": [],
+  "link": "While the flour was being sifted, he sifted through the drawer for a spoon."
+ },
+ {
+  "id": "lf-desserts-baking-baking-powder",
+  "word": "baking powder",
+  "ipa": "/ˈbeɪ.kɪŋ ˌpaʊ.də/",
+  "say": "BAY-king pow-duh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "powder that makes cakes rise",
+    "def": "A white powder that makes cakes and biscuits grow light in the oven.",
+    "ur": "بیکنگ پاؤڈر",
+    "ex": "You forgot the baking powder; that's why it's flat.",
+    "photo": "teaspoon of white powder held above a bowl of flour"
+   }
+  ],
+  "implied": "If a cake is flat, this is the first thing people blame. British \"self-raising flour\" already contains it.",
+  "colls": [
+   "a teaspoon of baking powder",
+   "add baking powder",
+   "out-of-date baking powder"
+  ],
+  "pattern": "baking powder (uncountable)",
+  "trap": "\"Meetha soda\" is \"baking soda\" or \"bicarbonate of soda\", not \"baking powder\": check which one the recipe wants.",
+  "ask": "Have you ever left something important out of a recipe? What happened?",
+  "syn": [
+   {
+    "w": "baking soda",
+    "diff": "stronger, needs something sour such as yoghurt"
+   },
+   {
+    "w": "self-raising flour",
+    "diff": "flour with the powder already mixed in"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-icing-sugar",
+  "word": "icing sugar",
+  "ipa": "/ˈaɪ.sɪŋ ˌʃʊɡ.ə/",
+  "say": "EYE-sing shuug-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "very fine white sugar",
+    "def": "Sugar as fine as powder, used for icing and for dusting cakes.",
+    "ur": "پسی ہوئی باریک چینی",
+    "ex": "Dust the top with a little icing sugar.",
+    "photo": "fine white sugar falling like snow over a dark chocolate cake"
+   }
+  ],
+  "implied": "British recipes name three sugars: granulated for tea, caster for cakes, icing for the top. Using the wrong one changes the result.",
+  "colls": [
+   "dust with icing sugar",
+   "sift the icing sugar",
+   "a bag of icing sugar"
+  ],
+  "pattern": "icing sugar (uncountable); dust something with icing sugar",
+  "trap": "\"Sugar powder\" → \"icing sugar\" in Britain, \"powdered sugar\" in America.",
+  "ask": "What finishing touch do you like on top of a cake?",
+  "syn": [
+   {
+    "w": "caster sugar",
+    "diff": "fine but still grainy, used inside cakes"
+   },
+   {
+    "w": "powdered sugar",
+    "diff": "the American name"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-cake-tin",
+  "word": "cake tin",
+  "ipa": "/ˈkeɪk ˌtɪn/",
+  "say": "KAYK tin",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "metal dish for baking",
+    "def": "A metal dish that you bake a cake in.",
+    "ur": "کیک کا سانچہ",
+    "ex": "Grease the cake tin so nothing sticks.",
+    "photo": "empty round metal baking tin being brushed with soft butter"
+   }
+  ],
+  "implied": "In Britain it can also mean the box with a lid where the cake is kept. Americans say \"cake pan\".",
+  "colls": [
+   "grease a cake tin",
+   "line a cake tin",
+   "a round cake tin",
+   "a loose-bottomed cake tin"
+  ],
+  "pattern": "in a cake tin",
+  "trap": "\"Cake mould\" is understood, but British recipes say \"tin\", and \"mould\" is for jelly or chocolate.",
+  "ask": "What could you use at home if you had no cake tin?",
+  "syn": [
+   {
+    "w": "baking tray",
+    "diff": "flat, for biscuits and chips"
+   },
+   {
+    "w": "mould",
+    "diff": "a shaped container for jelly, kulfi or chocolate"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-baking-paper",
+  "word": "baking paper",
+  "ipa": "/ˈbeɪ.kɪŋ ˌpeɪ.pə/",
+  "say": "BAY-king pay-puh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "non-stick kitchen paper",
+    "def": "Special paper that stops food sticking to a tin or tray.",
+    "ur": "بیکنگ پیپر",
+    "ex": "Line the tray with baking paper first.",
+    "photo": "hands pressing pale non-stick paper into a square baking tin"
+   }
+  ],
+  "implied": "\"Line the tin\" in a recipe means putting this paper inside it. In America it is \"parchment paper\".",
+  "colls": [
+   "line with baking paper",
+   "a sheet of baking paper",
+   "a roll of baking paper"
+  ],
+  "pattern": "line a tin with baking paper",
+  "trap": "\"Butter paper\" is Pakistani/Indian English → \"baking paper\" or \"greaseproof paper\".",
+  "ask": "How do you stop food sticking to the pan at home?",
+  "syn": [
+   {
+    "w": "foil",
+    "diff": "thin metal sheet, used to cover or wrap food"
+   },
+   {
+    "w": "greaseproof paper",
+    "diff": "keeps fat in but may stick to a cake"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-rise",
+  "word": "rise",
+  "ipa": "/raɪz/",
+  "say": "RYZ (rhymes with \"eyes\")",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "get bigger in the oven",
+    "def": "Of cake or dough: to become bigger and lighter.",
+    "ur": "پھولنا، اوپر اٹھنا",
+    "ex": "Leave the dough somewhere warm to rise.",
+    "photo": "bowl of soft puffy dough swelling above the rim under a cloth"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go up",
+    "def": "To move upwards or increase.",
+    "ur": "بڑھنا، اوپر جانا",
+    "ex": "The price of butter has risen again.",
+    "photo": "golden sun coming up above rooftops in the early morning"
+   }
+  ],
+  "implied": "Opening the oven early is the classic mistake: the cold air makes the cake sink, and everyone in the kitchen will shout at you.",
+  "colls": [
+   "the cake rises",
+   "leave to rise",
+   "rise in the oven",
+   "prices rise"
+  ],
+  "pattern": "something rises (no object)",
+  "trap": "\"The yeast rises the dough\" → \"The yeast makes the dough rise\". \"Rise\" never takes an object. Past: rose, risen.",
+  "ask": "Has a cake of yours ever failed to rise? What went wrong?",
+  "syn": [
+   {
+    "w": "raise",
+    "diff": "needs an object: raise your hand, raise prices"
+   }
+  ],
+  "opp": [
+   "sink"
+  ],
+  "link": "The cake rose beautifully, but so did the price of eggs."
+ },
+ {
+  "id": "lf-desserts-baking-golden-brown",
+  "word": "golden brown",
+  "ipa": "/ˌɡəʊl.dən ˈbraʊn/",
+  "say": "gohl-dun BROWN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "perfectly baked colour",
+    "def": "The light brown colour of food that is properly baked or fried.",
+    "ur": "سنہرا، ہلکا بھورا",
+    "ex": "Bake for twenty minutes until golden brown.",
+    "photo": "tray of evenly browned round biscuits fresh from the oven"
+   }
+  ],
+  "implied": "In recipes the colour matters more than the clock. It always sounds delicious; \"brown\" alone may sound burnt.",
+  "colls": [
+   "until golden brown",
+   "turn golden brown",
+   "fry until golden brown"
+  ],
+  "pattern": "until (it is) golden brown; turn golden brown",
+  "trap": "\"Fry till it becomes red\" (from \"laal karna\") → \"Fry until golden brown\".",
+  "ask": "Which food do you always wait to turn golden brown?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-moist",
+  "word": "moist",
+  "ipa": "/mɔɪst/",
+  "say": "MOYST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "soft and not dry",
+    "def": "Of cake: pleasantly soft and slightly wet inside.",
+    "ur": "نرم اور نم",
+    "ex": "This is so moist! What's your secret?",
+    "photo": "close view of a soft dark cake slice with a fork in it"
+   }
+  ],
+  "implied": "It is the best thing you can say about a cake. Some people dislike the sound of the word, but in baking it is always praise.",
+  "colls": [
+   "a moist cake",
+   "keep it moist",
+   "lovely and moist",
+   "moist and light"
+  ],
+  "pattern": "moist (adjective); lovely and moist",
+  "trap": "\"The cake is very wet\" sounds like a failure → \"The cake is lovely and moist\".",
+  "ask": "What makes a cake or a kebab stay moist?",
+  "syn": [
+   {
+    "w": "damp",
+    "diff": "wet in an unpleasant way, for walls and clothes"
+   }
+  ],
+  "opp": [
+   "dry"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-gooey",
+  "word": "gooey",
+  "ipa": "/ˈɡuː.i/",
+  "say": "GOO-ee",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "soft and sticky",
+    "def": "Pleasantly soft, sticky and half melted.",
+    "ur": "نرم، چپچپا اور پگھلا ہوا",
+    "ex": "The middle was all warm and gooey.",
+    "photo": "broken warm chocolate cookie with melted centre stretching between hands"
+   }
+  ],
+  "implied": "A happy, childish word for melted chocolate, cheese and caramel. Don't use it for something that ought to be firm.",
+  "colls": [
+   "a gooey centre",
+   "gooey chocolate",
+   "warm and gooey",
+   "gooey cheese"
+  ],
+  "pattern": "gooey (adjective)",
+  "trap": "\"Sticky\" can sound unpleasant (sticky hands) → for a nice melted middle say \"gooey\".",
+  "ask": "Which food is best when it is gooey?",
+  "syn": [
+   {
+    "w": "sticky",
+    "diff": "stays on your fingers, good or bad"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-sickly",
+  "word": "sickly",
+  "ipa": "/ˈsɪk.li/",
+  "say": "SIK-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "unpleasantly sweet",
+    "def": "So sweet or rich that it makes you feel slightly ill.",
+    "ur": "حد سے زیادہ میٹھا، جی متلانے والا",
+    "ex": "It's nice, but a bit sickly after two bites.",
+    "photo": "person pushing away a half-eaten dessert covered in thick cream"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "often ill",
+    "def": "Often ill and weak.",
+    "ur": "بیمار سا، کمزور",
+    "ex": "He was a sickly child who missed a lot of school.",
+    "photo": "pale thin child wrapped in a blanket on a sofa"
+   }
+  ],
+  "implied": "Many British people find South Asian sweets \"a bit sickly\", and it is a polite way to say \"too sweet for me\".",
+  "colls": [
+   "sickly sweet",
+   "a bit sickly",
+   "a sickly child",
+   "a sickly smell"
+  ],
+  "pattern": "a bit sickly; sickly sweet",
+  "trap": "It ends in \"-ly\" but is an adjective: \"He ate sickly\" is wrong → \"The dessert was sickly\".",
+  "ask": "Which sweet is too sickly for you to finish?",
+  "syn": [],
+  "opp": [],
+  "link": "The sickly child was given a sickly pink syrup."
+ },
+ {
+  "id": "lf-desserts-baking-caramel",
+  "word": "caramel",
+  "ipa": "/ˈkær.ə.mel/",
+  "say": "KA-ruh-mel",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cooked brown sugar",
+    "def": "A sticky golden-brown sauce or sweet made by cooking sugar, often with butter and cream.",
+    "ur": "کیریمل، پکی ہوئی چینی",
+    "ex": "Pour the warm caramel over the top.",
+    "photo": "thick golden sauce dripping from a spoon onto a dessert"
+   }
+  ],
+  "implied": "\"Salted caramel\" is in everything from ice cream to coffee: a little salt stops it being too sweet.",
+  "colls": [
+   "salted caramel",
+   "caramel sauce",
+   "a caramel filling",
+   "a soft caramel"
+  ],
+  "pattern": "caramel (uncountable); a caramel (one sweet)",
+  "trap": "\"Burnt sugar\" sounds like an accident → for the nice golden kind say \"caramel\".",
+  "ask": "Do you like salty and sweet together, as in salted caramel?",
+  "syn": [
+   {
+    "w": "toffee",
+    "diff": "harder and chewier, made with sugar and butter"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-have-a-sweet-tooth",
+  "word": "have a sweet tooth",
+  "ipa": "/ˌhæv ə ˌswiːt ˈtuːθ/",
+  "say": "hav uh sweet TOOTH",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "love sweet things",
+    "def": "To like sweet food very much.",
+    "ur": "میٹھے کا شوقین ہونا",
+    "ex": "My dad has a sweet tooth; hide the biscuits.",
+    "photo": "cheerful older man choosing from a glass counter of cakes"
+   }
+  ],
+  "implied": "A friendly, half-guilty confession. It is a good way to refuse too: \"I don't really have a sweet tooth.\"",
+  "colls": [
+   "have a real sweet tooth",
+   "have a bit of a sweet tooth",
+   "not have much of a sweet tooth"
+  ],
+  "pattern": "have/has got a sweet tooth (always singular)",
+  "trap": "\"I have sweet teeth\" → \"I have a sweet tooth\", even if you have thirty-two.",
+  "ask": "Who has the biggest sweet tooth in your family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-whats-for-pudding",
+  "word": "What's for pudding?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about dessert",
+    "def": "A British way to ask what sweet thing comes after the meal.",
+    "ur": "میٹھے میں کیا ہے؟",
+    "ex": "\"What's for pudding?\" \"Apple pie, if you finish your peas.\""
+   }
+  ],
+  "implied": "Normal at home. As a guest, wait until it is offered: asking first sounds greedy, unless you are a child.",
+  "colls": [
+   "What's for dessert?",
+   "Is there any pudding?",
+   "What's for afters?"
+  ],
+  "pattern": "What's for + meal/course?",
+  "trap": "\"What is in sweet dish?\" → \"What's for pudding?\" \"Sweet dish\" is Pakistani English; abroad say \"dessert\" or \"pudding\".",
+  "ask": "You are at home and still a little hungry. What's for pudding tonight?",
+  "syn": [
+   {
+    "w": "What's for dessert?",
+    "diff": "the same, understood everywhere"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-have-you-left-room-for-dessert",
+  "word": "Have you left room for dessert?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "waiter offers dessert",
+    "def": "A waiter or host asks if you can still eat something sweet.",
+    "ur": "کیا میٹھے کی گنجائش ہے؟",
+    "ex": "\"Have you left room for dessert?\" \"I think I can manage something small.\""
+   }
+  ],
+  "implied": "It is a friendly push to order more. \"I couldn't, but thank you, it was lovely\" refuses without offence.",
+  "colls": [
+   "save room for dessert",
+   "Can I tempt you with a dessert?",
+   "I'm too full, thanks."
+  ],
+  "pattern": "leave/save room for + food",
+  "trap": "\"I have no place in my stomach\" → \"I'm too full, thanks\" or \"I've got no room left\".",
+  "ask": "The waiter asks if you've left room for dessert. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-go-on-then-just-a-small-slice",
+  "word": "Go on then, just a small slice.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "accepting after hesitating",
+    "def": "You accept food after pretending to hesitate.",
+    "ur": "چلیں، بس ایک چھوٹا سا ٹکڑا دے دیں",
+    "ex": "\"More cake?\" \"Oh, go on then, just a small slice.\""
+   }
+  ],
+  "implied": "British politeness: refuse weakly once, then accept with this. It sounds playful. A firm \"no, really\" ends the offers.",
+  "colls": [
+   "Oh, go on then.",
+   "I shouldn't, but...",
+   "Just a sliver for me."
+  ],
+  "pattern": "Go on then + what you accept",
+  "trap": "Don't wait for three offers as at home: many hosts ask only once or twice, so accept on the second.",
+  "ask": "Your host offers you more cake. How do you accept without sounding greedy?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-this-is-delicious-did-you-make-it",
+  "word": "This is delicious. Did you make it yourself?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "praising home baking",
+    "def": "A compliment that lets the cook talk about the food.",
+    "ur": "بہت مزے کا ہے۔ کیا آپ نے خود بنایا ہے؟",
+    "ex": "\"This is delicious. Did you make it yourself?\" \"I did! It's my mum's recipe.\""
+   }
+  ],
+  "implied": "Hosts love this question. If it came from a shop, they laugh and admit it, so there is no danger.",
+  "colls": [
+   "Is it home-made?",
+   "You must give me the recipe.",
+   "What's in it?"
+  ],
+  "pattern": "Did you make it yourself?",
+  "trap": "\"You made it by yourself only?\" → \"Did you make it yourself?\"",
+  "ask": "You taste a friend's cake and love it. What two things do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-could-i-have-the-recipe",
+  "word": "Could I have the recipe?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking how it was made",
+    "def": "You ask someone to share how they made a dish.",
+    "ur": "کیا مجھے اس کی ترکیب مل سکتی ہے؟",
+    "ex": "\"Could I have the recipe?\" \"Of course, I'll send you the link.\""
+   }
+  ],
+  "implied": "It is a real compliment. Say it only if you mean it, because they will send it and may ask how yours turned out.",
+  "colls": [
+   "Can you send me the recipe?",
+   "What's your secret?",
+   "It's dead easy."
+  ],
+  "pattern": "Could I have + the + noun?",
+  "trap": "It is \"RESS-uh-pee\", three parts → not \"re-SIPE\". And not \"receipt\", which comes from a till.",
+  "ask": "Whose recipe would you most like to have? Ask them for it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-my-cake-didnt-rise",
+  "word": "My cake didn't rise.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "explaining a baking failure",
+    "def": "You say your cake stayed flat.",
+    "ur": "میرا کیک پھولا نہیں",
+    "ex": "\"My cake didn't rise.\" \"Did you open the oven too early?\""
+   }
+  ],
+  "implied": "Confessing a baking disaster is a good way to make people like you. Everybody has a story to give back.",
+  "colls": [
+   "It sank in the middle.",
+   "It's burnt on the bottom.",
+   "It stuck to the tin."
+  ],
+  "pattern": "something didn't rise / sank / stuck",
+  "trap": "\"My cake did not swell\" → \"My cake didn't rise\". Swell is for ankles and injuries.",
+  "ask": "Describe a time when something you cooked went wrong.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-how-long-does-it-need-in-the",
+  "word": "How long does it need in the oven?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking baking time",
+    "def": "You ask how many minutes to bake something.",
+    "ur": "اسے اوون میں کتنی دیر رکھنا ہے؟",
+    "ex": "\"How long does it need in the oven?\" \"About forty minutes at 180.\""
+   }
+  ],
+  "implied": "The answer is nearly always \"about\", because ovens differ. A clean knife from the middle means it is done.",
+  "colls": [
+   "at 180 degrees",
+   "Is it done yet?",
+   "Check it after half an hour."
+  ],
+  "pattern": "How long does it need + place?",
+  "trap": "\"How much time it will take in oven?\" → \"How long does it need in the oven?\"",
+  "ask": "A friend is baking your recipe. Explain how long it needs and how to check it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-can-i-lick-the-bowl",
+  "word": "Can I lick the bowl?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for leftover mixture",
+    "def": "A child, or a happy adult, asks to eat the mixture left in the bowl.",
+    "ur": "کیا میں پیالہ چاٹ لوں؟",
+    "ex": "\"Can I lick the bowl?\" \"Only the spoon. The bowl's for your sister.\""
+   }
+  ],
+  "implied": "It carries warm childhood memories. An adult saying it is being playful; it is fine with family, not at someone's formal dinner.",
+  "colls": [
+   "lick the spoon",
+   "the leftover icing",
+   "Save me some mixture."
+  ],
+  "pattern": "lick the + bowl/spoon",
+  "trap": "\"Lick\" is with the tongue, \"suck\" is with the lips: \"suck the spoon\" sounds odd here → \"lick the spoon\".",
+  "ask": "What was your favourite job in the kitchen when you were little?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-its-a-bit-too-sweet-for-me",
+  "word": "It's a bit too sweet for me.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "politely not liking a dessert",
+    "def": "You gently explain why you are not finishing something sweet.",
+    "ur": "میرے لیے یہ ذرا زیادہ میٹھا ہے",
+    "ex": "\"Don't you like it?\" \"It's a bit too sweet for me, but the pastry's lovely.\""
+   }
+  ],
+  "implied": "\"For me\" makes it about your taste, not their cooking. Add something you do like and nobody is hurt.",
+  "colls": [
+   "a bit rich for me",
+   "I'm not big on sweet things.",
+   "I've had plenty, thanks."
+  ],
+  "pattern": "a bit too + adjective + for me",
+  "trap": "\"It is very much sweet\" → \"It's a bit too sweet for me\". \"Very\" does not say it is a problem; \"too\" does.",
+  "ask": "You can't finish a very sweet dessert at a friend's house. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-desserts-baking-who-wants-the-last-piece",
+  "word": "Who wants the last piece?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offering what is left",
+    "def": "You check with everybody before the last one is eaten.",
+    "ur": "آخری ٹکڑا کون لے گا؟",
+    "ex": "\"Who wants the last piece?\" \"You have it, honestly.\""
+   }
+  ],
+  "implied": "Taking the last piece without asking is rude in Britain, so it often sits there while everyone says \"No, you have it\".",
+  "colls": [
+   "You have it.",
+   "Shall we split it?",
+   "Does anybody want this?"
+  ],
+  "pattern": "Who wants + noun?",
+  "trap": "\"Who will eat last piece?\" → \"Who wants the last piece?\" Don't drop \"the\".",
+  "ask": "There is one brownie left and five people. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

@@ -1,0 +1,1587 @@
+[
+ {
+  "id": "lf-accidents-first-aid-first-aid",
+  "word": "first aid",
+  "ipa": "/ˌfɜːst ˈeɪd/",
+  "say": "furst AYD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "quick help before a doctor comes",
+    "def": "Simple medical help given to a hurt person before a doctor arrives.",
+    "ur": "ابتدائی طبی امداد",
+    "ex": "Everyone in the office had to learn first aid.",
+    "photo": "people kneeling round a training dummy on a classroom floor"
+   }
+  ],
+  "implied": "\"Does anyone know first aid?\" is a call that makes heads turn. Knowing a little and staying calm is worth more than knowing a lot and panicking.",
+  "colls": [
+   "give first aid",
+   "learn first aid",
+   "a first aid course",
+   "basic first aid",
+   "know first aid"
+  ],
+  "pattern": "uncountable: give someone first aid (no \"a\")",
+  "trap": "\"Do the first aid\" → \"give first aid\". \"AIDS\" is a disease; \"first aid\" has no -s.",
+  "ask": "What first aid do you know? What would you like to learn?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-first-aid-kit",
+  "word": "first-aid kit",
+  "ipa": "/ˌfɜːst ˈeɪd ˌkɪt/",
+  "say": "furst AYD kit",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "box of things for treating injuries",
+    "def": "A box or bag with plasters, bandages and other things for small injuries.",
+    "ur": "فرسٹ ایڈ باکس",
+    "ex": "The first-aid kit's under the sink.",
+    "photo": "open green box with plasters, scissors, bandages and gloves"
+   }
+  ],
+  "implied": "Every home has one and it is always missing the thing you need. Look in yours today, not on the day of the accident.",
+  "colls": [
+   "get the first-aid kit",
+   "keep a first-aid kit",
+   "a first-aid kit in the car",
+   "a well-stocked first-aid kit"
+  ],
+  "pattern": "a first-aid kit; IN the first-aid kit",
+  "trap": "\"First aid box\" is understood, but \"kit\" is the usual word.",
+  "ask": "What should be in a first-aid kit for a family trip?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-hurt",
+  "word": "hurt",
+  "ipa": "/hɜːt/",
+  "say": "HURT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "cause pain or feel painful",
+    "def": "To cause pain or injury to someone, or to feel painful.",
+    "ur": "چوٹ لگنا، درد ہونا",
+    "ex": "I hurt my wrist when I fell.",
+    "photo": "boy on the ground holding his wrist beside a fallen bicycle"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "injured",
+    "def": "Injured, usually not very badly.",
+    "ur": "زخمی، چوٹ زدہ",
+    "ex": "Nobody was hurt, thank goodness.",
+    "photo": "two shaken drivers standing safely beside their damaged cars"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make someone sad",
+    "def": "To make someone feel sad or upset.",
+    "ur": "دل دکھانا",
+    "ex": "What you said really hurt me.",
+    "photo": "young woman turning away with tears while a friend looks sorry"
+   }
+  ],
+  "implied": "The simplest and kindest word: ask \"Are you hurt?\", not \"Are you injured?\", which belongs to news reports.",
+  "colls": [
+   "hurt your back",
+   "hurt yourself",
+   "badly hurt",
+   "it really hurts",
+   "hurt someone's feelings"
+  ],
+  "pattern": "hurt – hurt – hurt; hurt + body part; hurt YOURSELF",
+  "trap": "\"I am hurting in my leg\" → \"My leg hurts\". \"I got hurted\" → \"I got hurt\".",
+  "ask": "When did you last hurt yourself, and how?",
+  "syn": [],
+  "opp": [],
+  "link": "I hurt my hand, but his laughter hurt more."
+ },
+ {
+  "id": "lf-accidents-first-aid-slip",
+  "word": "slip",
+  "ipa": "/slɪp/",
+  "say": "SLIP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "slide and nearly fall",
+    "def": "To slide by accident on something wet or smooth.",
+    "ur": "پھسلنا",
+    "ex": "I slipped on the wet floor and landed on my back.",
+    "photo": "man losing his balance on a shiny wet kitchen floor"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "small mistake",
+    "def": "A small mistake, especially in speaking.",
+    "ur": "چھوٹی سی غلطی",
+    "ex": "It was a slip; I meant Tuesday, not Thursday.",
+    "photo": "embarrassed presenter covering his mouth in front of an audience"
+   }
+  ],
+  "implied": "\"I slipped\" explains almost every bruise. \"A slip of the tongue\" politely says that you said the wrong word without meaning it.",
+  "colls": [
+   "slip on the ice",
+   "slip and fall",
+   "slip over",
+   "a slip of the tongue",
+   "let it slip"
+  ],
+  "pattern": "slip ON something; slip OFF a chair",
+  "trap": "\"My foot got slipped\" → \"I slipped\". A paper \"slip\" is a small piece of paper, a different meaning.",
+  "ask": "Where is it easy to slip in your home?",
+  "syn": [],
+  "opp": [],
+  "link": "I slipped on the stairs and, by a slip of the tongue, told the doctor that I had slept on them."
+ },
+ {
+  "id": "lf-accidents-first-aid-trip-over",
+  "word": "trip over",
+  "ipa": "/ˌtrɪp ˈəʊ.və/",
+  "say": "trip OH-vuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hit your foot and fall",
+    "def": "To catch your foot on something and fall or almost fall.",
+    "ur": "ٹھوکر کھا کر گرنا",
+    "ex": "I tripped over the dog in the dark.",
+    "photo": "person stumbling over a sleeping dog in a dim hallway"
+   }
+  ],
+  "implied": "You slip on something wet, but you trip over something in the way. It is usually more embarrassing than serious, so the British say \"Mind the step!\".",
+  "colls": [
+   "trip over a wire",
+   "trip over your own feet",
+   "trip over the rug",
+   "nearly trip over"
+  ],
+  "pattern": "trip OVER something; just \"trip\" is also right",
+  "trap": "\"I slipped with the stone\" → \"I tripped over a stone\".",
+  "ask": "What do people always trip over in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-fall-over",
+  "word": "fall over",
+  "ipa": "/ˌfɔːl ˈəʊ.və/",
+  "say": "fawl OH-vuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go down to the ground",
+    "def": "To fall to the ground from standing.",
+    "ur": "گر جانا",
+    "ex": "Grandad fell over in the garden, but he's OK.",
+    "photo": "elderly man sitting on grass while a neighbour offers a hand"
+   }
+  ],
+  "implied": "\"Fall over\" is from standing, \"fall down\" the stairs or a hole, \"fall off\" a bike or a roof. A child \"fell over\", an old person \"had a fall\".",
+  "colls": [
+   "fall over on the ice",
+   "nearly fall over",
+   "fall over backwards",
+   "keep falling over"
+  ],
+  "pattern": "fall – fell – fallen; fall over; fall OFF something; fall DOWN the stairs",
+  "trap": "\"I fell down from the bike\" → \"I fell off my bike\".",
+  "ask": "Tell a story about a time you fell over in public.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-run-over",
+  "word": "run over",
+  "ipa": "/ˌrʌn ˈəʊ.və/",
+  "say": "run OH-vuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hit someone with a vehicle",
+    "def": "To hit a person or animal with a vehicle and drive over them.",
+    "ur": "گاڑی کے نیچے کچل دینا",
+    "ex": "Hold my hand, or you'll get run over.",
+    "photo": "mother holding a small child's hand tightly beside a busy road"
+   }
+  ],
+  "implied": "Parents use it as a warning a hundred times. In the news people say \"was hit by a car\", which is softer.",
+  "colls": [
+   "get run over",
+   "nearly run over a cat",
+   "run over by a bus",
+   "run over my foot"
+  ],
+  "pattern": "run somebody over; get run over BY something",
+  "trap": "\"A car came upon him\" → \"He was run over by a car\" or \"A car hit him\".",
+  "ask": "What would you teach a child, so that they don't get run over?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-knock-out",
+  "word": "knock out",
+  "ipa": "/ˌnɒk ˈaʊt/",
+  "say": "nok OWT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make unconscious",
+    "def": "To hit someone so that they become unconscious.",
+    "ur": "بے ہوش کر دینا",
+    "ex": "The ball hit him on the head and knocked him out.",
+    "photo": "cricketer lying on the grass with worried teammates kneeling round him"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "remove from a competition",
+    "def": "To beat a person or team so that they leave a competition.",
+    "ur": "مقابلے سے باہر کر دینا",
+    "ex": "We got knocked out in the first round.",
+    "photo": "sad football players walking off a pitch in the rain"
+   }
+  ],
+  "implied": "Anyone knocked out, even for a few seconds, should see a doctor. A tablet can \"knock you out\" as well: you fall deeply asleep.",
+  "colls": [
+   "knock someone out",
+   "get knocked out",
+   "knocked out cold",
+   "knocked out of the cup"
+  ],
+  "pattern": "knock somebody OUT; be knocked out OF a competition",
+  "trap": "The K is silent: NOK. \"He became knocked\" → \"He was knocked out\".",
+  "ask": "What should you do if someone gets knocked out in a match?",
+  "syn": [],
+  "opp": [],
+  "link": "He was knocked out in the second minute and his team was knocked out in the last."
+ },
+ {
+  "id": "lf-accidents-first-aid-cut",
+  "word": "cut",
+  "ipa": "/kʌt/",
+  "say": "KUT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place where skin is opened",
+    "def": "An opening in your skin made by something sharp.",
+    "ur": "زخم، کٹ",
+    "ex": "It's only a small cut; run it under the tap.",
+    "photo": "finger with a tiny red line held under running water"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "open or divide with something sharp",
+    "def": "To open your skin or divide something with a sharp tool.",
+    "ur": "کاٹنا، کٹ لگنا",
+    "ex": "I cut myself shaving again.",
+    "photo": "man with shaving foam touching a tiny red mark on his chin"
+   }
+  ],
+  "implied": "People play cuts down: \"It's just a cut.\" If it is still bleeding after ten minutes of pressing, it is more than that.",
+  "colls": [
+   "a deep cut",
+   "a small cut",
+   "cut your finger",
+   "cut yourself",
+   "clean the cut"
+  ],
+  "pattern": "cut – cut – cut; cut YOURSELF (ON something)",
+  "trap": "\"My finger got cutted\" → \"I cut my finger\". The past of \"cut\" is \"cut\".",
+  "ask": "What is the first thing you do when you cut your finger?",
+  "syn": [],
+  "opp": [],
+  "link": "I cut myself while I was putting a plaster on an old cut."
+ },
+ {
+  "id": "lf-accidents-first-aid-bleed",
+  "word": "bleed",
+  "ipa": "/bliːd/",
+  "say": "BLEED",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lose blood",
+    "def": "To lose blood from a cut or injury.",
+    "ur": "خون بہنا",
+    "ex": "You're bleeding! Sit down, I'll get a plaster.",
+    "photo": "child's knee with a small trickle of blood and a tissue"
+   }
+  ],
+  "implied": "Said with alarm, although the person has often not noticed. \"Is it still bleeding?\" is the question that decides what happens next.",
+  "colls": [
+   "bleed heavily",
+   "stop the bleeding",
+   "still bleeding",
+   "bleed a lot",
+   "my nose is bleeding"
+  ],
+  "pattern": "bleed – bled – bled; bleed FROM + place",
+  "trap": "\"Blood is coming from my nose\" → \"My nose is bleeding\". \"Blooding\" is not a word.",
+  "ask": "How would you stop a cut from bleeding?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "blood",
+    "pos": "noun",
+    "ex": "There was blood on his shirt."
+   }
+  ]
+ },
+ {
+  "id": "lf-accidents-first-aid-wound",
+  "word": "wound",
+  "ipa": "/wuːnd/",
+  "say": "WOOND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "serious injury to the skin",
+    "def": "An injury, often a deep one, made by a knife, a bullet or an accident.",
+    "ur": "گہرا زخم، گھاؤ",
+    "ex": "Keep the wound clean and dry for a week.",
+    "photo": "nurse carefully cleaning and covering an arm on a hospital bed"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "lasting emotional pain",
+    "def": "Deep sadness that stays with you for a long time.",
+    "ur": "دل کا زخم",
+    "ex": "Talking about the war opened old wounds.",
+    "photo": "old man looking silently at faded photographs by a window"
+   }
+  ],
+  "implied": "Heavier than \"cut\": doctors, soldiers and poets use it. For a child's knee it sounds too dramatic.",
+  "colls": [
+   "a deep wound",
+   "clean the wound",
+   "an open wound",
+   "the wound healed",
+   "open old wounds"
+  ],
+  "pattern": "a wound TO/IN the + body part",
+  "trap": "WOOND for the injury; \"wound\" as the past of \"wind\" (a clock) is WOWND. \"I have a wound\" for a scratch → \"a cut\".",
+  "ask": "Can time heal every wound?",
+  "syn": [],
+  "opp": [],
+  "link": "The wound on his arm healed fast, but the wound of losing his friend did not."
+ },
+ {
+  "id": "lf-accidents-first-aid-graze",
+  "word": "graze",
+  "ipa": "/ɡreɪz/",
+  "say": "GRAYZ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "skin rubbed off by a fall",
+    "def": "A sore place where the top of the skin has been rubbed off.",
+    "ur": "خراش، چھلا ہوا حصہ",
+    "ex": "He's got a nasty graze on his knee.",
+    "photo": "child's knee with rough red skin and bits of dirt"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "rub the skin off",
+    "def": "To rub the skin off part of your body when you fall.",
+    "ur": "کھال چھل جانا",
+    "ex": "I grazed my elbow on the wall.",
+    "photo": "person examining a scraped elbow beside a rough brick wall"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "eat grass",
+    "def": "Of animals: to eat grass in a field.",
+    "ur": "چرنا",
+    "ex": "Sheep were grazing by the road.",
+    "photo": "white sheep eating short grass on a green hillside"
+   }
+  ],
+  "implied": "The typical childhood injury: it stings more than a deep cut and needs a plaster and a kiss.",
+  "colls": [
+   "graze your knee",
+   "a nasty graze",
+   "just a graze",
+   "clean the graze",
+   "cows grazing"
+  ],
+  "pattern": "graze + body part (ON something)",
+  "trap": "Do not mix up \"graze\" (skin) and \"grace\" (elegance). \"Scratch\" is a thin line; \"graze\" is a wider area.",
+  "ask": "What do you put on a graze?",
+  "syn": [
+   {
+    "w": "scrape",
+    "diff": "the American word for the skin injury"
+   }
+  ],
+  "opp": [],
+  "link": "I fell where the cows were grazing and grazed both hands."
+ },
+ {
+  "id": "lf-accidents-first-aid-bruise",
+  "word": "bruise",
+  "ipa": "/bruːz/",
+  "say": "BROOZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "blue or purple mark under the skin",
+    "def": "A dark mark on your skin where you have been hit.",
+    "ur": "نیل",
+    "ex": "I've got a bruise the size of an orange.",
+    "photo": "large purple and yellow mark on a person's upper arm"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "get a dark mark from a hit",
+    "def": "To get or cause a dark mark on the skin.",
+    "ur": "نیل پڑنا",
+    "ex": "I bruise really easily.",
+    "photo": "woman noticing a dark mark on her shin while sitting on a bed"
+   }
+  ],
+  "implied": "\"How did you get that bruise?\" is ordinary interest, but if someone seems afraid to answer, listen kindly and do not push.",
+  "colls": [
+   "a big bruise",
+   "covered in bruises",
+   "bruise easily",
+   "a bruised rib",
+   "the bruise is fading"
+  ],
+  "pattern": "a bruise ON your + body part; bruise easily",
+  "trap": "\"Blue mark\" or \"neel\" → \"bruise\". The UI is silent in sound: BROOZ, to rhyme with \"shoes\".",
+  "ask": "Do you bruise easily? Tell about your most impressive bruise.",
+  "syn": [],
+  "opp": [],
+  "link": "I bruise so easily that a hug can leave a bruise."
+ },
+ {
+  "id": "lf-accidents-first-aid-lump",
+  "word": "lump",
+  "ipa": "/lʌmp/",
+  "say": "LUMP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "raised hard place on the body",
+    "def": "A swelling under the skin, for example after a bang on the head.",
+    "ur": "گومڑ، گلٹی",
+    "ex": "She's got a lump on her forehead where she hit the door.",
+    "photo": "small girl with a round swelling on her forehead, holding ice"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "solid piece of something",
+    "def": "A solid piece of something with no regular shape.",
+    "ur": "ڈلا، ٹکڑا",
+    "ex": "Just one lump of sugar for me, please.",
+    "photo": "silver tongs dropping a brown sugar cube into a teacup"
+   }
+  ],
+  "implied": "After a bump it is harmless; one that grows for no reason sends people straight to the doctor. \"A lump in my throat\" is the feeling before tears.",
+  "colls": [
+   "a lump on the head",
+   "find a lump",
+   "a lump of sugar",
+   "a lump of coal",
+   "a lump in my throat"
+  ],
+  "pattern": "a lump ON the head; a lump OF + noun",
+  "trap": "\"My head has got a potato\" (aloo ban gaya) → \"I've got a lump on my head\".",
+  "ask": "What gives you a lump in your throat?",
+  "syn": [],
+  "opp": [],
+  "link": "With a lump on his head and a lump in his throat, he waved goodbye."
+ },
+ {
+  "id": "lf-accidents-first-aid-scald",
+  "word": "scald",
+  "ipa": "/skɔːld/",
+  "say": "SKAWLD",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "burn with hot liquid or steam",
+    "def": "To burn your skin with hot liquid or steam.",
+    "ur": "گرم پانی یا بھاپ سے جلنا",
+    "ex": "Keep the tea away from the baby; he could scald himself.",
+    "photo": "steaming mug near the edge of a table and a baby reaching up"
+   }
+  ],
+  "implied": "A mug of tea can scald a baby even fifteen minutes later, so grown-ups move it without a word when a toddler comes in.",
+  "colls": [
+   "scald yourself",
+   "scald your tongue",
+   "scalding hot",
+   "a bad scald"
+  ],
+  "pattern": "scald YOURSELF / your + body part (ON/WITH something)",
+  "trap": "Fire and hot metal \"burn\", water and steam \"scald\". \"Hot water burnt me\" is fine in everyday talk too.",
+  "ask": "How can parents stop children from scalding themselves?",
+  "syn": [
+   {
+    "w": "burn",
+    "diff": "the general word, for heat of every kind"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-splinter",
+  "word": "splinter",
+  "ipa": "/ˈsplɪn.tə/",
+  "say": "SPLIN-tuh",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tiny piece of wood in the skin",
+    "def": "A tiny, thin piece of wood or glass stuck in your skin.",
+    "ur": "پھانس",
+    "ex": "I've got a splinter in my finger and I can't get it out.",
+    "photo": "tweezers pulling a tiny piece of wood from a fingertip"
+   }
+  ],
+  "implied": "So small, yet nobody thinks of anything else until it is out. The person who removes it with a needle and says \"Hold still\" becomes a hero.",
+  "colls": [
+   "get a splinter",
+   "a splinter in my finger",
+   "take out a splinter",
+   "a splinter of glass",
+   "a splinter group"
+  ],
+  "pattern": "a splinter IN + body part; a splinter OF wood",
+  "trap": "\"A wood has gone in my finger\" → \"I've got a splinter in my finger\".",
+  "ask": "How do people in your family take out splinters?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-nosebleed",
+  "word": "nosebleed",
+  "ipa": "/ˈnəʊz.bliːd/",
+  "say": "NOHZ-bleed",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "blood coming from the nose",
+    "def": "A flow of blood from the nose.",
+    "ur": "نکسیر",
+    "ex": "He gets nosebleeds in hot weather.",
+    "photo": "boy leaning forward and holding a tissue tightly to his nose"
+   }
+  ],
+  "implied": "Everyone will tell you to put your head back, and everyone is wrong: lean forward and pinch the soft part for ten minutes.",
+  "colls": [
+   "have a nosebleed",
+   "get nosebleeds",
+   "stop a nosebleed",
+   "a sudden nosebleed"
+  ],
+  "pattern": "have/get a nosebleed",
+  "trap": "\"My nose blood is coming\" → \"I've got a nosebleed\" or \"My nose is bleeding\".",
+  "ask": "What should you do, and not do, for a nosebleed?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-sprain",
+  "word": "sprain",
+  "ipa": "/spreɪn/",
+  "say": "SPRAYN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "injure a joint by twisting it",
+    "def": "To injure a joint such as an ankle by twisting it badly.",
+    "ur": "موچ آنا",
+    "ex": "I sprained my ankle getting off the bus.",
+    "photo": "person sitting on a step holding a swollen ankle"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "injury from twisting a joint",
+    "def": "An injury to a joint caused by a sudden twist.",
+    "ur": "موچ",
+    "ex": "It's not broken, it's just a bad sprain.",
+    "photo": "doctor wrapping a stretchy bandage round a foot"
+   }
+  ],
+  "implied": "\"It's only a sprain\" is good news from a doctor and three weeks of pain for you. The usual advice: rest, ice, a tight bandage and the foot up.",
+  "colls": [
+   "sprain your ankle",
+   "a sprained wrist",
+   "a bad sprain",
+   "just a sprain"
+  ],
+  "pattern": "sprain + my/your + body part",
+  "trap": "\"I got moch in my foot\" → \"I've sprained my ankle\". Joints are sprained; muscles are \"pulled\" or \"strained\".",
+  "ask": "Have you ever sprained anything? How long did it take to get better?",
+  "syn": [],
+  "opp": [],
+  "link": "I sprained one ankle in May, and the sprain had just healed when I sprained the other."
+ },
+ {
+  "id": "lf-accidents-first-aid-broken",
+  "word": "broken",
+  "ipa": "/ˈbrəʊ.kən/",
+  "say": "BROH-kun",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "cracked or snapped (bone)",
+    "def": "Of a bone: cracked or in two pieces.",
+    "ur": "ٹوٹا ہوا (ہڈی)",
+    "ex": "The X-ray shows a broken wrist.",
+    "photo": "doctor holding up a black and white picture of a cracked bone"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not working",
+    "def": "Not working because of damage.",
+    "ur": "خراب، ٹوٹا ہوا",
+    "ex": "The lift's broken again.",
+    "photo": "tired people walking up a staircase beside closed lift doors"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "not correct or fluent (language)",
+    "def": "Spoken badly, with many mistakes.",
+    "ur": "ٹوٹی پھوٹی (زبان)",
+    "ex": "We managed with broken English and a lot of pointing.",
+    "photo": "two strangers talking with big hand movements over a map"
+   }
+  ],
+  "implied": "\"I've got a broken arm\" brings instant sympathy, signatures on the plaster and a seat on the bus.",
+  "colls": [
+   "a broken arm",
+   "a broken nose",
+   "badly broken",
+   "a broken heart",
+   "broken English"
+  ],
+  "pattern": "be broken; a broken + noun; break – broke – broken",
+  "trap": "\"My leg got fracture\" → \"I've broken my leg\" or \"I've fractured my leg\".",
+  "ask": "Have you ever had a broken bone? What was it like?",
+  "syn": [
+   {
+    "w": "fractured",
+    "diff": "the medical word for a cracked or broken bone"
+   }
+  ],
+  "opp": [],
+  "link": "With a broken arm and in broken English, he explained that his phone was broken."
+ },
+ {
+  "id": "lf-accidents-first-aid-concussion",
+  "word": "concussion",
+  "ipa": "/kənˈkʌʃ.ən/",
+  "say": "kun-KUSH-un",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "brain injury from a blow",
+    "def": "A temporary injury to the brain caused by a hard bang on the head.",
+    "ur": "سر کی چوٹ سے دماغ کو جھٹکا",
+    "ex": "She's got concussion, so somebody has to stay with her tonight.",
+    "photo": "doctor shining a tiny light into a young footballer's eye"
+   }
+  ],
+  "implied": "Players say \"I'm fine\" and want to go back on; do not let them. Headache, being sick or strange answers mean hospital.",
+  "colls": [
+   "have concussion",
+   "mild concussion",
+   "signs of concussion",
+   "suffer concussion"
+  ],
+  "pattern": "have concussion (British); have A concussion (American)",
+  "trap": "It is about the head only. \"Brain hemorrhage\" is far more serious, so do not use it for a bang.",
+  "ask": "What questions could you ask someone to check for concussion?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-unconscious",
+  "word": "unconscious",
+  "ipa": "/ʌnˈkɒn.ʃəs/",
+  "say": "un-KON-shuss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not awake after injury or illness",
+    "def": "Not awake and not able to hear or feel, because of an injury or illness.",
+    "ur": "بے ہوش",
+    "ex": "He was unconscious for about a minute.",
+    "photo": "woman lying still on the ground as someone checks her breathing"
+   }
+  ],
+  "implied": "The first word to say on an emergency call, together with \"breathing\" or \"not breathing\". A sleeping person is not \"unconscious\".",
+  "colls": [
+   "knock someone unconscious",
+   "be found unconscious",
+   "lie unconscious",
+   "become unconscious"
+  ],
+  "pattern": "be/become/lie unconscious",
+  "trap": "\"Senseless\" sounds like \"stupid\" → \"unconscious\". \"He got faint\" → \"He fainted\".",
+  "ask": "You find someone unconscious on the pavement. What do you do first?",
+  "syn": [],
+  "opp": [
+   "conscious",
+   "awake"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-come-round",
+  "word": "come round",
+  "ipa": "/ˌkʌm ˈraʊnd/",
+  "say": "kum ROWND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "wake up after being unconscious",
+    "def": "To become conscious again after fainting or an operation.",
+    "ur": "ہوش میں آنا",
+    "ex": "When I came round, there were six faces looking down at me.",
+    "photo": "patient opening eyes slowly in bed while family leans over"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "visit someone's home",
+    "def": "To visit a person at home, informally.",
+    "ur": "گھر آنا",
+    "ex": "Come round after work and I'll cook.",
+    "photo": "smiling friend at a front door holding a box of sweets"
+   }
+  ],
+  "implied": "Stay near and tell the person their name and where they are; waking up among strangers is frightening. \"Come round to an idea\" means slowly accept it.",
+  "colls": [
+   "come round slowly",
+   "come round after the operation",
+   "come round for tea",
+   "come round to the idea"
+  ],
+  "pattern": "come round (FROM an operation); come round TO my house",
+  "trap": "\"He came in his senses\" → \"He came round\". Americans say \"come to\".",
+  "ask": "Who came round to your house last, and why?",
+  "syn": [],
+  "opp": [],
+  "link": "When I came round after the operation, I asked my friends to come round that weekend."
+ },
+ {
+  "id": "lf-accidents-first-aid-electric-shock",
+  "word": "electric shock",
+  "ipa": "/ɪˌlek.trɪk ˈʃɒk/",
+  "say": "i-lek-trik SHOK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pain from electricity",
+    "def": "A sudden, dangerous feeling when electricity passes through your body.",
+    "ur": "بجلی کا جھٹکا",
+    "ex": "I got an electric shock from the old kettle.",
+    "photo": "hand pulling back quickly from a damaged plug with a spark"
+   }
+  ],
+  "implied": "First switch off the electricity, then touch the person, or you will be the second victim. Say it loudly if others are running to help.",
+  "colls": [
+   "get an electric shock",
+   "give someone an electric shock",
+   "a mild electric shock",
+   "die from an electric shock"
+  ],
+  "pattern": "get an electric shock FROM something",
+  "trap": "\"Current laga\" / \"I got current\" → \"I got an electric shock\".",
+  "ask": "What is dangerous about electricity in your home or street?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-snakebite",
+  "word": "snakebite",
+  "ipa": "/ˈsneɪk.baɪt/",
+  "say": "SNAYK-byt",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "injury from a snake",
+    "def": "A wound made by the teeth of a snake.",
+    "ur": "سانپ کا کاٹنا",
+    "ex": "The village clinic keeps medicine for snakebite.",
+    "photo": "thin brown snake sliding between stones near a farmer's boots"
+   }
+  ],
+  "implied": "Forget the films: no cutting and no sucking. Keep the person still and calm, and get to a hospital fast, ideally with a photo of the snake.",
+  "colls": [
+   "treat a snakebite",
+   "die of snakebite",
+   "medicine for snakebite",
+   "a poisonous snakebite"
+  ],
+  "pattern": "a snakebite; also uncountable",
+  "trap": "A snake bites, a bee stings: \"The snake stung him\" → \"The snake bit him\".",
+  "ask": "What do people in villages traditionally do for a snakebite? Is it a good idea?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-bandage",
+  "word": "bandage",
+  "ipa": "/ˈbæn.dɪdʒ/",
+  "say": "BAN-dij",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long cloth wrapped round an injury",
+    "def": "A long piece of cloth that you wrap round an injured part of the body.",
+    "ur": "پٹی",
+    "ex": "Can you wrap this bandage round my wrist?",
+    "photo": "white cloth being wound round a person's hand by a nurse"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "wrap an injury in cloth",
+    "def": "To put a bandage on an injured part of the body.",
+    "ur": "پٹی باندھنا",
+    "ex": "She bandaged my knee like a professional.",
+    "photo": "girl wrapping white cloth round her friend's knee on a bench"
+   }
+  ],
+  "implied": "A bandage says \"something real happened\"; a plaster says \"a tiny cut\". People will certainly ask you about it.",
+  "colls": [
+   "put on a bandage",
+   "a tight bandage",
+   "take off the bandage",
+   "bandage a wound",
+   "wrap a bandage round"
+  ],
+  "pattern": "wrap a bandage ROUND something; bandage something (UP)",
+  "trap": "Americans call a small plaster a \"Band-Aid\", which causes mix-ups. \"Tie the patti\" → \"put a bandage on\".",
+  "ask": "Explain how to put a bandage on a hand.",
+  "syn": [],
+  "opp": [],
+  "link": "I put a clean bandage on his foot and bandaged the hand too."
+ },
+ {
+  "id": "lf-accidents-first-aid-ice-pack",
+  "word": "ice pack",
+  "ipa": "/ˈaɪs ˌpæk/",
+  "say": "YSS pak",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cold bag for an injury",
+    "def": "A bag of ice or cold gel that you put on an injury to stop swelling.",
+    "ur": "برف کی تھیلی",
+    "ex": "No ice pack? Frozen peas work just as well.",
+    "photo": "woman holding a bag of frozen peas against her ankle"
+   }
+  ],
+  "implied": "The bag of frozen peas in a tea towel is a British classic. Never put ice straight on the skin.",
+  "colls": [
+   "put an ice pack on it",
+   "hold an ice pack",
+   "an ice pack for twenty minutes",
+   "wrap an ice pack in a towel"
+  ],
+  "pattern": "put an ice pack ON + body part",
+  "trap": "\"Do ice tukor\" → \"Put some ice on it\" or \"Use an ice pack\".",
+  "ask": "Which injuries need cold, and which need warmth?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-sling",
+  "word": "sling",
+  "ipa": "/slɪŋ/",
+  "say": "SLING",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cloth that supports a hurt arm",
+    "def": "A piece of cloth tied round the neck to support a hurt arm.",
+    "ur": "بازو لٹکانے والی پٹی، سلنگ",
+    "ex": "He turned up at the wedding with his arm in a sling.",
+    "photo": "smiling man in a suit with one arm in blue cloth"
+   }
+  ],
+  "implied": "It asks for help without words: people carry your bags, open doors and want the story. A scarf makes a good one in an emergency.",
+  "colls": [
+   "an arm in a sling",
+   "wear a sling",
+   "make a sling",
+   "put your arm in a sling"
+  ],
+  "pattern": "have your arm IN a sling",
+  "trap": "A baby can be carried in a \"sling\" too, so the same word may mean a baby carrier.",
+  "ask": "Make a sling from a scarf in your imagination: explain each step.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-crutches",
+  "word": "crutches",
+  "ipa": "/ˈkrʌtʃ.ɪz/",
+  "say": "KRUCH-iz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sticks that help you walk",
+    "def": "A pair of long sticks that support you when you have hurt your leg.",
+    "ur": "بیساکھیاں",
+    "ex": "I'll be on crutches for six weeks.",
+    "photo": "young man with a plaster on one leg walking with two metal supports"
+   }
+  ],
+  "implied": "The hands hurt more than the leg, people discover. Offer a chair, not just sympathy: \"Do you want to sit down?\"",
+  "colls": [
+   "be on crutches",
+   "walk on crutches",
+   "a pair of crutches",
+   "borrow some crutches"
+  ],
+  "pattern": "be/walk ON crutches; a pair of crutches",
+  "trap": "\"He is with crutches\" → \"He's on crutches\". The singular, \"a crutch\", also means something you depend on too much.",
+  "ask": "How would your house be difficult for someone on crutches?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-cpr",
+  "word": "CPR",
+  "ipa": "/ˌsiː.piːˈɑː/",
+  "say": "see-pee-AH",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "emergency help for the heart",
+    "def": "Pressing hard on someone's chest and breathing for them when their heart has stopped.",
+    "ur": "سی پی آر، دل کو دوبارہ چلانے کا عمل",
+    "ex": "A stranger gave him CPR until the ambulance came.",
+    "photo": "woman pressing with both hands on a training dummy's chest"
+   }
+  ],
+  "implied": "The person who answers the emergency call will tell you how, and doing it badly is much better than doing nothing. The rhythm of \"Stayin' Alive\" is the famous guide.",
+  "colls": [
+   "give CPR",
+   "do CPR",
+   "learn CPR",
+   "know CPR",
+   "CPR training"
+  ],
+  "pattern": "give somebody CPR; do CPR ON somebody",
+  "trap": "Say the three letters. \"He did CPR to him\" → \"He gave him CPR\".",
+  "ask": "Would you be brave enough to give CPR to a stranger?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-recovery-position",
+  "word": "recovery position",
+  "ipa": "/rɪˈkʌv.ər.i pəˌzɪʃ.ən/",
+  "say": "ri-KUV-uh-ree puh-zish-un",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "safe way to lay an unconscious person",
+    "def": "A way of laying an unconscious, breathing person on their side so that they can breathe safely.",
+    "ur": "بے ہوش شخص کو کروٹ پر لٹانے کی محفوظ حالت",
+    "ex": "Put her in the recovery position and call an ambulance.",
+    "photo": "person lying on their side with one knee bent and head tilted"
+   }
+  ],
+  "implied": "It is only for a person who IS breathing. If you think their back or neck is hurt, do not move them unless you must.",
+  "colls": [
+   "put someone in the recovery position",
+   "lie in the recovery position",
+   "learn the recovery position"
+  ],
+  "pattern": "put somebody IN THE recovery position",
+  "trap": "It is not a hospital rest period: \"recovery\" here is a body position.",
+  "ask": "Explain the recovery position using a cushion or a friend.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-in-shock",
+  "word": "in shock",
+  "ipa": "/ˌɪn ˈʃɒk/",
+  "say": "in SHOK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "dangerously weak after an accident",
+    "def": "Weak, cold and pale after a serious injury, because not enough blood is moving round.",
+    "ur": "صدمے کی حالت میں (جسمانی)",
+    "ex": "She's cold and pale; I think she's in shock.",
+    "photo": "pale woman wrapped in a silver blanket sitting beside a road"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "very surprised and upset",
+    "def": "Unable to think clearly because of bad or surprising news.",
+    "ur": "صدمے میں، ہکا بکا",
+    "ex": "We're all still in shock about the news.",
+    "photo": "family sitting in silence round a table, one hand over mouth"
+   }
+  ],
+  "implied": "After a crash, a person who says \"I'm fine\" and is shaking should sit down, get a blanket and not be left alone. The British cure for the emotional kind is a cup of tea.",
+  "colls": [
+   "be in shock",
+   "go into shock",
+   "still in shock",
+   "treat someone for shock"
+  ],
+  "pattern": "be IN shock; go INTO shock",
+  "trap": "\"I am in a shock\" → \"I'm in shock\". \"I was shock\" → \"I was shocked\".",
+  "ask": "How do you help somebody who is in shock after bad news?",
+  "syn": [],
+  "opp": [],
+  "link": "The driver was in shock and shivering, and the rest of us were just in shock at the sight."
+ },
+ {
+  "id": "lf-accidents-first-aid-scar",
+  "word": "scar",
+  "ipa": "/skɑː/",
+  "say": "SKAH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "mark left by an old injury",
+    "def": "A mark on the skin that stays after a cut has healed.",
+    "ur": "زخم کا پرانا نشان",
+    "ex": "I've had this scar since I fell out of a tree.",
+    "photo": "thin pale line across the back of a tanned hand"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "lasting mental effect",
+    "def": "Pain in the mind that stays after a bad experience.",
+    "ur": "ذہنی یا جذباتی داغ",
+    "ex": "The war left deep scars on the country.",
+    "photo": "ruined building with a single tree growing beside it"
+   }
+  ],
+  "implied": "Do not ask a stranger about one. Friends, on the other hand, love telling the story behind theirs.",
+  "colls": [
+   "leave a scar",
+   "a scar on my chin",
+   "a deep scar",
+   "have a scar",
+   "scarred for life"
+  ],
+  "pattern": "a scar ON + place; leave a scar",
+  "trap": "A \"scar\" is after healing; a \"spot\" or \"mark\" may be anything. Say SKAH, not \"scare\".",
+  "ask": "Do you have a scar? Tell its story.",
+  "syn": [],
+  "opp": [],
+  "link": "The accident left one scar on her arm and another in her memory."
+ },
+ {
+  "id": "lf-accidents-first-aid-tetanus-jab",
+  "word": "tetanus jab",
+  "ipa": "/ˈtet.ən.əs ˌdʒæb/",
+  "say": "TET-un-us jab",
+  "level": "C1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "injection after a dirty cut",
+    "def": "An injection that protects you from a serious illness you can get through dirty cuts.",
+    "ur": "ٹیٹنس کا ٹیکہ",
+    "ex": "It was a rusty nail, so you'd better get a tetanus jab.",
+    "photo": "nurse giving an injection into a man's upper arm"
+   }
+  ],
+  "implied": "\"When was your last tetanus jab?\" is the first question in A&E after a dirty cut. No one ever remembers, so they give it to you again.",
+  "colls": [
+   "have a tetanus jab",
+   "need a tetanus jab",
+   "my last tetanus jab",
+   "a tetanus booster"
+  ],
+  "pattern": "have/get a tetanus jab",
+  "trap": "\"I applied the injection of tetanus\" → \"I had a tetanus jab\". You \"have\" an injection; you do not \"apply\" it.",
+  "ask": "When did you last have a jab? What for?",
+  "syn": [
+   {
+    "w": "tetanus shot",
+    "diff": "the American term"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-are-you-hurt",
+  "word": "Are you hurt?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask after a fall or crash",
+    "def": "You quickly ask if a person has an injury.",
+    "ur": "کیا آپ کو چوٹ لگی ہے؟",
+    "ex": "\"Are you hurt?\" \"I don't think so. Just give me a minute.\""
+   }
+  ],
+  "implied": "Ask, then wait: people need a moment to feel what hurts. Do not pull them up straight away, even though it seems kind.",
+  "colls": [
+   "Are you OK?",
+   "Don't get up too quickly.",
+   "Does anything hurt?",
+   "I'm fine, just embarrassed."
+  ],
+  "pattern": "Are you hurt? (state) / Did you hurt yourself? (event)",
+  "trap": "\"Did you get hurted?\" → \"Did you hurt yourself?\" or \"Are you hurt?\"",
+  "ask": "Someone falls off a bike in front of you. What do you say and do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-dont-move-stay-still",
+  "word": "Don't move, stay still.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell a hurt person not to move",
+    "def": "You tell an injured person not to move until help comes.",
+    "ur": "ہلیں مت، ساکن رہیں",
+    "ex": "\"Don't move, stay still. The ambulance is on its way.\" \"I can't feel my foot.\""
+   }
+  ],
+  "implied": "Said calmly and close to the face. Keep talking, about anything at all: a voice stops people from panicking.",
+  "colls": [
+   "Help's on its way.",
+   "Keep your head still.",
+   "I'm staying right here.",
+   "Try not to talk."
+  ],
+  "pattern": "stay + adjective (still, calm, awake)",
+  "trap": "\"Don't do movement\" → \"Don't move\". \"Stay stilled\" → \"stay still\".",
+  "ask": "Keep a hurt stranger calm for one minute until the ambulance comes.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-can-you-move-your-fingers",
+  "word": "Can you move your fingers?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check if something is broken",
+    "def": "You ask a hurt person to try moving their hand.",
+    "ur": "کیا آپ اپنی انگلیاں ہلا سکتے ہیں؟",
+    "ex": "\"Can you move your fingers?\" \"Yes, but it's agony.\""
+   }
+  ],
+  "implied": "A common myth says that if you can move it, it is not broken. Not true: big swelling or a strange shape still means hospital.",
+  "colls": [
+   "Does this hurt?",
+   "Where exactly?",
+   "It's swollen already.",
+   "It might be broken."
+  ],
+  "pattern": "Can you + verb + your + body part?",
+  "trap": "\"Can you shake your fingers?\" → \"Can you move your fingers?\"",
+  "ask": "You are helping someone with a hurt arm. Ask four short questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-press-hard-on-the-cut",
+  "word": "Press hard on the cut.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "stop bleeding",
+    "def": "You tell someone to push on the wound so that the blood stops.",
+    "ur": "زخم کو زور سے دبا کر رکھو",
+    "ex": "\"Press hard on the cut and don't keep looking at it.\" \"How long for?\" \"Ten minutes.\""
+   }
+  ],
+  "implied": "The rule is press, lift, wait. A clean cloth, a scarf or a T-shirt will do.",
+  "colls": [
+   "Hold it up high.",
+   "Don't take it off to look.",
+   "Use a clean cloth.",
+   "Keep the pressure on."
+  ],
+  "pattern": "press (hard) ON something",
+  "trap": "\"Give pressure on cut\" → \"Press on the cut\" or \"Put pressure on the cut\".",
+  "ask": "Give instructions to a frightened friend whose hand is bleeding.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-hold-it-under-cold-water",
+  "word": "Hold it under cold water.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "treat a burn",
+    "def": "You tell somebody to cool a burn with running water.",
+    "ur": "اسے ٹھنڈے پانی کے نیچے رکھو",
+    "ex": "\"I've burnt my hand!\" \"Quick, hold it under cold water. Twenty minutes, not two.\""
+   }
+  ],
+  "implied": "The best cure for a burn is free and in every kitchen. Toothpaste, butter and flour, loved by grandmothers everywhere, make it worse.",
+  "colls": [
+   "Don't put toothpaste on it.",
+   "Take your ring off.",
+   "Twenty minutes, not two.",
+   "Don't burst the blister."
+  ],
+  "pattern": "hold something UNDER water",
+  "trap": "\"Put toothpaste, it will be okay\" is bad first aid in every language. Cold water only.",
+  "ask": "What do people in your family put on burns? Is it right?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-its-only-a-scratch",
+  "word": "It's only a scratch.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say an injury is small",
+    "def": "You tell others not to worry about a small injury.",
+    "ur": "معمولی سی خراش ہے",
+    "ex": "\"You're bleeding!\" \"It's only a scratch. Honestly, I'm fine.\""
+   }
+  ],
+  "implied": "In films, heroes say it with an arrow in the shoulder, so friends use it jokingly for anything bigger than a paper cut.",
+  "colls": [
+   "Honestly, I'm fine.",
+   "It looks worse than it is.",
+   "Stop fussing.",
+   "I'll live."
+  ],
+  "pattern": "It's only/just a + noun",
+  "trap": "\"It is a minor only\" → \"It's only a scratch\".",
+  "ask": "You have hurt yourself, and everybody is worried. Calm them down.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-can-you-hear-me",
+  "word": "Can you hear me?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check if someone is conscious",
+    "def": "You speak loudly to a person who is not moving, to see if they answer.",
+    "ur": "کیا آپ مجھے سن سکتے ہیں؟",
+    "ex": "\"Hello? Can you hear me? Open your eyes if you can hear me.\""
+   }
+  ],
+  "implied": "Ask it loudly in both ears and tap the shoulders gently, never shake. No answer means: shout for help and check the breathing.",
+  "colls": [
+   "Open your eyes.",
+   "What's your name?",
+   "Squeeze my hand.",
+   "Is he breathing?"
+  ],
+  "pattern": "can + hear/see/feel",
+  "trap": "\"Are you listening me?\" sounds angry, like a teacher → \"Can you hear me?\"",
+  "ask": "Someone is lying on the ground. Say aloud what you would say and do.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-does-anyone-here-know-first-aid",
+  "word": "Does anyone here know first aid?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "call for a trained person",
+    "def": "You shout to people around you to find someone who can help.",
+    "ur": "کیا یہاں کسی کو ابتدائی طبی امداد آتی ہے؟",
+    "ex": "\"Does anyone here know first aid?\" \"I do. Can you ring 999 while I look at him?\""
+   }
+  ],
+  "implied": "Point at one person and give one job: \"You, in the red coat, ring an ambulance.\" When you ask everybody, nobody moves.",
+  "colls": [
+   "Is there a doctor here?",
+   "You, ring an ambulance.",
+   "Give him some space.",
+   "I've done a course."
+  ],
+  "pattern": "Does anyone + verb (no -s)",
+  "trap": "\"Is anyone knows first aid?\" → \"Does anyone know first aid?\"",
+  "ask": "Take control of a small accident: tell three people what to do.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-youd-better-get-that-looked-at",
+  "word": "You'd better get that looked at.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "advise seeing a doctor",
+    "def": "You advise someone to have an injury checked.",
+    "ur": "بہتر ہے یہ ڈاکٹر کو دکھا لو",
+    "ex": "\"It's turned a funny colour.\" \"You'd better get that looked at.\""
+   }
+  ],
+  "implied": "It does not say \"doctor\", but everybody understands it. Stronger than a suggestion, softer than an order.",
+  "colls": [
+   "Go to A&E, just in case.",
+   "I'll drive you.",
+   "It might need stitches.",
+   "Better safe than sorry."
+  ],
+  "pattern": "get something + past participle; had better + verb",
+  "trap": "\"You should show it to doctor\" → \"You should get it looked at\" or \"You should see a doctor\".",
+  "ask": "A friend ignores a bad cut. Persuade them to get it looked at.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-accidents-first-aid-how-did-you-do-that",
+  "word": "How did you do that?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask how someone got hurt",
+    "def": "You ask what caused an injury that you can see.",
+    "ur": "یہ چوٹ کیسے لگی؟",
+    "ex": "\"Ouch, how did you do that?\" \"Opening a tin of beans. Don't laugh.\""
+   }
+  ],
+  "implied": "In spite of the words, it does not blame you. The more stupid the story, the more people like it.",
+  "colls": [
+   "What happened to your arm?",
+   "Ouch!",
+   "That looks painful.",
+   "It's a long story."
+  ],
+  "pattern": "How did you + verb?",
+  "trap": "\"How you did this?\" → \"How did you do that?\"",
+  "ask": "Tell a funny story about how you hurt yourself.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

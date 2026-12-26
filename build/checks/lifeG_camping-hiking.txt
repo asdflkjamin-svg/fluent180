@@ -1,0 +1,360 @@
+# tent | /tent/ | TENT | A2
+= noun | L | cloth shelter for camping | A shelter made of cloth and poles that you sleep in outdoors. | خیمہ | It's a two-man tent, so three of us will be squashed. | small orange cloth shelter on green grass beside a mountain lake
+i Tent sizes are optimistic: a "three-man tent" really fits two people and their bags.
+c a two-man tent; put up a tent; take down a tent; sleep in a tent; crawl into the tent
+p IN a tent
+t A big wedding "tent" in Pakistan is a "marquee" in Britain; "tent" makes people think of camping.
+a Have you ever slept in a tent? How was it?
+
+# campsite | /ˈkæmp.saɪt/ | KAMP-syt | B1
+= noun | L | place for tents | A place where you can put up tents, usually with toilets and water. | کیمپنگ کی جگہ | The campsite has hot showers and a little shop. | grassy field by a river with rows of colourful tents and cars
+i People judge a campsite by two things: the toilets and the noise after eleven at night.
+c a quiet campsite; book a campsite; stay at a campsite; a campsite by the lake
+p AT / ON a campsite
+t "Camping" is the activity, not the place: "We stayed in a camping" → "We stayed at a campsite".
+a What does a campsite need for you to be happy there?
+s campground = the American word
+
+# pitch a tent | /ˌpɪtʃ ə ˈtent/ | pich uh TENT | B1
+= verb | L | set up a tent | To put a tent up, ready to sleep in. | خیمہ لگانا | We pitched our tent under a tree, which was a mistake. | two friends pushing poles through a tent on a windy hillside
+i Doing it in the dark, in the rain, is the classic test of a friendship. "Put up a tent" is just as common in speech.
+c pitch a tent by the river; pitch your tent; help pitch a tent; find somewhere to pitch a tent
+p pitch a tent ON/BY + place
+t "Fix the tent" sounds like repairing it → "put up the tent" or "pitch the tent".
+a Explain step by step how to pitch a tent.
+o take down a tent
+
+# tent peg | /ˈtent ˌpeɡ/ | TENT peg | B2
+= noun | L | pin that holds a tent down | A metal or wooden pin pushed into the ground to hold a tent in place. | خیمے کی کھونٹی | We'd forgotten the tent pegs, so we used stones. | hand knocking a metal pin into grass beside a tent rope
+i The small thing everyone forgets. In Pakistan, "tent pegging" is also a famous sport on horseback.
+c hammer in a tent peg; a bent tent peg; pull out the tent pegs; a bag of tent pegs
+p hammer/push IN a tent peg
+t The word is "peg", not "nail": "tent nails" → "tent pegs".
+a What could you use if you lost your tent pegs?
+
+# sleeping bag | /ˈsliː.pɪŋ ˌbæɡ/ | SLEE-ping bag | A2
+= noun | L | warm bag you sleep in | A warm, closed bag that you sleep inside when camping. | سلیپنگ بیگ | Zip up your sleeping bag; it's going to be cold. | person tucked up to the chin in a padded blue bag inside a tent
+i Friends staying over are often told "Bring a sleeping bag", which means they will sleep on the floor.
+c a warm sleeping bag; get into your sleeping bag; roll up a sleeping bag; a three-season sleeping bag
+p IN a sleeping bag; get INTO a sleeping bag
+t Say all of it: "sleeping" alone is not the thing. "I took my sleeping" → "I took my sleeping bag".
+a Could you sleep well in a sleeping bag on the floor?
+
+# camping mat | /ˈkæm.pɪŋ ˌmæt/ | KAM-ping mat | B2
+= noun | L | thin mat under a sleeping bag | A thin mat that you put under a sleeping bag to keep off the cold ground. | زمین پر بچھانے کا گدا، میٹ | Without a camping mat, the cold comes up through the ground. | rolled foam mat tied to the bottom of a large rucksack
+i Beginners buy a good sleeping bag and forget the mat, then freeze. Bringing a spare for a friend makes you a hero.
+c a foam camping mat; roll out a camping mat; an inflatable camping mat
+p sleep ON a camping mat
+t It is not a "prayer mat" or "carpet": say "camping mat" or "roll mat" in a shop.
+a What do you need to sleep comfortably outdoors?
+
+# torch | /tɔːtʃ/ | TORCH | A2
+= noun | L | light you carry | A small electric light that you hold in your hand. | ٹارچ | Shine the torch over here; I've dropped the keys. | person in a dark forest holding a bright light in one hand
+= noun | L | burning stick for light | A long stick with fire at the end, carried for light or at ceremonies. | مشعل | They carried burning torches through the village. | line of people walking at night holding flaming wooden sticks
+i A phone has replaced it, until the battery dies. A "head torch" leaves both hands free and makes everyone look silly.
+c shine a torch; turn on the torch; a head torch; the torch on my phone; the Olympic torch
+p shine a torch ON/AT something
+t In America a "torch" is only the burning kind; the electric one is a "flashlight".
+a When did you last need a torch?
+s flashlight = the American word
+l When the electric torch died, we made a torch from a dry branch.
+
+# camping stove | /ˈkæm.pɪŋ ˌstəʊv/ | KAM-ping stohv | B1
+= noun | L | small cooker for outdoors | A small gas cooker that you carry for cooking outdoors. | چھوٹا گیس چولہا | We made tea on a camping stove at the top. | small gas burner heating a metal pot on flat rocks
+i Never light one inside a tent: the gas it gives off kills campers every year. Tea made on one tastes better than any other.
+c light the camping stove; cook on a camping stove; a gas camping stove; a tiny camping stove
+p cook ON a camping stove
+t The Urdu "chulha" is a "stove" outdoors and usually a "cooker" or "hob" in a British kitchen.
+a What simple meal could you cook on a camping stove?
+
+# campfire | /ˈkæmp.faɪə/ | KAMP-fyr | B1
+= noun | L | outdoor fire at a camp | A fire made outdoors by people who are camping. | الاؤ، کیمپ کی آگ | We told ghost stories round the campfire. | friends wrapped in blankets sitting round a glowing fire at night
+i It brings to mind songs, stories and burnt food. "Kumbaya" jokes come from there: being too sweet and friendly.
+c sit round the campfire; light a campfire; put out the campfire; campfire stories
+p sit ROUND a campfire
+t In Pakistan a hotel event with music is called a "bonfire". In Britain a "bonfire" is any big fire, especially on 5 November.
+a What do people talk about round a campfire?
+
+# firewood | /ˈfaɪə.wʊd/ | FYR-wuud | B1
+= noun | L | wood for burning | Pieces of wood collected or cut for making a fire. | جلانے کی لکڑی | Can you two go and collect some firewood? | man carrying an armful of dry branches through a forest
+i In many parks you may not collect it and must buy a bag. Ask first, because fallen wood is home to insects.
+c collect firewood; dry firewood; a pile of firewood; chop firewood
+p uncountable: some firewood, a bag of firewood
+t "Firewoods" → "firewood" or "pieces of firewood".
+a How would you start a fire with damp firewood?
+
+# match | /mætʃ/ | MACH | A2
+= noun | L | small stick that makes fire | A small wooden stick that makes a flame when you rub it. | ماچس کی تیلی، دیا سلائی | Have you got a match? The lighter's not working. | fingers holding a small burning wooden stick in the dark
+= verb | L | look good or be the same together | To be the same colour or type as something else, or to go well with it. | میل کھانا، ملتا جلتا ہونا | His jacket matches the tent perfectly. | man in a green jacket standing beside a tent of the same green
+i "A box of matches" is on every camper's list, kept in a plastic bag. "They're a good match" is about a couple who suit each other.
+c a box of matches; strike a match; light a match; damp matches; match the colour
+p strike a match; match something (no "with" needed)
+t "Machis" is the box as well in Urdu: "Give me a matchbox" is fine for the box, "a match" is one stick.
+a What else could you use to light a fire without matches?
+l I struck a match to see whether my socks matched.
+
+# penknife | /ˈpen.naɪf/ | PEN-nyf | B2
+= noun | L | small folding pocket knife | A small knife with blades that fold into the handle. | جیبی چاقو | He opened the tin with his penknife. | hand holding a small red folding knife with several tools open
+i Handy in the hills, a problem in cities: rules about carrying knives are strict in Britain, and airport security will take it.
+c a small penknife; open a penknife; carry a penknife; a Swiss Army penknife
+p cut something WITH a penknife
+t The K is silent: PEN-nyf. Never put it in your hand luggage.
+a What would you use a penknife for on a trip?
+h It was first used for cutting feather pens: a knife for pens.
+
+# rope | /rəʊp/ | ROHP | B1
+= noun | L | strong thick string | Very strong, thick string used for tying, pulling or climbing. | رسی | Tie the rope to that tree and hang the food up. | thick coiled climbing cord lying on a rock beside metal clips
+i "Learn the ropes" means learn how a job works. "I'm at the end of my rope" (American) means I have no patience left.
+c tie a rope; a climbing rope; a length of rope; pull on the rope; learn the ropes
+p tie something WITH a rope; a piece of rope
+t For thin cord round a parcel say "string", not "rope".
+a Name four uses for a rope on a camping trip.
+s string = thin, for parcels; cord = medium, often for clothes or curtains
+
+# insect repellent | /ˈɪn.sekt rɪˌpel.ənt/ | IN-sekt ri-pel-unt | B2
+= noun | L | spray that keeps insects away | A spray or cream you put on your skin to keep insects away. | مچھر بھگانے والا لوشن یا اسپرے | Put some insect repellent on your ankles too. | woman spraying her bare arm outdoors at sunset near a lake
+i Offering yours to people nearby is a small kindness that starts conversations. In Scotland you need it for "midges", tiny biting flies.
+c put on insect repellent; spray insect repellent; a bottle of insect repellent; strong insect repellent
+p uncountable: some insect repellent
+t "Mospel" is a Pakistani brand name: abroad say "insect repellent" or "mosquito spray".
+a How do you keep mosquitoes away at home and outdoors?
+
+# rucksack | /ˈrʌk.sæk/ | RUK-sak | B1
+= noun | L | large bag on your back | A bag that you carry on your back, especially for walking. | بیک پیک، پٹھو بیگ | My rucksack weighs fifteen kilos and hates me. | hiker with a huge blue bag on their back walking uphill
+i In Britain "rucksack" suggests hills and mud. "Backpack" is spreading and is the American word.
+c a heavy rucksack; pack a rucksack; put on your rucksack; carry a rucksack
+p IN my rucksack; a rucksack ON my back
+t "Bag pack" → "backpack" or "rucksack".
+a What are the ten things you would put in a rucksack for two days?
+s backpack = the same thing, the more international word
+
+# water bottle | /ˈwɔː.tə ˌbɒt.əl/ | WOR-tuh bot-ul | A2
+= noun | L | bottle for carrying water | A strong bottle that you carry and fill with water. | پانی کی بوتل | Fill your water bottle here; there's nothing further up. | hand filling a metal bottle from a mountain stream
+i Carrying your own is now a sign of caring about plastic. Cafés in Britain will usually fill it for free if you ask nicely.
+c fill a water bottle; a reusable water bottle; carry a water bottle; a metal water bottle
+p fill (up) your water bottle
+t "Water bottle" is for carrying; a "bottle of water" is one you buy. A "hot-water bottle" warms your bed.
+a How much water should a person carry on a hot day's walk?
+
+# waterproof | /ˈwɔː.tə.pruːf/ | WOR-tuh-proof | B1
+= adjective | L | keeping water out | Not letting water through. | واٹر پروف، جس میں پانی نہ جائے | Are those boots really waterproof? | raindrops rolling off the sleeve of a bright yellow jacket
+= noun | L | rain jacket or trousers | A jacket or trousers that keep the rain out. | برساتی | Put your waterproofs on; here comes the rain. | two hikers in bright rain jackets walking through heavy rain
+i Britons trust the word less than the shop does. "Showerproof" means it survives five minutes only.
+c a waterproof jacket; waterproof boots; completely waterproof; put on your waterproofs
+p a waterproof + noun; waterproofs (plural) for clothes
+t "Water proofed" → "waterproof". One word, stress on WOR.
+a What do you own that is waterproof?
+l My waterproof was not very waterproof after an hour of rain.
+
+# walking boots | /ˈwɔː.kɪŋ ˌbuːts/ | WOR-king boots | B1
+= noun | L | strong boots for hills | Strong boots that protect your feet and ankles on rough ground. | پہاڑوں پر چلنے والے جوتے | Never wear new walking boots on a long hike. | muddy brown leather boots standing on a rock with mountain view
+i "Have you got proper boots?" is what experienced walkers ask first. Turning up in fashion trainers makes them worry about you.
+c a pair of walking boots; muddy walking boots; lace up your walking boots; break in walking boots
+p a pair of walking boots; plural
+t "Joggers" in Pakistan are sports shoes; in Britain "joggers" are soft trousers. For hills say "walking boots".
+a What can go wrong if you walk in the wrong shoes?
+s hiking boots = the American term, understood everywhere
+
+# hike | /haɪk/ | HYK | B1
+= noun | L | long walk in the country | A long walk in the countryside or mountains. | پہاڑوں یا جنگل میں لمبی پیدل سیر | It's a four-hour hike to the lake. | group walking in single file along a grassy mountain path
+= verb | L | walk far in the country | To go for a long walk in the countryside. | لمبی پیدل سیر کرنا | We hiked up to the meadow before breakfast. | two women with poles climbing a green slope at sunrise
+= noun | F | big rise in price | A large, sudden rise in a price or cost. | قیمتوں میں اچانک بڑا اضافہ | Another fuel price hike means fewer trips this year. | worried driver looking at a pump while filling a small car
+i "Go for a hike" is healthy fun; "take a hike!" is rude American slang for "go away".
+c go on a hike; a long hike; hike up a mountain; a price hike; go hiking
+p go ON/FOR a hike; go hiking; hike UP/THROUGH
+t "Hicking" → "hiking" (one K, long I). "I did hiking" → "I went hiking".
+a Describe a hike you have done or would like to do.
+l After the price hike in bus fares, we hiked to the village.
+
+# trail | /treɪl/ | TRAYL | B1
+= noun | L | path through the wild | A path through the countryside or mountains, often marked for walkers. | پگڈنڈی، راستہ | The trail gets steep after the bridge. | narrow dirt path winding through a sunny pine forest
+= noun | F | marks left behind | A line of marks or signs that shows where someone or something has been. | نشانات، پیچھے چھوڑا ہوا سراغ | The kids left a trail of mud through the house. | muddy footprints leading across a clean kitchen floor
+i A trail may be days long. "Follow the trail" also belongs to detective stories, where it "goes cold" when there are no more clues.
+c follow the trail; a hiking trail; a well-marked trail; leave a trail; a trail of crumbs
+p ON the trail; follow the trail TO + place
+t "Trail" (path) and "trial" (TRY-ul, a court case or test) are often mixed up in spelling.
+a Would you follow a trail alone? Why or why not?
+l A trail of biscuit crumbs showed that my brother had taken the lake trail.
+
+# footpath | /ˈfʊt.pɑːθ/ | FUUT-pahth | B1
+= noun | L | country path for walkers | A path for people on foot, especially across fields. | پیدل چلنے کا راستہ | The footpath goes right through a farmer's field. | narrow path crossing a green field towards a wooden gate
+i In Britain a "public footpath" gives you the legal right to cross private land, as long as you stay on it and close the gates.
+c a public footpath; follow the footpath; a footpath across the fields; keep to the footpath
+p ON the footpath; a footpath TO/ACROSS + place
+t In Pakistan and Australia "footpath" is the side of a street; in Britain that is the "pavement".
+a Is there a place near you where you can walk away from cars?
+s pavement = the raised part beside a street
+
+# trek | /trek/ | TREK | B2
+= noun | L | long hard journey on foot | A long, difficult walk, often over several days. | کئی دنوں کا مشکل پیدل سفر | The trek to K2 base camp takes about two weeks. | line of hikers crossing a huge snowy valley between high peaks
+= noun | F | annoyingly long walk | A walk that feels too long. | تھکا دینے والا لمبا راستہ | It's a bit of a trek from the car park. | tired woman with shopping bags walking across a very big car park
+i Real trekkers mean days in the mountains; everyone else uses it to complain about ten minutes on foot.
+c go on a trek; a three-day trek; a trek through the mountains; a bit of a trek; go trekking
+p a trek TO/THROUGH + place; go trekking
+t "Track" (TRAK) is a path or railway line; "trek" is the journey. "I did a track to Fairy Meadows" → "a trek".
+a Would you spend two weeks on a trek without a shower?
+l After a five-day trek, even the trek to the hotel lift felt long.
+
+# set off | /ˌset ˈɒf/ | set OFF | B1
+= verb | L | start a journey | To begin a journey. | روانہ ہونا، نکل پڑنا | We set off at five to beat the heat. | hikers with rucksacks leaving a village at sunrise
+= verb | L | make an alarm or bomb start | To make something such as an alarm start by accident or on purpose. | چلا دینا، بجا دینا | The campfire smoke set off the hut's fire alarm. | person waving a towel at a ceiling alarm in a smoky room
+i More active than "leave": it gives a feeling of a journey ahead. "What time are we setting off?" is the key question the night before.
+c set off early; set off for the summit; set off on a journey; set off an alarm
+p set off FOR + place; set something off
+t "We set off to go to Murree" → "We set off for Murree". The past is also "set", never "setted".
+a What time do you like to set off on a long journey?
+o arrive
+l As we set off, Ali set off the car alarm and woke the whole campsite.
+
+# climb | /klaɪm/ | KLYM | A2
+= verb | L | go up something high | To go up a mountain, tree, stairs or wall. | چڑھنا | It took us six hours to climb to the top. | climber in a helmet pulling up a steep rock face
+= noun | L | way or act of going up | A journey up a hill or mountain. | چڑھائی | It's a tough climb, but there's tea at the top. | hikers bent forward walking up a very steep path
+= verb | F | rise in number | Of prices or numbers: to go up steadily. | بڑھنا | Temperatures will climb to forty by Friday. | man wiping sweat from his face under a hot midday sun
+i You can climb with hands or just with your feet. "Climbing" as a hobby means ropes and rock, not walking uphill.
+c climb a mountain; climb the stairs; go climbing; a steep climb; prices are climbing
+p climb (up) something; climb OVER a wall
+t The B is silent: KLYM. "Climb on the mountain" → "climb the mountain".
+a What is the highest place you have climbed to?
+o go down
+l As the sun climbed, the climb got harder, but we climbed on.
+
+# summit | /ˈsʌm.ɪt/ | SUM-it | B2
+= noun | L | top of a mountain | The very top of a mountain. | چوٹی | We had ten minutes on the summit before the clouds came. | climber raising both arms on a snowy mountain top
+= noun | F | meeting of leaders | An important meeting between leaders of countries. | سربراہی اجلاس | The two presidents met at a climate summit. | leaders shaking hands at a long table with flags behind them
+i Climbers say reaching the summit is only halfway, because most accidents happen on the way down.
+c reach the summit; the summit of Nanga Parbat; on the summit; a climate summit
+p ON/AT the summit; the summit OF + mountain
+t For a hill, "the top" is enough; "summit" is for real mountains. "Submit" (give in a form) is a different word.
+a How do you think people feel when they reach a summit?
+s peak = the pointed top, or the whole mountain
+l The leaders held their summit in a hotel below the summit.
+
+# compass | /ˈkʌm.pəs/ | KUM-puss | B2
+= noun | L | tool that shows north | A small instrument with a needle that always points north. | قطب نما، کمپاس | My phone died, but luckily Sara had a compass. | open palm holding a small round instrument with a red needle
+i Being able to use one earns respect among walkers. A "moral compass" is your inner sense of right and wrong.
+c use a compass; read a compass; a map and compass; a moral compass
+p use a compass TO + verb
+t The first part is KUM, not "kom". In maths, the tool for circles is "a pair of compasses" in Britain.
+a Could you find north without a phone or a compass? How?
+
+# altitude sickness | /ˈæl.tɪ.tjuːd ˌsɪk.nəs/ | AL-ti-tyood sik-nuss | B2
+= noun | L | illness from high places | An illness caused by too little oxygen high in the mountains. | بلندی کی وجہ سے ہونے والی طبیعت کی خرابی | He got altitude sickness and had to go back down. | hiker sitting on a rock holding their head near a snowy pass
+i Fitness does not protect you, so there is no shame in it. The only sure cure is to go down, and good friends go with you.
+c get altitude sickness; suffer from altitude sickness; signs of altitude sickness; mild altitude sickness
+p get/have altitude sickness (no "an")
+t "Height problem" may mean fear of heights. For illness say "altitude sickness".
+a Your friend has a headache at 4,000 metres and wants to continue. What do you say?
+
+# landslide | /ˈlænd.slaɪd/ | LAND-slyd | B2
+= noun | L | rocks and earth falling down | A large amount of rock and earth falling down a slope. | تودہ گرنا، لینڈ سلائیڈ | A landslide has blocked the road to Naran. | mountain road covered by a huge heap of mud and rocks
+= noun | F | huge election win | An election result in which one side wins by a very large number of votes. | بھاری اکثریت سے جیت | The party won by a landslide. | cheering crowd waving flags in a city square at night
+i In the northern areas "Is the road open?" really means "Has there been a landslide?". Always leave a spare day in your plan.
+c a landslide blocks the road; cause a landslide; clear a landslide; win by a landslide
+p win BY a landslide
+t "Land sliding happened" → "There was a landslide".
+a What would you do if a landslide blocked your road home for two days?
+l The minister who won by a landslide visited the village hit by the landslide.
+
+# outdoorsy | /ˌaʊtˈdɔː.zi/ | owt-DOR-zee | B2 | informal | positive
+= adjective | L | loving outdoor activities | Liking to spend time outdoors, walking, camping and so on. | کھلی فضا کا شوقین | I'm not very outdoorsy; I like a hot shower. | laughing young woman in muddy boots eating lunch on a hill
+i Common on dating profiles and in small talk. "I'm not really outdoorsy" is a friendly way to refuse a camping invitation.
+c an outdoorsy person; not very outdoorsy; the outdoorsy type; an outdoorsy family
+p be outdoorsy; the outdoorsy type
+t "I am an outdoor person" may sound like you sleep outside. "I'm quite outdoorsy" is natural.
+a Would your friends call you outdoorsy? Why?
+
+# rough it | /ˈrʌf ɪt/ | RUF it | B2 | informal | neutral
+= verb | F | live without comforts for a time | To live for a short time without the usual comforts. | بغیر سہولتوں کے گزارا کرنا | No showers, no beds: we're really roughing it. | campers washing pans in a cold stream beside a tiny tent
+i Usually proud and joking. A person with a hot tub and wifi who says "we're roughing it" is being funny.
+c rough it for a week; don't mind roughing it; rough it in a tent; have to rough it
+p rough it (always with "it")
+t "We roughed in the mountains" → "We roughed it in the mountains".
+a For how many days could you rough it, and what would you miss first?
+
+# stargazing | /ˈstɑːˌɡeɪ.zɪŋ/ | STAH-gay-zing | B2 | neutral | positive
+= noun | L | looking at the stars | The activity of looking at the stars at night. | تارے دیکھنا، ستارہ بینی | The desert is perfect for stargazing. | two people lying on a blanket under a sky full of stars
+i Romantic and peaceful. "Stop stargazing!" can also tell a dreamer to pay attention.
+c go stargazing; perfect for stargazing; a night of stargazing; a stargazing trip
+p go stargazing (no "for")
+t "Go for star watching" → "go stargazing".
+a Where near you is it dark enough to go stargazing?
+
+# Where can we put up our tent? | | | A2
+= phrase | L | ask for your place on a campsite | You ask where you are allowed to set up your tent. | ہم اپنا خیمہ کہاں لگا سکتے ہیں؟ | "Where can we put up our tent?" "Anywhere past those trees, but not too close to the river."
+i Always ask, even in an empty field; the land belongs to someone. A smiling request to a farmer often gets a yes and fresh milk.
+c Can we camp here?; Is this spot taken?; Where are the toilets?; How much is it per night?
+p put up something / put something up
+t "Where we can fix our tent?" → "Where can we put up our tent?"
+a You see a perfect field and a farmer. Ask for permission to camp.
+
+# How long does the walk take? | | | A2
+= phrase | L | ask the length of a walk | You want to know how many hours the route needs. | اس پیدل سفر میں کتنا وقت لگتا ہے؟ | "How long does the walk take?" "Three hours up, two down, if you're fairly fit."
+i Locals in the mountains are faster than you: add half as much again to whatever they say.
+c Is it hard?; Is it very steep?; Can children manage it?; When does it get dark?
+p How long does + noun + take?
+t "It is of three hours" → "It takes three hours".
+a Explain a walk you know: how long it takes and how hard it is.
+
+# Is the path well marked? | | | B1
+= phrase | L | ask if the route is clear | You ask if there are enough signs to follow the way. | کیا راستے پر نشانات واضح ہیں؟ | "Is the path well marked?" "Mostly. Follow the red dots on the rocks."
+i The answer "mostly" means you should take a map. It is wise, not cowardly, to ask.
+c Will we need a guide?; Is it easy to get lost?; Follow the red dots.; Stay on the main path.
+p well marked = clearly shown
+t "Is the way having signs?" → "Is the path well marked?"
+a Give a walker directions for a path you know well.
+
+# Can we light a fire here? | | | B1
+= phrase | L | ask if fires are allowed | You ask permission to make a campfire. | کیا ہم یہاں آگ جلا سکتے ہیں؟ | "Can we light a fire here?" "Not in summer, sorry. Everything's too dry."
+i A no is serious: one spark can burn a forest. Say "Of course, no problem" and use your stove.
+c Are fires allowed?; Is there any firewood?; Make sure it's completely out.; Only in the fire pit.
+p light a fire (not "burn a fire")
+t "Can we burn the fire?" → "Can we light a fire?"
+a Your friends want to light a fire where it is banned. Persuade them not to.
+
+# Is the water safe to drink? | | | A2
+= phrase | L | ask about drinking water | You ask if the water will make you ill. | کیا یہ پانی پینے کے لیے محفوظ ہے؟ | "Is the water safe to drink?" "I'd boil it first, to be on the safe side."
+i "I'd boil it" is polite advice: it means "you should boil it". "To be on the safe side" means just in case.
+c I'd boil it first.; Is there a tap?; Better not.; To be on the safe side.
+p safe TO + verb; I'd + verb = polite advice
+t "Is this water drinkable?" is correct but less natural. "Sweet water" in Urdu is "fresh water" in English.
+a A visitor asks if they can drink the water in your city. What do you say?
+
+# I need a breather. | | | B2 | informal | neutral
+= phrase | L | ask to stop and rest | You say you must stop for a moment to get your breath back. | مجھے ذرا سانس لینے دو | "Hang on, I need a breather." "Same here. Let's sit on that rock."
+i Friendly and without shame. Good walkers go at the speed of the slowest person, so say it before you are exhausted.
+c Can we stop for a minute?; Hang on a sec.; You go ahead.; I'm out of puff.
+p need/take/have a breather
+t "I am breathing" is not a request to stop. "Let me take my breath" → "Let me get my breath back".
+a You are walking uphill with fitter friends. What do you say, and how do you make them laugh?
+
+# We'd better head back before dark. | | | B1
+= phrase | L | suggest returning in time | You say it is wise to start going back while there is still light. | اندھیرا ہونے سے پہلے واپس چلنا چاہیے | "We'd better head back before dark." "Just one more photo, then I'm coming."
+i "We'd better" carries a gentle warning: if we do not, there will be trouble. It is stronger than "Shall we go?".
+c It's getting late.; We're losing the light.; Let's turn back.; Come on, let's make a move.
+p had better + verb (no "to"); head back TO + place
+t "We better to go back" → "We'd better go back".
+a The weather is changing and your friends want to continue. Convince them.
+
+# Keep to the path, please. | | | B1
+= phrase | L | stay on the marked way | Someone tells you not to walk off the path. | براہِ کرم راستے پر ہی رہیں | "Keep to the path, please. There are birds nesting in the grass." "Oh, sorry, we didn't know."
+i Often there is a good reason: nests, crops, soft ground. Reply with "Sorry" and step back; no discussion needed.
+c Please close the gate.; Dogs on leads, please.; Mind the nettles.; Don't go near the edge.
+p keep TO something = not leave it
+t "Keep on the path" also works, but "keep the path" does not.
+a Give three rules to children before a walk in the hills.
+
+# Take your rubbish home with you. | | | A2
+= phrase | L | do not leave litter | A reminder to carry away everything you brought. | اپنا کوڑا اپنے ساتھ واپس لے جائیں | "Is there a bin anywhere?" "No, you have to take your rubbish home with you."
+i In the British countryside there are often no bins on purpose. Leaving even orange peel gets you hard looks.
+c Leave no trace.; Have you got a spare bag?; Don't leave anything behind.; Is that yours?
+p take something home (no "to home")
+t "Throw it here only" is the worst answer. "Take to home" → "take home".
+a How would you politely ask strangers to pick up their litter?
+
+# Did you hear that? | | | A2 | informal | neutral
+= phrase | L | ask about a strange noise | You ask in a low voice if others noticed a sound. | کیا تم نے وہ آواز سنی؟ | "Did you hear that?" "It's only the wind. Go back to sleep."
+i The most famous line in any tent at two in the morning. The answer is always "It's only a fox".
+c What was that?; It's probably just a fox.; There's something outside.; Go and have a look!
+p hear = notice a sound; listen = pay attention to it
+t "Did you listen that?" → "Did you hear that?"
+a You are in a tent and hear footsteps. Act out the conversation.

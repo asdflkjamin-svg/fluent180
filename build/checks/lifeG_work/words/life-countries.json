@@ -1,0 +1,1429 @@
+[
+ {
+  "id": "lf-countries-country",
+  "word": "country",
+  "ipa": "/ˈkʌn.tri/",
+  "say": "KUN-tree",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "land with its own government",
+    "def": "An area of land that has its own government.",
+    "ur": "ملک",
+    "ex": "Which country would you most like to live in?",
+    "photo": "child pointing at a colourful world globe on a table"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "land outside towns",
+    "def": "Land away from towns, with fields and villages.",
+    "ur": "دیہات، دیہی علاقہ",
+    "ex": "They sold the flat and moved to the country.",
+    "photo": "farmhouse among green fields under a wide blue sky"
+   }
+  ],
+  "implied": "\"In my country...\" is a natural way to begin a comparison. Used in every sentence, it can sound like a lecture.",
+  "colls": [
+   "a foreign country",
+   "in my country",
+   "leave the country",
+   "all over the country",
+   "a house in the country"
+  ],
+  "pattern": "IN a country; in THE country = outside the city",
+  "trap": "\"Out of country\" → \"abroad\" or \"out of the country\". \"My native country is Pakistan\" → \"I'm from Pakistan\".",
+  "ask": "What do people often get wrong about your country?",
+  "syn": [],
+  "opp": [],
+  "link": "In a country as crowded as ours, a house in the country is a dream."
+ },
+ {
+  "id": "lf-countries-nation",
+  "word": "nation",
+  "ipa": "/ˈneɪ.ʃən/",
+  "say": "NAY-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people of one country",
+    "def": "A country, thought of as its people with a shared history and government.",
+    "ur": "قوم",
+    "ex": "The whole nation stopped to watch the final.",
+    "photo": "huge crowd waving flags and cheering together in a city square"
+   }
+  ],
+  "implied": "It has more feeling than \"country\": you find it in speeches, anthems and sports reports, less in small talk.",
+  "colls": [
+   "the whole nation",
+   "a proud nation",
+   "a nation of tea drinkers",
+   "the United Nations",
+   "address the nation"
+  ],
+  "pattern": "a nation OF + people",
+  "trap": "\"I belong to Pakistani nation\" → \"I'm Pakistani\".",
+  "ask": "Finish the sentence and explain: \"We are a nation of...\"",
+  "syn": [
+   {
+    "w": "country",
+    "diff": "the everyday word, also for the land"
+   },
+   {
+    "w": "state",
+    "diff": "the formal political word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-continent",
+  "word": "continent",
+  "ipa": "/ˈkɒn.tɪ.nənt/",
+  "say": "KON-ti-nunt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one of the big land areas",
+    "def": "One of the large areas of land, such as Asia or Africa.",
+    "ur": "براعظم",
+    "ex": "I've been to three continents but never to Africa.",
+    "photo": "globe turned to show Africa and Europe in soft light"
+   }
+  ],
+  "implied": "\"The Continent\" with a capital C is an old British way of saying Europe without Britain; it tells you a lot about the British.",
+  "colls": [
+   "the African continent",
+   "on every continent",
+   "across the continent",
+   "a continental breakfast"
+  ],
+  "pattern": "ON a continent",
+  "trap": "Africa is a continent, not a country. \"South Asia\" is a region; \"the subcontinent\" is India, Pakistan and their neighbours.",
+  "ask": "Which continent do you know least about?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-capital",
+  "word": "capital",
+  "ipa": "/ˈkæp.ɪ.təl/",
+  "say": "KAP-i-tul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "main city of a country",
+    "def": "The city where a country's government is.",
+    "ur": "دارالحکومت",
+    "ex": "The capital of Australia is Canberra, not Sydney.",
+    "photo": "government buildings and wide avenues in a green planned city"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large letter",
+    "def": "A large letter such as A or B.",
+    "ur": "بڑا حرف",
+    "ex": "English nationalities start with a capital.",
+    "photo": "child writing large letters with a pencil in a notebook"
+   }
+  ],
+  "implied": "A favourite quiz subject. People love correcting you about Australia, Turkey and Brazil.",
+  "colls": [
+   "the capital of France",
+   "a capital city",
+   "in the capital",
+   "a capital letter",
+   "in capitals"
+  ],
+  "pattern": "the capital OF + country",
+  "trap": "\"Capitol\" is a government building in America, not a city. \"Capital of Pakistan is Islamabad\" → \"THE capital of Pakistan is Islamabad\".",
+  "ask": "Name the capitals of five countries you would like to visit.",
+  "syn": [],
+  "opp": [],
+  "link": "\"Paris\", like every capital, starts with a capital."
+ },
+ {
+  "id": "lf-countries-province",
+  "word": "province",
+  "ipa": "/ˈprɒv.ɪns/",
+  "say": "PROV-inss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large part of a country",
+    "def": "One of the large areas that some countries are divided into, with its own local government.",
+    "ur": "صوبہ",
+    "ex": "Multan is in the province of Punjab.",
+    "photo": "wide farmland with canals and villages seen from the air"
+   }
+  ],
+  "implied": "Pakistan and Canada have provinces, America has states and England has counties. Using the right one shows that you know the place.",
+  "colls": [
+   "the province of Sindh",
+   "in the province",
+   "a neighbouring province",
+   "the four provinces"
+  ],
+  "pattern": "the province OF + name; IN + name",
+  "trap": "\"My province is of Punjab\" → \"I'm from Punjab\" (no \"the\" in English).",
+  "ask": "Introduce your province to a foreigner in three sentences.",
+  "syn": [
+   {
+    "w": "state",
+    "diff": "in America, India and Australia"
+   },
+   {
+    "w": "county",
+    "diff": "in England and Ireland, smaller"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-region",
+  "word": "region",
+  "ipa": "/ˈriː.dʒən/",
+  "say": "REE-jun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "area with shared features",
+    "def": "A large area with something in common, such as weather, food or language.",
+    "ur": "علاقہ، خطہ",
+    "ex": "Each region has its own way of cooking rice.",
+    "photo": "terraced green rice fields and small villages in the hills"
+   }
+  ],
+  "implied": "It has no exact edges, so it is useful when borders are complicated: \"the region\" is a careful newsreader's word.",
+  "colls": [
+   "a mountain region",
+   "the northern region",
+   "a wine region",
+   "in this region",
+   "across the region"
+  ],
+  "pattern": "IN the region; a region OF + country",
+  "trap": "Do not confuse it with \"religion\" (ri-LIJ-un). Say REE-jun with two syllables.",
+  "ask": "What is special about the region you come from?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-north",
+  "word": "north",
+  "ipa": "/nɔːθ/",
+  "say": "NORTH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "direction or upper part",
+    "def": "The direction towards the top of most maps, or that part of a country.",
+    "ur": "شمال",
+    "ex": "It's much cooler in the north.",
+    "photo": "snowy mountain peaks and pine forest under a clear blue sky"
+   }
+  ],
+  "implied": "In England \"the North\" is an identity: friendly, plain-speaking and proud, people say. Every country has a north and south that joke about each other.",
+  "colls": [
+   "in the north",
+   "the north of England",
+   "north of the city",
+   "the north coast",
+   "head north"
+  ],
+  "pattern": "IN the north OF Pakistan (inside); north OF Lahore (outside)",
+  "trap": "\"Gilgit is in north side\" → \"Gilgit is in the north\". \"North of Punjab\" (outside it) and \"in the north of Punjab\" (inside it) are different.",
+  "ask": "What is different between the north and south of your country?",
+  "syn": [],
+  "opp": [
+   "south"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-nationality",
+  "word": "nationality",
+  "ipa": "/ˌnæʃ.ənˈæl.ə.ti/",
+  "say": "nash-uh-NAL-uh-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "which country you legally belong to",
+    "def": "The fact of legally belonging to a particular country.",
+    "ur": "قومیت، شہریت",
+    "ex": "Our class has people of twelve nationalities.",
+    "photo": "group of students from many countries laughing round a table"
+   }
+  ],
+  "implied": "A box on a form. In conversation, \"What's your nationality?\" sounds like an officer, so ask \"Where are you from?\".",
+  "colls": [
+   "British nationality",
+   "dual nationality",
+   "people of all nationalities",
+   "what nationality is she"
+  ],
+  "pattern": "nationality: British, Pakistani (adjective, no \"a\")",
+  "trap": "On a form, write \"Pakistani\", not \"Pakistan\". \"My nationality is Pakistan\" → \"I'm Pakistani\".",
+  "ask": "How many nationalities have you met? What did you learn from them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-pakistani",
+  "word": "Pakistani",
+  "ipa": "/ˌpɑː.kɪˈstɑː.ni/",
+  "say": "pah-ki-STAH-nee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "from Pakistan",
+    "def": "Coming from or connected with Pakistan.",
+    "ur": "پاکستانی",
+    "ex": "Have you ever had proper Pakistani food?",
+    "photo": "table full of biryani, kebabs, fresh naan and bowls of yoghurt"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person from Pakistan",
+    "def": "A person who comes from Pakistan.",
+    "ur": "پاکستانی شخص",
+    "ex": "There are three Pakistanis on my course.",
+    "photo": "three young friends in shalwar kameez laughing on a campus lawn"
+   }
+  ],
+  "implied": "Always use the full word. The shortened form is an ugly racist insult in Britain, even though in Pakistan people shorten things without thinking.",
+  "colls": [
+   "Pakistani food",
+   "a Pakistani family",
+   "British Pakistani",
+   "proud to be Pakistani"
+  ],
+  "pattern": "be Pakistani (adjective); a Pakistani (one person); capital P always",
+  "trap": "\"I am a Pakistan\" → \"I'm Pakistani\" or \"I'm from Pakistan\". Never shorten it abroad.",
+  "ask": "How would you describe Pakistani hospitality to somebody who has never been there?",
+  "syn": [],
+  "opp": [],
+  "link": "My Pakistani neighbours are the only Pakistanis in the village."
+ },
+ {
+  "id": "lf-countries-british",
+  "word": "British",
+  "ipa": "/ˈbrɪt.ɪʃ/",
+  "say": "BRIT-ish",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "from the United Kingdom",
+    "def": "Coming from or connected with England, Scotland, Wales or, for many, Northern Ireland.",
+    "ur": "برطانوی",
+    "ex": "Queueing is a very British thing to do.",
+    "photo": "people with umbrellas standing in a neat line at a bus stop"
+   }
+  ],
+  "implied": "Safer than \"English\" when you do not know. Calling a Scottish or Welsh person \"English\" really annoys them.",
+  "colls": [
+   "British people",
+   "British English",
+   "a British passport",
+   "very British",
+   "the British"
+  ],
+  "pattern": "be British; THE British = the people; a British person / a Brit (informal)",
+  "trap": "\"He is a British\" → \"He's British\". \"England\" is not the whole of Britain.",
+  "ask": "What do you think is the most British habit of all?",
+  "syn": [
+   {
+    "w": "English",
+    "diff": "only from England"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-the-uk",
+  "word": "the UK",
+  "ipa": "/ðə ˌjuːˈkeɪ/",
+  "say": "thuh yoo-KAY",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "England, Scotland, Wales and Northern Ireland",
+    "def": "The United Kingdom: England, Scotland, Wales and Northern Ireland together.",
+    "ur": "برطانیہ، یو کے",
+    "ex": "He's been living in the UK since 2015.",
+    "photo": "aerial view of green fields, white cliffs and grey sea"
+   }
+  ],
+  "implied": "\"The UK\" is the official, correct name. \"Britain\" sounds warmer, and \"England\" is only one part of it.",
+  "colls": [
+   "in the UK",
+   "move to the UK",
+   "a UK visa",
+   "across the UK",
+   "UK time"
+  ],
+  "pattern": "always THE: in the UK, to the UK",
+  "trap": "\"He lives in UK\" → \"He lives in the UK\". It is the same with the US, the UAE and the Netherlands.",
+  "ask": "Which part of the UK would you visit first and why?",
+  "syn": [
+   {
+    "w": "Great Britain",
+    "diff": "the big island: England, Scotland and Wales"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-the-states",
+  "word": "the States",
+  "ipa": "/ðə ˈsteɪts/",
+  "say": "thuh STAYTS",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the USA",
+    "def": "An informal name for the United States of America.",
+    "ur": "امریکہ",
+    "ex": "My cousin's studying in the States.",
+    "photo": "long straight highway through red desert under a huge sky"
+   }
+  ],
+  "implied": "Used mostly by people outside America. Some Latin Americans dislike \"America\" for one country, because the word also covers two continents.",
+  "colls": [
+   "in the States",
+   "go to the States",
+   "back in the States",
+   "from the States"
+  ],
+  "pattern": "IN / TO the States (always \"the\" and plural)",
+  "trap": "\"He is in States\" → \"He's in the States\". \"America\" takes no \"the\".",
+  "ask": "Would you rather live in the States, the UK or neither?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-dutch",
+  "word": "Dutch",
+  "ipa": "/dʌtʃ/",
+  "say": "DUCH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "from the Netherlands",
+    "def": "Coming from or connected with the Netherlands.",
+    "ur": "ہالینڈ کا، ولندیزی",
+    "ex": "My Dutch friend cycles everywhere, even in the rain.",
+    "photo": "row of bicycles beside a canal with tall narrow houses"
+   }
+  ],
+  "implied": "\"Go Dutch\" means that everybody pays for themselves, which can surprise people from cultures where the host pays for all.",
+  "colls": [
+   "Dutch people",
+   "a Dutch accent",
+   "speak Dutch",
+   "go Dutch"
+  ],
+  "pattern": "be Dutch; THE Dutch = the people; from THE Netherlands",
+  "trap": "\"Dutch\" is not \"Deutsch\" (German). \"Holland\" is really only a part of the Netherlands.",
+  "ask": "What do you think about friends going Dutch in a restaurant?",
+  "syn": [],
+  "opp": [],
+  "link": "My Dutch colleagues always go Dutch."
+ },
+ {
+  "id": "lf-countries-arabic",
+  "word": "Arabic",
+  "ipa": "/ˈær.ə.bɪk/",
+  "say": "ARR-uh-bik",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the language",
+    "def": "The language of the Arab countries and of the Quran.",
+    "ur": "عربی زبان",
+    "ex": "I can read Arabic, but I don't understand much.",
+    "photo": "open page of flowing handwritten letters beside a reed pen"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "of the language",
+    "def": "Connected with the Arabic language.",
+    "ur": "عربی کا",
+    "ex": "Urdu has thousands of Arabic words.",
+    "photo": "brush painting curved black letters on cream paper"
+   }
+  ],
+  "implied": "Many Muslims can read it aloud without speaking it, which surprises Europeans and makes an interesting talking point.",
+  "colls": [
+   "speak Arabic",
+   "learn Arabic",
+   "an Arabic word",
+   "Arabic letters",
+   "Gulf Arabic"
+  ],
+  "pattern": "speak Arabic (no \"the\"); IN Arabic",
+  "trap": "Three words: \"Arab\" = people, \"Arabic\" = language, \"Arabian\" = old or geographical names. \"He is Arabic\" → \"He's an Arab\" or \"He's Arab\".",
+  "ask": "How many languages can you read, and how many can you really speak?",
+  "syn": [],
+  "opp": [],
+  "link": "The Arabic teacher wrote our names in Arabic."
+ },
+ {
+  "id": "lf-countries-the-gulf",
+  "word": "the Gulf",
+  "ipa": "/ðə ˈɡʌlf/",
+  "say": "thuh GULF",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "Arab states by the sea",
+    "def": "The countries around the Persian Gulf, such as the UAE, Qatar and Kuwait.",
+    "ur": "خلیجی ممالک",
+    "ex": "My uncle worked in the Gulf for twenty years.",
+    "photo": "glass towers beside a calm turquoise bay at sunset"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "big difference between groups (a gulf)",
+    "def": "A very big difference between two people or groups.",
+    "ur": "بہت بڑا فرق، خلیج",
+    "ex": "There's a huge gulf between rich and poor.",
+    "photo": "shiny tower block standing right behind small poor houses"
+   }
+  ],
+  "implied": "For many Pakistani families the word means a father far away and money sent home. In Britain it brings to mind oil and hotels.",
+  "colls": [
+   "work in the Gulf",
+   "the Gulf states",
+   "go to the Gulf",
+   "a gulf between",
+   "a widening gulf"
+  ],
+  "pattern": "IN the Gulf; a gulf BETWEEN A and B",
+  "trap": "\"He is in Gulf\" → \"He's in the Gulf\". The vowel is as in \"bus\".",
+  "ask": "How has work in the Gulf changed life in your area?",
+  "syn": [],
+  "opp": [],
+  "link": "After years in the Gulf, he felt a gulf between himself and his children."
+ },
+ {
+  "id": "lf-countries-the-middle-east",
+  "word": "the Middle East",
+  "ipa": "/ðə ˌmɪd.əl ˈiːst/",
+  "say": "thuh mid-ul EEST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "region of western Asia",
+    "def": "The area from Egypt to Iran, including the Arab countries.",
+    "ur": "مشرقِ وسطیٰ",
+    "ex": "She's lived all over the Middle East.",
+    "photo": "old stone city with domes and palm trees in warm light"
+   }
+  ],
+  "implied": "Pakistan is in South Asia, not the Middle East, but many foreigners mix them up. A friendly correction is enough.",
+  "colls": [
+   "in the Middle East",
+   "Middle Eastern food",
+   "news from the Middle East",
+   "travel round the Middle East"
+  ],
+  "pattern": "IN THE Middle East; adjective: Middle Eastern",
+  "trap": "\"Pakistan is in Middle East\" is a mistake of many foreigners; reply \"South Asia, actually\".",
+  "ask": "Explain to a foreigner where Pakistan is and who its neighbours are.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-population",
+  "word": "population",
+  "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+  "say": "pop-yuh-LAY-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "number of people in a place",
+    "def": "The number of people who live in a place.",
+    "ur": "آبادی",
+    "ex": "What's the population of Karachi now?",
+    "photo": "crowded market street seen from above with hundreds of people"
+   }
+  ],
+  "implied": "Exact numbers are always argued about, so people say \"around\" or \"over\". Good for reports and quizzes, stiff for gossip.",
+  "colls": [
+   "the population of Lahore",
+   "a population of ten million",
+   "population growth",
+   "a growing population",
+   "the local population"
+  ],
+  "pattern": "the population OF + place; have A population OF + number",
+  "trap": "\"Lahore has thirteen million populations\" → \"Lahore has a population of thirteen million\".",
+  "ask": "How has the population of your town changed in your lifetime?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-flag",
+  "word": "flag",
+  "ipa": "/flæɡ/",
+  "say": "FLAG",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cloth that stands for a country",
+    "def": "A piece of cloth with colours or a pattern that represents a country.",
+    "ur": "جھنڈا، پرچم",
+    "ex": "There are flags in every window on the fourteenth of August.",
+    "photo": "green and white cloth flying from a rooftop against blue sky"
+   }
+  ],
+  "implied": "Feelings vary. In Pakistan, America or Turkey people fly it proudly everywhere; many English people do so only for football.",
+  "colls": [
+   "the Pakistani flag",
+   "wave a flag",
+   "fly a flag",
+   "raise the flag",
+   "a flag on a pole"
+  ],
+  "pattern": "wave / raise / lower a flag",
+  "trap": "\"Flag hosting\" is a famous mistake → \"flag hoisting\", or simply \"raising the flag\".",
+  "ask": "What do the colours of your country's flag mean?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-independence",
+  "word": "independence",
+  "ipa": "/ˌɪn.dɪˈpen.dəns/",
+  "say": "in-di-PEN-duns",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "freedom from another country's rule",
+    "def": "The freedom of a country to govern itself.",
+    "ur": "آزادی",
+    "ex": "Pakistan gained independence in 1947.",
+    "photo": "families waving flags at night fireworks over a lit monument"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "ability to look after yourself",
+    "def": "The ability to live without needing help or money from others.",
+    "ur": "خود مختاری، خود انحصاری",
+    "ex": "Learning to drive gave me my independence.",
+    "photo": "smiling young woman alone at the wheel of a small car"
+   }
+  ],
+  "implied": "With British people the subject touches empire. Speak plainly and calmly; many know very little about 1947 and will want to hear.",
+  "colls": [
+   "gain independence",
+   "independence from Britain",
+   "Independence Day",
+   "lose your independence",
+   "financial independence"
+  ],
+  "pattern": "independence FROM + country/person",
+  "trap": "\"Independence of Britain\" → \"independence FROM Britain\". The adjective is \"independent\", with \"-ent\".",
+  "ask": "What did your family tell you about independence in 1947?",
+  "syn": [],
+  "opp": [],
+  "link": "The country's independence came in 1947, and my own came with my first salary."
+ },
+ {
+  "id": "lf-countries-time-zone",
+  "word": "time zone",
+  "ipa": "/ˈtaɪm ˌzəʊn/",
+  "say": "TYM zohn",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "area with the same clock time",
+    "def": "An area of the world where all the clocks show the same time.",
+    "ur": "ٹائم زون، وقت کا خطہ",
+    "ex": "We're in different time zones, so we talk at weekends.",
+    "photo": "row of round wall clocks each showing a different time"
+   }
+  ],
+  "implied": "Forgetting it is why aunties abroad ring at three in the morning. \"What time is it with you?\" is the polite first question.",
+  "colls": [
+   "a different time zone",
+   "change time zones",
+   "cross three time zones",
+   "in the same time zone"
+  ],
+  "pattern": "IN a time zone; five hours AHEAD OF / BEHIND + place",
+  "trap": "\"Pakistan is five hours more from London\" → \"Pakistan is five hours ahead of London\".",
+  "ask": "How do you keep in touch with people in other time zones?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-foreign",
+  "word": "foreign",
+  "ipa": "/ˈfɒr.ən/",
+  "say": "FORR-un",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "from another country",
+    "def": "From or connected with a country that is not your own.",
+    "ur": "غیر ملکی، بیرونی",
+    "ex": "I'd love to be good at a foreign language.",
+    "photo": "shelf of coins and banknotes from many different countries"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "strange, not familiar",
+    "def": "Strange or completely unknown to someone.",
+    "ur": "اجنبی، نامانوس",
+    "ex": "Getting up at five is a foreign idea to him.",
+    "photo": "sleepy man looking in confusion at a sunrise through the window"
+   }
+  ],
+  "implied": "Fine for languages, travel and money. For people it can feel cold; \"from abroad\" or \"international\" is friendlier.",
+  "colls": [
+   "a foreign language",
+   "foreign travel",
+   "foreign currency",
+   "a foreign country",
+   "foreign to me"
+  ],
+  "pattern": "a foreign + noun; be foreign TO somebody",
+  "trap": "\"He is in foreign\" and \"foreign return\" → \"He's abroad\" and \"He's back from abroad\".",
+  "ask": "Which foreign language would you like to learn next?",
+  "syn": [],
+  "opp": [],
+  "link": "In a foreign city even breakfast can feel foreign."
+ },
+ {
+  "id": "lf-countries-foreigner",
+  "word": "foreigner",
+  "ipa": "/ˈfɒr.ən.ə/",
+  "say": "FORR-un-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person from another country",
+    "def": "A person who comes from a different country.",
+    "ur": "غیر ملکی، پردیسی",
+    "ex": "As a foreigner, I had to register with the police.",
+    "photo": "tall blond visitor being greeted by curious children in a village"
+   }
+  ],
+  "implied": "Careful: calling someone \"a foreigner\" in English can mean \"you do not belong\". Say \"she's from Spain\" or \"people from abroad\" instead. Using it about yourself is fine.",
+  "colls": [
+   "feel like a foreigner",
+   "as a foreigner",
+   "a rich foreigner",
+   "treat foreigners well"
+  ],
+  "pattern": "a foreigner IN + country",
+  "trap": "In Pakistan \"foreigner\" is friendly curiosity; in Britain it can hurt. \"Are you a foreigner?\" → \"Are you from round here?\"",
+  "ask": "Have you ever felt like a foreigner? Where?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-overseas",
+  "word": "overseas",
+  "ipa": "/ˌəʊ.vəˈsiːz/",
+  "say": "oh-vuh-SEEZ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in or to a country across the sea",
+    "def": "In or to a country that is across the sea.",
+    "ur": "بیرونِ ملک، سمندر پار",
+    "ex": "She works overseas and comes home twice a year.",
+    "photo": "woman with suitcase waving at family through airport glass"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "from or for other countries",
+    "def": "Coming from or connected with countries across the sea.",
+    "ur": "بیرونی ملک کا",
+    "ex": "The university has hundreds of overseas students.",
+    "photo": "students of many backgrounds sitting on university steps"
+   }
+  ],
+  "implied": "\"Overseas Pakistanis\" is a set phrase at home. In Britain \"overseas student\" is a matter of fees: they pay far more.",
+  "colls": [
+   "work overseas",
+   "travel overseas",
+   "an overseas student",
+   "overseas Pakistanis",
+   "overseas trade"
+  ],
+  "pattern": "go/live/work overseas (no \"to\" or \"in\")",
+  "trap": "\"He went to overseas\" → \"He went overseas\".",
+  "ask": "What do overseas Pakistanis bring back when they visit?",
+  "syn": [
+   {
+    "w": "abroad",
+    "diff": "the everyday word, also for countries you reach by land"
+   }
+  ],
+  "opp": [],
+  "link": "After working overseas, he now helps overseas students."
+ },
+ {
+  "id": "lf-countries-expat",
+  "word": "expat",
+  "ipa": "/ˌekˈspæt/",
+  "say": "ek-SPAT",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person living in a foreign country",
+    "def": "A person who lives in a country that is not their own, often for work.",
+    "ur": "بیرونِ ملک مقیم فرد",
+    "ex": "The café is popular with British expats.",
+    "photo": "group of foreign friends drinking coffee at a sunny pavement café"
+   }
+  ],
+  "implied": "A loaded word: rich or white foreigners get called \"expats\" while others are \"immigrants\". Many people have noticed that this is unfair.",
+  "colls": [
+   "an expat community",
+   "a British expat",
+   "expat life",
+   "an expat in Dubai"
+  ],
+  "pattern": "an expat IN + country",
+  "trap": "It is not \"ex-patriot\" (someone who stopped loving their country). It comes from \"expatriate\".",
+  "ask": "Is there a difference between an expat and an immigrant? What do you think?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-first-language",
+  "word": "first language",
+  "ipa": "/ˌfɜːst ˈlæŋ.ɡwɪdʒ/",
+  "say": "furst LANG-gwij",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "language you learned as a child",
+    "def": "The language you learned first, at home as a child.",
+    "ur": "مادری زبان",
+    "ex": "Punjabi is my first language, but I went to school in Urdu.",
+    "photo": "mother talking softly to a small child on her lap"
+   }
+  ],
+  "implied": "Being asked it is normal curiosity. \"Mother tongue\" is a warmer, slightly old-fashioned way to say the same.",
+  "colls": [
+   "my first language",
+   "English is his first language",
+   "speak in your first language",
+   "a second language"
+  ],
+  "pattern": "my first language IS + language (no \"the\")",
+  "trap": "\"My mother language\" → \"my mother tongue\" or \"my first language\". \"National language\" is something else.",
+  "ask": "What is your first language, and when do you use it now?",
+  "syn": [
+   {
+    "w": "mother tongue",
+    "diff": "the same, more emotional"
+   },
+   {
+    "w": "native language",
+    "diff": "more technical"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-accent",
+  "word": "accent",
+  "ipa": "/ˈæk.sənt/",
+  "say": "AK-sunt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "way of pronouncing a language",
+    "def": "The way someone pronounces words, which shows where they come from.",
+    "ur": "لہجہ",
+    "ex": "I love your accent. Where's it from?",
+    "photo": "two people talking and laughing across a café table"
+   }
+  ],
+  "implied": "Everyone has one, including the King. \"You have an accent\" may hurt, but \"I love your accent\" is usually meant kindly.",
+  "colls": [
+   "a strong accent",
+   "a Scottish accent",
+   "a slight accent",
+   "lose your accent",
+   "put on an accent"
+  ],
+  "pattern": "speak WITH a + adjective + accent; have an accent",
+  "trap": "\"Accent\" is pronunciation only; \"dialect\" includes words and grammar. Clear speech matters more than a British accent.",
+  "ask": "Which English accent do you find easiest and hardest to understand?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-fluent",
+  "word": "fluent",
+  "ipa": "/ˈfluː.ənt/",
+  "say": "FLOO-unt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "speaking a language easily",
+    "def": "Able to speak a language easily and well, without long stops.",
+    "ur": "روانی سے بولنے والا",
+    "ex": "She's fluent in four languages.",
+    "photo": "confident woman chatting happily with people at an international event"
+   }
+  ],
+  "implied": "Fluent does not mean perfect. Many people wait for perfection before saying \"I'm fluent\", which is a pity in job interviews.",
+  "colls": [
+   "fluent in English",
+   "speak fluent Arabic",
+   "become fluent",
+   "almost fluent",
+   "fluent Spanish"
+  ],
+  "pattern": "fluent IN + language; speak fluent + language",
+  "trap": "\"I am fluent at English\" → \"I'm fluent IN English\". \"He speaks English fluent\" → \"fluently\".",
+  "ask": "What will you be able to do when you are really fluent in English?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-bilingual",
+  "word": "bilingual",
+  "ipa": "/baɪˈlɪŋ.ɡwəl/",
+  "say": "by-LING-gwul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "speaking two languages well",
+    "def": "Able to speak two languages equally well.",
+    "ur": "دو زبانیں بولنے والا",
+    "ex": "Their kids are bilingual in Urdu and English.",
+    "photo": "father and daughter reading two different books together on a sofa"
+   }
+  ],
+  "implied": "Most Pakistanis are bilingual or more and never mention it. In Britain it impresses employers, so put it on your CV.",
+  "colls": [
+   "a bilingual child",
+   "grow up bilingual",
+   "bilingual in Urdu and English",
+   "a bilingual dictionary"
+  ],
+  "pattern": "bilingual IN A and B; grow up bilingual",
+  "trap": "\"I know two languages\" is fine, but \"I'm bilingual\" is stronger. Three languages: \"trilingual\".",
+  "ask": "What are the advantages of growing up bilingual?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "bi- = two, as in bicycle; lingua = tongue."
+ },
+ {
+  "id": "lf-countries-hometown",
+  "word": "hometown",
+  "ipa": "/ˈhəʊm.taʊn/",
+  "say": "HOHM-town",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "town you come from",
+    "def": "The town or city where you were born or grew up.",
+    "ur": "آبائی شہر",
+    "ex": "I go back to my hometown every Eid.",
+    "photo": "busy small-town main street with shops, rickshaws and old trees"
+   }
+  ],
+  "implied": "The first topic of the IELTS speaking test, so have three fresh details ready, not \"It is very beautiful and people are very hospitable\".",
+  "colls": [
+   "my hometown",
+   "go back to your hometown",
+   "leave your hometown",
+   "in my hometown"
+  ],
+  "pattern": "IN my hometown; go back TO my hometown",
+  "trap": "\"My native town\" or \"my native place\" → \"my hometown\" or \"where I'm from\".",
+  "ask": "Describe your hometown with one smell, one sound and one place.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-culture",
+  "word": "culture",
+  "ipa": "/ˈkʌl.tʃə/",
+  "say": "KUL-chuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "way of life of a people",
+    "def": "The customs, beliefs, art and way of life of a group of people.",
+    "ur": "ثقافت، تہذیب",
+    "ex": "Food is a big part of our culture.",
+    "photo": "women in bright traditional clothes dancing and clapping at a wedding"
+   }
+  ],
+  "implied": "\"It's part of our culture\" explains a habit; it does not end every argument. \"Culture shock\" is the confusion you feel in a new country.",
+  "colls": [
+   "Pakistani culture",
+   "a different culture",
+   "culture shock",
+   "youth culture",
+   "respect other cultures"
+  ],
+  "pattern": "in our culture (no \"the\"); a culture OF + noun",
+  "trap": "\"Our culture is very cultural\" says nothing. Give an example: \"In our culture, guests eat first\".",
+  "ask": "What part of your culture would you like foreigners to see?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-stereotype",
+  "word": "stereotype",
+  "ipa": "/ˈster.i.ə.taɪp/",
+  "say": "STERR-ee-uh-typ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fixed simple idea about a group",
+    "def": "A fixed idea about a group of people that is often wrong or unfair.",
+    "ur": "گھسا پٹا عام تصور، دقیانوسی خیال",
+    "ex": "It's a stereotype that the British only drink tea.",
+    "photo": "man in a bowler hat drinking tea alone in heavy rain"
+   }
+  ],
+  "implied": "Even \"positive\" ones, like \"Asians are good at maths\", tire people. If you joke about one, begin with your own nation.",
+  "colls": [
+   "a common stereotype",
+   "fit the stereotype",
+   "challenge a stereotype",
+   "a national stereotype"
+  ],
+  "pattern": "a stereotype OF/ABOUT + group; the stereotype THAT ...",
+  "trap": "\"Stereo type person\" is not a phrase. A person \"fits the stereotype\" or not.",
+  "ask": "Which stereotype about Pakistanis would you like to destroy?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-where-are-you-from",
+  "word": "Where are you from?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone's country or town",
+    "def": "The normal question about a person's home country or town.",
+    "ur": "آپ کہاں سے ہیں؟",
+    "ex": "\"Where are you from?\" \"Pakistan. Lahore, actually. How about you?\""
+   }
+  ],
+  "implied": "To a visitor it is friendly. To a British person who is not white, \"But where are you really from?\" is insulting: it says they do not belong.",
+  "colls": [
+   "How about you?",
+   "Have you ever been there?",
+   "I'm from a little town near Multan.",
+   "Whereabouts is that?"
+  ],
+  "pattern": "be FROM + place",
+  "trap": "\"From where you are?\" → \"Where are you from?\" \"I belong to Lahore\" → \"I'm from Lahore\".",
+  "ask": "Answer in two sentences and send the question back.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-whereabouts-in-pakistan",
+  "word": "Whereabouts in Pakistan?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the exact place",
+    "def": "You ask which part of the country someone comes from.",
+    "ur": "پاکستان میں کس جگہ سے؟",
+    "ex": "\"I'm from Pakistan.\" \"Oh, nice! Whereabouts in Pakistan?\" \"Faisalabad. Do you know it?\""
+   }
+  ],
+  "implied": "\"Whereabouts\" is softer than \"where exactly?\" and shows real interest. They may only know the names from cricket or the news, so help them.",
+  "colls": [
+   "Near Lahore.",
+   "It's in the south.",
+   "You probably won't know it.",
+   "Is that near Karachi?"
+  ],
+  "pattern": "Whereabouts + in/is ...?",
+  "trap": "\"Which place of Pakistan?\" → \"Whereabouts in Pakistan?\"",
+  "ask": "Explain where your town is to someone who knows only Karachi.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-i-was-born-in-multan-but-i",
+  "word": "I was born in Multan but I grew up in Lahore.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell your story of places",
+    "def": "You explain your birthplace and where you spent your childhood.",
+    "ur": "میں ملتان میں پیدا ہوا مگر لاہور میں پلا بڑھا",
+    "ex": "\"So are you from Lahore?\" \"Sort of. I was born in Multan but I grew up in Lahore.\""
+   }
+  ],
+  "implied": "A neat answer when \"Where are you from?\" is complicated. \"Sort of\" shows there is a story without telling all of it.",
+  "colls": [
+   "I've lived here since I was ten.",
+   "My family's from the north.",
+   "We moved around a lot.",
+   "I'm a Lahori at heart."
+  ],
+  "pattern": "be born IN; grow up IN (past: grew up)",
+  "trap": "\"I am born in Multan\" → \"I was born in Multan\". \"I grown up\" → \"I grew up\".",
+  "ask": "Tell your own story of places in three sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-how-long-have-you-lived-here",
+  "word": "How long have you lived here?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about time in a place",
+    "def": "You ask how many years someone has been living in this place.",
+    "ur": "آپ یہاں کب سے رہ رہے ہیں؟",
+    "ex": "\"How long have you lived here?\" \"Three years in March. It's flown by.\""
+   }
+  ],
+  "implied": "Small talk, not a check on your papers. Give the time plus one feeling, and the conversation continues.",
+  "colls": [
+   "Since 2021.",
+   "For about three years.",
+   "Not long.",
+   "Do you like it here?"
+  ],
+  "pattern": "have lived + FOR three years / SINCE 2021",
+  "trap": "\"I am living here since three years\" → \"I've lived here for three years\".",
+  "ask": "Answer about the place where you live now, and say how it has changed.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-what-languages-do-you-speak",
+  "word": "What languages do you speak?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about someone's languages",
+    "def": "You ask which languages a person can use.",
+    "ur": "آپ کون کون سی زبانیں بولتے ہیں؟",
+    "ex": "\"What languages do you speak?\" \"Urdu, Punjabi and English, and a bit of Arabic.\""
+   }
+  ],
+  "implied": "Your honest list will sound impressive to a one-language British person. \"A bit of\" covers whatever you half know.",
+  "colls": [
+   "A bit of Arabic.",
+   "I understand it but can't speak it.",
+   "Say something in Urdu!",
+   "It's similar to Hindi."
+  ],
+  "pattern": "speak + language (no \"in\")",
+  "trap": "\"I speak in Urdu at home\" can be right for one conversation; for ability: \"I speak Urdu\".",
+  "ask": "Answer, then say where you use each language.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-how-do-you-say-your-name",
+  "word": "How do you say your name?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the right pronunciation",
+    "def": "You politely ask someone to pronounce their name for you.",
+    "ur": "آپ کے نام کا صحیح تلفظ کیا ہے؟",
+    "ex": "\"How do you say your name?\" \"Khadija. The KH is a bit like clearing your throat, but 'Kadija' is fine.\""
+   }
+  ],
+  "implied": "A respectful question, not an insult. Help with a rhyme or tell them which easy version you accept.",
+  "colls": [
+   "Have I said that right?",
+   "Close enough!",
+   "It rhymes with ...",
+   "Most people call me Kay."
+  ],
+  "pattern": "How do you say + word?",
+  "trap": "\"What is your good name?\" is a translation from Urdu that confuses people abroad → \"What's your name?\"",
+  "ask": "Teach someone to say your full name.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-what-time-is-it-over-there",
+  "word": "What time is it over there?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask the time in another country",
+    "def": "On a call, you ask what the time is where the other person is.",
+    "ur": "وہاں کیا وقت ہوا ہے؟",
+    "ex": "\"What time is it over there?\" \"Nearly midnight, but don't worry, I was up.\""
+   }
+  ],
+  "implied": "The caring first question of a long-distance call. If the answer is late, offer: \"Shall I ring you tomorrow?\"",
+  "colls": [
+   "Sorry, did I wake you?",
+   "You're four hours behind us.",
+   "It's still morning here.",
+   "Shall I call back tomorrow?"
+  ],
+  "pattern": "over there = where you are, far away",
+  "trap": "\"What is the time there with you now?\" → \"What time is it over there?\"",
+  "ask": "Ring a cousin in Canada. Ask the time and find a good hour to talk.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-have-you-ever-been-to-turkey",
+  "word": "Have you ever been to Turkey?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about travel experience",
+    "def": "You ask if someone has visited a country at any time in their life.",
+    "ur": "کیا آپ کبھی ترکی گئے ہیں؟",
+    "ex": "\"Have you ever been to Turkey?\" \"No, never, but it's on my list.\""
+   }
+  ],
+  "implied": "A safe topic with anybody. \"It's on my list\" means \"I would like to go one day\" and keeps the talk friendly.",
+  "colls": [
+   "Twice, actually.",
+   "I've always wanted to go.",
+   "What was it like?",
+   "When did you go?"
+  ],
+  "pattern": "have been TO = visited and came back; have gone TO = still there",
+  "trap": "\"Have you ever went\" and \"Have you ever gone to Turkey?\" → \"Have you ever been to Turkey?\"",
+  "ask": "Ask three questions with \"Have you ever been to...?\" and answer them yourself.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-countries-do-you-miss-home",
+  "word": "Do you miss home?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if someone feels homesick",
+    "def": "You ask whether someone living away feels sad about being far from home.",
+    "ur": "کیا آپ کو گھر کی یاد آتی ہے؟",
+    "ex": "\"Do you miss home?\" \"Mostly the food. And my mum's voice in the morning.\""
+   }
+  ],
+  "implied": "A kind and slightly personal question. A light answer about food is enough; a true friend will wait for the rest.",
+  "colls": [
+   "Sometimes, especially at Eid.",
+   "I'm used to it now.",
+   "Do you get back often?",
+   "I miss the noise!"
+  ],
+  "pattern": "miss + noun / miss + -ing (no preposition)",
+  "trap": "\"I am missing to my home\" → \"I miss home\". \"I miss my mother's cooking\", not \"I'm missing of\".",
+  "ask": "What would you miss most if you lived abroad?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "lf-diet-nutrition-diet",
+  "word": "diet",
+  "ipa": "/ˈdaɪ.ət/",
+  "say": "DY-ut",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "what you usually eat",
+    "def": "The food and drink that a person usually has.",
+    "ur": "روزمرہ خوراک",
+    "ex": "Fish is a big part of their diet.",
+    "photo": "table with fish, vegetables, rice and fruit laid out neatly"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "eating plan to lose weight",
+    "def": "A limited way of eating, usually to lose weight.",
+    "ur": "ڈائیٹ، پرہیزی کھانا",
+    "ex": "My diet starts on Monday, as always.",
+    "photo": "small plate of salad beside a measuring tape on a table"
+   }
+  ],
+  "implied": "\"I'm on a diet\" gently refuses cake, but in Britain asking someone else \"Are you on a diet?\" sounds like a comment on their body.",
+  "colls": [
+   "a healthy diet",
+   "go on a diet",
+   "stick to a diet",
+   "a balanced diet"
+  ],
+  "pattern": "be/go on a diet; a diet of + food",
+  "trap": "\"I am doing dieting\" → \"I'm on a diet\".",
+  "ask": "What is a normal day's diet for you?",
+  "syn": [],
+  "opp": [],
+  "link": "My usual diet is so sweet that the doctor put me on a diet."
+ },
+ {
+  "id": "lf-diet-nutrition-calorie",
+  "word": "calorie",
+  "ipa": "/ˈkæl.ər.i/",
+  "say": "KAL-uh-ree",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "unit of food energy",
+    "def": "A unit that measures how much energy food gives you.",
+    "ur": "کیلوری، حرارہ",
+    "ex": "There are about 300 calories in that doughnut.",
+    "photo": "glazed doughnut sitting on a small kitchen weighing scale"
+   }
+  ],
+  "implied": "Many restaurants in England must print calories on menus. Talking about them at someone else's table takes the fun out of the meal.",
+  "colls": [
+   "count calories",
+   "burn calories",
+   "low in calories",
+   "empty calories"
+  ],
+  "pattern": "high/low in calories; ... calories in something",
+  "trap": "\"This has too much calories\" → \"too many calories\". They are countable.",
+  "ask": "Do you ever look at the calories on a packet before you buy it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-protein",
+  "word": "protein",
+  "ipa": "/ˈprəʊ.tiːn/",
+  "say": "PROH-teen",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "food part that builds the body",
+    "def": "A substance in meat, eggs, beans and milk that builds and repairs the body.",
+    "ur": "پروٹین، لحمیات",
+    "ex": "Eggs are a cheap source of protein.",
+    "photo": "eggs, fish, chicken, beans and lentils arranged on a wooden board"
+   }
+  ],
+  "implied": "Gym people talk about it all day, and now even crisps and chocolate are sold \"with extra protein\".",
+  "colls": [
+   "high in protein",
+   "a source of protein",
+   "a protein shake",
+   "get enough protein"
+  ],
+  "pattern": "protein in something; high-protein + food",
+  "trap": "Two parts, not three: \"PROH-teen\", not \"pro-tee-in\".",
+  "ask": "Where do you get most of your protein from?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-carbs",
+  "word": "carbs",
+  "ipa": "/kɑːbz/",
+  "say": "KAHBZ",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "bread, rice, potatoes, sugar",
+    "def": "Foods such as bread, rice and potatoes that give energy; short for carbohydrates.",
+    "ur": "نشاستہ، روٹی چاول وغیرہ",
+    "ex": "I'm trying to eat fewer carbs in the evening.",
+    "photo": "loaf of bread, bowl of rice, pasta and potatoes together"
+   }
+  ],
+  "implied": "\"Cutting carbs\" is a common way to lose weight. For a Pakistani table of roti and rice, that leaves very little, and you may have to explain.",
+  "colls": [
+   "cut carbs",
+   "low in carbs",
+   "load up on carbs",
+   "a low-carb diet"
+  ],
+  "pattern": "carbs (plural); low-carb + noun",
+  "trap": "The full word is \"carbohydrates\" (kah-boh-HY-drayts) for writing and the doctor's; \"carbs\" is for talking.",
+  "ask": "Could you live without rice and roti for a month?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-fibre",
+  "word": "fibre",
+  "ipa": "/ˈfaɪ.bə/",
+  "say": "FY-buh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plant part that helps digestion",
+    "def": "The part of fruit, vegetables and grain that helps food move through your body.",
+    "ur": "ریشہ، فائبر",
+    "ex": "Brown bread has more fibre than white.",
+    "photo": "sliced brown bread, oats, apples and beans on a table"
+   }
+  ],
+  "implied": "A polite way to talk about toilet problems: \"You need more fibre in your diet\" says it all without details.",
+  "colls": [
+   "high in fibre",
+   "get enough fibre",
+   "a high-fibre diet"
+  ],
+  "pattern": "fibre in something; high-fibre + noun",
+  "trap": "American spelling is \"fiber\". Say \"FY-buh\", not \"fee-ber\".",
+  "ask": "Which high-fibre foods do you eat most days?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-nutritious",
+  "word": "nutritious",
+  "ipa": "/njuːˈtrɪʃ.əs/",
+  "say": "nyoo-TRISH-us",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "good for the body",
+    "def": "Full of the things your body needs to be healthy.",
+    "ur": "غذائیت سے بھرپور",
+    "ex": "Lentils are cheap, filling and nutritious.",
+    "photo": "colourful bowl of lentils, spinach, egg and brown rice"
+   }
+  ],
+  "implied": "It praises what food does, not how it tastes. \"It's very nutritious\" about a friend's cooking sounds as if you didn't enjoy it.",
+  "colls": [
+   "nutritious food",
+   "a nutritious meal",
+   "cheap and nutritious",
+   "highly nutritious"
+  ],
+  "pattern": "nutritious (adjective)",
+  "trap": "\"This food has power\" → \"This is very nutritious\".",
+  "ask": "What is the most nutritious cheap meal you know?",
+  "syn": [
+   {
+    "w": "healthy",
+    "diff": "the everyday word, for food, people and habits"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "nutrition",
+    "pos": "noun",
+    "ex": "She's studying nutrition at university."
+   }
+  ]
+ },
+ {
+  "id": "lf-diet-nutrition-balanced",
+  "word": "balanced",
+  "ipa": "/ˈbæl.ənst/",
+  "say": "BAL-unst",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with the right mix",
+    "def": "Containing a sensible mix of different foods.",
+    "ur": "متوازن",
+    "ex": "You need balanced meals, not just salads.",
+    "photo": "plate divided between vegetables, rice and grilled chicken"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "fair to all sides",
+    "def": "Fair and considering all sides.",
+    "ur": "غیر جانبدار، متوازن",
+    "ex": "It was a balanced report on sugar.",
+    "photo": "calm presenter listening to two guests on opposite sides"
+   }
+  ],
+  "implied": "\"A balanced diet\" is the standard safe answer to any health question, in the doctor's room and in an IELTS exam.",
+  "colls": [
+   "a balanced diet",
+   "a balanced meal",
+   "well balanced",
+   "a balanced view"
+  ],
+  "pattern": "a balanced + noun",
+  "trap": "\"Balance diet\" → \"a balanced diet\". Don't drop the \"-d\" or the article.",
+  "ask": "What would you add to your meals to make them more balanced?",
+  "syn": [],
+  "opp": [],
+  "link": "A balanced article about balanced diets doesn't call any food evil."
+ },
+ {
+  "id": "lf-diet-nutrition-junk-food",
+  "word": "junk food",
+  "ipa": "/ˈdʒʌŋk ˌfuːd/",
+  "say": "JUNK food",
+  "level": "A2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "unhealthy quick food",
+    "def": "Food that is quick and tasty but full of fat, sugar or salt.",
+    "ur": "غیر صحت بخش کھانا، جنک فوڈ",
+    "ex": "He lives on junk food and energy drinks.",
+    "photo": "table covered with burgers, fried chips, sweets and fizzy drinks"
+   }
+  ],
+  "implied": "People use it about themselves with a guilty smile. About someone else's lunch, it is an insult.",
+  "colls": [
+   "eat junk food",
+   "live on junk food",
+   "cut out junk food",
+   "junk food adverts"
+  ],
+  "pattern": "junk food (uncountable)",
+  "trap": "\"Junk foods\" → \"junk food\". And home-fried samosas may be unhealthy, but people don't call them junk food.",
+  "ask": "What is your favourite junk food, and how often do you give in?",
+  "syn": [
+   {
+    "w": "fast food",
+    "diff": "food made quickly in a restaurant, and not always unhealthy"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-processed",
+  "word": "processed",
+  "ipa": "/ˈprəʊ.sest/",
+  "say": "PROH-sest",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "changed in a factory",
+    "def": "Changed in a factory by adding salt, sugar or chemicals so that it lasts.",
+    "ur": "فیکٹری میں تیار شدہ، پراسیس شدہ",
+    "ex": "I try to avoid processed meat.",
+    "photo": "sliced pink meat and packaged snacks on a kitchen counter"
+   }
+  ],
+  "implied": "In talk about health it is always a bad word. \"Ultra-processed\" is the newer, stronger one in the news.",
+  "colls": [
+   "processed food",
+   "processed meat",
+   "highly processed",
+   "ultra-processed"
+  ],
+  "pattern": "processed + food/meat/cheese",
+  "trap": "\"Factory food\" is understood, but \"processed food\" is the normal phrase.",
+  "ask": "Which processed foods are in your kitchen now?",
+  "syn": [],
+  "opp": [
+   "fresh"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-low-fat",
+  "word": "low-fat",
+  "ipa": "/ˌləʊˈfæt/",
+  "say": "loh-FAT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with little fat",
+    "def": "Containing only a small amount of fat.",
+    "ur": "کم چکنائی والا",
+    "ex": "Have we got any low-fat yoghurt?",
+    "photo": "small pot of plain white yoghurt with fresh berries"
+   }
+  ],
+  "implied": "It sounds healthy, but makers often add sugar to replace the taste. People now read it with some doubt.",
+  "colls": [
+   "low-fat yoghurt",
+   "low-fat milk",
+   "a low-fat diet",
+   "a low-fat option"
+  ],
+  "pattern": "low-fat + noun; it's low in fat",
+  "trap": "\"Less fat milk\" → \"low-fat milk\"; in British shops it is \"semi-skimmed\" or \"skimmed\".",
+  "ask": "Do you think low-fat foods taste worse?",
+  "syn": [
+   {
+    "w": "fat-free",
+    "diff": "with almost no fat at all"
+   },
+   {
+    "w": "light",
+    "diff": "with less fat or sugar than the usual kind"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-sugar-free",
+  "word": "sugar-free",
+  "ipa": "/ˌʃʊɡ.əˈfriː/",
+  "say": "shuug-uh-FREE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with no sugar",
+    "def": "Made without sugar, often with a sweetener instead.",
+    "ur": "چینی کے بغیر، شوگر فری",
+    "ex": "He's diabetic, so get the sugar-free ones.",
+    "photo": "person stirring a small white tablet into black tea"
+   }
+  ],
+  "implied": "Thoughtful to buy for a diabetic guest, but ask them, because sweeteners upset some stomachs.",
+  "colls": [
+   "sugar-free gum",
+   "a sugar-free drink",
+   "sugar-free sweets",
+   "go sugar-free"
+  ],
+  "pattern": "sugar-free + noun; \"-free\" = without",
+  "trap": "\"Without sugar tea\" → \"tea without sugar\" or \"no sugar for me\". \"Sugar-free\" is for things sold that way.",
+  "ask": "Could you go sugar-free for a week? What would be hardest?",
+  "syn": [
+   {
+    "w": "unsweetened",
+    "diff": "nothing sweet added at all"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-plant-based",
+  "word": "plant-based",
+  "ipa": "/ˈplɑːnt ˌbeɪst/",
+  "say": "PLAHNT bayst",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "made from plants",
+    "def": "Made completely or mainly from plants, with no meat or milk.",
+    "ur": "نباتاتی، پودوں سے بنا ہوا",
+    "ex": "The plant-based burger was surprisingly good.",
+    "photo": "burger with a bean patty, lettuce and tomato on a plate"
+   }
+  ],
+  "implied": "It sounds modern and less strict than \"vegan\". Shops prefer it because it does not frighten meat eaters.",
+  "colls": [
+   "a plant-based diet",
+   "plant-based milk",
+   "plant-based meat",
+   "a plant-based option"
+  ],
+  "pattern": "plant-based + noun",
+  "trap": "It may still be fried and full of salt: \"plant-based\" → not the same as \"healthy\". For Muslims it is usually a safe choice.",
+  "ask": "Would you try a plant-based burger instead of beef?",
+  "syn": [
+   {
+    "w": "vegan",
+    "diff": "the strict word, for food and for people"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-nut-allergy",
+  "word": "nut allergy",
+  "ipa": "/ˈnʌt ˌæl.ə.dʒi/",
+  "say": "NUT al-uh-jee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "illness caused by nuts",
+    "def": "A condition in which eating nuts makes a person dangerously ill.",
+    "ur": "خشک میووں سے الرجی",
+    "ex": "Her son has a nut allergy, so no peanut butter, please.",
+    "photo": "parent carefully checking a snack packet beside a small child"
+   }
+  ],
+  "implied": "Taken very seriously abroad: planes, schools and parties may ban nuts for one person. Never hide or joke about nuts in food.",
+  "colls": [
+   "have a nut allergy",
+   "a severe nut allergy",
+   "a peanut allergy",
+   "food allergies"
+  ],
+  "pattern": "have an allergy to something; a + food + allergy",
+  "trap": "\"He has allergy of nuts\" → \"He has a nut allergy\" or \"He's allergic to nuts\". Stress \"AL-uh-jee\", with \"j\", not hard \"g\".",
+  "ask": "What would you change in a menu if a guest had a nut allergy?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-allergic-reaction",
+  "word": "allergic reaction",
+  "ipa": "/əˌlɜː.dʒɪk riˈæk.ʃən/",
+  "say": "uh-lur-jik ree-AK-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "body's bad response",
+    "def": "Sudden itching, swelling or trouble breathing caused by a food or other thing.",
+    "ur": "الرجی کا ردِعمل",
+    "ex": "She had an allergic reaction to the prawns.",
+    "photo": "woman with red spots on her arm looking worried"
+   }
+  ],
+  "implied": "If someone's lips swell or breathing gets hard, it is an emergency: call an ambulance and say these two words.",
+  "colls": [
+   "have an allergic reaction",
+   "a severe allergic reaction",
+   "cause an allergic reaction"
+  ],
+  "pattern": "have an allergic reaction to something",
+  "trap": "\"Medicine reacted me\" → \"I had a reaction to the medicine\".",
+  "ask": "Have you ever had an allergic reaction, or seen one? What happened?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-food-intolerance",
+  "word": "food intolerance",
+  "ipa": "/ˈfuːd ɪnˌtɒl.ər.əns/",
+  "say": "FOOD in-tol-uh-runs",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "trouble digesting a food",
+    "def": "A condition in which a food upsets your stomach but is not dangerous.",
+    "ur": "کسی غذا کا ہضم نہ ہونا",
+    "ex": "It's an intolerance, not an allergy, so a little is fine.",
+    "photo": "person holding their stomach beside an empty glass of milk"
+   }
+  ],
+  "implied": "The difference matters to cooks: an allergy may kill, an intolerance gives you a bad afternoon. Say which one you have.",
+  "colls": [
+   "a food intolerance",
+   "a wheat intolerance",
+   "an intolerance to dairy",
+   "lactose intolerance"
+  ],
+  "pattern": "an intolerance to something; be intolerant of/to something",
+  "trap": "\"Milk doesn't suit me\" is common in Pakistan → \"Milk doesn't agree with me\" or \"I'm lactose intolerant\".",
+  "ask": "Is there a food that doesn't agree with you?",
+  "syn": [
+   {
+    "w": "allergy",
+    "diff": "the body attacks the food, which can be dangerous"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-coeliac",
+  "word": "coeliac",
+  "ipa": "/ˈsiː.li.æk/",
+  "say": "SEE-lee-ak",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "made ill by gluten",
+    "def": "Having an illness in which gluten from wheat damages the stomach.",
+    "ur": "گلوٹن سے بیمار ہونے والا، سیلیک کا مریض",
+    "ex": "I'm coeliac, so I can't have naan.",
+    "photo": "person choosing rice instead of bread at a dinner table"
+   }
+  ],
+  "implied": "For a coeliac person even a crumb of bread is harmful, so it is not a fashion or a choice. American spelling: \"celiac\".",
+  "colls": [
+   "be coeliac",
+   "coeliac disease",
+   "suitable for coeliacs"
+  ],
+  "pattern": "be coeliac; have coeliac disease",
+  "trap": "The \"c\" is soft and the \"o\" silent: \"SEE-lee-ak\", not \"KO-lee-ak\".",
+  "ask": "What could you cook at home for a coeliac friend?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-dietary-requirements",
+  "word": "dietary requirements",
+  "ipa": "/ˌdaɪ.ə.tər.i rɪˈkwaɪə.mənts/",
+  "say": "dy-uh-tuh-ree ri-KWYR-munts",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "food rules someone has",
+    "def": "Foods that a person cannot or will not eat, for health or religious reasons.",
+    "ur": "کھانے سے متعلق پابندیاں یا ضروریات",
+    "ex": "Please tell us about any dietary requirements by Friday.",
+    "photo": "event organiser with a clipboard speaking to an arriving guest"
+   }
+  ],
+  "implied": "You will meet it on every conference form and wedding invitation. \"Halal\" or \"no pork or alcohol\" is a complete, normal answer.",
+  "colls": [
+   "any dietary requirements",
+   "special dietary requirements",
+   "religious dietary requirements",
+   "meet dietary requirements"
+  ],
+  "pattern": "have dietary requirements (plural)",
+  "trap": "\"Food problems\" → \"dietary requirements\". Americans often say \"dietary restrictions\".",
+  "ask": "Fill in this form aloud: do you have any dietary requirements?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-contain",
+  "word": "contain",
+  "ipa": "/kənˈteɪn/",
+  "say": "kun-TAYN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "have inside",
+    "def": "To have something inside or as a part.",
+    "ur": "میں شامل ہونا، پر مشتمل ہونا",
+    "ex": "The sauce contains milk and mustard.",
+    "photo": "glass bowl of sauce beside milk and mustard seeds"
+   }
+  ],
+  "implied": "On labels it is a serious legal warning: \"Contains nuts.\" In talk, \"It's got nuts in it\" is more natural.",
+  "colls": [
+   "contain nuts",
+   "contain gluten",
+   "contain traces of",
+   "contain alcohol"
+  ],
+  "pattern": "something contains something (never \"is containing\")",
+  "trap": "\"This is containing egg\" → \"This contains egg\". Not used in \"-ing\" form here.",
+  "ask": "Which ingredients do you check that a food doesn't contain?",
+  "syn": [
+   {
+    "w": "include",
+    "diff": "have as one part of a list or group"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-cut-down-on",
+  "word": "cut down on",
+  "ipa": "/ˌkʌt ˈdaʊn ɒn/",
+  "say": "kut DOWN on",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "have less of",
+    "def": "To eat, drink or use less of something.",
+    "ur": "کم کرنا",
+    "ex": "I'm cutting down on sugar in my tea.",
+    "photo": "hand returning a second sugar cube to the bowl"
+   }
+  ],
+  "implied": "It sounds realistic and modest. \"Cutting down\" gives you permission to have a little and still sound good.",
+  "colls": [
+   "cut down on salt",
+   "cut down on sugar",
+   "cut down on fried food",
+   "try to cut down"
+  ],
+  "pattern": "cut down on + noun / -ing",
+  "trap": "\"I am lessening sugar\" → \"I'm cutting down on sugar\". Don't forget \"on\".",
+  "ask": "What should you cut down on, honestly?",
+  "syn": [
+   {
+    "w": "cut out",
+    "diff": "stop completely"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-cut-out",
+  "word": "cut out",
+  "ipa": "/ˌkʌt ˈaʊt/",
+  "say": "kut OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop having completely",
+    "def": "To stop eating or doing something completely.",
+    "ur": "بالکل چھوڑ دینا",
+    "ex": "The doctor told him to cut out salt.",
+    "photo": "man firmly pushing a salt shaker away across the table"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "remove with scissors",
+    "def": "To remove a shape or piece by cutting.",
+    "ur": "کاٹ کر نکالنا",
+    "ex": "She cut out the recipe and stuck it on the fridge.",
+    "photo": "hands cutting a picture from a magazine with scissors"
+   }
+  ],
+  "implied": "Stronger than \"cut down\". \"Cut it out!\" is different again: it means \"stop behaving like that!\"",
+  "colls": [
+   "cut out sugar",
+   "cut out bread",
+   "cut out meat",
+   "cut out a picture"
+  ],
+  "pattern": "cut something out; cut out something",
+  "trap": "\"I left sugar\" → \"I've cut out sugar\" or \"I've given up sugar\".",
+  "ask": "If you had to cut out one food for ever, which would you choose?",
+  "syn": [],
+  "opp": [],
+  "link": "He cut out sweets, then cut out all the pictures of cakes from her magazine."
+ },
+ {
+  "id": "lf-diet-nutrition-craving",
+  "word": "craving",
+  "ipa": "/ˈkreɪ.vɪŋ/",
+  "say": "KRAY-ving",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sudden strong wish for food",
+    "def": "A very strong wish to eat a particular thing.",
+    "ur": "شدید طلب، دل چاہنا",
+    "ex": "I get terrible chocolate cravings at night.",
+    "photo": "woman standing at an open fridge late at night"
+   }
+  ],
+  "implied": "Linked with pregnancy, dieting and giving up smoking. \"I'm craving biryani\" is a friendly exaggeration.",
+  "colls": [
+   "a craving for chocolate",
+   "sugar cravings",
+   "satisfy a craving",
+   "get cravings"
+  ],
+  "pattern": "a craving for something; crave something (no \"for\")",
+  "trap": "\"I am craving for biryani\" → \"I'm craving biryani\" or \"I have a craving for biryani\".",
+  "ask": "What food do you crave when you're away from home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-binge",
+  "word": "binge",
+  "ipa": "/bɪndʒ/",
+  "say": "BINJ",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "eat far too much at once",
+    "def": "To eat a very large amount in a short time without control.",
+    "ur": "بے قابو ہو کر بہت زیادہ کھانا",
+    "ex": "I binged on biscuits after the exam.",
+    "photo": "sofa covered with empty crisp and biscuit packets"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "time of too much",
+    "def": "A short time of doing far too much of something.",
+    "ur": "حد سے زیادہ کھانے کا دور",
+    "ex": "He went on a sugar binge after Ramadan.",
+    "photo": "teenager surrounded by half-eaten cakes and chocolate on a table"
+   }
+  ],
+  "implied": "Light about biscuits and TV series, but \"binge eating\" is also the name of a real illness, so be careful whom you joke with.",
+  "colls": [
+   "binge on chocolate",
+   "go on a binge",
+   "binge eating",
+   "a sugar binge"
+  ],
+  "pattern": "binge on something; go on a binge",
+  "trap": "It ends in a soft \"j\": \"binj\", so \"binged\" is \"binjd\" and the \"-ing\" form is \"bingeing\".",
+  "ask": "What do you binge on when you're stressed?",
+  "syn": [],
+  "opp": [],
+  "link": "A binge on crisps led to a binge on ice cream."
+ },
+ {
+  "id": "lf-diet-nutrition-willpower",
+  "word": "willpower",
+  "ipa": "/ˈwɪl.paʊə/",
+  "say": "WIL-pow-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strength to say no",
+    "def": "The strength to stop yourself doing something you want to do.",
+    "ur": "قوتِ ارادی",
+    "ex": "I've got no willpower when there's cake around.",
+    "photo": "person looking away from a plate of tempting cakes"
+   }
+  ],
+  "implied": "People mostly say they have none; it is a modest joke. Telling a person who is overweight that they need willpower is cruel.",
+  "colls": [
+   "have no willpower",
+   "it takes willpower",
+   "a lack of willpower"
+  ],
+  "pattern": "willpower to do something (uncountable)",
+  "trap": "\"My will power is less\" → \"I don't have much willpower\".",
+  "ask": "Where in your life do you have strong willpower, and where none?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-overweight",
+  "word": "overweight",
+  "ipa": "/ˌəʊ.vəˈweɪt/",
+  "say": "oh-vuh-WAYT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "heavier than is healthy",
+    "def": "Weighing more than is healthy.",
+    "ur": "زیادہ وزن والا",
+    "ex": "The doctor said I'm slightly overweight.",
+    "photo": "doctor weighing a large adult patient on clinic scales"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "heavier than allowed",
+    "def": "Of a bag: heavier than the airline allows.",
+    "ur": "مقررہ وزن سے زیادہ",
+    "ex": "My suitcase was two kilos overweight.",
+    "photo": "traveller removing shoes from an open suitcase beside airport scales"
+   }
+  ],
+  "implied": "This is the doctor's polite word. In Britain never comment on someone's weight, even kindly: \"You've become healthy\", said for \"fat\" in Pakistan, or \"You've put on weight\" can hurt a lot.",
+  "colls": [
+   "slightly overweight",
+   "be overweight",
+   "become overweight",
+   "five kilos overweight"
+  ],
+  "pattern": "be (slightly/very) overweight",
+  "trap": "\"She has become healthy\" (= fatter) → say nothing at all. \"Healthy\" in English means not ill.",
+  "ask": "How do people in your family talk about weight? Would it be acceptable abroad?",
+  "syn": [
+   {
+    "w": "fat",
+    "diff": "plain and hurtful about a person"
+   },
+   {
+    "w": "obese",
+    "diff": "the medical word for very overweight"
+   }
+  ],
+  "opp": [
+   "underweight"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-supplement",
+  "word": "supplement",
+  "ipa": "/ˈsʌp.lɪ.mənt/",
+  "say": "SUP-li-munt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "extra vitamin pill or powder",
+    "def": "A pill or powder taken to add vitamins or minerals to your food.",
+    "ur": "غذائی سپلیمنٹ، وٹامن کی گولی",
+    "ex": "I take a vitamin D supplement in winter.",
+    "photo": "hand holding small yellow capsules beside a glass of water"
+   }
+  ],
+  "implied": "In Britain doctors suggest vitamin D in the dark months, especially for people with brown skin and covered arms.",
+  "colls": [
+   "take a supplement",
+   "an iron supplement",
+   "a vitamin D supplement",
+   "food supplements"
+  ],
+  "pattern": "take a supplement; a + vitamin/iron + supplement",
+  "trap": "\"I eat vitamins\" → \"I take vitamins\". You \"take\" pills and supplements.",
+  "ask": "Do you take any supplements? Who told you to?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-dietitian",
+  "word": "dietitian",
+  "ipa": "/ˌdaɪ.əˈtɪʃ.ən/",
+  "say": "dy-uh-TISH-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "food health expert",
+    "def": "A trained person who advises people on what to eat for their health.",
+    "ur": "ماہرِ غذائیت",
+    "ex": "The dietitian gave me a simple meal plan.",
+    "photo": "health worker showing fruit and vegetables to a patient at a desk"
+   }
+  ],
+  "implied": "In Britain \"dietitian\" is a protected title with training behind it; anybody may call themselves a \"nutritionist\".",
+  "colls": [
+   "see a dietitian",
+   "a hospital dietitian",
+   "a meal plan from a dietitian"
+  ],
+  "pattern": "see a dietitian (about something)",
+  "trap": "\"Diet doctor\" → \"dietitian\".",
+  "ask": "If you saw a dietitian tomorrow, what would they say about your meals?",
+  "syn": [
+   {
+    "w": "nutritionist",
+    "diff": "similar work, but the title is not controlled"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-hydrated",
+  "word": "hydrated",
+  "ipa": "/haɪˈdreɪ.tɪd/",
+  "say": "hy-DRAY-tid",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with enough water in the body",
+    "def": "Having drunk enough water.",
+    "ur": "جسم میں پانی کی مناسب مقدار رکھنے والا",
+    "ex": "Stay hydrated; it's forty degrees out there.",
+    "photo": "runner drinking from a water bottle under the hot sun"
+   }
+  ],
+  "implied": "\"Stay hydrated!\" is a health slogan and also a friendly goodbye in hot weather.",
+  "colls": [
+   "stay hydrated",
+   "keep hydrated",
+   "keep yourself hydrated"
+  ],
+  "pattern": "stay/keep hydrated",
+  "trap": "\"Drink more water for dehydration\" (it stops it, not causes it) → \"Drink water so you don't get dehydrated\".",
+  "ask": "How do you stay hydrated in the summer, or during Ramadan?",
+  "syn": [],
+  "opp": [
+   "dehydrated"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-in-moderation",
+  "word": "in moderation",
+  "ipa": "/ɪn ˌmɒd.əˈreɪ.ʃən/",
+  "say": "in mod-uh-RAY-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "not too much",
+    "def": "In sensible, small amounts.",
+    "ur": "اعتدال کے ساتھ",
+    "ex": "Chocolate is fine in moderation.",
+    "photo": "single small square of dark chocolate on a saucer beside tea"
+   }
+  ],
+  "implied": "The most useful phrase for discussing food in an interview or exam: it shows balance. Friends also say it as an excuse, reaching for a third biscuit.",
+  "colls": [
+   "everything in moderation",
+   "fine in moderation",
+   "eat in moderation"
+  ],
+  "pattern": "verb/adjective + in moderation",
+  "trap": "\"Eat with limit\" → \"Eat it in moderation\".",
+  "ask": "Which food is good in moderation but bad in large amounts?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-filling",
+  "word": "filling",
+  "ipa": "/ˈfɪl.ɪŋ/",
+  "say": "FIL-ing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "that makes you full",
+    "def": "Making you feel full quickly.",
+    "ur": "پیٹ بھرنے والا",
+    "ex": "Lentil soup is cheap and really filling.",
+    "photo": "big bowl of thick soup with bread on a table"
+   }
+  ],
+  "implied": "Praise for simple, cheap food. For delicate restaurant food it may sound like \"there was a lot of it\".",
+  "colls": [
+   "very filling",
+   "cheap and filling",
+   "a filling meal",
+   "surprisingly filling"
+  ],
+  "pattern": "filling (adjective)",
+  "trap": "\"This food is very fulling\" → \"This is very filling\". You feel \"full\"; the food is \"filling\".",
+  "ask": "What is a filling meal you can cook for almost nothing?",
+  "syn": [],
+  "opp": [
+   "light"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-do-you-have-any-dietary-requirements",
+  "word": "Do you have any dietary requirements?",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "organiser asks what you can't eat",
+    "def": "A host or organiser asks about foods you can't eat.",
+    "ur": "کیا کھانے کے حوالے سے آپ کی کوئی پابندی ہے؟",
+    "ex": "\"Do you have any dietary requirements?\" \"Yes, I only eat halal meat, or vegetarian is fine.\""
+   }
+  ],
+  "implied": "The informal version from a friend is \"Is there anything you don't eat?\" Answer clearly: vague answers make cooks nervous.",
+  "colls": [
+   "Is there anything you don't eat?",
+   "I only eat halal meat.",
+   "Vegetarian is fine for me."
+  ],
+  "pattern": "Do you have any + plural noun?",
+  "trap": "Don't answer \"Anything will do\" out of politeness if it won't → \"I don't eat pork, and I avoid alcohol in food\".",
+  "ask": "A colleague invites you to dinner and asks this. Give a full, friendly answer.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-im-allergic-to-nuts",
+  "word": "I'm allergic to nuts.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "telling about your allergy",
+    "def": "You warn someone which food is dangerous for you.",
+    "ur": "مجھے خشک میووں سے الرجی ہے",
+    "ex": "\"I'm allergic to nuts.\" \"Thanks for telling me. I'll check with the kitchen.\""
+   }
+  ],
+  "implied": "Say it before you order, not after. If you only dislike something, don't call it an allergy: the whole kitchen has to be cleaned for you.",
+  "colls": [
+   "Is it safe for me?",
+   "It's quite serious.",
+   "Can you check with the kitchen?"
+  ],
+  "pattern": "be allergic TO something",
+  "trap": "\"I am allergic from nuts\" → \"I'm allergic to nuts\".",
+  "ask": "Tell a waiter about a food allergy and ask two follow-up questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-does-this-contain-dairy",
+  "word": "Does this contain dairy?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "checking for milk",
+    "def": "You ask if food has milk, butter or cheese in it.",
+    "ur": "کیا اس میں دودھ یا اس سے بنی کوئی چیز ہے؟",
+    "ex": "\"Does this contain dairy?\" \"There's a bit of butter in the sauce.\""
+   }
+  ],
+  "implied": "Staff in Britain must be able to answer about 14 common allergens. If they look unsure, choose another dish.",
+  "colls": [
+   "Is it gluten-free?",
+   "Does it have egg in it?",
+   "Can you leave out the cheese?"
+  ],
+  "pattern": "Does this contain + food?",
+  "trap": "\"Is this containing milk?\" → \"Does this contain milk?\"",
+  "ask": "You can't have milk. Ask about a cake, a curry and a coffee.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-it-may-contain-traces-of-nuts",
+  "word": "It may contain traces of nuts.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "warning of tiny amounts",
+    "def": "A warning that a very small amount of nut could be in it.",
+    "ur": "اس میں خشک میوے کے ذرات ہو سکتے ہیں",
+    "ex": "\"Can I eat this?\" \"It says it may contain traces of nuts, so better not.\""
+   }
+  ],
+  "implied": "Companies print it to protect themselves. For most people it means nothing; for someone with a bad allergy it means \"don't\".",
+  "colls": [
+   "made in a kitchen that handles nuts",
+   "Better safe than sorry.",
+   "I'd avoid it."
+  ],
+  "pattern": "may contain traces of + plural/uncountable noun",
+  "trap": "\"Nuts can be come in it\" → \"It may contain nuts\".",
+  "ask": "A child with a nut allergy wants a chocolate bar with this warning. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-is-it-cooked-with-any-alcohol",
+  "word": "Is it cooked with any alcohol?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "checking for wine in food",
+    "def": "You ask if wine, beer or another alcoholic drink went into the dish.",
+    "ur": "کیا یہ شراب ڈال کر پکایا گیا ہے؟",
+    "ex": "\"Is it cooked with any alcohol?\" \"There's white wine in the sauce, but I can do it without.\""
+   }
+  ],
+  "implied": "People will often say \"it all cooks off\". You can still answer, \"I know, but I'd rather avoid it\", and nobody will argue.",
+  "colls": [
+   "Is there wine in the sauce?",
+   "Can you make it without?",
+   "I'd rather avoid it."
+  ],
+  "pattern": "Is it cooked with/in + ingredient?",
+  "trap": "\"Is there drink in it?\" is unclear → \"Is there any alcohol in it?\"",
+  "ask": "You fancy the mushroom sauce, but you don't have alcohol. What do you ask the waiter?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-is-there-a-vegetarian-option",
+  "word": "Is there a vegetarian option?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for a dish without meat",
+    "def": "You ask if there is a meal with no meat.",
+    "ur": "کیا گوشت کے بغیر کوئی کھانا ہے؟",
+    "ex": "\"Is there a vegetarian option?\" \"Yes, the mushroom pasta or the bean chilli.\""
+   }
+  ],
+  "implied": "A useful halal trick too: where the meat isn't halal, the vegetarian dish usually solves it. Just check for wine in the sauce.",
+  "colls": [
+   "What can you do without meat?",
+   "Is it cooked in wine?",
+   "the veggie option"
+  ],
+  "pattern": "Is there a + adjective + option?",
+  "trap": "\"Any pure veg item is there?\" (Indian English) → \"Is there a vegetarian option?\"",
+  "ask": "You're at a hotel buffet with no halal meat. What do you ask the staff?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-im-trying-to-eat-more-healthily",
+  "word": "I'm trying to eat more healthily.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "stating a food goal",
+    "def": "You explain why you are choosing lighter food.",
+    "ur": "میں صحت بخش کھانا کھانے کی کوشش کر رہا ہوں",
+    "ex": "\"No chips?\" \"No, I'm trying to eat more healthily.\""
+   }
+  ],
+  "implied": "\"Trying to\" is modest, and leaves room for failure at the weekend. It also refuses fried food without judging those who eat it.",
+  "colls": [
+   "I'm watching my weight.",
+   "I'm off sugar at the moment.",
+   "I'm being good today."
+  ],
+  "pattern": "eat + adverb (healthily); many people also say \"eat healthy\"",
+  "trap": "\"I am eating healthy food because I'm fat\" is too direct → \"I'm trying to eat more healthily\".",
+  "ask": "What small changes have you made, or would you like to make, to eat more healthily?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-im-off-sugar-at-the-moment",
+  "word": "I'm off sugar at the moment.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "not having it for now",
+    "def": "You say you have stopped eating something for a time.",
+    "ur": "آج کل میں نے چینی چھوڑی ہوئی ہے",
+    "ex": "\"Two sugars?\" \"None, thanks. I'm off sugar at the moment.\""
+   }
+  ],
+  "implied": "Relaxed and temporary: next month may be different. \"I'm off my food\" is another thing: it means I have no appetite.",
+  "colls": [
+   "off bread",
+   "off coffee",
+   "off caffeine",
+   "for the time being"
+  ],
+  "pattern": "be off + food; at the moment",
+  "trap": "\"I am off from sugar\" → \"I'm off sugar\", with no \"from\".",
+  "ask": "What have you been off lately, or what would you like to be off?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-one-wont-hurt",
+  "word": "One won't hurt.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "pushing a treat",
+    "def": "You encourage someone to eat a small treat.",
+    "ur": "ایک سے کچھ نہیں ہوتا",
+    "ex": "\"I'm on a diet.\" \"Oh, go on, one won't hurt.\""
+   }
+  ],
+  "implied": "Friendly pressure. Say it once; repeating it to a diabetic, a person with an allergy or someone fighting their weight is unkind.",
+  "colls": [
+   "Go on, treat yourself.",
+   "You only live once.",
+   "I really shouldn't."
+  ],
+  "pattern": "One + won't hurt (you)",
+  "trap": "\"One will not pain you\" → \"One won't hurt\".",
+  "ask": "A friend on a diet refuses your cake. What do you say, and when do you stop?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-diet-nutrition-you-are-what-you-eat",
+  "word": "You are what you eat.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "food shapes your health",
+    "def": "A saying: your health depends on the food you choose.",
+    "ur": "جیسا کھاؤ گے ویسے بنو گے",
+    "ex": "\"I feel awful.\" \"You've had pizza for four days. You are what you eat.\""
+   }
+  ],
+  "implied": "A well-known saying, so use it lightly, as a joke or a title. Said seriously to someone who is ill, it blames them.",
+  "colls": [
+   "as they say",
+   "eat well, feel well",
+   "An apple a day keeps the doctor away."
+  ],
+  "pattern": "a fixed saying; the words don't change",
+  "trap": "\"What you eat, that you become\" → \"You are what you eat\".",
+  "ask": "Do you agree that you are what you eat? Give an example from your life.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

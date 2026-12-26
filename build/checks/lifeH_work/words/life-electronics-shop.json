@@ -1,0 +1,1338 @@
+[
+ {
+  "id": "lf-electronics-shop-electronics",
+  "word": "electronics",
+  "ipa": "/ɪˌlekˈtrɒn.ɪks/",
+  "say": "i-lek-TRON-iks",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "electronic goods",
+    "def": "Goods such as phones, TVs and computers that use electricity and small circuits.",
+    "ur": "الیکٹرانکس کا سامان",
+    "ex": "Electronics are on the second floor.",
+    "photo": "bright shop hall with rows of televisions, laptops and headphones"
+   }
+  ],
+  "implied": "In a store it covers phones, TVs and computers; fridges and washing machines are \"appliances\" or \"white goods\".",
+  "colls": [
+   "an electronics shop",
+   "consumer electronics",
+   "home electronics",
+   "the electronics department"
+  ],
+  "pattern": "electronics (plural for goods; singular for the subject)",
+  "trap": "\"Electronic shop\" → \"electronics shop\". Keep the \"s\".",
+  "ask": "What was the last thing you bought from an electronics shop?",
+  "syn": [
+   {
+    "w": "appliances",
+    "diff": "machines for the home, such as fridges and cookers"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-gadget",
+  "word": "gadget",
+  "ipa": "/ˈɡædʒ.ɪt/",
+  "say": "GAJ-it",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small clever device",
+    "def": "A small, clever tool or machine that does a useful job.",
+    "ur": "چھوٹا کارآمد آلہ، گیجٹ",
+    "ex": "My brother buys every new gadget.",
+    "photo": "small modern devices scattered on a wooden desk"
+   }
+  ],
+  "implied": "It is slightly playful: a gadget is fun and maybe not really needed. A doctor's machine is not a gadget.",
+  "colls": [
+   "the latest gadget",
+   "a kitchen gadget",
+   "a handy gadget",
+   "love gadgets"
+  ],
+  "pattern": "a gadget (for + -ing)",
+  "trap": "Say \"GAJ-it\" with a \"j\" → not \"gad-get\".",
+  "ask": "What gadget do you own but never use?",
+  "syn": [
+   {
+    "w": "device",
+    "diff": "neutral and technical, for any electronic object"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-model",
+  "word": "model",
+  "ipa": "/ˈmɒd.əl/",
+  "say": "MOD-ul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "version of a product",
+    "def": "One particular type or version of a machine.",
+    "ur": "ماڈل",
+    "ex": "This is last year's model, so it's cheaper.",
+    "photo": "two similar phones of different sizes side by side on a counter"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who shows clothes",
+    "def": "A person whose job is to wear and show clothes.",
+    "ur": "ماڈل",
+    "ex": "She works as a model for a clothes shop.",
+    "photo": "tall woman posing in a long coat in a photo studio"
+   }
+  ],
+  "implied": "\"Last year's model\" is a clever person's choice: nearly the same machine for much less money.",
+  "colls": [
+   "the latest model",
+   "last year's model",
+   "a basic model",
+   "the model number"
+  ],
+  "pattern": "the latest model; a model of + product",
+  "trap": "\"2022 model phone\" → \"a phone from 2022\" or \"the 2022 model\".",
+  "ask": "Do you buy the latest model or wait for the price to fall?",
+  "syn": [],
+  "opp": [],
+  "link": "The model in the shop was holding the newest model of the phone."
+ },
+ {
+  "id": "lf-electronics-shop-spec",
+  "word": "spec",
+  "ipa": "/spek/",
+  "say": "SPEK",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "technical details",
+    "def": "The technical details of a machine, such as speed and memory.",
+    "ur": "تکنیکی تفصیلات",
+    "ex": "Compare the specs before you decide.",
+    "photo": "shopper bending to compare two open laptops on a display table"
+   }
+  ],
+  "implied": "It is short for \"specification\", and it makes you sound as if you know. If you don't, say \"I just need it for emails and films\".",
+  "colls": [
+   "check the specs",
+   "compare the specs",
+   "a high spec",
+   "the technical specs"
+  ],
+  "pattern": "the specs (of/on something)",
+  "trap": "\"What is its specifications?\" → \"What are the specs?\" Plural.",
+  "ask": "What specs matter most to you in a phone?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-feature",
+  "word": "feature",
+  "ipa": "/ˈfiː.tʃə/",
+  "say": "FEE-chuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "special thing it can do",
+    "def": "A special part or ability of a product.",
+    "ur": "خصوصیت، فیچر",
+    "ex": "The best feature is the battery.",
+    "photo": "hand turning a glowing dial on a modern oven"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "include as important",
+    "def": "To include someone or something as an important part.",
+    "ur": "نمایاں طور پر شامل کرنا",
+    "ex": "The new cooker features a self-cleaning oven.",
+    "photo": "sparkling clean open oven in a modern kitchen"
+   }
+  ],
+  "implied": "Salespeople list features; you should ask which ones you'd really use. \"It has a lot of features\" can also mean it is complicated.",
+  "colls": [
+   "a useful feature",
+   "safety features",
+   "the main feature",
+   "an extra feature"
+  ],
+  "pattern": "a feature of something; it features + noun",
+  "trap": "\"This phone has many functions/options\" is fine for buttons, but for selling points → \"features\".",
+  "ask": "Which feature of your phone could you not live without?",
+  "syn": [],
+  "opp": [],
+  "link": "Its main feature is a timer, and it also features a child lock."
+ },
+ {
+  "id": "lf-electronics-shop-brand-new",
+  "word": "brand new",
+  "ipa": "/ˌbrænd ˈnjuː/",
+  "say": "brand NYOO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "completely new",
+    "def": "Completely new and never used.",
+    "ur": "بالکل نیا",
+    "ex": "It's brand new, still in the box.",
+    "photo": "hands lifting a shiny unused kettle out of its box"
+   }
+  ],
+  "implied": "It answers the big question about any online sale. \"As new\" or \"like new\" means it has been used, only gently.",
+  "colls": [
+   "a brand new phone",
+   "brand new in the box",
+   "look brand new"
+  ],
+  "pattern": "brand new (adjective)",
+  "trap": "\"It is box-packed\" → \"It's brand new, still in its box\". \"Box pack\" is South Asian English.",
+  "ask": "When did you last open something brand new?",
+  "syn": [],
+  "opp": [
+   "used"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-refurbished",
+  "word": "refurbished",
+  "ipa": "/ˌriːˈfɜː.bɪʃt/",
+  "say": "ree-FUR-bisht",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "used, repaired and resold",
+    "def": "Used before, then checked, cleaned and repaired to be sold again.",
+    "ur": "مرمت کر کے دوبارہ بیچا جانے والا",
+    "ex": "A refurbished laptop saved me two hundred pounds.",
+    "photo": "technician cleaning an opened laptop with a small brush"
+   }
+  ],
+  "implied": "Safer than \"second-hand\" because a company has tested it and usually gives a guarantee. Ask how long that guarantee lasts.",
+  "colls": [
+   "a refurbished phone",
+   "buy refurbished",
+   "fully refurbished",
+   "refurbished by the maker"
+  ],
+  "pattern": "refurbished + noun; buy something refurbished",
+  "trap": "\"Repaired set\" → \"a refurbished phone\". And a \"phone set\" is just \"a phone\".",
+  "ask": "Would you buy a refurbished phone as a gift? Why or why not?",
+  "syn": [
+   {
+    "w": "second-hand",
+    "diff": "used and sold as it is, perhaps with no check"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-warranty",
+  "word": "warranty",
+  "ipa": "/ˈwɒr.ən.ti/",
+  "say": "WORR-un-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "promise to repair",
+    "def": "A written promise by the maker to repair or replace a product for a fixed time.",
+    "ur": "وارنٹی",
+    "ex": "It's still under warranty, so the repair is free.",
+    "photo": "customer showing a receipt beside a broken blender at a desk"
+   }
+  ],
+  "implied": "Shops push \"extended warranties\" at the till, and most people politely refuse, because the law already gives some protection.",
+  "colls": [
+   "under warranty",
+   "a two-year warranty",
+   "out of warranty",
+   "an extended warranty"
+  ],
+  "pattern": "a warranty on something; be under warranty",
+  "trap": "\"It is in warranty\" → \"It's under warranty\". Say \"WORR-un-tee\", not \"wa-RAN-tee\".",
+  "ask": "Have you ever used a warranty? Was it easy?",
+  "syn": [
+   {
+    "w": "guarantee",
+    "diff": "nearly the same, often a promise to give your money back"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-storage",
+  "word": "storage",
+  "ipa": "/ˈstɔː.rɪdʒ/",
+  "say": "STOR-ij",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "space for files",
+    "def": "The amount of space a device has for photos, apps and files.",
+    "ur": "فون یا کمپیوٹر میں محفوظ کرنے کی جگہ، اسٹوریج",
+    "ex": "It's cheap because it has hardly any storage.",
+    "photo": "person frowning at a phone while holding up a camera"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "space for keeping things",
+    "def": "Space in a home or building for keeping things.",
+    "ur": "سامان رکھنے کی جگہ",
+    "ex": "The flat is lovely but has no storage.",
+    "photo": "neat cupboard full of plain boxes and folded blankets"
+   }
+  ],
+  "implied": "The cheapest model always has too little, and most phones can't be given more later. Buy one step bigger than you think you need.",
+  "colls": [
+   "plenty of storage",
+   "run out of storage",
+   "storage space",
+   "cloud storage"
+  ],
+  "pattern": "storage (uncountable); 128 gigabytes of storage",
+  "trap": "\"My phone's memory is full\" is understood, but in shops → \"I've run out of storage\". \"Memory\" there means the part that affects speed.",
+  "ask": "What takes up most of the storage on your phone?",
+  "syn": [],
+  "opp": [],
+  "link": "My phone has no storage left, and neither does my wardrobe."
+ },
+ {
+  "id": "lf-electronics-shop-compatible",
+  "word": "compatible",
+  "ipa": "/kəmˈpæt.ə.bəl/",
+  "say": "kum-PAT-uh-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "able to work together",
+    "def": "Able to work together with another machine or program.",
+    "ur": "ایک دوسرے کے ساتھ چلنے والا، ہم آہنگ",
+    "ex": "Is this charger compatible with my phone?",
+    "photo": "hand trying a charging cable in the bottom of a phone"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "suited as friends or partners",
+    "def": "Able to live or work together happily.",
+    "ur": "ہم مزاج، موافق",
+    "ex": "They're good friends but not compatible as flatmates.",
+    "photo": "two smiling flatmates with opposite tidy and messy desks"
+   }
+  ],
+  "implied": "The most useful word when you buy any cable, ink or spare part. It is also what families say about a possible marriage.",
+  "colls": [
+   "compatible with",
+   "fully compatible",
+   "a compatible charger",
+   "not compatible"
+  ],
+  "pattern": "be compatible WITH something",
+  "trap": "\"Will it match with my phone?\" is about colour → \"Is it compatible with my phone?\" or \"Will it work with my phone?\"",
+  "ask": "What makes two people compatible as flatmates?",
+  "syn": [],
+  "opp": [],
+  "link": "My flatmate and I are compatible, but our chargers aren't."
+ },
+ {
+  "id": "lf-electronics-shop-adaptor",
+  "word": "adaptor",
+  "ipa": "/əˈdæp.tə/",
+  "say": "uh-DAP-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "piece that changes a plug's shape",
+    "def": "A small device that lets a plug fit a different type of socket.",
+    "ur": "اڈاپٹر، پلگ بدلنے والا",
+    "ex": "You'll need an adaptor for UK sockets.",
+    "photo": "small white travel plug with three pins beside a suitcase"
+   }
+  ],
+  "implied": "British plugs have three square pins, so this is the first thing travellers buy. It changes the shape, not the voltage.",
+  "colls": [
+   "a travel adaptor",
+   "a plug adaptor",
+   "a UK adaptor",
+   "pack an adaptor"
+  ],
+  "pattern": "an adaptor for + country/device",
+  "trap": "\"Shoe\" or \"converter\" for this → \"adaptor\". A converter changes the voltage.",
+  "ask": "What would happen if you arrived in London without an adaptor?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-cable",
+  "word": "cable",
+  "ipa": "/ˈkeɪ.bəl/",
+  "say": "KAY-bul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "wire that connects machines",
+    "def": "A thick covered wire that carries electricity or signals.",
+    "ur": "تار، کیبل",
+    "ex": "Does it come with a cable?",
+    "photo": "tangled black and white wires in an open drawer"
+   }
+  ],
+  "implied": "Every home has a drawer of old cables that nobody dares to throw away: an easy joke to share.",
+  "colls": [
+   "a charging cable",
+   "a cable for the TV",
+   "plug in the cable",
+   "a loose cable"
+  ],
+  "pattern": "a cable for + device",
+  "trap": "\"Wire\" is thinner, or the metal inside; \"data wire\" → \"charging cable\" or \"USB cable\".",
+  "ask": "How many cables do you own, and do you know what they are all for?",
+  "syn": [
+   {
+    "w": "lead",
+    "diff": "the British word for the wire on a machine"
+   },
+   {
+    "w": "wire",
+    "diff": "thin, or the bare metal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-rechargeable",
+  "word": "rechargeable",
+  "ipa": "/ˌriːˈtʃɑː.dʒə.bəl/",
+  "say": "ree-CHAH-juh-bul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "can be filled with power again",
+    "def": "That can be filled with electricity again after it runs out.",
+    "ur": "دوبارہ چارج ہونے والا",
+    "ex": "Get the rechargeable torch, not the battery one.",
+    "photo": "small torch charging beside a wall plug on a shelf"
+   }
+  ],
+  "implied": "It costs more at first but saves money. In a country with power cuts it is worth asking about every lamp and fan.",
+  "colls": [
+   "a rechargeable battery",
+   "a rechargeable fan",
+   "a rechargeable torch"
+  ],
+  "pattern": "rechargeable + noun",
+  "trap": "\"Charging fan\" or \"charging light\" → \"a rechargeable fan\", \"a rechargeable light\".",
+  "ask": "Which rechargeable things do you use when the power goes off?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-power-bank",
+  "word": "power bank",
+  "ipa": "/ˈpaʊə ˌbæŋk/",
+  "say": "POW-uh bank",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "portable battery",
+    "def": "A small battery that you carry to charge your phone.",
+    "ur": "پاور بینک",
+    "ex": "Can I borrow your power bank? I'm on two per cent.",
+    "photo": "phone connected to a small portable battery on a train table"
+   }
+  ],
+  "implied": "On planes it must go in hand luggage, never in the big suitcase. Lending yours on a long journey wins friends.",
+  "colls": [
+   "charge a power bank",
+   "carry a power bank",
+   "a slim power bank"
+  ],
+  "pattern": "a power bank",
+  "trap": "\"Portable charger\" is just as good. The capacity is \"ten thousand milliamp hours\", which nobody says: point at the number.",
+  "ask": "When has a power bank saved your day?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-earphones",
+  "word": "earphones",
+  "ipa": "/ˈɪə.fəʊnz/",
+  "say": "EER-fohnz",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small speakers for your ears",
+    "def": "Small speakers that you put in your ears to listen privately.",
+    "ur": "ایئر فون، کانوں میں لگانے والے اسپیکر",
+    "ex": "I left my earphones on the bus again.",
+    "photo": "young commuter with small white pieces in both ears"
+   }
+  ],
+  "implied": "In Britain, playing sound aloud on a bus or train annoys everyone, so these are good manners. The wireless kind are \"earbuds\".",
+  "colls": [
+   "put in your earphones",
+   "wireless earphones",
+   "a pair of earphones",
+   "take out your earphones"
+  ],
+  "pattern": "earphones (plural); a pair of earphones",
+  "trap": "\"Handsfree\" is Pakistani English → \"earphones\". Abroad \"hands-free\" means using the phone without holding it.",
+  "ask": "Do you wear earphones in the street? Is it safe?",
+  "syn": [
+   {
+    "w": "headphones",
+    "diff": "bigger, worn over the head"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-speaker",
+  "word": "speaker",
+  "ipa": "/ˈspiː.kə/",
+  "say": "SPEE-kuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "device that plays sound",
+    "def": "A device that sound or music comes out of.",
+    "ur": "اسپیکر",
+    "ex": "Bring your speaker to the picnic.",
+    "photo": "small round portable music box on a picnic blanket"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who talks",
+    "def": "A person who gives a talk or speaks a language.",
+    "ur": "مقرر، بولنے والا",
+    "ex": "She's a fluent Turkish speaker.",
+    "photo": "woman talking to an audience from a small stage"
+   }
+  ],
+  "implied": "\"You're on speaker\" is a fair warning to a caller that others in the room can hear.",
+  "colls": [
+   "a wireless speaker",
+   "a portable speaker",
+   "turn up the speaker",
+   "put someone on speaker"
+  ],
+  "pattern": "a speaker; on speaker (= the whole room can hear the call)",
+  "trap": "\"Deck\" for a music system is old Pakistani usage → \"speaker\" or \"sound system\".",
+  "ask": "Where do you use a speaker, and do the neighbours mind?",
+  "syn": [],
+  "opp": [],
+  "link": "The guest speaker's microphone didn't work with our speakers."
+ },
+ {
+  "id": "lf-electronics-shop-television",
+  "word": "television",
+  "ipa": "/ˈtel.ɪ.vɪʒ.ən/",
+  "say": "TEL-i-vizh-un",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "TV set",
+    "def": "A piece of equipment with a screen for watching programmes.",
+    "ur": "ٹیلی ویژن، ٹی وی",
+    "ex": "We need a bigger television for the World Cup.",
+    "photo": "large flat screen being mounted on a living-room wall by two men"
+   }
+  ],
+  "implied": "Everyone says \"TV\" or, in Britain, \"telly\". Size is measured corner to corner in inches. In Britain you also need a yearly TV licence to watch live television.",
+  "colls": [
+   "a flat-screen television",
+   "a 50-inch TV",
+   "turn on the television",
+   "watch television"
+  ],
+  "pattern": "a television (the object); on television (what is shown)",
+  "trap": "\"LED\" or \"LCD\" for any TV → \"a TV\". And \"open the TV\" → \"turn on the TV\".",
+  "ask": "How big is your ideal TV, and where would it go?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-freezer",
+  "word": "freezer",
+  "ipa": "/ˈfriː.zə/",
+  "say": "FREE-zuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine for frozen food",
+    "def": "A machine or cupboard that keeps food frozen.",
+    "ur": "فریزر",
+    "ex": "We need a bigger freezer before Eid.",
+    "photo": "open white chest full of frozen food bags"
+   }
+  ],
+  "implied": "In a \"fridge-freezer\" both parts are in one machine. In Britain small flats may only have a tiny ice box, a shock for families who freeze half a cow.",
+  "colls": [
+   "a chest freezer",
+   "a fridge-freezer",
+   "put it in the freezer",
+   "defrost the freezer"
+  ],
+  "pattern": "in the freezer",
+  "trap": "\"Deep freezer\" → \"chest freezer\" (the lid opens upwards) or just \"freezer\".",
+  "ask": "What is always in your freezer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-tablet",
+  "word": "tablet",
+  "ipa": "/ˈtæb.lət/",
+  "say": "TAB-lut",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat touch-screen computer",
+    "def": "A flat computer, larger than a phone, that you control by touching the screen.",
+    "ur": "ٹیبلٹ، بڑی اسکرین والا آلہ",
+    "ex": "I'm after a cheap tablet for the kids.",
+    "photo": "small child drawing with a finger on a flat glass screen"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "medicine you swallow",
+    "def": "A small round piece of medicine.",
+    "ur": "گولی",
+    "ex": "Take one tablet after dinner.",
+    "photo": "hand holding a small round white pill beside water"
+   }
+  ],
+  "implied": "Parents buy them to get an hour of peace. \"iPad\" is one brand, but many people use it for every tablet.",
+  "colls": [
+   "a cheap tablet",
+   "a drawing tablet",
+   "watch films on a tablet",
+   "charge the tablet"
+  ],
+  "pattern": "a tablet; on a tablet",
+  "trap": "\"Tab\" is common in Pakistan, but abroad a \"tab\" is a page in a browser → \"tablet\".",
+  "ask": "Do you prefer reading on a tablet, a phone or paper?",
+  "syn": [],
+  "opp": [],
+  "link": "Grandad watched films on his tablet and forgot to take his tablets."
+ },
+ {
+  "id": "lf-electronics-shop-built-in",
+  "word": "built-in",
+  "ipa": "/ˌbɪltˈɪn/",
+  "say": "bilt-IN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "part of the thing itself",
+    "def": "Included as a fixed part of something.",
+    "ur": "پہلے سے لگا ہوا، بلٹ اِن",
+    "ex": "It has a built-in stabiliser.",
+    "photo": "oven fitted neatly into a row of kitchen cupboards"
+   }
+  ],
+  "implied": "It saves space and money because nothing extra is needed, but if that part breaks, the whole machine must go for repair.",
+  "colls": [
+   "a built-in camera",
+   "a built-in oven",
+   "built-in storage",
+   "a built-in microphone"
+  ],
+  "pattern": "built-in + noun",
+  "trap": "\"It has inbuilt camera\" is mostly Indian English → \"It has a built-in camera\".",
+  "ask": "Which built-in feature would you like your home to have?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-capacity",
+  "word": "capacity",
+  "ipa": "/kəˈpæs.ə.ti/",
+  "say": "kuh-PAS-uh-tee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "how much it holds",
+    "def": "The amount that something can hold or produce.",
+    "ur": "گنجائش",
+    "ex": "What's the capacity of this washing machine?",
+    "photo": "large round drum being filled with a week of dirty clothes"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "ability",
+    "def": "The ability to do or understand something.",
+    "ur": "صلاحیت",
+    "ex": "She has a great capacity for hard work.",
+    "photo": "student studying late at a desk with several open books"
+   }
+  ],
+  "implied": "Washing machines are sold by kilos, fridges by litres, batteries by hours. Asking \"Is it enough for five people?\" gets a clearer answer than numbers.",
+  "colls": [
+   "a capacity of eight kilos",
+   "a large capacity",
+   "full capacity",
+   "battery capacity"
+  ],
+  "pattern": "a capacity of + number; the capacity to do something",
+  "trap": "\"How much its capacity is?\" → \"What's its capacity?\" or \"How much does it hold?\"",
+  "ask": "How big a washing machine does your family need?",
+  "syn": [],
+  "opp": [],
+  "link": "My capacity for ironing is smaller than this machine's capacity for clothes."
+ },
+ {
+  "id": "lf-electronics-shop-energy-efficient",
+  "word": "energy-efficient",
+  "ipa": "/ˌen.ə.dʒi ɪˈfɪʃ.ənt/",
+  "say": "en-uh-jee i-FISH-unt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "using little electricity",
+    "def": "Using only a small amount of electricity for the work it does.",
+    "ur": "کم بجلی خرچ کرنے والا",
+    "ex": "It's dearer, but far more energy-efficient.",
+    "photo": "cool modern fridge in a tidy sunlit kitchen"
+   }
+  ],
+  "implied": "In Britain each large appliance has a coloured label from A (best) to G (worst). With today's bills it's the first thing people look at.",
+  "colls": [
+   "an energy-efficient fridge",
+   "more energy-efficient",
+   "an energy-efficient light bulb",
+   "energy efficiency"
+  ],
+  "pattern": "energy-efficient + noun",
+  "trap": "\"It takes less units\" → \"It uses less electricity\" or \"It's more energy-efficient\".",
+  "ask": "How do you keep your electricity use low?",
+  "syn": [
+   {
+    "w": "economical",
+    "diff": "cheap to run, also for cars"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-voltage",
+  "word": "voltage",
+  "ipa": "/ˈvəʊl.tɪdʒ/",
+  "say": "VOHL-tij",
+  "level": "B2",
+  "register": "technical",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strength of electric power",
+    "def": "The force of an electric current, measured in volts.",
+    "ur": "وولٹیج",
+    "ex": "Check the voltage before you plug in anything from America.",
+    "photo": "worker testing a wall socket with a small yellow meter"
+   }
+  ],
+  "implied": "Pakistan and Britain are both around 230 volts, so things travel well between them. American machines at 120 volts can burn out.",
+  "colls": [
+   "high voltage",
+   "low voltage",
+   "check the voltage",
+   "a voltage stabiliser"
+  ],
+  "pattern": "the voltage (uncountable or singular)",
+  "trap": "\"The light is low\" (when lamps are weak) → \"The voltage is low\".",
+  "ask": "What happens to machines in your area when the voltage drops?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-set-up",
+  "word": "set up",
+  "ipa": "/ˌset ˈʌp/",
+  "say": "set UP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make ready to use",
+    "def": "To put a machine in place and make it ready to use.",
+    "ur": "لگانا، چلنے کے قابل بنانا",
+    "ex": "Can somebody help me set up the printer?",
+    "photo": "father and daughter connecting wires behind a new television"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "start a business",
+    "def": "To start a business or organisation.",
+    "ur": "قائم کرنا، شروع کرنا",
+    "ex": "She set up her own repair shop.",
+    "photo": "young woman opening her small new workshop door"
+   }
+  ],
+  "implied": "In Britain large shops may charge for delivery and more for setting up, so ask what is included.",
+  "colls": [
+   "set up a phone",
+   "set up the TV",
+   "easy to set up",
+   "set up a business"
+  ],
+  "pattern": "set something up; set up something",
+  "trap": "The noun is \"set-up\" and the verb is two words: \"I will setup it\" → \"I'll set it up\".",
+  "ask": "Who sets up new devices in your home?",
+  "syn": [],
+  "opp": [],
+  "link": "He set up a small company that sets up computers for schools."
+ },
+ {
+  "id": "lf-electronics-shop-user-manual",
+  "word": "user manual",
+  "ipa": "/ˈjuː.zə ˌmæn.ju.əl/",
+  "say": "YOO-zuh man-yoo-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "book that explains a machine",
+    "def": "A small book that explains how to use a machine.",
+    "ur": "استعمال کی ہدایات کی کتاب",
+    "ex": "Have you still got the user manual?",
+    "photo": "small open booklet beside a new coffee machine"
+   }
+  ],
+  "implied": "Nobody reads it, and everyone looks for it six months later. Today it is usually a file on the maker's website.",
+  "colls": [
+   "read the user manual",
+   "check the user manual",
+   "lose the user manual"
+  ],
+  "pattern": "the user manual (for + machine)",
+  "trap": "\"Catalogue\" (often said as \"kaitlog\" in Pakistan) is a list of things to buy → \"user manual\" or \"instructions\".",
+  "ask": "Do you read the user manual or just press buttons?",
+  "syn": [
+   {
+    "w": "instructions",
+    "diff": "the steps themselves, on paper or on the box"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-instalment",
+  "word": "instalment",
+  "ipa": "/ɪnˈstɔːl.mənt/",
+  "say": "in-STORL-munt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one of several payments",
+    "def": "One of several regular payments for something.",
+    "ur": "قسط",
+    "ex": "You can pay in twelve monthly instalments.",
+    "photo": "customer signing papers at a shop desk beside a new fridge"
+   }
+  ],
+  "implied": "Ask \"Is it interest-free?\" Then ask for the total price, because small monthly numbers make expensive things look cheap. American spelling: \"installment\".",
+  "colls": [
+   "pay in instalments",
+   "monthly instalments",
+   "the first instalment",
+   "interest-free instalments"
+  ],
+  "pattern": "pay in instalments; pay an instalment of + amount",
+  "trap": "\"I took it on instalments\" → \"I'm paying for it in instalments\".",
+  "ask": "What would you buy in instalments, and what never?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-trade-in",
+  "word": "trade in",
+  "ipa": "/ˌtreɪd ˈɪn/",
+  "say": "trayd IN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give the old as part payment",
+    "def": "To give your old phone, car or machine as part of the payment for a new one.",
+    "ur": "پرانی چیز دے کر نئی لینا",
+    "ex": "I traded in my old phone and got eighty pounds off.",
+    "photo": "customer handing an old phone over a counter for a new one"
+   }
+  ],
+  "implied": "Easy but not the best price; selling it yourself brings more. Wipe your photos and accounts first.",
+  "colls": [
+   "trade in your old phone",
+   "trade it in for",
+   "a trade-in price",
+   "trade in a car"
+  ],
+  "pattern": "trade something in (for something)",
+  "trap": "\"Exchange my old mobile with new\" → \"I'd like to trade in my old phone\".",
+  "ask": "Would you trade in your phone, sell it or give it to a relative?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-out-of-the-box",
+  "word": "out of the box",
+  "ipa": "/ˌaʊt əv ðə ˈbɒks/",
+  "say": "owt uv thuh BOKS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ready at once",
+    "def": "Ready to use as soon as you open the box.",
+    "ur": "ڈبے سے نکالتے ہی قابلِ استعمال",
+    "ex": "It works straight out of the box.",
+    "photo": "child happily using a new toy robot beside its open box"
+   },
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "in a fresh, creative way",
+    "def": "In \"think outside the box\": in an unusual and creative way.",
+    "ur": "روایت سے ہٹ کر",
+    "ex": "We need some thinking outside the box.",
+    "photo": "person drawing a surprising idea on a large blank sheet"
+   }
+  ],
+  "implied": "A selling point for people who hate setting things up. For ideas, British people prefer \"outside the box\", a phrase some find tired.",
+  "colls": [
+   "straight out of the box",
+   "work out of the box",
+   "think outside the box"
+  ],
+  "pattern": "work (straight) out of the box",
+  "trap": "\"Think out of box\" → \"think outside the box\".",
+  "ask": "Did your last new device work straight out of the box?",
+  "syn": [],
+  "opp": [],
+  "link": "The camera worked out of the box, but the advert took some thinking outside it."
+ },
+ {
+  "id": "lf-electronics-shop-can-i-help-you-find-something",
+  "word": "Can I help you find something?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "staff offering help",
+    "def": "A shop worker offers to help you.",
+    "ur": "کیا میں کچھ ڈھونڈنے میں مدد کروں؟",
+    "ex": "\"Can I help you find something?\" \"Yes, I'm after a cheap printer.\""
+   }
+  ],
+  "implied": "Staff in big electronics shops may earn from sales, so kind advice can be for the dearer one. \"I'm just browsing\" sends them away politely.",
+  "colls": [
+   "I'm after a...",
+   "I'm just browsing, thanks.",
+   "Who can I ask about laptops?"
+  ],
+  "pattern": "help somebody find something (no \"to\" needed)",
+  "trap": "\"I want one laptop, show me\" → \"I'm looking for a laptop. Could you show me a few?\"",
+  "ask": "You need a laptop for studying. Answer the assistant and give your budget.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-which-one-would-you-go-for",
+  "word": "Which one would you go for?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for personal advice",
+    "def": "You ask which product the assistant would choose.",
+    "ur": "آپ کون سا لیتے؟",
+    "ex": "\"Which one would you go for?\" \"Honestly? The cheaper one. You won't notice the difference.\""
+   }
+  ],
+  "implied": "It asks for an honest opinion, person to person, and often gets one. \"Go for\" means choose, not walk.",
+  "colls": [
+   "What would you recommend?",
+   "Is it worth the extra?",
+   "Honestly, I'd..."
+  ],
+  "pattern": "Which one would you + go for/choose?",
+  "trap": "\"Which is best one?\" → \"Which one would you go for?\" or \"Which is the best one for me?\"",
+  "ask": "Ask a shop assistant to help you choose between two phones.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-whats-the-difference-between-these-two",
+  "word": "What's the difference between these two?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "comparing products",
+    "def": "You ask how two similar products differ.",
+    "ur": "ان دونوں میں کیا فرق ہے؟",
+    "ex": "\"What's the difference between these two?\" \"This one has twice the storage.\""
+   }
+  ],
+  "implied": "A question that makes staff explain in plain words. If the answer is full of numbers, say \"What does that mean for me?\"",
+  "colls": [
+   "Why is this one dearer?",
+   "Is it worth the extra money?",
+   "They're basically the same."
+  ],
+  "pattern": "the difference between A and B",
+  "trap": "\"What is difference in both?\" → \"What's the difference between these two?\" Don't drop \"the\".",
+  "ask": "Compare your phone with a friend's: what's the difference between them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-does-it-come-with-a-charger",
+  "word": "Does it come with a charger?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking what's included",
+    "def": "You ask if something is included in the price.",
+    "ur": "کیا اس کے ساتھ چارجر ملتا ہے؟",
+    "ex": "\"Does it come with a charger?\" \"Just the cable, I'm afraid. The plug is extra.\""
+   }
+  ],
+  "implied": "Always worth asking, because many new phones have no plug in the box. \"Extra\" here means you pay more.",
+  "colls": [
+   "What's in the box?",
+   "Are batteries included?",
+   "sold separately"
+  ],
+  "pattern": "come with + noun",
+  "trap": "\"Charger is with it?\" → \"Does it come with a charger?\"",
+  "ask": "You're buying a laptop. Ask about three things that may or may not be included.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-can-i-see-it-working",
+  "word": "Can I see it working?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for a demonstration",
+    "def": "You ask to see the machine switched on before you buy.",
+    "ur": "کیا آپ اسے چلا کر دکھا سکتے ہیں؟",
+    "ex": "\"Can I see it working?\" \"Sure, I'll plug it in for you.\""
+   }
+  ],
+  "implied": "Essential when you buy second-hand: a seller who refuses is hiding something. In big shops you try the one on display.",
+  "colls": [
+   "Could you plug it in?",
+   "Can I try it out?",
+   "Is this the display model?"
+  ],
+  "pattern": "see something + -ing",
+  "trap": "\"Show me by running it\" → \"Can I see it working?\"",
+  "ask": "You're buying a used TV from a stranger. What do you ask to see?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-it-wont-turn-on",
+  "word": "It won't turn on.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "reporting a dead machine",
+    "def": "You explain that a machine does not start.",
+    "ur": "یہ آن ہی نہیں ہو رہا",
+    "ex": "\"What seems to be the problem?\" \"It won't turn on. I've tried two different sockets.\""
+   }
+  ],
+  "implied": "\"Won't\" makes the machine sound stubborn. Adding what you've already tried stops them asking \"Have you plugged it in?\"",
+  "colls": [
+   "It keeps switching itself off.",
+   "It's making a funny noise.",
+   "I've tried charging it."
+  ],
+  "pattern": "It won't + verb (= it refuses to)",
+  "trap": "\"It is not opening\" → \"It won't turn on\". You open a box, not a machine.",
+  "ask": "Your two-week-old kettle is dead. Explain the problem at the shop.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-how-long-is-it-guaranteed-for",
+  "word": "How long is it guaranteed for?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about the guarantee",
+    "def": "You ask how long the free repair or replacement promise lasts.",
+    "ur": "اس کی گارنٹی کتنے عرصے کی ہے؟",
+    "ex": "\"How long is it guaranteed for?\" \"Two years, but keep your receipt.\""
+   }
+  ],
+  "implied": "Ask who gives it as well: the shop or the maker. It decides where you must go when it breaks.",
+  "colls": [
+   "Is it still under guarantee?",
+   "parts and labour",
+   "What does it cover?"
+  ],
+  "pattern": "How long is + thing + guaranteed for?",
+  "trap": "\"How much is guarantee?\" asks for the price → \"How long is the guarantee?\"",
+  "ask": "You're buying an expensive fridge. What do you ask about its guarantee?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-id-rather-not-spend-more-than-that",
+  "word": "I'd rather not spend more than that.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "setting a money limit",
+    "def": "You politely tell the seller your limit.",
+    "ur": "میں اس سے زیادہ خرچ نہیں کرنا چاہتا",
+    "ex": "\"This one's only fifty pounds more.\" \"I'd rather not spend more than that.\""
+   }
+  ],
+  "implied": "Firm but polite, and it needs no reason. A British seller will usually stop pushing at once.",
+  "colls": [
+   "My budget's about three hundred.",
+   "Have you got anything cheaper?",
+   "That's over my budget."
+  ],
+  "pattern": "I'd rather (not) + verb (no \"to\")",
+  "trap": "\"I have only this much\" is fine but weak → \"I'd rather not spend more than that\".",
+  "ask": "A salesperson keeps showing you dearer phones. How do you stop them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-could-you-carry-it-to-the-car",
+  "word": "Could you carry it to the car for me?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking help with something heavy",
+    "def": "You ask staff to take a heavy box to your car.",
+    "ur": "کیا آپ اسے گاڑی تک پہنچا دیں گے؟",
+    "ex": "\"Could you carry it to the car for me?\" \"No problem. Where are you parked?\""
+   }
+  ],
+  "implied": "In many British shops nobody helps unless you ask, and no tip is expected. Say thanks, and that's enough.",
+  "colls": [
+   "Have you got a trolley?",
+   "Will it fit in my car?",
+   "I'm parked just outside."
+  ],
+  "pattern": "Could you + verb + it + to + place + for me?",
+  "trap": "\"Send a boy with me\" → \"Could someone help me carry it to the car?\"",
+  "ask": "You've bought a microwave and your car is far away. Ask for help.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-electronics-shop-its-cheaper-online",
+  "word": "It's cheaper online.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "pointing out a better price",
+    "def": "You say the same thing costs less on the internet.",
+    "ur": "آن لائن سستا مل رہا ہے",
+    "ex": "\"It's cheaper online. Can you match the price?\" \"Let me check with my manager.\""
+   }
+  ],
+  "implied": "In Britain this is how you bargain in a big shop: not \"last price?\", but showing a real lower price from another shop.",
+  "colls": [
+   "Can you match it?",
+   "I've seen it for less.",
+   "Is that your best price?"
+  ],
+  "pattern": "It's + comparative + place",
+  "trap": "\"Online it is in less price\" → \"It's cheaper online\".",
+  "ask": "You find the same TV for forty pounds less. What do you say to the assistant?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

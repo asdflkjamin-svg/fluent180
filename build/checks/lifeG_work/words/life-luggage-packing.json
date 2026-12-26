@@ -1,0 +1,1380 @@
+[
+ {
+  "id": "lf-luggage-packing-holdall",
+  "word": "holdall",
+  "ipa": "/ˈhəʊld.ɔːl/",
+  "say": "HOHLD-awl",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large soft travel bag",
+    "def": "A large, soft bag with handles for clothes on short trips.",
+    "ur": "سفری تھیلا، بیگ",
+    "ex": "One holdall is plenty for a weekend.",
+    "photo": "big soft canvas bag with two handles standing on a bed"
+   }
+  ],
+  "implied": "It bends into tight car boots, but your shoulder pays the price. It suggests a weekend, the gym or a sudden departure.",
+  "colls": [
+   "pack a holdall",
+   "a leather holdall",
+   "a sports holdall",
+   "throw it in a holdall"
+  ],
+  "pattern": "IN a holdall",
+  "trap": "\"Travelling bag\" is understood; in a shop say \"holdall\" in Britain and \"duffel bag\" in America.",
+  "ask": "Do you prefer a soft bag or a hard case? Why?",
+  "syn": [
+   {
+    "w": "duffel bag",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-wheelie-case",
+  "word": "wheelie case",
+  "ipa": "/ˈwiː.li ˌkeɪs/",
+  "say": "WEE-lee kayss",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small suitcase on wheels",
+    "def": "A suitcase with wheels that you pull behind you.",
+    "ur": "پہیوں والا سوٹ کیس",
+    "ex": "My wheelie case makes a terrible noise on the old streets.",
+    "photo": "woman pulling a small case over stone paving in an old town"
+   }
+  ],
+  "implied": "At five in the morning the rattle of one wakes the whole street, so kind travellers carry it. Shops call it \"cabin luggage\".",
+  "colls": [
+   "pull a wheelie case",
+   "a small wheelie case",
+   "a wheelie case with a broken wheel"
+  ],
+  "pattern": "pull a wheelie case BEHIND you",
+  "trap": "\"Trolley bag\" (Pakistani and Indian) → \"wheelie case\" or \"suitcase on wheels\". A \"trolley\" is the airport cart.",
+  "ask": "Describe your suitcase so well that a stranger could find it.",
+  "syn": [
+   {
+    "w": "roller bag",
+    "diff": "one American name"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-bum-bag",
+  "word": "bum bag",
+  "ipa": "/ˈbʌm ˌbæɡ/",
+  "say": "BUM bag",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small bag worn round the waist",
+    "def": "A small bag on a belt that you wear round your waist.",
+    "ur": "کمر پر باندھنے والا چھوٹا بیگ",
+    "ex": "I keep my passport in a bum bag under my jacket.",
+    "photo": "tourist with a small zipped pouch on a belt around his waist"
+   }
+  ],
+  "implied": "Once the badge of the uncool tourist, now fashionable again across the chest. It is quite safe from thieves when it is in front.",
+  "colls": [
+   "wear a bum bag",
+   "a bum bag round my waist",
+   "keep money in a bum bag"
+  ],
+  "pattern": "wear a bum bag; keep something IN a bum bag",
+  "trap": "In America say \"fanny pack\", but NEVER say that in Britain, where \"fanny\" is a rude word. \"Bum\" is only a mild, childish word for your bottom.",
+  "ask": "Would you wear a bum bag? Where do you keep money when you travel?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-money-belt",
+  "word": "money belt",
+  "ipa": "/ˈmʌn.i ˌbelt/",
+  "say": "MUN-ee belt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "hidden belt for cash",
+    "def": "A flat belt worn under clothes to hide money and documents.",
+    "ur": "پیسے چھپانے والی پیٹی",
+    "ex": "He keeps his cards in a money belt under his shirt.",
+    "photo": "flat cloth pouch with banknotes half hidden under a lifted shirt"
+   }
+  ],
+  "implied": "Useful, until you must undress in a shop to pay. Keep small money in your pocket and the rest hidden.",
+  "colls": [
+   "wear a money belt",
+   "hide cash in a money belt",
+   "a money belt under your clothes"
+  ],
+  "pattern": "wear a money belt UNDER your clothes",
+  "trap": "It is not a rich person's belt. A \"bum bag\" is seen; a \"money belt\" is hidden.",
+  "ask": "What are your tricks for keeping money safe on a journey?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-compartment",
+  "word": "compartment",
+  "ipa": "/kəmˈpɑːt.mənt/",
+  "say": "kum-PAHT-munt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "separate part of a bag",
+    "def": "One of the separate parts inside a bag, fridge or vehicle.",
+    "ur": "خانہ",
+    "ex": "The laptop goes in the padded compartment at the back.",
+    "photo": "open backpack showing several neat inner sections with zips"
+   }
+  ],
+  "implied": "People buy bags for their compartments and then forget what is in which. \"It's in the front compartment\" is easier to follow than \"in the bag\".",
+  "colls": [
+   "a separate compartment",
+   "the main compartment",
+   "a secret compartment",
+   "the front compartment",
+   "a freezer compartment"
+  ],
+  "pattern": "IN the front compartment; a compartment FOR + noun",
+  "trap": "Not \"department\" (part of an organisation). In a train, a \"compartment\" is a small room with seats.",
+  "ask": "Describe your bag: how many compartments, and what goes where?",
+  "syn": [
+   {
+    "w": "pocket",
+    "diff": "smaller and flatter, often on the outside"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-padlock",
+  "word": "padlock",
+  "ipa": "/ˈpæd.lɒk/",
+  "say": "PAD-lok",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small removable lock",
+    "def": "A small lock with a metal loop that you can put on a bag, gate or locker.",
+    "ur": "تالا",
+    "ex": "I lost the key to my own padlock, of course.",
+    "photo": "small brass lock hanging through two zips of a suitcase"
+   }
+  ],
+  "implied": "For flights to America it should be a special type that officers can open; others may be cut off. It stops curious hands, not real thieves.",
+  "colls": [
+   "put a padlock on",
+   "a padlock and key",
+   "a broken padlock",
+   "open the padlock",
+   "cut the padlock"
+  ],
+  "pattern": "put a padlock ON something; also a verb: padlock the gate",
+  "trap": "\"Lock\" is fine in general, but a hostel asks \"Have you got a padlock?\" for its lockers.",
+  "ask": "What in your home has a padlock on it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-combination-lock",
+  "word": "combination lock",
+  "ipa": "/ˌkɒm.bɪˈneɪ.ʃən ˌlɒk/",
+  "say": "kom-bi-NAY-shun lok",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "lock opened by a number",
+    "def": "A lock that opens with a set of numbers instead of a key.",
+    "ur": "نمبروں والا تالا",
+    "ex": "I've forgotten the number for my combination lock.",
+    "photo": "thumb turning tiny number wheels on the side of a suitcase"
+   }
+  ],
+  "implied": "Half the world uses 000 or the year of their birth. Tell someone you trust the number, or keep it in your phone.",
+  "colls": [
+   "a three-digit combination lock",
+   "set the combination lock",
+   "forget the combination",
+   "a suitcase with a combination lock"
+  ],
+  "pattern": "a combination lock; \"the combination\" = the number",
+  "trap": "\"Number lock\" → \"combination lock\".",
+  "ask": "What would you do if you forgot the number of your suitcase lock?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-luggage-tag",
+  "word": "luggage tag",
+  "ipa": "/ˈlʌɡ.ɪdʒ ˌtæɡ/",
+  "say": "LUG-ij tag",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "name label on a bag",
+    "def": "A label tied to a bag with your name and contact details.",
+    "ur": "سامان پر لگا نام کا ٹیگ",
+    "ex": "Put a luggage tag on it, and a red ribbon too.",
+    "photo": "leather label with a strap tied to the handle of a black case"
+   }
+  ],
+  "implied": "Write a phone number and email, not your home address: that tells people that your house is empty.",
+  "colls": [
+   "a leather luggage tag",
+   "fill in the luggage tag",
+   "tie on a luggage tag",
+   "the luggage tag came off"
+  ],
+  "pattern": "a luggage tag ON a bag",
+  "trap": "\"Tag\" and \"sticker\" differ: the airline sticks a long paper on; your own tag is tied on.",
+  "ask": "What do you do so that nobody takes your bag by mistake?",
+  "syn": [
+   {
+    "w": "label",
+    "diff": "the general word, including the sticky kind"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-luggage-scales",
+  "word": "luggage scales",
+  "ipa": "/ˈlʌɡ.ɪdʒ ˌskeɪlz/",
+  "say": "LUG-ij skaylz",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small tool for weighing bags",
+    "def": "A small tool with a hook for weighing a bag before you travel.",
+    "ur": "سامان تولنے کا آلہ",
+    "ex": "My mum won't leave the house without her luggage scales.",
+    "photo": "hand lifting a suitcase hanging from a small digital hook"
+   }
+  ],
+  "implied": "The most Pakistani object in any British airport: the family kneeling round an open case, moving mangoes from one bag to another.",
+  "colls": [
+   "a pair of luggage scales",
+   "digital luggage scales",
+   "use luggage scales",
+   "borrow your luggage scales"
+  ],
+  "pattern": "plural in Britain: the scales ARE",
+  "trap": "\"Weight machine\" → \"scales\". Without them: stand on the bathroom scales with the bag and then without it.",
+  "ask": "What has your family taken out of a case at the airport?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-packing-list",
+  "word": "packing list",
+  "ipa": "/ˈpæk.ɪŋ ˌlɪst/",
+  "say": "PAK-ing list",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "list of things to take",
+    "def": "A list of things you want to take with you on a trip.",
+    "ur": "سامان کی فہرست",
+    "ex": "I tick things off my packing list as I go.",
+    "photo": "handwritten list beside folded shirts and a half-filled suitcase"
+   }
+  ],
+  "implied": "Making one marks the organised half of any couple. The other half packs at midnight.",
+  "colls": [
+   "make a packing list",
+   "tick off the packing list",
+   "a packing list for camping",
+   "check the packing list"
+  ],
+  "pattern": "a packing list FOR + trip",
+  "trap": "\"List of luggages\" → \"packing list\".",
+  "ask": "Say your packing list for a week in a cold country.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-essentials",
+  "word": "essentials",
+  "ipa": "/ɪˈsen.ʃəlz/",
+  "say": "i-SEN-shulz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "things you cannot do without",
+    "def": "The most important things that you need.",
+    "ur": "ضروری اشیا",
+    "ex": "Just pack the essentials; we can buy the rest there.",
+    "photo": "passport, phone, charger, medicine and wallet laid out on a table"
+   }
+  ],
+  "implied": "\"Just the essentials\" is a promise nobody keeps. What people call essential tells you a lot: for some it is medicine, for others a hair dryer.",
+  "colls": [
+   "pack the essentials",
+   "just the essentials",
+   "travel essentials",
+   "the bare essentials"
+  ],
+  "pattern": "THE essentials (plural)",
+  "trap": "\"Necessary things\" is correct but heavier. The adjective is \"essential\": \"Water is essential\".",
+  "ask": "What are your five travel essentials?",
+  "syn": [],
+  "opp": [
+   "luxuries"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-washbag",
+  "word": "washbag",
+  "ipa": "/ˈwɒʃ.bæɡ/",
+  "say": "WOSH-bag",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small bag for toothbrush and soap",
+    "def": "A small bag for your toothbrush, soap and other washing things.",
+    "ur": "ٹوتھ برش، صابن وغیرہ کا چھوٹا بیگ",
+    "ex": "I left my washbag hanging in the hotel bathroom.",
+    "photo": "small zipped bag with toothbrush, soap and razor by a sink"
+   }
+  ],
+  "implied": "The last thing packed and the first thing forgotten, because you use it on the morning you leave.",
+  "colls": [
+   "pack your washbag",
+   "a waterproof washbag",
+   "forget your washbag",
+   "a hanging washbag"
+  ],
+  "pattern": "IN my washbag",
+  "trap": "It is not for dirty clothes: that is a \"laundry bag\".",
+  "ask": "What is in your washbag?",
+  "syn": [
+   {
+    "w": "toiletry bag",
+    "diff": "the American name"
+   },
+   {
+    "w": "sponge bag",
+    "diff": "the older British one"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-travel-size",
+  "word": "travel-size",
+  "ipa": "/ˈtræv.əl ˌsaɪz/",
+  "say": "TRAV-ul syz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "small enough for a trip",
+    "def": "Sold in a very small size for journeys.",
+    "ur": "سفر کے لیے چھوٹے سائز کا",
+    "ex": "Get a travel-size toothpaste at the chemist's.",
+    "photo": "row of tiny plastic bottles of shampoo next to a normal big one"
+   }
+  ],
+  "implied": "Sweet, tiny and overpriced. Clever travellers refill the same little bottles for years.",
+  "colls": [
+   "travel-size shampoo",
+   "travel-size bottles",
+   "buy it travel-size",
+   "travel-size toiletries"
+  ],
+  "pattern": "a travel-size + noun",
+  "trap": "\"Small small bottles\" → \"travel-size bottles\".",
+  "ask": "Is it better to buy travel-size things or fill your own bottles?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-neck-pillow",
+  "word": "neck pillow",
+  "ipa": "/ˈnek ˌpɪl.əʊ/",
+  "say": "NEK pil-oh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "curved travel pillow",
+    "def": "A pillow shaped like a U that supports your neck when you sleep sitting up.",
+    "ur": "گردن کا تکیہ",
+    "ex": "He wore his neck pillow all the way through the airport.",
+    "photo": "sleeping passenger with a soft grey curved cushion round the neck"
+   }
+  ],
+  "implied": "Wearing it while walking about looks funny, but every traveller secretly understands: it does not fit anywhere else.",
+  "colls": [
+   "a neck pillow for the flight",
+   "an inflatable neck pillow",
+   "sleep with a neck pillow",
+   "forget your neck pillow"
+  ],
+  "pattern": "a neck pillow",
+  "trap": "\"Travelling pillow\" → \"neck pillow\" or \"travel pillow\".",
+  "ask": "What helps you to sleep on a bus, train or plane?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-change-of-clothes",
+  "word": "change of clothes",
+  "ipa": "/ˌtʃeɪndʒ əv ˈkləʊðz/",
+  "say": "chaynj uv KLOHDHZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "spare set of clothes",
+    "def": "An extra set of clothes to put on if the first ones get dirty or wet.",
+    "ur": "ایک اضافی جوڑا کپڑے",
+    "ex": "Keep a change of clothes in your hand luggage, just in case.",
+    "photo": "folded shirt, trousers and socks beside an open small rucksack"
+   }
+  ],
+  "implied": "Parents of small children never travel without one; everyone else learns after their suitcase goes missing once.",
+  "colls": [
+   "a change of clothes",
+   "pack a change of clothes",
+   "bring a change of clothes",
+   "no change of clothes"
+  ],
+  "pattern": "a change OF clothes",
+  "trap": "\"One extra dress\" → \"a change of clothes\". In English a \"dress\" is one long piece for women, not an outfit for a man.",
+  "ask": "When would you be glad that you had a change of clothes?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-spare",
+  "word": "spare",
+  "ipa": "/speə/",
+  "say": "SPAIR",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "extra, kept in case",
+    "def": "Extra, and kept for when you need it.",
+    "ur": "اضافی، فالتو",
+    "ex": "Have you got a spare bag I could use?",
+    "photo": "neat pile of extra socks and a folded cloth bag on a bed"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "be able to give",
+    "def": "To be able to give time, money or a thing to somebody.",
+    "ur": "(وقت، پیسہ) دے سکنا، نکالنا",
+    "ex": "Can you spare five minutes to help me close this?",
+    "photo": "man kneeling on a suitcase while a friend pulls the zip"
+   }
+  ],
+  "implied": "\"Can you spare...?\" shows respect: it admits that the other person also needs it. \"Spare me the details!\" means please do not tell me.",
+  "colls": [
+   "a spare key",
+   "a spare battery",
+   "a spare pair of glasses",
+   "spare a minute",
+   "go spare"
+  ],
+  "pattern": "a spare + noun; spare somebody something",
+  "trap": "\"Extra\" suggests more than normal; \"spare\" means kept in case. \"Stepney\" (Pakistani for the extra wheel) → \"spare wheel\".",
+  "ask": "What spare things do you take on a long trip?",
+  "syn": [],
+  "opp": [],
+  "link": "Could you spare a moment to find your spare key?"
+ },
+ {
+  "id": "lf-luggage-packing-valuables",
+  "word": "valuables",
+  "ipa": "/ˈvæl.jə.bəlz/",
+  "say": "VAL-yuh-bulz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "expensive things you own",
+    "def": "Small things that are worth a lot of money, such as jewellery and cameras.",
+    "ur": "قیمتی چیزیں",
+    "ex": "Never put valuables in your checked bag.",
+    "photo": "gold ring, watch, camera and banknotes on a dark cloth"
+   }
+  ],
+  "implied": "Hotels and airlines use it to protect themselves: if you left valuables somewhere silly, they will not pay.",
+  "colls": [
+   "keep your valuables safe",
+   "leave valuables in the safe",
+   "carry your valuables with you",
+   "no valuables left in the car"
+  ],
+  "pattern": "plural only: your valuables ARE",
+  "trap": "\"My costly things\" → \"my valuables\". The adjective is \"valuable\": \"a valuable ring\".",
+  "ask": "Where do you keep your valuables while travelling?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-roll-up",
+  "word": "roll up",
+  "ipa": "/ˌrəʊl ˈʌp/",
+  "say": "rohl UP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "turn something into a tube shape",
+    "def": "To turn cloth or paper over and over into a tube.",
+    "ur": "لپیٹنا، گول کرنا",
+    "ex": "Roll up your T-shirts; they take less space.",
+    "photo": "hands turning a grey T-shirt into a tight tube beside a case"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "arrive, often late (informal)",
+    "def": "To arrive somewhere in a relaxed way, usually late.",
+    "ur": "(دیر سے، آرام سے) آ ٹپکنا",
+    "ex": "He rolled up at the station two minutes before the train.",
+    "photo": "relaxed man with sunglasses strolling towards a train as others hurry"
+   }
+  ],
+  "implied": "Rolling or folding is the oldest argument in travel. \"Roll up your sleeves\" means get ready for hard work.",
+  "colls": [
+   "roll up your clothes",
+   "roll up a sleeping bag",
+   "roll up your sleeves",
+   "roll up late"
+  ],
+  "pattern": "roll something UP; roll up (AT + place)",
+  "trap": "\"Fold in round\" → \"roll up\".",
+  "ask": "Do you roll or fold your clothes? Convince a friend that your way is better.",
+  "syn": [],
+  "opp": [],
+  "link": "I rolled up my shirts at midnight and still rolled up late for the flight."
+ },
+ {
+  "id": "lf-luggage-packing-stuff",
+  "word": "stuff",
+  "ipa": "/stʌf/",
+  "say": "STUF",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "things in general",
+    "def": "A general word for things, especially your own things.",
+    "ur": "چیزیں، سامان",
+    "ex": "Whose stuff is this on my bed?",
+    "photo": "messy pile of clothes, books, shoes and cables on a bed"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "push into a small space quickly",
+    "def": "To push something quickly and carelessly into a small space.",
+    "ur": "ٹھونسنا",
+    "ex": "He stuffed everything into one bag and ran.",
+    "photo": "hurried man pushing crumpled shirts into a bulging rucksack"
+   }
+  ],
+  "implied": "The most useful word in spoken English: \"my stuff\", \"work stuff\", \"and stuff like that\". Do not write it in a formal letter.",
+  "colls": [
+   "my stuff",
+   "pack your stuff",
+   "all this stuff",
+   "stuff clothes into a bag",
+   "sweet stuff"
+  ],
+  "pattern": "uncountable: a lot of stuff, not \"stuffs\"; stuff something INTO something",
+  "trap": "\"I have many stuffs\" → \"I've got a lot of stuff\".",
+  "ask": "How much of your stuff could you live without?",
+  "syn": [],
+  "opp": [],
+  "link": "I stuffed all my stuff into two bin bags."
+ },
+ {
+  "id": "lf-luggage-packing-squash",
+  "word": "squash",
+  "ipa": "/skwɒʃ/",
+  "say": "SKWOSH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "press flat",
+    "def": "To press something so hard that it goes flat or loses its shape.",
+    "ur": "کچل دینا، پچکا دینا",
+    "ex": "Don't put the bread at the bottom, it'll get squashed.",
+    "photo": "flattened sandwich in a plastic wrapper under a heavy book"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "fit into a tight space",
+    "def": "To push yourself, someone or something into a small space.",
+    "ur": "تنگ جگہ میں گھسنا",
+    "ex": "We can all squash into one taxi.",
+    "photo": "five laughing friends pressed together in the back of a car"
+   }
+  ],
+  "implied": "Comfortable people suffer it with a joke: \"It's a bit of a squash, but there's room!\" is a warm invitation.",
+  "colls": [
+   "get squashed",
+   "squash into a car",
+   "squash your hat",
+   "a bit of a squash"
+  ],
+  "pattern": "squash something; squash INTO + place",
+  "trap": "Say SKWOSH, to rhyme with \"wash\". \"My cake got pressed\" → \"My cake got squashed\".",
+  "ask": "What got squashed in your bag on your last trip?",
+  "syn": [],
+  "opp": [],
+  "link": "We squashed into the back seat and squashed the cake."
+ },
+ {
+  "id": "lf-luggage-packing-lightweight",
+  "word": "lightweight",
+  "ipa": "/ˈlaɪt.weɪt/",
+  "say": "LYT-wayt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "weighing very little",
+    "def": "Weighing little and easy to carry.",
+    "ur": "ہلکا پھلکا",
+    "ex": "You need something lightweight that dries fast.",
+    "photo": "hiker's finger holding up a tiny folded rain jacket"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "person without strength or seriousness",
+    "def": "A person who is not strong, serious or able to take much.",
+    "ur": "ہلکا، کمزور شخص",
+    "ex": "You're going to bed at nine? What a lightweight!",
+    "photo": "tired young man yawning at a party while others dance"
+   }
+  ],
+  "implied": "In shops it is praise and adds to the price. For a person it is an insult or friendly teasing.",
+  "colls": [
+   "a lightweight jacket",
+   "a lightweight case",
+   "lightweight fabric",
+   "a bit of a lightweight"
+  ],
+  "pattern": "a lightweight + noun",
+  "trap": "\"Light weighted\" → \"lightweight\". \"Light colour\" is a different \"light\".",
+  "ask": "What is the best lightweight thing you own?",
+  "syn": [],
+  "opp": [
+   "heavy"
+  ],
+  "link": "He carries lightweight bags and is a lightweight at late parties."
+ },
+ {
+  "id": "lf-luggage-packing-overpack",
+  "word": "overpack",
+  "ipa": "/ˌəʊ.vəˈpæk/",
+  "say": "oh-vuh-PAK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take too many things",
+    "def": "To take more things than you need.",
+    "ur": "ضرورت سے زیادہ سامان رکھنا",
+    "ex": "I always overpack: six pairs of shoes for four days!",
+    "photo": "huge pile of clothes and shoes beside one tiny suitcase"
+   }
+  ],
+  "implied": "A confession everyone makes with a laugh. The hidden reason is always the same: \"But what if...?\"",
+  "colls": [
+   "always overpack",
+   "try not to overpack",
+   "tend to overpack",
+   "overpack for a trip"
+  ],
+  "pattern": "overpack (no object needed); overpack FOR + trip",
+  "trap": "\"I do over packing\" → \"I always overpack\".",
+  "ask": "Do you overpack? What do you take and never use?",
+  "syn": [],
+  "opp": [
+   "travel light"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-travel-light",
+  "word": "travel light",
+  "ipa": "/ˌtræv.əl ˈlaɪt/",
+  "say": "trav-ul LYT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "travel with few things",
+    "def": "To travel with very little luggage.",
+    "ur": "کم سامان کے ساتھ سفر کرنا",
+    "ex": "I like to travel light, so I only took a rucksack.",
+    "photo": "smiling traveller with one small backpack passing a family with many cases"
+   }
+  ],
+  "implied": "Said with a little pride. For Pakistanis visiting family it is nearly impossible, because everybody expects presents.",
+  "colls": [
+   "like to travel light",
+   "learn to travel light",
+   "travel light with a rucksack"
+  ],
+  "pattern": "travel light (not \"lightly\")",
+  "trap": "\"I travel lightly\" → \"I travel light\".",
+  "ask": "Could you travel light for two weeks? What would be in your bag?",
+  "syn": [],
+  "opp": [
+   "overpack"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-leave-behind",
+  "word": "leave behind",
+  "ipa": "/ˌliːv bɪˈhaɪnd/",
+  "say": "leev bi-HYND",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "forget or not take",
+    "def": "To not take something or someone with you, by accident or on purpose.",
+    "ur": "پیچھے چھوڑ آنا، بھول آنا",
+    "ex": "Check under the bed, so we don't leave anything behind.",
+    "photo": "forgotten teddy bear lying alone on a neatly made hotel bed"
+   }
+  ],
+  "implied": "In hotels it is phone chargers; in taxis, umbrellas. About people it is heavy: \"He left his family behind\" is a sad sentence.",
+  "colls": [
+   "leave something behind",
+   "get left behind",
+   "leave nothing behind",
+   "leave the past behind"
+  ],
+  "pattern": "leave something behind; be left behind",
+  "trap": "\"I forgot my charger at the hotel\" → \"I LEFT my charger at the hotel\". With a place, use \"leave\", not \"forget\".",
+  "ask": "What have you left behind on a journey? Did you get it back?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-double-check",
+  "word": "double-check",
+  "ipa": "/ˌdʌb.əlˈtʃek/",
+  "say": "dub-ul-CHEK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "check a second time",
+    "def": "To check something again to be completely sure.",
+    "ur": "دوبارہ دیکھنا، تصدیق کرنا",
+    "ex": "Double-check the flight time before you book the taxi.",
+    "photo": "woman at a front door looking through her bag for her passport"
+   }
+  ],
+  "implied": "It is polite when you check someone else's work: \"Let me just double-check\" sounds careful, not distrustful.",
+  "colls": [
+   "double-check the time",
+   "double-check everything",
+   "let me double-check",
+   "double-check that"
+  ],
+  "pattern": "double-check something; double-check THAT + sentence",
+  "trap": "\"Do recheck once again\" → \"double-check it\".",
+  "ask": "What do you always double-check before you leave home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-lug",
+  "word": "lug",
+  "ipa": "/lʌɡ/",
+  "say": "LUG",
+  "level": "C1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "carry something heavy with effort",
+    "def": "To pull or carry something heavy with great difficulty.",
+    "ur": "گھسیٹنا، مشکل سے اٹھانا",
+    "ex": "We had to lug four cases up five floors.",
+    "photo": "sweating man dragging two big suitcases up a narrow staircase"
+   }
+  ],
+  "implied": "You can hear the suffering in the word. It asks for sympathy, or better, for help.",
+  "colls": [
+   "lug a suitcase upstairs",
+   "lug it around all day",
+   "lug bags home"
+  ],
+  "pattern": "lug something + UP/AROUND/HOME",
+  "trap": "It is real effort: you do not \"lug\" a handbag. \"Lift the luggage\" only means raising it once.",
+  "ask": "What is the heaviest thing you have ever had to lug?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "\"Luggage\" comes from \"lug\": the stuff that you have to drag."
+ },
+ {
+  "id": "lf-luggage-packing-porter",
+  "word": "porter",
+  "ipa": "/ˈpɔː.tə/",
+  "say": "POR-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who carries bags",
+    "def": "A person whose job is to carry bags at a station, airport or hotel.",
+    "ur": "قلی",
+    "ex": "A porter took our bags up to the room.",
+    "photo": "man in uniform pushing a gold luggage cart through a hotel lobby"
+   }
+  ],
+  "implied": "In Britain you find them now only in big hotels, and in hospitals, where they move patients. A small tip in hotels is usual.",
+  "colls": [
+   "call a porter",
+   "a hotel porter",
+   "a hospital porter",
+   "tip the porter"
+  ],
+  "pattern": "a porter",
+  "trap": "\"Coolie\" is an insult outside South Asia, with an ugly colonial history → \"porter\".",
+  "ask": "Would you rather carry your own bags or pay a porter?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-left-luggage",
+  "word": "left luggage",
+  "ipa": "/ˌleft ˈlʌɡ.ɪdʒ/",
+  "say": "left LUG-ij",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place to leave bags for some hours",
+    "def": "A place at a station or airport where you pay to leave your bags for a time.",
+    "ur": "سامان جمع کرانے کا کمرہ",
+    "ex": "We put our cases in left luggage and explored the town.",
+    "photo": "rows of large lockers with a traveller pushing a suitcase in"
+   }
+  ],
+  "implied": "It makes the last day of a trip free. The words sound like \"forgotten bags\", but that is \"lost property\".",
+  "colls": [
+   "put it in left luggage",
+   "the left luggage office",
+   "pay for left luggage",
+   "pick up from left luggage"
+  ],
+  "pattern": "IN left luggage; the left luggage office",
+  "trap": "\"Cloak room\" at Pakistani stations → \"left luggage\". In Britain a \"cloakroom\" is for coats, or is a polite word for toilet.",
+  "ask": "You have six hours in a city and two heavy cases. What do you do?",
+  "syn": [
+   {
+    "w": "baggage storage",
+    "diff": "the American phrase"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-burst-open",
+  "word": "burst open",
+  "ipa": "/ˌbɜːst ˈəʊ.pən/",
+  "say": "burst OH-pun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "open suddenly from pressure",
+    "def": "To open suddenly because there is too much inside.",
+    "ur": "دباؤ سے اچانک کھل جانا",
+    "ex": "My case burst open and my socks went everywhere.",
+    "photo": "suitcase lying open on an airport floor with clothes thrown around"
+   }
+  ],
+  "implied": "Everyone's airport nightmare, and the reason for all those belts and plastic wrap round Pakistani cases.",
+  "colls": [
+   "the case burst open",
+   "the bag burst open",
+   "the door burst open"
+  ],
+  "pattern": "burst – burst – burst; something bursts open",
+  "trap": "\"My bag got bursted\" → \"My bag burst open\".",
+  "ask": "Your case bursts open in public. What is the most embarrassing thing in it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-breakable",
+  "word": "breakable",
+  "ipa": "/ˈbreɪ.kə.bəl/",
+  "say": "BRAY-kuh-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "easily broken",
+    "def": "Easily broken if you drop or hit it.",
+    "ur": "ٹوٹنے والا، نازک",
+    "ex": "Is there anything breakable in here?",
+    "photo": "glass vase being wrapped in a thick wool jumper beside a suitcase"
+   }
+  ],
+  "implied": "\"Anything breakable?\" is the question before a bag is thrown, so answer honestly. The best packing material is your own socks.",
+  "colls": [
+   "anything breakable",
+   "breakable items",
+   "wrap up breakable things",
+   "too breakable to post"
+  ],
+  "pattern": "be breakable; anything breakable",
+  "trap": "\"Careful, breaking thing\" → \"Careful, it's breakable\" or \"It's fragile\".",
+  "ask": "How would you pack a glass teapot for a flight?",
+  "syn": [],
+  "opp": [
+   "unbreakable"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-have-you-packed-yet",
+  "word": "Have you packed yet?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if someone is ready to travel",
+    "def": "You ask if a person has put their things in their bags.",
+    "ur": "کیا تم نے پیکنگ کر لی؟",
+    "ex": "\"Have you packed yet?\" \"Sort of. It's all on the bed.\""
+   }
+  ],
+  "implied": "A question that is really a nudge: the flight is tomorrow! \"It's all on the bed\" means no.",
+  "colls": [
+   "Nearly.",
+   "I'll do it tonight.",
+   "It's all on the bed.",
+   "You're leaving in three hours!"
+  ],
+  "pattern": "Have you + past participle + yet?",
+  "trap": "\"Did you do your packing?\" is fine; \"Have you done pack?\" → \"Have you packed?\"",
+  "ask": "It is the evening before your trip. Answer honestly.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-have-you-got-everything",
+  "word": "Have you got everything?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "last check before leaving",
+    "def": "You ask someone if they have all their things.",
+    "ur": "سب کچھ لے لیا؟",
+    "ex": "\"Have you got everything? Passport, phone, keys?\" \"Yes, yes. Oh no, my glasses!\""
+   }
+  ],
+  "implied": "The door question in every family. The holy three are \"passport, phone, wallet\", often said while tapping your pockets.",
+  "colls": [
+   "Passport, phone, wallet?",
+   "I think so.",
+   "Have you got your keys?",
+   "Let me just check."
+  ],
+  "pattern": "Have you got + everything/your + noun?",
+  "trap": "\"Did you take all the things?\" → \"Have you got everything?\"",
+  "ask": "Do the door check aloud for a long trip.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-it-wont-close",
+  "word": "It won't close.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "your bag is too full",
+    "def": "You say you cannot shut the suitcase.",
+    "ur": "یہ بند نہیں ہو رہا",
+    "ex": "\"It won't close.\" \"Sit on it while I do the zip.\""
+   }
+  ],
+  "implied": "An invitation to teamwork: one sits, one zips. The honest answer, \"Take something out\", is never popular.",
+  "colls": [
+   "Sit on it!",
+   "Take something out.",
+   "The zip's stuck.",
+   "It's never going to fit."
+  ],
+  "pattern": "thing + won't + verb",
+  "trap": "\"It is not getting closed\" → \"It won't close\" or \"It won't shut\".",
+  "ask": "Act out two people trying to close one suitcase.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-youre-three-kilos-over",
+  "word": "You're three kilos over.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "clerk says your bag is too heavy",
+    "def": "The person at check-in tells you that your bag weighs more than allowed.",
+    "ur": "آپ کا سامان تین کلو زیادہ ہے",
+    "ex": "\"You're three kilos over, I'm afraid.\" \"Can I move some things to my hand luggage?\""
+   }
+  ],
+  "implied": "\"I'm afraid\" is regret, not fear. One polite question may save you fifty pounds; one loud argument never does.",
+  "colls": [
+   "How much is it per kilo?",
+   "Can I take something out?",
+   "I'll wear my coat, then.",
+   "Could you let it go this time?"
+  ],
+  "pattern": "be + amount + over (the limit)",
+  "trap": "\"Your luggage is more\" → \"You're over the limit\".",
+  "ask": "Talk to the clerk politely and find a solution.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-is-there-any-room-in-your-case",
+  "word": "Is there any room in your case?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to put something in another's bag",
+    "def": "You ask someone if you can put your thing in their suitcase.",
+    "ur": "کیا تمہارے سوٹ کیس میں جگہ ہے؟",
+    "ex": "\"Is there any room in your case?\" \"A bit. What have you got? Not shoes again!\""
+   }
+  ],
+  "implied": "Fine within a family. From a stranger or a distant \"uncle's friend\" at the airport, the answer must always be no, for your own safety.",
+  "colls": [
+   "Could you fit this in?",
+   "Just a small bag.",
+   "What is it?",
+   "Sorry, I'm already full."
+  ],
+  "pattern": "room (uncountable) = space; room FOR something",
+  "trap": "\"Is there a place in your bag?\" → \"Is there any room in your case?\"",
+  "ask": "An acquaintance asks you to carry a parcel abroad. Refuse politely but firmly.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-what-should-i-pack-for-scotland",
+  "word": "What should I pack for Scotland?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for packing advice",
+    "def": "You ask someone who knows the place what clothes to take.",
+    "ur": "اسکاٹ لینڈ کے لیے کیا کیا رکھنا چاہیے؟",
+    "ex": "\"What should I pack for Scotland?\" \"Everything. You'll get four seasons in one day.\""
+   }
+  ],
+  "implied": "A lovely way to start a conversation with a local. \"Layers\" is the answer for most of Britain.",
+  "colls": [
+   "Take plenty of layers.",
+   "Will I need a coat?",
+   "Is it cold in the evenings?",
+   "Don't forget a waterproof."
+  ],
+  "pattern": "What should I + verb + for + place?",
+  "trap": "\"Which clothes I should carry?\" → \"What should I pack?\" In English \"carry\" is only holding in your hands.",
+  "ask": "A British friend is coming to your city in June. Tell them what to pack.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-ive-forgotten-my-charger",
+  "word": "I've forgotten my charger.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you left something at home",
+    "def": "You realise your phone charger is not with you.",
+    "ur": "میں چارجر بھول آیا ہوں",
+    "ex": "\"I've forgotten my charger.\" \"You always do. Use mine.\""
+   }
+  ],
+  "implied": "The travel sentence of our age. Asking \"Has anyone got a charger I could borrow?\" works even with strangers on a train.",
+  "colls": [
+   "Has anyone got a charger?",
+   "I left it by the bed.",
+   "You can use mine.",
+   "What type is it?"
+  ],
+  "pattern": "forget something; LEAVE something + place",
+  "trap": "\"I forgot my charger at home\" → \"I left my charger at home\" or \"I've forgotten my charger\".",
+  "ask": "Ask a stranger on a train to lend you a charger.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-could-you-give-me-a-hand-with",
+  "word": "Could you give me a hand with this case?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "ask for help with a heavy bag",
+    "def": "You ask someone to help you lift or carry a suitcase.",
+    "ur": "کیا آپ یہ سوٹ کیس اٹھانے میں میری مدد کریں گے؟",
+    "ex": "\"Could you give me a hand with this case?\" \"Of course. Blimey, what's in here, bricks?\""
+   }
+  ],
+  "implied": "Strangers on stairs rarely refuse. \"What's in here, bricks?\" is the standard joke, and you should smile as if it were new.",
+  "colls": [
+   "Can I help you with that?",
+   "What's in here, bricks?",
+   "I've got it, thanks.",
+   "Mind your back!"
+  ],
+  "pattern": "give somebody a hand WITH something",
+  "trap": "\"Please help me to pick this luggage\" → \"Could you give me a hand with this?\"",
+  "ask": "Offer help to someone with a heavy case, and then ask for help yourself.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-would-you-mind-watching-my-bag-for",
+  "word": "Would you mind watching my bag for a minute?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone to look after your bag",
+    "def": "You politely ask a person nearby to guard your bag for a very short time.",
+    "ur": "کیا آپ ایک منٹ میرے بیگ کا خیال رکھیں گے؟",
+    "ex": "\"Would you mind watching my bag for a minute?\" \"Not at all. Go ahead.\""
+   }
+  ],
+  "implied": "\"Not at all\" means yes, gladly. Fine in a library or café; in airports people are told to refuse, so take it with you.",
+  "colls": [
+   "Not at all.",
+   "I'll only be a second.",
+   "Sorry, I'm about to leave.",
+   "Thanks ever so much."
+  ],
+  "pattern": "Would you mind + -ing?; the kind answer is \"No, not at all\"",
+  "trap": "Answering \"Yes, sure\" to \"Would you mind...?\" is confusing. \"Would you mind to watch\" → \"Would you mind watching\".",
+  "ask": "Ask politely, and give both a yes and a no answer.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-luggage-packing-i-think-thats-my-case",
+  "word": "I think that's my case.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone they took the wrong bag",
+    "def": "You politely say that the suitcase someone is holding is yours.",
+    "ur": "میرا خیال ہے یہ میرا سوٹ کیس ہے",
+    "ex": "\"Sorry, I think that's my case.\" \"Oh! They all look the same, don't they?\""
+   }
+  ],
+  "implied": "\"Sorry\" and \"I think\" save the other person's face, even when you are 100 per cent sure. Nobody steals a bag with your red ribbon on it.",
+  "colls": [
+   "They all look the same.",
+   "Mine's got a red ribbon.",
+   "Shall we check the tag?",
+   "So sorry, my mistake."
+  ],
+  "pattern": "I think (that) + sentence = polite softening",
+  "trap": "\"This is mine, give me\" → \"Sorry, I think that's mine\".",
+  "ask": "You see someone walking off with your case. Stop them politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

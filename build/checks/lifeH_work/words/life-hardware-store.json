@@ -1,0 +1,1297 @@
+[
+ {
+  "id": "lf-hardware-store-hardware-shop",
+  "word": "hardware shop",
+  "ipa": "/ˈhɑːd.weə ˌʃɒp/",
+  "say": "HAHD-wair shop",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "shop for tools and repairs",
+    "def": "A shop that sells tools, screws, locks and things for house repairs.",
+    "ur": "ہارڈویئر کی دکان",
+    "ex": "Try the hardware shop; they'll have one screw.",
+    "photo": "small crowded shop with tools hanging from the walls"
+   }
+  ],
+  "implied": "Small ones are loved because the owner knows everything and sells you one screw, not a pack of fifty. Americans say \"hardware store\".",
+  "colls": [
+   "a local hardware shop",
+   "an old-fashioned hardware shop",
+   "run to the hardware shop"
+  ],
+  "pattern": "at/from the hardware shop",
+  "trap": "\"Hardware\" also means computer parts, so say \"hardware SHOP\" for tools. \"Paint store\" → \"hardware shop\".",
+  "ask": "When did you last need something from a hardware shop?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-bolt",
+  "word": "bolt",
+  "ipa": "/bəʊlt/",
+  "say": "BOHLT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick screw without a point",
+    "def": "A thick metal screw with a flat end, used with a nut to hold things together.",
+    "ur": "بولٹ",
+    "ex": "One of the bolts on the bed has come loose.",
+    "photo": "thick steel fastener with a six-sided head on a workbench"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sliding bar on a door",
+    "def": "A metal bar that slides across to lock a door.",
+    "ur": "کنڈی، چٹخنی",
+    "ex": "Put the bolt across before you go to bed.",
+    "photo": "hand sliding a metal bar across a wooden door"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "run away suddenly",
+    "def": "To run away suddenly.",
+    "ur": "اچانک بھاگ نکلنا",
+    "ex": "The cat bolted when I switched on the drill.",
+    "photo": "frightened cat running at full speed out of a garage"
+   }
+  ],
+  "implied": "\"Nuts and bolts\" also means the basic practical details of something, as in \"the nuts and bolts of buying a house\".",
+  "colls": [
+   "nuts and bolts",
+   "tighten a bolt",
+   "a rusty bolt",
+   "bolt the door"
+  ],
+  "pattern": "a bolt; bolt something to something; bolt the door",
+  "trap": "A bolt goes into a nut, a screw goes into wood: \"put a screw and nut\" → \"a nut and bolt\".",
+  "ask": "What holds your bed together: screws or bolts?",
+  "syn": [],
+  "opp": [],
+  "link": "He drew back the bolt on the shed, looking for a bolt, and a mouse bolted out."
+ },
+ {
+  "id": "lf-hardware-store-nut",
+  "word": "nut",
+  "ipa": "/nʌt/",
+  "say": "NUT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "metal ring for a bolt",
+    "def": "A small metal ring that you turn onto the end of a bolt.",
+    "ur": "نٹ، ڈھبری",
+    "ex": "Hold the nut still while I turn the bolt.",
+    "photo": "fingers turning a small six-sided metal ring onto a thread"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "food with a hard shell",
+    "def": "A dry fruit in a hard shell, such as an almond.",
+    "ur": "گری، خشک میوہ",
+    "ex": "He's got a nut stuck in his teeth.",
+    "photo": "cracked walnut with its shell broken open on a table"
+   }
+  ],
+  "implied": "Say what size with the bolt in your hand; numbers confuse everyone. \"Tough nut\" means a strong, difficult person.",
+  "colls": [
+   "a nut and bolt",
+   "tighten the nut",
+   "undo the nut",
+   "a wing nut"
+  ],
+  "pattern": "a nut (on a bolt)",
+  "trap": "\"Nut\" for a crazy person is informal and may hurt, so in the shop keep to \"a nut for this bolt\".",
+  "ask": "What tool do you need to undo a tight nut?",
+  "syn": [],
+  "opp": [],
+  "link": "He was eating a nut while he tightened the nut on my bike."
+ },
+ {
+  "id": "lf-hardware-store-washer",
+  "word": "washer",
+  "ipa": "/ˈwɒʃ.ə/",
+  "say": "WOSH-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat ring under a screw or in a tap",
+    "def": "A small flat ring of metal or rubber that goes under a nut or inside a tap.",
+    "ur": "واشر",
+    "ex": "It only needs a new washer; that's fifty pence.",
+    "photo": "small flat rubber rings in different sizes on a palm"
+   }
+  ],
+  "implied": "The answer to most dripping taps. Knowing this word can save you a plumber's bill.",
+  "colls": [
+   "a rubber washer",
+   "change the washer",
+   "a tap washer",
+   "a worn washer"
+  ],
+  "pattern": "a washer (for a tap)",
+  "trap": "In America \"washer\" is also a washing machine, so add \"tap washer\" or \"for a bolt\".",
+  "ask": "Can you change a washer yourself, or do you call a plumber?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-hook",
+  "word": "hook",
+  "ipa": "/hʊk/",
+  "say": "HUUK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "curved piece for hanging things",
+    "def": "A curved piece of metal or plastic for hanging things on.",
+    "ur": "کھونٹی، ہک",
+    "ex": "I need a couple of hooks for the bathroom door.",
+    "photo": "towel and bathrobe hanging from curved metal pieces on a door"
+   }
+  ],
+  "implied": "Tenants love the stick-on kind, because a landlord may charge for every hole in the wall.",
+  "colls": [
+   "a coat hook",
+   "hang it on the hook",
+   "a stick-on hook",
+   "a picture hook"
+  ],
+  "pattern": "on a hook",
+  "trap": "The vowel is short, as in \"book\": \"HUUK\" → not \"hoook\".",
+  "ask": "Where in your home would an extra hook be useful?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-hinge",
+  "word": "hinge",
+  "ipa": "/hɪndʒ/",
+  "say": "HINJ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "metal part a door turns on",
+    "def": "A metal joint that lets a door or lid open and close.",
+    "ur": "قبضہ",
+    "ex": "The hinge squeaks; have you got any oil?",
+    "photo": "brass metal joint on the edge of an open wooden door"
+   }
+  ],
+  "implied": "If a cupboard door hangs crooked, it's nearly always this, and one turn of a screw fixes it.",
+  "colls": [
+   "a door hinge",
+   "oil the hinges",
+   "a squeaky hinge",
+   "a broken hinge"
+  ],
+  "pattern": "on a hinge; off its hinges",
+  "trap": "The end is a soft \"j\": \"HINJ\" → not \"hing\". \"Kabza\" in the shop → \"a hinge\".",
+  "ask": "Which door in your home makes a noise?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-padlock",
+  "word": "padlock",
+  "ipa": "/ˈpæd.lɒk/",
+  "say": "PAD-lok",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "lock you can carry",
+    "def": "A lock with a curved bar that you can take off and use anywhere.",
+    "ur": "تالا",
+    "ex": "Get a strong padlock for the shed.",
+    "photo": "heavy metal lock closed through a ring on a wooden gate"
+   }
+  ],
+  "implied": "In Pakistan every shutter and gate has one; in Britain it's for sheds, bikes and gym lockers, as doors have locks inside them.",
+  "colls": [
+   "a strong padlock",
+   "put a padlock on",
+   "a padlock and chain",
+   "a combination padlock"
+  ],
+  "pattern": "a padlock on something",
+  "trap": "\"Lock\" alone means the one in the door → for the kind you carry, \"a padlock\".",
+  "ask": "What do you keep under a padlock?",
+  "syn": [
+   {
+    "w": "combination lock",
+    "diff": "opens with numbers, not a key"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-bracket",
+  "word": "bracket",
+  "ipa": "/ˈbræk.ɪt/",
+  "say": "BRAK-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "metal support for a shelf",
+    "def": "A piece of metal fixed to a wall to hold a shelf.",
+    "ur": "شیلف کا سہارا، بریکٹ",
+    "ex": "Two brackets won't hold all those books.",
+    "photo": "L-shaped metal supports under a wooden shelf full of books"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "curved sign in writing",
+    "def": "One of a pair of signs ( ) put around extra information.",
+    "ur": "قوسین",
+    "ex": "Put the price in brackets."
+   }
+  ],
+  "implied": "Ask \"How much weight will it take?\" before you buy the pretty thin ones.",
+  "colls": [
+   "a shelf bracket",
+   "a wall bracket",
+   "fix the brackets",
+   "in brackets"
+  ],
+  "pattern": "a bracket for + shelf/TV; in brackets",
+  "trap": "\"L-shape\" or \"angle\" → \"a bracket\".",
+  "ask": "What would you like to put on a new shelf?",
+  "syn": [],
+  "opp": [],
+  "link": "She wrote \"shelf brackets (two)\" with the number in brackets."
+ },
+ {
+  "id": "lf-hardware-store-wall-plug",
+  "word": "wall plug",
+  "ipa": "/ˈwɔːl ˌplʌɡ/",
+  "say": "WORL plug",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plastic piece that holds a screw",
+    "def": "A small plastic tube put into a hole in a wall so that a screw stays in.",
+    "ur": "دیوار کے سوراخ میں لگنے والی پلاسٹک کی گٹی، راول پلگ",
+    "ex": "Drill the hole, push in the wall plug, then the screw.",
+    "photo": "small coloured plastic tubes beside screws on a table"
+   }
+  ],
+  "implied": "The British brand name \"Rawlplug\" is used by everyone, even in Pakistan. Without one, your shelf falls down on the first night.",
+  "colls": [
+   "a pack of wall plugs",
+   "push in a wall plug",
+   "the right size of wall plug"
+  ],
+  "pattern": "a wall plug (for a screw)",
+  "trap": "It has nothing to do with electricity: the electric one is a \"plug\" or a \"socket\".",
+  "ask": "Explain to a friend how to fix a shelf to a brick wall.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-superglue",
+  "word": "superglue",
+  "ipa": "/ˈsuː.pə.ɡluː/",
+  "say": "SOO-puh-gloo",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "very strong fast glue",
+    "def": "A very strong glue that sticks in seconds.",
+    "ur": "سپر گلو، فوراً چپکنے والا گوند",
+    "ex": "Superglue might save that cup.",
+    "photo": "fingers holding a broken cup handle in place"
+   }
+  ],
+  "implied": "Everyone has stuck their fingers together once. Warm soapy water, not pulling, is the cure.",
+  "colls": [
+   "a tube of superglue",
+   "stick it with superglue",
+   "a drop of superglue"
+  ],
+  "pattern": "some superglue; superglue something (back) together",
+  "trap": "\"Elfy\" is a Pakistani brand that nobody knows abroad → \"superglue\".",
+  "ask": "What was the last thing you stuck back together?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-masking-tape",
+  "word": "masking tape",
+  "ipa": "/ˈmɑː.skɪŋ ˌteɪp/",
+  "say": "MAH-sking tayp",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paper tape for painting",
+    "def": "Paper tape that you put on edges to keep them clean while you paint.",
+    "ur": "پینٹ کرتے وقت لگانے والی کاغذی ٹیپ",
+    "ex": "Put masking tape round the window first.",
+    "photo": "hand pressing pale paper strip along the edge of a window"
+   }
+  ],
+  "implied": "It's boring to put on, and it makes an amateur look like a professional. Take it off before the paint is hard.",
+  "colls": [
+   "a roll of masking tape",
+   "put masking tape along",
+   "peel off the masking tape"
+  ],
+  "pattern": "some masking tape",
+  "trap": "\"Paper tape\" is understood, but the shop's name is \"masking tape\" (American also \"painter's tape\").",
+  "ask": "Would you paint a room yourself or pay someone?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-electrical-tape",
+  "word": "electrical tape",
+  "ipa": "/iˌlek.trɪ.kəl ˈteɪp/",
+  "say": "i-lek-tri-kul TAYP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tape for covering wires",
+    "def": "Stretchy plastic tape for covering electric wires.",
+    "ur": "بجلی کی ٹیپ، سلوشن ٹیپ",
+    "ex": "Wrap the wire in electrical tape for now.",
+    "photo": "hands winding black stretchy strip around a cable"
+   }
+  ],
+  "implied": "Also called \"insulating tape\". It's a short-term answer: in Britain a damaged wire on a machine is thrown away, not taped.",
+  "colls": [
+   "a roll of electrical tape",
+   "black electrical tape",
+   "wrap it in electrical tape"
+  ],
+  "pattern": "some electrical tape; wrap something in electrical tape",
+  "trap": "\"Solution tape\" is Pakistani English → \"electrical tape\" or \"insulating tape\".",
+  "ask": "What dangerous \"temporary\" repairs have you seen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-sealant",
+  "word": "sealant",
+  "ipa": "/ˈsiː.lənt/",
+  "say": "SEE-lunt",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paste that keeps water out",
+    "def": "A thick, soft material for closing gaps so that water or air can't get in.",
+    "ur": "درزیں بند کرنے والا مسالہ، سیلنٹ",
+    "ex": "You need new sealant round the bath.",
+    "photo": "worker squeezing a white line along the edge of a bath"
+   }
+  ],
+  "implied": "Black marks on it around a bath are a common reason for landlords to complain, or tenants. Shops also call it \"silicone\".",
+  "colls": [
+   "bathroom sealant",
+   "a tube of sealant",
+   "apply sealant",
+   "waterproof sealant"
+  ],
+  "pattern": "sealant (uncountable); sealant round something",
+  "trap": "\"Silicon\" (the metal-like stuff in computers) and \"silicone\" (soft, for baths) are different → ask for \"silicone sealant\".",
+  "ask": "Where does water get in at your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-cement",
+  "word": "cement",
+  "ipa": "/sɪˈment/",
+  "say": "si-MENT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "grey powder for building",
+    "def": "A grey powder that becomes hard when mixed with water and sand.",
+    "ur": "سیمنٹ",
+    "ex": "Two bags of cement and one of sand, please.",
+    "photo": "worker mixing grey powder with water using a spade"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make stronger",
+    "def": "To make a relationship or agreement stronger.",
+    "ur": "مضبوط کرنا",
+    "ex": "Building the wall together cemented their friendship.",
+    "photo": "two dusty friends shaking hands beside a new brick wall"
+   }
+  ],
+  "implied": "At a small hardware shop in Britain you'll get a small bag; for a house you go to a \"builders' merchant\".",
+  "colls": [
+   "a bag of cement",
+   "mix cement",
+   "wet cement",
+   "cement a friendship"
+  ],
+  "pattern": "some cement; cement something",
+  "trap": "The stress is on the second part: \"si-MENT\" → not \"SEE-ment\".",
+  "ask": "Have you ever watched a house being built? What did you notice?",
+  "syn": [
+   {
+    "w": "concrete",
+    "diff": "the hard finished stuff, made from cement, sand and stones"
+   }
+  ],
+  "opp": [],
+  "link": "They bought cement for the wall and cemented their friendship."
+ },
+ {
+  "id": "lf-hardware-store-brick",
+  "word": "brick",
+  "ipa": "/brɪk/",
+  "say": "BRIK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "block for building walls",
+    "def": "A hard block of baked clay used for building walls.",
+    "ur": "اینٹ",
+    "ex": "The wall's brick, so you'll need a stronger drill.",
+    "photo": "builder laying a red clay block on wet mortar"
+   }
+  ],
+  "implied": "The first question in the shop will be \"What's your wall made of?\" Brick needs a drill and plugs; thin inside walls need special fixings.",
+  "colls": [
+   "a brick wall",
+   "red brick",
+   "a pile of bricks",
+   "lay bricks"
+  ],
+  "pattern": "a brick; made of brick",
+  "trap": "Short vowel: \"BRIK\" → not \"breek\". And in English \"talking to a brick wall\" means someone won't listen.",
+  "ask": "What are houses made of in your area?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-tile",
+  "word": "tile",
+  "ipa": "/taɪl/",
+  "say": "TYL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat piece for walls and floors",
+    "def": "A flat, thin piece of baked clay or stone for covering floors, walls or roofs.",
+    "ur": "ٹائل",
+    "ex": "One tile's cracked; do you sell them singly?",
+    "photo": "row of shiny white squares being pressed onto a bathroom wall"
+   }
+  ],
+  "implied": "Always buy a few more than you need: in a year that colour will have disappeared from the shops.",
+  "colls": [
+   "bathroom tiles",
+   "a floor tile",
+   "a cracked tile",
+   "lay tiles"
+  ],
+  "pattern": "a tile; tile a wall",
+  "trap": "One long sound, \"TYL\", like \"mile\" → not \"ta-il\" in two beats.",
+  "ask": "Do you prefer tiles or wood in a kitchen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-plank",
+  "word": "plank",
+  "ipa": "/plæŋk/",
+  "say": "PLANK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long flat piece of wood",
+    "def": "A long, flat, narrow piece of wood.",
+    "ur": "تختہ، پھٹا",
+    "ex": "Can you cut this plank in half for me?",
+    "photo": "long flat board resting across two wooden supports"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "exercise held still",
+    "def": "An exercise in which you hold your body straight on your elbows and toes.",
+    "ur": "پلینک، جسم سیدھا رکھنے کی ورزش",
+    "ex": "Hold the plank for thirty seconds.",
+    "photo": "person holding their body straight above a mat on elbows"
+   }
+  ],
+  "implied": "Many large shops cut wood free or for a pound a cut; bring the sizes in millimetres or centimetres.",
+  "colls": [
+   "a wooden plank",
+   "a plank of wood",
+   "cut a plank",
+   "hold a plank"
+  ],
+  "pattern": "a plank of wood",
+  "trap": "\"A wood\" → \"a piece of wood\" or \"a plank\". \"A wood\" means a small forest.",
+  "ask": "What could you make from three planks and some screws?",
+  "syn": [],
+  "opp": [],
+  "link": "After carrying planks all day, she couldn't hold a plank for ten seconds."
+ },
+ {
+  "id": "lf-hardware-store-pipe",
+  "word": "pipe",
+  "ipa": "/paɪp/",
+  "say": "PYP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tube for water or gas",
+    "def": "A tube that carries water, gas or waste.",
+    "ur": "پائپ، نلکی",
+    "ex": "There's a crack in the pipe under the sink.",
+    "photo": "metal tubes joined together below a kitchen sink"
+   }
+  ],
+  "implied": "In a British winter, pipes freeze and burst, so people leave the heating low when they travel.",
+  "colls": [
+   "a water pipe",
+   "a burst pipe",
+   "a leaking pipe",
+   "a plastic pipe"
+  ],
+  "pattern": "a pipe (for water)",
+  "trap": "The soft one for the garden is a \"hose\": \"Water the plants with the pipe\" → \"with the hose\".",
+  "ask": "What do you do first when a pipe bursts at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-string",
+  "word": "string",
+  "ipa": "/strɪŋ/",
+  "say": "STRING",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thin cord for tying",
+    "def": "Thin cord for tying things such as parcels.",
+    "ur": "ڈوری، سُتلی",
+    "ex": "Have you got some string to tie this box?",
+    "photo": "brown cardboard box tied neatly with thin rough cord"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "wire on an instrument",
+    "def": "A thin wire on a guitar or similar instrument that makes the sound.",
+    "ur": "ساز کا تار",
+    "ex": "One of my guitar strings has snapped.",
+    "photo": "fingers pressing thin metal wires on a wooden guitar"
+   }
+  ],
+  "implied": "\"With no strings attached\" means a gift or offer has no hidden conditions, so people ask, \"What's the catch? No strings?\"",
+  "colls": [
+   "a ball of string",
+   "a piece of string",
+   "tie it with string",
+   "a guitar string"
+  ],
+  "pattern": "some string; a piece of string",
+  "trap": "Start straight with \"str\": \"STRING\" → not \"is-tring\".",
+  "ask": "What do you use string for at home?",
+  "syn": [
+   {
+    "w": "rope",
+    "diff": "much thicker, for climbing, boats and tying loads"
+   },
+   {
+    "w": "thread",
+    "diff": "very thin, for sewing"
+   }
+  ],
+  "opp": [],
+  "link": "He tied up his broken guitar string with a bit of kitchen string."
+ },
+ {
+  "id": "lf-hardware-store-drill-bit",
+  "word": "drill bit",
+  "ipa": "/ˈdrɪl ˌbɪt/",
+  "say": "DRIL bit",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pointed part of a drill",
+    "def": "The sharp metal part that you fit into a drill to make a hole.",
+    "ur": "ڈرل کا برما، بِٹ",
+    "ex": "Which drill bit do I need for tiles?",
+    "photo": "set of pointed twisted steel rods in different sizes"
+   }
+  ],
+  "implied": "There is one kind for wood, one for metal and one for brick. The wrong one makes smoke and no hole.",
+  "colls": [
+   "a set of drill bits",
+   "a masonry drill bit",
+   "change the drill bit",
+   "the right size of drill bit"
+  ],
+  "pattern": "a drill bit for + wood/metal/brick",
+  "trap": "\"Drill needle\" or \"varma\" → \"drill bit\".",
+  "ask": "Explain which tools you need to hang a heavy mirror.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-spirit-level",
+  "word": "spirit level",
+  "ipa": "/ˈspɪr.ɪt ˌlev.əl/",
+  "say": "SPIRR-it lev-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tool that shows if it's flat",
+    "def": "A tool with a bubble in liquid that shows if something is flat.",
+    "ur": "لیول، سطح ناپنے کا آلہ",
+    "ex": "Check it with a spirit level before you screw it in.",
+    "photo": "long yellow tool with a green bubble resting on a shelf"
+   }
+  ],
+  "implied": "Many people now use a phone app. A shelf that isn't level will annoy you every day for years. Americans just say \"level\".",
+  "colls": [
+   "use a spirit level",
+   "check with a spirit level",
+   "a small spirit level"
+  ],
+  "pattern": "with a spirit level",
+  "trap": "It has no link to ghosts: the \"spirit\" is the alcohol in the little tube.",
+  "ask": "What in your home is not quite straight?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-stepladder",
+  "word": "stepladder",
+  "ipa": "/ˈstepˌlæd.ə/",
+  "say": "STEP-lad-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "short folding ladder",
+    "def": "A short ladder that opens and stands on its own.",
+    "ur": "گھوڑی، کھڑی ہونے والی چھوٹی سیڑھی",
+    "ex": "Borrow my stepladder; don't stand on a chair.",
+    "photo": "short open folding steps below a ceiling lamp"
+   }
+  ],
+  "implied": "Neighbours lend them to each other: a normal, friendly reason to knock on a door.",
+  "colls": [
+   "stand on a stepladder",
+   "a folding stepladder",
+   "borrow a stepladder",
+   "hold the stepladder"
+  ],
+  "pattern": "on a stepladder; up a stepladder",
+  "trap": "\"Stairs\" for this → \"stepladder\" or \"ladder\". Stairs are fixed inside a building.",
+  "ask": "Who changes the high light bulbs in your home, and how?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-wheelbarrow",
+  "word": "wheelbarrow",
+  "ipa": "/ˈwiːlˌbær.əʊ/",
+  "say": "WEEL-ba-roh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one-wheeled cart you push",
+    "def": "A small cart with one wheel in front and two handles, for soil or bricks.",
+    "ur": "ہاتھ ریڑھی، ایک پہیے والی گاڑی",
+    "ex": "We moved ten bags of soil in the wheelbarrow.",
+    "photo": "muddy garden cart with one wheel full of leaves"
+   }
+  ],
+  "implied": "In Britain it lives in the garden shed; children will ask for a ride in it.",
+  "colls": [
+   "push a wheelbarrow",
+   "a wheelbarrow full of sand",
+   "load the wheelbarrow"
+  ],
+  "pattern": "in a wheelbarrow",
+  "trap": "The spelling is \"barrow\", not \"barrel\": \"wheel barrel\" → \"wheelbarrow\".",
+  "ask": "What heavy job have you done in a garden or on a building?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-paint-roller",
+  "word": "paint roller",
+  "ipa": "/ˈpeɪnt ˌrəʊ.lə/",
+  "say": "PAYNT roh-luh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rolling tool for paint",
+    "def": "A tool with a soft tube that rolls paint onto walls.",
+    "ur": "پینٹ کرنے کا رولر",
+    "ex": "A roller's much quicker than a brush.",
+    "photo": "hand rolling pale blue paint onto a bare wall"
+   }
+  ],
+  "implied": "Use a roller for the wall and a brush for the edges: that one sentence makes you sound like you've done it before.",
+  "colls": [
+   "use a roller",
+   "a paint roller and tray",
+   "roll on the paint"
+  ],
+  "pattern": "a (paint) roller; with a roller",
+  "trap": "\"Paint with rolling\" → \"Paint it with a roller\".",
+  "ask": "How long would it take you to paint your room?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-coat-of-paint",
+  "word": "coat of paint",
+  "ipa": "/ˌkəʊt əv ˈpeɪnt/",
+  "say": "koht uv PAYNT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one layer of paint",
+    "def": "One layer of paint on a surface.",
+    "ur": "رنگ کی ایک تہہ",
+    "ex": "It'll need two coats of paint to cover that red.",
+    "photo": "brush spreading white over an old dark wall"
+   }
+  ],
+  "implied": "\"It just needs a coat of paint\" is what people say about a house with much bigger problems.",
+  "colls": [
+   "a fresh coat of paint",
+   "two coats of paint",
+   "a second coat",
+   "the first coat"
+  ],
+  "pattern": "a coat of paint; give something a coat of paint",
+  "trap": "\"Double paint\" or \"two hands of paint\" → \"two coats of paint\".",
+  "ask": "Which room in your home needs a fresh coat of paint?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-hard-wearing",
+  "word": "hard-wearing",
+  "ipa": "/ˌhɑːdˈweə.rɪŋ/",
+  "say": "hahd-WAIR-ing",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "lasting a long time",
+    "def": "Strong and staying in good condition even when used a lot.",
+    "ur": "دیر تک چلنے والا، پائیدار",
+    "ex": "I want a hard-wearing paint for the stairs.",
+    "photo": "busy wooden stairs with children running down in boots"
+   }
+  ],
+  "implied": "The British word for floors, paint, boots and school trousers. Americans say \"long-wearing\" or \"durable\".",
+  "colls": [
+   "a hard-wearing floor",
+   "hard-wearing paint",
+   "tough and hard-wearing"
+  ],
+  "pattern": "hard-wearing (adjective)",
+  "trap": "\"This paint is long-lasting in walking\" → \"It's hard-wearing\". It isn't about clothes that are hard to wear.",
+  "ask": "What in your home needs to be really hard-wearing?",
+  "syn": [
+   {
+    "w": "durable",
+    "diff": "the same, more formal, common in adverts and exams"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-heavy-duty",
+  "word": "heavy-duty",
+  "ipa": "/ˌhev.iˈdʒuː.ti/",
+  "say": "hev-ee-JOO-tee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "made for hard use",
+    "def": "Strong enough for hard work or heavy use.",
+    "ur": "سخت استعمال کے لیے بنا، مضبوط",
+    "ex": "Get the heavy-duty bags; those thin ones split.",
+    "photo": "thick work gloves lifting a loaded black sack"
+   }
+  ],
+  "implied": "The word on the dearer packet. It's worth paying for with bags, gloves and tape, less so for things you use once.",
+  "colls": [
+   "heavy-duty tape",
+   "heavy-duty gloves",
+   "heavy-duty bags",
+   "a heavy-duty cable"
+  ],
+  "pattern": "heavy-duty + noun",
+  "trap": "\"Strong quality tape\" → \"heavy-duty tape\".",
+  "ask": "What have you broken that should have been heavy-duty?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-cut-to-size",
+  "word": "cut to size",
+  "ipa": "/ˌkʌt tə ˈsaɪz/",
+  "say": "kut tuh SYZ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "cut to the exact measurement",
+    "def": "To cut wood, glass or cloth to exactly the size you need.",
+    "ur": "مطلوبہ ناپ کے مطابق کاٹنا",
+    "ex": "They'll cut the shelf to size while you wait.",
+    "photo": "worker guiding a wooden board through a large saw"
+   }
+  ],
+  "implied": "A free or cheap service that saves you buying a saw. \"Cut someone down to size\" is different: make a proud person feel less important.",
+  "colls": [
+   "have it cut to size",
+   "cut wood to size",
+   "cut glass to size"
+  ],
+  "pattern": "cut something to size; have something cut to size",
+  "trap": "\"Cut it according to my size\" is about your body → \"Could you cut it to size?\"",
+  "ask": "You need glass for a picture frame. What do you tell the shop?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-hire",
+  "word": "hire",
+  "ipa": "/ˈhaɪə/",
+  "say": "HY-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "pay to use for a time",
+    "def": "To pay to use a tool, car or room for a short time.",
+    "ur": "کرائے پر لینا",
+    "ex": "Don't buy a floor sander; hire one for the weekend.",
+    "photo": "customer loading a rented machine into a car boot"
+   }
+  ],
+  "implied": "Sensible for big machines that you need once. You leave a card or some money as a guarantee. In America things are \"rented\", and \"hire\" is for people.",
+  "colls": [
+   "hire a drill",
+   "tool hire",
+   "hire a van",
+   "hire by the day"
+  ],
+  "pattern": "hire something (from somebody) (for + time)",
+  "trap": "\"Take the machine on rent\" → \"hire the machine\" or \"rent it\".",
+  "ask": "What would you hire instead of buying?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-im-after-a-screw-like-this-one",
+  "word": "I'm after a screw like this one.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "showing what you want",
+    "def": "You show an example of the part you need.",
+    "ur": "مجھے بالکل ایسا پیچ چاہیے",
+    "ex": "\"I'm after a screw like this one.\" \"Let's see. That's a four by forty.\""
+   }
+  ],
+  "implied": "Bring the old part in your pocket: it speaks better than any English. \"I'm after\" means \"I'm looking for\", and is friendly.",
+  "colls": [
+   "Have you got one of these?",
+   "one size bigger",
+   "I don't know what it's called."
+  ],
+  "pattern": "be after + thing",
+  "trap": "\"I want same like this\" → \"I'm after one like this\" or \"I need one the same as this\".",
+  "ask": "You have an old tap part in your hand and don't know its name. Speak to the shopkeeper.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-what-do-you-call-this-in-english",
+  "word": "What do you call this in English?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for a word",
+    "def": "You show something and ask for its name.",
+    "ur": "اسے انگریزی میں کیا کہتے ہیں؟",
+    "ex": "\"What do you call this in English?\" \"That's a hinge.\""
+   }
+  ],
+  "implied": "Even British customers ask \"What do you call this thing?\" in a hardware shop, so there's no shame. \"A thingy for...\" with your hands also works.",
+  "colls": [
+   "It's a thing for...",
+   "You use it to...",
+   "one of those thingies"
+  ],
+  "pattern": "What do you call + thing?",
+  "trap": "\"How do you call this?\" → \"What do you call this?\"",
+  "ask": "Describe a tool whose name you don't know, so that someone can guess it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-what-do-i-need-to-fix-a",
+  "word": "What do I need to fix a dripping tap?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for repair advice",
+    "def": "You describe a problem and ask what to buy.",
+    "ur": "ٹپکتا ہوا نل ٹھیک کرنے کے لیے کیا چاہیے؟",
+    "ex": "\"What do I need to fix a dripping tap?\" \"A new washer and a spanner. Turn the water off first!\""
+   }
+  ],
+  "implied": "Describe the problem, not the product, and the expert will do the rest. Such advice is free and often better than a video.",
+  "colls": [
+   "How do I get this off?",
+   "Will this do the job?",
+   "What's the best thing for...?"
+  ],
+  "pattern": "What do I need to + verb?",
+  "trap": "\"What thing is required for repairing of tap?\" → \"What do I need to fix a tap?\"",
+  "ask": "Something is broken at home. Explain it at the hardware shop and ask what you need.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-will-this-hold-ten-kilos",
+  "word": "Will this hold ten kilos?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about strength",
+    "def": "You ask if something is strong enough for a weight.",
+    "ur": "کیا یہ دس کلو وزن سہہ لے گا؟",
+    "ex": "\"Will this hold ten kilos?\" \"On brick, yes. On a thin wall, I wouldn't risk it.\""
+   }
+  ],
+  "implied": "\"I wouldn't risk it\" is a clear British \"no\". The wall is as important as the hook.",
+  "colls": [
+   "How much weight will it take?",
+   "Is it strong enough?",
+   "I wouldn't risk it."
+  ],
+  "pattern": "Will this hold/take + weight?",
+  "trap": "\"Will this bear ten kg?\" is old-fashioned → \"Will this hold ten kilos?\"",
+  "ask": "You want to hang a heavy mirror. Ask three questions in the shop.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-do-you-sell-these-singly",
+  "word": "Do you sell these singly?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "wanting one, not a pack",
+    "def": "You ask if you can buy one item and not a whole pack.",
+    "ur": "کیا یہ ایک ایک کر کے بھی ملتے ہیں؟",
+    "ex": "\"Do you sell these singly?\" \"No, packs of ten only, I'm afraid.\""
+   }
+  ],
+  "implied": "Small shops often say yes, big chains never. \"Loose\" is another word for not in a pack.",
+  "colls": [
+   "Can I just buy one?",
+   "Do you sell them loose?",
+   "a pack of ten"
+  ],
+  "pattern": "sell something singly / in packs of ten",
+  "trap": "\"Single piece is available?\" → \"Do you sell these singly?\" or \"Can I buy just one?\"",
+  "ask": "You need one hook and they come in packs of twenty. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-how-long-does-it-take-to-dry",
+  "word": "How long does it take to dry?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about drying time",
+    "def": "You ask when paint or glue will be dry.",
+    "ur": "سوکھنے میں کتنی دیر لگتی ہے؟",
+    "ex": "\"How long does it take to dry?\" \"Touch dry in an hour, but leave it overnight.\""
+   }
+  ],
+  "implied": "\"Touch dry\" means your finger stays clean, not that you can put books on it. \"Wet paint\" is the warning sign to respect.",
+  "colls": [
+   "touch dry",
+   "leave it overnight",
+   "between coats",
+   "Is it dry yet?"
+  ],
+  "pattern": "How long does it take to + verb?",
+  "trap": "\"In how much time it dries?\" → \"How long does it take to dry?\"",
+  "ask": "You're painting your front door today and guests come tonight. What do you ask in the shop?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-that-should-do-the-trick",
+  "word": "That should do the trick.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "this will solve it",
+    "def": "You say that something will solve the problem.",
+    "ur": "اس سے کام بن جائے گا",
+    "ex": "\"Put a drop of oil on it. That should do the trick.\" \"Brilliant, thanks.\""
+   }
+  ],
+  "implied": "Practical and confident, with \"should\" leaving a little room for failure. There's no trick in the sense of cheating.",
+  "colls": [
+   "do the job",
+   "That's all it needs.",
+   "Good as new."
+  ],
+  "pattern": "something does the trick",
+  "trap": "\"This will make the trick\" → \"This will do the trick\".",
+  "ask": "A door squeaks at a friend's house. Suggest what to do, and finish with this phrase.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-keep-it-out-of-reach-of-children",
+  "word": "Keep it out of reach of children.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "safety warning",
+    "def": "A warning to put something dangerous where children can't get it.",
+    "ur": "اسے بچوں کی پہنچ سے دور رکھیں",
+    "ex": "\"This stuff's really strong. Keep it out of reach of children.\" \"I'll put it on the top shelf.\""
+   }
+  ],
+  "implied": "You'll read it on glue, cleaners and medicine. In speech people say \"Don't leave it lying around with the kids about\".",
+  "colls": [
+   "on a high shelf",
+   "Wear gloves.",
+   "Open a window while you use it."
+  ],
+  "pattern": "out of (the) reach of somebody",
+  "trap": "\"Keep away from the approach of children\" (Pakistani label English) → \"Keep out of reach of children\".",
+  "ask": "What dangerous things do you keep out of reach of children, and where?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hardware-store-can-i-bring-it-back-if-it",
+  "word": "Can I bring it back if it doesn't fit?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about returning a part",
+    "def": "You check that you can return the part if it's the wrong size.",
+    "ur": "اگر یہ فٹ نہ آیا تو کیا واپس کر سکتا ہوں؟",
+    "ex": "\"Can I bring it back if it doesn't fit?\" \"As long as you haven't opened the packet.\""
+   }
+  ],
+  "implied": "Nearly everyone buys the wrong size first, and shops know it. Anything cut for you, such as wood or a key, can't be returned.",
+  "colls": [
+   "Keep the receipt.",
+   "as long as it's unopened",
+   "Can I swap it?"
+  ],
+  "pattern": "bring something back; if + present simple",
+  "trap": "\"If it will not fit, I will return\" → \"If it doesn't fit, can I bring it back?\" No \"will\" after \"if\".",
+  "ask": "You're not sure of the size of a lock. Buy one and ask about returning it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

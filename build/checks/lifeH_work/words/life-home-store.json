@@ -1,0 +1,1304 @@
+[
+ {
+  "id": "lf-home-store-showroom",
+  "word": "showroom",
+  "ipa": "/ˈʃəʊ.ruːm/",
+  "say": "SHOH-room",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large room showing goods",
+    "def": "A large room where furniture, kitchens or cars are shown to buyers.",
+    "ur": "شو روم",
+    "ex": "We walked round the showroom for two hours.",
+    "photo": "huge hall arranged as many small furnished living rooms"
+   }
+  ],
+  "implied": "You are expected to sit on the sofas and lie on the beds. Nobody thinks it strange, as long as your shoes stay off the covers.",
+  "colls": [
+   "a furniture showroom",
+   "visit the showroom",
+   "a kitchen showroom",
+   "walk round the showroom"
+  ],
+  "pattern": "in/at the showroom",
+  "trap": "In Pakistan \"showroom\" mostly means cars; abroad say which kind → \"a furniture showroom\".",
+  "ask": "What do you check when you try a sofa in a showroom?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-flat-pack",
+  "word": "flat-pack",
+  "ipa": "/ˈflæt.pæk/",
+  "say": "FLAT-pak",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "sold in pieces to build",
+    "def": "Of furniture: sold in pieces in a flat box, to be put together at home.",
+    "ur": "پرزوں کی شکل میں ملنے والا فرنیچر",
+    "ex": "It's flat-pack, so clear the living room.",
+    "photo": "wooden panels, screws and an open flat box on the floor"
+   }
+  ],
+  "implied": "It is cheap, and famous for causing arguments between couples. Everyone has a story about the screw that was left over.",
+  "colls": [
+   "flat-pack furniture",
+   "a flat-pack wardrobe",
+   "build a flat-pack desk"
+  ],
+  "pattern": "flat-pack + noun",
+  "trap": "\"Ready-made furniture\" is already built → the kind you build yourself is \"flat-pack\".",
+  "ask": "Would you rather build flat-pack furniture or pay a carpenter?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-put-together",
+  "word": "put together",
+  "ipa": "/ˌpʊt təˈɡeð.ə/",
+  "say": "puut tuh-GETH-uh (\"th\" as in \"that\")",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "build from parts",
+    "def": "To join the parts of something to make the whole.",
+    "ur": "جوڑنا، جوڑ کر تیار کرنا",
+    "ex": "It took us all evening to put the bed together.",
+    "photo": "couple kneeling on the floor joining parts of a wooden bed"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "prepare",
+    "def": "To prepare something by collecting ideas or things.",
+    "ur": "ترتیب دینا، تیار کرنا",
+    "ex": "I've put together a list of what we need.",
+    "photo": "person writing a list beside fabric samples and a tape measure"
+   }
+  ],
+  "implied": "The everyday way to say \"assemble\", which is the word printed in the instructions.",
+  "colls": [
+   "put together a wardrobe",
+   "put it together",
+   "easy to put together",
+   "put together a list"
+  ],
+  "pattern": "put something together; put together something",
+  "trap": "\"Join the table\" or \"fit the table\" → \"put the table together\".",
+  "ask": "What is the hardest thing you have ever put together?",
+  "syn": [],
+  "opp": [
+   "take apart"
+  ],
+  "link": "Before we put the shelves together, I put together all the tools."
+ },
+ {
+  "id": "lf-home-store-allen-key",
+  "word": "Allen key",
+  "ipa": "/ˈæl.ən ˌkiː/",
+  "say": "AL-un kee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small six-sided tool",
+    "def": "A small bent metal tool for turning screws with a six-sided hole.",
+    "ur": "ایل کی شکل والی چابی، ایلن کی",
+    "ex": "The Allen key comes in the box.",
+    "photo": "small bent metal tool turning a screw in a table leg"
+   }
+  ],
+  "implied": "It comes free with most flat-pack furniture, so every British drawer has six of them. Americans say \"Allen wrench\" or \"hex key\".",
+  "colls": [
+   "use the Allen key",
+   "a set of Allen keys",
+   "lose the Allen key"
+  ],
+  "pattern": "an Allen key",
+  "trap": "It opens no door: \"key\" here means a tool. \"L-key\" → \"Allen key\".",
+  "ask": "Which small tools do you always lose just when you need them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-sofa-bed",
+  "word": "sofa bed",
+  "ipa": "/ˈsəʊ.fə ˌbed/",
+  "say": "SOH-fuh bed",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sofa that opens into a bed",
+    "def": "A sofa that opens out to make a bed.",
+    "ur": "صوفہ کم بیڈ",
+    "ex": "We put guests on the sofa bed.",
+    "photo": "grey couch pulled open with sheets and pillows on it"
+   }
+  ],
+  "implied": "The answer for small flats with many visitors. It is rarely a great sofa or a great bed, so try it both ways in the shop.",
+  "colls": [
+   "a double sofa bed",
+   "pull out the sofa bed",
+   "sleep on the sofa bed"
+  ],
+  "pattern": "on the sofa bed",
+  "trap": "\"Sofa-cum-bed\" is Pakistani and Indian English, and it makes people abroad laugh → \"sofa bed\".",
+  "ask": "Where do guests sleep in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-dining-table",
+  "word": "dining table",
+  "ipa": "/ˈdaɪ.nɪŋ ˌteɪ.bəl/",
+  "say": "DY-ning tay-bul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "table for meals",
+    "def": "A table where people sit to eat meals.",
+    "ur": "کھانے کی میز",
+    "ex": "We need a dining table that seats eight.",
+    "photo": "wooden table with six chairs in a bright room"
+   }
+  ],
+  "implied": "\"Seats six\" means six people fit. In many British homes it is also the desk, the homework place and the ironing pile.",
+  "colls": [
+   "a dining table and chairs",
+   "a round dining table",
+   "a table that seats six",
+   "sit at the dining table"
+  ],
+  "pattern": "at the dining table",
+  "trap": "Say \"DY-ning\" (from dine), not \"DIN-ing\".",
+  "ask": "What happens at your dining table besides eating?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-stool",
+  "word": "stool",
+  "ipa": "/stuːl/",
+  "say": "STOOL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "seat with no back",
+    "def": "A seat for one person with no back or arms.",
+    "ur": "اسٹول",
+    "ex": "Two tall stools for the kitchen, please.",
+    "photo": "two high wooden seats beside a kitchen worktop"
+   }
+  ],
+  "implied": "\"Bar stools\" are the tall ones for a kitchen counter. Beware: a doctor's \"stool sample\" means something else, from the toilet.",
+  "colls": [
+   "a kitchen stool",
+   "a bar stool",
+   "sit on a stool",
+   "a folding stool"
+  ],
+  "pattern": "on a stool (but in an armchair)",
+  "trap": "\"Is-tool\" with an extra sound at the front → start straight with \"st\": \"STOOL\".",
+  "ask": "Where would a stool be more useful than a chair?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-bedside-table",
+  "word": "bedside table",
+  "ipa": "/ˌbed.saɪd ˈteɪ.bəl/",
+  "say": "bed-syd TAY-bul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small table by the bed",
+    "def": "A small table or cupboard beside a bed.",
+    "ur": "بیڈ کے ساتھ والی چھوٹی میز، سائیڈ ٹیبل",
+    "ex": "I keep my glasses on the bedside table.",
+    "photo": "small wooden table with a lamp and a book by a bed"
+   }
+  ],
+  "implied": "Usually sold in pairs. What people keep on it (phone, book, medicine) says a lot about them. Americans say \"nightstand\".",
+  "colls": [
+   "a pair of bedside tables",
+   "a lamp on the bedside table",
+   "a bedside lamp"
+  ],
+  "pattern": "on the bedside table",
+  "trap": "\"Side table\" stands beside a sofa → by the bed it's a \"bedside table\".",
+  "ask": "What is on your bedside table right now?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-shelf-unit",
+  "word": "shelf unit",
+  "ipa": "/ˈʃelf ˌjuː.nɪt/",
+  "say": "SHELF yoo-nit",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "furniture made of shelves",
+    "def": "A piece of furniture made up of several shelves.",
+    "ur": "کئی خانوں والا ریک",
+    "ex": "A tall shelf unit would hide that wall.",
+    "photo": "tall open wooden rack holding plants, books and baskets"
+   }
+  ],
+  "implied": "Tall ones must be fixed to the wall, especially with small children around; the fixing piece is in the box for that reason.",
+  "colls": [
+   "a tall shelf unit",
+   "a corner shelf unit",
+   "fix the shelf unit to the wall"
+  ],
+  "pattern": "a shelf unit / shelving unit",
+  "trap": "\"Rack\" is for shoes, plates or wine → for a general one say \"shelf unit\" or \"shelves\". One shelf, two shelves.",
+  "ask": "Where in your home do you need more shelves?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-bed-frame",
+  "word": "bed frame",
+  "ipa": "/ˈbed ˌfreɪm/",
+  "say": "BED fraym",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "bed without the mattress",
+    "def": "The wooden or metal part of a bed that holds the mattress.",
+    "ur": "بیڈ کا ڈھانچہ، پلنگ",
+    "ex": "The price is for the bed frame only.",
+    "photo": "bare wooden bed structure with no mattress in an empty room"
+   }
+  ],
+  "implied": "In British shops the price shown is often for the frame alone. Mattress and bedding can double the bill.",
+  "colls": [
+   "a wooden bed frame",
+   "a metal bed frame",
+   "a double bed frame"
+  ],
+  "pattern": "a bed frame",
+  "trap": "British sizes are single, double, king and super king: \"double bed set\" → say the size and \"with a mattress\".",
+  "ask": "What matters more to you, a beautiful bed or a good mattress?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-blind",
+  "word": "blind",
+  "ipa": "/blaɪnd/",
+  "say": "BLYND",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "window cover that rolls",
+    "def": "A cover for a window that you pull down or roll up.",
+    "ur": "کھڑکی کا بلائنڈ، رول ہونے والا پردہ",
+    "ex": "A plain white blind would let more light in.",
+    "photo": "hand pulling down a cream cover over a sunny window"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "unable to see",
+    "def": "Not able to see.",
+    "ur": "نابینا",
+    "ex": "Her blind neighbour finds everything by touch.",
+    "photo": "person with dark glasses and white cane walking on a path"
+   }
+  ],
+  "implied": "In Britain bathrooms and kitchens usually have blinds, and living rooms have curtains. Americans may say \"shade\".",
+  "colls": [
+   "a roller blind",
+   "pull down the blind",
+   "open the blinds",
+   "a blackout blind"
+  ],
+  "pattern": "a blind; blinds",
+  "trap": "\"Blinders\" is wrong for windows → \"blinds\".",
+  "ask": "Do you prefer blinds or curtains in a bedroom? Why?",
+  "syn": [],
+  "opp": [],
+  "link": "The blind man asked for blinds to keep the room cool."
+ },
+ {
+  "id": "lf-home-store-carpet",
+  "word": "carpet",
+  "ipa": "/ˈkɑː.pɪt/",
+  "say": "KAH-pit",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick floor covering",
+    "def": "A thick covering for the whole floor of a room.",
+    "ur": "قالین، کارپٹ",
+    "ex": "We're getting a new carpet in the hall.",
+    "photo": "worker unrolling thick grey floor covering across an empty room"
+   }
+  ],
+  "implied": "Many British homes have carpet from wall to wall, even on the stairs, which is why shoes come off. Pakistan makes some of the finest hand-made ones.",
+  "colls": [
+   "a new carpet",
+   "lay a carpet",
+   "a fitted carpet",
+   "a hand-made carpet"
+  ],
+  "pattern": "on the carpet; lay a carpet",
+  "trap": "The stress is at the front: \"KAH-pit\" → not \"kar-PET\".",
+  "ask": "Would you choose carpet, tiles or wood for your floor?",
+  "syn": [
+   {
+    "w": "rug",
+    "diff": "smaller, covers part of the floor and can be moved"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-doormat",
+  "word": "doormat",
+  "ipa": "/ˈdɔː.mæt/",
+  "say": "DOR-mat",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "mat for wiping shoes",
+    "def": "A small mat by a door for cleaning your shoes.",
+    "ur": "پائیدان، دروازے کا میٹ",
+    "ex": "Wipe your feet on the doormat, please.",
+    "photo": "muddy boots standing on a rough brown mat at a door"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "person who is walked over",
+    "def": "A person who lets others treat them badly.",
+    "ur": "ہر کسی سے دبنے والا",
+    "ex": "Say no sometimes; don't be a doormat.",
+    "photo": "tired worker with colleagues dropping piles of files on the desk"
+   }
+  ],
+  "implied": "The figurative sense is quite sharp. Use it as advice to a close friend, not as a description of someone present.",
+  "colls": [
+   "wipe your feet on the doormat",
+   "a rubber doormat",
+   "treat someone like a doormat"
+  ],
+  "pattern": "on the doormat; be a doormat",
+  "trap": "\"Foot mat\" is for a car or bathroom → at the front door it's \"a doormat\".",
+  "ask": "How do you stop people from treating you like a doormat?",
+  "syn": [],
+  "opp": [],
+  "link": "He wiped his boots on the doormat, then went in and let his boss treat him like one."
+ },
+ {
+  "id": "lf-home-store-vase",
+  "word": "vase",
+  "ipa": "/vɑːz/",
+  "say": "VAHZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "container for flowers",
+    "def": "A container for cut flowers.",
+    "ur": "گلدان",
+    "ex": "Have you got a vase for these flowers?",
+    "photo": "tall glass container holding yellow tulips on a table"
+   }
+  ],
+  "implied": "A guest brings flowers and the host says \"I'll find a vase\": part of the ritual. Americans say \"vayss\" or \"vayz\".",
+  "colls": [
+   "a glass vase",
+   "a vase of flowers",
+   "put the flowers in a vase"
+  ],
+  "pattern": "a vase of + flowers",
+  "trap": "It starts with a real \"v\", teeth on lip: \"VAHZ\", not \"wahz\". A pot with soil is a \"plant pot\", not a vase.",
+  "ask": "What do you use when there is no vase in the house?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-picture-frame",
+  "word": "picture frame",
+  "ipa": "/ˈpɪk.tʃə ˌfreɪm/",
+  "say": "PIK-chuh fraym",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "border around a photo",
+    "def": "A wooden, metal or plastic border that holds a photo or picture.",
+    "ur": "تصویر کا فریم",
+    "ex": "I want a picture frame for our wedding photo.",
+    "photo": "hands placing a photo of mountains into a wooden border"
+   }
+  ],
+  "implied": "A safe, cheap gift, especially with a photo already inside. Many British homes have family photos up the stairs.",
+  "colls": [
+   "a wooden picture frame",
+   "hang a picture frame",
+   "a photo in a frame"
+  ],
+  "pattern": "a frame for + picture",
+  "trap": "\"Do frame of this photo\" → \"Could you frame this photo for me?\"",
+  "ask": "Which photo would you frame for your living room?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-ornament",
+  "word": "ornament",
+  "ipa": "/ˈɔː.nə.mənt/",
+  "say": "OR-nuh-munt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "decorative object",
+    "def": "A small object kept in the home because it looks nice.",
+    "ur": "سجاوٹی چیز، شو پیس",
+    "ex": "Gran's shelves are full of little ornaments.",
+    "photo": "shelf crowded with small china birds and glass animals"
+   }
+  ],
+  "implied": "It suggests something pretty but useless that has to be dusted, so younger people often say they don't want any.",
+  "colls": [
+   "a china ornament",
+   "dust the ornaments",
+   "a garden ornament",
+   "a Christmas ornament"
+  ],
+  "pattern": "an ornament",
+  "trap": "\"Showpiece\" and \"decoration piece\" are South Asian English → \"ornament\". It does not mean gold jewellery in everyday English.",
+  "ask": "Do you like ornaments, or do you prefer empty shelves?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-tablecloth",
+  "word": "tablecloth",
+  "ipa": "/ˈteɪ.bəl.klɒθ/",
+  "say": "TAY-bul-kloth",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cloth covering a table",
+    "def": "A large piece of cloth that covers a table.",
+    "ur": "میز پوش",
+    "ex": "Get out the good tablecloth; we've got guests.",
+    "photo": "white embroidered cloth spread over a long table"
+   }
+  ],
+  "implied": "In Britain it is mainly for special meals. A clean tablecloth tells guests that you made an effort.",
+  "colls": [
+   "a white tablecloth",
+   "a plastic tablecloth",
+   "spread a tablecloth",
+   "wash the tablecloth"
+  ],
+  "pattern": "a tablecloth; on the table",
+  "trap": "\"Table cover\" → \"tablecloth\". The end is \"kloth\", with \"th\", not \"klot\".",
+  "ask": "When does your family use the best tablecloth?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-crockery",
+  "word": "crockery",
+  "ipa": "/ˈkrɒk.ər.i/",
+  "say": "KROK-uh-ree",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plates, cups and bowls",
+    "def": "Plates, cups, bowls and similar things for meals.",
+    "ur": "برتن، پلیٹیں پیالیاں وغیرہ، کراکری",
+    "ex": "Pack the crockery in newspaper.",
+    "photo": "stacked white plates, bowls and cups on open kitchen shelves"
+   }
+  ],
+  "implied": "A shop and moving-house word. At the table people just say \"plates\" or \"dishes\". Many families keep a special set for guests.",
+  "colls": [
+   "a set of crockery",
+   "everyday crockery",
+   "broken crockery",
+   "plain white crockery"
+  ],
+  "pattern": "crockery (uncountable)",
+  "trap": "It does not include pots and spoons: \"utensils\" and \"cutlery\" are different. \"Crockeries\" → \"crockery\".",
+  "ask": "Do you have separate crockery for guests? What is it like?",
+  "syn": [
+   {
+    "w": "cutlery",
+    "diff": "knives, forks and spoons"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-bedding",
+  "word": "bedding",
+  "ipa": "/ˈbed.ɪŋ/",
+  "say": "BED-ing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sheets, covers and pillows",
+    "def": "Sheets, duvets, blankets and pillows for a bed.",
+    "ur": "بستر، چادریں کمبل وغیرہ",
+    "ex": "The bedding is on the top floor.",
+    "photo": "folded sheets, pillows and a soft duvet stacked on a bed"
+   }
+  ],
+  "implied": "The sign to look for when you need several of these at once. \"Change the bedding\" means put on clean sheets.",
+  "colls": [
+   "clean bedding",
+   "change the bedding",
+   "a bedding set",
+   "cotton bedding"
+  ],
+  "pattern": "bedding (uncountable)",
+  "trap": "\"Bedsheet set\" → \"a bedding set\" or \"a duvet cover and two pillowcases\".",
+  "ask": "How often do you change your bedding, honestly?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-throw",
+  "word": "throw",
+  "ipa": "/θrəʊ/",
+  "say": "THROH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "light decorative cover",
+    "def": "A light blanket put over a sofa or bed to decorate it or keep you warm.",
+    "ur": "صوفے یا بیڈ پر ڈالنے والی ہلکی چادر",
+    "ex": "A nice throw will hide that stain.",
+    "photo": "soft knitted cover hanging over the arm of a sofa"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "send through the air",
+    "def": "To send something through the air with your hand.",
+    "ur": "پھینکنا",
+    "ex": "Don't throw cushions at your sister!",
+    "photo": "laughing child tossing a cushion across a living room"
+   }
+  ],
+  "implied": "The cheap trick for making an old sofa look new, loved by people who rent furnished flats.",
+  "colls": [
+   "a woollen throw",
+   "a throw on the sofa",
+   "a sofa throw",
+   "throw a cushion"
+  ],
+  "pattern": "a throw (over/on something)",
+  "trap": "\"Sofa cloth\" → \"a throw\" (loose) or \"a sofa cover\" (fitted).",
+  "ask": "How would you make an old room look better for very little money?",
+  "syn": [],
+  "opp": [],
+  "link": "She threw a throw over the old chair."
+ },
+ {
+  "id": "lf-home-store-hanger",
+  "word": "hanger",
+  "ipa": "/ˈhæŋ.ə/",
+  "say": "HANG-uh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thing for hanging clothes",
+    "def": "A curved piece of wood, wire or plastic for hanging clothes on.",
+    "ur": "ہینگر",
+    "ex": "I need twenty wooden hangers.",
+    "photo": "row of empty wooden clothes supports on a metal rail"
+   }
+  ],
+  "implied": "A shop may offer to keep or give you the hanger with a new shirt: \"Do you want the hanger?\"",
+  "colls": [
+   "a coat hanger",
+   "put it on a hanger",
+   "a wooden hanger",
+   "a wire hanger"
+  ],
+  "pattern": "on a hanger",
+  "trap": "There is no hard \"g\" sound in the middle in standard British: \"HANG-uh\" → not \"HANG-guh\".",
+  "ask": "Which of your clothes go on hangers and which do you fold?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-sturdy",
+  "word": "sturdy",
+  "ipa": "/ˈstɜː.di/",
+  "say": "STUR-dee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "strong and not easily broken",
+    "def": "Strong, well made and not likely to break.",
+    "ur": "مضبوط، پائیدار",
+    "ex": "It's not pretty, but it's sturdy.",
+    "photo": "thick wooden bench holding three large people comfortably"
+   }
+  ],
+  "implied": "High praise for furniture, boots and ladders. About a person it means solidly built; say it of a toddler, because an adult may be hurt.",
+  "colls": [
+   "a sturdy table",
+   "sturdy legs",
+   "sturdy boots",
+   "feel sturdy"
+  ],
+  "pattern": "sturdy (adjective)",
+  "trap": "\"This chair has power\" → \"This chair is sturdy\".",
+  "ask": "How do you check in a shop whether a chair is sturdy?",
+  "syn": [],
+  "opp": [
+   "flimsy"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-flimsy",
+  "word": "flimsy",
+  "ipa": "/ˈflɪm.zi/",
+  "say": "FLIM-zee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "weak and badly made",
+    "def": "Thin, light and easily broken.",
+    "ur": "کمزور، نازک، ہلکا",
+    "ex": "The drawers feel a bit flimsy.",
+    "photo": "thin plastic chair bending under the weight of a bag"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "hard to believe",
+    "def": "Of an excuse or reason: weak and not believable.",
+    "ur": "بودا، کمزور (بہانہ)",
+    "ex": "\"The shop was closed\" is a flimsy excuse.",
+    "photo": "teenager shrugging in front of a doubtful parent"
+   }
+  ],
+  "implied": "The perfect word for cheap goods. \"It feels a bit flimsy\" is a polite way to say you won't buy it.",
+  "colls": [
+   "flimsy furniture",
+   "a flimsy table",
+   "feel flimsy",
+   "a flimsy excuse"
+  ],
+  "pattern": "flimsy (adjective)",
+  "trap": "\"Its quality is light\" → \"It feels flimsy\".",
+  "ask": "What have you bought that turned out to be flimsy?",
+  "syn": [],
+  "opp": [
+   "sturdy"
+  ],
+  "link": "His excuse for breaking the flimsy chair was even flimsier."
+ },
+ {
+  "id": "lf-home-store-solid-wood",
+  "word": "solid wood",
+  "ipa": "/ˌsɒl.ɪd ˈwʊd/",
+  "say": "sol-id WUUD",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "real wood all through",
+    "def": "Real wood all the way through, not a thin layer over something cheaper.",
+    "ur": "خالص لکڑی، ٹھوس لکڑی",
+    "ex": "Is it solid wood or just wood effect?",
+    "photo": "thick oak table top showing natural lines in the grain"
+   }
+  ],
+  "implied": "\"Wood effect\" on a label means it only looks like wood. Solid wood costs more, weighs more and can be passed to your children.",
+  "colls": [
+   "a solid wood table",
+   "made of solid wood",
+   "solid oak",
+   "solid pine"
+  ],
+  "pattern": "made of solid wood; a solid wood + noun",
+  "trap": "\"Pure wood\" → \"solid wood\". \"Pure\" goes with gold, honey and cotton.",
+  "ask": "Is it worth paying more for solid wood furniture?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-leather",
+  "word": "leather",
+  "ipa": "/ˈleð.ə/",
+  "say": "LETH-uh (\"th\" as in \"this\")",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "animal skin material",
+    "def": "Strong material made from animal skin.",
+    "ur": "چمڑا",
+    "ex": "Is this real leather?",
+    "photo": "brown animal-skin sofa with soft folds in warm light"
+   }
+  ],
+  "implied": "Some leather goods, shoes and linings are pigskin, so you may ask \"Which animal is it from?\" \"Faux leather\" is plastic made to look like it.",
+  "colls": [
+   "real leather",
+   "a leather sofa",
+   "fake leather",
+   "soft leather"
+  ],
+  "pattern": "leather + noun; made of leather",
+  "trap": "\"Lather\" is soap foam: keep the short \"e\" of \"weather\" → \"LETH-uh\". \"Rexine\" (Pakistani English) → \"fake leather\".",
+  "ask": "Would you buy a leather sofa in a hot city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-foldable",
+  "word": "foldable",
+  "ipa": "/ˈfəʊl.də.bəl/",
+  "say": "FOHL-duh-bul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "that can be folded flat",
+    "def": "That can be folded so that it takes up less space.",
+    "ur": "تہہ ہو جانے والا",
+    "ex": "We keep four foldable chairs behind the door.",
+    "photo": "slim chairs folded flat and leaning against a wall"
+   }
+  ],
+  "implied": "Handy for small flats and sudden guests. In front of a noun, \"a folding chair\" is even more common.",
+  "colls": [
+   "a foldable table",
+   "foldable chairs",
+   "light and foldable",
+   "a foldable bed"
+  ],
+  "pattern": "foldable + noun; it folds away",
+  "trap": "\"Folding\" said alone: \"Is it folding?\" → \"Does it fold?\" or \"Is it foldable?\"",
+  "ask": "What foldable furniture would help when your relatives come to stay?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-extendable",
+  "word": "extendable",
+  "ipa": "/ɪkˈsten.də.bəl/",
+  "say": "ik-STEN-duh-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "that can be made longer",
+    "def": "That can be made longer when you need it.",
+    "ur": "لمبا ہو جانے والا، کھل کر بڑا ہونے والا",
+    "ex": "Get an extendable table; it seats four or eight.",
+    "photo": "two people pulling a wooden table open to add a middle section"
+   }
+  ],
+  "implied": "The British answer to Christmas dinner, and perfect for Eid lunch in a small flat.",
+  "colls": [
+   "an extendable table",
+   "an extendable ladder",
+   "fully extendable"
+  ],
+  "pattern": "extendable + noun; it extends to + length",
+  "trap": "\"The table becomes big\" → \"The table extends\" or \"It's extendable\".",
+  "ask": "How do you seat extra people at your table on a special day?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-matching",
+  "word": "matching",
+  "ipa": "/ˈmætʃ.ɪŋ/",
+  "say": "MACH-ing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "of the same colour or style",
+    "def": "Having the same colour, pattern or style as something else.",
+    "ur": "ایک جیسا، ہم رنگ",
+    "ex": "Do you have the matching cushions?",
+    "photo": "blue armchair with two cushions in exactly the same fabric"
+   }
+  ],
+  "implied": "Full matching sets look rich in Pakistan; in Britain many people think everything matching is a little old-fashioned, and mix on purpose.",
+  "colls": [
+   "matching cushions",
+   "a matching set",
+   "a matching pair",
+   "matching curtains"
+  ],
+  "pattern": "matching + noun; X matches Y",
+  "trap": "\"It is matching with the sofa\" → \"It matches the sofa\". No \"with\".",
+  "ask": "Do you like a room where everything matches?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-bulky",
+  "word": "bulky",
+  "ipa": "/ˈbʌl.ki/",
+  "say": "BUL-kee (first part like \"dull\")",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "big and hard to move",
+    "def": "Large and difficult to carry or store.",
+    "ur": "بڑا اور جگہ گھیرنے والا، بھاری بھرکم",
+    "ex": "The wardrobe's too bulky for the lift.",
+    "photo": "two movers struggling to turn a large sofa on stairs"
+   }
+  ],
+  "implied": "Not only heavy: a duvet is bulky but light. Shops charge more to deliver \"bulky items\".",
+  "colls": [
+   "a bulky item",
+   "too bulky",
+   "bulky furniture",
+   "a bulky parcel"
+  ],
+  "pattern": "bulky (adjective)",
+  "trap": "\"Bulk\" means a large amount: \"a bulk sofa\" → \"a bulky sofa\".",
+  "ask": "What is the bulkiest thing in your home, and how did you get it in?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-measurements",
+  "word": "measurements",
+  "ipa": "/ˈmeʒ.ə.mənts/",
+  "say": "MEZH-uh-munts",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "length, width and height",
+    "def": "The size of something in length, width and height.",
+    "ur": "ناپ، پیمائش",
+    "ex": "Take the measurements before you buy the sofa.",
+    "photo": "person writing numbers while holding a tape along a wall"
+   }
+  ],
+  "implied": "Measure the door and stairs too, not only the room: shops do not take back a sofa because it won't go in.",
+  "colls": [
+   "take measurements",
+   "check the measurements",
+   "exact measurements",
+   "the measurements of the room"
+  ],
+  "pattern": "take the measurements of something",
+  "trap": "\"I will give measurement of the room\" → \"I'll take the measurements of the room\". You \"take\" them, then \"give\" them to the shop.",
+  "ask": "You're buying a wardrobe. Which measurements do you need?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-will-it-fit-through-the-door",
+  "word": "Will it fit through the door?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "worrying about size",
+    "def": "You ask if a large thing can get into your home.",
+    "ur": "کیا یہ دروازے سے گزر جائے گا؟",
+    "ex": "\"Will it fit through the door?\" \"The legs come off, so it should be fine.\""
+   }
+  ],
+  "implied": "The question that everybody forgets until delivery day. Drivers may leave the sofa on the pavement if it doesn't go in.",
+  "colls": [
+   "It won't go up the stairs.",
+   "Do the legs come off?",
+   "How wide is the door?"
+  ],
+  "pattern": "fit through/in/into + place",
+  "trap": "\"Will it come from the door?\" → \"Will it fit through the door?\"",
+  "ask": "You love a large sofa but live on the third floor. What do you ask the shop?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-is-it-easy-to-put-together",
+  "word": "Is it easy to put together?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about building it",
+    "def": "You ask if you can build it at home without trouble.",
+    "ur": "کیا اسے جوڑنا آسان ہے؟",
+    "ex": "\"Is it easy to put together?\" \"It says an hour. Allow three.\""
+   }
+  ],
+  "implied": "Expect a joke in reply. Shops also sell an \"assembly service\" if you'd rather pay and stay married.",
+  "colls": [
+   "Do you need two people?",
+   "Are the tools included?",
+   "Do you offer an assembly service?"
+  ],
+  "pattern": "easy to + verb (no \"it\" at the end)",
+  "trap": "\"Is it easy to put it together?\" is fine, but \"This is easy to put it together\" → \"This is easy to put together\".",
+  "ask": "Ask the shop about building a wardrobe, and decide whether to pay for help.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-theres-a-piece-missing",
+  "word": "There's a piece missing.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "reporting an incomplete set",
+    "def": "You say that part of what you bought isn't in the box.",
+    "ur": "ایک پرزہ کم ہے",
+    "ex": "\"There's a piece missing.\" \"I'm sorry. Give me the number and I'll post you one.\""
+   }
+  ],
+  "implied": "Check twice before calling. The part number is in the instructions; furniture shops send small parts free.",
+  "colls": [
+   "One of the screws is missing.",
+   "Two left legs!",
+   "There's one left over."
+  ],
+  "pattern": "There's a/one + noun + missing",
+  "trap": "\"One piece is less\" or \"short\" → \"There's a piece missing\".",
+  "ask": "Your new shelf has only three of its four legs. Phone the shop.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-can-i-try-lying-on-it",
+  "word": "Can I try lying on it?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "testing a bed",
+    "def": "You ask to test a bed or mattress before buying.",
+    "ur": "کیا میں اس پر لیٹ کر دیکھ سکتا ہوں؟",
+    "ex": "\"Can I try lying on it?\" \"Please do. Give it ten minutes, not ten seconds.\""
+   }
+  ],
+  "implied": "Expected in a bed shop: good staff tell you to lie on your side as you sleep. Take off your shoes.",
+  "colls": [
+   "It's a bit too soft.",
+   "Have you got anything firmer?",
+   "Can we both try it?"
+  ],
+  "pattern": "try + -ing (= test it)",
+  "trap": "\"Can I try to lie on it?\" suggests it's difficult → \"Can I try lying on it?\"",
+  "ask": "How do you choose a mattress? Explain what you test and ask.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-does-it-come-in-any-other-colours",
+  "word": "Does it come in any other colours?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for another colour",
+    "def": "You ask if the product is made in other colours.",
+    "ur": "کیا یہ کسی اور رنگ میں بھی ہے؟",
+    "ex": "\"Does it come in any other colours?\" \"Grey, green and a sort of mustard.\""
+   }
+  ],
+  "implied": "\"Come in\" is the standard phrase for sizes and colours. The other colour may be to order only, and take weeks.",
+  "colls": [
+   "Have you got it in blue?",
+   "Can I see a sample?",
+   "What sizes does it come in?"
+  ],
+  "pattern": "come in + colour/size",
+  "trap": "\"Is there other colour in this?\" → \"Does this come in any other colours?\"",
+  "ask": "You love the chair but hate the colour. What do you ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-how-soon-can-you-deliver-it",
+  "word": "How soon can you deliver it?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for the delivery date",
+    "def": "You ask for the earliest day they can bring it.",
+    "ur": "آپ اسے کتنی جلدی پہنچا سکتے ہیں؟",
+    "ex": "\"How soon can you deliver it?\" \"It's made to order, so about eight weeks.\""
+   }
+  ],
+  "implied": "In Britain a sofa may take two or three months, which shocks people used to a carpenter's two weeks. \"In stock\" ones are faster.",
+  "colls": [
+   "Is it in stock?",
+   "Do you deliver to flats?",
+   "Will you take the old one away?"
+  ],
+  "pattern": "How soon can you + verb?",
+  "trap": "\"After how many days you will send?\" → \"How soon can you deliver it?\"",
+  "ask": "You need a bed before your parents arrive on Friday. Talk to the shop.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-it-doesnt-go-with-anything",
+  "word": "It doesn't go with anything.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "it matches nothing",
+    "def": "You say an object doesn't suit the rest of the room.",
+    "ur": "یہ کسی چیز کے ساتھ نہیں جچتا",
+    "ex": "\"Why don't you like the orange rug?\" \"It doesn't go with anything.\""
+   }
+  ],
+  "implied": "\"Go with\" is the everyday word for looking right together. Blame the match, not the person's taste.",
+  "colls": [
+   "go with the curtains",
+   "It clashes with the sofa.",
+   "It'd look lovely in the hall."
+  ],
+  "pattern": "X goes with Y (present simple)",
+  "trap": "\"It is not going with the sofa\" → \"It doesn't go with the sofa\".",
+  "ask": "A relative wants to give you a bright purple lamp. How do you refuse?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-ive-been-meaning-to-replace-it",
+  "word": "I've been meaning to replace it.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "planned to but haven't yet",
+    "def": "You admit you planned to buy a new one for some time.",
+    "ur": "کافی عرصے سے اسے بدلنے کا سوچ رہا ہوں",
+    "ex": "\"This sofa's had it.\" \"I know, I've been meaning to replace it for years.\""
+   }
+  ],
+  "implied": "A soft excuse for anything not done: \"I've been meaning to call you.\" It shows good intentions and some guilt.",
+  "colls": [
+   "for ages",
+   "I keep putting it off.",
+   "It's on my list."
+  ],
+  "pattern": "I've been meaning to + verb",
+  "trap": "\"I was thinking since long to change it\" → \"I've been meaning to replace it for ages\".",
+  "ask": "What have you been meaning to replace or fix at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-home-store-were-just-getting-some-ideas",
+  "word": "We're just getting some ideas.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "not buying today",
+    "def": "You tell staff that you are only looking for ideas.",
+    "ur": "ہم ابھی صرف دیکھ رہے ہیں، خیال لے رہے ہیں",
+    "ex": "\"Are you looking for a kitchen today?\" \"We're just getting some ideas at the moment.\""
+   }
+  ],
+  "implied": "It politely keeps a salesperson away in expensive shops, and nobody minds. They will give you a card or a book to take home.",
+  "colls": [
+   "We're only looking.",
+   "We've just moved in.",
+   "Could I take a catalogue?"
+  ],
+  "pattern": "be just + -ing",
+  "trap": "\"We are only seeing\" → \"We're just looking\" or \"We're just getting some ideas\".",
+  "ask": "A salesperson comes to you in a kitchen showroom. You have no money yet. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

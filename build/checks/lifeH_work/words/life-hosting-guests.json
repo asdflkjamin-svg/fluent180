@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "lf-hosting-guests-have-someone-round",
+  "word": "have someone round",
+  "ipa": "/ˌhæv sʌm.wʌn ˈraʊnd/",
+  "say": "hav sum-wun ROWND",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "invite people to your home",
+    "def": "To invite someone to your home for a meal or a visit.",
+    "ur": "گھر بلانا، دعوت دینا",
+    "ex": "We're having my colleagues round for dinner on Friday.",
+    "photo": "small group of friends laughing around a home dinner table"
+   }
+  ],
+  "implied": "The normal British way to talk about hosting; it sounds relaxed and small. Americans say \"have someone over\".",
+  "colls": [
+   "have friends round",
+   "have people round for dinner",
+   "have the neighbours round"
+  ],
+  "pattern": "have + person + round (for + meal)",
+  "trap": "\"I am giving a dawat\" or \"giving a party\" for four guests → \"I'm having some friends round for dinner\".",
+  "ask": "Who did you last have round, and what did you cook?",
+  "syn": [
+   {
+    "w": "throw a party",
+    "diff": "a bigger event with music and many people"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-come-over",
+  "word": "come over",
+  "ipa": "/ˌkʌm ˈəʊ.və/",
+  "say": "kum OH-vuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "visit someone's home",
+    "def": "To visit someone at their home.",
+    "ur": "گھر آنا",
+    "ex": "Come over whenever you like.",
+    "photo": "woman opening her front door to a smiling friend outside"
+   }
+  ],
+  "implied": "\"Come over some time\" with no day is only friendliness. \"Come over on Saturday at seven\" is a real invitation.",
+  "colls": [
+   "come over for dinner",
+   "come over to my place",
+   "come over this evening"
+  ],
+  "pattern": "come over (to my place) (for something)",
+  "trap": "\"Come at my home\" → \"Come over\" or \"Come to my place\".",
+  "ask": "Invite a friend to come over this weekend. Give a day, a time and a reason.",
+  "syn": [
+   {
+    "w": "come round",
+    "diff": "the same, more British"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-drop-in",
+  "word": "drop in",
+  "ipa": "/ˌdrɒp ˈɪn/",
+  "say": "drop IN",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "visit without a plan",
+    "def": "To make a short visit without arranging it first.",
+    "ur": "بغیر بتائے چلے آنا، سرِ راہ ملنے آنا",
+    "ex": "We were passing, so we thought we'd drop in.",
+    "photo": "elderly neighbour surprised at the door by two cheerful visitors"
+   }
+  ],
+  "implied": "Normal and welcome in Pakistan; in Britain most people want a message first, and an unplanned visit can cause panic about the mess.",
+  "colls": [
+   "drop in on someone",
+   "drop in for a cup of tea",
+   "just dropping in"
+  ],
+  "pattern": "drop in (on + person) (at + place)",
+  "trap": "\"I will drop in you\" → \"I'll drop in on you\". \"Drop you\" means take you somewhere by car.",
+  "ask": "Do people drop in at your house without calling? How do you feel about it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-unannounced",
+  "word": "unannounced",
+  "ipa": "/ˌʌn.əˈnaʊnst/",
+  "say": "un-uh-NOWNST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without telling first",
+    "def": "Arriving or happening without any warning.",
+    "ur": "بغیر اطلاع کے",
+    "ex": "My uncle turned up unannounced with six cousins.",
+    "photo": "large family with bags standing at a surprised person's door"
+   }
+  ],
+  "implied": "It nearly always carries a small complaint. For close family it can be said with an affectionate sigh.",
+  "colls": [
+   "turn up unannounced",
+   "arrive unannounced",
+   "an unannounced visit"
+  ],
+  "pattern": "verb + unannounced; an unannounced + noun",
+  "trap": "\"They came without telling\" is fine, but \"came suddenly\" sounds like an accident → \"They turned up unannounced\".",
+  "ask": "Tell a story about guests who arrived unannounced.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-short-notice",
+  "word": "short notice",
+  "ipa": "/ˌʃɔːt ˈnəʊ.tɪs/",
+  "say": "short NOH-tis",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "little warning",
+    "def": "Very little time between telling someone and the event.",
+    "ur": "بہت کم وقت پہلے کی اطلاع",
+    "ex": "Sorry it's such short notice, but are you free tonight?",
+    "photo": "host hurriedly cooking while checking the kitchen clock"
+   }
+  ],
+  "implied": "Saying it first is good manners: it gives the person an easy way to refuse. In Britain two weeks' warning for a dinner is normal.",
+  "colls": [
+   "at short notice",
+   "at such short notice",
+   "sorry for the short notice"
+  ],
+  "pattern": "at short notice (American: on short notice)",
+  "trap": "\"On urgent basis I am inviting you\" → \"Sorry it's such short notice\".",
+  "ask": "Invite a friend for tonight and apologise for the short notice.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-make-it",
+  "word": "make it",
+  "ipa": "/ˈmeɪk ɪt/",
+  "say": "MAYK it",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "be able to come",
+    "def": "To be able to come to an event.",
+    "ur": "آ سکنا، پہنچ پانا",
+    "ex": "I'm so glad you could make it!",
+    "photo": "late guest warmly hugged by friends at a party door"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "arrive in time",
+    "def": "To arrive somewhere in time.",
+    "ur": "وقت پر پہنچ جانا",
+    "ex": "We only just made it before the food was served.",
+    "photo": "couple hurrying into a dining room as others sit down"
+   }
+  ],
+  "implied": "\"I can't make it\" is the kindest refusal, because it blames your timetable, not your wishes.",
+  "colls": [
+   "can't make it",
+   "glad you could make it",
+   "make it in time",
+   "make it to the party"
+  ],
+  "pattern": "make it (to + event)",
+  "trap": "\"I can't come to your function\" is correct but stiff → \"I'm afraid I can't make it on Saturday\".",
+  "ask": "A friend's dinner is on a night when you are working. Tell them you can't make it.",
+  "syn": [],
+  "opp": [],
+  "link": "She couldn't make it to the lunch but made it just in time for dessert."
+ },
+ {
+  "id": "lf-hosting-guests-accept",
+  "word": "accept",
+  "ipa": "/əkˈsept/",
+  "say": "uk-SEPT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say yes",
+    "def": "To say yes to an invitation or an offer.",
+    "ur": "قبول کرنا",
+    "ex": "We'd be delighted to accept your invitation.",
+    "photo": "smiling person nodding and receiving an envelope from a friend"
+   }
+  ],
+  "implied": "The word is for formal cards and emails. To a friend you simply say \"We'd love to come!\"",
+  "colls": [
+   "accept an invitation",
+   "accept an offer",
+   "gladly accept",
+   "accept a gift"
+  ],
+  "pattern": "accept something (from somebody)",
+  "trap": "\"I accepted to come\" → \"I agreed to come\" or \"I accepted the invitation\". Never \"accept to do\".",
+  "ask": "What kind of invitation do you accept without thinking?",
+  "syn": [
+   {
+    "w": "agree",
+    "diff": "say yes to doing something: agree to come"
+   }
+  ],
+  "opp": [
+   "decline"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-decline",
+  "word": "decline",
+  "ipa": "/dɪˈklaɪn/",
+  "say": "di-KLYN",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "politely refuse",
+    "def": "To refuse an offer or invitation politely.",
+    "ur": "معذرت کرنا، انکار کرنا",
+    "ex": "I had to decline because I was travelling.",
+    "photo": "person with a hand on heart gently refusing an offered plate"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "get smaller or weaker",
+    "def": "To become less, smaller or weaker.",
+    "ur": "کم ہونا، گھٹنا",
+    "ex": "The number of big family dinners has declined.",
+    "photo": "long dining table with only two people eating at it"
+   }
+  ],
+  "implied": "In Britain you should answer an invitation even when it is \"no\". Silence is ruder than declining.",
+  "colls": [
+   "politely decline",
+   "decline an invitation",
+   "decline an offer",
+   "decline sharply"
+  ],
+  "pattern": "decline something; decline to do something",
+  "trap": "\"I denied his invitation\" → \"I declined his invitation\". \"Deny\" means say that something is not true.",
+  "ask": "How do you decline an invitation without hurting anyone?",
+  "syn": [
+   {
+    "w": "turn down",
+    "diff": "the everyday word"
+   },
+   {
+    "w": "refuse",
+    "diff": "stronger and colder"
+   }
+  ],
+  "opp": [
+   "accept"
+  ],
+  "link": "She declined, and after that the invitations declined too."
+ },
+ {
+  "id": "lf-hosting-guests-housewarming",
+  "word": "housewarming",
+  "ipa": "/ˈhaʊsˌwɔː.mɪŋ/",
+  "say": "HOWSS-wor-ming",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "party for a new home",
+    "def": "A party to celebrate moving into a new home.",
+    "ur": "نئے گھر کی دعوت",
+    "ex": "Are you coming to our housewarming on Saturday?",
+    "photo": "friends with plants and drinks in a room with unpacked boxes"
+   }
+  ],
+  "implied": "Guests bring a small gift such as a plant, candle or box of chocolates, and expect a tour of the house. Boxes on the floor are fine.",
+  "colls": [
+   "a housewarming party",
+   "a housewarming gift",
+   "have a housewarming",
+   "come to our housewarming"
+  ],
+  "pattern": "have a housewarming (party)",
+  "trap": "\"House opening party\" → \"housewarming\".",
+  "ask": "What do people bring to a housewarming in your culture?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-potluck",
+  "word": "potluck",
+  "ipa": "/ˌpɒtˈlʌk/",
+  "say": "pot-LUK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "meal where everyone brings food",
+    "def": "A meal to which each guest brings a dish to share.",
+    "ur": "ایسی دعوت جس میں ہر مہمان ایک ڈش لائے، ون ڈش پارٹی",
+    "ex": "It's a potluck, so I'm bringing pilau.",
+    "photo": "long table filled with different home-cooked dishes from many people"
+   }
+  ],
+  "implied": "Mostly American, and popular in offices and mosques abroad. Label your dish, especially for nuts, meat and chilli.",
+  "colls": [
+   "a potluck dinner",
+   "a potluck lunch",
+   "bring a dish to the potluck"
+  ],
+  "pattern": "have a potluck; a potluck + meal",
+  "trap": "\"One-dish party\" is Pakistani English → \"a potluck\" or \"everyone's bringing a dish\".",
+  "ask": "What would you bring to a potluck at work, and why that dish?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-plus-one",
+  "word": "plus-one",
+  "ipa": "/ˌplʌs ˈwʌn/",
+  "say": "plus WUN",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "guest that you bring",
+    "def": "A person that an invited guest may bring along.",
+    "ur": "ساتھ لایا جانے والا مہمان",
+    "ex": "Can I bring a plus-one?",
+    "photo": "couple arriving at an evening wedding party arm in arm"
+   }
+  ],
+  "implied": "If the invitation names only you, only you are invited. Bringing cousins or children without asking, normal at home, really upsets British hosts, who have counted the chairs.",
+  "colls": [
+   "bring a plus-one",
+   "have a plus-one",
+   "my plus-one"
+  ],
+  "pattern": "bring/have a plus-one",
+  "trap": "\"I am coming with my family\" to an invitation for one → ask first: \"Would it be all right to bring my wife?\"",
+  "ask": "Your invitation says only your name, but your brother is staying with you. What do you do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-show-someone-in",
+  "word": "show someone in",
+  "ipa": "/ˌʃəʊ sʌm.wʌn ˈɪn/",
+  "say": "shoh sum-wun IN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lead a guest inside",
+    "def": "To go with a visitor into a room or house.",
+    "ur": "اندر لے کر آنا",
+    "ex": "Ali showed the guests in while I finished cooking.",
+    "photo": "teenage boy leading two guests through a hallway with a smile"
+   }
+  ],
+  "implied": "Rather formal, for a home, an office or a clinic. Friends just hear \"Come in, come in!\"",
+  "colls": [
+   "show the guests in",
+   "show him in",
+   "show someone to their room"
+  ],
+  "pattern": "show + person + in/out/to + place",
+  "trap": "\"Make the guests sit\" → \"Show the guests in and ask them to take a seat\".",
+  "ask": "Whose job is it to show guests in at your home?",
+  "syn": [],
+  "opp": [
+   "show someone out"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-see-someone-out",
+  "word": "see someone out",
+  "ipa": "/ˌsiː sʌm.wʌn ˈaʊt/",
+  "say": "see sum-wun OWT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go to the door with a guest",
+    "def": "To walk with a guest to the door when they leave.",
+    "ur": "دروازے تک چھوڑنے جانا",
+    "ex": "Let me see you out.",
+    "photo": "host walking with a guest to an open front door at night"
+   }
+  ],
+  "implied": "British goodbyes happen at the front door and take a few minutes; Pakistani ones reach the car and take thirty. \"I'll see myself out\" means \"Don't get up\".",
+  "colls": [
+   "see the guests out",
+   "I'll see you out",
+   "see yourself out"
+  ],
+  "pattern": "see + person + out / to the door",
+  "trap": "\"I will leave you till the gate\" → \"I'll see you out\" or \"I'll walk you to the gate\".",
+  "ask": "How long does it take to say goodbye to guests in your family?",
+  "syn": [
+   {
+    "w": "see off",
+    "diff": "go to a station or airport to say goodbye"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-take-a-seat",
+  "word": "take a seat",
+  "ipa": "/ˌteɪk ə ˈsiːt/",
+  "say": "tayk uh SEET",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "sit down",
+    "def": "To sit down, usually when invited to.",
+    "ur": "تشریف رکھنا، بیٹھنا",
+    "ex": "Do take a seat; I'll put the kettle on.",
+    "photo": "host pointing kindly to an armchair for a visitor"
+   }
+  ],
+  "implied": "More polite than \"sit down\", which can sound like an order to a child or a dog. \"Have a seat\" is the same.",
+  "colls": [
+   "please take a seat",
+   "do take a seat",
+   "have a seat",
+   "take a seat over there"
+  ],
+  "pattern": "take/have a seat",
+  "trap": "\"Please sit\" sounds abrupt → \"Please, take a seat\".",
+  "ask": "A guest is standing nervously in your living room. What do you say to them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-offer",
+  "word": "offer",
+  "ipa": "/ˈɒf.ə/",
+  "say": "OF-uh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "ask if someone wants something",
+    "def": "To ask someone if they would like something.",
+    "ur": "پیش کرنا، پوچھنا",
+    "ex": "He offered us tea the moment we sat down.",
+    "photo": "host holding out a tray of tea to seated guests"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "act of offering",
+    "def": "A statement that you will give or do something.",
+    "ur": "پیشکش",
+    "ex": "Thanks for the offer, but I'll get a taxi.",
+    "photo": "man holding out car keys kindly to a waiting friend"
+   }
+  ],
+  "implied": "In Britain an offer comes once or twice. If you refuse twice to be polite, you will really get nothing.",
+  "colls": [
+   "offer someone a drink",
+   "offer to help",
+   "a kind offer",
+   "refuse an offer"
+  ],
+  "pattern": "offer somebody something; offer something TO somebody; offer to do something",
+  "trap": "\"He offered me for tea\" → \"He offered me tea\" or \"He invited me for tea\".",
+  "ask": "What do you always offer a guest in the first five minutes?",
+  "syn": [],
+  "opp": [],
+  "link": "She offered to drive us, and we took up the offer."
+ },
+ {
+  "id": "lf-hosting-guests-insist",
+  "word": "insist",
+  "ipa": "/ɪnˈsɪst/",
+  "say": "in-SIST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "say firmly that it must happen",
+    "def": "To say firmly that something must happen, not accepting \"no\".",
+    "ur": "اصرار کرنا",
+    "ex": "She insisted on giving us food to take home.",
+    "photo": "grandmother pressing a full food container into a guest's hands"
+   }
+  ],
+  "implied": "\"No, I insist\" is warm when you want to pay or give. Insisting that a guest eats a third plate feels loving in Pakistan and like pressure in Britain.",
+  "colls": [
+   "I insist",
+   "insist on paying",
+   "insist that you stay",
+   "if you insist"
+  ],
+  "pattern": "insist on + -ing; insist that + clause",
+  "trap": "\"He insisted me to stay\" → \"He insisted that I stay\" or \"He insisted on my staying\".",
+  "ask": "When did a host last insist on something? Did you like it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-hospitality",
+  "word": "hospitality",
+  "ipa": "/ˌhɒs.pɪˈtæl.ə.ti/",
+  "say": "hos-pi-TAL-uh-tee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "kind welcome to guests",
+    "def": "Friendly and generous treatment of guests.",
+    "ur": "مہمان نوازی",
+    "ex": "Thank you for your wonderful hospitality.",
+    "photo": "family serving many dishes to visitors on a decorated table"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "hotels and restaurants business",
+    "def": "The business of hotels, restaurants and events.",
+    "ur": "ہوٹلوں اور ریستورانوں کا شعبہ",
+    "ex": "He works in hospitality.",
+    "photo": "hotel worker setting out glasses in a large dining hall"
+   }
+  ],
+  "implied": "Pakistanis are known for it, and it is a good subject for small talk. In a thank-you message it is slightly formal and very warm.",
+  "colls": [
+   "warm hospitality",
+   "show hospitality",
+   "thank you for your hospitality",
+   "work in hospitality"
+  ],
+  "pattern": "someone's hospitality (uncountable)",
+  "trap": "\"Thanks for your hospitalities\" → \"Thank you for your hospitality\". It is not about a hospital.",
+  "ask": "What does hospitality mean in your family?",
+  "syn": [],
+  "opp": [],
+  "link": "After ten years in hospitality, she still loves the hospitality of her village most."
+ },
+ {
+  "id": "lf-hosting-guests-hospitable",
+  "word": "hospitable",
+  "ipa": "/hɒsˈpɪt.ə.bəl/",
+  "say": "hos-PIT-uh-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "kind to guests",
+    "def": "Friendly and generous to guests and strangers.",
+    "ur": "مہمان نواز",
+    "ex": "People in the village were incredibly hospitable.",
+    "photo": "villagers offering tea to a tired traveller outside a small house"
+   }
+  ],
+  "implied": "The word visitors to Pakistan use most. It praises food, time and warmth together, so it suits a thank-you message or an exam answer about your country.",
+  "colls": [
+   "hospitable people",
+   "a hospitable family",
+   "incredibly hospitable",
+   "warm and hospitable"
+  ],
+  "pattern": "be hospitable (to/towards somebody)",
+  "trap": "\"They were very hospitality\" → \"They were very hospitable\". The noun is \"hospitality\".",
+  "ask": "Which people or place have you found the most hospitable?",
+  "syn": [
+   {
+    "w": "welcoming",
+    "diff": "the easier everyday word, also for rooms and places"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-make-yourself-at-home",
+  "word": "make yourself at home",
+  "ipa": "/ˌmeɪk jɔːˌself ət ˈhəʊm/",
+  "say": "mayk yor-self ut HOHM",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "relax as in your own house",
+    "def": "To relax and behave as if you were in your own house.",
+    "ur": "اپنا ہی گھر سمجھیں",
+    "ex": "Make yourself at home while I find some glasses.",
+    "photo": "guest relaxing with feet up on a friend's comfortable sofa"
+   }
+  ],
+  "implied": "It means \"sit where you like and relax\". It does not really mean \"open my fridge\" until you know the person well.",
+  "colls": [
+   "please make yourself at home",
+   "make yourselves at home",
+   "feel at home"
+  ],
+  "pattern": "make + yourself/yourselves + at home",
+  "trap": "\"Feel free, it is your own house\" → \"Make yourself at home\". For two or more guests: \"yourselves\".",
+  "ask": "What makes you feel at home in someone else's house?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-put-someone-up",
+  "word": "put someone up",
+  "ipa": "/ˌpʊt sʌm.wʌn ˈʌp/",
+  "say": "puut sum-wun UP",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give a bed for the night",
+    "def": "To let someone stay in your home for a short time.",
+    "ur": "اپنے ہاں ٹھہرانا",
+    "ex": "My cousin put us up for a week in Leeds.",
+    "photo": "host making a sofa into a bed for a visiting friend"
+   }
+  ],
+  "implied": "A real favour in Britain, where homes are small. After a few nights, guests cook a meal, buy food or give a gift.",
+  "colls": [
+   "put someone up for the night",
+   "put us up",
+   "put up a friend"
+  ],
+  "pattern": "put + person + up (for + time)",
+  "trap": "\"Put up WITH\" is different: \"She put up with me for a week\" means she suffered. → \"She put me up for a week\".",
+  "ask": "Who would put you up if you missed the last train?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-stay-over",
+  "word": "stay over",
+  "ipa": "/ˌsteɪ ˈəʊ.və/",
+  "say": "stay OH-vuh",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "sleep at someone's home",
+    "def": "To spend the night at someone else's home.",
+    "ur": "رات رک جانا",
+    "ex": "It's late; why don't you stay over?",
+    "photo": "friend in pyjamas unrolling a sleeping bag on a living-room floor"
+   }
+  ],
+  "implied": "Between adults who are dating it may suggest more than sleep, so say \"on the sofa\" or \"in the spare room\" to be clear.",
+  "colls": [
+   "stay over at a friend's",
+   "stay over on Friday",
+   "stay the night"
+  ],
+  "pattern": "stay over (at + person's place)",
+  "trap": "\"I will do night stay\" → \"I'll stay over\" or \"I'll stay the night\".",
+  "ask": "Did your parents let you stay over with friends as a child?",
+  "syn": [
+   {
+    "w": "sleepover",
+    "diff": "a children's party that lasts all night"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-outstay-your-welcome",
+  "word": "outstay your welcome",
+  "ipa": "/ˌaʊtˌsteɪ jɔː ˈwel.kəm/",
+  "say": "owt-stay yor WEL-kum",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "stay too long",
+    "def": "To stay as a guest longer than people want you to.",
+    "ur": "ضرورت سے زیادہ ٹھہر جانا، میزبان کو تنگ کر دینا",
+    "ex": "We left after lunch; we didn't want to outstay our welcome.",
+    "photo": "tired host yawning behind a guest who keeps talking on the sofa"
+   }
+  ],
+  "implied": "Usually said about yourself, politely, as you get up. British hosts won't tell you to go; they yawn, collect cups and say \"Well, busy day tomorrow!\"",
+  "colls": [
+   "outstay your welcome",
+   "without outstaying your welcome",
+   "overstay your welcome"
+  ],
+  "pattern": "outstay + my/your/our/their + welcome",
+  "trap": "\"We sat too much\" → \"We stayed too long\" or \"We outstayed our welcome\".",
+  "ask": "How can you tell when you are outstaying your welcome?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-refreshments",
+  "word": "refreshments",
+  "ipa": "/rɪˈfreʃ.mənts/",
+  "say": "ri-FRESH-munts",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "drinks and light food",
+    "def": "Drinks and light snacks given at an event or meeting.",
+    "ur": "چائے پانی، ہلکی پھلکی چیزیں",
+    "ex": "Light refreshments will be served after the talk.",
+    "photo": "table with tea cups, biscuits and small sandwiches at a meeting"
+   }
+  ],
+  "implied": "A word for notices and formal invitations. \"Light refreshments\" means tea and biscuits, not dinner, so eat first.",
+  "colls": [
+   "light refreshments",
+   "serve refreshments",
+   "refreshments will be provided",
+   "refreshments are available"
+  ],
+  "pattern": "refreshments (plural)",
+  "trap": "\"Refreshment\" for tea at home sounds like a notice: \"Take some refreshment\" → \"Have something to drink\".",
+  "ask": "An invitation promises \"light refreshments\". What do you expect, and will you eat before you go?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-mingle",
+  "word": "mingle",
+  "ipa": "/ˈmɪŋ.ɡəl/",
+  "say": "MING-gul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "talk to different people",
+    "def": "To move around at a party and talk to different people.",
+    "ur": "محفل میں گھل مل جانا",
+    "ex": "Stop hiding in the kitchen and go and mingle!",
+    "photo": "people standing with drinks chatting in small changing groups"
+   }
+  ],
+  "implied": "At British parties people stand, talk for five minutes and move on. \"I'd better go and mingle\" is a polite way to leave a boring talk.",
+  "colls": [
+   "mingle with the guests",
+   "mingle at a party",
+   "go and mingle"
+  ],
+  "pattern": "mingle (with + people)",
+  "trap": "\"Mix up with people\" → \"mingle\" or \"mix with people\". \"Mix up\" means confuse.",
+  "ask": "Do you enjoy mingling, or do you stay with the people you know?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-keep-someone-company",
+  "word": "keep someone company",
+  "ipa": "/ˌkiːp sʌm.wʌn ˈkʌm.pə.ni/",
+  "say": "keep sum-wun KUM-puh-nee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stay so they aren't alone",
+    "def": "To stay with someone so that they are not alone.",
+    "ur": "ساتھ دینا، پاس بیٹھنا",
+    "ex": "Go and keep Grandad company while I cook.",
+    "photo": "young woman sitting and chatting with an old man on a bench"
+   }
+  ],
+  "implied": "A small kindness. Leaving a guest alone in a room while you cook is less terrible in Britain, but an offer of company is always nice.",
+  "colls": [
+   "keep me company",
+   "keep someone company",
+   "good company",
+   "enjoy your company"
+  ],
+  "pattern": "keep + person + company (no \"a\")",
+  "trap": "\"Give company to the guests\" → \"Keep the guests company\". \"Give company\" is South Asian English.",
+  "ask": "Who keeps you company when you cook or travel?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-short-of",
+  "word": "short of",
+  "ipa": "/ˈʃɔːt əv/",
+  "say": "SHORT uv",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without enough of something",
+    "def": "Not having enough of something that you need.",
+    "ur": "کسی چیز کی کمی ہونا",
+    "ex": "We're a bit short of chairs; could you bring some?",
+    "photo": "guests sitting on floor cushions around a full dining table"
+   }
+  ],
+  "implied": "A cheerful problem. \"Short of\" works for anything you need more of: time, money, plates, ideas.",
+  "colls": [
+   "short of plates",
+   "short of space",
+   "short of time",
+   "two chairs short"
+  ],
+  "pattern": "be short of + noun; be + number + noun + short",
+  "trap": "\"Chairs are short\" (= low) → \"We're short of chairs\".",
+  "ask": "What do you usually run short of when many guests come?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-lay-on",
+  "word": "lay on",
+  "ipa": "/ˌleɪ ˈɒn/",
+  "say": "lay ON",
+  "level": "C1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "provide for guests",
+    "def": "To provide food, transport or entertainment for people.",
+    "ur": "انتظام کرنا، پیش کرنا",
+    "ex": "They laid on a huge spread for us.",
+    "photo": "long table crowded with home-cooked dishes for a family gathering"
+   }
+  ],
+  "implied": "It admires the host's effort: more came than anyone expected. Good to use when you describe a wedding or a village visit.",
+  "colls": [
+   "lay on food",
+   "lay on a spread",
+   "lay on transport",
+   "lay on a minibus"
+  ],
+  "pattern": "lay something on (for + people)",
+  "trap": "\"They did a lot of arrangement\" → \"They laid on a wonderful meal\". Past form: \"laid\", not \"layed\".",
+  "ask": "What does your family lay on when special guests come?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-head-off",
+  "word": "head off",
+  "ipa": "/ˌhed ˈɒf/",
+  "say": "hed OF",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "leave",
+    "def": "To start to leave a place.",
+    "ur": "نکلنا، روانہ ہونا",
+    "ex": "We should head off before the traffic gets bad.",
+    "photo": "couple putting on coats near the door of a warm home"
+   }
+  ],
+  "implied": "Light and friendly, and it doesn't suggest you were bored. Giving a reason, such as an early start, makes it smoother.",
+  "colls": [
+   "head off home",
+   "head off early",
+   "ready to head off",
+   "I'd better head off"
+  ],
+  "pattern": "head off (to + place)",
+  "trap": "\"I am going now\" said suddenly feels cold → \"Right, I'd better head off. Thanks for a lovely evening.\"",
+  "ask": "How do you tell your host that you want to go home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-thank-you-note",
+  "word": "thank-you note",
+  "ipa": "/ˈθæŋk.juː ˌnəʊt/",
+  "say": "THANGK-yoo noht",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "message of thanks afterwards",
+    "def": "A short message or card sent to thank someone after a visit or gift.",
+    "ur": "شکریے کا پیغام",
+    "ex": "I sent her a quick thank-you note the next day.",
+    "photo": "hand writing a small card with flowers beside it"
+   }
+  ],
+  "implied": "A text the next morning is enough for a normal dinner. A card is right after a wedding or a long stay, and hosts remember it.",
+  "colls": [
+   "send a thank-you note",
+   "write a thank-you note",
+   "a quick thank-you text"
+  ],
+  "pattern": "send + person + a thank-you note (for something)",
+  "trap": "Among South Asians thanking family can seem cold; in Britain not thanking seems rude → always send a line.",
+  "ask": "You had dinner at a colleague's home last night. Say the message you'd send this morning.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-would-you-like-to-come-round-for",
+  "word": "Would you like to come round for dinner?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "inviting to your home",
+    "def": "A friendly invitation to eat at your home.",
+    "ur": "کیا آپ ہمارے ہاں کھانے پر آئیں گے؟",
+    "ex": "\"Would you like to come round for dinner on Friday?\" \"We'd love to! What time?\""
+   }
+  ],
+  "implied": "In Britain this is a real step in a friendship. With a day in it, people check their calendar and expect it to happen.",
+  "colls": [
+   "Are you free on Saturday?",
+   "We'd love to.",
+   "Say about seven?"
+  ],
+  "pattern": "Would you like to + verb?",
+  "trap": "\"You have to come to my home\" sounds like an order → \"Would you like to come round?\"",
+  "ask": "Invite a new colleague and their partner to dinner at your place.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-what-can-i-bring",
+  "word": "What can I bring?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offering to contribute",
+    "def": "You ask the host what to bring to the meal.",
+    "ur": "میں کیا لے کر آؤں؟",
+    "ex": "\"What can I bring?\" \"Just yourselves! Well, maybe a dessert.\""
+   }
+  ],
+  "implied": "Always ask. \"Just yourself\" is polite, and you should still bring something small such as chocolates, flowers or fruit.",
+  "colls": [
+   "Shall I bring a dessert?",
+   "Just yourselves.",
+   "Can I bring anything?"
+  ],
+  "pattern": "What can/shall I bring?",
+  "trap": "\"What should I bring for you?\" sounds like a shopping order → \"What can I bring?\" or \"Can I bring anything?\" And never bring alcohol to a Muslim home.",
+  "ask": "A friend says \"just bring yourself\". What do you take?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-shall-i-take-my-shoes-off",
+  "word": "Shall I take my shoes off?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about house rules",
+    "def": "You ask if shoes should come off at the door.",
+    "ur": "کیا میں جوتے اتار دوں؟",
+    "ex": "\"Shall I take my shoes off?\" \"Oh, don't worry. Well, if you don't mind.\""
+   }
+  ],
+  "implied": "British homes differ, so guests ask or look at the host's feet. \"If you don't mind\" really means \"Yes, please\".",
+  "colls": [
+   "Are you a shoes-off house?",
+   "Don't worry about it.",
+   "There are slippers there."
+  ],
+  "pattern": "Shall I + verb? (offer)",
+  "trap": "\"Should I open my shoes?\" (from \"jootay kholna\") → \"Shall I take my shoes off?\"",
+  "ask": "What is the shoe rule in your home, and how do you tell guests politely?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-let-me-take-your-coat",
+  "word": "Let me take your coat.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "welcoming at the door",
+    "def": "You offer to hang up a guest's coat.",
+    "ur": "لائیں، کوٹ مجھے دے دیں",
+    "ex": "\"Come in, come in! Let me take your coat.\" \"Thanks. It smells wonderful in here.\""
+   }
+  ],
+  "implied": "The first act of a good host in a cold country. It says \"stay a while\". Guests answer with a kind word about the house or the smell.",
+  "colls": [
+   "Come in, come in!",
+   "Did you find it all right?",
+   "Go straight through."
+  ],
+  "pattern": "Let me + verb",
+  "trap": "\"Give me your coat\" sounds like a robbery → \"Let me take your coat\".",
+  "ask": "Act it out: two guests arrive in the rain. What are your first four sentences?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-can-i-get-you-anything-to-drink",
+  "word": "Can I get you anything to drink?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offering a drink",
+    "def": "A host's first offer to a guest.",
+    "ur": "کچھ پینے کو لاؤں؟",
+    "ex": "\"Can I get you anything to drink?\" \"A tea would be lovely, thanks.\""
+   }
+  ],
+  "implied": "Say what you want the first time. \"No, no, don't bother\" is taken at its word by a British host, and you stay thirsty.",
+  "colls": [
+   "Tea? Coffee? Something cold?",
+   "A water's fine.",
+   "Only if you're having one."
+  ],
+  "pattern": "Can I get you + something?",
+  "trap": "\"What will you take, hot or cold?\" → \"Can I get you anything to drink? Tea, or something cold?\"",
+  "ask": "Offer a guest a drink, and then answer as the guest.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-excuse-the-mess",
+  "word": "Excuse the mess.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "apologising for an untidy home",
+    "def": "You say sorry because your home is not tidy.",
+    "ur": "گھر بکھرا ہوا ہے، معاف کیجیے گا",
+    "ex": "\"Excuse the mess. The kids have been painting.\" \"What mess? It's lovely.\""
+   }
+  ],
+  "implied": "British people say it even in a spotless home; it is modesty. The guest must answer \"Don't be silly\".",
+  "colls": [
+   "Sorry about the mess.",
+   "Don't be silly!",
+   "You should see mine."
+  ],
+  "pattern": "Excuse/Sorry about + the + noun",
+  "trap": "Never agree with it: \"Yes, it is dirty\" → \"Don't be silly, it's lovely\".",
+  "ask": "A guest arrives when your home is untidy. What do you say, and what do you hope they answer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-could-we-do-another-day-instead",
+  "word": "Could we do another day instead?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking to change the date",
+    "def": "You can't come on that day but want to meet on another.",
+    "ur": "کیا ہم کوئی اور دن رکھ لیں؟",
+    "ex": "\"Could we do another day instead? Saturday's tricky.\" \"Of course. How about Sunday lunch?\""
+   }
+  ],
+  "implied": "It shows you really want to come, which a plain \"no\" doesn't. \"I'll try\" or \"Inshallah\" when you mean no leaves a British host confused and cooking for you.",
+  "colls": [
+   "Saturday's a bit tricky.",
+   "How about Sunday?",
+   "Whatever suits you."
+  ],
+  "pattern": "Could we do + day/time (+ instead)?",
+  "trap": "\"Can you shift the dinner on Sunday?\" → \"Could we do Sunday instead?\"",
+  "ask": "You're invited on a day you're working. Suggest another day in a friendly way.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-can-i-give-you-a-hand-with",
+  "word": "Can I give you a hand with anything?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "guest offers help",
+    "def": "You offer to help the host.",
+    "ur": "کسی کام میں ہاتھ بٹاؤں؟",
+    "ex": "\"Can I give you a hand with anything?\" \"You could take the plates through, thanks.\""
+   }
+  ],
+  "implied": "Good British guests offer, especially with clearing up. The host may say \"No, sit down!\" the first time; offer once more after dinner.",
+  "colls": [
+   "Shall I clear the table?",
+   "You sit down.",
+   "Do you need a hand?"
+  ],
+  "pattern": "give somebody a hand with something / -ing",
+  "trap": "\"Can I give you my hand?\" (a marriage joke) → \"Can I give you a hand?\"",
+  "ask": "You're at a friend's house and they are busy in the kitchen. Offer two kinds of help.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-wed-better-make-a-move",
+  "word": "We'd better make a move.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "polite sign that you are leaving",
+    "def": "You say it is time for you to leave.",
+    "ur": "اب ہمیں چلنا چاہیے",
+    "ex": "\"Right, we'd better make a move.\" \"Already? Well, it's been lovely.\""
+   }
+  ],
+  "implied": "The famous British leaving line, usually after \"Right...\" or \"Well...\" and a slap on the knees. Then allow ten more minutes of talk at the door.",
+  "colls": [
+   "It's getting late.",
+   "We've got an early start.",
+   "We'll let you get on."
+  ],
+  "pattern": "had better + verb (no \"to\")",
+  "trap": "\"We take your permission now\" (from \"ijazat dein\") → \"We'd better make a move\".",
+  "ask": "It's 10:30 and the baby is tired. Tell your hosts you're leaving, with thanks.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-hosting-guests-you-must-come-to-us-next-time",
+  "word": "You must come to us next time.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "inviting your hosts back",
+    "def": "You promise to be the host the next time.",
+    "ur": "اگلی بار آپ ہمارے ہاں آئیے گا",
+    "ex": "\"That was a wonderful evening. You must come to us next time.\" \"We'd love that.\""
+   }
+  ],
+  "implied": "\"Must\" is warm here, not an order. In Britain returning an invitation within a month or two keeps the friendship going; saying it and never doing it is noticed.",
+  "colls": [
+   "It's our turn next.",
+   "We'd love that.",
+   "Let's fix a date."
+  ],
+  "pattern": "You must + verb (a warm invitation)",
+  "trap": "\"Now you give us a chance to serve you\" → \"You must come to us next time\".",
+  "ask": "You're leaving a lovely dinner. Thank your hosts and invite them back.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]
