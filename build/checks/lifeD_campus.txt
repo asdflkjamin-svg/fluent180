@@ -173,7 +173,7 @@ a Write a short message asking for an extension.
 s delay = something happens later, usually not wanted
 
 # plagiarism | /ˈpleɪ.dʒər.ɪ.zəm/ | PLAY-juh-ri-zum | C1 | formal | negative
-= noun | L | copying others' work as your own | Using another person's words or ideas and pretending they are your own. | علمی سرقہ، نقل چوری | He failed the course for plagiarism. | student secretly looking at an open book while writing an essay
+= noun | L | copying others' work as your own | Using another person's words or ideas and pretending they are your own. | علمی سرقہ، نقل | He failed the course for plagiarism. | student secretly looking at an open book while writing an essay
 i Treated almost like theft at British universities. "I didn't know" does not save you: always write where an idea came from.
 c accused of plagiarism; avoid plagiarism; check for plagiarism; a case of plagiarism
 p plagiarism (uncountable); plagiarise something
@@ -227,8 +227,8 @@ s retake = the same, also for driving tests; repeat the year = do the whole year
 
 # pass | /pɑːs/ | PAHSS | A2
 = verb | L | go past | To go past a person or place. | گزرنا | I pass the library on my way home. | cyclist riding by an old stone library with tall windows
-= verb | F | succeed in an exam | To be successful in an exam or test. | پاس ہونا | I passed! I actually passed! | girl jumping with joy as her friend hugs her outside a school
 = verb | L | give with the hand | To put something into someone's hand. | پکڑانا | Pass me that pen, would you? | hand stretching a pen across a desk to another student
+= verb | F | succeed in an exam | To be successful in an exam or test. | پاس ہونا | I passed! I actually passed! | girl jumping with joy as her friend hugs her outside a school
 i "Did you pass?" asks for a sensitive result; "How did it go?" leaves the person free to tell you or not.
 c pass an exam; pass easily; just pass; pass with distinction; pass the time; pass me the salt
 p pass something (no "in"); pass somebody something
@@ -373,7 +373,7 @@ a Ask a lecturer whether you may visit a class, and say why.
 # Good luck in your exam! | | | A2 | neutral | positive
 = phrase | L | wish someone well | You hope that somebody's exam will go well. | امتحان کے لیے نیک خواہشات! | "Good luck in your exam!" "Thanks, I'll need it!"
 i The usual modest reply is "Thanks, I'll need it". Afterwards ask "How did it go?", not "How many right?"
-c Fingers crossed!; You'll be fine.; Break a leg!; Let me know how it goes.
+c Fingers crossed!; You'll be fine.; You've got this!; Let me know how it goes.
 p good luck WITH something / IN + exam
 t "Best of luck for your paper" is understood, but a school "paper" is an "exam" or a "test": "My paper is tomorrow" → "My exam's tomorrow".
 a Send a friend a voice message before a big exam.

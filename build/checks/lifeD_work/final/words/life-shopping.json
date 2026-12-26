@@ -1,0 +1,1575 @@
+[
+ {
+  "id": "lf-shopping-shopping-centre",
+  "word": "shopping centre",
+  "ipa": "/ˈʃɒp.ɪŋ ˌsen.tə/",
+  "say": "SHOP-ing sen-tuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "building with many shops",
+    "def": "A large building with many shops, cafés and often a cinema.",
+    "ur": "شاپنگ سینٹر، مال",
+    "ex": "Let's meet at the shopping centre at two.",
+    "photo": "bright indoor hall with glass shop fronts, escalators and people carrying bags"
+   }
+  ],
+  "implied": "In Britain it is a place to shop and go home; in Pakistan and America the mall is also a place to spend an evening.",
+  "colls": [
+   "go to the shopping centre",
+   "an indoor shopping centre",
+   "an out-of-town shopping centre"
+  ],
+  "pattern": "at/in the shopping centre",
+  "trap": "\"I am going for marketing\" → \"I'm going shopping\". \"Marketing\" is the business of advertising.",
+  "ask": "Is a shopping centre a good place to spend a Sunday? Why?",
+  "syn": [
+   {
+    "w": "mall",
+    "diff": "the American word, understood everywhere"
+   },
+   {
+    "w": "retail park",
+    "diff": "British, big shops around an outdoor car park"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-high-street",
+  "word": "high street",
+  "ipa": "/ˈhaɪ ˌstriːt/",
+  "say": "HY street",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "main shopping street",
+    "def": "The main street of a British town, with shops, banks and cafés.",
+    "ur": "شہر کا بڑا بازار، مین بازار",
+    "ex": "There's a chemist on the high street.",
+    "photo": "British town street lined with small shops and people walking past"
+   }
+  ],
+  "implied": "\"High street\" also means ordinary and affordable: \"high-street brands\" are the chains everyone knows, not luxury. People often complain that the high street is dying.",
+  "colls": [
+   "on the high street",
+   "high-street shops",
+   "high-street prices",
+   "the local high street"
+  ],
+  "pattern": "on the high street",
+  "trap": "It has nothing to do with height: do not translate it as an elevated road. In America the same thing is \"Main Street\".",
+  "ask": "What is the high street of your town like?",
+  "syn": [
+   {
+    "w": "shopping centre",
+    "diff": "under one roof, not a street"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-department-store",
+  "word": "department store",
+  "ipa": "/dɪˈpɑːt.mənt ˌstɔː/",
+  "say": "di-PAHT-munt stor",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "big shop with many sections",
+    "def": "A large shop with separate sections for clothes, beauty, furniture and so on.",
+    "ur": "ڈیپارٹمنٹل اسٹور",
+    "ex": "You can get a wedding gift at the department store.",
+    "photo": "grand multi-floor shop interior with perfume counters and escalators"
+   }
+  ],
+  "implied": "It sounds a little old-fashioned and rather smart. People ask \"Which floor is menswear on?\"",
+  "colls": [
+   "a big department store",
+   "the toy department",
+   "the ground floor of a department store"
+  ],
+  "pattern": "at/in a department store",
+  "trap": "A small neighbourhood grocery is not one: \"I got milk from the departmental store\" → \"I got milk from the corner shop\".",
+  "ask": "What would you go to a department store for?",
+  "syn": [
+   {
+    "w": "supermarket",
+    "diff": "mainly food"
+   },
+   {
+    "w": "corner shop",
+    "diff": "small, near home, open late"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-go-shopping",
+  "word": "go shopping",
+  "ipa": "/ˌɡəʊ ˈʃɒp.ɪŋ/",
+  "say": "goh SHOP-ing",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "visit shops to buy things",
+    "def": "To go to the shops to buy things, often for pleasure.",
+    "ur": "خریداری کے لیے جانا",
+    "ex": "We went shopping for a birthday present.",
+    "photo": "two friends laughing with paper bags on a busy shopping street"
+   }
+  ],
+  "implied": "\"Go shopping\" sounds like fun (clothes, gifts); \"do the shopping\" is the duty of buying food.",
+  "colls": [
+   "go shopping for shoes",
+   "go shopping with friends",
+   "go Christmas shopping",
+   "hate going shopping"
+  ],
+  "pattern": "go shopping (FOR something); do the shopping",
+  "trap": "\"I am going to shopping\" or \"for shopping\" → \"I'm going shopping\".",
+  "ask": "Do you enjoy going shopping, or do you want it over quickly?",
+  "syn": [
+   {
+    "w": "do the shopping",
+    "diff": "buy the food for the home"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-shop-assistant",
+  "word": "shop assistant",
+  "ipa": "/ˈʃɒp əˌsɪs.tənt/",
+  "say": "SHOP uh-sis-tunt",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who serves in a shop",
+    "def": "A person whose job is to help customers and sell things in a shop.",
+    "ur": "سیلز مین، دکان کا ملازم",
+    "ex": "Ask the shop assistant if there are any more.",
+    "photo": "young worker showing a folded jumper to a customer in a clothes shop"
+   }
+  ],
+  "implied": "Treat assistants as equals: say hello, please and thank you. Snapping your fingers or calling \"Hey, brother!\" is very rude in Britain.",
+  "colls": [
+   "ask a shop assistant",
+   "a helpful shop assistant",
+   "work as a shop assistant"
+  ],
+  "pattern": "ask a shop assistant FOR help",
+  "trap": "\"Salesman\" sounds male and old-fashioned → \"shop assistant\". To call one, say \"Excuse me\", never \"Hello, listen!\"",
+  "ask": "How do you get a shop assistant's attention politely?",
+  "syn": [
+   {
+    "w": "sales assistant",
+    "diff": "the same, common in job adverts"
+   },
+   {
+    "w": "sales clerk",
+    "diff": "American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-customer",
+  "word": "customer",
+  "ipa": "/ˈkʌs.tə.mə/",
+  "say": "KUS-tuh-muh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who buys",
+    "def": "A person who buys something from a shop or business.",
+    "ur": "گاہک، خریدار",
+    "ex": "The shop was empty; I was the only customer.",
+    "photo": "shopper being handed a paper bag across a small shop counter"
+   }
+  ],
+  "implied": "\"The customer is always right\" is a saying that customers use more than staff. \"A tough customer\" is a person who is hard to deal with.",
+  "colls": [
+   "a regular customer",
+   "serve a customer",
+   "customer service",
+   "an angry customer"
+  ],
+  "pattern": "a customer OF + shop; customers (plural)",
+  "trap": "A person paying a lawyer or designer is a \"client\", at a hotel a \"guest\", at a doctor's a \"patient\".",
+  "ask": "Which shop knows you as a regular customer?",
+  "syn": [
+   {
+    "w": "client",
+    "diff": "pays for professional advice"
+   },
+   {
+    "w": "shopper",
+    "diff": "anyone going round the shops"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-window-shopping",
+  "word": "window-shopping",
+  "ipa": "/ˈwɪn.dəʊ ˌʃɒp.ɪŋ/",
+  "say": "WIN-doh shop-ing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "looking without buying",
+    "def": "Looking at things in shops for pleasure without meaning to buy them.",
+    "ur": "محض چیزیں دیکھنا، ونڈو شاپنگ",
+    "ex": "We're only window-shopping until payday.",
+    "photo": "couple looking at shoes through a lit shop window in the evening"
+   }
+  ],
+  "implied": "Light and a bit self-mocking: \"I can't afford it, but looking is free.\"",
+  "colls": [
+   "go window-shopping",
+   "just window-shopping",
+   "an afternoon of window-shopping"
+  ],
+  "pattern": "go window-shopping",
+  "trap": "It is not shopping FOR windows, and \"I am doing windows shopping\" → \"I'm just window-shopping\".",
+  "ask": "Do you enjoy window-shopping, or does it make you want to spend?",
+  "syn": [
+   {
+    "w": "browse",
+    "diff": "look around inside a shop or website"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-brand",
+  "word": "brand",
+  "ipa": "/brænd/",
+  "say": "BRAND",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "company name on products",
+    "def": "The name under which a company sells its products.",
+    "ur": "برانڈ، مشہور کمپنی کا نام",
+    "ex": "I always buy the same brand of jeans.",
+    "photo": "shelves of different trainers arranged neatly in a sports shop"
+   }
+  ],
+  "implied": "Showing off brand names impresses some people and seems tasteless to others in Britain, where quiet quality is admired.",
+  "colls": [
+   "a well-known brand",
+   "a cheap brand",
+   "brand loyalty",
+   "a designer brand",
+   "my favourite brand"
+  ],
+  "pattern": "a brand OF + product",
+  "trap": "\"It is a branded shirt\" is understood, but natives say \"It's a designer shirt\" or simply name the brand. \"Brand new\" means completely new.",
+  "ask": "Is it worth paying more for a famous brand?",
+  "syn": [
+   {
+    "w": "make",
+    "diff": "used for cars and machines: \"What make is it?\""
+   },
+   {
+    "w": "label",
+    "diff": "the brand of clothes, or the small tag inside"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-sale",
+  "word": "sale",
+  "ipa": "/seɪl/",
+  "say": "SAYL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "time of lower prices",
+    "def": "A period when a shop sells things at lower prices.",
+    "ur": "سیل، رعایتی فروخت",
+    "ex": "I got these boots half price in the sale.",
+    "photo": "crowd of shoppers searching through racks of clothes in a store"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the act of selling",
+    "def": "The act of selling something.",
+    "ur": "فروخت",
+    "ex": "The sale of the house took six months.",
+    "photo": "seller handing house keys to a happy young couple"
+   }
+  ],
+  "implied": "\"On sale\" in Britain can mean simply \"available to buy\"; in America it means \"at a reduced price\". \"In the sale\" is always cheaper.",
+  "colls": [
+   "in the sale",
+   "the January sales",
+   "for sale",
+   "on sale",
+   "a clearance sale"
+  ],
+  "pattern": "in the sale; for sale = you can buy it",
+  "trap": "\"This car is on sale\" (meaning the owner wants to sell) → \"This car is for sale\". Do not mix \"sale\" (noun) with \"sell\" (verb).",
+  "ask": "What did you last buy in a sale? Did you really need it?",
+  "syn": [
+   {
+    "w": "offer",
+    "diff": "one item or type at a lower price"
+   },
+   {
+    "w": "clearance",
+    "diff": "selling everything that is left"
+   }
+  ],
+  "opp": [],
+  "link": "The sale of tickets starts today, but there is no sale on the price."
+ },
+ {
+  "id": "lf-shopping-cost-a-fortune",
+  "word": "cost a fortune",
+  "ipa": "/ˌkɒst ə ˈfɔː.tʃuːn/",
+  "say": "kost uh FOR-choon",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "be very expensive",
+    "def": "To cost a very large amount of money.",
+    "ur": "بہت مہنگا پڑنا",
+    "ex": "That coat must have cost a fortune!",
+    "photo": "glamorous long coat displayed alone under a spotlight in an elegant boutique"
+   }
+  ],
+  "implied": "An everyday exaggeration, so nobody expects a real fortune. Said about a friend's new thing it is half praise, half curiosity about the price.",
+  "colls": [
+   "cost a fortune",
+   "cost me a fortune",
+   "must have cost a fortune",
+   "not cost a fortune"
+  ],
+  "pattern": "cost (somebody) a fortune; cost - cost - cost",
+  "trap": "\"It costed me very much\" → \"It cost me a fortune\". The past of \"cost\" is \"cost\".",
+  "ask": "What costs a fortune in your city these days?",
+  "syn": [
+   {
+    "w": "cost an arm and a leg",
+    "diff": "the same, more comic"
+   },
+   {
+    "w": "pricey",
+    "diff": "informal adjective, rather expensive"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-pick-out",
+  "word": "pick out",
+  "ipa": "/ˌpɪk ˈaʊt/",
+  "say": "pik OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "choose from a group",
+    "def": "To choose one thing carefully from many.",
+    "ur": "چننا، پسند کرنا",
+    "ex": "Will you help me pick out a tie for Dad?",
+    "photo": "father and daughter choosing one tie from a colourful shop display"
+   }
+  ],
+  "implied": "Warmer than \"select\": it suggests taking time and thinking of the person who will use it.",
+  "colls": [
+   "pick out a present",
+   "pick out a colour",
+   "help me pick one out",
+   "pick out the best ones"
+  ],
+  "pattern": "pick something out (FOR somebody); pick IT out",
+  "trap": "\"Select one for me\" sounds like a computer → \"Pick one out for me\".",
+  "ask": "Who helps you pick out clothes or presents?",
+  "syn": [
+   {
+    "w": "choose",
+    "diff": "the general word"
+   },
+   {
+    "w": "go for",
+    "diff": "informal, decide on one: \"I'll go for the blue\""
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-shop-around",
+  "word": "shop around",
+  "ipa": "/ˌʃɒp əˈraʊnd/",
+  "say": "shop uh-ROWND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "compare prices before buying",
+    "def": "To compare prices and quality in several shops before you buy.",
+    "ur": "مختلف دکانوں سے قیمت معلوم کرنا",
+    "ex": "Shop around before you buy a laptop.",
+    "photo": "person at a table comparing several product leaflets with a notebook"
+   }
+  ],
+  "implied": "Sensible advice, and a mild threat to a seller: \"I'd like to shop around first\" often brings the price down.",
+  "colls": [
+   "shop around for a better deal",
+   "it pays to shop around",
+   "shop around online"
+  ],
+  "pattern": "shop around (FOR something)",
+  "trap": "\"I will search the market\" → \"I'll shop around\".",
+  "ask": "For what kind of thing do you always shop around?",
+  "syn": [
+   {
+    "w": "compare prices",
+    "diff": "the plain way to say it"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-value-for-money",
+  "word": "value for money",
+  "ipa": "/ˌvæl.juː fə ˈmʌn.i/",
+  "say": "val-yoo fuh MUN-ee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "worth what you pay",
+    "def": "Being worth the price you pay, because the quality is good.",
+    "ur": "قیمت کے مطابق اچھی چیز",
+    "ex": "These shoes were good value for money.",
+    "photo": "family happily unpacking a large full box of household goods"
+   }
+  ],
+  "implied": "Praise that is about quality, not just low price. A dear thing can still be good value if it lasts.",
+  "colls": [
+   "good value for money",
+   "excellent value for money",
+   "poor value for money",
+   "get value for money"
+  ],
+  "pattern": "be good value (for money), no \"a\"",
+  "trap": "\"It is value of money\" → \"It's good value for money\".",
+  "ask": "Name something expensive that was good value for money.",
+  "syn": [
+   {
+    "w": "cheap",
+    "diff": "low in price, but can suggest poor quality"
+   },
+   {
+    "w": "good value",
+    "diff": "the short form, same meaning"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-splash-out",
+  "word": "splash out",
+  "ipa": "/ˌsplæʃ ˈaʊt/",
+  "say": "splash OWT",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "spend a lot on a treat",
+    "def": "To spend a lot of money on something you want but do not need.",
+    "ur": "دل کھول کر خرچ کرنا",
+    "ex": "We splashed out on a new sofa.",
+    "photo": "cheerful couple relaxing on a big new sofa in a living room"
+   }
+  ],
+  "implied": "Happy and slightly naughty: you know it is too much, and you do not regret it.",
+  "colls": [
+   "splash out on a holiday",
+   "really splash out",
+   "splash out for your birthday"
+  ],
+  "pattern": "splash out (ON something)",
+  "trap": "Not for bills or medicine: \"I splashed out on my electricity bill\" → \"I spent a lot on my electricity bill\".",
+  "ask": "What would you splash out on if you got a bonus?",
+  "syn": [
+   {
+    "w": "treat yourself",
+    "diff": "buy yourself something nice, large or small"
+   },
+   {
+    "w": "waste",
+    "diff": "spend badly, with regret"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-impulse-buy",
+  "word": "impulse buy",
+  "ipa": "/ˈɪm.pʌls ˌbaɪ/",
+  "say": "IM-puls by",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "unplanned purchase",
+    "def": "Something you buy suddenly without planning to.",
+    "ur": "بلا سوچے سمجھے خریدی چیز",
+    "ex": "The lamp was an impulse buy, and it doesn't even work.",
+    "photo": "shopper grabbing a small item from a display beside a till"
+   }
+  ],
+  "implied": "A small confession, usually with a smile. Shops put sweets by the till exactly for this.",
+  "colls": [
+   "a total impulse buy",
+   "regret an impulse buy",
+   "avoid impulse buys",
+   "buy on impulse"
+  ],
+  "pattern": "an impulse buy; buy something on impulse",
+  "trap": "\"I bought it suddenly\" is understood, but \"I bought it on impulse\" is natural.",
+  "ask": "What was your last impulse buy? Do you still use it?",
+  "syn": [
+   {
+    "w": "splurge",
+    "diff": "a large, enjoyable overspend, mainly American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-in-stock",
+  "word": "in stock",
+  "ipa": "/ˌɪn ˈstɒk/",
+  "say": "in STOK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "available in the shop now",
+    "def": "Available in a shop or warehouse at the moment.",
+    "ur": "دستیاب، اسٹاک میں موجود",
+    "ex": "Is the blue one in stock?",
+    "photo": "warehouse worker checking boxes on tall full shelves"
+   }
+  ],
+  "implied": "Before a long trip, ring and ask \"Have you got it in stock?\" and ask them to put it aside for you.",
+  "colls": [
+   "in stock",
+   "still in stock",
+   "back in stock",
+   "check if it's in stock"
+  ],
+  "pattern": "be in stock; have something in stock",
+  "trap": "\"Is it available in your stock?\" → \"Have you got it in stock?\" or \"Is it in stock?\"",
+  "ask": "Ring a shop: ask if an item is in stock and if they can keep it for you.",
+  "syn": [
+   {
+    "w": "available",
+    "diff": "more general and formal"
+   }
+  ],
+  "opp": [
+   "out of stock"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-take-back",
+  "word": "take back",
+  "ipa": "/ˌteɪk ˈbæk/",
+  "say": "tayk BAK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "return to the shop",
+    "def": "To return something to the shop where you bought it.",
+    "ur": "دکان پر واپس کرنا",
+    "ex": "If it doesn't fit, I'll take it back tomorrow.",
+    "photo": "customer placing a folded jacket and bag on a shop counter"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "admit words were wrong",
+    "def": "To admit that something you said was wrong.",
+    "ur": "بات واپس لینا",
+    "ex": "I take back what I said about her cooking."
+   }
+  ],
+  "implied": "Completely normal in Britain; no shame and no argument. Most shops take unworn items back within about a month if you have the receipt.",
+  "colls": [
+   "take it back to the shop",
+   "take back a jumper",
+   "take back what you said",
+   "have to take it back"
+  ],
+  "pattern": "take something back (TO + shop); take IT back",
+  "trap": "\"Return back\" repeats itself: \"I will return it back\" → \"I'll take it back\" or \"I'll return it\".",
+  "ask": "When did you last take something back? What did you say?",
+  "syn": [
+   {
+    "w": "return",
+    "diff": "the same, a little more formal"
+   },
+   {
+    "w": "send back",
+    "diff": "return by post"
+   }
+  ],
+  "opp": [
+   "keep"
+  ],
+  "link": "I take back what I said: I won't take back the shoes."
+ },
+ {
+  "id": "lf-shopping-exchange",
+  "word": "exchange",
+  "ipa": "/ɪksˈtʃeɪndʒ/",
+  "say": "iks-CHAYNJ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "swap for another item",
+    "def": "To give something back and get a different one in its place.",
+    "ur": "بدلنا، تبدیل کرنا",
+    "ex": "Can I exchange this for a smaller size?",
+    "photo": "customer handing over one shirt and receiving another at a counter"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "swap or conversation",
+    "def": "The act of giving one thing and getting another.",
+    "ur": "تبادلہ",
+    "ex": "We do exchanges, but not refunds, on sale items.",
+    "photo": "two hands passing wrapped parcels to each other across a table"
+   }
+  ],
+  "implied": "Shops often offer an exchange first because they keep your money. If the item is faulty, you can ask for your money back.",
+  "colls": [
+   "exchange it for a bigger size",
+   "exchange money",
+   "exchange numbers",
+   "refund or exchange"
+  ],
+  "pattern": "exchange A FOR B; exchange something WITH somebody",
+  "trap": "\"I want to change this with that\" → \"I'd like to exchange this for that one\".",
+  "ask": "You received two identical gifts. Ask the shop to exchange one.",
+  "syn": [
+   {
+    "w": "swap",
+    "diff": "informal, between friends"
+   },
+   {
+    "w": "replace",
+    "diff": "get the same thing, but a good one"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-faulty",
+  "word": "faulty",
+  "ipa": "/ˈfɔːl.ti/",
+  "say": "FAWL-tee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not working properly",
+    "def": "Not working or not made correctly.",
+    "ur": "خراب، نقص والا",
+    "ex": "The kettle I bought here is faulty.",
+    "photo": "person looking puzzled at a new kettle with a loose handle"
+   }
+  ],
+  "implied": "The key word at a returns desk: \"faulty\" means the shop must act, while \"I don't like it\" means it is their choice.",
+  "colls": [
+   "a faulty product",
+   "a faulty switch",
+   "it turned out to be faulty",
+   "faulty goods"
+  ],
+  "pattern": "be faulty; there's a fault WITH/IN something",
+  "trap": "\"This piece is defected\" → \"This one's faulty\". And a person is not \"faulty\": say \"at fault\".",
+  "ask": "Explain to a shop that something you bought is faulty.",
+  "syn": [
+   {
+    "w": "broken",
+    "diff": "in pieces or stopped working, maybe through your own mistake"
+   },
+   {
+    "w": "damaged",
+    "diff": "harmed, for example during delivery"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-guarantee",
+  "word": "guarantee",
+  "ipa": "/ˌɡær.ənˈtiː/",
+  "say": "garr-un-TEE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "promise to repair or replace",
+    "def": "A written promise that a company will repair or replace a product for a certain time.",
+    "ur": "گارنٹی، ضمانت",
+    "ex": "The washing machine has a two-year guarantee.",
+    "photo": "person putting a folded paper into a drawer beside a new appliance"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "promise that something is certain",
+    "def": "To promise that something will certainly happen.",
+    "ur": "یقین دلانا، ضمانت دینا",
+    "ex": "I can't guarantee it'll arrive by Friday."
+   }
+  ],
+  "implied": "\"I can't guarantee it\" is a careful, polite way for staff to say \"Probably not, so do not blame me.\"",
+  "colls": [
+   "a two-year guarantee",
+   "under guarantee",
+   "a money-back guarantee",
+   "I can't guarantee it"
+  ],
+  "pattern": "under guarantee; a guarantee ON something; guarantee (that) ...",
+  "trap": "\"It is in guarantee\" → \"It's still under guarantee\". The stress is on the end: garr-un-TEE.",
+  "ask": "What did you last buy that came with a guarantee?",
+  "syn": [
+   {
+    "w": "warranty",
+    "diff": "nearly the same, the usual word for cars, electronics and in America"
+   }
+  ],
+  "opp": [],
+  "link": "There is a guarantee on the phone, but nobody can guarantee you won't drop it."
+ },
+ {
+  "id": "lf-shopping-gift-voucher",
+  "word": "gift voucher",
+  "ipa": "/ˈɡɪft ˌvaʊ.tʃə/",
+  "say": "GIFT vow-chuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "prepaid card given as a present",
+    "def": "A card or code worth a certain amount that you can spend in a shop.",
+    "ur": "گفٹ واؤچر",
+    "ex": "We got her a gift voucher for the bookshop.",
+    "photo": "hand giving a small decorated card in an envelope with ribbon"
+   }
+  ],
+  "implied": "A safe present when you do not know someone's taste, though a few people find it impersonal. Cash can feel odd as a gift in Britain, except at weddings.",
+  "colls": [
+   "a £20 gift voucher",
+   "use a gift voucher",
+   "a gift voucher for",
+   "the voucher runs out"
+  ],
+  "pattern": "a gift voucher FOR + shop/amount",
+  "trap": "It is not a \"gift coupon\": a coupon only cuts the price, a voucher is worth money.",
+  "ask": "Would you rather get a gift voucher or a surprise?",
+  "syn": [
+   {
+    "w": "gift card",
+    "diff": "the same, the usual American term"
+   },
+   {
+    "w": "coupon",
+    "diff": "gives a discount only"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-gift-wrap",
+  "word": "gift-wrap",
+  "ipa": "/ˈɡɪft.ræp/",
+  "say": "GIFT-rap",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "cover a present in nice paper",
+    "def": "To cover something in attractive paper as a present.",
+    "ur": "تحفے کی پیکنگ کرنا",
+    "ex": "Could you gift-wrap it for me, please?",
+    "photo": "hands folding patterned paper around a box with ribbon and scissors nearby"
+   }
+  ],
+  "implied": "Many shops do it for free or a small fee, especially before Christmas and Eid sales. Remember to ask them to take the price off.",
+  "colls": [
+   "gift-wrap a present",
+   "have it gift-wrapped",
+   "gift-wrapping paper"
+  ],
+  "pattern": "have something gift-wrapped",
+  "trap": "\"Please pack it for gift\" → \"Could you gift-wrap it, please?\" The W is silent: RAP.",
+  "ask": "You are buying a present in a shop. What do you ask for at the till?",
+  "syn": [
+   {
+    "w": "wrap",
+    "diff": "cover in paper, for any reason"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-basket",
+  "word": "basket",
+  "ipa": "/ˈbɑː.skɪt/",
+  "say": "BAH-skit",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "your items on a website",
+    "def": "On a shopping website, the list of things you have chosen but not paid for.",
+    "ur": "آن لائن خریداری کی ٹوکری",
+    "ex": "It's been sitting in my basket for a week.",
+    "photo": "person on a sofa with a laptop on their knees holding a bank card"
+   }
+  ],
+  "implied": "Leaving things in your basket for a day often stops you buying them; shops may then email you a discount.",
+  "colls": [
+   "add to basket",
+   "in your basket",
+   "empty your basket",
+   "view your basket"
+  ],
+  "pattern": "add something TO your basket; in your basket",
+  "trap": "In American and many international apps it is \"cart\": \"add to cart\". Both are the same.",
+  "ask": "What is in your online basket at the moment?",
+  "syn": [
+   {
+    "w": "cart",
+    "diff": "the American word, both on websites and in shops"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-click-and-collect",
+  "word": "click and collect",
+  "ipa": "/ˌklɪk ən kəˈlekt/",
+  "say": "klik un kuh-LEKT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "order online, fetch from shop",
+    "def": "A service that lets you order online and pick the goods up from the shop yourself.",
+    "ur": "آن لائن آرڈر، دکان سے خود وصولی",
+    "ex": "I'll use click and collect to save on delivery.",
+    "photo": "shop worker passing a packed order bag to a customer at a counter"
+   }
+  ],
+  "implied": "Often free and faster than home delivery. Bring the order email and some ID, because staff usually ask for them.",
+  "colls": [
+   "use click and collect",
+   "free click and collect",
+   "a click-and-collect order",
+   "the click-and-collect desk"
+  ],
+  "pattern": "use click and collect; order something BY click and collect",
+  "trap": "\"I will receive it from shop\" → \"I'll pick it up from the shop\" or \"I'll do click and collect\".",
+  "ask": "Is click and collect available where you live? Would you use it?",
+  "syn": [
+   {
+    "w": "home delivery",
+    "diff": "brought to your door"
+   },
+   {
+    "w": "in-store pickup",
+    "diff": "the American name"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-discount-code",
+  "word": "discount code",
+  "ipa": "/ˈdɪs.kaʊnt ˌkəʊd/",
+  "say": "DIS-kownt kohd",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "code that lowers the price",
+    "def": "A set of letters or numbers you type when paying online to get a lower price.",
+    "ur": "ڈسکاؤنٹ کوڈ",
+    "ex": "Hang on, I've got a discount code for that site.",
+    "photo": "person typing on a laptop beside a shopping bag at home"
+   }
+  ],
+  "implied": "Sharing codes with friends is a small, friendly favour. Many expired codes online simply do not work.",
+  "colls": [
+   "enter a discount code",
+   "a discount code for first orders",
+   "the code's expired",
+   "a student discount code"
+  ],
+  "pattern": "a discount code FOR + site; 10% off WITH the code",
+  "trap": "Prices go \"ten per cent off\", not \"ten per cent less discount\".",
+  "ask": "Where do you look for a discount code before you pay?",
+  "syn": [
+   {
+    "w": "promo code",
+    "diff": "the same, informal and common on websites"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-place-an-order",
+  "word": "place an order",
+  "ipa": "/ˌpleɪs ən ˈɔː.də/",
+  "say": "playss un OR-duh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "buy by asking for delivery",
+    "def": "To ask a shop or website to send you something.",
+    "ur": "آرڈر دینا",
+    "ex": "I placed an order on Monday and it came on Wednesday.",
+    "photo": "person tapping a phone at a kitchen table with a bank card nearby"
+   }
+  ],
+  "implied": "The formal phrase on websites and in emails; friends say \"I've ordered it\".",
+  "colls": [
+   "place an order online",
+   "place an order for",
+   "cancel an order",
+   "your order has shipped",
+   "track an order"
+  ],
+  "pattern": "place an order (FOR something) (WITH a company)",
+  "trap": "\"I have given the order\" → \"I've placed an order\" or \"I've ordered it\". And \"order something\", not \"order FOR something\".",
+  "ask": "How often do you place an order online, and for what?",
+  "syn": [
+   {
+    "w": "order",
+    "diff": "the everyday verb"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-cash-on-delivery",
+  "word": "cash on delivery",
+  "ipa": "/ˌkæʃ ɒn dɪˈlɪv.ər.i/",
+  "say": "kash on di-LIV-uh-ree",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paying when it arrives",
+    "def": "A way of paying in which you give the money when the goods reach you.",
+    "ur": "سامان ملنے پر ادائیگی، کیش آن ڈیلیوری",
+    "ex": "Back home we usually pay cash on delivery.",
+    "photo": "man at a front door giving banknotes to a rider holding a parcel"
+   }
+  ],
+  "implied": "Everyday in Pakistan, almost unknown in Britain, where you pay by card first. Asking for it there will surprise the seller.",
+  "colls": [
+   "pay cash on delivery",
+   "cash on delivery is available",
+   "the cash-on-delivery option"
+  ],
+  "pattern": "pay cash on delivery (no article)",
+  "trap": "The short form \"COD\" confuses many people abroad; cod is also a fish. Say it in full.",
+  "ask": "Why do many people in Pakistan prefer cash on delivery?",
+  "syn": [
+   {
+    "w": "pay upfront",
+    "diff": "pay the full amount before you get anything"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-review",
+  "word": "review",
+  "ipa": "/rɪˈvjuː/",
+  "say": "ri-VYOO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "opinion about a product",
+    "def": "A written opinion about a product, shop or restaurant by someone who used it.",
+    "ur": "رائے، تبصرہ",
+    "ex": "It's got brilliant reviews, but half of them look fake.",
+    "photo": "person reading a phone while holding a new pair of headphones"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "write an opinion",
+    "def": "To write your opinion of a product or service.",
+    "ur": "رائے لکھنا",
+    "ex": "I reviewed the shop because they were so helpful.",
+    "photo": "woman typing on a laptop with an opened parcel beside her"
+   }
+  ],
+  "implied": "Readers trust the middle reviews, the three-star ones, more than the perfect ones.",
+  "colls": [
+   "a good review",
+   "read the reviews",
+   "leave a review",
+   "a five-star review",
+   "a fake review"
+  ],
+  "pattern": "a review OF something; leave a review",
+  "trap": "\"Give a review\" → \"leave\" or \"write a review\". American students also \"review for a test\"; the British \"revise\".",
+  "ask": "Tell someone about a product whose reviews were wrong.",
+  "syn": [
+   {
+    "w": "rating",
+    "diff": "only the stars or the number"
+   },
+   {
+    "w": "feedback",
+    "diff": "comments sent to the company itself"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-customer-service",
+  "word": "customer service",
+  "ipa": "/ˌkʌs.tə.mə ˈsɜː.vɪs/",
+  "say": "kus-tuh-muh SUR-vis",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "help for customers",
+    "def": "The help a company gives to customers who have questions or problems.",
+    "ur": "کسٹمر سروس",
+    "ex": "I was on hold to customer service for an hour.",
+    "photo": "person with a headset smiling at a desk in a bright office"
+   }
+  ],
+  "implied": "\"What terrible customer service!\" is a very common complaint. Staying calm and noting the person's name gets better results than shouting.",
+  "colls": [
+   "ring customer service",
+   "good customer service",
+   "the customer service desk",
+   "on hold to customer service"
+  ],
+  "pattern": "ring/contact customer service (no \"the\")",
+  "trap": "\"Call the helpline of company\" → \"Ring customer service\".",
+  "ask": "Describe one good and one bad experience of customer service.",
+  "syn": [
+   {
+    "w": "helpline",
+    "diff": "a phone number for advice"
+   },
+   {
+    "w": "complaints department",
+    "diff": "deals only with complaints"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-scam",
+  "word": "scam",
+  "ipa": "/skæm/",
+  "say": "SKAM",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dishonest trick for money",
+    "def": "A dishonest plan to get money from people.",
+    "ur": "فراڈ، دھوکا",
+    "ex": "That website's a scam; nothing ever arrives.",
+    "photo": "worried man holding a bank card and staring at his phone"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "cheat somebody",
+    "def": "To cheat someone out of money.",
+    "ur": "دھوکا دے کر پیسے لینا",
+    "ex": "My uncle got scammed when he bought a phone online.",
+    "photo": "shocked person opening a parcel and finding only a brick inside"
+   }
+  ],
+  "implied": "A strong accusation when you say it to a seller, but normal between friends. Telling people you were scammed is nothing to be ashamed of.",
+  "colls": [
+   "an online scam",
+   "fall for a scam",
+   "get scammed",
+   "it's a scam",
+   "a scam website"
+  ],
+  "pattern": "a scam; be/get scammed (OUT OF + money)",
+  "trap": "\"They did fraud with me\" → \"I got scammed\" or \"They cheated me\".",
+  "ask": "How can you tell that a shopping website is a scam?",
+  "syn": [
+   {
+    "w": "rip-off",
+    "diff": "too expensive, but you do get the thing"
+   },
+   {
+    "w": "fraud",
+    "diff": "the serious legal word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-opening-hours",
+  "word": "opening hours",
+  "ipa": "/ˈəʊ.pən.ɪŋ ˌaʊəz/",
+  "say": "OH-pun-ing ow-uz",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "times when a shop is open",
+    "def": "The times when a shop, bank or office is open.",
+    "ur": "کھلنے اور بند ہونے کے اوقات",
+    "ex": "Check the opening hours before you go.",
+    "photo": "shopkeeper unlocking the glass front door of a small shop in morning"
+   }
+  ],
+  "implied": "British shops close earlier than Pakistani ones, often by six, and big ones open for only six hours on Sundays in England.",
+  "colls": [
+   "check the opening hours",
+   "Sunday opening hours",
+   "extended opening hours",
+   "outside opening hours"
+  ],
+  "pattern": "what are your opening hours?",
+  "trap": "\"What is your shop timing?\" → \"What are your opening hours?\" or \"What time do you close?\" \"Timings\" for this is South Asian English.",
+  "ask": "What are the usual opening hours of shops where you live?",
+  "syn": [
+   {
+    "w": "business hours",
+    "diff": "the usual American phrase"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-can-i-help-you-with-anything",
+  "word": "Can I help you with anything?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "assistant offers help",
+    "def": "The assistant offers to help you find something.",
+    "ur": "کیا میں آپ کی کوئی مدد کروں؟",
+    "ex": "\"Can I help you with anything?\" \"Yes, please. I'm looking for a present for my mum.\""
+   }
+  ],
+  "implied": "It is routine, and never means \"Buy or leave\". If you do not need help, smile and say \"I'm fine, thanks\".",
+  "colls": [
+   "Are you being served?",
+   "Are you all right there?",
+   "I'm just having a look, thanks.",
+   "Yes, I'm looking for a belt."
+  ],
+  "pattern": "help somebody WITH something",
+  "trap": "Silence or only shaking your head seems cold. \"No need\" → \"I'm fine for now, thanks\".",
+  "ask": "Answer this question twice: once when you want help and once when you do not.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-im-looking-for-something-for-my-dad",
+  "word": "I'm looking for something for my dad.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for gift ideas",
+    "def": "You tell the assistant who you want to buy a present for.",
+    "ur": "میں ابو کے لیے کوئی چیز دیکھ رہا ہوں",
+    "ex": "\"I'm looking for something for my dad.\" \"Lovely. What sort of thing does he like?\""
+   }
+  ],
+  "implied": "Expect helpful questions about his age, his interests and your budget. \"Around thirty pounds\" is a perfectly polite answer.",
+  "colls": [
+   "It's for a birthday.",
+   "What's your budget?",
+   "He's got everything already.",
+   "Something under twenty pounds."
+  ],
+  "pattern": "look FOR = try to find; something FOR + person",
+  "trap": "\"I am finding a gift\" → \"I'm looking for a gift\". \"Find\" is only the successful end of looking.",
+  "ask": "Tell a shop assistant who your next present is for and what that person likes.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-how-much-was-it-if-you-dont",
+  "word": "How much was it, if you don't mind me asking?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "ask the price gently",
+    "def": "You ask a friend what they paid, knowing it is a personal question.",
+    "ur": "اگر برا نہ مانیں تو کتنے کا تھا؟",
+    "ex": "\"How much was it, if you don't mind me asking?\" \"About sixty, but it was in the sale.\""
+   }
+  ],
+  "implied": "In Britain asking about prices and pay is delicate, so this softener is needed, even with friends. Be ready for a vague answer.",
+  "colls": [
+   "Was it expensive?",
+   "It wasn't cheap!",
+   "I'd rather not say.",
+   "Where's it from?"
+  ],
+  "pattern": "if you don't mind me/my asking",
+  "trap": "\"How much you bought it for?\" → \"How much was it?\" or \"How much did you pay for it?\"",
+  "ask": "Ask a friend politely about the price of something new they have.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-id-like-to-return-this-please",
+  "word": "I'd like to return this, please.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "give something back to a shop",
+    "def": "You tell the shop that you want to give the item back.",
+    "ur": "میں یہ واپس کرنا چاہتا ہوں",
+    "ex": "\"I'd like to return this, please.\" \"No problem. Have you got the receipt?\""
+   }
+  ],
+  "implied": "Say it cheerfully; there is no need for a long excuse. \"It doesn't fit\" or \"I've changed my mind\" is enough.",
+  "colls": [
+   "Is there anything wrong with it?",
+   "It was a present.",
+   "I haven't worn it.",
+   "I paid by card."
+  ],
+  "pattern": "I'd like to + verb",
+  "trap": "\"I want to return back this\" → \"I'd like to return this, please\". \"I want\" sounds demanding.",
+  "ask": "Return a jumper that is too small. Say all you need to say at the desk.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-could-i-have-my-money-back",
+  "word": "Could I have my money back?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for a refund",
+    "def": "You ask the shop to give you back what you paid.",
+    "ur": "کیا مجھے پیسے واپس مل سکتے ہیں؟",
+    "ex": "\"We can offer you a credit note.\" \"Actually, it's faulty, so could I have my money back?\""
+   }
+  ],
+  "implied": "Polite but firm. \"Actually\" shows you do not accept the first offer. Keep your voice friendly and mention the fault, not your anger.",
+  "colls": [
+   "I'd prefer a refund.",
+   "It'll go back on your card.",
+   "It takes three to five days.",
+   "Could I speak to the manager?"
+  ],
+  "pattern": "have/get your money back",
+  "trap": "\"Return my money!\" sounds like an attack → \"Could I have my money back, please?\"",
+  "ask": "The shop offers you an exchange, but you want your money. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-it-stopped-working-after-two-days",
+  "word": "It stopped working after two days.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "explain a fault",
+    "def": "You explain when and how the item failed.",
+    "ur": "یہ دو دن بعد خراب ہو گیا",
+    "ex": "\"What seems to be the problem?\" \"It stopped working after two days. It won't even turn on.\""
+   }
+  ],
+  "implied": "Facts and dates persuade staff better than feelings. Show the receipt and the item together.",
+  "colls": [
+   "It won't switch on.",
+   "It arrived broken.",
+   "There's a bit missing.",
+   "I've only used it twice."
+  ],
+  "pattern": "stop + -ing; after + time",
+  "trap": "\"It got out of order after two days\" → \"It stopped working after two days\". \"Out of order\" is for lifts and toilets in public places. \"Stopped to work\" is also wrong.",
+  "ask": "Think of something that broke soon after you bought it. Explain it to the shop.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-do-you-deliver",
+  "word": "Do you deliver?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if a shop brings goods",
+    "def": "You ask whether the shop can bring the item to your home.",
+    "ur": "کیا آپ گھر پہنچا دیتے ہیں؟",
+    "ex": "\"Do you deliver?\" \"Yes, it's free over fifty pounds.\""
+   }
+  ],
+  "implied": "\"You\" here means the company, not the person. The next questions will be about your postcode and a time slot.",
+  "colls": [
+   "How much is delivery?",
+   "Can you deliver on Saturday?",
+   "What's your postcode?",
+   "Can you take the old one away?"
+  ],
+  "pattern": "deliver (something) TO + place",
+  "trap": "\"Home delivery is there?\" → \"Do you deliver?\"",
+  "ask": "You are buying a table. Ask about delivery, the cost and the day.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-ive-been-waiting-two-weeks-for-my",
+  "word": "I've been waiting two weeks for my order.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain about late delivery",
+    "def": "You complain politely that something you bought has not arrived.",
+    "ur": "میں دو ہفتے سے آرڈر کا انتظار کر رہا ہوں",
+    "ex": "\"I've been waiting two weeks for my order.\" \"I'm so sorry about that. Can I take your order number?\""
+   }
+  ],
+  "implied": "The plain fact already carries the complaint; no angry words are needed. Have the order number ready.",
+  "colls": [
+   "It still hasn't arrived.",
+   "Could you look into it?",
+   "I'd like to cancel it.",
+   "When can I expect it?"
+  ],
+  "pattern": "have been + -ing + time; wait FOR something",
+  "trap": "\"I am waiting since two weeks\" → \"I've been waiting for two weeks\". Present perfect continuous, and \"for\" with a length of time.",
+  "ask": "Complain politely about something that has not arrived.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-shopping-ill-take-it",
+  "word": "I'll take it.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you will buy something",
+    "def": "You tell the assistant that you have decided to buy it.",
+    "ur": "میں یہ لے لیتا ہوں",
+    "ex": "\"It's the last one we've got.\" \"I'll take it, then.\""
+   }
+  ],
+  "implied": "Short and confident; the shop part of the conversation is over. \"I'll leave it, thanks\" is the equally short and polite \"no\".",
+  "colls": [
+   "I'll have this one, please.",
+   "I'll leave it, thanks.",
+   "I'll think about it.",
+   "Can I pay over here?"
+  ],
+  "pattern": "I'll + verb for a decision made now",
+  "trap": "\"I am taking it\" or \"I take it\" → \"I'll take it\". A decision made at this moment needs \"I'll\".",
+  "ask": "You have tried on two jackets. Tell the assistant which one you want and why.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]
