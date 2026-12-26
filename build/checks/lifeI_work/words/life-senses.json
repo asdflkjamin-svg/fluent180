@@ -1,0 +1,1603 @@
+[
+ {
+  "id": "lf-senses-sound",
+  "word": "sound",
+  "ipa": "/saʊnd/",
+  "say": "SOWND",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "something you hear",
+    "def": "Anything that you hear.",
+    "ur": "آواز",
+    "ex": "I love the sound of rain at night.",
+    "photo": "person lying in bed watching raindrops run down a window"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "seem from what you hear",
+    "def": "To seem a certain way from what you hear or read.",
+    "ur": "لگنا، معلوم ہونا",
+    "ex": "You sound tired. Are you all right?",
+    "photo": "worried man listening closely with a phone at his ear"
+   }
+  ],
+  "implied": "\"Sound\" is neutral, \"noise\" is usually unpleasant: the sound of the sea, the noise of the traffic.",
+  "colls": [
+   "the sound of rain",
+   "make a sound",
+   "without a sound",
+   "sound tired",
+   "sounds good"
+  ],
+  "pattern": "the sound of + noun; sound + adjective; sound like + noun",
+  "trap": "\"Your voice is coming tired\" → \"You sound tired\". People have voices, things have sounds.",
+  "ask": "Which sounds remind you of home?",
+  "syn": [],
+  "opp": [],
+  "link": "The sound from the kitchen sounded like trouble."
+ },
+ {
+  "id": "lf-senses-bang",
+  "word": "bang",
+  "ipa": "/bæŋ/",
+  "say": "BANG",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sudden loud noise",
+    "def": "A sudden, very loud noise.",
+    "ur": "دھماکے جیسی آواز، زور کی آواز",
+    "ex": "There was a loud bang and the lights went out.",
+    "photo": "startled family looking up from dinner in half darkness"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hit by accident",
+    "def": "To hit part of your body or an object against something hard.",
+    "ur": "ٹکرا جانا، مار دینا",
+    "ex": "I banged my knee on the table.",
+    "photo": "man holding his knee beside a low wooden table"
+   }
+  ],
+  "implied": "A bang makes everyone stop and ask \"What was that?\" \"To go with a bang\" is to be a great success.",
+  "colls": [
+   "a loud bang",
+   "hear a bang",
+   "bang your knee",
+   "bang on the door",
+   "go off with a bang"
+  ],
+  "pattern": "a bang; bang something (on/against something)",
+  "trap": "\"Blast\" is for bombs → a car, a door or a balloon makes a \"bang\".",
+  "ask": "What do you do when you hear a loud bang outside?",
+  "syn": [],
+  "opp": [],
+  "link": "I banged my elbow when the bang made me jump."
+ },
+ {
+  "id": "lf-senses-thud",
+  "word": "thud",
+  "ipa": "/θʌd/",
+  "say": "THUD (\"th\" as in \"thin\")",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dull heavy sound",
+    "def": "The low, dull sound of something heavy falling on something soft.",
+    "ur": "دھپ کی آواز",
+    "ex": "The bag hit the floor with a thud.",
+    "photo": "heavy sports bag lying on a carpet with dust around it"
+   }
+  ],
+  "implied": "A thud is soft and heavy, a bang is sharp. From the room above it means a dropped child, book or shoe.",
+  "colls": [
+   "a dull thud",
+   "with a thud",
+   "a heavy thud",
+   "hear a thud"
+  ],
+  "pattern": "with a thud",
+  "trap": "Start with the tongue between your teeth; \"tud\" isn't a word.",
+  "ask": "What was the last heavy thing you dropped? What did it sound like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-clatter",
+  "word": "clatter",
+  "ipa": "/ˈklæt.ə/",
+  "say": "KLAT-uh",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "noise of hard things hitting",
+    "def": "The loud noise of hard things knocking together.",
+    "ur": "برتنوں کی کھڑکھڑاہٹ",
+    "ex": "I woke to the clatter of plates.",
+    "photo": "cook dropping steel pans and lids on a stone kitchen floor"
+   }
+  ],
+  "implied": "It is the sound of a busy kitchen, or of somebody washing up angrily.",
+  "colls": [
+   "the clatter of dishes",
+   "a clatter of pans",
+   "clatter down the stairs"
+  ],
+  "pattern": "the clatter of + plural noun",
+  "trap": "\"The utensils were doing noise\" → \"I could hear the clatter of dishes\".",
+  "ask": "Describe the sounds of a kitchen before a big family meal.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-rattle",
+  "word": "rattle",
+  "ipa": "/ˈræt.əl/",
+  "say": "RAT-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make quick knocking sounds",
+    "def": "To make short, quick knocking sounds because something is loose.",
+    "ur": "کھڑکھڑانا، بجنا",
+    "ex": "Something's rattling in the back of the car.",
+    "photo": "old bus with loose windows on a rough road"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make nervous",
+    "def": "To make someone nervous or lose confidence.",
+    "ur": "گھبرا دینا",
+    "ex": "The question rattled her.",
+    "photo": "nervous candidate touching her collar in front of three interviewers"
+   }
+  ],
+  "implied": "A mechanic will ask \"Is it a rattle or a squeak?\", so knowing both saves money.",
+  "colls": [
+   "the windows rattled",
+   "a rattling noise",
+   "rattle around",
+   "get rattled"
+  ],
+  "pattern": "something rattles; rattle somebody",
+  "trap": "\"It is making tak-tak\" → \"It's rattling\".",
+  "ask": "What rattles in your car, bus or house?",
+  "syn": [],
+  "opp": [],
+  "link": "The windows rattled, but the pilot wasn't rattled at all."
+ },
+ {
+  "id": "lf-senses-squeak",
+  "word": "squeak",
+  "ipa": "/skwiːk/",
+  "say": "SKWEEK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a short high sound",
+    "def": "To make a short, high sound, like a mouse or new shoes.",
+    "ur": "چوں چوں کرنا",
+    "ex": "My new shoes squeak on this floor.",
+    "photo": "shiny white trainers on a polished hospital corridor"
+   }
+  ],
+  "implied": "It is small and rather funny. \"Squeaky clean\" describes a person or a plate with nothing wrong at all.",
+  "colls": [
+   "squeaky shoes",
+   "a squeaky door",
+   "the bed squeaks",
+   "squeaky clean"
+  ],
+  "pattern": "something squeaks",
+  "trap": "A door's long, slow sound is a \"creak\"; a short, high one is a \"squeak\".",
+  "ask": "What at home squeaks, and what would stop it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-creak",
+  "word": "creak",
+  "ipa": "/kriːk/",
+  "say": "KREEK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a long low sound",
+    "def": "Of wood or an old door: to make a long sound when it moves.",
+    "ur": "چرچرانا",
+    "ex": "The third stair always creaks.",
+    "photo": "bare foot stepping carefully on an old wooden stair at night"
+   }
+  ],
+  "implied": "Children who come home late learn exactly which stair creaks. In films it is the sound of fear.",
+  "colls": [
+   "a creaking door",
+   "the floor creaks",
+   "creaky stairs",
+   "creak open"
+  ],
+  "pattern": "something creaks",
+  "trap": "\"The door is crying\" → \"The door's creaking\".",
+  "ask": "What does your home sound like at two in the morning?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "It sounds like what it means, and it is spelled like \"speak\", though a \"creek\" is a small river."
+ },
+ {
+  "id": "lf-senses-hum",
+  "word": "hum",
+  "ipa": "/hʌm/",
+  "say": "HUM",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "low steady sound",
+    "def": "A low, continuous sound, like a machine.",
+    "ur": "ہلکی مسلسل گونج",
+    "ex": "You stop noticing the hum of the fridge.",
+    "photo": "quiet kitchen at night lit by an open fridge"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "sing with closed lips",
+    "def": "To sing a tune with your mouth closed.",
+    "ur": "گنگنانا",
+    "ex": "She hums while she cooks.",
+    "photo": "smiling woman stirring a pot with her eyes half closed"
+   }
+  ],
+  "implied": "A humming person is usually happy, and has no idea that they are doing it.",
+  "colls": [
+   "the hum of traffic",
+   "a low hum",
+   "hum a tune",
+   "hum along"
+  ],
+  "pattern": "the hum of + noun; hum (a tune)",
+  "trap": "The Urdu \"hum\" (we) has nothing to do with it, but it makes the word easy to remember.",
+  "ask": "Which song do you hum without noticing?",
+  "syn": [],
+  "opp": [],
+  "link": "Over the hum of the bus engine, the driver was humming an old song."
+ },
+ {
+  "id": "lf-senses-buzz",
+  "word": "buzz",
+  "ipa": "/bʌz/",
+  "say": "BUZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a sound like a bee",
+    "def": "To make a continuous sound like a bee.",
+    "ur": "بھنبھنانا",
+    "ex": "A mosquito was buzzing round my ear all night.",
+    "photo": "sleepless man in bed reaching up towards a tiny insect"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "feeling of excitement",
+    "def": "A strong feeling of excitement or pleasure (informal).",
+    "ur": "جوش، رونق",
+    "ex": "There's a real buzz in the city before Eid.",
+    "photo": "crowded night market full of lights and smiling shoppers"
+   }
+  ],
+  "implied": "Phones buzz too. \"I get a buzz out of it\" means it gives me real pleasure.",
+  "colls": [
+   "buzz round",
+   "a buzzing noise",
+   "my phone's buzzing",
+   "a real buzz",
+   "get a buzz out of something"
+  ],
+  "pattern": "buzz (round something); a buzz",
+  "trap": "\"Mosquito was doing 'bhin bhin'\" → \"A mosquito was buzzing\".",
+  "ask": "When is there a special buzz in your town?",
+  "syn": [],
+  "opp": [],
+  "link": "Phones buzzed all morning, and the whole office had a buzz about the news."
+ },
+ {
+  "id": "lf-senses-beep",
+  "word": "beep",
+  "ipa": "/biːp/",
+  "say": "BEEP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a short electronic sound",
+    "def": "To make a short, high electronic sound.",
+    "ur": "بیپ کی آواز نکالنا",
+    "ex": "The microwave beeps until you open it.",
+    "photo": "hand opening a microwave with steam rising from a bowl inside"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "short electronic sound",
+    "def": "A short, high electronic sound.",
+    "ur": "بیپ کی آواز",
+    "ex": "Leave a message after the beep.",
+    "photo": "woman speaking into her phone with one finger raised"
+   }
+  ],
+  "implied": "Every machine now wants attention, and \"What's that beeping?\" is a daily question. Usually it is a smoke alarm with a dying battery.",
+  "colls": [
+   "beep twice",
+   "a loud beep",
+   "after the beep",
+   "stop beeping"
+  ],
+  "pattern": "something beeps; after the beep",
+  "trap": "\"Tone\" or \"tune\" → \"Leave a message after the beep\".",
+  "ask": "Which machines at home beep at you, and why?",
+  "syn": [],
+  "opp": [],
+  "link": "It beeped once, then came a long beep, then silence."
+ },
+ {
+  "id": "lf-senses-hiss",
+  "word": "hiss",
+  "ipa": "/hɪs/",
+  "say": "HISS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a long \"s\" sound",
+    "def": "To make a sound like a long \"s\", as a snake or gas does.",
+    "ur": "پھنکارنا، شوں شوں کرنا",
+    "ex": "I could hear gas hissing from the pipe.",
+    "photo": "grey cat with raised back and open mouth facing a dog"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "speak in an angry whisper",
+    "def": "To say something quietly but angrily.",
+    "ur": "دانت پیس کر آہستہ سے کہنا",
+    "ex": "\"Not here!\" she hissed.",
+    "photo": "mother whispering sharply to her son in a silent audience"
+   }
+  ],
+  "implied": "A hiss from a gas pipe or a tyre means act now. In a theatre it means stop talking.",
+  "colls": [
+   "a hissing sound",
+   "the cat hissed",
+   "hiss at someone",
+   "the hiss of gas"
+  ],
+  "pattern": "something hisses; hiss (something) at somebody",
+  "trap": "\"Gas is giving sound\" → \"The gas is hissing\".",
+  "ask": "What would you do if you heard a hissing sound near the cooker?",
+  "syn": [],
+  "opp": [],
+  "link": "The pressure cooker hissed, and \"Turn it down!\" hissed my aunt."
+ },
+ {
+  "id": "lf-senses-rustle",
+  "word": "rustle",
+  "ipa": "/ˈrʌs.əl/",
+  "say": "RUS-ul",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a soft dry sound",
+    "def": "Of leaves, paper or clothes: to make a soft, dry sound when they move.",
+    "ur": "سرسرانا",
+    "ex": "Stop rustling that crisp packet!",
+    "photo": "hand reaching into a shiny snack bag in a dark cinema"
+   }
+  ],
+  "implied": "In a cinema it is a crime; in a forest it is poetry, or a snake.",
+  "colls": [
+   "rustling leaves",
+   "rustle a newspaper",
+   "rustle a packet",
+   "rustle in the wind"
+  ],
+  "pattern": "something rustles; rustle something",
+  "trap": "The \"t\" is silent, as in \"listen\" and \"castle\": RUS-ul.",
+  "ask": "What sounds annoy you in a cinema?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-sizzle",
+  "word": "sizzle",
+  "ipa": "/ˈsɪz.əl/",
+  "say": "SIZ-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a frying sound",
+    "def": "To make the sound of food frying in hot oil.",
+    "ur": "چھن چھن کرنا، تلنے کی آواز آنا",
+    "ex": "Wait until the onions start to sizzle.",
+    "photo": "sliced onions frying in hot oil with small bubbles around them"
+   }
+  ],
+  "implied": "The happiest sound in cooking. Restaurants serve \"sizzlers\" because the noise makes the next table order one too.",
+  "colls": [
+   "sizzle in the pan",
+   "sizzling hot",
+   "a sizzling steak",
+   "the sizzle of onions"
+  ],
+  "pattern": "something sizzles",
+  "trap": "\"Oil is making sound\" → \"The oil's sizzling\".",
+  "ask": "Which sizzling sound makes you hungry?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-echo",
+  "word": "echo",
+  "ipa": "/ˈek.əʊ/",
+  "say": "EK-oh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sound that comes back",
+    "def": "A sound that you hear again because it comes back from a wall or hill.",
+    "ur": "گونج، بازگشت",
+    "ex": "There's an echo on the line. Can you hear it?",
+    "photo": "boy shouting with cupped hands towards high rocky mountains"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "repeat an opinion",
+    "def": "To repeat or agree with what someone has said.",
+    "ur": "کسی کی بات دہرانا",
+    "ex": "I'd like to echo what Sara said.",
+    "photo": "man in a meeting nodding and pointing to a colleague"
+   }
+  ],
+  "implied": "\"There's an echo\" is a daily sentence in online calls. \"To echo someone\" in a meeting is a polite way to support them.",
+  "colls": [
+   "hear an echo",
+   "an echo on the line",
+   "an empty room echoes",
+   "echo someone's words"
+  ],
+  "pattern": "an echo; echo somebody/something",
+  "trap": "The \"ch\" is \"k\": EK-oh, not \"ECH-oh\".",
+  "ask": "Where have you heard a good echo?",
+  "syn": [],
+  "opp": [],
+  "link": "The hall gave back an echo while the next speaker echoed the first."
+ },
+ {
+  "id": "lf-senses-muffled",
+  "word": "muffled",
+  "ipa": "/ˈmʌf.əld/",
+  "say": "MUF-uld",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not clear, as if covered",
+    "def": "Of a sound: quiet and unclear, as if something is covering it.",
+    "ur": "دبی دبی، گھٹی ہوئی (آواز)",
+    "ex": "I heard muffled voices through the wall.",
+    "photo": "man with one ear pressed against a bedroom wall"
+   }
+  ],
+  "implied": "It is how you sound with a scarf over your mouth, or on a call with a finger over the microphone.",
+  "colls": [
+   "muffled voices",
+   "a muffled sound",
+   "sound muffled",
+   "a muffled scream"
+  ],
+  "pattern": "muffled + noun; sound muffled",
+  "trap": "\"Your voice is not clear, it is closed\" → \"You sound a bit muffled\".",
+  "ask": "What do you say on a call when someone sounds muffled?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-silence",
+  "word": "silence",
+  "ipa": "/ˈsaɪ.ləns/",
+  "say": "SY-luns",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "no sound at all",
+    "def": "Complete quiet, or a time when nobody speaks.",
+    "ur": "خاموشی، سناٹا",
+    "ex": "After the guests left, the silence was lovely.",
+    "photo": "empty living room with cushions and cups after a party"
+   }
+  ],
+  "implied": "In English conversation more than a few seconds of silence feels awkward, so people fill it with \"So ...\" or \"Anyway ...\".",
+  "colls": [
+   "an awkward silence",
+   "complete silence",
+   "in silence",
+   "break the silence",
+   "a minute's silence"
+  ],
+  "pattern": "in silence; silence (uncountable; a silence = one period)",
+  "trap": "\"Pin-drop silence\" is Pakistani and Indian English → \"complete silence\" or \"You could hear a pin drop\".",
+  "ask": "Do you enjoy silence, or does it make you uncomfortable?",
+  "syn": [],
+  "opp": [
+   "noise"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "silent",
+    "pos": "adjective",
+    "ex": "The whole room went silent."
+   }
+  ]
+ },
+ {
+  "id": "lf-senses-whiff",
+  "word": "whiff",
+  "ipa": "/wɪf/",
+  "say": "WIF",
+  "level": "C1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "quick light smell",
+    "def": "A smell that you notice for only a moment.",
+    "ur": "ہلکی سی بو یا خوشبو کا جھونکا",
+    "ex": "I got a whiff of fresh bread as I walked past.",
+    "photo": "person turning their head towards a bakery's open door"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "small sign of something",
+    "def": "A slight sign of something, often bad.",
+    "ur": "شائبہ، ہلکا سا نشان",
+    "ex": "There was a whiff of scandal about the deal.",
+    "photo": "two officials whispering behind a half-closed office door"
+   }
+  ],
+  "implied": "Good or bad smells both come in whiffs. \"Whiffy\" is a friendly British way to say \"a bit smelly\".",
+  "colls": [
+   "a whiff of perfume",
+   "catch a whiff of",
+   "get a whiff of",
+   "a whiff of danger"
+  ],
+  "pattern": "a whiff of + noun",
+  "trap": "\"A small smell came\" → \"I caught a whiff of it\".",
+  "ask": "What whiff takes you straight back to childhood?",
+  "syn": [],
+  "opp": [],
+  "link": "One whiff of his perfume, and one whiff of a lie, and she left."
+ },
+ {
+  "id": "lf-senses-stink",
+  "word": "stink",
+  "ipa": "/stɪŋk/",
+  "say": "STINGK",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "smell very bad",
+    "def": "To have a very bad smell.",
+    "ur": "بدبو آنا",
+    "ex": "Your socks stink!",
+    "photo": "boy holding his nose beside a pair of muddy football socks"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "be very bad or unfair",
+    "def": "To seem very bad or dishonest.",
+    "ur": "نہایت برا ہونا",
+    "ex": "The whole decision stinks.",
+    "photo": "angry villagers standing with folded arms outside an office"
+   }
+  ],
+  "implied": "Strong and blunt: fine with a brother, rude to a guest. To be polite say \"There's a bit of a funny smell\".",
+  "colls": [
+   "stink of smoke",
+   "it stinks in here",
+   "stink of fish",
+   "the whole thing stinks"
+  ],
+  "pattern": "stink (of + noun); stink – stank – stunk",
+  "trap": "\"Bad smell is coming from you\" → even softer with friends: \"I think your shoes need some air\".",
+  "ask": "How would you tell a close friend that their shoes stink?",
+  "syn": [],
+  "opp": [],
+  "link": "The fish stank, and so did the excuse for selling it."
+ },
+ {
+  "id": "lf-senses-scent",
+  "word": "scent",
+  "ipa": "/sent/",
+  "say": "SENT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pleasant smell",
+    "def": "A pleasant smell, especially of flowers.",
+    "ur": "خوشبو، مہک",
+    "ex": "The scent of jasmine filled the garden.",
+    "photo": "white jasmine flowers on a green climbing plant at dusk"
+   }
+  ],
+  "implied": "Gentler and more poetic than \"smell\". Dogs \"follow a scent\". In Britain \"scent\" can also mean perfume.",
+  "colls": [
+   "the scent of roses",
+   "a sweet scent",
+   "a scented candle",
+   "follow the scent"
+  ],
+  "pattern": "the scent of + noun",
+  "trap": "The \"c\" is silent: it sounds like \"sent\" and \"cent\". \"Attar\" can be explained as \"a perfume oil\".",
+  "ask": "Which flower's scent do you like most?",
+  "syn": [
+   {
+    "w": "fragrance",
+    "diff": "more formal, for perfumes and soaps"
+   },
+   {
+    "w": "aroma",
+    "diff": "for coffee and food"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-perfume",
+  "word": "perfume",
+  "ipa": "/ˈpɜː.fjuːm/",
+  "say": "PUR-fyoom",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "nice-smelling liquid for skin",
+    "def": "A liquid with a pleasant smell that you put on your skin.",
+    "ur": "پرفیوم، عطر",
+    "ex": "What perfume are you wearing? It's gorgeous.",
+    "photo": "small glass bottle beside a woman's wrist on a dressing table"
+   }
+  ],
+  "implied": "In small offices and planes, a lot of perfume is thought inconsiderate. Men's perfume is usually called \"aftershave\" in Britain.",
+  "colls": [
+   "wear perfume",
+   "put on perfume",
+   "a bottle of perfume",
+   "strong perfume"
+  ],
+  "pattern": "wear / put on perfume",
+  "trap": "\"Scent lagana\", \"apply scent\" → \"put on perfume\". Say PUR-fyoom, not \"per-FUME\".",
+  "ask": "Do you wear perfume every day or only on special occasions?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-fresh-air",
+  "word": "fresh air",
+  "ipa": "/ˌfreʃ ˈeə/",
+  "say": "fresh AIR",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "clean air outdoors",
+    "def": "Clean air outside, not the air in a closed room.",
+    "ur": "تازہ ہوا",
+    "ex": "I'm just popping out for some fresh air.",
+    "photo": "woman with closed eyes breathing deeply on a green hillside"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something pleasantly new",
+    "def": "A new and pleasant change (\"a breath of fresh air\").",
+    "ur": "خوشگوار تبدیلی",
+    "ex": "The new manager's a breath of fresh air.",
+    "photo": "cheerful young manager laughing with relaxed staff in an office"
+   }
+  ],
+  "implied": "British people believe it cures everything: headaches, babies, sadness. \"I need some air\" is also a polite way to leave a tense room.",
+  "colls": [
+   "get some fresh air",
+   "need fresh air",
+   "a breath of fresh air",
+   "let in fresh air"
+  ],
+  "pattern": "some fresh air (uncountable)",
+  "trap": "\"Take air\" (\"hawa khana\") → \"get some fresh air\".",
+  "ask": "Where do you go for fresh air in your city?",
+  "syn": [],
+  "opp": [],
+  "link": "We went out for fresh air and met Zoya, who is a breath of fresh air herself."
+ },
+ {
+  "id": "lf-senses-overpowering",
+  "word": "overpowering",
+  "ipa": "/ˌəʊ.vəˈpaʊə.rɪŋ/",
+  "say": "oh-vuh-POW-uh-ring",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "much too strong",
+    "def": "Of a smell or taste: so strong that you notice nothing else.",
+    "ur": "حد سے زیادہ تیز",
+    "ex": "The smell of paint was overpowering.",
+    "photo": "woman covering her nose in a freshly painted empty room"
+   }
+  ],
+  "implied": "Used even for nice smells when there is too much of them: perfume in a lift, for example.",
+  "colls": [
+   "an overpowering smell",
+   "overpowering perfume",
+   "almost overpowering",
+   "overpowering heat"
+  ],
+  "pattern": "overpowering + noun; be overpowering",
+  "trap": "\"The smell is too much heavy\" → \"The smell's overpowering\".",
+  "ask": "What smell do you find overpowering?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-touch",
+  "word": "touch",
+  "ipa": "/tʌtʃ/",
+  "say": "TUCH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put your hand on",
+    "def": "To put your hand or fingers on something.",
+    "ur": "چھونا، ہاتھ لگانا",
+    "ex": "Don't touch the wall, the paint's wet.",
+    "photo": "child's finger almost reaching a freshly painted blue wall"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "small amount or detail",
+    "def": "A small amount, or a small detail that improves something.",
+    "ur": "ذرا سا، خوبصورت اضافہ",
+    "ex": "The flowers were a lovely touch.",
+    "photo": "single rose on a folded napkin at a dinner table"
+   }
+  ],
+  "implied": "\"A nice touch\" praises the small detail someone thought of. \"Out of touch\" means not knowing how people live now.",
+  "colls": [
+   "don't touch",
+   "soft to the touch",
+   "touch wood",
+   "a personal touch",
+   "a nice touch"
+  ],
+  "pattern": "touch something (no \"to\"); a touch of + noun",
+  "trap": "\"Don't touch to it\" → \"Don't touch it\".",
+  "ask": "What small touch makes a guest feel welcome in your home?",
+  "syn": [],
+  "opp": [],
+  "link": "He touched the silk and added a touch of gold thread."
+ },
+ {
+  "id": "lf-senses-slippery",
+  "word": "slippery",
+  "ipa": "/ˈslɪp.ər.i/",
+  "say": "SLIP-uh-ree",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "easy to slip on",
+    "def": "Wet or smooth, so that you can easily slip or drop it.",
+    "ur": "پھسلن والا",
+    "ex": "Careful, the steps are slippery.",
+    "photo": "wet stone steps shining after rain with fallen leaves"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "not to be trusted",
+    "def": "Of a person: clever but dishonest.",
+    "ur": "چالاک، ناقابلِ اعتبار",
+    "ex": "He's a slippery character.",
+    "photo": "smiling salesman in a shiny suit looking sideways"
+   }
+  ],
+  "implied": "\"A slippery slope\" is a small bad step that leads to bigger ones, much used in arguments.",
+  "colls": [
+   "a slippery floor",
+   "slippery when wet",
+   "slippery roads",
+   "a slippery slope"
+  ],
+  "pattern": "be slippery; slippery + noun",
+  "trap": "\"The floor is slipping\" → \"The floor's slippery\". You slip; the floor doesn't.",
+  "ask": "Where do people often fall because it is slippery?",
+  "syn": [],
+  "opp": [],
+  "link": "The slippery salesman sold us slippery tiles for the bathroom."
+ },
+ {
+  "id": "lf-senses-sticky",
+  "word": "sticky",
+  "ipa": "/ˈstɪk.i/",
+  "say": "STIK-ee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "staying on your fingers",
+    "def": "Covered in something like glue, honey or sugar that sticks to your skin.",
+    "ur": "چپچپا",
+    "ex": "My hands are all sticky from the mango.",
+    "photo": "small child's open hands covered in orange fruit juice"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "difficult and awkward",
+    "def": "Of a situation: difficult or embarrassing.",
+    "ur": "مشکل، نازک",
+    "ex": "We got into a sticky situation at the border.",
+    "photo": "nervous traveller standing before a serious officer at a desk"
+   }
+  ],
+  "implied": "Said of weather too: \"hot and sticky\" is a perfect description of August in Karachi.",
+  "colls": [
+   "sticky fingers",
+   "hot and sticky",
+   "a sticky table",
+   "sticky tape",
+   "a sticky situation"
+  ],
+  "pattern": "be sticky; sticky + noun",
+  "trap": "\"My hands are sticking\" → \"My hands are sticky\".",
+  "ask": "What do you do with sticky fingers when there is no water?",
+  "syn": [],
+  "opp": [],
+  "link": "With sticky fingers and no money, we were in a sticky spot."
+ },
+ {
+  "id": "lf-senses-fluffy",
+  "word": "fluffy",
+  "ipa": "/ˈflʌf.i/",
+  "say": "FLUF-ee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "soft like light hair",
+    "def": "Very soft and light, like a kitten or a new towel.",
+    "ur": "نرم اور ملائم، روئیں دار",
+    "ex": "I love these big fluffy towels.",
+    "photo": "white long-haired kitten sleeping on a folded towel"
+   }
+  ],
+  "implied": "A happy word for towels, clouds, cakes and rice. About ideas it is unkind: \"a bit fluffy\" means not serious.",
+  "colls": [
+   "a fluffy towel",
+   "a fluffy kitten",
+   "light and fluffy",
+   "fluffy rice",
+   "fluffy clouds"
+  ],
+  "pattern": "fluffy + noun",
+  "trap": "\"Hairy cat\" sounds unpleasant → \"a fluffy cat\".",
+  "ask": "What is the fluffiest thing in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-prickly",
+  "word": "prickly",
+  "ipa": "/ˈprɪk.əl.i/",
+  "say": "PRIK-lee",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with small sharp points",
+    "def": "Covered in small sharp points.",
+    "ur": "کانٹے دار، چبھنے والا",
+    "ex": "Mind that plant, it's prickly.",
+    "photo": "round green cactus with long thin points in a pot"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "easily annoyed",
+    "def": "Of a person: easily offended or annoyed.",
+    "ur": "چڑچڑا، جلد برا ماننے والا",
+    "ex": "She's a bit prickly about her age.",
+    "photo": "woman with raised eyebrows and crossed arms at a dinner"
+   }
+  ],
+  "implied": "\"Prickly heat\" is the itchy red skin people get in hot, damp weather, and chemists sell a powder for it.",
+  "colls": [
+   "a prickly plant",
+   "a prickly jumper",
+   "prickly heat",
+   "a prickly subject"
+  ],
+  "pattern": "prickly + noun; prickly about something",
+  "trap": "\"The sweater is biting me\" → \"This jumper's a bit prickly\" or \"itchy\".",
+  "ask": "What subject makes someone in your family prickly?",
+  "syn": [],
+  "opp": [],
+  "link": "Our prickly neighbour grows prickly plants along the wall."
+ },
+ {
+  "id": "lf-senses-slimy",
+  "word": "slimy",
+  "ipa": "/ˈslaɪ.mi/",
+  "say": "SLY-mee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "wet, soft and unpleasant",
+    "def": "Covered in thick, wet, slippery stuff.",
+    "ur": "لیس دار، لجلجا",
+    "ex": "The spinach at the bottom has gone slimy.",
+    "photo": "dark wet spinach leaves stuck to the inside of a bag"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "friendly in a false way",
+    "def": "Of a person: too polite in a false, unpleasant way.",
+    "ur": "چاپلوس",
+    "ex": "He was all smiles and slimy compliments.",
+    "photo": "man with a false smile kissing a stranger's hand"
+   }
+  ],
+  "implied": "Slimy vegetables go in the bin with no discussion. It is also why many foreigners are afraid of okra.",
+  "colls": [
+   "gone slimy",
+   "slimy rocks",
+   "a slimy salesman",
+   "cold and slimy"
+  ],
+  "pattern": "be/go slimy; slimy + noun",
+  "trap": "\"Laisdar bhindi\" → \"slimy okra\".",
+  "ask": "Which foods do people dislike because they are slimy?",
+  "syn": [],
+  "opp": [],
+  "link": "The rocks were slimy and the guide was slimier."
+ },
+ {
+  "id": "lf-senses-glow",
+  "word": "glow",
+  "ipa": "/ɡləʊ/",
+  "say": "GLOH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "shine softly",
+    "def": "To shine with a soft, warm light.",
+    "ur": "مدھم چمکنا، دمکنا",
+    "ex": "The windows glowed in the evening.",
+    "photo": "small house at dusk with warm yellow light in every window"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "look healthy and happy",
+    "def": "To look very healthy and happy.",
+    "ur": "چہرہ دمک اٹھنا",
+    "ex": "You're glowing! Marriage suits you.",
+    "photo": "smiling young bride with shining eyes laughing with friends"
+   }
+  ],
+  "implied": "\"You're glowing\" is a compliment often given to brides and pregnant women.",
+  "colls": [
+   "glow in the dark",
+   "a warm glow",
+   "glow with pride",
+   "glowing skin"
+  ],
+  "pattern": "something glows; glow with + noun",
+  "trap": "\"Glow\" has the vowel of \"go\", not of \"now\".",
+  "ask": "What makes a person glow?",
+  "syn": [],
+  "opp": [],
+  "link": "The lamps glowed on the tables, and the grandmother glowed with pride."
+ },
+ {
+  "id": "lf-senses-sparkle",
+  "word": "sparkle",
+  "ipa": "/ˈspɑː.kəl/",
+  "say": "SPAH-kul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "shine with small flashes",
+    "def": "To shine with many small flashes of light.",
+    "ur": "جھلملانا، چمکنا",
+    "ex": "The sea was sparkling in the sun.",
+    "photo": "blue water with thousands of tiny points of light"
+   }
+  ],
+  "implied": "Clean kitchens, eyes and jewellery sparkle. A person who \"has lost their sparkle\" seems tired of life.",
+  "colls": [
+   "sparkle in the sun",
+   "sparkling eyes",
+   "sparkling clean",
+   "lose your sparkle"
+  ],
+  "pattern": "something sparkles",
+  "trap": "\"Shining\" is steady; \"sparkling\" comes in small flashes: \"a shiny car\", \"a sparkling diamond\".",
+  "ask": "What sparkles at a wedding in your family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-glare",
+  "word": "glare",
+  "ipa": "/ɡleə/",
+  "say": "GLAIR",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong unpleasant light",
+    "def": "Very bright light that hurts your eyes.",
+    "ur": "آنکھوں میں چبھنے والی تیز روشنی",
+    "ex": "I can't see my screen for the glare.",
+    "photo": "man shading his laptop with his hand beside a sunny window"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "look angrily",
+    "def": "To look at someone in an angry way for some time.",
+    "ur": "گھور کر غصے سے دیکھنا",
+    "ex": "She glared at me for being late.",
+    "photo": "woman staring angrily at a man arriving with flowers"
+   }
+  ],
+  "implied": "A glare says more than a shout; mothers can do it across a crowded room.",
+  "colls": [
+   "the glare of the sun",
+   "the glare on the screen",
+   "glare at someone",
+   "an angry glare"
+  ],
+  "pattern": "the glare of + noun; glare AT somebody",
+  "trap": "\"She was seeing me with anger\" → \"She was glaring at me\".",
+  "ask": "Who in your family can stop children with one glare?",
+  "syn": [],
+  "opp": [],
+  "link": "Through the glare of the headlights I saw her glaring at me."
+ },
+ {
+  "id": "lf-senses-dim",
+  "word": "dim",
+  "ipa": "/dɪm/",
+  "say": "DIM",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not bright",
+    "def": "Not bright enough to see well.",
+    "ur": "مدھم، دھیما",
+    "ex": "The light's too dim to read by.",
+    "photo": "person holding a book close under one weak lamp"
+   }
+  ],
+  "implied": "\"Dim lighting\" in a restaurant is romantic, and nobody can read the menu. About a person, \"dim\" means not clever and is unkind.",
+  "colls": [
+   "a dim light",
+   "dim lighting",
+   "a dim memory",
+   "dim the lights"
+  ],
+  "pattern": "dim + noun; dim something (verb)",
+  "trap": "\"Light is slow\" → \"The light's dim\".",
+  "ask": "Do you prefer dim or bright light in the evening?",
+  "syn": [],
+  "opp": [
+   "bright"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-pitch-dark",
+  "word": "pitch-dark",
+  "ipa": "/ˌpɪtʃ ˈdɑːk/",
+  "say": "pich DARK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "completely dark",
+    "def": "With no light at all.",
+    "ur": "گھپ اندھیرا",
+    "ex": "It was pitch-dark and I couldn't find the switch.",
+    "photo": "person feeling along a wall in an almost black hallway"
+   }
+  ],
+  "implied": "It is stronger than \"very dark\". \"Pitch-black\" means the same.",
+  "colls": [
+   "pitch-dark outside",
+   "a pitch-dark room",
+   "it was pitch-dark"
+  ],
+  "pattern": "It is pitch-dark (don't say \"very pitch-dark\")",
+  "trap": "\"Full dark\" or \"dark dark\" → \"pitch-dark\".",
+  "ask": "Describe walking home during a power cut when it is pitch-dark.",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "\"Pitch\" here is the thick black stuff once used on boats, not a cricket pitch."
+ },
+ {
+  "id": "lf-senses-glimpse",
+  "word": "glimpse",
+  "ipa": "/ɡlɪmps/",
+  "say": "GLIMPS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "very quick look",
+    "def": "A very short look at something or someone.",
+    "ur": "جھلک",
+    "ex": "I only caught a glimpse of the bride.",
+    "photo": "bride in red passing quickly behind a crowd of guests"
+   }
+  ],
+  "implied": "Fans wait for hours \"to catch a glimpse\" of a star. It is quick and not complete.",
+  "colls": [
+   "catch a glimpse of",
+   "get a glimpse of",
+   "a brief glimpse",
+   "a glimpse of the sea"
+  ],
+  "pattern": "catch/get a glimpse OF + noun",
+  "trap": "\"I saw her glimpse\" → \"I caught a glimpse of her\".",
+  "ask": "Which famous person have you caught a glimpse of?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-whats-that-noise",
+  "word": "What's that noise?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking about a strange sound",
+    "def": "You ask others if they know what is making a sound.",
+    "ur": "یہ کیسی آواز ہے؟",
+    "ex": "\"What's that noise?\" \"It's just the neighbours moving furniture.\""
+   }
+  ],
+  "implied": "Usually whispered at night. The comforting answer always begins with \"It's just ...\".",
+  "colls": [
+   "Did you hear that?",
+   "It's coming from upstairs.",
+   "It's probably nothing."
+  ],
+  "pattern": "What's that + noun?",
+  "trap": "\"Which sound is this?\" → \"What's that noise?\" The unpleasant or unknown one is a \"noise\".",
+  "ask": "You hear something strange in the kitchen at night. What do you say to your brother or sister?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-can-you-smell-burning",
+  "word": "Can you smell burning?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "is something on fire?",
+    "def": "You ask if another person also notices a smell of something burning.",
+    "ur": "کیا تمہیں جلنے کی بو آ رہی ہے؟",
+    "ex": "\"Can you smell burning?\" \"Oh no, the rice!\""
+   }
+  ],
+  "implied": "Everyone should move at once, so it is a warning more than a question.",
+  "colls": [
+   "Something's burning.",
+   "Check the cooker.",
+   "It's coming from the plug."
+  ],
+  "pattern": "Can you + smell/hear/see/feel ...?",
+  "trap": "\"Burning smell is coming\" → \"I can smell burning\". Use \"can\", not \"I am smelling\".",
+  "ask": "You smell burning in an office corridor. What do you say and do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-something-smells-good",
+  "word": "Something smells good.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "nice cooking smell",
+    "def": "You compliment the smell of food when you come in.",
+    "ur": "کیا مزے کی خوشبو آ رہی ہے",
+    "ex": "\"Mmm, something smells good.\" \"It's biryani. Are you staying?\""
+   }
+  ],
+  "implied": "One of the best things to say on entering someone's kitchen; it often gets you a plate.",
+  "colls": [
+   "What are you cooking?",
+   "I could smell it from the stairs.",
+   "I'm suddenly starving."
+  ],
+  "pattern": "something smells + adjective",
+  "trap": "\"Good smell is coming\" → \"Something smells good\". Adjective, not \"smells well\".",
+  "ask": "You arrive at a friend's house at dinner time. What do you say at the door?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-what-does-it-feel-like",
+  "word": "What does it feel like?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking someone to describe a feeling",
+    "def": "You ask someone to describe how something feels to touch or to do.",
+    "ur": "یہ چھونے میں یا محسوس کرنے میں کیسا ہے؟",
+    "ex": "\"Go on, touch the snake.\" \"No! What does it feel like?\" \"Dry and smooth.\""
+   }
+  ],
+  "implied": "The same frame works for all the senses: look like, sound like, smell like, taste like. It also asks about experiences: \"What does it feel like to win?\"",
+  "colls": [
+   "It's a bit like rubber.",
+   "It's hard to describe.",
+   "Softer than you'd think."
+  ],
+  "pattern": "What does it + feel/smell/sound/look + like?",
+  "trap": "\"How it feels like?\" → \"What does it feel like?\" or \"How does it feel?\" Never \"how\" with \"like\".",
+  "ask": "Describe how snow, silk or wet sand feels to someone who has never touched it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-it-sounds-like-rain",
+  "word": "It sounds like rain.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "guessing from a sound",
+    "def": "You say what you think is making a sound.",
+    "ur": "بارش کی آواز لگ رہی ہے",
+    "ex": "\"What's that on the roof?\" \"It sounds like rain. Get the washing in!\""
+   }
+  ],
+  "implied": "\"Sounds like\" also answers news: \"Sounds like you had a busy day\" shows that you were listening.",
+  "colls": [
+   "It smells like rain.",
+   "It looks like fog.",
+   "It sounded like a car."
+  ],
+  "pattern": "sound/smell/feel LIKE + noun; sound + adjective",
+  "trap": "\"It is sounding like rain\" → \"It sounds like rain\". Sense verbs don't take \"-ing\" here.",
+  "ask": "Close your eyes for ten seconds. What does it sound like around you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-i-cant-hear-myself-think",
+  "word": "I can't hear myself think!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "it's far too noisy",
+    "def": "You complain that there is too much noise to concentrate.",
+    "ur": "اتنا شور ہے کہ دماغ کام نہیں کر رہا!",
+    "ex": "\"Turn it down! I can't hear myself think!\" \"Sorry, Mum.\""
+   }
+  ],
+  "implied": "Half a joke, but the person really wants quiet. It is for family, not for a boss.",
+  "colls": [
+   "It's so loud in here.",
+   "Can we go somewhere quieter?",
+   "Turn it down!"
+  ],
+  "pattern": "can't hear myself think (fixed)",
+  "trap": "\"My mind is not working from noise\" → \"I can't hear myself think\".",
+  "ask": "Children are shouting while you try to work. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-it-gives-me-goosebumps",
+  "word": "It gives me goosebumps.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "small bumps on skin from feeling",
+    "def": "You say that something makes your skin rise in tiny bumps from fear, cold or beauty.",
+    "ur": "اس سے میرے رونگٹے کھڑے ہو جاتے ہیں",
+    "ex": "\"Listen to her voice!\" \"I know, it gives me goosebumps.\""
+   }
+  ],
+  "implied": "Said about songs and speeches as praise, and about ghost stories as fear.",
+  "colls": [
+   "I've got goosebumps.",
+   "It sends shivers down my spine.",
+   "Look at my arm!"
+  ],
+  "pattern": "something gives me goosebumps",
+  "trap": "\"My hairs are standing\" → \"It gives me goosebumps\".",
+  "ask": "Which song or place gives you goosebumps?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-its-too-bright-in-here",
+  "word": "It's too bright in here.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "light hurts the eyes",
+    "def": "You politely complain that a light is too strong.",
+    "ur": "یہاں روشنی بہت تیز ہے",
+    "ex": "\"It's too bright in here. Could we close the curtains?\" \"Of course.\""
+   }
+  ],
+  "implied": "Add a request; the first half alone sounds like a complaint to the host.",
+  "colls": [
+   "Could you dim the lights?",
+   "The sun's in my eyes.",
+   "I can't see the screen."
+  ],
+  "pattern": "too + adjective",
+  "trap": "\"Light is very much\" → \"It's too bright\". Say \"too\" for a problem and \"very\" for a fact.",
+  "ask": "The sun is shining straight into your eyes in a meeting. Ask for something to be done.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-feel-how-soft-this-is",
+  "word": "Feel how soft this is.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "inviting someone to touch",
+    "def": "You ask someone to touch a thing because it is pleasant.",
+    "ur": "ذرا چھو کر دیکھیں کتنا نرم ہے",
+    "ex": "\"Feel how soft this is.\" \"Oh, that's lovely. Is it wool?\""
+   }
+  ],
+  "implied": "Normal in shops and between friends. Children say it about cats and freshly cut hair.",
+  "colls": [
+   "Smell this!",
+   "Listen to that!",
+   "Have a feel."
+  ],
+  "pattern": "Feel/Look/Listen how + adjective + it is (statement order)",
+  "trap": "\"Feel how soft is this\" → \"Feel how soft this is\".",
+  "ask": "You are in a shop with a friend and find a very soft blanket. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-senses-i-cant-quite-make-it-out",
+  "word": "I can't quite make it out.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "not clear enough to see or hear",
+    "def": "You say that you can't see, read or hear something well enough.",
+    "ur": "مجھے ٹھیک سے سمجھ یا دکھائی نہیں دے رہا",
+    "ex": "\"What does that say up there?\" \"I can't quite make it out from here.\""
+   }
+  ],
+  "implied": "\"Quite\" makes it soft. It blames the distance or the noise, not your English.",
+  "colls": [
+   "It's too far away.",
+   "Can you read it for me?",
+   "It's a bit blurred."
+  ],
+  "pattern": "make something out (with \"can\" or \"can't\")",
+  "trap": "\"I am not able to see clear\" → \"I can't quite make it out\".",
+  "ask": "You are looking at something far away on the road. Describe what you can and can't make out.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

@@ -1,0 +1,1406 @@
+[
+ {
+  "id": "lf-rubbish-recycling-wheelie-bin",
+  "word": "wheelie bin",
+  "ipa": "/ˈwiː.li ˌbɪn/",
+  "say": "WEE-lee bin",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large bin on wheels",
+    "def": "A tall plastic bin on two wheels that you push out to the street for collection.",
+    "ur": "پہیوں والا بڑا کوڑے دان",
+    "ex": "Can you bring the wheelie bin in?",
+    "photo": "tall green plastic container on wheels beside a garden wall"
+   }
+  ],
+  "implied": "A British street on collection morning is a row of these. Leaving yours out for days annoys the neighbours.",
+  "colls": [
+   "put the wheelie bin out",
+   "bring the wheelie bin in",
+   "a full wheelie bin",
+   "a green wheelie bin"
+  ],
+  "pattern": "put the wheelie bin out / bring it in",
+  "trap": "\"Big dustbin\" → \"wheelie bin\". Americans say \"trash can\" or \"garbage can\".",
+  "ask": "How is rubbish kept outside homes in your street?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-bin-bag",
+  "word": "bin bag",
+  "ipa": "/ˈbɪn ˌbæɡ/",
+  "say": "BIN bag",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plastic bag for rubbish",
+    "def": "A large plastic bag for putting rubbish in.",
+    "ur": "کوڑے کا شاپر",
+    "ex": "We're out of bin bags.",
+    "photo": "tied black plastic sack standing beside a kitchen door"
+   }
+  ],
+  "implied": "A \"bin liner\" is the smaller one that fits inside a kitchen bin. Tie it well, or foxes and cats open it.",
+  "colls": [
+   "a black bin bag",
+   "tie up the bin bag",
+   "a roll of bin bags",
+   "put it in a bin bag"
+  ],
+  "pattern": "a bin bag",
+  "trap": "\"Garbage shopper\" → \"bin bag\". \"Shopper\" abroad is a person who shops.",
+  "ask": "What do you use for rubbish at home: special bags or old shopping bags?",
+  "syn": [
+   {
+    "w": "trash bag",
+    "diff": "the American word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-bin-day",
+  "word": "bin day",
+  "ipa": "/ˈbɪn ˌdeɪ/",
+  "say": "BIN day",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "day the rubbish is collected",
+    "def": "The day of the week when rubbish is taken from homes.",
+    "ur": "کوڑا اٹھانے کا دن",
+    "ex": "Is it bin day tomorrow? I've lost track.",
+    "photo": "row of coloured rubbish containers along a quiet street at dawn"
+   }
+  ],
+  "implied": "A weekly drama in Britain: which colour is it this week? People look out of the window and copy the neighbours.",
+  "colls": [
+   "it's bin day",
+   "miss bin day",
+   "when's bin day?"
+  ],
+  "pattern": "It's bin day (no \"the\")",
+  "trap": "\"Garbage day\" is American → in Britain \"bin day\".",
+  "ask": "What happens in your home if someone forgets to put the rubbish out?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-dustman",
+  "word": "dustman",
+  "ipa": "/ˈdʌst.mən/",
+  "say": "DUST-mun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who collects rubbish",
+    "def": "A person whose job is to collect rubbish from homes.",
+    "ur": "کوڑا اٹھانے والا",
+    "ex": "The dustmen come at about six in the morning.",
+    "photo": "worker in a bright orange jacket pushing a container to a lorry"
+   }
+  ],
+  "implied": "In speech most British people say \"the bin men\". Some families give them a small tip at Christmas.",
+  "colls": [
+   "the dustmen",
+   "wave at the dustman",
+   "the dustmen are on strike"
+  ],
+  "pattern": "the dustman, the dustmen",
+  "trap": "\"Sweeper\" cleans streets, and using it about a person at home can sound low → \"cleaner\" or \"dustman\" for the job.",
+  "ask": "Who collects the rubbish in your area, and how are they treated?",
+  "syn": [
+   {
+    "w": "bin man",
+    "diff": "more common in speech"
+   },
+   {
+    "w": "refuse collector",
+    "diff": "the official title"
+   },
+   {
+    "w": "garbage man",
+    "diff": "American"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-collection",
+  "word": "collection",
+  "ipa": "/kəˈlek.ʃən/",
+  "say": "kuh-LEK-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "taking rubbish away",
+    "def": "The act of coming to take things away, such as rubbish or a parcel.",
+    "ur": "اٹھائے جانے کا عمل",
+    "ex": "There's no collection on bank holidays.",
+    "photo": "orange lorry lifting a rubbish container at the back"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "group of similar things",
+    "def": "A group of things that someone has gathered over time.",
+    "ur": "ذخیرہ، مجموعہ",
+    "ex": "He's got a huge collection of old coins.",
+    "photo": "glass case filled with rows of old silver and gold coins"
+   }
+  ],
+  "implied": "Councils print collection dates; if they miss your street you can report a \"missed collection\" online.",
+  "colls": [
+   "rubbish collection",
+   "a missed collection",
+   "a weekly collection",
+   "a coin collection"
+  ],
+  "pattern": "collection (of something)",
+  "trap": "\"The garbage lifting is not done\" → \"They missed our collection\".",
+  "ask": "How often is there a rubbish collection where you live?",
+  "syn": [],
+  "opp": [],
+  "link": "The bottle collection was gone: my mother had put it out for the glass collection."
+ },
+ {
+  "id": "lf-rubbish-recycling-general-waste",
+  "word": "general waste",
+  "ipa": "/ˌdʒen.rəl ˈweɪst/",
+  "say": "jen-rul WAYST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rubbish that can't be recycled",
+    "def": "Ordinary rubbish that can't be recycled.",
+    "ur": "عام کوڑا (جو ری سائیکل نہ ہو)",
+    "ex": "Greasy pizza boxes go in general waste.",
+    "photo": "dirty paper plates and plastic wrappers in an open black container"
+   }
+  ],
+  "implied": "If you aren't sure, choose this one: a wrong item can spoil a whole lorry of recycling.",
+  "colls": [
+   "put it in general waste",
+   "a general waste bin",
+   "goes in general waste"
+  ],
+  "pattern": "in (the) general waste (uncountable)",
+  "trap": "\"Wastage\" → \"waste\" for rubbish. \"Wastage\" means losing something through bad use.",
+  "ask": "What in your kitchen bin today is really general waste?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-food-waste",
+  "word": "food waste",
+  "ipa": "/ˈfuːd ˌweɪst/",
+  "say": "FOOD wayst",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thrown-away food",
+    "def": "Food that is thrown away, such as peel, bones and leftovers.",
+    "ur": "بچا ہوا کھانا، چھلکے وغیرہ",
+    "ex": "We've got a little bin for food waste.",
+    "photo": "small kitchen bucket with vegetable peel, eggshells and tea leaves"
+   }
+  ],
+  "implied": "In many cities it has its own small bin with a lid. It is also a serious topic, as in \"cut food waste\".",
+  "colls": [
+   "a food waste bin",
+   "cut food waste",
+   "reduce food waste",
+   "collect food waste"
+  ],
+  "pattern": "food waste (uncountable)",
+  "trap": "\"Wasted foods\" → \"food waste\".",
+  "ask": "What happens to leftover food at weddings in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-compost",
+  "word": "compost",
+  "ipa": "/ˈkɒm.pɒst/",
+  "say": "KOM-post",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plant food made from waste",
+    "def": "Rich soil made from old plants and food waste.",
+    "ur": "قدرتی کھاد",
+    "ex": "Tea leaves are great for the compost.",
+    "photo": "hands holding dark crumbly soil above a wooden garden box"
+   }
+  ],
+  "implied": "Having a \"compost heap\" suggests a keen gardener. Meat and cooked food bring rats, so leave them out.",
+  "colls": [
+   "a compost heap",
+   "a compost bin",
+   "put it on the compost",
+   "make compost"
+  ],
+  "pattern": "on the compost (heap)",
+  "trap": "\"Fertiliser\" is usually bought and chemical → home-made is \"compost\".",
+  "ask": "Could your family make compost at home? What would you put in it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-landfill",
+  "word": "landfill",
+  "ipa": "/ˈlænd.fɪl/",
+  "say": "LAND-fil",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place where rubbish is buried",
+    "def": "A large area where rubbish is buried under the ground.",
+    "ur": "کوڑا دفن کرنے کی جگہ",
+    "ex": "Most of our nappies end up in landfill.",
+    "photo": "yellow machine pushing rubbish across a huge brown hill of waste with birds"
+   }
+  ],
+  "implied": "The word in every environment discussion and IELTS task. \"End up in landfill\" sounds natural and slightly guilty.",
+  "colls": [
+   "end up in landfill",
+   "go to landfill",
+   "a landfill site",
+   "send to landfill"
+  ],
+  "pattern": "go to / end up in landfill (often no article)",
+  "trap": "\"Land filling place\" → \"landfill\" or \"a landfill site\".",
+  "ask": "How could your city send less to landfill?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-tip",
+  "word": "tip",
+  "ipa": "/tɪp/",
+  "say": "TIP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place to take large rubbish",
+    "def": "A public place where you can leave rubbish.",
+    "ur": "کوڑا پھینکنے کی سرکاری جگہ",
+    "ex": "I'm taking the old sofa to the tip.",
+    "photo": "man lifting a broken chair from a car into a huge metal container"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "very untidy place",
+    "def": "A very dirty or untidy place (informal).",
+    "ur": "کباڑ خانہ، بہت گندی جگہ",
+    "ex": "Your room's a tip!",
+    "photo": "teenager's bedroom floor covered with clothes, plates and shoes"
+   }
+  ],
+  "implied": "A Saturday trip to the tip is a British dad's hobby. \"Your room's a tip\" is what every parent says.",
+  "colls": [
+   "go to the tip",
+   "take it to the tip",
+   "a rubbish tip",
+   "this place is a tip"
+  ],
+  "pattern": "to the tip; be a tip",
+  "trap": "Same word, other meaning: \"I left it at the tip\" has nothing to do with waiters.",
+  "ask": "When does your room look like a tip?",
+  "syn": [
+   {
+    "w": "dump",
+    "diff": "the American word, also used in Britain"
+   }
+  ],
+  "opp": [],
+  "link": "After I'd taken six bags to the tip, the garage was no longer a tip."
+ },
+ {
+  "id": "lf-rubbish-recycling-skip",
+  "word": "skip",
+  "ipa": "/skɪp/",
+  "say": "SKIP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "huge metal container for rubbish",
+    "def": "A very large open metal container for building waste.",
+    "ur": "تعمیراتی ملبے کا بڑا کنٹینر",
+    "ex": "They've had a skip outside for weeks.",
+    "photo": "yellow open metal container full of bricks and wood outside a house"
+   }
+  ],
+  "implied": "A skip outside means someone is doing up their house. Neighbours quietly drop in their own rubbish, or take things out.",
+  "colls": [
+   "hire a skip",
+   "fill a skip",
+   "throw it in the skip",
+   "a skip full of rubble"
+  ],
+  "pattern": "in the skip",
+  "trap": "Americans don't know it; they say \"dumpster\".",
+  "ask": "What would you throw away if there were an empty skip outside your home today?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-sort",
+  "word": "sort",
+  "ipa": "/sɔːt/",
+  "say": "SORT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put into groups",
+    "def": "To put things into groups according to type.",
+    "ur": "چھانٹنا، الگ الگ کرنا",
+    "ex": "We sort the glass from the plastic.",
+    "photo": "hands dropping bottles and paper into three different coloured boxes"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "deal with",
+    "def": "To deal with a problem or arrange something (informal British).",
+    "ur": "حل کرنا، معاملہ نمٹانا",
+    "ex": "Don't worry about the bins, I'll sort it.",
+    "photo": "relaxed man giving a thumbs up beside a row of containers"
+   }
+  ],
+  "implied": "\"Sorted!\" as a one-word reply means \"It's done, no worries\".",
+  "colls": [
+   "sort the recycling",
+   "sort into piles",
+   "sort paper from plastic",
+   "I'll sort it"
+  ],
+  "pattern": "sort something (into groups); sort A from B",
+  "trap": "\"Do sorting of garbage\" → \"sort the rubbish\".",
+  "ask": "Do you sort your rubbish? If not, what would make you start?",
+  "syn": [],
+  "opp": [],
+  "link": "I'll sort the bottles if you sort the missed collection."
+ },
+ {
+  "id": "lf-rubbish-recycling-throw-away",
+  "word": "throw away",
+  "ipa": "/ˌθrəʊ əˈweɪ/",
+  "say": "throh uh-WAY (\"th\" as in \"thin\")",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put in the rubbish",
+    "def": "To get rid of something you don't want.",
+    "ur": "پھینک دینا",
+    "ex": "Don't throw that away, I can mend it.",
+    "photo": "hand dropping a torn shoe into a kitchen bin"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "waste a chance",
+    "def": "To waste a chance or advantage.",
+    "ur": "گنوا دینا",
+    "ex": "Don't throw away your education.",
+    "photo": "young man walking away from a college building at sunset"
+   }
+  ],
+  "implied": "Older relatives who say \"Never throw anything away\" lived through harder times.",
+  "colls": [
+   "throw away old clothes",
+   "throw it away",
+   "throw away a chance",
+   "throw away your money"
+  ],
+  "pattern": "throw something away; throw it away",
+  "trap": "\"Throw it\" alone means through the air → \"throw it away\". \"Throw it outside\" sounds like littering.",
+  "ask": "What do you find hard to throw away?",
+  "syn": [],
+  "opp": [
+   "keep"
+  ],
+  "link": "She threw away his letters and, some said, a good marriage."
+ },
+ {
+  "id": "lf-rubbish-recycling-chuck-out",
+  "word": "chuck out",
+  "ipa": "/ˌtʃʌk ˈaʊt/",
+  "say": "chuk OWT",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "throw away",
+    "def": "To get rid of something you don't need.",
+    "ur": "نکال پھینکنا",
+    "ex": "I chucked out all my old magazines.",
+    "photo": "cardboard box of old magazines beside an open recycling container"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make someone leave",
+    "def": "To force someone to leave a place.",
+    "ur": "نکال باہر کرنا",
+    "ex": "We got chucked out of the café for singing.",
+    "photo": "café owner pointing two laughing friends towards the door"
+   }
+  ],
+  "implied": "Relaxed and British. It suggests a quick decision with no tears.",
+  "colls": [
+   "chuck it out",
+   "chuck out old shoes",
+   "get chucked out",
+   "chuck out the rubbish"
+  ],
+  "pattern": "chuck something out; be chucked out (of somewhere)",
+  "trap": "Too casual for an email: \"Please chuck out the files\" → \"Please dispose of the files\".",
+  "ask": "What have you chucked out and later wished you had kept?",
+  "syn": [
+   {
+    "w": "throw away",
+    "diff": "neutral"
+   },
+   {
+    "w": "dispose of",
+    "diff": "formal"
+   }
+  ],
+  "opp": [],
+  "link": "Chuck out one more box of mine and I'll chuck you out."
+ },
+ {
+  "id": "lf-rubbish-recycling-rinse-out",
+  "word": "rinse out",
+  "ipa": "/ˌrɪns ˈaʊt/",
+  "say": "rinss OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "wash the inside quickly",
+    "def": "To clean the inside of a container quickly with water.",
+    "ur": "اندر سے کھنگالنا",
+    "ex": "Rinse out the jars before you recycle them.",
+    "photo": "hand holding a glass jar upside down under a running tap"
+   }
+  ],
+  "implied": "A half-empty yoghurt pot in the recycling is a small crime in some shared houses.",
+  "colls": [
+   "rinse out a bottle",
+   "rinse out the tins",
+   "rinse it out"
+  ],
+  "pattern": "rinse something out",
+  "trap": "\"Wash from inside\" → \"rinse it out\".",
+  "ask": "Do you rinse things out before you throw them away? Why should people do it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-flatten",
+  "word": "flatten",
+  "ipa": "/ˈflæt.ən/",
+  "say": "FLAT-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make flat",
+    "def": "To press something until it is flat.",
+    "ur": "چپٹا کرنا",
+    "ex": "Flatten the boxes or they won't all fit.",
+    "photo": "foot pressing down on a brown cardboard box"
+   }
+  ],
+  "implied": "It is on every recycling instruction. Not doing it is a silent message to neighbours: \"I don't care\".",
+  "colls": [
+   "flatten a box",
+   "flatten the cardboard",
+   "flatten cans",
+   "flattened boxes"
+  ],
+  "pattern": "flatten something",
+  "trap": "\"Make the box flat\" → \"Flatten the box\". Not \"flat it\".",
+  "ask": "How do you deal with all the boxes from online shopping?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-cardboard",
+  "word": "cardboard",
+  "ipa": "/ˈkɑːd.bɔːd/",
+  "say": "KARD-bord",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thick stiff paper",
+    "def": "Very thick stiff paper used to make boxes.",
+    "ur": "گتا",
+    "ex": "The cardboard goes in the blue bin.",
+    "photo": "stack of folded brown boxes tied with string"
+   }
+  ],
+  "implied": "People say that a cat or a small child prefers the cardboard box to the present inside it.",
+  "colls": [
+   "a cardboard box",
+   "a piece of cardboard",
+   "recycle cardboard",
+   "wet cardboard"
+  ],
+  "pattern": "cardboard (uncountable); a cardboard + noun",
+  "trap": "\"A cartoon of milk\" → \"a carton\". And the material is \"cardboard\", not \"hard paper\".",
+  "ask": "What can you do with a cardboard box besides throwing it away?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-bottle-bank",
+  "word": "bottle bank",
+  "ipa": "/ˈbɒt.əl ˌbæŋk/",
+  "say": "BOT-ul bangk",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "public container for glass",
+    "def": "A large public container where people put empty glass bottles to be recycled.",
+    "ur": "خالی بوتلیں ڈالنے کا بڑا ڈبہ",
+    "ex": "There's a bottle bank behind the supermarket.",
+    "photo": "woman pushing an empty green bottle into a large round container"
+   }
+  ],
+  "implied": "Don't use it late at night: the crashing glass wakes the whole street.",
+  "colls": [
+   "take bottles to the bottle bank",
+   "the nearest bottle bank",
+   "use the bottle bank"
+  ],
+  "pattern": "at the bottle bank",
+  "trap": "It keeps no money: \"bank\" here means a place where things are collected, like \"blood bank\".",
+  "ask": "Where can people in your city take empty glass bottles?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-scrap",
+  "word": "scrap",
+  "ipa": "/skræp/",
+  "say": "SKRAP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "old metal or parts",
+    "def": "Old metal or machines that can be used again.",
+    "ur": "کباڑ، پرانا لوہا",
+    "ex": "He sold the car for scrap.",
+    "photo": "pile of rusty car parts and pipes in an open yard"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small piece",
+    "def": "A small piece of paper, cloth or food.",
+    "ur": "چھوٹا ٹکڑا، پرزہ",
+    "ex": "I wrote her number on a scrap of paper.",
+    "photo": "torn piece of white paper with a pen beside it"
+   }
+  ],
+  "implied": "The Pakistani \"kabari\" has no exact English twin: say \"scrap dealer\", and explain that he comes to your door.",
+  "colls": [
+   "scrap metal",
+   "sell for scrap",
+   "a scrap dealer",
+   "a scrap of paper",
+   "kitchen scraps"
+  ],
+  "pattern": "scrap (uncountable, metal); a scrap of + noun",
+  "trap": "\"Kabaria\" → \"scrap dealer\". \"Scrape\" (SKRAYP) is a different word: to rub something off.",
+  "ask": "What can you sell to a scrap dealer in your country?",
+  "syn": [],
+  "opp": [],
+  "link": "On a scrap of paper he wrote the price of the scrap."
+ },
+ {
+  "id": "lf-rubbish-recycling-fly-tipping",
+  "word": "fly-tipping",
+  "ipa": "/ˈflaɪ ˌtɪp.ɪŋ/",
+  "say": "FLY tip-ing",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dumping rubbish illegally",
+    "def": "Leaving large rubbish in a public place where it isn't allowed.",
+    "ur": "غیر قانونی طور پر کچرا پھینکنا",
+    "ex": "Someone's been fly-tipping in our lane again.",
+    "photo": "old mattress and broken fridge left beside a country road"
+   }
+  ],
+  "implied": "A crime in Britain with big fines. It has nothing to do with flies: here \"on the fly\" meant doing it quickly before anyone sees.",
+  "colls": [
+   "a fine for fly-tipping",
+   "report fly-tipping",
+   "a fly-tipping problem"
+  ],
+  "pattern": "fly-tipping (uncountable)",
+  "trap": "Americans don't know the word → \"illegal dumping\".",
+  "ask": "What should happen to people who dump rubbish in public places?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-junk",
+  "word": "junk",
+  "ipa": "/dʒʌŋk/",
+  "say": "JUNK",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "useless old things",
+    "def": "Old things that have no use or value.",
+    "ur": "کباڑ، فالتو چیزیں",
+    "ex": "The cellar's full of junk.",
+    "photo": "crowded shelves of broken lamps, old radios and dusty boxes"
+   }
+  ],
+  "implied": "One person's junk is another's treasure, so ask before you use this word for someone's things.",
+  "colls": [
+   "full of junk",
+   "a pile of junk",
+   "junk shop",
+   "clear out the junk"
+  ],
+  "pattern": "junk (uncountable)",
+  "trap": "\"Junks\" → \"junk\" or \"a lot of junk\".",
+  "ask": "What junk is hiding in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-dispose-of",
+  "word": "dispose of",
+  "ipa": "/dɪˈspəʊz ˌɒv/",
+  "say": "di-SPOHZ ov",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "get rid of properly",
+    "def": "To get rid of something, especially in the correct way.",
+    "ur": "ٹھکانے لگانا، تلف کرنا",
+    "ex": "How do I dispose of old paint?",
+    "photo": "half-empty paint tins lined up on newspaper in a garage"
+   }
+  ],
+  "implied": "The word on official notices and packets. In a kitchen it sounds like a lawyer, so at home say \"get rid of\".",
+  "colls": [
+   "dispose of waste",
+   "dispose of batteries safely",
+   "dispose of it properly"
+  ],
+  "pattern": "dispose OF something (always \"of\")",
+  "trap": "\"Dispose the waste\" and \"dispose off\" → \"dispose of the waste\". Two very common Pakistani mistakes.",
+  "ask": "How should people dispose of old medicines and batteries?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-hazardous",
+  "word": "hazardous",
+  "ipa": "/ˈhæz.ə.dəs/",
+  "say": "HAZ-uh-dus",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "dangerous to health",
+    "def": "Dangerous, especially to people's health.",
+    "ur": "خطرناک، مضرِ صحت",
+    "ex": "Batteries count as hazardous waste.",
+    "photo": "old batteries and chemical bottles in a separate red box"
+   }
+  ],
+  "implied": "More official than \"dangerous\". Doctors, factories and councils use it about waste, chemicals and roads.",
+  "colls": [
+   "hazardous waste",
+   "hazardous chemicals",
+   "hazardous to health",
+   "hazardous conditions"
+  ],
+  "pattern": "hazardous (to + noun); hazardous + noun",
+  "trap": "\"Injurious to health\" is old packet language → \"hazardous to health\" or \"bad for you\".",
+  "ask": "What hazardous things do ordinary families keep at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-reusable",
+  "word": "reusable",
+  "ipa": "/ˌriːˈjuː.zə.bəl/",
+  "say": "ree-YOO-zuh-bul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "can be used again",
+    "def": "Made to be used many times.",
+    "ur": "دوبارہ استعمال کے قابل",
+    "ex": "I always carry a reusable bag.",
+    "photo": "cloth shopping bag full of vegetables hanging on a shoulder"
+   }
+  ],
+  "implied": "Bringing your own cup or bag is normal in Europe and never looks poor or mean.",
+  "colls": [
+   "a reusable bag",
+   "a reusable cup",
+   "reusable bottles",
+   "reusable nappies"
+  ],
+  "pattern": "reusable + noun",
+  "trap": "\"Re-useable for next time\" → just \"reusable\".",
+  "ask": "Which reusable things do you carry with you?",
+  "syn": [],
+  "opp": [
+   "disposable"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-disposable",
+  "word": "disposable",
+  "ipa": "/dɪˈspəʊ.zə.bəl/",
+  "say": "di-SPOH-zuh-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "used once, then thrown away",
+    "def": "Made to be used once or a few times and then thrown away.",
+    "ur": "ایک بار استعمال کر کے پھینکنے والا",
+    "ex": "We used disposable plates for the picnic.",
+    "photo": "stack of white paper plates and wooden forks on grass"
+   }
+  ],
+  "implied": "Handy, but it now carries a little guilt. \"Disposable income\" is different: money left after tax.",
+  "colls": [
+   "disposable plates",
+   "a disposable razor",
+   "disposable gloves",
+   "disposable income"
+  ],
+  "pattern": "disposable + noun",
+  "trap": "\"Use-and-throw plates\" is Indian and Pakistani English → \"disposable plates\".",
+  "ask": "When is it fine to use disposable plates, and when not?",
+  "syn": [],
+  "opp": [
+   "reusable"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-single-use",
+  "word": "single-use",
+  "ipa": "/ˌsɪŋ.ɡəl ˈjuːs/",
+  "say": "sing-gul YOOSS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "made to be used once",
+    "def": "Made to be used only one time.",
+    "ur": "صرف ایک بار استعمال ہونے والا",
+    "ex": "The city has banned single-use plastic bags.",
+    "photo": "thin plastic bags blowing across a beach near the water"
+   }
+  ],
+  "implied": "Nearly always followed by \"plastic\", in news and in essays. It sounds more critical than \"disposable\".",
+  "colls": [
+   "single-use plastic",
+   "single-use cups",
+   "ban single-use bags"
+  ],
+  "pattern": "single-use + noun",
+  "trap": "\"Use\" here is the noun, said with \"s\" (YOOSS), not \"z\".",
+  "ask": "Should shops be allowed to give out single-use bags?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-biodegradable",
+  "word": "biodegradable",
+  "ipa": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+  "say": "by-oh-di-GRAY-duh-bul",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "breaks down naturally",
+    "def": "Able to break down naturally without harming the environment.",
+    "ur": "قدرتی طور پر گل سڑ جانے والا",
+    "ex": "Are these bags biodegradable?",
+    "photo": "leaf plates and paper bowls lying on dark garden soil"
+   }
+  ],
+  "implied": "Companies love the word on packets, though some \"biodegradable\" things need years or a special factory.",
+  "colls": [
+   "biodegradable bags",
+   "biodegradable packaging",
+   "fully biodegradable"
+  ],
+  "pattern": "be biodegradable; biodegradable + noun",
+  "trap": "\"Decomposable\" is rare → \"biodegradable\" for products, \"It'll rot away\" in chat.",
+  "ask": "Name three things in your kitchen that are biodegradable.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-second-life",
+  "word": "second life",
+  "ipa": "/ˌsek.ənd ˈlaɪf/",
+  "say": "sek-und LYF",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "new use for an old thing",
+    "def": "A new use for something that would be thrown away.",
+    "ur": "نئی زندگی، دوبارہ استعمال",
+    "ex": "Old jars get a second life as spice pots.",
+    "photo": "row of old glass jars filled with colourful spices on a shelf"
+   }
+  ],
+  "implied": "Clever reuse used to mean you were poor; now it is fashionable, and called \"upcycling\".",
+  "colls": [
+   "give it a second life",
+   "have a second life as",
+   "get a second life"
+  ],
+  "pattern": "give something a second life (as + noun)",
+  "trap": "\"Again use it\" → \"give it a second life\" or \"reuse it\".",
+  "ask": "How do people in your family give old things a second life?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-pass-on",
+  "word": "pass on",
+  "ipa": "/ˌpɑːs ˈɒn/",
+  "say": "pahss ON",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give to someone else",
+    "def": "To give something you no longer need to another person.",
+    "ur": "آگے دے دینا",
+    "ex": "I passed on the baby clothes to my cousin.",
+    "photo": "woman handing a bag of folded tiny clothes to her pregnant friend"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "tell another person",
+    "def": "To give a message or an illness to someone else.",
+    "ur": "پیغام پہنچانا، منتقل کرنا",
+    "ex": "Could you pass on my thanks to your mum?",
+    "photo": "two colleagues talking by a door, one pointing towards another room"
+   }
+  ],
+  "implied": "Used clothes in good condition are a friendly gift; ask first: \"Would these be any use to you?\"",
+  "colls": [
+   "pass on old clothes",
+   "pass it on",
+   "pass on a message",
+   "pass on a cold"
+  ],
+  "pattern": "pass something on (to somebody)",
+  "trap": "\"Pass on\" can also mean \"die\", so say what you are passing on.",
+  "ask": "What have you passed on to a younger relative?",
+  "syn": [],
+  "opp": [],
+  "link": "She passed on the pram and passed on some advice with it."
+ },
+ {
+  "id": "lf-rubbish-recycling-overflowing",
+  "word": "overflowing",
+  "ipa": "/ˌəʊ.vəˈfləʊ.ɪŋ/",
+  "say": "oh-vuh-FLOH-ing",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "too full",
+    "def": "So full that things fall over the edge.",
+    "ur": "ابلتا ہوا، بھر کر گرتا ہوا",
+    "ex": "The bins in the park were overflowing.",
+    "photo": "public bin with cups and food boxes falling onto the grass"
+   }
+  ],
+  "implied": "A favourite word in complaints to the council after a festival or a holiday.",
+  "colls": [
+   "overflowing bins",
+   "full to overflowing",
+   "an overflowing ashtray",
+   "overflowing with rubbish"
+  ],
+  "pattern": "be overflowing (with + noun); overflowing + noun",
+  "trap": "\"Over-full\" → \"overflowing\".",
+  "ask": "What would you say in a complaint about overflowing bins in your street?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-environmentally-friendly",
+  "word": "environmentally friendly",
+  "ipa": "/ɪnˌvaɪ.rən.men.təl.i ˈfrend.li/",
+  "say": "in-vy-run-men-tuh-lee FREND-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not harmful to nature",
+    "def": "Not harmful to the environment.",
+    "ur": "ماحول دوست",
+    "ex": "Is this washing powder environmentally friendly?",
+    "photo": "woman cycling with vegetables in a basket past green trees"
+   }
+  ],
+  "implied": "Shorter in speech: \"eco-friendly\" or \"green\". People are now suspicious when a big company says it.",
+  "colls": [
+   "environmentally friendly products",
+   "more environmentally friendly",
+   "an environmentally friendly car"
+  ],
+  "pattern": "be environmentally friendly; adverb + adjective, no hyphen",
+  "trap": "\"Environment friendly\" → \"environmentally friendly\".  And keep the \"n\" in the middle of \"environment\" when you write it.",
+  "ask": "What is the most environmentally friendly habit in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-whose-turn-is-it-to-put-the",
+  "word": "Whose turn is it to put the bins out?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "who takes the rubbish out?",
+    "def": "You ask who has to put the rubbish outside this time.",
+    "ur": "کوڑا باہر رکھنے کی باری کس کی ہے؟",
+    "ex": "\"Whose turn is it to put the bins out?\" \"Mine. I did it last week too!\""
+   }
+  ],
+  "implied": "Said by the person who is sure that it isn't their turn.",
+  "colls": [
+   "I did it last time.",
+   "It's yours, I think.",
+   "They come at seven."
+  ],
+  "pattern": "Whose turn is it to + verb?",
+  "trap": "\"Who's turn\" → \"Whose turn\". They sound the same, but only \"whose\" is right.",
+  "ask": "Remind your flatmate that it is their turn, without starting a fight.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-can-this-be-recycled",
+  "word": "Can this be recycled?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "which kind of waste is it?",
+    "def": "You ask if something can go in the recycling.",
+    "ur": "کیا یہ ری سائیکل ہو سکتا ہے؟",
+    "ex": "\"Can this be recycled?\" \"The bottle, yes. The lid, no.\""
+   }
+  ],
+  "implied": "Rules differ from town to town, so asking is normal, even for people who were born there.",
+  "colls": [
+   "Does this go in recycling?",
+   "Do I take the lid off?",
+   "It's the wrong kind of plastic."
+  ],
+  "pattern": "Can this be + past participle?",
+  "trap": "\"Can this recycle?\" → \"Can this be recycled?\"",
+  "ask": "You're in a friend's kitchen abroad with an empty pizza box. What do you ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-just-stick-it-in-the-bin",
+  "word": "Just stick it in the bin.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "throw it in there",
+    "def": "You tell someone to throw something away.",
+    "ur": "بس کوڑے دان میں ڈال دو",
+    "ex": "\"What shall I do with this cup?\" \"Just stick it in the bin.\""
+   }
+  ],
+  "implied": "\"Stick\" means \"put\" in casual British speech: \"Stick it in the fridge\", \"Stick the kettle on\".",
+  "colls": [
+   "Under the sink.",
+   "It's by the door.",
+   "Leave it, I'll do it."
+  ],
+  "pattern": "stick something in/on + place (informal)",
+  "trap": "\"Throw it in dustbin\" is correct but sounds dated → \"Put it in the bin\".",
+  "ask": "A guest is holding an empty can and looking round. Help them.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-they-havent-collected-our-rubbish",
+  "word": "They haven't collected our rubbish.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "collection was missed",
+    "def": "You report that nobody came for your rubbish.",
+    "ur": "ہمارا کوڑا نہیں اٹھایا گیا",
+    "ex": "\"They haven't collected our rubbish.\" \"Was it out by seven? They come early.\""
+   }
+  ],
+  "implied": "Tell the council which street and which bin. Stay calm; the person on the phone doesn't drive the lorry.",
+  "colls": [
+   "It's been two weeks.",
+   "They took next door's.",
+   "When will they come back?"
+  ],
+  "pattern": "They haven't + past participle",
+  "trap": "\"Garbage is not lifted since two weeks\" → \"They haven't collected our rubbish for two weeks\".",
+  "ask": "Phone the council. Your rubbish hasn't been collected for two weeks.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-do-you-want-this-or-can-i",
+  "word": "Do you want this, or can I chuck it?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "may I throw it away?",
+    "def": "You ask before you throw away something that may matter to someone.",
+    "ur": "یہ چاہیے یا پھینک دوں؟",
+    "ex": "\"Do you want this, or can I chuck it?\" \"No! I need that receipt.\""
+   }
+  ],
+  "implied": "Two seconds of asking saves an hour of searching in a bin bag.",
+  "colls": [
+   "Are you keeping this?",
+   "Is this rubbish?",
+   "I might need it."
+  ],
+  "pattern": "Do you want this, or can I + verb?",
+  "trap": "\"This is for throw?\" → \"Can I throw this away?\"",
+  "ask": "You're tidying the living room and find someone's old papers. What do you ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-theres-a-bin-over-there",
+  "word": "There's a bin over there.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "please don't drop litter",
+    "def": "You point out a bin to someone who has dropped or is holding rubbish.",
+    "ur": "وہاں کوڑے دان ہے",
+    "ex": "\"There's a bin over there.\" \"Oh, right, sorry.\""
+   }
+  ],
+  "implied": "With a smile it is help; after someone has dropped a wrapper it is a polite British way to say \"Pick that up\".",
+  "colls": [
+   "I think you dropped this.",
+   "Is there a bin nearby?",
+   "Take it home with you."
+  ],
+  "pattern": "There's a + noun + over there",
+  "trap": "\"Don't throw garbage here!\" may start a fight → \"There's a bin over there\" says it safely.",
+  "ask": "A teenager drops a can in front of you in the park. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-its-better-than-throwing-it-away",
+  "word": "It's better than throwing it away.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "reason for giving or reusing",
+    "def": "You explain why you are giving away or reusing something.",
+    "ur": "پھینکنے سے تو بہتر ہے",
+    "ex": "\"Are you sure I can have it?\" \"Of course. It's better than throwing it away.\""
+   }
+  ],
+  "implied": "It makes a gift easy to accept, because the other person doesn't feel in debt.",
+  "colls": [
+   "It's yours if you want it.",
+   "Somebody might use it.",
+   "It seems a shame to waste it."
+  ],
+  "pattern": "It's better than + -ing",
+  "trap": "\"Better than to throw\" → \"better than throwing it away\".",
+  "ask": "You offer an old but good chair to a new neighbour. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-were-trying-to-cut-down-on-plastic",
+  "word": "We're trying to cut down on plastic.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "we use less plastic now",
+    "def": "You explain that you are using less plastic.",
+    "ur": "ہم پلاسٹک کم استعمال کرنے کی کوشش کر رہے ہیں",
+    "ex": "\"No bag, thanks. We're trying to cut down on plastic.\" \"Good for you.\""
+   }
+  ],
+  "implied": "A friendly reason for refusing a bag or a straw. \"Trying\" keeps it modest, not proud.",
+  "colls": [
+   "No bag, thanks.",
+   "I've brought my own.",
+   "Every little helps."
+  ],
+  "pattern": "try to cut down ON + noun",
+  "trap": "\"We are lessening the plastic\" → \"We're cutting down on plastic\".",
+  "ask": "Refuse a plastic bag at a shop and give a short reason.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-that-goes-in-the-other-one",
+  "word": "That goes in the other one.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "wrong bin",
+    "def": "You tell someone that they are using the wrong bin.",
+    "ur": "یہ دوسرے والے میں جائے گا",
+    "ex": "\"Is this right?\" \"No, that goes in the other one, the green one.\""
+   }
+  ],
+  "implied": "Said lightly to guests. Visitors are expected to get it wrong at first.",
+  "colls": [
+   "Glass goes in the box.",
+   "Which one's paper?",
+   "It's confusing, I know."
+  ],
+  "pattern": "X goes in/on Y (where it belongs)",
+  "trap": "\"It will go to that dustbin\" → \"That goes in the other one\".",
+  "ask": "Explain to a new flatmate which rubbish goes where.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-rubbish-recycling-somebodys-been-through-our-bins",
+  "word": "Somebody's been through our bins.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "rubbish was searched and spread",
+    "def": "You say that a person or animal has searched your rubbish and made a mess.",
+    "ur": "کسی نے ہمارا کوڑا کھنگالا ہے",
+    "ex": "\"Somebody's been through our bins.\" \"It's foxes. They do it every night.\""
+   }
+  ],
+  "implied": "In British cities the guilty one is usually a fox. If it was a person, throw no bank letters away whole.",
+  "colls": [
+   "It's all over the pavement.",
+   "It must be cats.",
+   "We need a lid that shuts."
+  ],
+  "pattern": "go through something (= search it)",
+  "trap": "\"Someone has opened our garbage and scattered\" → \"Somebody's been through our bins\".",
+  "ask": "You find rubbish all over your doorstep in the morning. Tell your neighbour.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

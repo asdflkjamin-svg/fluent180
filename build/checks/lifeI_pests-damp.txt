@@ -1,0 +1,367 @@
+# pest | /pest/ | PEST | B1 | neutral | negative
+= noun | L | unwanted insect or animal | An insect or small animal that damages things or spreads dirt. | کیڑے مکوڑے، نقصان پہنچانے والا جانور | Rats and cockroaches are common pests in old buildings. | brown rat sniffing at rice spilled from a torn bag
+= noun | F | annoying person | A person, often a child, who keeps annoying you. | ناک میں دم کرنے والا | Stop being a pest and let me work. | small boy pulling his busy mother's sleeve at her desk
+i Calling a child "a little pest" is half loving. About an adult who keeps messaging you, it is a real complaint.
+c garden pests; a common pest; a pest problem; a little pest
+p a pest
+t "Insects and rats" together → "pests". Not "pets"! One letter changes a loved cat into a rat.
+a Which pests do people in your area fight in summer?
+l My little brother was a bigger pest than the mice.
+
+# rat | /ræt/ | RAT | A2 | neutral | negative
+= noun | L | big mouse-like animal | An animal like a large mouse with a long bare tail. | بڑا چوہا | A rat ran across the restaurant floor. | large brown rodent on a wet drain cover at night
+= noun | F | disloyal person | A person who betrays others (informal). | غدار، دغاباز | You told her? You rat! | man whispering to a boss while a colleague watches angrily
+i Rats mean dirt and disease, so seeing one is more serious than seeing a mouse. "I smell a rat" means "something here is dishonest".
+c a rat problem; a dead rat; rats in the drains; smell a rat
+p a rat; smell a rat
+t Urdu "chooha" covers both: big = rat, small = mouse (plural "mice", not "mouses").
+a What should a restaurant do if a customer sees a rat?
+l The rat who told the landlord about our cat now has rats in his own kitchen.
+
+# ant | /ænt/ | ANT | A2
+= noun | L | tiny insect that lives in groups | A very small insect that walks in lines and lives in large groups. | چیونٹی | The ants have found the sugar again. | line of tiny black insects carrying crumbs across a white worktop
+i "To have ants in your pants" describes a child who can't sit still.
+c a line of ants; ants in the kitchen; ant powder; an ants' nest
+p an ant
+t It sounds different from "aunt" in Britain: ANT / AHNT. In America many people say them the same.
+a How do you keep ants away from sweet things at home?
+
+# termite | /ˈtɜː.maɪt/ | TUR-myt | B2 | neutral | negative
+= noun | L | insect that eats wood | A small pale insect that eats wood from the inside. | دیمک | Termites had eaten the whole door frame. | wooden beam full of holes with small white insects inside
+i Britain has almost none, so there you must explain: "insects that eat the wood of the house".
+c termite damage; treat the house for termites; eaten by termites; a termite nest
+p termites (usually plural)
+t "White ants" is old Indian English → "termites".
+a How do people protect wood and books from termites in your country?
+
+# fly | /flaɪ/ | FLY | A2
+= noun | L | common insect with two wings | A small black insect that sits on food and rubbish. | مکھی | Cover the food or the flies will get at it. | black winged insect sitting on a slice of cut mango
+= verb | F | go very fast | Of time or a person: to go very quickly. | اڑنا، تیزی سے گزرنا | The summer has flown by. | blurred cyclist racing down a hill with his jacket spread
+i "He wouldn't hurt a fly" means that he is very gentle. "Time flies" is what people say when years pass quickly.
+c a fly on the food; swat a fly; keep the flies off; time flies
+p a fly, two flies; fly – flew – flown
+t "Mosquito" bites you and "fly" sits on food → don't call both "machhar".
+a How do you keep flies off food at a picnic?
+l One fly in the car made the hours fly by for the children.
+
+# wasp | /wɒsp/ | WOSP | B1
+= noun | L | yellow and black stinging insect | A thin yellow and black insect that can sting again and again. | بھڑ، تتیا | Sit still and the wasp will go away. | yellow and black striped insect on the rim of a juice glass
+i British summer picnics always have one. Waving your arms makes it angry.
+c a wasp sting; a wasps' nest; stung by a wasp; chase away a wasp
+p be stung by a wasp
+t A bee is round, hairy and makes honey; a wasp is thin and smooth. "Waps" → WOSP.
+a What do you do when a wasp flies round your food?
+
+# bedbug | /ˈbed.bʌɡ/ | BED-bug | B2 | neutral | negative
+= noun | L | tiny insect that bites in bed | A very small insect that hides in beds and bites people at night. | کھٹمل | We checked the mattress for bedbugs first. | tiny flat brown insect on the white seam of a mattress
+i Travellers fear them, and they come home in your suitcase. The old goodnight rhyme goes "Don't let the bedbugs bite".
+c bedbug bites; check for bedbugs; a hotel with bedbugs; get rid of bedbugs
+p bedbugs (usually plural)
+t "Bed insects" → "bedbugs".
+a You find bedbug bites after one night in a hotel. What do you tell the staff?
+
+# flea | /fliː/ | FLEE | B2
+= noun | L | jumping insect on pets | A very small jumping insect that lives on animals and bites. | پسو | The cat's got fleas, so we've washed everything. | brown dog scratching behind its ear with a back leg
+i Having fleas is embarrassing for an owner but common. A "flea market" sells cheap second-hand things.
+c a flea bite; the dog has fleas; flea treatment; a flea market
+p have fleas
+t It sounds exactly like "flee" (run away).
+a How can you tell that a pet has fleas?
+
+# moth | /mɒθ/ | MOTH ("th" as in "thin") | B2
+= noun | L | night insect that likes light | An insect like a butterfly that flies at night; its young can eat wool. | پتنگا، کپڑوں کا کیڑا | Moths have made holes in my best jumper. | brown winged insect resting on a lit lampshade at night
+i "Like a moth to a flame" describes someone who can't resist something dangerous, just as in Urdu poetry with the parwana.
+c a moth hole; moths in the wardrobe; like a moth to a flame
+p a moth
+t Say "th" with the tongue between the teeth, not "mot" or "moss".
+a How does your family protect woollen clothes in summer?
+
+# lizard | /ˈlɪz.əd/ | LIZ-ud | A2
+= noun | L | small reptile on walls | A small animal with four legs, a long tail and dry skin; some climb walls. | چھپکلی | There's a lizard behind the picture. | small pale reptile with a curling tail on a white wall
+i In South Asian homes it eats insects and frightens cousins. In Britain nobody expects one indoors.
+c a lizard on the wall; scared of lizards; a house lizard
+p a lizard
+t The house kind is more exactly a "gecko" → say "gecko" if someone imagines a huge one.
+a Are you brave about lizards, or do you call someone?
+
+# spider | /ˈspaɪ.də/ | SPY-duh | A2
+= noun | L | eight-legged animal | A small animal with eight legs that makes webs to catch insects. | مکڑی | Can you get the spider out of the bath? | dark long-legged creature in an empty white bathtub
+i Many British people truly scream at them. The kind method is a glass, a piece of card and an open window.
+c a spider's web; a huge spider; scared of spiders; a poisonous spider
+p a spider
+t A spider isn't an insect in science, but in casual talk nobody will correct you.
+a What do you do when you find a spider indoors?
+
+# cobweb | /ˈkɒb.web/ | KOB-web | B2
+= noun | L | old dusty spider's web | A dusty spider's web found in a room that isn't cleaned often. | جالا | There are cobwebs in every corner. | dusty grey threads hanging in the corner of an old ceiling
+i Visible cobwebs say "nobody cleans here". "Blow away the cobwebs" means to go out for fresh air and feel awake.
+c covered in cobwebs; brush away the cobwebs; dust and cobwebs; blow away the cobwebs
+p cobwebs (usually plural)
+t "Spider net" → "cobweb" indoors, "spider's web" for a fresh one outside.
+a Where in your home do cobwebs appear first?
+
+# infestation | /ˌɪn.fesˈteɪ.ʃən/ | in-fes-TAY-shun | C1 | formal | negative
+= noun | L | large number of pests | A large number of insects or animals causing trouble in a place. | کیڑوں یا چوہوں کی بھرمار | The kitchen was closed because of a rat infestation. | dozens of small brown insects running across a dirty kitchen floor
+i A strong official word. Use it in an email to a landlord and he will act faster than if you write "some insects".
+c a cockroach infestation; a serious infestation; deal with an infestation
+p an infestation of + noun; be infested with + noun
+t "The kitchen is full with cockroach" → "The kitchen's full of cockroaches" (speech) or "infested with cockroaches" (writing).
+a Write the first sentence of an email about an infestation in your flat.
+
+# swarm | /swɔːm/ | SWORM | C1
+= noun | L | large moving group of insects | A large group of insects flying or moving together. | جھنڈ، غول | A swarm of bees settled on the balcony. | thick cloud of bees round a tree branch in sunlight
+= verb | F | move in a crowd | Of people: to move somewhere in large numbers. | ٹوٹ پڑنا، امڈ آنا | Shoppers swarmed into the store at nine. | crowd of excited shoppers rushing through open shop doors
+i Used of people it makes a crowd sound like insects, so it isn't flattering.
+c a swarm of bees; a swarm of mosquitoes; swarm around; swarm into a shop
+p a swarm of + insects; swarm + around/into; be swarming with
+t It rhymes with "storm", not with "arm".
+a When do places in your city swarm with people?
+l A swarm of wasps came out, and the guests swarmed back indoors.
+
+# mousetrap | /ˈmaʊs.træp/ | MOWSS-trap | B2
+= noun | L | device for catching mice | A small device that catches a mouse, usually with food inside. | چوہے دان | We put a mousetrap behind the fridge. | small wooden spring device with a cube of cheese on it
+i Some people buy "humane" ones that catch the mouse alive so that they can free it far away.
+c set a mousetrap; put down a mousetrap; a humane mousetrap
+p set a mousetrap
+t "Rat catcher" is a person → the device is a "mousetrap" or "rat trap".
+a Would you use a trap, poison or a cat? Why?
+
+# poison | /ˈpɔɪ.zən/ | POY-zun | B1 | neutral | negative
+= noun | L | substance that kills or harms | A substance that can kill or make people or animals very ill if they eat it. | زہر | Don't put rat poison where the kids can reach it. | gloved hand placing small blue blocks behind a kitchen cupboard
+= verb | F | spoil a relationship | To have a very bad effect on something. | زہر گھولنا، خراب کرنا | Jealousy poisoned their friendship. | two women sitting apart at a table, avoiding each other's eyes
+i If someone swallows it, call an emergency number at once and keep the packet to show the doctor.
+c rat poison; put down poison; a deadly poison; poison the atmosphere
+p a poison; poison somebody/something
+t The adjective is "poisonous": "a poison plant" → "a poisonous plant".
+a Where should dangerous chemicals be kept in a home with children?
+l He put down poison for the rats, but it was gossip that poisoned the building.
+
+# spray | /spreɪ/ | SPRAY | B1
+= verb | L | cover with tiny drops | To send out liquid in very small drops. | سپرے کرنا، چھڑکنا | They sprayed the whole street against mosquitoes. | masked worker walking down a lane blowing white mist at dusk
+= noun | L | liquid from a can | Liquid in a can that comes out in tiny drops. | سپرے | Have we got any fly spray? | hand pressing the top of a metal can near a window
+i Open the windows afterwards and cover food first. British people ask for "fly spray" for all insects.
+c spray the room; fly spray; mosquito spray; spray it on your arms; a can of spray
+p spray something (with/on something)
+t "Do the spray" → "Spray the room".
+a How does your city or family deal with mosquitoes?
+l We sprayed the kitchen until the spray ran out.
+
+# swat | /swɒt/ | SWOT | C1
+= verb | L | hit an insect | To hit an insect with something flat in order to kill it. | مکھی یا مچھر کو مارنا | He swatted the fly with a newspaper. | man with a rolled newspaper raised above a fly on a table
+i A small, funny word: it suggests more missing than hitting.
+c swat a fly; swat at a mosquito; a fly swatter; swat it away
+p swat something; swat AT something (try to hit)
+t "Beat the mosquito" → "swat" or "kill the mosquito". It rhymes with "hot", not "cat".
+a Are you good at swatting mosquitoes, or do you use something else?
+
+# pest control | /ˈpest kənˌtrəʊl/ | PEST kun-trohl | B2
+= noun | L | service that removes pests | A company or service that kills or removes insects and rats. | کیڑے مار سروس | We had to call pest control twice. | masked worker with a tank on his back spraying a skirting board
+i Neighbours in one building must treat all flats together; otherwise the cockroaches just move next door and return.
+c call pest control; a pest control company; a visit from pest control
+p call pest control (no "the")
+t "Fumigation wallas" → "pest control". "Call a pest control" → "call pest control".
+a Your building has cockroaches. Convince your neighbours to pay for pest control together.
+
+# droppings | /ˈdrɒp.ɪŋz/ | DROP-ingz | C1
+= noun | L | waste left by mice or birds | The small solid waste left by mice, rats or birds. | چوہوں یا پرندوں کی بیٹ، مینگنیاں | I found mouse droppings under the sink. | tiny dark pellets on a cupboard shelf beside a torn packet
+i The polite word, good for a landlord or a hotel. It is the first sign of mice, before you ever see one.
+c mouse droppings; bird droppings; find droppings; clean up droppings
+p droppings (always plural)
+t "Mouse potty" → "mouse droppings".
+a What signs tell you that there are mice in a house?
+
+# gnaw | /nɔː/ | NAW | C1
+= verb | L | bite again and again | To keep biting something hard so that it slowly wears away. | کترنا | Mice had gnawed through the wire. | small rodent biting the plastic cover of a cable
+= verb | F | keep worrying | To worry you all the time. | اندر ہی اندر کھائے جانا | The question gnawed at him for years. | man lying awake at night staring at the ceiling
+i Rats gnaw to keep their teeth short, so no plastic box really stops them.
+c gnaw through a cable; gnaw a bone; gnaw at someone; a gnawing doubt
+p gnaw (through/at) something
+t The "g" is silent: "gnaw" sounds like "nor" in Britain.
+a What worry has gnawed at you, and how did you get rid of it?
+l While mice gnawed the floorboards, guilt gnawed at the owner.
+
+# mosquito net | /məˈskiː.təʊ ˌnet/ | muh-SKEE-toh net | B1
+= noun | L | net over a bed | A fine net that hangs over a bed to keep mosquitoes out. | مچھر دانی | We slept under a mosquito net on the roof. | white fine mesh hanging over a rope bed on a rooftop
+i To a tourist it looks romantic; to a doctor it is protection from malaria and dengue.
+c sleep under a mosquito net; hang a mosquito net; a hole in the mosquito net
+p under a mosquito net
+t "Mosquito door" or "jali" → "mosquito screen" on a window, "mosquito net" over a bed.
+a Have you ever slept under a mosquito net? Where?
+
+# mould | /məʊld/ | MOHLD | B2
+= noun | L | furry growth on damp things | A black, green or white growth that appears on old food or damp walls. | پھپھوندی | There's black mould all over the bathroom ceiling. | black spots spreading over the corner of a white bathroom ceiling
+i A health matter in British rented homes, and landlords and tenants argue about who caused it. Americans spell it "mold".
+c black mould; mould on the wall; scrub off the mould; a patch of mould
+p mould (uncountable) on + noun
+t "Fungus on wall" → "mould on the wall". In daily English "fungus" is for feet and forests.
+a Which rooms get mould, and how can you stop it?
+f mouldy = adjective = The shoes at the back had gone mouldy.
+
+# mildew | /ˈmɪl.djuː/ | MIL-dyoo | C1
+= noun | L | thin white mould on cloth | A thin white or grey mould that grows on cloth, leather or plants in damp places. | کپڑوں پر لگنے والی سفید پھپھوندی | My leather jacket came out covered in mildew. | brown leather jacket with pale powdery spots hanging in a cupboard
+i Monsoon does it to shoes and bags. It is lighter than mould and usually wipes off.
+c smell of mildew; covered in mildew; wipe off the mildew
+p mildew (uncountable)
+t "Fungus came on my shoes" → "My shoes have got mildew on them".
+a How do you store leather things in the monsoon?
+
+# condensation | /ˌkɒn.denˈseɪ.ʃən/ | kon-den-SAY-shun | B2
+= noun | L | water drops on cold glass | Small drops of water that form when warm, wet air touches something cold. | ٹھنڈے شیشے پر جمنے والی نمی | Every morning there's condensation on the windows. | bedroom window covered in small water drops at sunrise
+i Landlords love this word because it blames your breathing and cooking, not their walls.
+c condensation on the windows; wipe off the condensation; stop condensation; condensation runs down the glass
+p condensation (uncountable) on + noun
+t "Moisture has come on the glass" → "There's condensation on the glass".
+a What makes condensation worse in a small flat?
+
+# musty | /ˈmʌs.ti/ | MUS-tee | B2 | neutral | negative
+= adjective | L | smelling old and damp | Having an old, damp smell because of no fresh air. | سیلن کی بو والا، باسی | The spare room smells musty. | sunlight entering a closed old room full of covered furniture
+i Used of cupboards, basements and old books. For books some people love it.
+c a musty smell; smell musty; a musty old cupboard; musty clothes
+p smell musty; musty + noun
+t "Smell of closed room" → "a musty smell". For food say "stale".
+a Which place from your childhood smelled musty?
+
+# rot | /rɒt/ | ROT | B2 | neutral | negative
+= verb | L | slowly go bad | To slowly become soft and break down because of damp or age. | گلنا، سڑنا | The window frames are rotting. | soft crumbling wooden window frame with peeling paint and green growth
+= noun | L | damage to wood | The damage that happens when wood rots. | لکڑی کا گلاؤ | There's rot in the floorboards. | hand pushing a screwdriver easily into soft dark floor wood
+i "Stop the rot" means to stop a situation from getting worse, in a team or a company.
+c rot away; rotting wood; dry rot; stop the rot
+p something rots (away)
+t "The wood got rotten" is right for the result → for the process: "The wood is rotting".
+a What rots quickly in your climate?
+l Paint it now, before the wood rots and the rot spreads.
+
+# flake off | /ˌfleɪk ˈɒf/ | flayk OFF | C1
+= verb | L | come off in thin pieces | Of paint or skin: to come off in small thin pieces. | پپڑی بن کر اترنا | The paint's flaking off by the window. | white wall with curling pieces of paint and bare plaster underneath
+i Painting over it hides the damp for one season only; then it all flakes off again.
+c paint flaking off; plaster flaking off; flake off in bits
+p something flakes off
+t "The paint is falling" → "The paint's flaking off".
+a What would you do before painting a wall that is flaking?
+
+# rising damp | /ˌraɪ.zɪŋ ˈdæmp/ | ry-zing DAMP | C1
+= noun | L | wet coming up a wall | Water that moves up from the ground into the walls of a building. | سیم، زمین سے دیواروں میں چڑھنے والی نمی | It's rising damp, so painting won't help. | brown tide mark along the bottom of an old plaster wall
+i These two words frighten house buyers in Britain, because the cure is slow and expensive. Check behind the furniture.
+c a rising damp problem; treat rising damp; signs of rising damp
+p rising damp (uncountable, noun)
+t "Seepage from floor" → "rising damp". Here "damp" is a noun: "There's damp in the wall".
+a How would you check an old house for damp before renting it?
+
+# patch | /pætʃ/ | PACH | B1
+= noun | L | area different from the rest | A small area that looks different from what is round it. | دھبہ، ٹکڑا | There's a damp patch above the bed. | dark round wet mark on a white bedroom ceiling
+= noun | F | difficult period | A difficult time in someone's life (a "bad" or "rough patch"). | برا وقت، مشکل دور | They're going through a rough patch. | couple sitting silently at opposite ends of a sofa
+i "A rough patch" is a tactful way to speak of someone's marriage or money trouble.
+c a damp patch; a wet patch; a patch of mould; a bald patch; a rough patch
+p a patch of + noun; go through a rough patch
+t "A water spot is there" → "There's a damp patch".
+a How do you help a friend who is going through a rough patch?
+l The damp patch over the bed appeared during a rough patch in their marriage.
+
+# dehumidifier | /ˌdiː.hjuːˈmɪd.ɪ.faɪ.ə/ | dee-hyoo-MID-i-fy-uh | C1
+= noun | L | machine that dries the air | A machine that takes water out of the air in a room. | ہوا سے نمی نکالنے والی مشین | The dehumidifier pulls out two litres a day. | white machine with a full water container beside a drying rack
+i Popular in British flats where laundry dries indoors. People are proudly disgusted by how much water it collects.
+c run a dehumidifier; empty the dehumidifier; buy a dehumidifier
+p a dehumidifier
+t A "humidifier" does the opposite: it adds water to dry air. Don't buy the wrong one.
+a Would a dehumidifier or a humidifier be more useful in your city, and when?
+o humidifier
+
+# keep out | /ˌkiːp ˈaʊt/ | keep OWT | B1
+= verb | L | stop from entering | To stop something or someone from coming in. | اندر نہ آنے دینا | This mesh keeps out the mosquitoes. | fine metal screen on an open window with insects outside
+i On a gate, "Keep out" is an order to strangers. "Keep out of it" tells someone not to join an argument.
+c keep out the cold; keep the flies out; keep out the damp; keep out of it
+p keep something out; keep out (of something)
+t "Stop the mosquitoes to come" → "Keep the mosquitoes out" or "stop the mosquitoes (from) coming in".
+a How do you keep out dust, insects and heat at home?
+o let in
+
+# breeding ground | /ˈbriː.dɪŋ ˌɡraʊnd/ | BREE-ding grownd | C1
+= noun | L | place where insects multiply | A place where insects or animals produce their young. | افزائش کی جگہ | An uncovered water tank is a breeding ground for mosquitoes. | open plastic tub of still green water with insects above it
+= noun | F | place where something bad grows | A situation in which something bad can easily develop. | برائی پنپنے کی جگہ | Boredom is a breeding ground for trouble. | group of idle teenagers sitting on a wall beside an empty lot
+i Common in health messages about dengue, and in essays about crime, so it is a useful phrase for IELTS writing.
+c a breeding ground for mosquitoes; a perfect breeding ground; a breeding ground for crime
+p a breeding ground FOR + noun
+t "Mosquitoes are born there" → "Mosquitoes breed there" or "It's a breeding ground for mosquitoes".
+a What are the breeding grounds for mosquitoes in your area?
+l The flooded lot was a breeding ground for mosquitoes, and the anger about it a breeding ground for protest.
+
+# I think we've got mice. | | | B1
+= phrase | L | signs of mice at home | You tell others that you suspect there are mice in the home. | لگتا ہے گھر میں چوہے ہیں | "I think we've got mice." "Oh no. Have you seen one?"
+i "We've got" is how English reports any pest: "We've got ants." It is not a statement of ownership.
+c I heard something in the wall.; I found droppings.; We'd better get a trap.
+p We've got + plural pest
+t "Rats are there in my house" → "We've got rats".
+a You hear noises in the kitchen at night. Tell your flatmate what you suspect.
+
+# There's something crawling on you! | | | B1
+= phrase | L | insect on your clothes | You warn someone that an insect is walking on them. | آپ پر کوئی کیڑا چل رہا ہے! | "Don't move. There's something crawling on you!" "Where? Get it off!"
+i Say "Don't move" first, calmly. Shouting "Spider!" helps nobody.
+c Don't move.; Get it off me!; It's gone now.
+p There's something + -ing
+t "One insect is on you walking" → "There's something crawling on you".
+a You see a wasp on a friend's collar. What do you say and do?
+
+# I've been bitten to death. | | | B2 | informal | negative
+= phrase | F | many mosquito bites | You complain, with exaggeration, that insects have bitten you a lot. | مچھروں نے کاٹ کاٹ کر برا حال کر دیا | "How was the camping?" "Great, but I've been bitten to death."
+i A joke, not a tragedy. "I've been eaten alive" says the same.
+c I've been eaten alive.; They love my blood.; Don't scratch it.
+p be bitten (passive)
+t "Mosquitoes have cut me" → "I've been bitten by mosquitoes". Urdu "kaatna" is "bite" here.
+a Describe a night with mosquitoes.
+
+# They're harmless. | | | B1
+= phrase | L | these won't hurt you | You calm someone by saying an animal or insect isn't dangerous. | یہ کچھ نہیں کہتے | "There's a lizard in the shower!" "Don't worry, they're harmless."
+i Meant kindly, but the frightened person rarely feels better. Offer to remove it too.
+c It won't hurt you.; It's more scared than you are.; Just leave it alone.
+p be harmless
+t "They say nothing" (from "kuch nahi kehte") → "They're harmless" or "They won't hurt you".
+a A foreign guest is afraid of the lizard on your wall. Calm them down.
+
+# Can you get it out without killing it? | | | B1
+= phrase | L | please remove it alive | You ask someone to take an insect outside alive. | اسے مارے بغیر باہر نکال سکتے ہو؟ | "Can you get it out without killing it?" "Pass me that glass."
+i Many people feel sorry for spiders and bees, so this request is common and not strange.
+c Use a glass.; Put it outside.; Open the window for it.
+p without + -ing
+t "Without to kill it" → "without killing it".
+a There's a bee in the living room. Ask your brother for help.
+
+# The whole flat smells of damp. | | | B1 | neutral | negative
+= phrase | L | wet smell everywhere | You complain about a wet, old smell in a home. | پورے فلیٹ میں سیلن کی بو ہے | "Would you take the place?" "No, the whole flat smells of damp."
+i A serious warning at a viewing. If you smell fresh paint and air freshener together, ask what they are hiding.
+c You can smell it at the door.; It's not good for your chest.; Have they just painted?
+p smell OF + noun
+t "It is giving smell of seelan" → "It smells of damp".
+a You're viewing a flat that smells of damp. What do you ask the agent?
+
+# It keeps coming back. | | | B1 | neutral | negative
+= phrase | L | problem returns every time | You say that a problem returns though you have dealt with it. | یہ بار بار واپس آ جاتی ہے | "Did you clean the mould?" "Twice. It keeps coming back."
+i It tells a landlord that cleaning isn't the answer and the cause must be found.
+c We've tried everything.; It needs treating properly.; What's causing it?
+p keep + -ing
+t "Again and again it is coming" → "It keeps coming back".
+a Tell your landlord about a problem that keeps coming back.
+
+# It's making my chest worse. | | | B2 | neutral | negative
+= phrase | L | the damp affects my breathing | You explain that damp or mould is harming your health. | اس سے میری سانس کی تکلیف بڑھ رہی ہے | "Is the mould a problem?" "Yes, it's making my chest worse."
+i "Chest" is the everyday British way to talk about breathing trouble. Health is the strongest reason you can give a landlord.
+c I've got asthma.; I'm coughing all night.; My doctor's concerned.
+p make + noun + comparative adjective
+t "My chest is increasing by it" → "It's making my chest worse".
+a Explain to a landlord, politely but firmly, why the mould must be dealt with this week.
+
+# When was it last treated? | | | B2
+= phrase | L | asking about past pest work | You ask when a place was last sprayed or protected against insects or damp. | یہاں آخری بار سپرے کب ہوا تھا؟ | "When was it last treated?" "About two years ago, for termites."
+i A smart question before you rent or buy. "Treated" covers insects, damp and wood.
+c Has it been treated for termites?; Is there a certificate?; How long does it last?
+p When was + noun + last + past participle?
+t "Last time when it was sprayed?" → "When was it last sprayed?"
+a You are viewing an old house. Ask three questions about insects and damp.
+
+# Keep the lid on so nothing gets in. | | | A2
+= phrase | L | cover the food | You ask someone to close a container to protect food from insects. | ڈھکن بند رکھو تاکہ کوئی کیڑا نہ جائے | "Keep the lid on so nothing gets in." "OK, I'll put it in the fridge."
+i "So" plus a reason turns an order into sensible advice, useful with children and guests.
+c Put it in a tin.; Don't leave it out.; Wipe up the crumbs.
+p keep + something + on; so (that) + clause
+t "Close the cover so that insects should not come" → "Keep the lid on so nothing gets in".
+a Tell a new flatmate how to keep ants and cockroaches out of the kitchen.
+

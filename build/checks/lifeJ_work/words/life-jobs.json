@@ -135,37 +135,43 @@
   "link": ""
  },
  {
-  "id": "lf-jobs-what-do-you-do",
-  "word": "what do you do",
-  "ipa": "/wɒt də jə ˈduː/",
-  "say": "wot duh yuh DOO",
-  "level": "A2",
-  "register": "informal",
+  "id": "lf-jobs-earn-a-living",
+  "word": "earn a living",
+  "ipa": "/ˌɜːn ə ˈlɪv.ɪŋ/",
+  "say": "urn uh LIV-ing",
+  "level": "B1",
+  "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "expression",
     "kind": "literal",
-    "gloss": "what is your job?",
-    "def": "The normal way to ask about someone's job.",
-    "ur": "آپ کیا کام کرتے ہیں؟",
-    "ex": "So what do you do when you're not at weddings?",
-    "photo": "two strangers chatting with cups of tea at a party"
+    "gloss": "get money to live on",
+    "def": "To make enough money for food, rent and the other things you need.",
+    "ur": "روزی کمانا",
+    "ex": "It's hard to earn a living as an artist.",
+    "photo": "street painter selling small pictures beside a busy pavement"
    }
   ],
-  "implied": "Not \"what are you doing now?\" but \"what is your job?\". In Britain wait a few minutes before you ask it, and never follow it with \"How much do you earn?\".",
+  "implied": "It sounds honest and hard-working. \"Everyone has to earn a living\" is said to excuse a job you do not love, or a pushy salesman.",
   "colls": [
-   "What do you do for a living?",
-   "What does your husband do?",
-   "What do you do for work?"
+   "earn a living",
+   "earn a living from farming",
+   "make a living",
+   "scrape a living",
+   "do something for a living"
   ],
-  "pattern": "What do/does + person + do (for a living)?",
-  "trap": "Answering \"I am eating\" is the classic mix-up. Answer \"I'm a…\" or \"I work in…\". \"What are you doing nowadays?\" is a different question: what is new?",
-  "ask": "So, what do you do? Answer in two natural sentences.",
+  "pattern": "earn a living AS a + job; earn a living FROM/BY + -ing",
+  "trap": "\"He earns his bread and butter by driving\" → \"He earns his living by driving\". \"Earn\" is said URN; the \"ear\" is not heard.",
+  "ask": "What is the hardest way to earn a living that you have seen?",
   "syn": [
    {
-    "w": "What line of work are you in?",
-    "diff": "older and more careful, between adults who have just met"
+    "w": "make a living",
+    "diff": "the same, a little more informal"
+   },
+   {
+    "w": "get by",
+    "diff": "have just enough money"
    }
   ],
   "opp": [],
@@ -567,42 +573,38 @@
   "link": ""
  },
  {
-  "id": "lf-jobs-cashier",
-  "word": "cashier",
-  "ipa": "/kæˈʃɪə/",
-  "say": "ka-SHEER",
-  "level": "A2",
+  "id": "lf-jobs-interpreter",
+  "word": "interpreter",
+  "ipa": "/ɪnˈtɜː.prɪ.tə/",
+  "say": "in-TUR-pri-tuh",
+  "level": "B2",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "noun",
     "kind": "literal",
-    "gloss": "person who takes your money",
-    "def": "A person who takes and pays out money in a shop, bank or restaurant.",
-    "ur": "کیشیئر، خزانچی",
-    "ex": "The cashier gave me back too much change.",
-    "photo": "supermarket worker scanning vegetables at a till for a customer"
+    "gloss": "person who translates speech",
+    "def": "A person who changes what someone says into another language while they are talking.",
+    "ur": "ترجمان",
+    "ex": "The hospital can arrange an Urdu interpreter for you.",
+    "photo": "woman sitting between a doctor and a patient, speaking to both"
    }
   ],
-  "implied": "In a British supermarket most people say \"the person on the till\". \"Cashier number four, please\" is a famous recorded queue voice.",
+  "implied": "In hospitals, courts and police stations abroad you have a right to ask for one, and it is usually free. It is no shame, even if your English is good.",
   "colls": [
-   "a bank cashier",
-   "the cashier at the till",
-   "pay the cashier",
-   "work as a cashier"
+   "an Urdu interpreter",
+   "ask for an interpreter",
+   "a court interpreter",
+   "speak through an interpreter"
   ],
-  "pattern": "a cashier AT/IN + place",
-  "trap": "Stress the end: ka-SHEER. \"Give the bill on the counter to the cashier\" → \"Pay at the till\".",
-  "ask": "Do you prefer a cashier or a self-checkout? Why?",
+  "pattern": "an interpreter; speak THROUGH an interpreter",
+  "trap": "An interpreter SPEAKS and a translator WRITES: \"I need a translator in the court\" → \"an interpreter\".",
+  "ask": "Have you ever interpreted for a relative? What was difficult?",
   "syn": [
    {
-    "w": "teller",
-    "diff": "American word in a bank"
-   },
-   {
-    "w": "checkout assistant",
-    "diff": "British supermarket word"
+    "w": "translator",
+    "diff": "changes written texts from one language to another"
    }
   ],
   "opp": [],
@@ -904,55 +906,46 @@
   "link": ""
  },
  {
-  "id": "lf-jobs-pilot",
-  "word": "pilot",
-  "ipa": "/ˈpaɪ.lət/",
-  "say": "PY-lut",
-  "level": "A2",
+  "id": "lf-jobs-surgeon",
+  "word": "surgeon",
+  "ipa": "/ˈsɜː.dʒən/",
+  "say": "SUR-jun",
+  "level": "B1",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "noun",
     "kind": "literal",
-    "gloss": "person who flies a plane",
-    "def": "A person who flies an aircraft.",
-    "ur": "پائلٹ، ہوا باز",
-    "ex": "The pilot let the children look inside the cockpit.",
-    "photo": "pilot in uniform walking across the airfield towards a parked jet"
-   },
-   {
-    "pos": "noun",
-    "kind": "figurative",
-    "gloss": "test version of something",
-    "def": "A small trial of a plan, or a first TV episode, made to see if it works.",
-    "ur": "آزمائشی پروگرام",
-    "ex": "They ran a pilot in two schools before changing the exam."
+    "gloss": "doctor who does operations",
+    "def": "A doctor who cuts the body open to repair or remove something.",
+    "ur": "سرجن",
+    "ex": "The surgeon said the operation went well.",
+    "photo": "team in green gowns and masks working under bright operating lights"
    }
   ],
-  "implied": "Still one of the most glamorous answers to \"What do you do?\". Passengers mostly call the person in charge \"the captain\".",
+  "implied": "In Britain surgeons are called Mr, Mrs, Miss or Ms and not Dr, an old custom that surprises every foreign patient.",
   "colls": [
-   "an airline pilot",
-   "a fighter pilot",
-   "train as a pilot",
-   "a pilot scheme",
-   "a pilot episode"
+   "a heart surgeon",
+   "a plastic surgeon",
+   "the surgeon operated on him",
+   "train as a surgeon"
   ],
-  "pattern": "a pilot; a pilot + scheme/study/episode",
-  "trap": "The verb is \"fly\", not \"drive\" or \"run\": \"He runs planes\" → \"He flies planes\".",
-  "ask": "Would you trust a plane with no pilot?",
+  "pattern": "a surgeon; operate ON somebody",
+  "trap": "A \"surgery\" in Britain is also the family doctor's office. \"The surgeon operated my father\" → \"operated ON my father\".",
+  "ask": "Would you be calm enough to be a surgeon?",
   "syn": [
    {
-    "w": "captain",
-    "diff": "the senior pilot on a flight"
+    "w": "doctor",
+    "diff": "general word"
    },
    {
-    "w": "co-pilot",
-    "diff": "the second pilot"
+    "w": "GP",
+    "diff": "British family doctor"
    }
   ],
   "opp": [],
-  "link": "The pilot flew home to star in the pilot of a TV show."
+  "link": ""
  },
  {
   "id": "lf-jobs-trainee",
@@ -999,42 +992,38 @@
   "link": ""
  },
  {
-  "id": "lf-jobs-train",
-  "word": "train",
-  "ipa": "/treɪn/",
-  "say": "TRAYN",
-  "level": "A2",
+  "id": "lf-jobs-job-satisfaction",
+  "word": "job satisfaction",
+  "ipa": "/ˈdʒɒb sæt.ɪsˌfæk.ʃən/",
+  "say": "JOB sat-is-fak-shun",
+  "level": "B2",
   "register": "neutral",
-  "tone": "neutral",
+  "tone": "positive",
   "senses": [
    {
-    "pos": "verb",
+    "pos": "noun",
     "kind": "literal",
-    "gloss": "learn or teach a job",
-    "def": "To learn the skills for a job, or to teach them to someone.",
-    "ur": "تربیت لینا یا دینا",
-    "ex": "She trained as a nurse in Multan.",
-    "photo": "nursing students practising bandages on each other in a bright classroom"
+    "gloss": "pleasure from your work",
+    "def": "The good feeling you get from doing your job.",
+    "ur": "کام سے ملنے والا اطمینان",
+    "ex": "I earn less now, but the job satisfaction is huge.",
+    "photo": "baker smiling proudly at a tray of golden loaves"
    }
   ],
-  "implied": "\"I trained as a…\" often hints that the person does something else now.",
+  "implied": "People mention it when they have chosen a happy job over a rich one, so it often comes after \"but\".",
   "colls": [
-   "train as a nurse",
-   "train to be a pilot",
-   "train new staff",
-   "fully trained"
+   "get job satisfaction",
+   "a lot of job satisfaction",
+   "low job satisfaction",
+   "no job satisfaction"
   ],
-  "pattern": "train AS a + job; train TO BE a + job; train somebody TO do",
-  "trap": "\"I have done training of electrician\" → \"I trained as an electrician\".",
-  "ask": "What would you train as if money and time were no problem?",
+  "pattern": "get job satisfaction FROM + work (no \"a\")",
+  "trap": "\"I am satisfy from my job\" → \"I'm satisfied WITH my job\" or \"I get a lot of job satisfaction\".",
+  "ask": "Which matters more to you: pay or job satisfaction?",
   "syn": [
    {
-    "w": "study",
-    "diff": "learn from books at college"
-   },
-   {
-    "w": "qualify",
-    "diff": "finish training and get the certificate"
+    "w": "fulfilment",
+    "diff": "deeper: your life feels meaningful"
    }
   ],
   "opp": [],
@@ -1094,56 +1083,42 @@
   "link": "She qualified as a teacher, so now she qualifies for a cheap flat near the school."
  },
  {
-  "id": "lf-jobs-manual",
-  "word": "manual",
-  "ipa": "/ˈmæn.ju.əl/",
-  "say": "MAN-yoo-ul",
+  "id": "lf-jobs-physical-work",
+  "word": "physical work",
+  "ipa": "/ˈfɪz.ɪ.kəl wɜːk/",
+  "say": "FIZ-i-kul wurk",
   "level": "B1",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
-    "pos": "adjective",
-    "kind": "literal",
-    "gloss": "done with the hands",
-    "def": "Done with your hands or physical strength.",
-    "ur": "جسمانی، ہاتھ کا",
-    "ex": "He did manual work until his back gave up.",
-    "photo": "workers with shovels digging a trench beside a road in the sun"
-   },
-   {
     "pos": "noun",
     "kind": "literal",
-    "gloss": "book of instructions",
-    "def": "A book that explains how to use a machine.",
-    "ur": "رہنما کتاب، ہدایت نامہ",
-    "ex": "It's all in the manual, if anyone ever reads it.",
-    "photo": "person sitting on the floor reading a thick booklet beside a machine"
+    "gloss": "work done with the body",
+    "def": "Work that uses your body and strength more than your mind.",
+    "ur": "جسمانی کام، محنت مشقت",
+    "ex": "He did physical work until his back gave up.",
+    "photo": "workers with shovels digging a trench beside a road in the sun"
    }
   ],
-  "implied": "\"Manual worker\" is neutral. Calling someone \"just a labourer\" is not: the word \"just\" is the insult.",
+  "implied": "Neutral and respectful. \"He's just a labourer\" is not: the word \"just\" is the insult.",
   "colls": [
-   "manual work",
-   "manual labour",
-   "a manual worker",
-   "read the manual",
-   "an instruction manual"
+   "hard physical work",
+   "do physical work",
+   "used to physical work",
+   "heavy physical work"
   ],
-  "pattern": "manual + work/labour/job",
-  "trap": "\"Labour\" as a word for one person is wrong: \"I called two labours\" → \"I hired two workers\" or \"two labourers\".",
-  "ask": "Have you ever done manual work? How did you feel at the end of the day?",
+  "pattern": "do physical work (no \"a\", no plural)",
+  "trap": "\"I called two labours\" → \"I hired two workers\" or \"two labourers\". \"Labour\" is the work, not a person.",
+  "ask": "Have you ever done hard physical work? How did you feel at the end of the day?",
   "syn": [
    {
-    "w": "physical",
-    "diff": "wider: needs the body"
-   },
-   {
-    "w": "blue-collar",
-    "diff": "describes the class of job, more common in America"
+    "w": "manual work",
+    "diff": "the same idea, more official: done with the hands"
    }
   ],
   "opp": [
-   "office-based"
+   "office work"
   ],
   "link": ""
  },
@@ -1449,30 +1424,30 @@
   "link": ""
  },
  {
-  "id": "lf-jobs-how-did-you-get-into-that",
-  "word": "How did you get into that?",
-  "level": "B1",
+  "id": "lf-jobs-do-you-enjoy-your-job",
+  "word": "Do you enjoy your job?",
+  "level": "A2",
   "register": "neutral",
   "tone": "neutral",
   "senses": [
    {
     "pos": "phrase",
-    "kind": "figurative",
-    "gloss": "ask how someone started",
-    "def": "You ask how someone came to do their job or hobby.",
-    "ur": "آپ اس کام میں کیسے آئے؟",
-    "ex": "\"I restore old clocks.\" \"Really? How did you get into that?\""
+    "kind": "literal",
+    "gloss": "ask if someone likes their work",
+    "def": "You ask someone whether their work makes them happy.",
+    "ur": "کیا آپ کو اپنا کام پسند ہے؟",
+    "ex": "\"Do you enjoy your job?\" \"Most days, yeah. The people are great.\""
    }
   ],
-  "implied": "Warm and curious. It invites a story, so be ready to listen for two minutes.",
+  "implied": "A kind follow-up question. \"The people are great\" is a common polite answer that may mean the work itself is not.",
   "colls": [
-   "How long have you been doing that?",
-   "What made you choose it?",
-   "I sort of fell into it."
+   "Is it interesting work?",
+   "What's the best part?",
+   "Would you recommend it?"
   ],
-  "pattern": "get into + job/hobby",
-  "trap": "\"How did you come in this field?\" → \"How did you get into that?\".",
-  "ask": "How did you get into the work or subject you are in now?",
+  "pattern": "enjoy + noun; enjoy + -ing",
+  "trap": "\"Do you enjoy?\" is not complete: \"enjoy\" needs an object → \"Do you enjoy IT?\" or \"Do you enjoy your job?\".",
+  "ask": "Do you enjoy what you do? Give one good side and one bad side.",
   "syn": [],
   "opp": [],
   "link": ""

@@ -59,7 +59,7 @@ s painter = may be an artist too; interior designer = plans how rooms look
 i In Britain paying a gardener is normal for older people, but "I'm a keen gardener" means it is your hobby.
 c a keen gardener; hire a gardener; a landscape gardener; the gardener comes on Fridays
 p a gardener; a keen gardener
-t "Mali" is not known abroad. Say it in two and a half beats, GAH-dun-uh, not "gar-dee-ner".
+t "Mali" is not known abroad. say three light beats, GAH-dun-uh, not "gar-dee-ner".
 a If you had a gardener for a day, what would you ask for?
 s landscaper = designs and builds gardens
 
@@ -109,14 +109,14 @@ t "Visiting charges" is South Asian → "call-out charge" or "call-out fee".
 a Is it fair to pay a call-out charge if nothing gets mended?
 s fee = general payment for a service; labour = the cost of the work time
 
-# hourly rate | /ˈaʊə.li reɪt/ | OWR-lee rayt | B1
-= noun | L | price for one hour | The amount someone charges for each hour of work. | فی گھنٹہ اجرت | What's your hourly rate for painting? | painter checking a wristwatch beside a half-painted wall
-i People prefer a fixed price for a big job, because an hourly rate rewards slow work.
-c a high hourly rate; charge an hourly rate; What's your hourly rate?; a day rate
-p an hourly rate OF + amount; charge … an hour
-t The h is silent: "AN hour", "OWR-lee". "Per hour charges" → "hourly rate".
-a What hourly rate seems fair for a cleaner, a tutor and a plumber?
-s fixed price = one price for the whole job; day rate = price for a day
+# get someone in | /ˌɡet sʌm.wʌn ˈɪn/ | get sum-wun IN | B1 | informal | neutral
+= verb | L | bring a worker to your home | To arrange for a skilled person to come and do a job in your home. | کسی کاریگر کو بلوانا | We'd better get someone in to look at that crack. | couple staring up at a long crack in the ceiling
+i It admits "we cannot do this ourselves", often after a failed attempt. "Someone" means a professional, not just anybody.
+c get someone in; get a plumber in; get the decorators in; get someone in to fix it
+p get + person + IN (to do something)
+t "We will call some person from outside" → "We'll get someone in".
+a What can you fix yourself, and what do you get someone in for?
+s call out = for an emergency; hire = more formal, you pay them for a period
 
 # do the job | /ˌduː ðə ˈdʒɒb/ | doo thuh JOB | B1 | informal | positive
 = expression | F | work well enough | To be good enough for what you need. | کام چلا دینا | It's not pretty, but this bit of tape will do the job. | hands wrapping strong tape around a cracked garden hose
@@ -176,34 +176,32 @@ t "Neat and clean" is a fixed pair in Pakistani English; British people say "nea
 a Is your desk neat right now? Describe it honestly.
 s tidy = everything in its place; smart = neat clothes (UK)
 o messy
-l He is as neat as his neat little inventions.
+l Here's a neat trick for keeping your cables neat.
 
-# turn up | /ˌtɜːn ˈʌp/ | turn UP | B1
-= verb | L | arrive | To arrive, often late or unexpectedly. | آ پہنچنا | The plumber turned up three hours late. | worker with a toolbox standing on a doorstep at dusk
-= verb | F | make louder or stronger | To increase sound, heat or light. | بڑھانا، تیز کرنا | Turn up the heating, I'm freezing. | hand turning a round dial on a small radio
-i "He never turned up" is everybody's story about builders, and always gets sympathy.
-c turn up late; turn up on time; not turn up; turn up the volume; turn up out of the blue
-p turn up AT + place; turn something up
-t "He didn't come up" → "He didn't turn up". "Reached late" → "turned up late".
-a What do you do when somebody does not turn up?
-s show up = the same, more American; arrive = neutral
-l The volume was turned up so loud that nobody heard him turn up.
+# no-show | /ˌnəʊ ˈʃəʊ/ | noh SHOH | B2 | informal | negative
+= noun | L | person who does not come | Someone who has an appointment but never arrives and does not say why. | وعدہ کر کے نہ آنے والا | The plumber was a no-show again, so I took a day off for nothing. | annoyed person looking out of a front window at an empty street
+i Restaurants, doctors and customers all hate no-shows. A short message to cancel saves your good name.
+c another no-show; be a no-show; a no-show fee; no-shows cost us money
+p be a no-show
+t "He gave me time but did not come" → "He was a no-show" or "He didn't show up".
+a What do you say to a friend or a worker who was a no-show?
+s cancellation = the person tells you before
 
-# book | /bʊk/ | BOOK | A2
-= verb | L | arrange for a time | To arrange for someone to come or for a service at a fixed time. | بُک کرنا، وقت طے کرنا | I've booked the cleaner for Monday morning. | person marking a day on a wall calendar with a pen
-i "I'm booked up" from a worker means "no space for weeks", and often that he is good.
-c book a plumber; book an appointment; fully booked; booked up; book in advance
-p book somebody FOR + day; book somebody TO do
-t "I have done booking of the electrician" → "I've booked an electrician".
-a What do you always book in advance, and what do you leave to luck?
-s arrange = more general; reserve = for seats, tables and rooms
+# odd jobs | /ˌɒd ˈdʒɒbz/ | od JOBZ | B1
+= noun | L | small different jobs | Small practical jobs of different kinds, in the house or for money. | چھوٹے موٹے کام | He does odd jobs for the older people in our street. | man fixing a garden gate while an elderly neighbour watches
+i "Odd" here means "various", not "strange". A teenager or a retired person often does odd jobs for a bit of cash.
+c do odd jobs; a few odd jobs; an odd-job man; odd jobs around the house
+p do odd jobs FOR somebody
+t "Small small works" → "odd jobs". "Works" is not the plural of "work".
+a What odd jobs need doing in your home at the moment?
+s chores = regular housework such as washing up
 
-# ironing service | /ˈaɪə.nɪŋ ˌsɜː.vɪs/ | EYE-uh-ning sur-viss | B1
+# ironing service | /ˈaɪ.ə.nɪŋ ˌsɜː.vɪs/ | EYE-uh-ning sur-viss | B1
 = noun | L | firm that irons your clothes | A business that collects your clothes, irons them and brings them back. | استری کی سروس | She uses an ironing service because she hates doing shirts. | neat stack of pressed shirts on hangers beside a steam iron
 i Common in Pakistan and cheap; in Britain it is a small luxury, so people mention it with a guilty smile.
 c use an ironing service; a local ironing service; drop off the ironing
 p use an ironing service
-t "Press my clothes" is understood, but "iron my shirts" is normal. The R in "iron" comes last: EYE-urn, never "eye-ron".
+t "Press my clothes" is understood, but "iron my shirts" is normal. The R in "iron" is not heard before the N: EYE-un, never "eye-ron".
 a Which household job would you happily pay someone else to do?
 s dry cleaner's = shop that cleans suits and delicate clothes with chemicals
 
@@ -216,26 +214,23 @@ t "Aya" or "maid" → "babysitter" for an evening, "nanny" for every day.
 a At what age is someone old enough to be a babysitter?
 s nanny = a full-time job in one family's home; childminder = British: looks after children in the minder's own home
 
-# tutor | /ˈtjuː.tə/ | TYOO-tuh | B1
-= noun | L | private teacher | A teacher who gives lessons to one student or a small group, often at home. | ٹیوٹر، نجی استاد | We've found a maths tutor who comes on Sundays. | tutor and teenager bending over an exercise book at a kitchen table
-= verb | L | teach one person | To teach someone privately. | ٹیوشن پڑھانا | She tutors two boys in physics.
-i In Pakistan extra lessons are normal for everyone; in Britain a tutor suggests ambition, exams or falling behind.
-c a private tutor; a maths tutor; an online tutor; find a tutor; tutor a student
-p a tutor IN + subject; tutor somebody IN + subject
-t "I go to tuition" or "tuitions" → "I have a tutor" or "I have extra lessons". "Tuition" abroad mostly means teaching, or university fees.
-a Did you have a tutor at school? Did it help?
-s coach = for sport or skills; teacher = in a school
+# caterer | /ˈkeɪ.tər.ə/ | KAY-tuh-ruh | B2
+= noun | L | person who supplies food for events | A person or company that cooks and serves food at weddings, parties and meetings. | کھانے کا انتظام کرنے والا، کیٹرر | The caterers brought enough rice for five hundred people. | staff in aprons setting out large trays of food at a wedding
+i Guests judge a wedding by the food, so everyone has an opinion on the caterers. The bride's family remembers it for ever.
+c hire a caterer; a wedding caterer; the caterers were great; outside caterers; do the catering
+p a caterer; do the catering FOR + event
+t "Catering people gave the food" → "The caterers did the food". Say KAY, not "cat".
+a You are planning a party for sixty people. What do you ask the caterer?
+s chef = the cook; catering company = the whole business
 
-# tip | /tɪp/ | TIP | B1
-= noun | L | extra money for service | Extra money you give someone to thank them for their work. | بخشش، ٹپ | I gave the removal men a tip because it was so hot. | hand passing a folded banknote to a worker in gloves
-= noun | L | useful advice | A small piece of useful advice. | مشورہ، گُر | Any tips on finding a good builder?
-i In Britain you do not tip plumbers or electricians: a cup of tea is the custom. Removal men, taxi drivers and hairdressers often get a little.
-c leave a tip; give a tip; a useful tip; tips on saving money; a generous tip
-p tip somebody + amount; a tip ON/FOR + -ing
-t "Bakhsheesh" is known from old travel books and sounds like a bribe → "a tip".
-a Who do you tip in your country, and how much?
-s bonus = extra money from your employer
-l My best tip: give a good tip and they will remember you.
+# workmanship | /ˈwɜːk.mən.ʃɪp/ | WURK-mun-ship | C1
+= noun | L | quality of skilled work | The skill with which something has been made or repaired. | کاریگری کی مہارت | Look at the workmanship on this door. You can't buy that now. | fingers touching fine carved flowers on an old wooden door
+i People say it slowly, running a hand over the wood. "Poor workmanship" is the polite, serious phrase in a complaint letter.
+c fine workmanship; poor workmanship; excellent workmanship; the quality of the workmanship
+p the workmanship ON/OF + thing (no plural)
+t "The work-man-ship are good" → "The workmanship IS good".
+a What in your home shows really good workmanship?
+s skill = the ability of the person; quality = how good any thing is
 
 # trustworthy | /ˈtrʌstˌwɜː.ði/ | TRUST-wur-thee | B2 | neutral | positive
 = adjective | L | able to be trusted | Honest, so that you can trust them with your money or keys. | قابلِ اعتماد، ایماندار | He's so trustworthy that I leave him the house keys. | elderly woman handing her house keys to a smiling worker
@@ -267,15 +262,16 @@ a Who clears up after a big family dinner at your place?
 s clean up = remove dirt; tidy up = put things in order
 l Once we had cleared up the misunderstanding, he cleared up the mess.
 
-# on time | /ˌɒn ˈtaɪm/ | on TYM | A2
-= adverb | L | at the planned time | At exactly the time that was arranged. | وقت پر | The electrician came on time and finished by noon. | person at an open front door greeting a worker in morning light
-i In Britain "between eight and one" is a normal, annoying answer from a plumber, so arriving on time earns real praise.
-c arrive on time; bang on time; finish on time; always on time
-p ON time = not late; IN time = early enough FOR something
-t "He came in time at nine" → "He came on time". "In time" means early enough: "in time for lunch".
-a Are you always on time? What do your friends say?
-s punctual = formal: always on time as a habit
-o late
+# hold-up | /ˈhəʊld ʌp/ | HOHLD-up | B2
+= noun | L | delay | Something that makes you late or stops the work. | تاخیر، رکاوٹ | There's been a hold-up with the tiles, so we'll finish next week. | idle worker sitting on boxes in a half-finished bathroom
+= noun | L | robbery with a gun | When someone threatens people with a gun to steal money. | ڈکیتی | There was a hold-up at the petrol station last night.
+i "What's the hold-up?" sounds impatient. "Is there a hold-up?" is gentler.
+c a slight hold-up; What's the hold-up?; a hold-up with the delivery; hold up the work; get held up
+p a hold-up WITH + thing; be/get held up
+t "I got late because of traffic" → "I got held up in traffic".
+a What was the last thing that held you up?
+s delay = neutral and more formal; setback = a problem that puts a plan back
+l The hold-up at the bank caused a hold-up on the whole street.
 
 # Do you know a good plumber? |  |  | A2
 = phrase | L | ask a friend for a name | You ask someone to recommend a worker. | کیا آپ کسی اچھے پلمبر کو جانتے ہیں؟ | "Do you know a good plumber?" "I do, actually. I'll send you his number."

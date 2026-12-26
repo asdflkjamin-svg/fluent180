@@ -1,0 +1,1436 @@
+[
+ {
+  "id": "lf-body-reactions-sneeze",
+  "word": "sneeze",
+  "ipa": "/sniːz/",
+  "say": "SNEEZ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "blow air out through the nose suddenly",
+    "def": "To blow air out of your nose and mouth suddenly, without control.",
+    "ur": "چھینکنا",
+    "ex": "Pepper always makes me sneeze.",
+    "photo": "man with eyes shut sneezing into a white tissue"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one sudden blow of air",
+    "def": "One act of sneezing.",
+    "ur": "چھینک",
+    "ex": "That was a loud sneeze!",
+    "photo": "dog sneezing with its head shaking on a kitchen floor"
+   }
+  ],
+  "implied": "Sneeze into your elbow or a tissue and say \"Excuse me\". People near you will say \"Bless you\", and you thank them.",
+  "colls": [
+   "a loud sneeze",
+   "make someone sneeze",
+   "sneeze into a tissue",
+   "feel a sneeze coming"
+  ],
+  "pattern": "something makes me sneeze (no \"to\")",
+  "trap": "\"Sneezing is coming to me\" → \"I'm going to sneeze\". \"I sneezed on him\" means that it landed on him.",
+  "ask": "What makes you sneeze?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-hiccups",
+  "word": "hiccups",
+  "ipa": "/ˈhɪk.ʌps/",
+  "say": "HIK-ups",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "repeated sudden sounds in the throat",
+    "def": "Sudden, repeated sounds from your throat that you cannot stop.",
+    "ur": "ہچکیاں",
+    "ex": "I've got the hiccups. Can I have some water?",
+    "photo": "little girl with wide eyes holding a hand over her mouth"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "small problem (singular)",
+    "def": "A small problem that causes a short delay.",
+    "ur": "معمولی رکاوٹ",
+    "ex": "There's been a slight hiccup with the booking."
+   }
+  ],
+  "implied": "In South Asia hiccups mean someone is thinking of you; in Britain people try to cure you with a fright or a glass of water.",
+  "colls": [
+   "have the hiccups",
+   "get the hiccups",
+   "cure hiccups",
+   "a slight hiccup"
+  ],
+  "pattern": "have/get (the) hiccups",
+  "trap": "\"Hiccups are coming to me\" → \"I've got the hiccups\".",
+  "ask": "What is the best cure for hiccups in your family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-stifle-a-yawn",
+  "word": "stifle a yawn",
+  "ipa": "/ˌstaɪ.fəl ə ˈjɔːn/",
+  "say": "sty-ful uh YORN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "try to hide a yawn",
+    "def": "To try to stop a yawn so that nobody sees it.",
+    "ur": "جمائی روکنا، دبانا",
+    "ex": "I had to stifle a yawn during his speech.",
+    "photo": "office worker in a meeting pressing a hand over her mouth"
+   }
+  ],
+  "implied": "An open yawn says \"you're boring me\", so cover your mouth and add \"Sorry, bad night\". A stifled one is polite, but people notice.",
+  "colls": [
+   "stifle a yawn",
+   "stifle a laugh",
+   "stifle a sneeze",
+   "try to stifle a yawn"
+  ],
+  "pattern": "stifle + a yawn/laugh/sneeze",
+  "trap": "\"Yawning is coming\" → \"I can't stop yawning\". You \"yawn\"; you do not \"do\" or \"take\" a yawn.",
+  "ask": "When was the last time you had to stifle a yawn or a laugh?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-shiver",
+  "word": "shiver",
+  "ipa": "/ˈʃɪv.ə/",
+  "say": "SHIV-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "shake a little from cold or fear",
+    "def": "To shake a little because you are cold, ill or afraid.",
+    "ur": "کپکپانا، ٹھٹھرنا",
+    "ex": "She was shivering in her wet clothes.",
+    "photo": "wet girl wrapped in a towel hugging herself beside a lake"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "sudden feeling of fear",
+    "def": "A sudden feeling of fear or excitement.",
+    "ur": "سنسنی، جھرجھری",
+    "ex": "That song sends shivers down my spine.",
+    "photo": "listener with closed eyes at a dark concert touching her arm"
+   }
+  ],
+  "implied": "If someone is shivering, offer a coat or a hot drink. The \"down my spine\" phrase can be about fear or about beautiful music.",
+  "colls": [
+   "shiver with cold",
+   "shiver with fear",
+   "send shivers down your spine",
+   "stop shivering"
+  ],
+  "pattern": "shiver WITH cold/fear",
+  "trap": "\"I am feeling shivering\" → \"I'm shivering\".",
+  "ask": "What gives you shivers: horror films, cold water or a good song?",
+  "syn": [
+   {
+    "w": "tremble",
+    "diff": "small shaking from strong feeling or weakness"
+   },
+   {
+    "w": "shake",
+    "diff": "the general word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-tremble",
+  "word": "tremble",
+  "ipa": "/ˈtrem.bəl/",
+  "say": "TREM-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "shake slightly",
+    "def": "To shake slightly because you are afraid, angry, weak or excited.",
+    "ur": "کانپنا، لرزنا",
+    "ex": "His hands were trembling as he opened the letter.",
+    "photo": "close view of shaking hands holding an unopened envelope"
+   }
+  ],
+  "implied": "It shows feelings a person wants to hide. People say it of hands, lips and voices more than of the whole body.",
+  "colls": [
+   "tremble with fear",
+   "trembling hands",
+   "her voice trembled",
+   "tremble all over"
+  ],
+  "pattern": "tremble WITH + feeling",
+  "trap": "\"My hands are vibrating\" → \"My hands are trembling\" or \"shaking\". Phones vibrate, people do not.",
+  "ask": "When did your hands or voice tremble in front of other people?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-goosebumps",
+  "word": "goosebumps",
+  "ipa": "/ˈɡuːs.bʌmps/",
+  "say": "GOOS-bumps",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tiny raised spots on cold skin",
+    "def": "Small raised spots on your skin when you are cold or strongly moved.",
+    "ur": "رونگٹے کھڑے ہونا",
+    "ex": "It gives me goosebumps every time I hear it.",
+    "photo": "close view of a forearm with raised hairs and tiny bumps"
+   }
+  ],
+  "implied": "With music, sport or a true story it is high praise: your body reacted. People even show their arm to prove it.",
+  "colls": [
+   "get goosebumps",
+   "give me goosebumps",
+   "goosebumps all over",
+   "covered in goosebumps"
+  ],
+  "pattern": "get goosebumps; something GIVES me goosebumps",
+  "trap": "\"My hairs stood up\" → \"I got goosebumps\".",
+  "ask": "Which song, speech or match gives you goosebumps?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "The skin looks like a goose after its feathers have been pulled out."
+ },
+ {
+  "id": "lf-body-reactions-blush",
+  "word": "blush",
+  "ipa": "/blʌʃ/",
+  "say": "BLUSH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go red in the face",
+    "def": "To become red in the face because you are shy or embarrassed.",
+    "ur": "شرم سے لال ہو جانا",
+    "ex": "He blushed when she thanked him in front of everyone.",
+    "photo": "shy young man with red cheeks looking down and smiling"
+   }
+  ],
+  "implied": "It gives away a secret feeling. \"You're blushing!\" is a tease that makes it worse, so use it only with friends.",
+  "colls": [
+   "make someone blush",
+   "blush with embarrassment",
+   "blush easily",
+   "go bright red"
+  ],
+  "pattern": "blush WITH embarrassment; make somebody blush",
+  "trap": "\"Her face became red of shame\" → \"She blushed\" or \"She went red\".",
+  "ask": "What makes you blush?",
+  "syn": [
+   {
+    "w": "go red",
+    "diff": "the everyday phrase, also used for anger or heat"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-blink",
+  "word": "blink",
+  "ipa": "/blɪŋk/",
+  "say": "BLINK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "close and open both eyes quickly",
+    "def": "To shut and open both eyes very quickly.",
+    "ur": "پلک جھپکنا",
+    "ex": "She blinked in the bright sunlight.",
+    "photo": "woman stepping out of a dark doorway with half-closed eyes in sun"
+   }
+  ],
+  "implied": "\"Don't blink or you'll miss it\" means that something is very short or quick. \"In the blink of an eye\" is \"in a moment\".",
+  "colls": [
+   "blink in the light",
+   "without blinking",
+   "blink back tears",
+   "in the blink of an eye"
+  ],
+  "pattern": "blink (AT/IN the light)",
+  "trap": "Blink is both eyes, without meaning anything; \"wink\" is one eye, on purpose, as a secret sign. \"He blinked at me\" and \"He winked at me\" are very different.",
+  "ask": "What small thing happened to you in the blink of an eye?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-wink",
+  "word": "wink",
+  "ipa": "/wɪŋk/",
+  "say": "WINK",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "close one eye as a signal",
+    "def": "To close one eye quickly as a secret or friendly sign.",
+    "ur": "آنکھ مارنا",
+    "ex": "Grandad winked at me and hid the chocolate.",
+    "photo": "old man closing one eye playfully at his small grandson"
+   }
+  ],
+  "implied": "Between family members it says \"this is our secret\" or \"I'm joking\". From a man to a woman he does not know, it is unwelcome flirting.",
+  "colls": [
+   "wink at someone",
+   "give someone a wink",
+   "a cheeky wink"
+  ],
+  "pattern": "wink AT somebody",
+  "trap": "\"He hit an eye at me\" → \"He winked at me\".",
+  "ask": "When is a wink friendly in your culture, and when is it rude?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-watery-eyes",
+  "word": "watery eyes",
+  "ipa": "/ˌwɔː.tər.i ˈaɪz/",
+  "say": "wor-tuh-ree YZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "eyes full of water",
+    "def": "Eyes full of water because of wind, smoke, onions or an allergy.",
+    "ur": "آنکھوں سے پانی بہنا",
+    "ex": "Onions always give me watery eyes.",
+    "photo": "man chopping onions at a kitchen board with tears on his cheeks"
+   }
+  ],
+  "implied": "It explains that you are not crying: \"I'm not upset, it's the onions.\" The verb is \"My eyes are watering\".",
+  "colls": [
+   "watery eyes",
+   "my eyes are watering",
+   "make your eyes water",
+   "red, watery eyes"
+  ],
+  "pattern": "have watery eyes; something makes my eyes water",
+  "trap": "\"Water is coming from my eyes\" → \"My eyes are watering\".",
+  "ask": "What makes your eyes water?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-tear",
+  "word": "tear",
+  "ipa": "/tɪə/",
+  "say": "TEER",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "drop of water from the eye",
+    "def": "A drop of salty water that comes from your eye when you cry.",
+    "ur": "آنسو",
+    "ex": "Tears were running down his face.",
+    "photo": "single tear running down the cheek of an old man"
+   }
+  ],
+  "implied": "\"In tears\" means crying. People also \"laugh until they cry\", so tears do not always mean sadness.",
+  "colls": [
+   "in tears",
+   "burst into tears",
+   "close to tears",
+   "tears of joy",
+   "wipe away your tears"
+  ],
+  "pattern": "be IN tears; tears OF joy",
+  "trap": "This noun rhymes with \"ear\". The verb \"tear\" (to rip) rhymes with \"air\" and is a different word.",
+  "ask": "When did you last shed tears of joy?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-sob",
+  "word": "sob",
+  "ipa": "/sɒb/",
+  "say": "SOB",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "cry hard with noisy breaths",
+    "def": "To cry loudly with short, sudden breaths.",
+    "ur": "سسکیاں لینا، ہچکیوں سے رونا",
+    "ex": "I could hear her sobbing in the next room.",
+    "photo": "young woman crying hard into a pillow on her bed"
+   }
+  ],
+  "implied": "Much stronger than \"cry\". A \"sob story\" is a sad story told to win pity or money, so it is an unkind phrase.",
+  "colls": [
+   "sob uncontrollably",
+   "start sobbing",
+   "sob into a pillow",
+   "a sob story"
+  ],
+  "pattern": "sob (no object)",
+  "trap": "\"She was weeping loudly\" is old-fashioned → \"She was sobbing\".",
+  "ask": "Which film made you sob?",
+  "syn": [
+   {
+    "w": "cry",
+    "diff": "the general word"
+   },
+   {
+    "w": "weep",
+    "diff": "quiet and literary"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-sniff",
+  "word": "sniff",
+  "ipa": "/snɪf/",
+  "say": "SNIF",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "breathe in through the nose with a noise",
+    "def": "To take air in through your nose in a way that people can hear.",
+    "ur": "ناک سُڑکنا",
+    "ex": "He kept sniffing all through the exam.",
+    "photo": "boy with a red nose sniffing beside a box of tissues"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "smell something",
+    "def": "To smell something by breathing in.",
+    "ur": "سونگھنا",
+    "ex": "The dog sniffed my shoes.",
+    "photo": "brown dog smelling a visitor's shoes at a front door"
+   }
+  ],
+  "implied": "Repeated sniffing annoys people in Britain far more than nose-blowing does. A stranger may offer you a tissue as a hint.",
+  "colls": [
+   "keep sniffing",
+   "sniff the milk",
+   "stop sniffing",
+   "have a sniff"
+  ],
+  "pattern": "sniff (AT) something",
+  "trap": "\"Don't pull your nose\" → \"Stop sniffing. Do you need a tissue?\"",
+  "ask": "Which is ruder in your country: sniffing or blowing your nose loudly?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-blow-your-nose",
+  "word": "blow your nose",
+  "ipa": "/ˌbləʊ jɔː ˈnəʊz/",
+  "say": "bloh yor NOHZ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "clear your nose into a tissue",
+    "def": "To push air out of your nose into a tissue to clear it.",
+    "ur": "ناک صاف کرنا، سِنکنا",
+    "ex": "Here's a tissue. Blow your nose.",
+    "photo": "father holding a tissue to a small child's nose"
+   }
+  ],
+  "implied": "In Britain you may do it in company if you turn away slightly, but not at the table. Doing it into a basin or on the street disgusts people.",
+  "colls": [
+   "blow your nose",
+   "blow your nose into a tissue",
+   "stop and blow your nose"
+  ],
+  "pattern": "blow + my/your/his + nose",
+  "trap": "\"Clean your nose\" sounds as if it is dirty outside → \"Blow your nose\". The past is \"blew\".",
+  "ask": "What are the rules in your family for blowing your nose at meals?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-clear-your-throat",
+  "word": "clear your throat",
+  "ipa": "/ˌklɪə jɔː ˈθrəʊt/",
+  "say": "kleer yor THROHT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a small cough before speaking",
+    "def": "To give a small cough so that you can speak clearly.",
+    "ur": "گلا صاف کرنا، کھنکارنا",
+    "ex": "He stood up, cleared his throat and began.",
+    "photo": "nervous speaker with a fist near his mouth standing before an audience"
+   }
+  ],
+  "implied": "It is also a signal: \"I'm here\" or \"Please stop talking\". Loud throat-clearing with spitting is unacceptable abroad.",
+  "colls": [
+   "clear your throat",
+   "clear his throat loudly",
+   "clear your throat before speaking"
+  ],
+  "pattern": "clear + my/your/his + throat",
+  "trap": "\"He made his throat clean\" → \"He cleared his throat\".",
+  "ask": "What do you do in the last minute before you speak in public?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-lose-your-voice",
+  "word": "lose your voice",
+  "ipa": "/ˌluːz jɔː ˈvɔɪs/",
+  "say": "looz yor VOYSS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "be unable to speak",
+    "def": "To become unable to speak because of illness or shouting.",
+    "ur": "گلا بیٹھ جانا، آواز بند ہو جانا",
+    "ex": "I shouted so much at the match that I lost my voice.",
+    "photo": "cricket fan with a hand on his throat trying to speak"
+   }
+  ],
+  "implied": "Whisper \"I've lost my voice\" and people will kindly do the talking. A rough, low voice is \"hoarse\".",
+  "colls": [
+   "lose your voice",
+   "lost my voice",
+   "get your voice back",
+   "a hoarse voice"
+  ],
+  "pattern": "lose + my/your/his + voice",
+  "trap": "\"My throat is sitting\" or \"My voice is closed\" → \"I've lost my voice\".",
+  "ask": "When did you last lose your voice?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-gasp",
+  "word": "gasp",
+  "ipa": "/ɡɑːsp/",
+  "say": "GAHSP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "breathe in suddenly",
+    "def": "To take a sudden, loud breath from surprise, shock or pain.",
+    "ur": "حیرت سے سانس رک جانا، ہانپنا",
+    "ex": "Everyone gasped when he dropped the cake.",
+    "photo": "party guests with open mouths staring at a cake on the floor"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "need a drink or cigarette badly",
+    "def": "To want a drink very much.",
+    "ur": "شدید طلب ہونا",
+    "ex": "I'm gasping for a cup of tea."
+   }
+  ],
+  "implied": "It is the sound of a surprised crowd. The \"cup of tea\" use is British and jokey.",
+  "colls": [
+   "gasp in surprise",
+   "gasp with pain",
+   "gasp for air",
+   "gasping for a drink"
+  ],
+  "pattern": "gasp IN surprise; gasp FOR air/breath",
+  "trap": "\"They all took a shock breath\" → \"They all gasped\".",
+  "ask": "What news would make your whole family gasp?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-sigh",
+  "word": "sigh",
+  "ipa": "/saɪ/",
+  "say": "SY",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "breathe out slowly and loudly",
+    "def": "To let out a long breath because you are tired, sad or relieved.",
+    "ur": "آہ بھرنا، ٹھنڈی سانس لینا",
+    "ex": "She looked at the pile of dishes and sighed.",
+    "photo": "tired woman breathing out in front of a sink full of dishes"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one long breath out",
+    "def": "One long breath out that shows a feeling.",
+    "ur": "آہ",
+    "ex": "He gave a sigh of relief.",
+    "photo": "father leaning back with closed eyes after reading a letter"
+   }
+  ],
+  "implied": "A loud sigh in company is a complaint without words, and people will ask \"What's wrong?\"",
+  "colls": [
+   "a sigh of relief",
+   "give a sigh",
+   "sigh heavily",
+   "a deep sigh"
+  ],
+  "pattern": "sigh WITH relief; give/breathe a sigh of relief",
+  "trap": "The \"gh\" is silent: SY, like \"sky\" without the \"k\". \"I took a relief sigh\" → \"I breathed a sigh of relief\".",
+  "ask": "When did you last breathe a sigh of relief?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-groan",
+  "word": "groan",
+  "ipa": "/ɡrəʊn/",
+  "say": "GROHN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a low sound of pain or complaint",
+    "def": "To make a long, low sound because of pain or annoyance.",
+    "ur": "کراہنا",
+    "ex": "The class groaned when she said \"test\".",
+    "photo": "teenage students with heads on desks looking fed up"
+   }
+  ],
+  "implied": "At a bad joke, a groan is almost a compliment: everyone groans at a pun.",
+  "colls": [
+   "groan with pain",
+   "moan and groan",
+   "a loud groan",
+   "groan at a joke"
+  ],
+  "pattern": "groan WITH pain; groan AT a joke",
+  "trap": "Not \"grown\": both sound the same, but \"groan\" is the noise. \"He was crying of pain\" → \"He was groaning with pain\" if there were no tears.",
+  "ask": "What makes you groan on a Monday morning?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-giggle",
+  "word": "giggle",
+  "ipa": "/ˈɡɪɡ.əl/",
+  "say": "GIG-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "laugh in a light, silly way",
+    "def": "To laugh quietly again and again in a silly or nervous way.",
+    "ur": "کھی کھی کرنا، دبی ہنسی ہنسنا",
+    "ex": "The girls giggled at the back of the class.",
+    "photo": "two schoolgirls laughing behind their hands at the back of a classroom"
+   }
+  ],
+  "implied": "Children and nervous people giggle. \"Get the giggles\" is when you cannot stop, usually at the worst moment.",
+  "colls": [
+   "get the giggles",
+   "giggle at a joke",
+   "start giggling",
+   "a fit of giggles"
+  ],
+  "pattern": "giggle AT/ABOUT something; get the giggles",
+  "trap": "\"They were laughing slowly\" → \"They were giggling\". \"Slowly\" is about speed, not about loudness.",
+  "ask": "When did you get the giggles at a very serious moment?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-itch",
+  "word": "itch",
+  "ipa": "/ɪtʃ/",
+  "say": "ICH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "feel that you want to scratch",
+    "def": "To have a feeling on your skin that makes you want to rub it with your nails.",
+    "ur": "کھجلی ہونا",
+    "ex": "This jumper makes my neck itch.",
+    "photo": "man pulling at the collar of a thick wool jumper"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "want to do something very much",
+    "def": "To want very much to do something soon.",
+    "ur": "بے چین ہونا (کچھ کرنے کو)",
+    "ex": "I'm itching to tell you the news."
+   }
+  ],
+  "implied": "The skin itches; you scratch it. The figurative use is friendly and full of energy.",
+  "colls": [
+   "my skin itches",
+   "itch like mad",
+   "itching to go",
+   "an itch you can't scratch"
+  ],
+  "pattern": "body part + itches; be itching TO + verb",
+  "trap": "\"I am itching my arm\" → \"I'm scratching my arm\" or \"My arm's itching\".",
+  "ask": "What are you itching to do this year?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-scratch",
+  "word": "scratch",
+  "ipa": "/skrætʃ/",
+  "say": "SKRACH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "rub skin with your nails",
+    "def": "To rub your skin with your nails because it itches.",
+    "ur": "کھجانا",
+    "ex": "Don't scratch it; you'll make it worse.",
+    "photo": "boy scratching red insect bites on his arm outdoors"
+   }
+  ],
+  "implied": "Scratching your head shows that you are puzzled. Scratching private places in public, however quickly, looks bad everywhere.",
+  "colls": [
+   "scratch your head",
+   "scratch an itch",
+   "scratch a bite",
+   "stop scratching"
+  ],
+  "pattern": "scratch + my/your + body part",
+  "trap": "\"I'm doing kharish\" → \"I'm scratching\". Itch is the feeling; scratch is the action.",
+  "ask": "What do you put on a mosquito bite so that you don't scratch it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-flinch",
+  "word": "flinch",
+  "ipa": "/flɪntʃ/",
+  "say": "FLINCH",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move back suddenly from pain or fear",
+    "def": "To make a small, sudden movement away from pain or danger.",
+    "ur": "جھجک کر پیچھے ہٹنا، چونک جانا",
+    "ex": "He didn't even flinch when the needle went in.",
+    "photo": "boy pulling his arm back as a nurse holds a needle"
+   }
+  ],
+  "implied": "Used mostly in the negative to praise courage: \"She didn't flinch.\"",
+  "colls": [
+   "flinch in pain",
+   "flinch away",
+   "without flinching",
+   "not even flinch"
+  ],
+  "pattern": "flinch AT something; flinch FROM something",
+  "trap": "\"He was not afraid from the needle\" → \"He didn't flinch at the needle\".",
+  "ask": "What makes you flinch?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-jump",
+  "word": "jump",
+  "ipa": "/dʒʌmp/",
+  "say": "JUMP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "push yourself up off the ground",
+    "def": "To push yourself into the air with your legs.",
+    "ur": "چھلانگ لگانا",
+    "ex": "The children jumped over the puddle.",
+    "photo": "children in rain boots leaping over a wide puddle"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "move suddenly from surprise",
+    "def": "To make a sudden movement because something frightens you.",
+    "ur": "چونک پڑنا، اچھل پڑنا",
+    "ex": "Oh! You made me jump!",
+    "photo": "woman in a kitchen startled by a man standing behind her"
+   }
+  ],
+  "implied": "\"You made me jump!\" is usually said with a hand on the heart and a laugh. The other person says \"Sorry, I didn't mean to\".",
+  "colls": [
+   "make someone jump",
+   "jump out of your skin",
+   "jump with fright",
+   "jump up"
+  ],
+  "pattern": "make somebody jump (no \"to\")",
+  "trap": "\"You feared me\" → \"You made me jump\" or \"You scared me\".",
+  "ask": "What sound always makes you jump?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-cramp",
+  "word": "cramp",
+  "ipa": "/kræmp/",
+  "say": "KRAMP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sudden pain in a tight muscle",
+    "def": "A sudden, strong pain when a muscle becomes tight.",
+    "ur": "پٹھے کا کھنچ جانا، اکڑن",
+    "ex": "I got cramp in my leg in the middle of the night.",
+    "photo": "runner sitting on grass holding his calf in pain"
+   }
+  ],
+  "implied": "\"Cramps\" in the plural often means period pains, so men may hear \"I've got cramps\" and need not ask more.",
+  "colls": [
+   "get cramp",
+   "leg cramp",
+   "stomach cramps",
+   "cramp in my foot"
+  ],
+  "pattern": "get/have cramp IN + body part (British: no \"a\")",
+  "trap": "\"My vein has climbed on another vein\" is a direct Urdu idea → \"I've got cramp in my leg\".",
+  "ask": "What helps when you get cramp?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-pins-and-needles",
+  "word": "pins and needles",
+  "ipa": "/ˌpɪnz ən ˈniː.dəlz/",
+  "say": "pinz un NEE-dulz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "tingling in a sleeping leg or arm",
+    "def": "The sharp prickling feeling when blood comes back to a leg or arm.",
+    "ur": "جھنجھناہٹ، سوئیاں چبھنا",
+    "ex": "I've got pins and needles in my foot.",
+    "photo": "person sitting cross-legged on the floor rubbing one numb foot"
+   }
+  ],
+  "implied": "It explains why you cannot stand up straight away. Everyone knows it and waits, smiling.",
+  "colls": [
+   "have pins and needles",
+   "get pins and needles",
+   "pins and needles in my arm"
+  ],
+  "pattern": "have/get pins and needles IN + body part",
+  "trap": "\"Ants are walking in my foot\" → \"I've got pins and needles in my foot\".",
+  "ask": "In what position do you get pins and needles?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-rumble",
+  "word": "rumble",
+  "ipa": "/ˈrʌm.bəl/",
+  "say": "RUM-bul",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a low rolling sound",
+    "def": "To make a long, low sound, like thunder or an empty stomach.",
+    "ur": "گڑگڑانا",
+    "ex": "My stomach was rumbling all through the lesson.",
+    "photo": "embarrassed student holding her belly in a silent library"
+   }
+  ],
+  "implied": "An embarrassing sound that everyone forgives. \"Sorry, that was my stomach. I skipped breakfast\" gets a laugh.",
+  "colls": [
+   "my stomach's rumbling",
+   "a rumbling stomach",
+   "thunder rumbled",
+   "rumble with hunger"
+  ],
+  "pattern": "my stomach + rumbles",
+  "trap": "\"Rats are running in my stomach\" is an Urdu picture → \"My stomach's rumbling\" or \"I'm starving\".",
+  "ask": "What do you do when your stomach rumbles in a quiet room?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-pass-wind",
+  "word": "pass wind",
+  "ipa": "/ˌpɑːs ˈwɪnd/",
+  "say": "pahs WIND",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "let gas out from the bottom",
+    "def": "To let gas out of your body from behind.",
+    "ur": "ہوا خارج کرنا، ریح",
+    "ex": "The nurse asked if he had passed wind since the operation.",
+    "photo": "embarrassed man in a lift while others look away"
+   }
+  ],
+  "implied": "The polite, medical phrase. In company nobody mentions it; if it is heard, a quick \"Excuse me\" is enough.",
+  "colls": [
+   "pass wind",
+   "have you passed wind",
+   "trapped wind"
+  ],
+  "pattern": "pass wind (uncountable, no \"a\")",
+  "trap": "\"Gas problem\" means gas in the kitchen to many listeners → \"I've got wind\" or \"I feel bloated\".",
+  "ask": "How would you tell a doctor politely that you have a lot of wind?",
+  "syn": [
+   {
+    "w": "fart",
+    "diff": "the everyday word, a little rude: family and friends only"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-feel-sick",
+  "word": "feel sick",
+  "ipa": "/ˌfiːl ˈsɪk/",
+  "say": "feel SIK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "feel that you may vomit",
+    "def": "To feel that food is about to come up from your stomach.",
+    "ur": "متلی ہونا، جی متلانا",
+    "ex": "I always feel sick in the back of a car.",
+    "photo": "pale child in a car seat holding a paper bag"
+   }
+  ],
+  "implied": "Said in a car, it means \"Stop now!\" In America \"I feel sick\" can mean ill in general, so \"I'm going to throw up\" is clearer there.",
+  "colls": [
+   "feel sick",
+   "make me feel sick",
+   "feel sick with worry",
+   "car sick"
+  ],
+  "pattern": "feel sick; something makes me feel sick",
+  "trap": "\"My heart is becoming bad\" and \"I am feeling vomiting\" → \"I feel sick\".",
+  "ask": "Do you ever feel sick when you travel? What helps?",
+  "syn": [
+   {
+    "w": "be sick",
+    "diff": "really bring up food (British)"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-dribble",
+  "word": "dribble",
+  "ipa": "/ˈdrɪb.əl/",
+  "say": "DRIB-ul",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "let liquid run from the mouth",
+    "def": "To let saliva run slowly out of your mouth.",
+    "ur": "رال ٹپکنا",
+    "ex": "The baby dribbled all over my shirt.",
+    "photo": "baby with a wet chin on a man's shoulder"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move a ball while running",
+    "def": "To move a ball along with small kicks or bounces.",
+    "ur": "گیند کو پاؤں سے آگے بڑھانا",
+    "ex": "He dribbled past three players.",
+    "photo": "young footballer guiding a ball between orange cones"
+   }
+  ],
+  "implied": "Of babies it is sweet, and they wear a bib for it. Of a sleeping adult it is a joke.",
+  "colls": [
+   "dribble on your pillow",
+   "dribble down your chin",
+   "stop dribbling",
+   "dribble the ball"
+  ],
+  "pattern": "dribble (ON/DOWN something)",
+  "trap": "\"His water is coming from mouth\" → \"He's dribbling\".",
+  "ask": "What embarrassing thing do you do in your sleep: dribble, talk or snore?",
+  "syn": [
+   {
+    "w": "drool",
+    "diff": "American word for the same; also used for wanting food"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-pound",
+  "word": "pound",
+  "ipa": "/paʊnd/",
+  "say": "POWND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "beat very hard (heart)",
+    "def": "Of your heart: to beat hard and fast.",
+    "ur": "زور زور سے دھڑکنا",
+    "ex": "My heart was pounding before the interview.",
+    "photo": "nervous man in a suit with a hand on his chest outside a door"
+   }
+  ],
+  "implied": "A pounding heart means strong fear, excitement or running upstairs. \"My heart skipped a beat\" is one sudden moment.",
+  "colls": [
+   "my heart is pounding",
+   "a pounding headache",
+   "pound on the door"
+  ],
+  "pattern": "my heart + pounds/is pounding",
+  "trap": "\"My heart was doing dhak dhak\" → \"My heart was pounding\".",
+  "ask": "What makes your heart pound?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-pass-out",
+  "word": "pass out",
+  "ipa": "/ˌpɑːs ˈaʊt/",
+  "say": "pahs OWT",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lose consciousness",
+    "def": "To suddenly become unconscious for a short time.",
+    "ur": "بے ہوش ہو جانا",
+    "ex": "It was so hot that a soldier passed out.",
+    "photo": "soldier lying on the ground as others kneel to help in sunshine"
+   }
+  ],
+  "implied": "More informal than \"faint\", and also used for people who are very tired or drunk. First help: lay the person down and raise the legs.",
+  "colls": [
+   "nearly pass out",
+   "pass out from the heat",
+   "pass out on the sofa"
+  ],
+  "pattern": "pass out (FROM something)",
+  "trap": "\"I passed out from university in 2019\" makes people laugh, because it means you fainted → \"I graduated in 2019\".",
+  "ask": "Have you ever seen someone pass out? What did people do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-excuse-me",
+  "word": "Excuse me!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "apologise for a body noise",
+    "def": "You say this after a burp, sneeze or other noise from your body.",
+    "ur": "معذرت!",
+    "ex": "\"Oh! Excuse me!\" \"Don't worry. It was the fizzy drink.\""
+   }
+  ],
+  "implied": "One quick \"Excuse me\" ends the matter; a long apology makes it worse. Others should act as if nothing happened.",
+  "colls": [
+   "Oh, pardon me!",
+   "Sorry about that.",
+   "Excuse me a moment."
+  ],
+  "pattern": "Excuse me! (fixed)",
+  "trap": "Saying \"Alhamdulillah\" after a burp is thanks at home, but others may only hear the burp → add \"Excuse me\".",
+  "ask": "Which body noises are rude in your culture, and which are fine?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-i-cant-help-it",
+  "word": "I can't help it!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "I cannot control this",
+    "def": "You say that you cannot stop yourself from doing something.",
+    "ur": "میرے بس میں نہیں!",
+    "ex": "\"Stop laughing!\" \"I can't help it! Look at his hat!\""
+   }
+  ],
+  "implied": "It works for giggles, tears, hiccups and even falling in love. It is an excuse, so it does not suit serious mistakes.",
+  "colls": [
+   "I couldn't help it.",
+   "I can't help laughing.",
+   "It just happens.",
+   "I can't stop."
+  ],
+  "pattern": "can't help + -ing / it",
+  "trap": "\"I can't help to laugh\" → \"I can't help laughing\".",
+  "ask": "What do you do that annoys others, but you can't help it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-im-bursting-for-the-loo",
+  "word": "I'm bursting for the loo.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "I need the toilet very badly",
+    "def": "You tell friends or family that you need a toilet at once.",
+    "ur": "مجھے بہت زور کا پیشاب آیا ہے",
+    "ex": "\"Can we stop at the next services? I'm bursting for the loo.\" \"Two minutes, hold on!\""
+   }
+  ],
+  "implied": "Only for people you know. With others say \"Could you tell me where the toilet is?\", with no details at all.",
+  "colls": [
+   "I need the loo.",
+   "I need a wee.",
+   "Where's the toilet, please?",
+   "Can you hold on?"
+  ],
+  "pattern": "be bursting FOR the loo",
+  "trap": "\"I am having pressure\" or \"Urine is coming to me\" → \"I need the loo\". Americans say \"I have to go to the bathroom\".",
+  "ask": "Ask for a toilet in three places: a friend's house, a shop and an office.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-it-went-down-the-wrong-way",
+  "word": "It went down the wrong way.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "explain a sudden cough while eating",
+    "def": "You explain that food or drink went towards your lungs by mistake.",
+    "ur": "نوالہ غلط نالی میں چلا گیا",
+    "ex": "\"Are you all right?\" \"Yes, sorry. It went down the wrong way.\""
+   }
+  ],
+  "implied": "It tells worried people that you are fine. If the person cannot answer you at all, it is choking and an emergency.",
+  "colls": [
+   "Are you OK?",
+   "Have some water.",
+   "I'm fine, honestly.",
+   "Shall I pat you on the back?"
+  ],
+  "pattern": "go down the wrong way",
+  "trap": "\"It went in wrong pipe\" is nearly right and is used in America: \"It went down the wrong pipe\".",
+  "ask": "Somebody coughs hard at dinner. What do you say and do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-my-teeth-are-chattering",
+  "word": "My teeth are chattering!",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I am extremely cold",
+    "def": "You say you are so cold that your teeth knock together.",
+    "ur": "سردی سے میرے دانت بج رہے ہیں!",
+    "ex": "\"My teeth are chattering!\" \"Come in and get by the fire.\""
+   }
+  ],
+  "implied": "\"Chatter\" is also friendly talk without stopping, so teeth \"talk\" when you are cold. Normally said with a laugh.",
+  "colls": [
+   "I'm freezing!",
+   "I can't feel my toes.",
+   "I'm shaking like a leaf.",
+   "Let's get inside."
+  ],
+  "pattern": "my teeth + chatter",
+  "trap": "\"My teeth are ringing\" → \"My teeth are chattering\".",
+  "ask": "Describe the coldest you have ever been.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-sorry-i-cant-stop-yawning",
+  "word": "Sorry, I can't stop yawning.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "apologise for yawning",
+    "def": "You explain that you are tired and not bored.",
+    "ur": "معاف کرنا، میری جمائیاں نہیں رک رہیں",
+    "ex": "\"Am I boring you?\" \"No! Sorry, I can't stop yawning. The baby was up all night.\""
+   }
+  ],
+  "implied": "Give the reason, or the other person will think it is them. Yawns are catching, so someone will yawn back.",
+  "colls": [
+   "I had a late night.",
+   "It's not you, honestly.",
+   "Now you've got me doing it!"
+  ],
+  "pattern": "can't stop + -ing",
+  "trap": "\"I can't stop to yawn\" → \"I can't stop yawning\".",
+  "ask": "You yawn while your boss is speaking. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-do-you-need-a-tissue",
+  "word": "Do you need a tissue?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offer a tissue",
+    "def": "You offer a tissue to someone who is sniffing or crying.",
+    "ur": "ٹشو چاہیے؟",
+    "ex": "\"Do you need a tissue?\" \"Oh, thanks. This hay fever is awful.\""
+   }
+  ],
+  "implied": "To a crying person it is quiet kindness. To someone who sniffs all day it is also a polite hint.",
+  "colls": [
+   "Here, have a tissue.",
+   "Have you got a tissue?",
+   "Thanks, you're a star."
+  ],
+  "pattern": "Do you need + a/an + noun?",
+  "trap": "The word is TISH-oo (British). \"Tissue paper\" is thin paper for wrapping presents → \"a tissue\".",
+  "ask": "What small things do you offer when someone is crying?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-youre-shaking-whats-wrong",
+  "word": "You're shaking! What's wrong?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone who looks frightened or ill",
+    "def": "You notice that someone is shaking and ask why.",
+    "ur": "تم تو کانپ رہے ہو! کیا ہوا؟",
+    "ex": "\"You're shaking! What's wrong?\" \"A car nearly hit me.\""
+   }
+  ],
+  "implied": "First sit the person down, then ask. \"Calm down\" does not help; a chair and water do.",
+  "colls": [
+   "Sit down for a minute.",
+   "You've gone white.",
+   "Take a deep breath.",
+   "What happened?"
+  ],
+  "pattern": "You're + -ing! What's wrong?",
+  "trap": "\"What happened to you?\" can sound like blame → \"What's wrong?\" or \"Are you all right?\"",
+  "ask": "A friend runs in, shaking. Say three helpful things.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-body-reactions-my-mouths-watering",
+  "word": "My mouth's watering!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "the food looks or smells delicious",
+    "def": "You say that food makes you want to eat it at once.",
+    "ur": "میرے منہ میں پانی آ رہا ہے!",
+    "ex": "\"Mum's making biryani.\" \"Stop it, my mouth's watering!\""
+   }
+  ],
+  "implied": "A happy compliment to a cook. The adjective \"mouth-watering\" is on many menus and adverts.",
+  "colls": [
+   "That smells amazing!",
+   "I'm starving.",
+   "It looks delicious.",
+   "mouth-watering food"
+  ],
+  "pattern": "my mouth's watering; something makes my mouth water",
+  "trap": "\"Water came in my mouth\" is the Urdu picture → \"My mouth's watering\".",
+  "ask": "Describe a dish that makes your mouth water.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

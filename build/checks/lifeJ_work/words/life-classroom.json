@@ -1,0 +1,1551 @@
+[
+ {
+  "id": "lf-classroom-whiteboard",
+  "word": "whiteboard",
+  "ipa": "/ˈwaɪt.bɔːd/",
+  "say": "WYT-bawd",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "white surface for writing on in class",
+    "def": "A large white board on the wall that teachers write on with special pens.",
+    "ur": "وائٹ بورڈ",
+    "ex": "Can you come and write it on the whiteboard?",
+    "photo": "teacher drawing a simple diagram on a white wall board"
+   }
+  ],
+  "implied": "The invitation \"come up to the board\" scares most students in every country.",
+  "colls": [
+   "write on the whiteboard",
+   "clean the whiteboard",
+   "copy from the whiteboard",
+   "an interactive whiteboard"
+  ],
+  "pattern": "ON the whiteboard",
+  "trap": "\"Write in the board\" → \"write ON the board\". Old \"blackboard\" is now unusual in Britain.",
+  "ask": "Did you enjoy going up to the board at school, or did you hide?",
+  "syn": [
+   {
+    "w": "blackboard",
+    "diff": "the old dark one, used with chalk"
+   },
+   {
+    "w": "screen",
+    "diff": "shows slides"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-register",
+  "word": "register",
+  "ipa": "/ˈredʒ.ɪ.stə/",
+  "say": "REJ-i-stuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "list of names checked each day",
+    "def": "The list of students that a teacher checks to see who is there.",
+    "ur": "حاضری کا رجسٹر",
+    "ex": "She takes the register at nine exactly.",
+    "photo": "teacher with a pen looking up as pupils raise hands"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put your name on a list",
+    "def": "To put your name on an official list.",
+    "ur": "اندراج کرانا",
+    "ex": "You need to register with a doctor."
+   }
+  ],
+  "implied": "When your name is called in Britain, say \"Here\" or \"Yes, miss\", not \"Present, sir!\".",
+  "colls": [
+   "take the register",
+   "call the register",
+   "register for a course",
+   "register with a doctor",
+   "on the register"
+  ],
+  "pattern": "take the register; register FOR + course / WITH + doctor",
+  "trap": "\"Attendance\" is called in Pakistan → \"take the REGISTER\" (UK), \"take attendance\" or \"call the roll\" (US).",
+  "ask": "What do pupils answer when their name is called in your country?",
+  "syn": [
+   {
+    "w": "attendance",
+    "diff": "how often you are there"
+   },
+   {
+    "w": "roll call",
+    "diff": "American and army"
+   }
+  ],
+  "opp": [],
+  "link": "He registered for the class, but his name was not on the register."
+ },
+ {
+  "id": "lf-classroom-pupil",
+  "word": "pupil",
+  "ipa": "/ˈpjuː.pəl/",
+  "say": "PYOO-pul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "child at school",
+    "def": "A child who is taught at a school.",
+    "ur": "شاگرد، طالب علم",
+    "ex": "The school's got nine hundred pupils.",
+    "photo": "small children in uniform sitting on a classroom carpet"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "black centre of the eye",
+    "def": "The small round black part in the middle of your eye.",
+    "ur": "آنکھ کی پتلی",
+    "ex": "Your pupils get bigger in the dark."
+   }
+  ],
+  "implied": "In Britain \"pupil\" is for younger children; from about sixteen, and at university, everybody is a \"student\". Americans say \"student\" for all ages.",
+  "colls": [
+   "a primary school pupil",
+   "a former pupil",
+   "pupils and teachers",
+   "a bright pupil"
+  ],
+  "pattern": "a pupil AT + school",
+  "trap": "\"I am a pupil of university\" → \"I'm a student AT the university\".",
+  "ask": "What kind of pupil were you when you were ten?",
+  "syn": [
+   {
+    "w": "student",
+    "diff": "older, or American for all ages"
+   },
+   {
+    "w": "schoolchild",
+    "diff": "any child at school"
+   }
+  ],
+  "opp": [],
+  "link": "The pupil's pupils grew wide when she saw the exam."
+ },
+ {
+  "id": "lf-classroom-handout",
+  "word": "handout",
+  "ipa": "/ˈhænd.aʊt/",
+  "say": "HAND-owt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paper given to a class",
+    "def": "A sheet of information that a teacher gives to everyone.",
+    "ur": "ہینڈ آؤٹ، تقسیم شدہ پرچہ",
+    "ex": "It's all on the handout, so just listen.",
+    "photo": "teacher passing sheets of paper along a row of students"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "money or food given to poor people",
+    "def": "Something given free to people who have little, often said with disapproval.",
+    "ur": "خیرات، امداد",
+    "ex": "He says he wants a job, not a handout."
+   }
+  ],
+  "implied": "In class it is a gift: you can stop copying. In politics the word is unkind.",
+  "colls": [
+   "read the handout",
+   "a spare handout",
+   "the handout from last week",
+   "live on handouts"
+  ],
+  "pattern": "a handout ON + topic",
+  "trap": "\"Give me the photocopy\" → \"Could I have a handout?\". The verb is two words: \"hand out\".",
+  "ask": "Do you keep handouts, lose them, or never look at them again?",
+  "syn": [
+   {
+    "w": "worksheet",
+    "diff": "has exercises to do"
+   },
+   {
+    "w": "leaflet",
+    "diff": "information for the public"
+   }
+  ],
+  "opp": [],
+  "link": "The politician gave us a handout about ending handouts."
+ },
+ {
+  "id": "lf-classroom-worksheet",
+  "word": "worksheet",
+  "ipa": "/ˈwɜːk.ʃiːt/",
+  "say": "WURK-sheet",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "page of exercises",
+    "def": "A paper with questions or exercises for students to do.",
+    "ur": "ورک شیٹ، مشق کا پرچہ",
+    "ex": "Finish the worksheet for homework.",
+    "photo": "child colouring and writing on a printed page at a desk"
+   }
+  ],
+  "implied": "Students joke that a worksheet means the teacher is tired today.",
+  "colls": [
+   "fill in a worksheet",
+   "a maths worksheet",
+   "finish the worksheet",
+   "do a worksheet"
+  ],
+  "pattern": "a worksheet ON + topic",
+  "trap": "\"Solve the worksheet\" → \"DO the worksheet\" or \"fill it in\". You solve problems.",
+  "ask": "Do worksheets help you learn, or only keep you busy?",
+  "syn": [
+   {
+    "w": "exercise",
+    "diff": "one activity, perhaps in a book"
+   },
+   {
+    "w": "handout",
+    "diff": "mostly information"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-put-your-hand-up",
+  "word": "put your hand up",
+  "ipa": "/ˌpʊt jə ˈhænd ʌp/",
+  "say": "puut yuh HAND up",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "literal",
+    "gloss": "raise your hand to speak",
+    "def": "To lift your hand to ask or answer a question.",
+    "ur": "ہاتھ کھڑا کرنا",
+    "ex": "Put your hand up if you need help.",
+    "photo": "eager girl stretching her arm high in a full classroom"
+   }
+  ],
+  "implied": "Children must do it; at a British university you may, or just say \"Sorry, can I ask something?\".",
+  "colls": [
+   "put your hand up",
+   "put your hand up to ask",
+   "put your hands up",
+   "hands up if you agree"
+  ],
+  "pattern": "put your hand up TO + verb / IF + sentence",
+  "trap": "\"Raise up your hand\" → \"raise your hand\" or \"put your hand up\".",
+  "ask": "Are you the first person to put your hand up, or the last?",
+  "syn": [
+   {
+    "w": "raise your hand",
+    "diff": "more formal and American"
+   },
+   {
+    "w": "call out",
+    "diff": "speak without waiting"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-get-into-pairs",
+  "word": "get into pairs",
+  "ipa": "/ˌɡet ˌɪn.tə ˈpeəz/",
+  "say": "get in-tuh PAIRZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "literal",
+    "gloss": "form groups of two",
+    "def": "To find one other person to work with.",
+    "ur": "دو دو کے جوڑے بنانا",
+    "ex": "Get into pairs and tell each other about your weekend.",
+    "photo": "adult students turning their chairs to face each other"
+   }
+  ],
+  "implied": "Smile at your neighbour and ask \"Shall we work together?\". Waiting silently is the only wrong move.",
+  "colls": [
+   "get into pairs",
+   "get into groups of four",
+   "work in pairs",
+   "find a partner"
+  ],
+  "pattern": "get INTO pairs / groups OF + number",
+  "trap": "\"Make pair with him\" → \"Get into pairs\" or \"Work with him\". \"Peers\" (equals) is a different word.",
+  "ask": "Do you like working in pairs with strangers?",
+  "syn": [
+   {
+    "w": "team up",
+    "diff": "more informal, for any task"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-homework",
+  "word": "homework",
+  "ipa": "/ˈhəʊm.wɜːk/",
+  "say": "HOHM-wurk",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "school work to do at home",
+    "def": "Work that a teacher gives you to do at home.",
+    "ur": "گھر کا کام، ہوم ورک",
+    "ex": "I'll do my homework after dinner. Probably.",
+    "photo": "boy at a kitchen table writing while a cat sits on his book"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "preparation before something important",
+    "def": "Finding out about something before you act.",
+    "ur": "پہلے سے کی گئی تیاری",
+    "ex": "Do your homework before you buy a car."
+   }
+  ],
+  "implied": "\"You've done your homework!\" to an adult is praise: they came prepared.",
+  "colls": [
+   "do your homework",
+   "set homework",
+   "hand in homework",
+   "forget your homework",
+   "maths homework"
+  ],
+  "pattern": "do homework (no plural, no \"a\")",
+  "trap": "\"I have a lot of homeworks to make\" → \"I've got a lot of homework to DO\".",
+  "ask": "How much homework is right for a ten-year-old?",
+  "syn": [
+   {
+    "w": "assignment",
+    "diff": "longer, at college"
+   },
+   {
+    "w": "chores",
+    "diff": "work in the house"
+   }
+  ],
+  "opp": [],
+  "link": "He did his homework on the teacher first, so he knew she never checked homework."
+ },
+ {
+  "id": "lf-classroom-detention",
+  "word": "detention",
+  "ipa": "/dɪˈten.ʃən/",
+  "say": "di-TEN-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "staying at school as a punishment",
+    "def": "A punishment in which a pupil must stay at school after the others leave.",
+    "ur": "سزا کے طور پر سکول میں روکے رکھنا",
+    "ex": "I got detention for talking in assembly.",
+    "photo": "bored teenager alone in an empty classroom looking at a clock"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "being held by police",
+    "def": "When someone is kept in prison or by the police.",
+    "ur": "حراست",
+    "ex": "He was held in detention for three days."
+   }
+  ],
+  "implied": "The standard British punishment. Hitting pupils has been illegal in British schools for decades, so do not joke about it.",
+  "colls": [
+   "get detention",
+   "in detention",
+   "give someone detention",
+   "an hour's detention",
+   "a detention centre"
+  ],
+  "pattern": "be IN detention; get (a) detention FOR + -ing",
+  "trap": "\"Teacher gave me punishment to stand\" needs explaining abroad; the usual punishment there is \"detention\".",
+  "ask": "What punishments did your school use, and did they work?",
+  "syn": [
+   {
+    "w": "suspension",
+    "diff": "sent home for some days, more serious"
+   }
+  ],
+  "opp": [],
+  "link": "After an hour in school detention he felt he understood police detention."
+ },
+ {
+  "id": "lf-classroom-assembly",
+  "word": "assembly",
+  "ipa": "/əˈsem.bli/",
+  "say": "uh-SEM-blee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "meeting of the whole school",
+    "def": "A meeting of all the pupils and teachers of a school.",
+    "ur": "اسمبلی (سکول کی)",
+    "ex": "We sang the same song in assembly for six years.",
+    "photo": "rows of schoolchildren sitting on the floor of a big hall"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "elected group that makes laws",
+    "def": "A group of people chosen to make laws.",
+    "ur": "قانون ساز اسمبلی",
+    "ex": "She was elected to the National Assembly."
+   }
+  ],
+  "implied": "In Britain it is usually inside, on the floor of the hall, with news and a small moral story. In Pakistan people picture lines in the sun and the national anthem.",
+  "colls": [
+   "morning assembly",
+   "in assembly",
+   "the National Assembly",
+   "assembly hall"
+  ],
+  "pattern": "IN assembly (school); THE assembly (politics)",
+  "trap": "It has only one \"assembly\" a day: \"in the assembly time\" → \"in assembly\".",
+  "ask": "What happened every morning in your school assembly?",
+  "syn": [
+   {
+    "w": "meeting",
+    "diff": "for adults at work"
+   }
+  ],
+  "opp": [],
+  "link": "Our head teacher ran assembly as if it were the National Assembly."
+ },
+ {
+  "id": "lf-classroom-break-time",
+  "word": "break time",
+  "ipa": "/ˈbreɪk taɪm/",
+  "say": "BRAYK tym",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rest between lessons",
+    "def": "The time between lessons when children play and eat.",
+    "ur": "آدھی چھٹی، تفریح",
+    "ex": "We swapped sandwiches at break time.",
+    "photo": "children running and laughing in a school yard"
+   }
+  ],
+  "implied": "The part of school that everybody remembers best. British adults ask \"What did you play at break?\".",
+  "colls": [
+   "at break time",
+   "during break",
+   "morning break",
+   "break time's over"
+  ],
+  "pattern": "AT break time",
+  "trap": "\"In recess\" is American and \"in half-time\" is for football → \"at break time\".",
+  "ask": "What did you do at break time when you were at primary school?",
+  "syn": [
+   {
+    "w": "recess",
+    "diff": "American"
+   },
+   {
+    "w": "lunch break",
+    "diff": "the long one, with food"
+   }
+  ],
+  "opp": [
+   "lesson"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-uniform",
+  "word": "uniform",
+  "ipa": "/ˈjuː.nɪ.fɔːm/",
+  "say": "YOO-ni-fawm",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "special clothes for school or work",
+    "def": "The same clothes that everyone in a school or job wears.",
+    "ur": "یونیفارم، وردی",
+    "ex": "My uniform was always two sizes too big.",
+    "photo": "brother and sister in matching school jumpers at a front door"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "the same everywhere",
+    "def": "The same in all its parts.",
+    "ur": "یکساں",
+    "ex": "The biscuits should be a uniform size."
+   }
+  ],
+  "implied": "British schools care about it as much as Pakistani ones do, but in most of America and Europe children wear what they like.",
+  "colls": [
+   "school uniform",
+   "in uniform",
+   "wear a uniform",
+   "out of uniform",
+   "police uniform"
+  ],
+  "pattern": "IN uniform; A uniform (it begins with a Y sound, so not \"an\")",
+  "trap": "\"An uniform\" → \"A uniform\". \"School dress\" → \"school uniform\": a dress is only for girls.",
+  "ask": "Are school uniforms a good idea?",
+  "syn": [
+   {
+    "w": "costume",
+    "diff": "for theatre or parties"
+   }
+  ],
+  "opp": [],
+  "link": "A uniform makes children look uniform, and perhaps equal."
+ },
+ {
+  "id": "lf-classroom-pay-attention",
+  "word": "pay attention",
+  "ipa": "/ˌpeɪ əˈten.ʃən/",
+  "say": "pay uh-TEN-shun",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "listen and watch carefully",
+    "def": "To listen to or watch something carefully.",
+    "ur": "دھیان دینا",
+    "ex": "Pay attention, because I'm only saying this once.",
+    "photo": "small group of children leaning in to watch an experiment"
+   }
+  ],
+  "implied": "As a command it belongs to teachers and parents. To an adult say \"This bit's important\".",
+  "colls": [
+   "pay attention in class",
+   "pay attention to the details",
+   "stop paying attention",
+   "pay close attention"
+  ],
+  "pattern": "pay attention TO + thing",
+  "trap": "\"Give attention on the lecture\" → \"PAY attention TO the lecture\".",
+  "ask": "In which lessons did you never pay attention?",
+  "syn": [
+   {
+    "w": "listen",
+    "diff": "only with ears"
+   },
+   {
+    "w": "concentrate",
+    "diff": "keep your mind on one thing"
+   }
+  ],
+  "opp": [
+   "ignore"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-daydream",
+  "word": "daydream",
+  "ipa": "/ˈdeɪ.driːm/",
+  "say": "DAY-dreem",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "think of nice things instead of listening",
+    "def": "To think about pleasant things and forget what is happening around you.",
+    "ur": "خیالوں میں کھو جانا",
+    "ex": "Sorry, I was daydreaming. What page?",
+    "photo": "girl gazing out of a classroom window with chin on hand"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pleasant thoughts while awake",
+    "def": "Pleasant thoughts you have while you are awake.",
+    "ur": "خیالی پلاؤ، سہانا خواب",
+    "ex": "A loud bell ended his daydream."
+   }
+  ],
+  "implied": "\"Sorry, I was daydreaming\" is honest and charming, much better than \"I was not listening\".",
+  "colls": [
+   "daydream about holidays",
+   "daydream in class",
+   "a pleasant daydream",
+   "stop daydreaming"
+  ],
+  "pattern": "daydream ABOUT + noun/-ing",
+  "trap": "\"I was in my dreams\" → \"I was daydreaming\" or \"I was miles away\".",
+  "ask": "What do you daydream about when you should be working?",
+  "syn": [
+   {
+    "w": "zone out",
+    "diff": "informal: stop listening for a moment"
+   },
+   {
+    "w": "dream",
+    "diff": "asleep, or a hope"
+   }
+  ],
+  "opp": [
+   "pay attention"
+  ],
+  "link": "She was daydreaming again, and this daydream had a beach in it."
+ },
+ {
+  "id": "lf-classroom-copy-down",
+  "word": "copy down",
+  "ipa": "/ˌkɒp.i ˈdaʊn/",
+  "say": "kop-ee DOWN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "write exactly what you see",
+    "def": "To write something exactly as it is on the board or page.",
+    "ur": "نقل کر لینا، لکھ لینا",
+    "ex": "You don't have to copy it all down.",
+    "photo": "pupils looking up and writing in their notebooks together"
+   }
+  ],
+  "implied": "Copying from the board is fine; copying from your neighbour is cheating, and at university it can end your studies.",
+  "colls": [
+   "copy down the homework",
+   "copy down the date",
+   "copy it all down",
+   "copy from the board"
+  ],
+  "pattern": "copy something down FROM + place",
+  "trap": "\"Note it down in your copy\" → \"Write it down in your NOTEBOOK\". \"Copy\" for a book of blank pages is South Asian.",
+  "ask": "Do you remember better if you copy down or just listen?",
+  "syn": [
+   {
+    "w": "write down",
+    "diff": "in any words"
+   },
+   {
+    "w": "take notes",
+    "diff": "only the main points"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-hand-out",
+  "word": "hand out",
+  "ipa": "/ˌhænd ˈaʊt/",
+  "say": "hand OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give one to each person",
+    "def": "To give something to each person in a group.",
+    "ur": "بانٹنا، تقسیم کرنا",
+    "ex": "Could you hand out these books, please?",
+    "photo": "pupil walking between desks giving a book to each child"
+   }
+  ],
+  "implied": "Being asked to hand things out is a small honour for young children and a small chore for older ones.",
+  "colls": [
+   "hand out worksheets",
+   "hand out books",
+   "hand out sweets",
+   "hand them out",
+   "hand out leaflets"
+  ],
+  "pattern": "hand something out TO + people",
+  "trap": "\"Distribute the copies\" is very formal → \"hand out the books\". \"Hand in\" is the opposite direction: you give work to the teacher.",
+  "ask": "What was the last thing somebody handed out to you in the street?",
+  "syn": [
+   {
+    "w": "give out",
+    "diff": "the same"
+   },
+   {
+    "w": "pass round",
+    "diff": "each person passes it to the next"
+   }
+  ],
+  "opp": [
+   "collect"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-go-through",
+  "word": "go through",
+  "ipa": "/ˌɡəʊ ˈθruː/",
+  "say": "goh THROO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "look at one by one",
+    "def": "To look at or explain something carefully, one part after another.",
+    "ur": "ایک ایک کر کے دیکھنا",
+    "ex": "Let's go through the answers together.",
+    "photo": "teacher and student looking at a page with a pen moving down it"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "experience something difficult",
+    "def": "To experience a difficult time.",
+    "ur": "گزرنا (مشکل وقت سے)",
+    "ex": "She's going through a hard time."
+   }
+  ],
+  "implied": "\"Let's go through it together\" is a kind offer: nobody will be blamed for mistakes.",
+  "colls": [
+   "go through the answers",
+   "go through the homework",
+   "go through it again",
+   "go through a hard time"
+  ],
+  "pattern": "go through + noun",
+  "trap": "\"Go through from this book\" → \"Go through this book\" or \"Have a look at this book\".",
+  "ask": "What would you like a teacher to go through with you again?",
+  "syn": [
+   {
+    "w": "check",
+    "diff": "see if it is right"
+   },
+   {
+    "w": "go over",
+    "diff": "the same, often a second time"
+   }
+  ],
+  "opp": [],
+  "link": "We went through the test together, and I went through agony."
+ },
+ {
+  "id": "lf-classroom-get-the-hang-of",
+  "word": "get the hang of",
+  "ipa": "/ˌɡet ðə ˈhæŋ əv/",
+  "say": "get thuh HANG uv",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "learn how to do something",
+    "def": "To learn how to do something new, step by step.",
+    "ur": "طریقہ سمجھ میں آ جانا",
+    "ex": "Don't worry, you'll soon get the hang of it.",
+    "photo": "child riding a wobbly bicycle while a parent lets go"
+   }
+  ],
+  "implied": "The kindest sentence for a beginner: it says the problem is time, not talent.",
+  "colls": [
+   "get the hang of it",
+   "soon get the hang of it",
+   "can't get the hang of it",
+   "get the hang of driving"
+  ],
+  "pattern": "get the hang OF + noun/-ing",
+  "trap": "\"I caught it\" for understanding → \"I've got it\" or \"I've got the hang of it\".",
+  "ask": "What took you ages to get the hang of?",
+  "syn": [
+   {
+    "w": "master",
+    "diff": "become really good"
+   },
+   {
+    "w": "pick up",
+    "diff": "learn without much effort"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-strong-accent",
+  "word": "strong accent",
+  "ipa": "/ˌstrɒŋ ˈæk.sənt/",
+  "say": "strong AK-sunt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "way of speaking that shows where you are from",
+    "def": "A way of pronouncing words that clearly shows a person's region or country.",
+    "ur": "نمایاں لہجہ",
+    "ex": "The lecturer's got a strong accent, so I sit at the front.",
+    "photo": "speaker with lively hands talking to a small group of listeners"
+   }
+  ],
+  "implied": "\"You've got an accent\" is not a criticism: everyone has one, natives too. Asking politely for a repeat is normal.",
+  "colls": [
+   "a strong accent",
+   "a Scottish accent",
+   "a slight accent",
+   "understand his accent",
+   "lose your accent"
+  ],
+  "pattern": "speak WITH a strong accent; have a + adjective + accent",
+  "trap": "\"He speaks in accent\" as praise for sounding foreign is Pakistani use → \"He speaks with an American accent\".",
+  "ask": "Which English accents are the hardest for you?",
+  "syn": [
+   {
+    "w": "dialect",
+    "diff": "different words and grammar too"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-lecture-theatre",
+  "word": "lecture theatre",
+  "ipa": "/ˈlek.tʃə ˌθɪə.tə/",
+  "say": "LEK-chuh theer-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "big room for lectures",
+    "def": "A large room with rising rows of seats where lectures are given.",
+    "ur": "لیکچر ہال",
+    "ex": "The lecture theatre was full, so I sat on the steps.",
+    "photo": "steep rows of seats filled with students facing a small stage"
+   }
+  ],
+  "implied": "Nobody checks if you come and nobody notices if you leave, but leaving in the middle through a loud door is remembered.",
+  "colls": [
+   "a packed lecture theatre",
+   "in the lecture theatre",
+   "the main lecture theatre",
+   "the back of the lecture theatre"
+  ],
+  "pattern": "IN the lecture theatre",
+  "trap": "It has nothing to do with plays. In America it is a \"lecture hall\".",
+  "ask": "Where do you sit in a lecture theatre: front, middle or back? What does it say about you?",
+  "syn": [
+   {
+    "w": "classroom",
+    "diff": "smaller, flat floor"
+   },
+   {
+    "w": "seminar room",
+    "diff": "one big table for talk"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-slide",
+  "word": "slide",
+  "ipa": "/slaɪd/",
+  "say": "SLYD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one page of a presentation",
+    "def": "One page of a presentation on a screen.",
+    "ur": "سلائیڈ",
+    "ex": "Sorry, could you go back one slide?",
+    "photo": "speaker beside a big glowing screen in a dark room"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move smoothly over a surface",
+    "def": "To move smoothly along a surface.",
+    "ur": "پھسلنا، سرکنا",
+    "ex": "The book slid off the desk."
+   }
+  ],
+  "implied": "\"Will the slides be online?\" is the question every lecturer hears in the first five minutes.",
+  "colls": [
+   "the next slide",
+   "go back a slide",
+   "put the slides online",
+   "a slide with a graph",
+   "slide off the desk"
+  ],
+  "pattern": "ON the slide; slide, slid, slid",
+  "trap": "\"Change the PPT\" → \"Next slide, please\". \"PPT\" is understood in South Asia; elsewhere say \"the slides\" or \"the presentation\".",
+  "ask": "What makes a slide easy or terrible to read?",
+  "syn": [
+   {
+    "w": "presentation",
+    "diff": "the whole thing"
+   },
+   {
+    "w": "handout",
+    "diff": "the paper version"
+   }
+  ],
+  "opp": [],
+  "link": "My laptop slid off the table in the middle of slide three."
+ },
+ {
+  "id": "lf-classroom-key-point",
+  "word": "key point",
+  "ipa": "/ˌkiː ˈpɔɪnt/",
+  "say": "kee POYNT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "most important idea",
+    "def": "The most important idea in a talk or text.",
+    "ur": "بنیادی نکتہ",
+    "ex": "If you remember one key point from today, make it this.",
+    "photo": "listener underlining one sentence in a notebook with a pencil"
+   }
+  ],
+  "implied": "When a lecturer says it, all pens move. It is the clearest signal in the whole talk, and in the IELTS listening test too.",
+  "colls": [
+   "the key point is",
+   "three key points",
+   "summarise the key points",
+   "miss the key point"
+  ],
+  "pattern": "the key point IS THAT + sentence",
+  "trap": "\"The main thing is this that…\" → \"The key point is that…\".",
+  "ask": "What are the key points of the last talk or video you watched?",
+  "syn": [
+   {
+    "w": "main idea",
+    "diff": "what the whole text is about"
+   },
+   {
+    "w": "detail",
+    "diff": "the small information"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-for-instance",
+  "word": "for instance",
+  "ipa": "/fər ˈɪn.stəns/",
+  "say": "fur IN-stunss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "literal",
+    "gloss": "for example",
+    "def": "Used to give an example.",
+    "ur": "مثال کے طور پر",
+    "ex": "Some birds can't fly. Take penguins, for instance.",
+    "photo": "group of penguins standing together on a snowy shore"
+   }
+  ],
+  "implied": "A signpost in lectures: a rule has just been given and now comes the easy part.",
+  "colls": [
+   "for instance",
+   "take birds, for instance",
+   "for instance, in Japan"
+  ],
+  "pattern": "at the start with a comma, in the middle between commas, or at the end",
+  "trap": "\"For an instance\" → \"FOR INSTANCE\" (no \"an\"). \"Instants\" are moments.",
+  "ask": "Name something your city does well. Give an example with \"for instance\".",
+  "syn": [
+   {
+    "w": "for example",
+    "diff": "the same and the most common"
+   },
+   {
+    "w": "such as",
+    "diff": "goes straight before the examples"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-in-other-words",
+  "word": "in other words",
+  "ipa": "/ɪn ˌʌð.ə ˈwɜːdz/",
+  "say": "in uth-uh WURDZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "literal",
+    "gloss": "saying it more simply",
+    "def": "Used before you explain the same idea in a simpler way.",
+    "ur": "دوسرے لفظوں میں",
+    "ex": "The results were mixed. In other words, it didn't work.",
+    "photo": "speaker making a simple hand gesture to a confused listener"
+   }
+  ],
+  "implied": "In a lecture it is a second chance to understand. In an argument it can be sharp: \"In other words, you forgot.\"",
+  "colls": [
+   "in other words",
+   "or, in other words",
+   "in other words, no"
+  ],
+  "pattern": "In other words, + sentence",
+  "trap": "\"In another words\" → \"in OTHER words\".",
+  "ask": "Explain your job or studies in one hard sentence, then say \"in other words\" and make it simple.",
+  "syn": [
+   {
+    "w": "that is to say",
+    "diff": "more formal"
+   },
+   {
+    "w": "basically",
+    "diff": "informal, gives the short version"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-discussion",
+  "word": "discussion",
+  "ipa": "/dɪˈskʌʃ.ən/",
+  "say": "di-SKUSH-un",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "talk about a subject",
+    "def": "A talk in which people share ideas about something.",
+    "ur": "بحث، گفتگو",
+    "ex": "We had a long discussion about whether zoos are cruel.",
+    "photo": "students around a table, one speaking and others listening closely"
+   }
+  ],
+  "implied": "In British classes students are expected to disagree with each other, and politely even with the teacher. Silence looks like no interest, not like respect.",
+  "colls": [
+   "have a discussion",
+   "a class discussion",
+   "join in the discussion",
+   "a lively discussion",
+   "under discussion"
+  ],
+  "pattern": "have a discussion ABOUT/ON + topic; but discuss + topic (no \"about\")",
+  "trap": "\"We discussed about it\" → \"We discussed it\" or \"We had a discussion ABOUT it\".",
+  "ask": "Do you speak early in a discussion or wait until the end?",
+  "syn": [
+   {
+    "w": "argument",
+    "diff": "angry, or a reason for a view"
+   },
+   {
+    "w": "debate",
+    "diff": "formal, with two sides"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-join-in",
+  "word": "join in",
+  "ipa": "/ˌdʒɔɪn ˈɪn/",
+  "say": "joyn IN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take part with others",
+    "def": "To start doing something with people who are already doing it.",
+    "ur": "شامل ہونا",
+    "ex": "Everybody joined in the discussion, even Bilal.",
+    "photo": "shy student smiling and speaking for the first time in a group"
+   }
+  ],
+  "implied": "\"Do join in!\" is a warm invitation; one short comment is enough.",
+  "colls": [
+   "join in the game",
+   "join in the discussion",
+   "join in the singing",
+   "too shy to join in"
+  ],
+  "pattern": "join in (+ noun); join in WITH + people",
+  "trap": "\"I participated in talking\" is heavy → \"I joined in\".",
+  "ask": "When is it hard for you to join in?",
+  "syn": [
+   {
+    "w": "take part in",
+    "diff": "a little more formal, for events"
+   },
+   {
+    "w": "participate",
+    "diff": "formal"
+   }
+  ],
+  "opp": [
+   "keep quiet"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-late",
+  "word": "late",
+  "ipa": "/leɪt/",
+  "say": "LAYT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "after the right time",
+    "def": "Arriving or happening after the expected time.",
+    "ur": "دیر سے",
+    "ex": "I'm late for class again.",
+    "photo": "student opening a classroom door as heads turn"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "dead",
+    "def": "Used politely about a person who has died.",
+    "ur": "مرحوم",
+    "ex": "This ring belonged to my late grandmother."
+   }
+  ],
+  "implied": "In Britain slip in quietly, whisper \"Sorry\" and sit down. Do not stop the lecture with greetings and reasons.",
+  "colls": [
+   "late for class",
+   "ten minutes late",
+   "late again",
+   "my late father",
+   "a late start"
+  ],
+  "pattern": "be late FOR + thing; amount of time + late",
+  "trap": "\"I got late\" → \"I WAS late\" or \"I'm running late\". \"Lately\" means recently.",
+  "ask": "What is your most honest reason for being late?",
+  "syn": [
+   {
+    "w": "delayed",
+    "diff": "for trains and flights"
+   },
+   {
+    "w": "tardy",
+    "diff": "American school word"
+   }
+  ],
+  "opp": [
+   "early"
+  ],
+  "link": "My late uncle was never late in his life."
+ },
+ {
+  "id": "lf-classroom-end-of-term",
+  "word": "end-of-term",
+  "ipa": "/ˌend əv ˈtɜːm/",
+  "say": "end uv TURM",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "at the close of a school term",
+    "def": "Happening in the last days of a school term.",
+    "ur": "ٹرم کے آخر کا",
+    "ex": "There's an end-of-term party on Friday.",
+    "photo": "children eating cake among paper decorations in a classroom"
+   }
+  ],
+  "implied": "It smells of freedom: films in class, tired teachers, loose rules.",
+  "colls": [
+   "an end-of-term party",
+   "an end-of-term report",
+   "end-of-term exams",
+   "the end of term"
+  ],
+  "pattern": "end-of-term + noun; AT the end of term",
+  "trap": "\"Final terms\" and \"mid terms\" are exams → \"end-of-term exams\". A British school year has three terms.",
+  "ask": "What did your class do on the last day of term?",
+  "syn": [
+   {
+    "w": "final",
+    "diff": "the very last one"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-sorry-im-late",
+  "word": "Sorry I'm late.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "apologise when you arrive late",
+    "def": "You say sorry for coming after the start.",
+    "ur": "معذرت، مجھے دیر ہو گئی",
+    "ex": "\"Sorry I'm late.\" \"No problem, we've just started. Page thirty.\""
+   }
+  ],
+  "implied": "Three words are enough in class; a long story steals more time. \"May I come in, sir?\" from the door sounds very old-fashioned in Britain.",
+  "colls": [
+   "Sorry, the bus was late.",
+   "Have I missed much?",
+   "Don't worry, come in."
+  ],
+  "pattern": "sorry + (that) + sentence",
+  "trap": "\"Sorry for late\" → \"Sorry I'm late\" or \"Sorry for BEING late\".",
+  "ask": "You arrive fifteen minutes late to a small class. What do you say and do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-i-dont-quite-get-this-bit",
+  "word": "I don't quite get this bit.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you don't understand one part",
+    "def": "You tell the teacher which part is not clear.",
+    "ur": "مجھے یہ حصہ ٹھیک سے سمجھ نہیں آیا",
+    "ex": "\"I don't quite get this bit.\" \"OK, which part? The formula?\""
+   }
+  ],
+  "implied": "\"Quite\" and \"this bit\" make it small and easy to answer. British teachers are pleased when someone says it.",
+  "colls": [
+   "I'm a bit lost.",
+   "Could you give an example?",
+   "What does this part mean?"
+  ],
+  "pattern": "get = understand; not quite = almost, but not completely",
+  "trap": "\"I am not getting it, sir\" → \"I don't get it\" or \"I don't quite get this bit\". \"Get\" (understand) has no -ing.",
+  "ask": "Think of something you never understood at school. Ask a teacher about it now.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-could-you-say-that-again-please",
+  "word": "Could you say that again, please?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone to repeat",
+    "def": "You ask the speaker to repeat a sentence.",
+    "ur": "کیا آپ دوبارہ کہہ سکتے ہیں؟",
+    "ex": "\"It's due on the thirtieth.\" \"Sorry, could you say that again, please?\""
+   }
+  ],
+  "implied": "The most useful sentence in any language class. Asking twice is fine; the third time, ask them to write it.",
+  "colls": [
+   "Sorry, I missed that.",
+   "Could you speak up a bit?",
+   "Could you write it down?"
+  ],
+  "pattern": "Could you + verb + again",
+  "trap": "\"Repeat again\" says the same thing twice → \"Could you repeat that?\" or \"say that again\". \"Come again?\" is informal.",
+  "ask": "A lecturer with a strong accent said a date. Ask politely in three different ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-what-page-are-we-on",
+  "word": "What page are we on?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask where the class is in the book",
+    "def": "You ask a neighbour or teacher which page to open.",
+    "ur": "ہم کس صفحے پر ہیں؟",
+    "ex": "\"What page are we on?\" \"Fifty-two, exercise three.\""
+   }
+  ],
+  "implied": "Whisper it to a neighbour, not to the teacher, unless you want everyone to know you were asleep.",
+  "colls": [
+   "Which exercise?",
+   "Are we doing number four?",
+   "Where are we up to?"
+  ],
+  "pattern": "be ON page + number",
+  "trap": "\"Which page number we are at?\" → \"What page ARE WE ON?\".",
+  "ask": "You were daydreaming. Find out quietly what the class is doing.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-how-do-you-spell-that",
+  "word": "How do you spell that?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the letters of a word",
+    "def": "You ask someone to tell you the letters of a word.",
+    "ur": "اس کے ہجے کیا ہیں؟",
+    "ex": "\"It's called photosynthesis.\" \"How do you spell that?\""
+   }
+  ],
+  "implied": "Works for names too, and nobody minds: British people ask each other all the time.",
+  "colls": [
+   "Is that with a C or a K?",
+   "Double L?",
+   "Could you write it on the board?"
+  ],
+  "pattern": "How do you spell + word?",
+  "trap": "\"What is the spelling of this?\" is fine; \"What are its spellings?\" → one word has one SPELLING.",
+  "ask": "Spell your full name, your street and your city aloud, without stopping.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-what-does-this-word-mean",
+  "word": "What does this word mean?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for a meaning",
+    "def": "You ask someone to explain a word.",
+    "ur": "اس لفظ کا کیا مطلب ہے؟",
+    "ex": "\"What does this word mean?\" \"Which one? Oh, 'scarce'. It means there isn't much of it.\""
+   }
+  ],
+  "implied": "Good teachers like it. Try guessing first: \"Does it mean something like…?\" makes you look smart.",
+  "colls": [
+   "Is there another word for it?",
+   "Is it formal?",
+   "How do you say this in English?"
+  ],
+  "pattern": "What does + word + mean?",
+  "trap": "\"What is the meaning of this?\" sounds angry, as if you found a mess → \"What DOES this MEAN?\". Never \"What means this?\".",
+  "ask": "Pick three words you met this week and ask for their meanings, then explain them.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-can-i-just-add-something",
+  "word": "Can I just add something?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "enter a discussion politely",
+    "def": "You ask to say something more in a discussion.",
+    "ur": "کیا میں ایک بات اور کہہ سکتا ہوں؟",
+    "ex": "\"So cars are the problem.\" \"Can I just add something? Buses are full of people who'd love a car.\""
+   }
+  ],
+  "implied": "\"Just\" makes it light. Start speaking straight after it; do not wait for permission as if it were a real question.",
+  "colls": [
+   "Going back to what Sara said…",
+   "Can I ask something?",
+   "I see it a bit differently."
+  ],
+  "pattern": "add something (TO + discussion)",
+  "trap": "\"I want to add on\" → \"I'd like to add something\".",
+  "ask": "The group is talking about homework for small children. Come in with your own point.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-any-questions-so-far",
+  "word": "Any questions so far?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "understand the teacher's check",
+    "def": "The teacher stops to see if anybody wants to ask something.",
+    "ur": "اب تک کوئی سوال؟",
+    "ex": "\"Any questions so far?\" (long silence) \"Right, I'll take that as a no.\""
+   }
+  ],
+  "implied": "This is the moment to ask; after the bell it is harder. If you are lost, someone else is too, and will thank you.",
+  "colls": [
+   "Is everyone with me?",
+   "Does that make sense?",
+   "Shout if you're stuck."
+  ],
+  "pattern": "so far = until now",
+  "trap": "\"Is it clear?\" is fine; \"You got me?\" sounds like a gangster film → \"Does that make sense?\".",
+  "ask": "Explain how to make tea in five steps and check twice that your listener understands.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-lets-move-on",
+  "word": "Let's move on.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "go to the next topic",
+    "def": "The speaker says that a new part is starting.",
+    "ur": "آئیے آگے چلتے ہیں",
+    "ex": "\"I think we've done enough on verbs. Let's move on.\""
+   }
+  ],
+  "implied": "In lectures it means \"new topic, new page\". In a difficult talk it can also mean \"I don't want to discuss that\".",
+  "colls": [
+   "Now, turning to…",
+   "Next, I want to look at…",
+   "That brings me to my next point."
+  ],
+  "pattern": "move on (TO + topic)",
+  "trap": "\"Let's move ahead to next\" → \"Let's move ON TO the next one\".",
+  "ask": "Listen to any talk and count the phrases that tell you a new topic is beginning.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-classroom-thats-all-weve-got-time-for-today",
+  "word": "That's all we've got time for today.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "understand the end of a class",
+    "def": "The teacher says that the lesson is over.",
+    "ur": "آج کے لیے اتنا ہی وقت ہے",
+    "ex": "\"That's all we've got time for today. Read chapter four for Monday.\""
+   }
+  ],
+  "implied": "Listen after this sentence, not before it: homework and dates come in the last ten seconds, while everyone is packing bags.",
+  "colls": [
+   "Let's leave it there.",
+   "See you next week.",
+   "Don't forget the reading."
+  ],
+  "pattern": "have got time FOR + noun",
+  "trap": "\"The class has finished off\" → \"The class is over\" or \"That's it for today\".",
+  "ask": "End a lesson or a meeting politely, with one instruction for next time.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

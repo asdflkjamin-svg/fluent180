@@ -40,7 +40,7 @@ def parse(topic):
             continue
         parts = [p.strip() for p in rest.split("|")]
         if key == "#":
-            if len(parts) not in (4, 6):
+            if len(parts) not in (4, 5, 6):
                 bad.append(f"line {n}: {len(parts)} head fields")
                 continue
             w = {"id": f"lf-{topic}-{slug(parts[0])}", "word": parts[0]}
@@ -48,7 +48,7 @@ def parse(topic):
                 w["ipa"] = parts[1]
             if parts[2]:
                 w["say"] = parts[2]
-            w.update(level=parts[3], register=parts[4] if len(parts) == 6 else "neutral",
+            w.update(level=parts[3], register=parts[4] if len(parts) >= 5 else "neutral",
                      tone=parts[5] if len(parts) == 6 else "neutral", senses=[], implied="", colls=[],
                      pattern="", trap="", ask="", syn=[], opp=[], link="")
             out.append(w)

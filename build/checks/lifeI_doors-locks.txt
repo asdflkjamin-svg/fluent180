@@ -34,15 +34,12 @@ s doorknob = round, and you turn it
 
 # lock | /lɒk/ | LOK | A2
 = noun | L | thing you open with a key | A device that keeps a door, drawer or box closed until you use a key. | تالا، لاک | The key turns, but the lock's a bit stiff. | silver door mechanism with a small slot, close up on dark wood
-= verb | L | close with a key | To close something with a key so that nobody can open it. | تالا لگانا، لاک کرنا | Did you lock the door when you left? | woman turning a small key in a wooden front door
-i "Did I lock the door?" is the most common worry after leaving home, so people go back to check.
-c change the locks; lock the door; the key's in the lock; pick a lock; lock the windows
-p lock something; the lock on the door
-t "Put the lock" → "Lock the door". "Lock" already contains the action.
-a What do you check before you leave home for a week?
-f unlock = verb = Could you unlock the car, please?
-o unlock
-l The lock was new, but nobody had remembered to lock it.
+i People "change the locks" after losing a key or after a bad break-up, so the phrase can hint at a story.
+c change the locks; the key's in the lock; pick a lock; a stiff lock; fit a new lock
+p the lock on the door
+t "Put the lock" → "Lock the door". The verb already contains the action.
+a Have you ever had to change a lock? Why?
+f unlock = verb = Could you unlock the door, please?
 
 # keyhole | /ˈkiː.həʊl/ | KEE-hohl | B1
 = noun | L | hole for a key | The hole in a lock where the key goes in. | چابی کا سوراخ | It was so dark that I couldn't find the keyhole. | light shining through a small opening in an old wooden door
@@ -251,22 +248,6 @@ t "See the CCTV" → "Check the CCTV footage".
 a Do cameras make you feel safer or watched?
 s security camera = the usual American name
 
-# security guard | /sɪˈkjʊə.rə.ti ˌɡɑːd/ | si-KYOOR-uh-tee gard | A2
-= noun | L | person who protects a building | A person whose job is to protect a building and the people in it. | سیکیورٹی گارڈ، چوکیدار | The security guard asked who I was visiting. | uniformed man standing at the glass entrance of an office building
-i In Pakistan many streets have one; in Britain they stand mainly in shops, banks and clubs. A simple "Morning!" is polite.
-c ask the security guard; a night security guard; show your bag to the security guard
-p a security guard at/outside + place
-t "Watchman" sounds old-fashioned → "security guard". "Guard" on a British train is a different job.
-a Is there a security guard where you live or work? What do they do?
-
-# locksmith | /ˈlɒk.smɪθ/ | LOK-smith | B2
-= noun | L | person who opens and fits locks | A person whose job is to fit, repair and open locks. | تالے بنانے اور کھولنے والا | We had to call a locksmith at two in the morning. | man kneeling with small tools at an open door mechanism
-i A night call can cost more than a hotel, so ask the price before they come. They may want proof that you live there.
-c call a locksmith; an emergency locksmith; wait for the locksmith
-p call a locksmith
-t "Lock maker" or "key maker" → "locksmith".
-a When would you need to call a locksmith?
-
 # secure | /sɪˈkjʊə/ | si-KYOOR | B2
 = adjective | L | safe and well locked | Protected, or firmly fixed so it can't open or fall. | محفوظ، مضبوطی سے بند | Is there somewhere secure to leave my bike? | bicycle in a locked metal cage in an underground car park
 = adjective | F | safe, not worried | Feeling safe and sure, or not likely to be lost. | مطمئن، محفوظ | It's a secure job with a decent pension. | relaxed employee smiling at a tidy desk near a window
@@ -350,10 +331,21 @@ p who did you say + you were? (statement order at the end)
 t "Who did you say were you?" → "Who did you say you were?"
 a A man says he is from the gas company. Check politely before you let him in.
 
-# After you. | | | A2 | neutral | positive
-= phrase | L | you go first | You let another person go through a door before you. | پہلے آپ | "After you." "Oh, thank you very much."
-i The English "pehle aap". Hold the door as you say it; one offer is enough, and the other person just says thanks and goes.
-c You first.; Go ahead.; Thanks, that's kind.
-p After you (complete by itself)
-t "First you" → "After you". And don't argue three times: accept with "Thank you".
-a You and an older colleague reach the lift together. What do you say and do?
+# ring the bell | /ˌrɪŋ ðə ˈbel/ | ring thuh BEL ("th" as in "this") | A2
+= verb | L | press the button at a door | To press the button beside a door so that someone inside hears it. | گھنٹی بجانا | Ring the bell twice, she's a bit deaf. | child on tiptoe pressing a round button beside a house door
+= verb | F | sound familiar | To sound familiar (always "ring a bell"). | کچھ یاد آنا، سنا ہوا لگنا | Does the name Harris ring a bell? | man looking up thoughtfully with a finger on his chin
+i One ring, then wait half a minute. Ringing again and again sounds like an emergency or like bad manners.
+c ring the bell; ring the doorbell; ring the bell twice; ring a bell
+p ring the bell (past: rang; been rung)
+t "Give a bell" at a door → "Ring the bell". In British slang "give me a bell" means "phone me".
+a What do you do if you ring the bell and nobody comes?
+l I rang the bell because the address had rung a bell.
+
+# Would you mind holding the door? | | | B1
+= phrase | L | please keep it open for me | You ask someone to keep a door open while you come through. | ذرا دروازہ پکڑ لیں گے؟ | "Would you mind holding the door?" "Not at all, take your time."
+i Holding a door for the next person is basic manners in Britain, for men and women alike. Always say "thanks" when someone does it.
+c Not at all.; Thanks, that's kind.; I've got it, go ahead.
+p Would you mind + -ing?
+t The kind answer is "No, not at all". "Yes" would mean that you do mind.
+a You are carrying two heavy boxes towards a closing door. What do you say?
+

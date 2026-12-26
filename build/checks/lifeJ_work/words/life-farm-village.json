@@ -1,0 +1,1611 @@
+[
+ {
+  "id": "lf-farm-village-farm",
+  "word": "farm",
+  "ipa": "/fɑːm/",
+  "say": "FAHM",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "land for growing food or keeping animals",
+    "def": "An area of land and buildings used for growing crops or keeping animals.",
+    "ur": "کھیت، فارم",
+    "ex": "My uncle's got a small farm near Sahiwal.",
+    "photo": "small brick farmhouse beside green fields and a few cows"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "work on the land",
+    "def": "To grow crops or keep animals as a job.",
+    "ur": "کاشت کاری کرنا",
+    "ex": "His family have farmed this land for a hundred years."
+   }
+  ],
+  "implied": "In Britain \"a farm\" is a home, animals, fields and a business in one. A \"farmhouse\" in Pakistan is often a rich family's weekend party place; in Britain it is simply the farmer's house.",
+  "colls": [
+   "a dairy farm",
+   "live on a farm",
+   "a chicken farm",
+   "farm the land",
+   "a family farm"
+  ],
+  "pattern": "ON a farm; farm + land",
+  "trap": "\"He works in a farm\" → \"ON a farm\".",
+  "ask": "Would you be happy living on a farm for a year?",
+  "syn": [
+   {
+    "w": "field",
+    "diff": "one piece of the land"
+   },
+   {
+    "w": "ranch",
+    "diff": "a huge cattle farm in America"
+   }
+  ],
+  "opp": [],
+  "link": "They farm wheat on a farm that their great-grandfather bought."
+ },
+ {
+  "id": "lf-farm-village-farmer",
+  "word": "farmer",
+  "ipa": "/ˈfɑː.mə/",
+  "say": "FAH-muh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who runs a farm",
+    "def": "A person who owns or runs a farm.",
+    "ur": "کسان، زمیندار",
+    "ex": "Ask any farmer: it's never the right weather.",
+    "photo": "farmer in rubber boots checking young green plants at sunrise"
+   }
+  ],
+  "implied": "The British picture a farmer in boots, up at five and always complaining about the weather. It is a proud word, not a poor one.",
+  "colls": [
+   "a dairy farmer",
+   "a local farmer",
+   "a wheat farmer",
+   "a farmers' market",
+   "a small farmer"
+  ],
+  "pattern": "a farmer; a + crop/animal + farmer",
+  "trap": "\"Farmer\" covers both owner and worker in Pakistan. Abroad the hired person is a \"farm worker\". \"Agriculturist\" → \"farmer\".",
+  "ask": "What do city people not understand about a farmer's life?",
+  "syn": [
+   {
+    "w": "landowner",
+    "diff": "owns land but may not work on it"
+   },
+   {
+    "w": "peasant",
+    "diff": "historical, and an insult for a person today"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-field",
+  "word": "field",
+  "ipa": "/fiːld/",
+  "say": "FEELD",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "piece of farmland",
+    "def": "A piece of land for crops or animals, often with a fence or hedge round it.",
+    "ur": "کھیت",
+    "ex": "You can walk through the field if you close the gate.",
+    "photo": "wide green field with a narrow path under a cloudy sky"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "subject or area of work",
+    "def": "An area of study or work.",
+    "ur": "شعبہ، میدان",
+    "ex": "She's well known in her field."
+   }
+  ],
+  "implied": "In the British countryside there is one golden rule: leave every gate as you found it.",
+  "colls": [
+   "a wheat field",
+   "in the fields",
+   "an open field",
+   "a field of maize",
+   "an expert in the field",
+   "field of study"
+  ],
+  "pattern": "IN a field (of + crop); in the field OF + subject",
+  "trap": "\"Which is your field?\" → \"What field are you in?\" or \"What do you do?\". A cricket \"ground\" is not a \"field\" in Britain.",
+  "ask": "What can you see in the fields when you travel outside your city?",
+  "syn": [
+   {
+    "w": "meadow",
+    "diff": "grass with wild flowers"
+   },
+   {
+    "w": "pitch",
+    "diff": "for football or cricket"
+   }
+  ],
+  "opp": [],
+  "link": "An expert in the field of farming should spend some time in a field."
+ },
+ {
+  "id": "lf-farm-village-crop",
+  "word": "crop",
+  "ipa": "/krɒp/",
+  "say": "KROP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plant grown in large amounts",
+    "def": "A plant that farmers grow in large quantities, or the amount they get.",
+    "ur": "فصل",
+    "ex": "The rain came too early and ruined the crop.",
+    "photo": "farmer's hands holding golden rice plants in a sunny field"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "cut the edges off a photo",
+    "def": "To cut parts off a picture.",
+    "ur": "تصویر کے کنارے کاٹنا",
+    "ex": "Crop my thumb out before you post it."
+   }
+  ],
+  "implied": "A good crop is happiness for a whole village; news about crops is news about prices in the city.",
+  "colls": [
+   "a good crop",
+   "grow crops",
+   "the wheat crop",
+   "crop failure",
+   "crop a photo"
+  ],
+  "pattern": "a crop OF + plant; crop something out",
+  "trap": "\"Crop\" is what is in the field; \"harvest\" is collecting it. \"The crops is ready\" → \"The crop is ready\" or \"The crops ARE ready\".",
+  "ask": "What are the main crops in your part of the country?",
+  "syn": [
+   {
+    "w": "harvest",
+    "diff": "the gathering, or everything gathered"
+   },
+   {
+    "w": "produce",
+    "diff": "fruit and vegetables for sale"
+   }
+  ],
+  "opp": [],
+  "link": "In the picture of my father's crop, somebody has cropped my father."
+ },
+ {
+  "id": "lf-farm-village-wheat",
+  "word": "wheat",
+  "ipa": "/wiːt/",
+  "say": "WEET",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "plant used to make flour",
+    "def": "A plant whose grain is made into flour for bread.",
+    "ur": "گندم",
+    "ex": "The wheat turns gold in April.",
+    "photo": "golden wheat moving in the wind under a clear blue sky"
+   }
+  ],
+  "implied": "For an allergy or shopping, \"Does it contain wheat?\" is a serious question; in the field it is a poetic, golden word.",
+  "colls": [
+   "a field of wheat",
+   "wheat flour",
+   "grow wheat",
+   "the wheat harvest",
+   "whole wheat bread"
+  ],
+  "pattern": "wheat (no plural)",
+  "trap": "\"Wheats\" → \"wheat\". \"Gandum\" and \"aata\" are two words in English too: wheat is the plant, flour is the powder.",
+  "ask": "What foods could you not make without wheat?",
+  "syn": [
+   {
+    "w": "flour",
+    "diff": "the powder"
+   },
+   {
+    "w": "grain",
+    "diff": "the small hard seeds of any cereal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-sow",
+  "word": "sow",
+  "ipa": "/səʊ/",
+  "say": "SOH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put seeds in the ground",
+    "def": "To put seeds in or on the ground.",
+    "ur": "بیج بونا",
+    "ex": "They sow the rice in June.",
+    "photo": "farmer throwing seeds from a bag over brown ploughed earth"
+   }
+  ],
+  "implied": "Behind it is the old idea \"You reap what you sow\": your actions come back to you.",
+  "colls": [
+   "sow seeds",
+   "sow a crop",
+   "sow in spring",
+   "reap what you sow",
+   "sow doubt"
+  ],
+  "pattern": "sow, sowed, sown; sow something IN + place/month",
+  "trap": "\"Sow\" sounds exactly like \"so\" and \"sew\" (stitch). \"We sow plants\" → \"We sow SEEDS\" and \"plant trees\".",
+  "ask": "When do farmers sow the main crops where you come from?",
+  "syn": [
+   {
+    "w": "plant",
+    "diff": "put a seed, bulb or young plant in the ground"
+   }
+  ],
+  "opp": [
+   "harvest"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-plough",
+  "word": "plough",
+  "ipa": "/plaʊ/",
+  "say": "PLOW",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "turn over the soil",
+    "def": "To turn over the soil before planting.",
+    "ur": "ہل چلانا",
+    "ex": "The field was ploughed yesterday.",
+    "photo": "tractor pulling a plough and leaving dark lines in the earth"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "farm tool that turns the soil",
+    "def": "A large farm tool with blades, pulled by a tractor or animals.",
+    "ur": "ہل",
+    "ex": "An old wooden plough hangs on the wall."
+   }
+  ],
+  "implied": "\"Plough through\" a book or some paperwork means to finish it slowly without joy.",
+  "colls": [
+   "plough a field",
+   "a wooden plough",
+   "plough the land",
+   "plough through a report"
+  ],
+  "pattern": "plough + field; plough through something",
+  "trap": "It rhymes with \"now\", not with \"though\" or \"cough\". The American spelling \"plow\" shows the sound.",
+  "ask": "Have you ever seen a field ploughed with animals instead of a tractor?",
+  "syn": [
+   {
+    "w": "dig",
+    "diff": "by hand, with a spade"
+   }
+  ],
+  "opp": [],
+  "link": "After ploughing all day with a borrowed plough, he slept like a stone."
+ },
+ {
+  "id": "lf-farm-village-harvest",
+  "word": "harvest",
+  "ipa": "/ˈhɑː.vɪst/",
+  "say": "HAH-vist",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "gathering of crops",
+    "def": "The time when crops are gathered, or the amount gathered.",
+    "ur": "فصل کی کٹائی",
+    "ex": "Everyone comes home to help with the harvest.",
+    "photo": "families cutting golden wheat together in a bright field"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "gather crops",
+    "def": "To cut or pick crops when they are ready.",
+    "ur": "فصل کاٹنا",
+    "ex": "They harvest the mangoes by hand."
+   }
+  ],
+  "implied": "A warm word: work, family, food and thanks. British schools and churches still hold a \"harvest festival\" in autumn.",
+  "colls": [
+   "a good harvest",
+   "the rice harvest",
+   "harvest time",
+   "a poor harvest",
+   "harvest the crop"
+  ],
+  "pattern": "the harvest; harvest + crop",
+  "trap": "\"Cutting of the crops\" → \"the harvest\". The accent is on HAH, not \"har-VEST\".",
+  "ask": "What happens in a village at harvest time?",
+  "syn": [
+   {
+    "w": "crop",
+    "diff": "the plants themselves"
+   },
+   {
+    "w": "pick",
+    "diff": "for fruit, by hand"
+   }
+  ],
+  "opp": [
+   "sow"
+  ],
+  "link": "They harvested for ten days, and it was the best harvest in years."
+ },
+ {
+  "id": "lf-farm-village-cattle-shed",
+  "word": "cattle shed",
+  "ipa": "/ˈkæt.əl ʃed/",
+  "say": "KAT-ul shed",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "simple building for cows",
+    "def": "A simple building where cows or buffaloes are kept.",
+    "ur": "باڑا، مویشیوں کا چھپر",
+    "ex": "The buffaloes go into the cattle shed at night.",
+    "photo": "cows eating hay under a low tin roof"
+   }
+  ],
+  "implied": "Cattle sheds smell strongly, so a messy room may be called one, or more often \"a pigsty\".",
+  "colls": [
+   "clean out the cattle shed",
+   "in the cattle shed",
+   "a brick cattle shed"
+  ],
+  "pattern": "IN the cattle shed",
+  "trap": "\"House of the animals\" → \"cattle shed\" (cows), \"stable\" (horses), \"kennel\" (dogs).",
+  "ask": "Where are the animals kept in villages you know?",
+  "syn": [
+   {
+    "w": "barn",
+    "diff": "large building for hay and animals"
+   },
+   {
+    "w": "stable",
+    "diff": "for horses"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-barn",
+  "word": "barn",
+  "ipa": "/bɑːn/",
+  "say": "BAHN",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large farm building",
+    "def": "A large farm building for hay, grain or animals.",
+    "ur": "غلہ گودام، بڑا چھپر",
+    "ex": "We hid from the rain in an old barn.",
+    "photo": "big red wooden barn standing alone in a green field"
+   }
+  ],
+  "implied": "In Britain a \"barn conversion\" is a barn turned into a very expensive home, so today the word sounds stylish.",
+  "colls": [
+   "an old barn",
+   "a barn full of hay",
+   "a barn conversion",
+   "a wooden barn"
+  ],
+  "pattern": "IN a barn",
+  "trap": "\"Were you born in a barn?\" is a joking complaint to someone who leaves the door open. It is not a real question.",
+  "ask": "If you could turn an old barn into something, what would it be?",
+  "syn": [
+   {
+    "w": "shed",
+    "diff": "small and simple"
+   },
+   {
+    "w": "warehouse",
+    "diff": "for goods in a town"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-sheep",
+  "word": "sheep",
+  "ipa": "/ʃiːp/",
+  "say": "SHEEP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "farm animal with wool",
+    "def": "A farm animal kept for wool and meat.",
+    "ur": "بھیڑ",
+    "ex": "There was a sheep standing in the middle of the road.",
+    "photo": "white woolly sheep standing on a quiet country road"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "person who follows others",
+    "def": "A person who copies everyone else without thinking.",
+    "ur": "بھیڑ چال چلنے والا",
+    "ex": "Don't be a sheep, make up your own mind."
+   }
+  ],
+  "implied": "The British countryside is full of sheep, and \"counting sheep\" is what you do when you cannot sleep.",
+  "colls": [
+   "a flock of sheep",
+   "keep sheep",
+   "count sheep",
+   "like sheep",
+   "the black sheep of the family"
+  ],
+  "pattern": "one sheep, two sheep; a flock OF sheep",
+  "trap": "\"Sheeps\" → \"sheep\". Keep the vowel long: \"sheep\" is an animal, \"ship\" sails.",
+  "ask": "Do people in your area keep sheep or goats? What for?",
+  "syn": [
+   {
+    "w": "lamb",
+    "diff": "a young one, and the meat"
+   },
+   {
+    "w": "goat",
+    "diff": "has a beard and climbs everything"
+   }
+  ],
+  "opp": [],
+  "link": "We followed the guide like sheep, straight into a field of sheep."
+ },
+ {
+  "id": "lf-farm-village-buffalo",
+  "word": "buffalo",
+  "ipa": "/ˈbʌf.ə.ləʊ/",
+  "say": "BUF-uh-loh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large dark animal kept for milk",
+    "def": "A large, dark animal like a cow with curved horns, kept for its rich milk.",
+    "ur": "بھینس",
+    "ex": "They've got three buffaloes and sell the milk.",
+    "photo": "dark water buffalo resting in a muddy pond"
+   }
+  ],
+  "implied": "Many people in Britain have only seen one on television, and \"buffalo milk\" makes them think of Italian mozzarella. Say \"water buffalo\" to be clear.",
+  "colls": [
+   "a water buffalo",
+   "buffalo milk",
+   "keep buffaloes",
+   "milk the buffalo"
+  ],
+  "pattern": "plural buffaloes or buffalo",
+  "trap": "In America \"buffalo\" often means the wild bison. \"She-buffalo\" → simply \"buffalo\".",
+  "ask": "Which milk do you prefer in tea, buffalo or cow? Why?",
+  "syn": [
+   {
+    "w": "cow",
+    "diff": "lighter build, milk with less fat"
+   },
+   {
+    "w": "bison",
+    "diff": "the wild American animal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-milk",
+  "word": "milk",
+  "ipa": "/mɪlk/",
+  "say": "MILK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take milk from an animal",
+    "def": "To take milk from a cow, buffalo or goat.",
+    "ur": "دودھ دوہنا",
+    "ex": "She gets up at five to milk the cows.",
+    "photo": "woman sitting on a low stool milking a brown cow"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "get as much as possible unfairly",
+    "def": "To get all the advantage you can from a situation.",
+    "ur": "ناجائز فائدہ اٹھانا",
+    "ex": "He's got a cold, and he's really milking it."
+   }
+  ],
+  "implied": "\"Milking it\" is a friendly British tease for someone enjoying their illness, birthday or fame too much.",
+  "colls": [
+   "milk the cows",
+   "milk by hand",
+   "milk it",
+   "milk the situation"
+  ],
+  "pattern": "milk + animal; milk it / milk something FOR all it's worth",
+  "trap": "\"Take out the milk from the cow\" → \"milk the cow\".",
+  "ask": "Have you ever tried to milk an animal? What happened?",
+  "syn": [
+   {
+    "w": "exploit",
+    "diff": "stronger and more serious, for the figurative sense"
+   }
+  ],
+  "opp": [],
+  "link": "He hurt his hand milking a cow, and he's been milking it ever since."
+ },
+ {
+  "id": "lf-farm-village-hen",
+  "word": "hen",
+  "ipa": "/hen/",
+  "say": "HEN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "female chicken",
+    "def": "A female chicken, kept for its eggs.",
+    "ur": "مرغی",
+    "ex": "Our hens lay about six eggs a day.",
+    "photo": "brown hen walking in a yard with small yellow chicks"
+   }
+  ],
+  "implied": "In Britain a \"hen party\" or \"hen do\" is the bride's party with her women friends before the wedding. No chickens are involved!",
+  "colls": [
+   "keep hens",
+   "hens lay eggs",
+   "a hen house",
+   "a hen party",
+   "a mother hen"
+  ],
+  "pattern": "a hen; hens LAY eggs",
+  "trap": "\"The hen gives eggs\" → \"The hen LAYS eggs\". The meat is \"chicken\", never \"hen meat\".",
+  "ask": "Did anyone in your family keep hens?",
+  "syn": [
+   {
+    "w": "chicken",
+    "diff": "the general word and the meat"
+   },
+   {
+    "w": "cockerel",
+    "diff": "the male (UK), rooster in America"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-cockerel",
+  "word": "cockerel",
+  "ipa": "/ˈkɒk.ər.əl/",
+  "say": "KOK-uh-rul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "male chicken",
+    "def": "A young or adult male chicken, which makes a loud noise at dawn.",
+    "ur": "مرغا",
+    "ex": "The neighbours' cockerel starts at four in the morning.",
+    "photo": "colourful cockerel standing on a wall at sunrise"
+   }
+  ],
+  "implied": "Town people who move to the countryside famously complain about the cockerel, and the villagers famously laugh.",
+  "colls": [
+   "a noisy cockerel",
+   "a cockerel crows",
+   "wake up to a cockerel"
+  ],
+  "pattern": "a cockerel; cockerels crow",
+  "trap": "A cockerel says \"cock-a-doodle-doo\" in English, not \"kukroo-koo\". Many people avoid the short form \"cock\", because it is also a rude word.",
+  "ask": "What sounds wake you up in the morning?",
+  "syn": [
+   {
+    "w": "rooster",
+    "diff": "American, and safe everywhere"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-herd",
+  "word": "herd",
+  "ipa": "/hɜːd/",
+  "say": "HURD",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large group of animals",
+    "def": "A large group of the same kind of animal, such as cows or goats.",
+    "ur": "ریوڑ، گلہ",
+    "ex": "We had to wait while a herd of goats crossed.",
+    "photo": "herd of goats crossing a road in front of a stopped car"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "move people as a group",
+    "def": "To make a group of people move somewhere together.",
+    "ur": "ہانکنا، اکٹھا لے جانا",
+    "ex": "They herded us into a tiny waiting room."
+   }
+  ],
+  "implied": "When people say they were \"herded\", they are complaining that they were treated like animals.",
+  "colls": [
+   "a herd of cows",
+   "a herd of buffaloes",
+   "herd the goats",
+   "the herd instinct",
+   "be herded into a room"
+  ],
+  "pattern": "a herd OF + animals (sheep and birds: a flock)",
+  "trap": "\"Herd\" sounds exactly like \"heard\". \"A herd of sheeps\" → \"a flock of sheep\".",
+  "ask": "Have you ever been stuck on the road behind a herd?",
+  "syn": [
+   {
+    "w": "flock",
+    "diff": "sheep, goats or birds"
+   },
+   {
+    "w": "pack",
+    "diff": "dogs or wolves"
+   }
+  ],
+  "opp": [],
+  "link": "The guards herded us past a herd of cows."
+ },
+ {
+  "id": "lf-farm-village-shepherd",
+  "word": "shepherd",
+  "ipa": "/ˈʃep.əd/",
+  "say": "SHEP-ud",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who looks after sheep",
+    "def": "A person whose job is to look after sheep.",
+    "ur": "گڈریا، چرواہا",
+    "ex": "The shepherd whistled, and his dog ran round the flock.",
+    "photo": "shepherd with a stick and dog watching sheep on a hill"
+   }
+  ],
+  "implied": "Calm and old, with religious echoes. \"Shepherd's pie\" is a British dish of minced lamb under mashed potato.",
+  "colls": [
+   "a shepherd and his flock",
+   "a young shepherd",
+   "a shepherd boy",
+   "shepherd's pie"
+  ],
+  "pattern": "a shepherd",
+  "trap": "There is no \"f\" in it: SHEP-ud, never \"she-ferd\".",
+  "ask": "Would a shepherd's life make you calm or bored?",
+  "syn": [
+   {
+    "w": "farmer",
+    "diff": "owns the farm and does all kinds of work"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "hook": "sheep + herd: the person who herds sheep."
+ },
+ {
+  "id": "lf-farm-village-orchard",
+  "word": "orchard",
+  "ipa": "/ˈɔː.tʃəd/",
+  "say": "AW-chud",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "land with fruit trees",
+    "def": "An area of land where fruit trees are grown.",
+    "ur": "پھلوں کا باغ",
+    "ex": "They took us to a mango orchard outside Multan.",
+    "photo": "rows of mango trees heavy with fruit in warm light"
+   }
+  ],
+  "implied": "A lovely word with sweet, sunny feelings. In Britain it usually means apples.",
+  "colls": [
+   "a mango orchard",
+   "an apple orchard",
+   "plant an orchard",
+   "walk through the orchard"
+  ],
+  "pattern": "IN an orchard; a + fruit + orchard",
+  "trap": "\"Mango garden\" → \"mango orchard\". A \"garden\" in Britain is beside your house.",
+  "ask": "What fruit orchards are there near your home town?",
+  "syn": [
+   {
+    "w": "garden",
+    "diff": "flowers and grass by a house"
+   },
+   {
+    "w": "farm",
+    "diff": "the whole business"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-irrigate",
+  "word": "irrigate",
+  "ipa": "/ˈɪr.ɪ.ɡeɪt/",
+  "say": "IRR-i-gayt",
+  "level": "B2",
+  "register": "technical",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "bring water to crops",
+    "def": "To supply land with water so that crops can grow.",
+    "ur": "آبپاشی کرنا، پانی دینا",
+    "ex": "The fields are irrigated by a canal from the river.",
+    "photo": "water running in narrow channels between rows of green plants"
+   }
+  ],
+  "implied": "A geography-book and IELTS word. In the village talk, say \"water the fields\".",
+  "colls": [
+   "irrigate the land",
+   "irrigate crops",
+   "irrigated by canals",
+   "an irrigation system"
+  ],
+  "pattern": "irrigate + land; be irrigated BY + canal",
+  "trap": "For a pot or a garden, \"irrigate\" is far too grand → \"water the plants\".",
+  "ask": "How do farmers irrigate their land in your region?",
+  "syn": [
+   {
+    "w": "water",
+    "diff": "the everyday verb"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-canal",
+  "word": "canal",
+  "ipa": "/kəˈnæl/",
+  "say": "kuh-NAL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "man-made river",
+    "def": "A long, narrow waterway made by people for boats or for watering fields.",
+    "ur": "نہر",
+    "ex": "The boys jump into the canal when it's hot.",
+    "photo": "children jumping into a wide brown canal beside tall trees"
+   }
+  ],
+  "implied": "In Pakistan canals feed fields; in Britain they were built for boats, and now people walk, cycle and take holidays on them.",
+  "colls": [
+   "along the canal",
+   "the canal bank",
+   "a canal boat",
+   "dig a canal",
+   "swim in the canal"
+  ],
+  "pattern": "ON/ALONG the canal; IN the canal",
+  "trap": "The end is strong: kuh-NAL. \"Channel\" (CHAN-ul) is a TV station or the sea between England and France.",
+  "ask": "Is there a canal near you, and what do people do there?",
+  "syn": [
+   {
+    "w": "river",
+    "diff": "natural"
+   },
+   {
+    "w": "stream",
+    "diff": "small and natural"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-hand-pump",
+  "word": "hand pump",
+  "ipa": "/ˈhænd pʌmp/",
+  "say": "HAND pump",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine for getting water by hand",
+    "def": "A machine with a long handle that you move up and down to bring water from the ground.",
+    "ur": "نلکا، دستی پمپ",
+    "ex": "The whole street used to share one hand pump.",
+    "photo": "girl pushing the handle of an old iron water pump"
+   }
+  ],
+  "implied": "Outside South Asia people know it from old films or from charity adverts, so you may have to describe it.",
+  "colls": [
+   "an old hand pump",
+   "use a hand pump",
+   "water from the hand pump"
+  ],
+  "pattern": "pump water WITH/FROM a hand pump",
+  "trap": "In Pakistani English \"nalka\" may mean the tap or the pump: the indoor one is a \"tap\".",
+  "ask": "How did your grandparents get their water?",
+  "syn": [
+   {
+    "w": "well",
+    "diff": "deep hole with water at the bottom"
+   },
+   {
+    "w": "tap",
+    "diff": "in the house (faucet in America)"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-well",
+  "word": "well",
+  "ipa": "/wel/",
+  "say": "WEL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "deep hole for water",
+    "def": "A deep hole in the ground from which people take water.",
+    "ur": "کنواں",
+    "ex": "The well dries up every summer.",
+    "photo": "old round stone well with a rope and a metal bucket"
+   }
+  ],
+  "implied": "In stories, wells are for wishes: \"a wishing well\". In real life \"Is the well clean?\" is a health question.",
+  "colls": [
+   "dig a well",
+   "a deep well",
+   "draw water from a well",
+   "the village well",
+   "an oil well"
+  ],
+  "pattern": "a well; FROM a well",
+  "trap": "Do not say \"well of water\" → \"a well\". Keep it short: \"well\", not \"wheel\" or \"vell\".",
+  "ask": "Are there still wells in use where you live?",
+  "syn": [
+   {
+    "w": "tube well",
+    "diff": "South Asian; elsewhere say \"borehole\""
+   },
+   {
+    "w": "spring",
+    "diff": "water that comes out naturally"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-drought",
+  "word": "drought",
+  "ipa": "/draʊt/",
+  "say": "DROWT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long time without rain",
+    "def": "A long period with little or no rain.",
+    "ur": "خشک سالی، قحط",
+    "ex": "After two years of drought, half the farmers had left.",
+    "photo": "cracked dry ground with one dead tree under hot sun"
+   }
+  ],
+  "implied": "A heavy news word. In Britain three dry weeks may be called a drought, and visitors laugh.",
+  "colls": [
+   "a severe drought",
+   "suffer from drought",
+   "years of drought",
+   "during a drought"
+  ],
+  "pattern": "a drought; during a drought",
+  "trap": "It rhymes with \"out\", not \"thought\". And \"draught\" (DRAHFT) is cold air through a window.",
+  "ask": "What happens to prices in the city when there is a drought?",
+  "syn": [
+   {
+    "w": "dry spell",
+    "diff": "shorter and lighter"
+   },
+   {
+    "w": "famine",
+    "diff": "when people have no food"
+   }
+  ],
+  "opp": [
+   "flood"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-fertiliser",
+  "word": "fertiliser",
+  "ipa": "/ˈfɜː.tɪ.laɪ.zə/",
+  "say": "FUR-ti-ly-zuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "something that makes plants grow",
+    "def": "A natural or chemical substance added to soil to help plants grow.",
+    "ur": "کھاد",
+    "ex": "The price of fertiliser has gone through the roof.",
+    "photo": "farmer scattering white grains from a bucket over green plants"
+   }
+  ],
+  "implied": "Its price is politics in farming countries. The natural kind, from animals, is \"manure\".",
+  "colls": [
+   "chemical fertiliser",
+   "organic fertiliser",
+   "spread fertiliser",
+   "a bag of fertiliser"
+  ],
+  "pattern": "fertiliser (usually no plural); put fertiliser ON the fields",
+  "trap": "\"Put khaad\" → \"put fertiliser on the field\". American spelling: fertilizer.",
+  "ask": "Do people near you use chemical fertiliser or animal manure?",
+  "syn": [
+   {
+    "w": "manure",
+    "diff": "natural, from animals"
+   },
+   {
+    "w": "compost",
+    "diff": "from old leaves and kitchen waste"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-village",
+  "word": "village",
+  "ipa": "/ˈvɪl.ɪdʒ/",
+  "say": "VIL-ij",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small place in the country",
+    "def": "A small group of houses in the country, smaller than a town.",
+    "ur": "گاؤں",
+    "ex": "I spend every Eid in my grandparents' village.",
+    "photo": "small village with trees, a mosque and fields around it"
+   }
+  ],
+  "implied": "In Britain a village sounds pretty and expensive: a church, a pub, roses. In Pakistan it may mean fields, family roots and few services. Explain which picture you mean.",
+  "colls": [
+   "a small village",
+   "my grandparents' village",
+   "village life",
+   "a fishing village",
+   "the whole village"
+  ],
+  "pattern": "IN a village; come from a village",
+  "trap": "\"I am going to my village\" confuses the British → \"I'm going to visit my family in the country\". \"Villages people\" → \"people in villages\".",
+  "ask": "Describe a village you know: what do you see, hear and smell there?",
+  "syn": [
+   {
+    "w": "town",
+    "diff": "bigger, with shops and offices"
+   },
+   {
+    "w": "hamlet",
+    "diff": "only a few houses"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-villager",
+  "word": "villager",
+  "ipa": "/ˈvɪl.ɪ.dʒə/",
+  "say": "VIL-i-juh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who lives in a village",
+    "def": "A person who lives in a village.",
+    "ur": "گاؤں والا، دیہاتی",
+    "ex": "The villagers built the school themselves.",
+    "photo": "group of villagers sitting on rope beds under a big tree"
+   }
+  ],
+  "implied": "Neutral when you describe people. It is not an insult in English, unlike \"paindu\" in Pakistan.",
+  "colls": [
+   "local villagers",
+   "the villagers built it",
+   "an elderly villager",
+   "angry villagers"
+  ],
+  "pattern": "a villager; the villagers",
+  "trap": "\"Don't talk like a villager\" is a South Asian insult and does not work in English.",
+  "ask": "What can city people learn from villagers?",
+  "syn": [
+   {
+    "w": "local",
+    "diff": "anyone who lives in the place"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-rural",
+  "word": "rural",
+  "ipa": "/ˈrʊə.rəl/",
+  "say": "ROOR-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "of the countryside",
+    "def": "Connected with the countryside, not the city.",
+    "ur": "دیہی",
+    "ex": "Doctors don't want to work in rural areas.",
+    "photo": "quiet dirt road through green fields with one distant house"
+   }
+  ],
+  "implied": "The official, essay word. In chat, people say \"in the country\" or \"out in the countryside\".",
+  "colls": [
+   "rural areas",
+   "a rural community",
+   "rural life",
+   "rural poverty",
+   "a rural school"
+  ],
+  "pattern": "rural + noun",
+  "trap": "A hard word even for natives: ROOR-ul, two parts, with the tongue touching nothing in the first R.",
+  "ask": "What are the biggest problems in rural areas of your country?",
+  "syn": [
+   {
+    "w": "remote",
+    "diff": "far from everything"
+   },
+   {
+    "w": "country",
+    "diff": "everyday: \"a country road\""
+   }
+  ],
+  "opp": [
+   "urban"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-dirt-track",
+  "word": "dirt track",
+  "ipa": "/ˈdɜːt træk/",
+  "say": "DURT trak",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rough road of earth",
+    "def": "A narrow road with no hard surface, only earth.",
+    "ur": "کچی سڑک، کچا راستہ",
+    "ex": "It's two miles down a dirt track, so take it slowly.",
+    "photo": "motorbike raising dust on a narrow earth road between fields"
+   }
+  ],
+  "implied": "It warns the listener: mud when it rains, dust when it does not, and bad news for a low car.",
+  "colls": [
+   "down a dirt track",
+   "a bumpy dirt track",
+   "a muddy dirt track",
+   "follow the dirt track"
+  ],
+  "pattern": "DOWN/ALONG a dirt track",
+  "trap": "\"Kacha road\" → \"a dirt track\" (UK) or \"a dirt road\" (US).",
+  "ask": "Tell me about the worst road you have ever travelled on.",
+  "syn": [
+   {
+    "w": "lane",
+    "diff": "narrow country road, usually with a hard surface"
+   },
+   {
+    "w": "path",
+    "diff": "for walking"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-in-the-middle-of-nowhere",
+  "word": "in the middle of nowhere",
+  "ipa": "/ɪn ðə ˌmɪd.əl əv ˈnəʊ.weə/",
+  "say": "in thuh mid-ul uv NOH-wair",
+  "level": "B1",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "very far from any town",
+    "def": "In a place far from towns, shops and people.",
+    "ur": "ویرانے میں، دور دراز",
+    "ex": "The car broke down in the middle of nowhere.",
+    "photo": "single car on an empty straight road through flat desert land"
+   }
+  ],
+  "implied": "Funny when it is your own place, a little rude when you say it about someone else's home village.",
+  "colls": [
+   "live in the middle of nowhere",
+   "stuck in the middle of nowhere",
+   "a house in the middle of nowhere"
+  ],
+  "pattern": "be/live/get stuck + in the middle of nowhere",
+  "trap": "\"In the center of nowhere\" → \"in the MIDDLE of nowhere\".",
+  "ask": "Have you ever been stuck in the middle of nowhere?",
+  "syn": [
+   {
+    "w": "remote",
+    "diff": "neutral and more formal"
+   },
+   {
+    "w": "out in the sticks",
+    "diff": "informal, joking"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-peaceful",
+  "word": "peaceful",
+  "ipa": "/ˈpiːs.fəl/",
+  "say": "PEESS-ful",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "quiet and calm",
+    "def": "Quiet, calm and without trouble.",
+    "ur": "پُرسکون",
+    "ex": "It's so peaceful here once the tractors stop.",
+    "photo": "old man resting in a chair beside a calm green field"
+   }
+  ],
+  "implied": "The first word everyone uses about the countryside, sometimes followed by \"but I'd be bored after a week\".",
+  "colls": [
+   "a peaceful village",
+   "so peaceful",
+   "a peaceful place",
+   "a peaceful protest",
+   "peaceful and quiet"
+  ],
+  "pattern": "peaceful + noun; it's peaceful HERE",
+  "trap": "\"Peaceful\" is for places and moments; a person is \"calm\". \"Peace\" the noun: \"I want some peace\", not \"a peace\".",
+  "ask": "Where do you go when you need somewhere peaceful?",
+  "syn": [
+   {
+    "w": "quiet",
+    "diff": "little noise"
+   },
+   {
+    "w": "calm",
+    "diff": "for people, sea and weather"
+   }
+  ],
+  "opp": [
+   "hectic"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-whereabouts-is-your-village",
+  "word": "Whereabouts is your village?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask roughly where a place is",
+    "def": "You ask in which part of the country a place is.",
+    "ur": "آپ کا گاؤں کس طرف ہے؟",
+    "ex": "\"Whereabouts is your village?\" \"About an hour south of Lahore, near the canal.\""
+   }
+  ],
+  "implied": "\"Whereabouts\" asks for the general area, so nobody has to give an exact address. Friendlier than \"Where?\".",
+  "colls": [
+   "Is it far from here?",
+   "What's the nearest town?",
+   "How do you get there?"
+  ],
+  "pattern": "Whereabouts + be + place?",
+  "trap": "\"In which side is your village?\" → \"Whereabouts is your village?\".",
+  "ask": "Explain to a foreign friend whereabouts your family's village or town is.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-i-grew-up-on-a-farm",
+  "word": "I grew up on a farm.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say that you were a farm child",
+    "def": "You say that you spent your childhood on a farm.",
+    "ur": "میں کھیتوں میں پلا بڑھا ہوں",
+    "ex": "\"You're not scared of that cow?\" \"No, I grew up on a farm.\""
+   }
+  ],
+  "implied": "In Britain it earns respect: people imagine you strong, practical and used to early mornings.",
+  "colls": [
+   "I grew up in the country.",
+   "My family are farmers.",
+   "I'm a city person."
+  ],
+  "pattern": "grow up IN/ON + place",
+  "trap": "\"I was grown up in village\" → \"I grew up in a village\". Children \"grow up\"; parents \"bring them up\".",
+  "ask": "Where did you grow up, and how did it shape you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-what-do-you-grow-here",
+  "word": "What do you grow here?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about crops",
+    "def": "You ask a farmer which crops are planted.",
+    "ur": "آپ یہاں کیا اگاتے ہیں؟",
+    "ex": "\"What do you grow here?\" \"Mostly potatoes, and a bit of maize for the animals.\""
+   }
+  ],
+  "implied": "Farmers like this question, and it shows respect for the work. Asking \"How many acres have you got?\" is like asking somebody's salary.",
+  "colls": [
+   "Is it all wheat round here?",
+   "When's the harvest?",
+   "How's the crop this year?"
+  ],
+  "pattern": "grow + plants (not \"grow up\")",
+  "trap": "\"What do you cultivate?\" is too formal; \"What do you grow up?\" is wrong → \"What do you grow?\".",
+  "ask": "Interview a farmer: ask about crops, water, prices and weather.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-we-could-do-with-some-rain",
+  "word": "We could do with some rain.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that rain is needed",
+    "def": "You say that rain would be welcome.",
+    "ur": "بارش ہو جائے تو اچھا ہو",
+    "ex": "\"Lovely sunshine again.\" \"Yes, but we could do with some rain. The fields are bone dry.\""
+   }
+  ],
+  "implied": "\"Could do with\" is a soft British \"need\". The answer \"It's nice weather for ducks\" is a joke for when it finally pours.",
+  "colls": [
+   "The ground's bone dry.",
+   "They're forecasting rain.",
+   "It's rained too much this year."
+  ],
+  "pattern": "could do with + noun = need, would like",
+  "trap": "\"We are needing rain\" → \"We need some rain\" or \"We could do with some rain\". \"Need\" has no -ing.",
+  "ask": "What could you do with right now: rain, sleep, food, a holiday?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-close-the-gate-behind-you",
+  "word": "Close the gate behind you.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone to keep animals in",
+    "def": "You ask someone to shut the gate after they pass.",
+    "ur": "گزرنے کے بعد پھاٹک بند کر دیں",
+    "ex": "\"Can we walk through here?\" \"Of course. Just close the gate behind you.\""
+   }
+  ],
+  "implied": "The first law of the countryside: one open gate and the sheep are on the motorway.",
+  "colls": [
+   "Leave the gate as you found it.",
+   "Keep your dog on a lead.",
+   "Don't feed the horses."
+  ],
+  "pattern": "close something BEHIND you",
+  "trap": "\"Close the gate after going\" → \"Close the gate behind you\".",
+  "ask": "Tell a city friend three rules for walking across a farm.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-watch-out-for-the-bull",
+  "word": "Watch out for the bull!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "warn about a dangerous animal",
+    "def": "You warn someone about a male cow.",
+    "ur": "سانڈ سے بچ کر!",
+    "ex": "\"Shall we cut across this field?\" \"All right, but watch out for the bull!\""
+   }
+  ],
+  "implied": "It is said calmly as advice or shouted as a warning. Walk away from a bull slowly; do not run.",
+  "colls": [
+   "Mind the mud.",
+   "Is it safe to cross?",
+   "Don't get too close."
+  ],
+  "pattern": "watch out FOR + danger",
+  "trap": "\"Take care from the bull\" → \"Watch out for the bull\". \"Bull\" rhymes with \"full\".",
+  "ask": "Which animals are people scared of in the country, and should they be?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-everybody-knows-everybody",
+  "word": "Everybody knows everybody.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "describe a small community",
+    "def": "You say that in this place all the people know each other.",
+    "ur": "یہاں سب ایک دوسرے کو جانتے ہیں",
+    "ex": "\"Is it hard to keep a secret here?\" \"Impossible. Everybody knows everybody.\""
+   }
+  ],
+  "implied": "It can be praise (help is always near) or a sigh (so is gossip). The tone decides.",
+  "colls": [
+   "News travels fast.",
+   "It's a small place.",
+   "You can't keep a secret here."
+  ],
+  "pattern": "everybody + singular verb (knows)",
+  "trap": "\"Everybody know everybody\" → \"Everybody KNOWS everybody\".",
+  "ask": "Would you like to live where everybody knows everybody? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-i-couldnt-live-out-here",
+  "word": "I couldn't live out here.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that country life is not for you",
+    "def": "You say that you would not like to live so far from the city.",
+    "ur": "میں تو یہاں نہیں رہ سکتا",
+    "ex": "\"Isn't it gorgeous?\" \"It is, but I couldn't live out here. What do you do for milk?\""
+   }
+  ],
+  "implied": "Put something nice first, or your host may be hurt.",
+  "colls": [
+   "It's a bit quiet for me.",
+   "I'd miss the shops.",
+   "It's lovely for a weekend."
+  ],
+  "pattern": "couldn't + verb = would not be able to (imagined)",
+  "trap": "\"I can't live here\" sounds as if there is a real problem now; \"couldn't\" shows that you are only imagining.",
+  "ask": "City or village: where could you not live, and why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-these-are-from-our-own-trees",
+  "word": "These are from our own trees.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "give home-grown fruit",
+    "def": "You offer fruit that you grew yourself.",
+    "ur": "یہ ہمارے اپنے درختوں کے ہیں",
+    "ex": "\"These are from our own trees. Take the whole bag.\" \"Oh, that's so kind of you!\""
+   }
+  ],
+  "implied": "A proud, generous sentence. In Britain neighbours give away apples and courgettes; in Pakistan it is a box of mangoes.",
+  "colls": [
+   "We grew them ourselves.",
+   "They're fresh from the farm.",
+   "Take some home with you."
+  ],
+  "pattern": "our OWN + noun",
+  "trap": "\"These are of our own garden\" → \"These are FROM our own garden\".",
+  "ask": "Bring a neighbour some fruit from your family's land. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-farm-village-the-buffalos-just-had-a-calf",
+  "word": "The buffalo's just had a calf.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell news of a newborn animal",
+    "def": "You say that an animal has given birth.",
+    "ur": "بھینس نے ابھی بچہ دیا ہے",
+    "ex": "\"Why's everyone in the shed?\" \"The buffalo's just had a calf. Come and see!\""
+   }
+  ],
+  "implied": "\"Has had\" is the everyday way to talk about birth, for animals and people: \"My sister's just had a baby.\"",
+  "colls": [
+   "The cat's had kittens.",
+   "The goat's had twins.",
+   "She's due any day."
+  ],
+  "pattern": "have + a baby / a calf / kittens",
+  "trap": "\"The buffalo gave a baby\" → \"The buffalo's had a calf\". Young animals: calf, lamb, kid (goat), chick.",
+  "ask": "What baby animals have you seen or held?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

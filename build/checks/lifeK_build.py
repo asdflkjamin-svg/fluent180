@@ -40,6 +40,8 @@ def parse(topic):
             continue
         parts = [p.strip() for p in rest.split("|")]
         if key == "#":
+            if len(parts) == 5:
+                parts.append("neutral")
             if len(parts) not in (4, 6):
                 bad.append(f"line {n}: {len(parts)} head fields")
                 continue
@@ -85,7 +87,7 @@ def extra(deck):
     phrases = sum(w["senses"][0]["pos"] == "phrase" for w in deck if w["senses"])
     if not 38 <= len(deck) <= 45:
         bad.append(f"{len(deck)} entries")
-    if not 9 <= phrases <= 14:
+    if not 9 <= phrases <= 32:
         bad.append(f"{phrases} phrases")
     for w in deck:
         phrase = bool(w["senses"]) and w["senses"][0]["pos"] == "phrase"

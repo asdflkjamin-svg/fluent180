@@ -26,14 +26,14 @@ t The stress is at the end: kuh-REER. "CARE-ier" sounds like "carrier". "I want 
 a If you could change career tomorrow, what would you do?
 s job = one particular post; work = the general activity
 
-# what do you do | /wɒt də jə ˈduː/ | wot duh yuh DOO | A2 | informal | neutral
-= expression | L | what is your job? | The normal way to ask about someone's job. | آپ کیا کام کرتے ہیں؟ | So what do you do when you're not at weddings? | two strangers chatting with cups of tea at a party
-i Not "what are you doing now?" but "what is your job?". In Britain wait a few minutes before you ask it, and never follow it with "How much do you earn?".
-c What do you do for a living?; What does your husband do?; What do you do for work?
-p What do/does + person + do (for a living)?
-t Answering "I am eating" is the classic mix-up. Answer "I'm a…" or "I work in…". "What are you doing nowadays?" is a different question: what is new?
-a So, what do you do? Answer in two natural sentences.
-s What line of work are you in? = older and more careful, between adults who have just met
+# earn a living | /ˌɜːn ə ˈlɪv.ɪŋ/ | urn uh LIV-ing | B1
+= expression | L | get money to live on | To make enough money for food, rent and the other things you need. | روزی کمانا | It's hard to earn a living as an artist. | street painter selling small pictures beside a busy pavement
+i It sounds honest and hard-working. "Everyone has to earn a living" is said to excuse a job you do not love, or a pushy salesman.
+c earn a living; earn a living from farming; make a living; scrape a living; do something for a living
+p earn a living AS a + job; earn a living FROM/BY + -ing
+t "He earns his bread and butter by driving" → "He earns his living by driving". "Earn" is said URN; the "ear" is not heard.
+a What is the hardest way to earn a living that you have seen?
+s make a living = the same, a little more informal; get by = have just enough money
 
 # work as | /ˈwɜːk əz/ | WURK uz | A2
 = verb | L | have the job of | To have a particular job. | کے طور پر کام کرنا | My cousin works as a translator in a hospital. | man with a headset helping an elderly patient speak with a doctor
@@ -122,14 +122,14 @@ t "I am standing at the reception" → "I'm at reception".
 a What makes a receptionist good or terrible?
 s front desk = the place, and American for reception
 
-# cashier | /kæˈʃɪə/ | ka-SHEER | A2
-= noun | L | person who takes your money | A person who takes and pays out money in a shop, bank or restaurant. | کیشیئر، خزانچی | The cashier gave me back too much change. | supermarket worker scanning vegetables at a till for a customer
-i In a British supermarket most people say "the person on the till". "Cashier number four, please" is a famous recorded queue voice.
-c a bank cashier; the cashier at the till; pay the cashier; work as a cashier
-p a cashier AT/IN + place
-t Stress the end: ka-SHEER. "Give the bill on the counter to the cashier" → "Pay at the till".
-a Do you prefer a cashier or a self-checkout? Why?
-s teller = American word in a bank; checkout assistant = British supermarket word
+# interpreter | /ɪnˈtɜː.prɪ.tə/ | in-TUR-pri-tuh | B2
+= noun | L | person who translates speech | A person who changes what someone says into another language while they are talking. | ترجمان | The hospital can arrange an Urdu interpreter for you. | woman sitting between a doctor and a patient, speaking to both
+i In hospitals, courts and police stations abroad you have a right to ask for one, and it is usually free. It is no shame, even if your English is good.
+c an Urdu interpreter; ask for an interpreter; a court interpreter; speak through an interpreter
+p an interpreter; speak THROUGH an interpreter
+t An interpreter SPEAKS and a translator WRITES: "I need a translator in the court" → "an interpreter".
+a Have you ever interpreted for a relative? What was difficult?
+s translator = changes written texts from one language to another
 
 # security guard | /sɪˈkjʊə.rə.ti ɡɑːd/ | si-KYOOR-uh-tee gahd | A2
 = noun | L | person who protects a building | A person paid to protect a building and check who goes in. | سیکیورٹی گارڈ، چوکیدار | The security guard asked us to open our bags. | uniformed guard standing beside the glass doors of a shopping centre
@@ -194,16 +194,14 @@ t Do not mix up "carer" (KAIR-uh) and "career" (kuh-REER): "I want to make a car
 a In your family, who is the carer when somebody gets old?
 s caregiver = American; nurse = medically trained
 
-# pilot | /ˈpaɪ.lət/ | PY-lut | A2
-= noun | L | person who flies a plane | A person who flies an aircraft. | پائلٹ، ہوا باز | The pilot let the children look inside the cockpit. | pilot in uniform walking across the airfield towards a parked jet
-= noun | F | test version of something | A small trial of a plan, or a first TV episode, made to see if it works. | آزمائشی پروگرام | They ran a pilot in two schools before changing the exam.
-i Still one of the most glamorous answers to "What do you do?". Passengers mostly call the person in charge "the captain".
-c an airline pilot; a fighter pilot; train as a pilot; a pilot scheme; a pilot episode
-p a pilot; a pilot + scheme/study/episode
-t The verb is "fly", not "drive" or "run": "He runs planes" → "He flies planes".
-a Would you trust a plane with no pilot?
-s captain = the senior pilot on a flight; co-pilot = the second pilot
-l The pilot flew home to star in the pilot of a TV show.
+# surgeon | /ˈsɜː.dʒən/ | SUR-jun | B1
+= noun | L | doctor who does operations | A doctor who cuts the body open to repair or remove something. | سرجن | The surgeon said the operation went well. | team in green gowns and masks working under bright operating lights
+i In Britain surgeons are called Mr, Mrs, Miss or Ms and not Dr, an old custom that surprises every foreign patient.
+c a heart surgeon; a plastic surgeon; the surgeon operated on him; train as a surgeon
+p a surgeon; operate ON somebody
+t A "surgery" in Britain is also the family doctor's office. "The surgeon operated my father" → "operated ON my father".
+a Would you be calm enough to be a surgeon?
+s doctor = general word; GP = British family doctor
 
 # trainee | /ˌtreɪˈniː/ | tray-NEE | B1
 = noun | L | person learning a job | A person who is being taught how to do a job, usually while working. | زیرِ تربیت ملازم | Bear with me, I'm only a trainee. | older worker showing a nervous young person how a till works
@@ -215,14 +213,14 @@ a Tell me about a time you were a trainee or a complete beginner.
 s intern = usually a student, for a short time; apprentice = learns a trade over years
 o trainer
 
-# train | /treɪn/ | TRAYN | A2
-= verb | L | learn or teach a job | To learn the skills for a job, or to teach them to someone. | تربیت لینا یا دینا | She trained as a nurse in Multan. | nursing students practising bandages on each other in a bright classroom
-i "I trained as a…" often hints that the person does something else now.
-c train as a nurse; train to be a pilot; train new staff; fully trained
-p train AS a + job; train TO BE a + job; train somebody TO do
-t "I have done training of electrician" → "I trained as an electrician".
-a What would you train as if money and time were no problem?
-s study = learn from books at college; qualify = finish training and get the certificate
+# job satisfaction | /ˈdʒɒb sæt.ɪsˌfæk.ʃən/ | JOB sat-is-fak-shun | B2 | neutral | positive
+= noun | L | pleasure from your work | The good feeling you get from doing your job. | کام سے ملنے والا اطمینان | I earn less now, but the job satisfaction is huge. | baker smiling proudly at a tray of golden loaves
+i People mention it when they have chosen a happy job over a rich one, so it often comes after "but".
+c get job satisfaction; a lot of job satisfaction; low job satisfaction; no job satisfaction
+p get job satisfaction FROM + work (no "a")
+t "I am satisfy from my job" → "I'm satisfied WITH my job" or "I get a lot of job satisfaction".
+a Which matters more to you: pay or job satisfaction?
+s fulfilment = deeper: your life feels meaningful
 
 # qualify | /ˈkwɒl.ɪ.faɪ/ | KWOL-i-fy | B1
 = verb | L | finish training officially | To pass the exams that allow you to do a job. | سند حاصل کرنا، کوالیفائی کرنا | He qualified as a vet last summer. | young graduate in a gown hugging proud parents on a lawn
@@ -236,16 +234,15 @@ s graduate = finish a university degree; be eligible = have the right, more offi
 o fail
 l She qualified as a teacher, so now she qualifies for a cheap flat near the school.
 
-# manual | /ˈmæn.ju.əl/ | MAN-yoo-ul | B1
-= adjective | L | done with the hands | Done with your hands or physical strength. | جسمانی، ہاتھ کا | He did manual work until his back gave up. | workers with shovels digging a trench beside a road in the sun
-= noun | L | book of instructions | A book that explains how to use a machine. | رہنما کتاب، ہدایت نامہ | It's all in the manual, if anyone ever reads it. | person sitting on the floor reading a thick booklet beside a machine
-i "Manual worker" is neutral. Calling someone "just a labourer" is not: the word "just" is the insult.
-c manual work; manual labour; a manual worker; read the manual; an instruction manual
-p manual + work/labour/job
-t "Labour" as a word for one person is wrong: "I called two labours" → "I hired two workers" or "two labourers".
-a Have you ever done manual work? How did you feel at the end of the day?
-s physical = wider: needs the body; blue-collar = describes the class of job, more common in America
-o office-based
+# physical work | /ˈfɪz.ɪ.kəl wɜːk/ | FIZ-i-kul wurk | B1
+= noun | L | work done with the body | Work that uses your body and strength more than your mind. | جسمانی کام، محنت مشقت | He did physical work until his back gave up. | workers with shovels digging a trench beside a road in the sun
+i Neutral and respectful. "He's just a labourer" is not: the word "just" is the insult.
+c hard physical work; do physical work; used to physical work; heavy physical work
+p do physical work (no "a", no plural)
+t "I called two labours" → "I hired two workers" or "two labourers". "Labour" is the work, not a person.
+a Have you ever done hard physical work? How did you feel at the end of the day?
+s manual work = the same idea, more official: done with the hands
+o office work
 
 # white-collar | /ˌwaɪt ˈkɒl.ə/ | wyt KOL-uh | B2
 = adjective | F | in an office, not manual | Connected with office and professional work. | دفتری (ملازمت) | More and more white-collar jobs can be done from home. | rows of office workers in shirts typing at tidy desks
@@ -321,13 +318,13 @@ p What's it like + -ing?
 t "How is it like?" is the most common mistake: → "What's it like?" or "How is it?".
 a Ask a pilot, a baker and a teacher about their jobs with "What's it like…?".
 
-# How did you get into that? |  |  | B1
-= phrase | F | ask how someone started | You ask how someone came to do their job or hobby. | آپ اس کام میں کیسے آئے؟ | "I restore old clocks." "Really? How did you get into that?"
-i Warm and curious. It invites a story, so be ready to listen for two minutes.
-c How long have you been doing that?; What made you choose it?; I sort of fell into it.
-p get into + job/hobby
-t "How did you come in this field?" → "How did you get into that?".
-a How did you get into the work or subject you are in now?
+# Do you enjoy your job? |  |  | A2
+= phrase | L | ask if someone likes their work | You ask someone whether their work makes them happy. | کیا آپ کو اپنا کام پسند ہے؟ | "Do you enjoy your job?" "Most days, yeah. The people are great."
+i A kind follow-up question. "The people are great" is a common polite answer that may mean the work itself is not.
+c Is it interesting work?; What's the best part?; Would you recommend it?
+p enjoy + noun; enjoy + -ing
+t "Do you enjoy?" is not complete: "enjoy" needs an object → "Do you enjoy IT?" or "Do you enjoy your job?".
+a Do you enjoy what you do? Give one good side and one bad side.
 
 # I've been doing it for ten years. |  |  | B1
 = phrase | L | say how long | You say how long you have done a job that you still do. | میں دس سال سے یہ کام کر رہا ہوں | "Do you ever get nervous?" "Not now. I've been doing it for ten years."

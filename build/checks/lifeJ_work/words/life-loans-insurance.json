@@ -1,0 +1,1577 @@
+[
+ {
+  "id": "lf-loans-insurance-take-out-a-loan",
+  "word": "take out a loan",
+  "ipa": "/ˌteɪk aʊt ə ˈləʊn/",
+  "say": "tayk owt uh LOHN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "arrange to borrow from a bank",
+    "def": "To arrange to borrow money officially.",
+    "ur": "قرض لینا (بینک سے)",
+    "ex": "They took out a loan to pay for the wedding.",
+    "photo": "couple signing papers across a desk from a bank worker"
+   }
+  ],
+  "implied": "A neutral, business-like phrase. \"He's borrowed money\" from a friend sounds more personal and more worrying.",
+  "colls": [
+   "take out a loan",
+   "take out a big loan",
+   "take out a loan for a car",
+   "take out insurance"
+  ],
+  "pattern": "take out a loan FOR/TO + reason",
+  "trap": "\"I took loan from bank\" → \"I took OUT A loan\" or \"I got a loan from the bank\".",
+  "ask": "What is worth taking out a loan for, and what is not?",
+  "syn": [
+   {
+    "w": "borrow",
+    "diff": "general, from anybody"
+   }
+  ],
+  "opp": [
+   "pay off a loan"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-lender",
+  "word": "lender",
+  "ipa": "/ˈlen.də/",
+  "say": "LEN-duh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "bank or person who lends money",
+    "def": "A bank, company or person that lends money.",
+    "ur": "قرض دینے والا",
+    "ex": "Compare at least three lenders before you choose.",
+    "photo": "bank worker behind a desk listening to a worried young couple"
+   }
+  ],
+  "implied": "In adverts lenders smile; in letters after a missed payment they do not.",
+  "colls": [
+   "a mortgage lender",
+   "a high-street lender",
+   "your lender",
+   "an online lender",
+   "choose a lender"
+  ],
+  "pattern": "a lender",
+  "trap": "LEND gives, BORROW takes: \"Can you borrow me 500?\" → \"Can you LEND me 500?\".",
+  "ask": "Would you rather borrow from a bank or from a relative? Why?",
+  "syn": [
+   {
+    "w": "creditor",
+    "diff": "anyone you owe money to, formal"
+   },
+   {
+    "w": "loan shark",
+    "diff": "illegal, dangerous lender"
+   }
+  ],
+  "opp": [
+   "borrower"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-repay",
+  "word": "repay",
+  "ipa": "/rɪˈpeɪ/",
+  "say": "ri-PAY",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "give borrowed money back",
+    "def": "To give back money that you borrowed.",
+    "ur": "واپس کرنا، چکانا",
+    "ex": "We're repaying it over five years.",
+    "photo": "hands counting notes into another person's open palm"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "do something good in return",
+    "def": "To do something kind for someone because they helped you.",
+    "ur": "احسان کا بدلہ دینا",
+    "ex": "How can I ever repay you?"
+   }
+  ],
+  "implied": "\"How can I ever repay you?\" after a big kindness is warm; the answer is \"Don't be silly.\"",
+  "colls": [
+   "repay a loan",
+   "repay the money",
+   "repay in full",
+   "repay a kindness",
+   "monthly repayments"
+  ],
+  "pattern": "repay money TO somebody; repay somebody FOR something",
+  "trap": "\"I will return your money\" is fine, but \"I will give back you\" → \"I'll pay you back\" or \"repay you\".",
+  "ask": "How would you repay someone who helped you at the worst moment of your life?",
+  "syn": [
+   {
+    "w": "pay back",
+    "diff": "the everyday phrase, between friends"
+   }
+  ],
+  "opp": [
+   "borrow"
+  ],
+  "link": "She repaid the money quickly, but she can never repay his kindness."
+ },
+ {
+  "id": "lf-loans-insurance-pay-off",
+  "word": "pay off",
+  "ipa": "/ˌpeɪ ˈɒf/",
+  "say": "pay OFF",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "finish paying a debt",
+    "def": "To pay the last part of the money you owe.",
+    "ur": "پورا قرض چکا دینا",
+    "ex": "We paid off the car last month.",
+    "photo": "smiling woman tearing up a paper at a kitchen table"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "bring good results",
+    "def": "To bring success after a lot of work.",
+    "ur": "رنگ لانا، فائدہ دینا",
+    "ex": "All that revision paid off."
+   }
+  ],
+  "implied": "\"We've paid it off!\" deserves congratulations: it is a real moment of freedom.",
+  "colls": [
+   "pay off a loan",
+   "pay off your debts",
+   "pay off the mortgage",
+   "hard work pays off",
+   "finally paid off"
+  ],
+  "pattern": "pay something off; something pays off (no object)",
+  "trap": "\"My loan is cleared\" → \"I've paid off my loan\".",
+  "ask": "When did hard work really pay off for you?",
+  "syn": [
+   {
+    "w": "settle",
+    "diff": "formal: pay what you owe on a bill"
+   },
+   {
+    "w": "clear",
+    "diff": "pay a debt completely"
+   }
+  ],
+  "opp": [],
+  "link": "His second job paid off: he paid off the loan in a year."
+ },
+ {
+  "id": "lf-loans-insurance-interest-rate",
+  "word": "interest rate",
+  "ipa": "/ˈɪn.trəst reɪt/",
+  "say": "IN-trust rayt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cost of borrowing as a percentage",
+    "def": "The percentage a bank charges for a loan or pays on savings.",
+    "ur": "شرحِ سود",
+    "ex": "What's the interest rate after the first year?",
+    "photo": "worried couple looking at papers with a small house model beside"
+   }
+  ],
+  "implied": "News about interest rates is dinner talk in Britain, because it changes everyone's mortgage. If you avoid interest for religious reasons, say so simply: \"I don't take loans with interest.\"",
+  "colls": [
+   "a high interest rate",
+   "interest rates rise",
+   "a fixed interest rate",
+   "cut interest rates",
+   "a low interest rate"
+  ],
+  "pattern": "an interest rate OF + per cent",
+  "trap": "\"Rate of interest is too much\" → \"The interest rate's too high\". Only two beats: IN-trust.",
+  "ask": "How do changes in interest rates affect ordinary families?",
+  "syn": [
+   {
+    "w": "APR",
+    "diff": "the whole yearly cost of a loan, with fees"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-credit-score",
+  "word": "credit score",
+  "ipa": "/ˈkred.ɪt skɔː/",
+  "say": "KRED-it skaw",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "number showing how safely you borrow",
+    "def": "A number that tells lenders how likely you are to pay back money.",
+    "ur": "کریڈٹ سکور، مالی ساکھ",
+    "ex": "Paying one bill late can hurt your credit score.",
+    "photo": "person smiling at a phone while paying bills at a table"
+   }
+  ],
+  "implied": "New arrivals in Britain or America have no score at all, so even honest, rich people are refused a phone contract at first.",
+  "colls": [
+   "a good credit score",
+   "check your credit score",
+   "build up a credit score",
+   "damage your credit score"
+  ],
+  "pattern": "a credit score OF + number",
+  "trap": "It is not a bank balance: rich people can have a poor score, and poor people a good one.",
+  "ask": "Is it fair to judge people by a credit score?",
+  "syn": [
+   {
+    "w": "credit history",
+    "diff": "the full record behind the number"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-guarantor",
+  "word": "guarantor",
+  "ipa": "/ˌɡær.ənˈtɔː/",
+  "say": "garr-un-TAW",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who promises to pay for you",
+    "def": "Someone who agrees to pay your rent or loan if you cannot.",
+    "ur": "ضامن",
+    "ex": "The landlord wants a guarantor who lives in the UK.",
+    "photo": "father signing a paper beside his nervous daughter at a desk"
+   }
+  ],
+  "implied": "Asking someone to be your guarantor is a very big favour: they can lose real money. Give them an easy way to say no.",
+  "colls": [
+   "need a guarantor",
+   "act as guarantor",
+   "find a guarantor",
+   "my dad's my guarantor"
+  ],
+  "pattern": "be a guarantor FOR somebody",
+  "trap": "\"Give me your guarantee\" → \"Would you be my guarantor?\". The strong beat is at the end: TAW.",
+  "ask": "Would you be a guarantor for a cousin? What would you ask first?",
+  "syn": [
+   {
+    "w": "witness",
+    "diff": "only sees you sign, does not pay"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-debt-collector",
+  "word": "debt collector",
+  "ipa": "/ˈdet kəˌlek.tə/",
+  "say": "DET kuh-lek-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who comes to get money owed",
+    "def": "A person whose job is to get money from people who owe it.",
+    "ur": "قرض وصول کرنے والا",
+    "ex": "We ignored the letters until a debt collector knocked.",
+    "photo": "stern person with a folder knocking at a flat door"
+   }
+  ],
+  "implied": "The word brings shame and fear, but in Britain they have strict rules: they may not threaten you or push into your home.",
+  "colls": [
+   "a debt collector",
+   "hear from debt collectors",
+   "a debt collection agency",
+   "debt collectors at the door"
+  ],
+  "pattern": "a debt collector",
+  "trap": "The B is silent: DET, not \"debbt\". \"Recovery agent\" → \"debt collector\".",
+  "ask": "What should a person do when a debt collector phones?",
+  "syn": [
+   {
+    "w": "bailiff",
+    "diff": "British, sent by a court, has more power"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-loan-shark",
+  "word": "loan shark",
+  "ipa": "/ˈləʊn ʃɑːk/",
+  "say": "LOHN shahk",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "illegal lender",
+    "def": "A person who lends money illegally at a very high price and may use threats.",
+    "ur": "سود خور",
+    "ex": "She borrowed two hundred from a loan shark and paid back a thousand.",
+    "photo": "menacing man counting banknotes in a dark narrow street"
+   }
+  ],
+  "implied": "The strongest warning you can give a friend: \"He's a loan shark, stay away.\"",
+  "colls": [
+   "borrow from a loan shark",
+   "go to a loan shark",
+   "get mixed up with loan sharks"
+  ],
+  "pattern": "a loan shark",
+  "trap": "A bank with high interest is not a loan shark; the word means an illegal, frightening person.",
+  "ask": "Why do people go to a loan shark when they know the danger?",
+  "syn": [
+   {
+    "w": "lender",
+    "diff": "legal and neutral"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "hook": "A shark smells blood in the water; this one smells people in trouble."
+ },
+ {
+  "id": "lf-loans-insurance-in-the-red",
+  "word": "in the red",
+  "ipa": "/ɪn ðə ˈred/",
+  "say": "in thuh RED",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "with less than nothing in the bank",
+    "def": "Owing the bank money, because you have spent more than you had.",
+    "ur": "منفی بیلنس میں، قرض دار",
+    "ex": "I'm always in the red by the twentieth.",
+    "photo": "empty purse lying open beside unpaid bills on a table"
+   }
+  ],
+  "implied": "Lighter than \"in debt\": people admit it with a laugh. Companies can be in the red too.",
+  "colls": [
+   "be in the red",
+   "go into the red",
+   "back in the red",
+   "two hundred pounds in the red"
+  ],
+  "pattern": "be/go IN(TO) the red",
+  "trap": "\"My account is in minus\" → \"I'm overdrawn\" or \"I'm in the red\".",
+  "ask": "What sort of month puts you in the red?",
+  "syn": [
+   {
+    "w": "overdrawn",
+    "diff": "the exact bank word"
+   },
+   {
+    "w": "in debt",
+    "diff": "owing money, more serious"
+   }
+  ],
+  "opp": [
+   "in the black"
+  ],
+  "link": "",
+  "hook": "Banks used to write debts in red ink."
+ },
+ {
+  "id": "lf-loans-insurance-run-up",
+  "word": "run up",
+  "ipa": "/ˌrʌn ˈʌp/",
+  "say": "run UP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "let a debt grow",
+    "def": "To let a bill or debt become big.",
+    "ur": "(قرض یا بل) چڑھا لینا",
+    "ex": "Her son ran up a huge bill on her card.",
+    "photo": "teenager on a sofa with shopping bags and a bank card"
+   }
+  ],
+  "implied": "It suggests carelessness: nobody \"runs up\" a sensible debt.",
+  "colls": [
+   "run up a debt",
+   "run up a bill",
+   "run up huge debts",
+   "run up a phone bill"
+  ],
+  "pattern": "run up + debt/bill",
+  "trap": "\"He made too much loan on himself\" → \"He ran up a lot of debt\".",
+  "ask": "What is the biggest bill you or a friend ever ran up by accident?",
+  "syn": [
+   {
+    "w": "build up",
+    "diff": "grow slowly, can be neutral"
+   }
+  ],
+  "opp": [
+   "pay off"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-fall-behind",
+  "word": "fall behind",
+  "ipa": "/ˌfɔːl bɪˈhaɪnd/",
+  "say": "fawl bi-HYND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "not pay on time",
+    "def": "To fail to pay or do something by the time it is due.",
+    "ur": "پیچھے رہ جانا (ادائیگی میں)",
+    "ex": "They fell behind with the rent when he lost his job.",
+    "photo": "worried tenant holding several unopened envelopes in a hallway"
+   }
+  ],
+  "implied": "It sounds unlucky and not dishonest, so it is the kind phrase to use about yourself or others.",
+  "colls": [
+   "fall behind with payments",
+   "fall behind on the rent",
+   "fall behind at school",
+   "fall further behind"
+  ],
+  "pattern": "fall behind WITH/ON + payments",
+  "trap": "\"I am back in my installments\" → \"I've fallen behind with my payments\".",
+  "ask": "What should a bank do when an honest person falls behind?",
+  "syn": [
+   {
+    "w": "miss a payment",
+    "diff": "one time only"
+   },
+   {
+    "w": "owe",
+    "diff": "the simple fact"
+   }
+  ],
+  "opp": [
+   "keep up"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-default",
+  "word": "default",
+  "ipa": "/dɪˈfɔːlt/",
+  "say": "di-FAWLT",
+  "level": "C1",
+  "register": "formal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "fail to pay a debt",
+    "def": "To fail to pay money that you legally owe.",
+    "ur": "نادہندہ ہونا",
+    "ex": "If you default on the loan, you could lose the house.",
+    "photo": "family carrying boxes out of a house beside a parked van"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "what happens if you change nothing",
+    "def": "The standard choice on a machine or program unless you change it.",
+    "ur": "پہلے سے طے شدہ ترتیب",
+    "ex": "The default is silent, so turn the sound on."
+   }
+  ],
+  "implied": "In a loan letter it is a frightening word. On a phone it is harmless.",
+  "colls": [
+   "default on a loan",
+   "default on payments",
+   "in default",
+   "the default setting",
+   "by default"
+  ],
+  "pattern": "default ON + loan",
+  "trap": "\"He is a defaulter\" is South Asian newspaper English → \"He defaulted on his loan\". On a phone, \"by default\" means \"unless you change it\".",
+  "ask": "What can people do before they default on a loan?",
+  "syn": [
+   {
+    "w": "miss a payment",
+    "diff": "smaller and earlier step"
+   }
+  ],
+  "opp": [],
+  "link": "He defaulted on the loan because his default answer to every letter was silence."
+ },
+ {
+  "id": "lf-loans-insurance-bankrupt",
+  "word": "bankrupt",
+  "ipa": "/ˈbæŋ.krʌpt/",
+  "say": "BANK-rupt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "officially unable to pay debts",
+    "def": "Officially unable to pay what you owe.",
+    "ur": "دیوالیہ",
+    "ex": "He was bankrupt at thirty and a millionaire at forty.",
+    "photo": "owner locking the door of an empty shop for the last time"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "having none of something good",
+    "def": "Completely without a good quality such as morals or ideas.",
+    "ur": "خالی، محروم",
+    "ex": "The whole plan is morally bankrupt."
+   }
+  ],
+  "implied": "It is a legal status, but friends also exaggerate: \"This wedding will bankrupt me!\"",
+  "colls": [
+   "go bankrupt",
+   "be declared bankrupt",
+   "nearly bankrupt",
+   "a bankrupt company",
+   "morally bankrupt"
+  ],
+  "pattern": "go bankrupt; be bankrupt",
+  "trap": "\"He became bankruptcy\" → \"He WENT bankrupt\". The noun is \"bankruptcy\".",
+  "ask": "Can going bankrupt teach a person something useful?",
+  "syn": [
+   {
+    "w": "broke",
+    "diff": "informal: no money this week"
+   },
+   {
+    "w": "insolvent",
+    "diff": "formal, for companies"
+   }
+  ],
+  "opp": [],
+  "link": "The bankrupt company blamed a bankrupt idea."
+ },
+ {
+  "id": "lf-loans-insurance-spread-the-cost",
+  "word": "spread the cost",
+  "ipa": "/ˌspred ðə ˈkɒst/",
+  "say": "spred thuh KOST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "pay in several parts",
+    "def": "To pay for something in smaller amounts over time.",
+    "ur": "قسطوں میں ادا کرنا",
+    "ex": "You can spread the cost over ten months.",
+    "photo": "young couple choosing a washing machine with a shop worker"
+   }
+  ],
+  "implied": "Shop language that makes a debt sound gentle. Always ask: \"Is it more expensive that way?\"",
+  "colls": [
+   "spread the cost over a year",
+   "spread the cost of a sofa",
+   "a way to spread the cost"
+  ],
+  "pattern": "spread the cost OF + thing OVER + time",
+  "trap": "\"I bought it on instalments basis\" → \"I'm paying in instalments\" or \"I'm spreading the cost\".",
+  "ask": "What would you buy by spreading the cost, and what never?",
+  "syn": [
+   {
+    "w": "pay in instalments",
+    "diff": "the plain phrase"
+   }
+  ],
+  "opp": [
+   "pay up front"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-buy-now-pay-later",
+  "word": "buy now, pay later",
+  "ipa": "/baɪ ˌnaʊ peɪ ˈleɪ.tə/",
+  "say": "by NOW pay LAY-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "shopping on short credit",
+    "def": "A way of shopping where you get the thing today and pay some weeks later.",
+    "ur": "ابھی خریدو، بعد میں ادا کرو",
+    "ex": "Half my class use buy now, pay later for clothes.",
+    "photo": "teenager opening a parcel of new trainers on a bed"
+   }
+  ],
+  "implied": "Friendly name, real debt. Parents hear danger in it, and shoppers hear \"free\".",
+  "colls": [
+   "use buy now, pay later",
+   "a buy now, pay later scheme",
+   "buy now, pay later debt"
+  ],
+  "pattern": "use buy now, pay later",
+  "trap": "It is not free money: a late payment can cost a fee and harm your credit score.",
+  "ask": "Is buy now, pay later helpful or dangerous for young people?",
+  "syn": [
+   {
+    "w": "credit card",
+    "diff": "a card with a limit"
+   },
+   {
+    "w": "instalments",
+    "diff": "the separate payments"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-insurer",
+  "word": "insurer",
+  "ipa": "/ɪnˈʃʊə.rə/",
+  "say": "in-SHOOR-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "insurance company",
+    "def": "A company that sells insurance and pays when something bad happens.",
+    "ur": "بیمہ کمپنی",
+    "ex": "Tell your insurer straight away if you have an accident.",
+    "photo": "driver phoning beside a car with a badly dented door"
+   }
+  ],
+  "implied": "The British insure everything: car, home, phone, dog, wedding, even against rain. They also grumble that insurers look for any reason not to pay.",
+  "colls": [
+   "a car insurer",
+   "contact your insurer",
+   "switch insurers",
+   "the insurer refused to pay",
+   "a big insurer"
+  ],
+  "pattern": "an insurer; insure something AGAINST + danger",
+  "trap": "\"My car is insurance\" → \"My car's INSURED\". \"I did insurance\" → \"I took out insurance\". The insurer is the company, never the customer.",
+  "ask": "What do you think is worth insuring, and what is a waste of money?",
+  "syn": [
+   {
+    "w": "broker",
+    "diff": "compares several insurers for you"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-third-party-insurance",
+  "word": "third-party insurance",
+  "ipa": "/ˌθɜːd ˈpɑː.ti ɪnˌʃʊə.rəns/",
+  "say": "thurd PAH-tee in-shoor-unss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "insurance for harm you cause to others",
+    "def": "Insurance that pays for damage you do to other people, but not to yourself.",
+    "ur": "تھرڈ پارٹی بیمہ",
+    "ex": "With third-party insurance, you pay for your own bumper.",
+    "photo": "two drivers looking at damage where their cars touched"
+   }
+  ],
+  "implied": "The cheapest legal minimum for a car. The first party is you, the second the insurer, the third everybody else.",
+  "colls": [
+   "third-party insurance",
+   "basic third-party insurance",
+   "only third-party cover",
+   "third party, fire and theft"
+  ],
+  "pattern": "third-party insurance ON + vehicle",
+  "trap": "It does not mean insurance from a third company. The opposite is \"fully comprehensive\".",
+  "ask": "Is third-party insurance enough for an old car? Why?",
+  "syn": [
+   {
+    "w": "fully comprehensive",
+    "diff": "pays for your own car too"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-worst-case-scenario",
+  "word": "worst-case scenario",
+  "ipa": "/ˌwɜːst keɪs səˈnɑː.ri.əʊ/",
+  "say": "wurst kayss suh-NAH-ree-oh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the worst thing that could happen",
+    "def": "The most serious bad result that you can imagine.",
+    "ur": "بدترین ممکنہ صورتِ حال",
+    "ex": "Worst-case scenario, we lose the deposit.",
+    "photo": "person standing in ankle-deep flood water in a living room"
+   }
+  ],
+  "implied": "Often used to calm people: once you name the worst thing, it looks smaller.",
+  "colls": [
+   "the worst-case scenario",
+   "in the worst-case scenario",
+   "plan for the worst-case scenario",
+   "worst case"
+  ],
+  "pattern": "the worst-case scenario IS (that)…; IN the worst-case scenario",
+  "trap": "\"In worse case\" → \"in the WORST case\". \"Worse\" compares two; \"worst\" is the bottom.",
+  "ask": "You lend a friend your car. What is the worst-case scenario?",
+  "syn": [
+   {
+    "w": "disaster",
+    "diff": "something terrible that really happens"
+   }
+  ],
+  "opp": [
+   "best-case scenario"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-policy",
+  "word": "policy",
+  "ipa": "/ˈpɒl.ə.si/",
+  "say": "POL-uh-see",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "insurance contract",
+    "def": "A written agreement with an insurance company.",
+    "ur": "بیمہ پالیسی",
+    "ex": "Read your policy: does it cover floods?",
+    "photo": "family looking at water-damaged furniture beside a folder of papers"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "official way of doing things",
+    "def": "A plan or rule that an organisation or government follows.",
+    "ur": "حکمتِ عملی، پالیسی",
+    "ex": "It's our policy not to give refunds without a receipt."
+   }
+  ],
+  "implied": "\"It's company policy\" is a wall: the person cannot or will not change it. Ask politely who can.",
+  "colls": [
+   "an insurance policy",
+   "renew a policy",
+   "policy number",
+   "company policy",
+   "foreign policy"
+  ],
+  "pattern": "a policy AGAINST/ON + thing; it's our policy TO do",
+  "trap": "\"I have two policies of life\" → \"I've got two life insurance policies\".",
+  "ask": "What school or company policy would you change?",
+  "syn": [
+   {
+    "w": "contract",
+    "diff": "general"
+   },
+   {
+    "w": "rule",
+    "diff": "simpler, one thing"
+   }
+  ],
+  "opp": [],
+  "link": "Our policy is to read every policy twice."
+ },
+ {
+  "id": "lf-loans-insurance-cover",
+  "word": "cover",
+  "ipa": "/ˈkʌv.ə/",
+  "say": "KUV-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "be included in insurance",
+    "def": "Of insurance: to pay for a particular kind of loss.",
+    "ur": "(بیمے میں) شامل ہونا",
+    "ex": "Does it cover theft?",
+    "photo": "person staring at an empty parking space with broken glass"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "protection by insurance",
+    "def": "The protection an insurance policy gives.",
+    "ur": "تحفظ، کوریج",
+    "ex": "You've got no cover for jewellery."
+   }
+  ],
+  "implied": "Do not ask \"Is it good?\" but \"Does it cover…?\" and name the thing you are afraid of.",
+  "colls": [
+   "cover the cost",
+   "cover damage",
+   "full cover",
+   "be covered for theft",
+   "extra cover"
+  ],
+  "pattern": "cover something; be covered FOR/AGAINST + danger",
+  "trap": "\"This is included in insurance?\" → \"Is this covered?\".",
+  "ask": "Name three things you would want a home insurance policy to cover.",
+  "syn": [
+   {
+    "w": "include",
+    "diff": "general"
+   },
+   {
+    "w": "insure",
+    "diff": "arrange the protection"
+   }
+  ],
+  "opp": [],
+  "link": "The policy covers theft, but there's no cover for things you leave on a bus."
+ },
+ {
+  "id": "lf-loans-insurance-life-insurance",
+  "word": "life insurance",
+  "ipa": "/ˈlaɪf ɪnˌʃʊə.rəns/",
+  "say": "LYF in-shoor-unss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money for your family if you die",
+    "def": "Insurance that pays your family when you die.",
+    "ur": "زندگی کا بیمہ",
+    "ex": "They took out life insurance when the baby was born.",
+    "photo": "father holding a sleeping baby and looking thoughtful by a window"
+   }
+  ],
+  "implied": "A sad topic said in a practical voice. Some Muslims choose \"takaful\", an Islamic type; explain it in one sentence and people will understand.",
+  "colls": [
+   "take out life insurance",
+   "a life insurance policy",
+   "claim on the life insurance",
+   "life insurance company"
+  ],
+  "pattern": "life insurance ON somebody / FOR + amount",
+  "trap": "\"He has done his life insured\" → \"He's got life insurance\".",
+  "ask": "How do people in your country make sure their family is safe if they die?",
+  "syn": [
+   {
+    "w": "health insurance",
+    "diff": "pays doctors and hospitals"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-health-insurance",
+  "word": "health insurance",
+  "ipa": "/ˈhelθ ɪnˌʃʊə.rəns/",
+  "say": "HELTH in-shoor-unss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "insurance that pays for doctors",
+    "def": "Insurance that pays your medical costs.",
+    "ur": "صحت کا بیمہ",
+    "ex": "You can't study there without health insurance.",
+    "photo": "student showing a small card to a hospital receptionist"
+   }
+  ],
+  "implied": "In America it is a daily worry and the reason people stay in a job; in Britain most care is free from the NHS, so people hardly think about it.",
+  "colls": [
+   "private health insurance",
+   "have health insurance",
+   "health insurance for students",
+   "without health insurance"
+  ],
+  "pattern": "health insurance FOR + person",
+  "trap": "\"Medical insurance\" is fine too; \"health card\" is only the plastic card.",
+  "ask": "Should health care be free or paid by insurance?",
+  "syn": [
+   {
+    "w": "medical cover",
+    "diff": "the same, British firms often say it"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-insured",
+  "word": "insured",
+  "ipa": "/ɪnˈʃʊəd/",
+  "say": "in-SHOORD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "protected by insurance",
+    "def": "Having insurance.",
+    "ur": "بیمہ شدہ",
+    "ex": "You're not insured to drive this van.",
+    "photo": "friend refusing to hand over van keys beside a parked van"
+   }
+  ],
+  "implied": "In Britain insurance belongs to the driver as well as the car, so lending your car to a cousin can be a crime.",
+  "colls": [
+   "fully insured",
+   "insured for a million",
+   "insured against fire",
+   "not insured",
+   "insured to drive"
+  ],
+  "pattern": "be insured FOR + amount / AGAINST + danger / TO drive",
+  "trap": "\"Is your car insurance?\" → \"Is your car insured?\".",
+  "ask": "What valuable things in your home are not insured?",
+  "syn": [
+   {
+    "w": "covered",
+    "diff": "informal: \"Don't worry, we're covered\""
+   },
+   {
+    "w": "safe",
+    "diff": "general"
+   }
+  ],
+  "opp": [
+   "uninsured"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-compensation",
+  "word": "compensation",
+  "ipa": "/ˌkɒm.penˈseɪ.ʃən/",
+  "say": "kom-pen-SAY-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "money for harm or trouble",
+    "def": "Money paid to someone because they were hurt or had a loss.",
+    "ur": "معاوضہ، ہرجانہ",
+    "ex": "She got compensation after the accident at work.",
+    "photo": "worker with arm in plaster talking to a lawyer at a desk"
+   }
+  ],
+  "implied": "Some people laugh at \"compensation culture\", but if a flight is very late or you are hurt at work, it is your right, so ask.",
+  "colls": [
+   "claim compensation",
+   "get compensation",
+   "pay compensation",
+   "compensation for an injury",
+   "full compensation"
+  ],
+  "pattern": "compensation FOR + harm",
+  "trap": "\"They should give me penalty\" → \"They should pay me COMPENSATION\". A penalty is a punishment you pay.",
+  "ask": "Have you ever asked a company for compensation? What did you say?",
+  "syn": [
+   {
+    "w": "refund",
+    "diff": "the money you paid, back again"
+   },
+   {
+    "w": "damages",
+    "diff": "money ordered by a court"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-payout",
+  "word": "payout",
+  "ipa": "/ˈpeɪ.aʊt/",
+  "say": "PAY-owt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large sum paid to someone",
+    "def": "A large amount of money paid by an insurance company or as a prize.",
+    "ur": "بڑی ادائیگی",
+    "ex": "The payout covered a new roof and more.",
+    "photo": "workers fixing a new roof while the owner watches happily"
+   }
+  ],
+  "implied": "News and adverts love it because it sounds big; insurance staff say \"settlement\".",
+  "colls": [
+   "a big payout",
+   "an insurance payout",
+   "get a payout",
+   "wait for the payout"
+  ],
+  "pattern": "a payout OF + amount",
+  "trap": "The verb is two words, \"pay out\": \"The insurance company refused to pay out\".",
+  "ask": "What would you repair first if you got a big payout?",
+  "syn": [
+   {
+    "w": "compensation",
+    "diff": "money for harm"
+   },
+   {
+    "w": "prize",
+    "diff": "something you win"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-theft",
+  "word": "theft",
+  "ipa": "/θeft/",
+  "say": "THEFT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "crime of stealing",
+    "def": "The act or crime of stealing something.",
+    "ur": "چوری",
+    "ex": "Bike theft is a real problem near the station.",
+    "photo": "cut bicycle lock lying on the pavement beside an empty rack"
+   }
+  ],
+  "implied": "The calm, official word for forms and claims. Upset people say \"My bike's been nicked\" (British slang) or \"stolen\".",
+  "colls": [
+   "car theft",
+   "report a theft",
+   "theft of jewellery",
+   "insured against theft",
+   "petty theft"
+  ],
+  "pattern": "the theft OF + thing; theft FROM + place",
+  "trap": "\"They did theft in my home\" → \"Someone broke in and stole my laptop\". A thief STEALS things and ROBS people.",
+  "ask": "What would you do in the first ten minutes after a theft?",
+  "syn": [
+   {
+    "w": "robbery",
+    "diff": "with force or threats"
+   },
+   {
+    "w": "burglary",
+    "diff": "breaking into a building to steal"
+   },
+   {
+    "w": "shoplifting",
+    "diff": "stealing from a shop"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-no-strings-attached",
+  "word": "no strings attached",
+  "ipa": "/nəʊ ˌstrɪŋz əˈtætʃt/",
+  "say": "noh STRINGZ uh-tacht",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "figurative",
+    "gloss": "without hidden conditions",
+    "def": "Without any special conditions or hidden duties.",
+    "ur": "بغیر کسی شرط کے",
+    "ex": "My uncle gave me the money, no strings attached.",
+    "photo": "older man handing a gift envelope to a surprised young relative"
+   }
+  ],
+  "implied": "Good news if a relative says it, suspicious if a lender does. In dating it means \"nothing serious\".",
+  "colls": [
+   "no strings attached",
+   "a loan with no strings attached",
+   "with strings attached"
+  ],
+  "pattern": "with no strings attached; often at the end of the sentence",
+  "trap": "\"Without any condition\" is fine but heavy; \"no any strings\" → \"NO strings attached\".",
+  "ask": "Have you ever accepted a gift that turned out to have strings attached?",
+  "syn": [
+   {
+    "w": "for free",
+    "diff": "without paying"
+   },
+   {
+    "w": "catch",
+    "diff": "a hidden problem"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-broker",
+  "word": "broker",
+  "ipa": "/ˈbrəʊ.kə/",
+  "say": "BROH-kuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who finds you a loan or policy",
+    "def": "A person who arranges insurance, loans or shares for other people.",
+    "ur": "بروکر، دلال",
+    "ex": "A mortgage broker found us a better rate.",
+    "photo": "friendly adviser comparing papers with a couple at a table"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "arrange an agreement",
+    "def": "To arrange an agreement between two sides.",
+    "ur": "معاہدہ کرانا",
+    "ex": "The UN brokered a ceasefire."
+   }
+  ],
+  "implied": "Ask \"How do you get paid?\": some take a fee from you, others get it from the lender.",
+  "colls": [
+   "an insurance broker",
+   "a mortgage broker",
+   "use a broker",
+   "broker a deal",
+   "broker a peace deal"
+  ],
+  "pattern": "a broker; go THROUGH a broker",
+  "trap": "A person who shows houses is an \"estate agent\", not a \"property broker\", in Britain.",
+  "ask": "Would you trust a broker or do the search yourself?",
+  "syn": [
+   {
+    "w": "agent",
+    "diff": "acts for one company or person"
+   },
+   {
+    "w": "adviser",
+    "diff": "only gives advice"
+   }
+  ],
+  "opp": [],
+  "link": "The broker who sold us insurance could have brokered world peace."
+ },
+ {
+  "id": "lf-loans-insurance-just-in-case",
+  "word": "just in case",
+  "ipa": "/ˌdʒʌst ɪn ˈkeɪs/",
+  "say": "just in KAYSS",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "expression",
+    "kind": "literal",
+    "gloss": "to be ready if something happens",
+    "def": "Because something might happen, even if it probably will not.",
+    "ur": "احتیاطاً، کہیں ایسا نہ ہو",
+    "ex": "Take photos of everything, just in case.",
+    "photo": "person photographing furniture in a living room with a phone"
+   }
+  ],
+  "implied": "The phrase behind all insurance. It calms people: you are careful, not afraid.",
+  "colls": [
+   "just in case it rains",
+   "just in case",
+   "bring one just in case",
+   "keep it just in case"
+  ],
+  "pattern": "(just) in case + present tense",
+  "trap": "\"Take an umbrella in case if it will rain\" → \"in case it RAINS\". \"If\" is not needed.",
+  "ask": "What do you always carry just in case?",
+  "syn": [
+   {
+    "w": "to be on the safe side",
+    "diff": "the same idea, a little chattier"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-how-much-can-i-borrow",
+  "word": "How much can I borrow?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask a bank about a limit",
+    "def": "You ask a lender for the largest amount they would lend you.",
+    "ur": "میں کتنا قرض لے سکتا ہوں؟",
+    "ex": "\"How much can I borrow?\" \"It depends on what you earn and what you owe.\""
+   }
+  ],
+  "implied": "A normal first question at a bank. The better second one is \"How much would I pay back in total?\"",
+  "colls": [
+   "What's the interest rate?",
+   "How much a month?",
+   "Over how long?"
+  ],
+  "pattern": "borrow + amount (FROM somebody)",
+  "trap": "\"How much loan you can give me?\" → \"How much CAN I borrow?\".",
+  "ask": "You want a loan for a car. Ask the bank four questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-what-happens-if-i-miss-a-payment",
+  "word": "What happens if I miss a payment?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about late payment",
+    "def": "You ask what the bank will do if you do not pay on time.",
+    "ur": "اگر میں ایک قسط نہ دے سکا تو کیا ہوگا؟",
+    "ex": "\"What happens if I miss a payment?\" \"There's a fee, and it goes on your record.\""
+   }
+  ],
+  "implied": "A responsible question, not a suspicious one: staff hear it every day.",
+  "colls": [
+   "Is there a late fee?",
+   "Can I pay it off early?",
+   "Can I change the date?"
+  ],
+  "pattern": "miss a payment; What happens if + present tense",
+  "trap": "\"If I will not give instalment\" → \"if I MISS a payment\".",
+  "ask": "Someone is about to sign for a big loan. What three \"What happens if…\" questions should they ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-im-having-trouble-keeping-up-with-the",
+  "word": "I'm having trouble keeping up with the payments.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell a lender that you can't pay",
+    "def": "You tell a bank that you are struggling to pay.",
+    "ur": "مجھے قسطیں ادا کرنے میں مشکل ہو رہی ہے",
+    "ex": "\"I'm having trouble keeping up with the payments.\" \"Thanks for telling us. Let's look at your options.\""
+   }
+  ],
+  "implied": "Hard to say, but calling before you miss a payment gets you help; silence gets you letters.",
+  "colls": [
+   "I've lost my job.",
+   "Could we lower the monthly amount?",
+   "Can I have a break from payments?"
+  ],
+  "pattern": "have trouble + -ing; keep up WITH + payments",
+  "trap": "\"I have trouble to pay\" → \"I have trouble PAYING\".",
+  "ask": "You have lost your job. Phone the bank and explain the situation calmly.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-id-like-to-make-a-claim",
+  "word": "I'd like to make a claim.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask an insurer for money",
+    "def": "You tell an insurance company that something has happened and you want them to pay.",
+    "ur": "میں بیمے کا کلیم کرنا چاہتا ہوں",
+    "ex": "\"I'd like to make a claim. A pipe burst in my kitchen.\" \"I'm sorry to hear that. When did it happen?\""
+   }
+  ],
+  "implied": "Stay exact: date, place, what was damaged. Do not guess amounts or say \"It was my fault\" on the first call.",
+  "colls": [
+   "Here's my policy number.",
+   "I've got photos.",
+   "How long will it take?"
+  ],
+  "pattern": "make a claim FOR + thing / ON + insurance",
+  "trap": "\"I want to claim my insurance\" is fine; \"I want claiming\" is not → \"I'd like to make a claim\".",
+  "ask": "A storm has broken your window. Call the insurance company.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-am-i-covered-for-that",
+  "word": "Am I covered for that?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if insurance will pay",
+    "def": "You ask whether your insurance includes a problem.",
+    "ur": "کیا میرا بیمہ اس کا خرچ دے گا؟",
+    "ex": "\"I dropped my laptop in the bath. Am I covered for that?\" \"Only if you've got accidental damage.\""
+   }
+  ],
+  "implied": "\"Accidental damage\" is often an extra you have to pay for, so ask at the start.",
+  "colls": [
+   "Does it include theft?",
+   "What isn't covered?",
+   "Is there an excess?"
+  ],
+  "pattern": "be covered FOR + event",
+  "trap": "\"Is it in my cover?\" → \"Am I covered for that?\".",
+  "ask": "Ask an insurance company about theft, water and a broken phone.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-have-you-got-a-crime-reference-number",
+  "word": "Have you got a crime reference number?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "understand the insurer's question",
+    "def": "The insurance company asks for the number the police gave you.",
+    "ur": "کیا آپ کے پاس پولیس رپورٹ کا نمبر ہے؟",
+    "ex": "\"My bike was stolen.\" \"Have you got a crime reference number?\""
+   }
+  ],
+  "implied": "In Britain you get this number by reporting online or by phone. It is something like the FIR number in Pakistan.",
+  "colls": [
+   "I reported it this morning.",
+   "Where do I get one?",
+   "They gave me this number."
+  ],
+  "pattern": "a crime reference number (UK)",
+  "trap": "\"FIR\" means nothing abroad → \"police report\" or \"crime reference number\".",
+  "ask": "Your bag was stolen on a train. Report it, then call the insurance company.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-im-up-to-my-ears-in-debt",
+  "word": "I'm up to my ears in debt.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that you owe a lot",
+    "def": "You say that you owe far too much money.",
+    "ur": "میں گلے تک قرض میں ڈوبا ہوا ہوں",
+    "ex": "\"Coming to Turkey with us?\" \"I can't. I'm up to my ears in debt.\""
+   }
+  ],
+  "implied": "Exaggerated, half-joking; but if someone says it quietly, take it seriously and ask \"Are you OK?\"",
+  "colls": [
+   "I owe money everywhere.",
+   "I'm trying to clear it.",
+   "I'm skint till Friday."
+  ],
+  "pattern": "up to your ears IN + debt/work",
+  "trap": "\"I am full of loan\" → \"I'm up to my ears in debt\".",
+  "ask": "How could a friend get out of debt if they were up to their ears in it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-its-not-worth-the-risk",
+  "word": "It's not worth the risk.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "advise against something",
+    "def": "You say that the possible harm is greater than the possible benefit.",
+    "ur": "اتنا خطرہ مول لینا ٹھیک نہیں",
+    "ex": "\"Shall I drive without insurance, just today?\" \"It's not worth the risk.\""
+   }
+  ],
+  "implied": "Good advice without a lecture. It gives a reason, and leaves the choice to the other person.",
+  "colls": [
+   "Better safe than sorry.",
+   "What if something happens?",
+   "I wouldn't, if I were you."
+  ],
+  "pattern": "be (not) worth + noun / -ing",
+  "trap": "\"It is not worth to do\" → \"It's not worth DOING\".",
+  "ask": "Give a friend a reason not to lend money to a stranger online.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-id-rather-not-lend-money-to-friends",
+  "word": "I'd rather not lend money to friends.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "refuse to lend money kindly",
+    "def": "You explain that you do not lend money to people you know.",
+    "ur": "میں دوستوں کو قرض نہ دینا ہی بہتر سمجھتا ہوں",
+    "ex": "\"Could you lend me five hundred?\" \"I'm sorry, I'd rather not lend money to friends. It gets awkward.\""
+   }
+  ],
+  "implied": "It makes \"no\" a rule and not a judgement on this friend. Offer other help straight after.",
+  "colls": [
+   "I'm not in a position to.",
+   "Can I help some other way?",
+   "It's nothing personal."
+  ],
+  "pattern": "would rather (not) + verb without \"to\"",
+  "trap": "\"I'd rather to not give\" → \"I'd rather NOT lend\". \"Lend\" is what you do, \"borrow\" is what your friend does.",
+  "ask": "A friend asks for a large loan. Say no and keep the friendship.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-loans-insurance-how-much-will-i-pay-back-in",
+  "word": "How much will I pay back in total?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the full cost of a loan",
+    "def": "You ask how much a loan costs altogether, with interest.",
+    "ur": "مجھے کل کتنا واپس کرنا ہوگا؟",
+    "ex": "\"It's only ninety a month.\" \"How much will I pay back in total?\" \"Just over five thousand.\""
+   }
+  ],
+  "implied": "The smartest question in a bank. A small monthly amount can hide a very expensive loan.",
+  "colls": [
+   "Over how many months?",
+   "Is the rate fixed?",
+   "Can I pay it off early?"
+  ],
+  "pattern": "in total = altogether",
+  "trap": "\"What is the whole total of all?\" → \"How much is it in total?\".",
+  "ask": "A shop offers you a phone for \"only thirty a month\". What do you ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

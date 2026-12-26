@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "lf-life-stages-age",
+  "word": "age",
+  "ipa": "/eɪdʒ/",
+  "say": "AYJ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "how old someone is",
+    "def": "The number of years someone has lived.",
+    "ur": "عمر",
+    "ex": "She learned to drive at the age of sixty.",
+    "photo": "grandmother blowing out many candles on a cake with her family"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become older",
+    "def": "To look or become older.",
+    "ur": "بوڑھا ہونا، عمر ڈھلنا",
+    "ex": "He has aged a lot since his illness.",
+    "photo": "side by side old and recent portraits of the same man"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "a very long time (plural)",
+    "def": "A very long time.",
+    "ur": "بہت عرصہ، زمانہ",
+    "ex": "I haven't seen my school friends for ages."
+   }
+  ],
+  "implied": "In Britain asking an adult's age is personal. Children are asked all the time; with adults, wait until they tell you.",
+  "colls": [
+   "at the age of",
+   "the same age as",
+   "at your age",
+   "old age",
+   "for ages"
+  ],
+  "pattern": "at the age OF + number; be + number (no \"have\")",
+  "trap": "\"My age is 28 years\" → \"I'm 28\". \"I have 28 years\" is also wrong.",
+  "ask": "At what age did you start working or studying seriously?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-childhood",
+  "word": "childhood",
+  "ipa": "/ˈtʃaɪld.hʊd/",
+  "say": "CHYLD-huud",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the time when you are a child",
+    "def": "The part of life when you are a child.",
+    "ur": "بچپن",
+    "ex": "I spent most of my childhood outdoors.",
+    "photo": "three children running through a green field with a kite"
+   }
+  ],
+  "implied": "People speak of it warmly, or carefully if it was hard. \"I had a difficult childhood\" is a serious sentence; answer gently.",
+  "colls": [
+   "a happy childhood",
+   "childhood memories",
+   "a childhood friend",
+   "in my childhood"
+  ],
+  "pattern": "in/during my childhood; childhood + noun",
+  "trap": "\"In my childhood I was naughty\" is correct but heavy → \"When I was little, I was naughty\" is what people say.",
+  "ask": "What is your clearest childhood memory?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-when-i-was-little",
+  "word": "when I was little",
+  "ipa": "/wen aɪ wəz ˈlɪt.əl/",
+  "say": "wen y wuz LIT-ul",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "in my childhood",
+    "def": "At the time when I was a small child.",
+    "ur": "جب میں چھوٹا تھا",
+    "ex": "When I was little, we slept on the roof in summer."
+   }
+  ],
+  "implied": "The everyday way to begin a childhood story, much more common than \"in my childhood\". Listeners expect \"used to\" or \"would\" to follow.",
+  "colls": [
+   "when I was a kid",
+   "when I was at school",
+   "when you were little",
+   "since I was little"
+  ],
+  "pattern": "When I was little, + past simple / used to",
+  "trap": "\"When I was small\" is understood, but → \"When I was little\" or \"When I was a kid\" is more natural.",
+  "ask": "What did you believe when you were little that was not true?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-kid",
+  "word": "kid",
+  "ipa": "/kɪd/",
+  "say": "KID",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "child",
+    "def": "A child, or someone's son or daughter.",
+    "ur": "بچہ",
+    "ex": "They've got three kids, all under ten.",
+    "photo": "three laughing children squeezed together on a sofa"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "joke",
+    "def": "To say something that is not true, as a joke.",
+    "ur": "مذاق کرنا",
+    "ex": "Seventy? You're kidding! You look fifty."
+   }
+  ],
+  "implied": "Relaxed and friendly, fine even with your boss. In an official letter or an IELTS essay write \"children\".",
+  "colls": [
+   "have kids",
+   "the kids",
+   "a little kid",
+   "no kidding"
+  ],
+  "pattern": "have (got) kids; be kidding",
+  "trap": "\"I have two childrens\" → \"I've got two children\" or \"two kids\".",
+  "ask": "How many kids were there in your street when you were young?",
+  "syn": [
+   {
+    "w": "child",
+    "diff": "neutral and formal enough for writing"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-youth",
+  "word": "youth",
+  "ipa": "/juːθ/",
+  "say": "YOOTH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the time when you are young",
+    "def": "The time of life when a person is young.",
+    "ur": "جوانی",
+    "ex": "In his youth he played cricket for the city.",
+    "photo": "old black and white photograph of a young cricketer holding a bat"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "young people in general",
+    "def": "Young people as a group.",
+    "ur": "نوجوان نسل",
+    "ex": "The youth of today have never seen a telephone box.",
+    "photo": "group of students laughing on the steps of a university"
+   }
+  ],
+  "implied": "A slightly formal, older person's word. \"A youth\" in a newspaper often means a teenage boy in trouble.",
+  "colls": [
+   "in my youth",
+   "the youth of today",
+   "a youth club",
+   "youth unemployment"
+  ],
+  "pattern": "in my/his youth; the youth OF + place/time",
+  "trap": "\"Our youths are jobless\" → \"Our young people are out of work\".",
+  "ask": "What did your grandparents do in their youth that young people don't do now?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-teens",
+  "word": "teens",
+  "ipa": "/tiːnz/",
+  "say": "TEENZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "ages 13 to 19",
+    "def": "The years of your life from 13 to 19.",
+    "ur": "تیرہ سے انیس سال کی عمر",
+    "ex": "I learned English in my late teens.",
+    "photo": "group of teenagers sitting on a wall with school bags"
+   }
+  ],
+  "implied": "The word covers only the numbers that end in \"-teen\": thirteen to nineteen. After that come \"my twenties\", \"my thirties\" and so on.",
+  "colls": [
+   "in your teens",
+   "early teens",
+   "late teens"
+  ],
+  "pattern": "be in my/his/her (early/late) teens",
+  "trap": "\"I was in teenage\" → \"I was in my teens\" or \"I was a teenager\". \"Teenage\" is only an adjective: teenage years.",
+  "ask": "What music did you listen to in your teens?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-adult",
+  "word": "adult",
+  "ipa": "/ˈæd.ʌlt/",
+  "say": "AD-ult",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fully grown person",
+    "def": "A person who is fully grown, legally 18 or over in many countries.",
+    "ur": "بالغ، بڑا آدمی",
+    "ex": "Two adults and three children, please.",
+    "photo": "two adults and three children waiting together at a ticket window"
+   }
+  ],
+  "implied": "On tickets and forms it is a legal word. In family talk people say \"grown-up\", especially to children.",
+  "colls": [
+   "an adult ticket",
+   "adult life",
+   "young adults",
+   "act like an adult"
+  ],
+  "pattern": "an adult (noun); adult + noun",
+  "trap": "\"Adult\" before film, site or shop means sexual content, so \"I like adult movies\" gives the wrong idea → \"I like serious films\".",
+  "ask": "When did you first feel like an adult?",
+  "syn": [
+   {
+    "w": "grown-up",
+    "diff": "the same person in the words of a child"
+   }
+  ],
+  "opp": [
+   "child"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-grown-up",
+  "word": "grown-up",
+  "ipa": "/ˈɡrəʊn.ʌp/",
+  "say": "GROHN-up",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "adult (to children)",
+    "def": "An adult, in the words used with children.",
+    "ur": "بڑا، بڑے لوگ",
+    "ex": "Ask a grown-up to help you with the scissors.",
+    "photo": "father helping his small daughter cut coloured paper with scissors"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "adult, no longer a child",
+    "def": "Fully adult, or behaving like an adult.",
+    "ur": "بڑا ہو چکا، سمجھدار",
+    "ex": "She has two grown-up sons.",
+    "photo": "older woman between her two tall adult sons"
+   }
+  ],
+  "implied": "Said to a child it is friendly. \"That was very grown-up of you\" praises a young person for being sensible.",
+  "colls": [
+   "a grown-up daughter",
+   "ask a grown-up",
+   "act grown-up",
+   "the grown-ups"
+  ],
+  "pattern": "a grown-up + son/daughter; the verb is \"grow up\"",
+  "trap": "\"My children are grown up now\" is right; \"my childrens are big now\" → \"my children are grown up\".",
+  "ask": "What did you think all grown-ups did when you were a child?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-young",
+  "word": "young",
+  "ipa": "/jʌŋ/",
+  "say": "YUNG",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not old",
+    "def": "Having lived for only a short time.",
+    "ur": "کم عمر، جوان",
+    "ex": "She's too young to stay at home alone.",
+    "photo": "small girl with a big rucksack holding her mother's hand"
+   }
+  ],
+  "implied": "\"Young man\" or \"young lady\" from an older person is often the start of a telling-off. \"Young at heart\" is a warm thing to say about a lively old person.",
+  "colls": [
+   "too young to",
+   "a young family",
+   "young people",
+   "die young",
+   "young at heart"
+  ],
+  "pattern": "too young TO + verb; young FOR her age",
+  "trap": "\"My younger brother is of ten years\" → \"My younger brother is ten\". \"I am younger than him by two years\" → \"I'm two years younger than him\".",
+  "ask": "What were you too young to understand ten years ago?",
+  "syn": [],
+  "opp": [
+   "old"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-grow-old",
+  "word": "grow old",
+  "ipa": "/ˌɡrəʊ ˈəʊld/",
+  "say": "groh OHLD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become old",
+    "def": "To become old over many years.",
+    "ur": "بوڑھا ہونا",
+    "ex": "They want to grow old together by the sea.",
+    "photo": "old couple holding hands on a bench facing the sea"
+   }
+  ],
+  "implied": "It sounds gentle, even romantic. \"Get old\" is plainer and often a complaint: \"I'm getting old!\"",
+  "colls": [
+   "grow old together",
+   "grow old gracefully",
+   "get old"
+  ],
+  "pattern": "grow/get old (no \"become to old\")",
+  "trap": "\"I am becoming old\" → \"I'm getting old\".",
+  "ask": "Where would you like to grow old?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-elderly",
+  "word": "elderly",
+  "ipa": "/ˈel.də.li/",
+  "say": "EL-duh-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "old (polite)",
+    "def": "A polite word for old, used of people.",
+    "ur": "عمر رسیدہ، بزرگ",
+    "ex": "An elderly man was waiting for someone to help him across.",
+    "photo": "young woman helping an elderly man with a stick cross the road"
+   }
+  ],
+  "implied": "The polite word when you describe strangers. Never say it to the person's face; many people of seventy do not feel elderly at all.",
+  "colls": [
+   "an elderly couple",
+   "elderly parents",
+   "care for the elderly",
+   "an elderly lady"
+  ],
+  "pattern": "an elderly + person; the elderly (= old people, plural verb)",
+  "trap": "\"He is my elder\" to mean an old relative → \"He's older than me\" or \"He's an elderly relative\". \"Elders\" is mostly used for leaders of a community.",
+  "ask": "How are elderly people looked after in your family?",
+  "syn": [
+   {
+    "w": "old",
+    "diff": "direct, best for things, or for people you know well"
+   },
+   {
+    "w": "older",
+    "diff": "\"older people\" is now the most respectful form"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-generation",
+  "word": "generation",
+  "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+  "say": "jen-uh-RAY-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people of about the same age",
+    "def": "All the people in a family or society who are about the same age.",
+    "ur": "نسل",
+    "ex": "Three generations live in our house.",
+    "photo": "grandmother, mother and small daughter laughing together in a kitchen"
+   }
+  ],
+  "implied": "\"The generation gap\" is a favourite small-talk and IELTS subject: everyone has a story about it.",
+  "colls": [
+   "the younger generation",
+   "my parents' generation",
+   "the generation gap",
+   "for generations"
+  ],
+  "pattern": "the + older/younger + generation; from generation to generation",
+  "trap": "\"New generation is lazy\" → \"The younger generation has it easy\". Keep \"the\".",
+  "ask": "What does your parents' generation do better than yours?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-come-of-age",
+  "word": "come of age",
+  "ipa": "/ˌkʌm əv ˈeɪdʒ/",
+  "say": "kum uv AYJ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become an adult by law",
+    "def": "To reach the age when the law treats you as an adult.",
+    "ur": "بالغ ہونا، سنِ بلوغت کو پہنچنا",
+    "ex": "He got the money when he came of age.",
+    "photo": "young man shaking hands with a lawyer across a wooden desk"
+   }
+  ],
+  "implied": "Slightly formal. A \"coming-of-age\" film or novel is about a young person who grows up and learns hard things.",
+  "colls": [
+   "come of age at 18",
+   "a coming-of-age story",
+   "coming-of-age ceremony"
+  ],
+  "pattern": "come of age (no \"the\")",
+  "trap": "\"He became major\" → \"He turned eighteen\" or \"He came of age\". \"Major\" for an adult is legal Pakistani and Indian English.",
+  "ask": "What can people in your country legally do when they come of age?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-turn",
+  "word": "turn",
+  "ipa": "/tɜːn/",
+  "say": "TURN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "reach a certain age",
+    "def": "To reach a certain age on your birthday.",
+    "ur": "کسی عمر کا ہو جانا",
+    "ex": "My dad turns sixty next month.",
+    "photo": "man smiling behind a large birthday cake with his family"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "time to do something",
+    "def": "The time when it is right for one person to do something.",
+    "ur": "باری",
+    "ex": "It's your turn to blow out the candles.",
+    "photo": "children waiting in line to climb a playground slide"
+   }
+  ],
+  "implied": "Used most for the big ones: 18, 30, 40, 50. \"She's just turned thirty\" can be a gentle warning not to joke about it.",
+  "colls": [
+   "turn eighteen",
+   "have just turned thirty",
+   "turn forty",
+   "it's your turn"
+  ],
+  "pattern": "turn + number (no \"years\", no \"to\")",
+  "trap": "\"He turned into thirty\" → \"He turned thirty\". \"He completed 30 years\" → \"He turned thirty\".",
+  "ask": "What did you do when you turned eighteen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-milestone",
+  "word": "milestone",
+  "ipa": "/ˈmaɪl.stəʊn/",
+  "say": "MYL-stohn",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "stone showing distance",
+    "def": "A stone beside a road that shows how far a town is.",
+    "ur": "سنگِ میل",
+    "ex": "We sat down beside an old milestone.",
+    "photo": "old weathered stone standing beside an empty country road"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "important event in a life",
+    "def": "An important event or stage in someone's life.",
+    "ur": "زندگی کا اہم موڑ، سنگِ میل",
+    "ex": "Buying her first car was a real milestone.",
+    "photo": "baby taking first steps towards a kneeling parent with open arms"
+   }
+  ],
+  "implied": "For babies it means first smile, first word, first step. For adults it is a birthday or success worth a party.",
+  "colls": [
+   "reach a milestone",
+   "an important milestone",
+   "a milestone birthday"
+  ],
+  "pattern": "reach a milestone; a milestone IN + life/career",
+  "trap": "\"It is my big achievement of life\" → \"It's a real milestone for me\".",
+  "ask": "What was the last milestone in your life?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-settled",
+  "word": "settled",
+  "ipa": "/ˈset.əld/",
+  "say": "SET-uld",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "comfortable in one place",
+    "def": "Comfortable and happy in one home, job or way of life.",
+    "ur": "جما ہوا، مطمئن",
+    "ex": "It took a year, but we feel settled in Leeds now.",
+    "photo": "family relaxing in a cosy living room with pictures on the walls"
+   }
+  ],
+  "implied": "In Britain it describes a feeling, not a level of income. \"Are you settled in?\" asks whether you feel at home yet.",
+  "colls": [
+   "feel settled",
+   "get settled",
+   "a settled life",
+   "settle in"
+  ],
+  "pattern": "be/feel settled IN + place",
+  "trap": "\"My brother is settled in Canada\" sounds odd abroad → \"My brother lives in Canada\". \"He is well settled\" → \"He's got a good job and he's doing well\".",
+  "ask": "How long does it take you to feel settled in a new place?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-leave-home",
+  "word": "leave home",
+  "ipa": "/ˌliːv ˈhəʊm/",
+  "say": "leev HOHM",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop living with your parents",
+    "def": "To stop living in your parents' home and begin living on your own.",
+    "ur": "والدین کا گھر چھوڑ کر الگ رہنا",
+    "ex": "I left home when I was nineteen.",
+    "photo": "young woman hugging her mother beside a car packed with boxes"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go out of the house",
+    "def": "To go out of your house, for example to go to work.",
+    "ur": "گھر سے نکلنا",
+    "ex": "I left home at eight and still missed the bus.",
+    "photo": "man in a coat closing his front door early in the morning"
+   }
+  ],
+  "implied": "Leaving home around twenty is normal in Britain and does not mean a family quarrel. Many young people come back later because of rents.",
+  "colls": [
+   "leave home at eighteen",
+   "leave home for university",
+   "when I left home",
+   "move back home"
+  ],
+  "pattern": "leave home (no \"the\", no \"my\")",
+  "trap": "\"I shifted from my parents' home\" → \"I left home\" or \"I moved out\". Outside South Asia \"shift\" is not used for moving house.",
+  "ask": "What are the good and bad sides of leaving home at eighteen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-leave-school",
+  "word": "leave school",
+  "ipa": "/ˌliːv ˈskuːl/",
+  "say": "leev SKOOL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "finish school for ever",
+    "def": "To finish your years at school and not go back.",
+    "ur": "سکول کی تعلیم مکمل کرنا یا چھوڑنا",
+    "ex": "She left school at sixteen and started work.",
+    "photo": "teenagers in uniform throwing their ties in the air outside school"
+   }
+  ],
+  "implied": "It is neutral: you finished at the normal time. \"Drop out\" is the word for leaving before the end.",
+  "colls": [
+   "leave school at sixteen",
+   "a school leaver",
+   "when I left school"
+  ],
+  "pattern": "leave school (no \"the\")",
+  "trap": "\"I passed out from school in 2015\" → \"I left school in 2015\". \"Pass out\" means faint in everyday English.",
+  "ask": "What did you want to be when you left school?",
+  "syn": [
+   {
+    "w": "drop out",
+    "diff": "leave before finishing"
+   },
+   {
+    "w": "graduate",
+    "diff": "finish university (in America, high school too)"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-career",
+  "word": "career",
+  "ipa": "/kəˈrɪə/",
+  "say": "kuh-REER",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "working life in one field",
+    "def": "The jobs that a person does during their working life.",
+    "ur": "پیشہ ورانہ زندگی، کیریئر",
+    "ex": "He started his career as a taxi driver's assistant.",
+    "photo": "young nurse and older nurse walking together down a hospital corridor"
+   }
+  ],
+  "implied": "Bigger than \"job\": it suggests a plan and progress. \"She's focusing on her career\" is sometimes a polite answer to \"When will you marry?\"",
+  "colls": [
+   "start a career",
+   "a career in medicine",
+   "change careers",
+   "a career break"
+  ],
+  "pattern": "a career IN/AS + field/job",
+  "trap": "\"Carrier\" (KAR-ee-uh) is a company or a bag → \"career\" is kuh-REER.",
+  "ask": "If you could change careers tomorrow, what would you do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-start-a-family",
+  "word": "start a family",
+  "ipa": "/ˌstɑːt ə ˈfæm.əl.i/",
+  "say": "start uh FAM-uh-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "have your first child",
+    "def": "To begin having children.",
+    "ur": "بچے پیدا کرنا شروع کرنا",
+    "ex": "They want to buy a flat before they start a family.",
+    "photo": "young couple painting a small bedroom yellow beside a new cot"
+   }
+  ],
+  "implied": "Soft and polite. Still, do not ask couples \"When are you starting a family?\": some are trying and cannot, and it hurts.",
+  "colls": [
+   "want to start a family",
+   "think about starting a family",
+   "too young to start a family"
+  ],
+  "pattern": "start a family (children, not marriage)",
+  "trap": "\"Any good news?\" to a newly married couple is normal in Pakistan but intrusive abroad → wait until they tell you.",
+  "ask": "What do people think about before they start a family?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-midlife-crisis",
+  "word": "midlife crisis",
+  "ipa": "/ˌmɪd.laɪf ˈkraɪ.sɪs/",
+  "say": "mid-lyf KRY-sis",
+  "level": "B2",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "sudden worry about age around 45",
+    "def": "A time in middle age when someone worries about growing old and changes their life suddenly.",
+    "ur": "ادھیڑ عمری کا نفسیاتی بحران",
+    "ex": "Dad's bought a motorbike. Mum says it's a midlife crisis.",
+    "photo": "grey-haired man in a leather jacket sitting proudly on a shiny motorbike"
+   }
+  ],
+  "implied": "Mostly a joke about sports cars, motorbikes and gym memberships. Do not use it to somebody who is truly depressed.",
+  "colls": [
+   "have a midlife crisis",
+   "go through a midlife crisis",
+   "a bit of a midlife crisis"
+  ],
+  "pattern": "have / go through a midlife crisis",
+  "trap": "The plural is \"crises\" (KRY-seez), and \"crisis\" is singular: \"He is in a crises\" → \"He's having a crisis\".",
+  "ask": "What would you buy or change in a midlife crisis?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-menopause",
+  "word": "menopause",
+  "ipa": "/ˈmen.ə.pɔːz/",
+  "say": "MEN-uh-porz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "when a woman's periods stop",
+    "def": "The time, usually around fifty, when a woman's monthly periods stop.",
+    "ur": "سنِ یاس، ماہواری بند ہونے کا زمانہ",
+    "ex": "She's going through the menopause and can't sleep.",
+    "photo": "woman of about fifty fanning herself beside an open window at night"
+   }
+  ],
+  "implied": "Today it is discussed openly on television and at work. Women may mention it plainly; a man should listen, not joke.",
+  "colls": [
+   "go through the menopause",
+   "symptoms of the menopause",
+   "early menopause"
+  ],
+  "pattern": "go through (the) menopause",
+  "trap": "It is a normal stage, not a sickness: \"She has the disease of menopause\" → \"She's going through the menopause\".",
+  "ask": "Why do you think people find it hard to talk about the menopause?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-retirement",
+  "word": "retirement",
+  "ipa": "/rɪˈtaɪə.mənt/",
+  "say": "ri-TYR-munt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the time after you stop working",
+    "def": "The time in life after you stop working because of your age.",
+    "ur": "ریٹائرمنٹ کے بعد کی زندگی",
+    "ex": "He took up gardening in his retirement.",
+    "photo": "older man in a straw hat watering vegetables in a sunny garden"
+   }
+  ],
+  "implied": "The usual thing to say is \"Enjoy your retirement!\" Asking about money or pension is private.",
+  "colls": [
+   "early retirement",
+   "retirement age",
+   "in his retirement",
+   "a retirement party"
+  ],
+  "pattern": "in (his/her) retirement; take early retirement",
+  "trap": "\"He got retirement in 2020\" → \"He retired in 2020\".",
+  "ask": "What would your perfect retirement look like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-pensioner",
+  "word": "pensioner",
+  "ipa": "/ˈpen.ʃən.ə/",
+  "say": "PEN-shun-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "retired person who gets a pension",
+    "def": "An old person who no longer works and receives a pension.",
+    "ur": "پنشن لینے والا، بزرگ شہری",
+    "ex": "Pensioners travel free on the buses here.",
+    "photo": "older woman showing a travel card to a friendly bus driver"
+   }
+  ],
+  "implied": "Common in British news and prices. Some older people dislike it, and \"senior\" is the usual word in America.",
+  "colls": [
+   "a pensioner discount",
+   "an old-age pensioner",
+   "pensioners travel free"
+  ],
+  "pattern": "a pensioner; be on a pension",
+  "trap": "\"Senior citizen\" is fine on signs, but \"He is a senior\" in Britain can mean higher in rank → \"He's a pensioner\" or \"He's retired\".",
+  "ask": "What discounts do pensioners get in your country?",
+  "syn": [
+   {
+    "w": "senior",
+    "diff": "American everyday word"
+   },
+   {
+    "w": "OAP",
+    "diff": "short for old-age pensioner, British and a little rude"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-care-home",
+  "word": "care home",
+  "ipa": "/ˈkeə ˌhəʊm/",
+  "say": "KAIR hohm",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place where old people live and are looked after",
+    "def": "A place where old or ill people live and are cared for by staff.",
+    "ur": "بزرگوں کی رہائش گاہ، اولڈ ہوم",
+    "ex": "Her grandmother moved into a care home last year.",
+    "photo": "nurse serving tea to elderly residents in a bright sitting room"
+   }
+  ],
+  "implied": "In Britain it is often a painful but loving choice, not proof that the family does not care. Never say \"How could you leave her there?\"",
+  "colls": [
+   "move into a care home",
+   "live in a care home",
+   "care home staff",
+   "care home fees"
+  ],
+  "pattern": "be in / move into a care home",
+  "trap": "\"Old house\" means an old building → \"care home\". \"Old home\" and \"old age home\" are South Asian usage.",
+  "ask": "What do you think about care homes for elderly parents?",
+  "syn": [
+   {
+    "w": "nursing home",
+    "diff": "the same, with nurses for people who are seriously ill"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-lifetime",
+  "word": "lifetime",
+  "ipa": "/ˈlaɪf.taɪm/",
+  "say": "LYF-tym",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the length of a life",
+    "def": "The whole time that someone is alive.",
+    "ur": "پوری زندگی، عمر بھر",
+    "ex": "My grandfather saw two wars in his lifetime.",
+    "photo": "old man's wrinkled hands holding a box of old photographs"
+   }
+  ],
+  "implied": "\"The chance of a lifetime\" means it will probably never come again. Advertisers love the phrase, so be careful of it.",
+  "colls": [
+   "in my lifetime",
+   "once in a lifetime",
+   "the chance of a lifetime",
+   "a lifetime of work"
+  ],
+  "pattern": "in + my/his + lifetime; a lifetime OF + noun",
+  "trap": "\"In my whole life time I never saw\" → \"I've never seen anything like it in my life\".",
+  "ask": "What has changed most in your lifetime?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-act-your-age",
+  "word": "act your age",
+  "ipa": "/ˌækt jɔːr ˈeɪdʒ/",
+  "say": "akt yor AYJ",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "stop behaving like a child",
+    "def": "To behave in a way that suits how old you are, not like a child.",
+    "ur": "اپنی عمر کا خیال کرنا، بچپنا چھوڑنا",
+    "ex": "You're thirty-five. Act your age!",
+    "photo": "grown man on a small child's swing while his wife laughs"
+   }
+  ],
+  "implied": "A telling-off, but often half joking between couples and friends. Do not say it to your elders.",
+  "colls": [
+   "act your age",
+   "act your age for once",
+   "time to act your age"
+  ],
+  "pattern": "act + my/your/his + age (no \"of\" or \"like\")",
+  "trap": "\"Do according to your age\" → \"Act your age!\"",
+  "ask": "What childish thing do you still love doing?",
+  "syn": [
+   {
+    "w": "grow up",
+    "diff": "stronger and ruder: \"Oh, grow up!\""
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-mature",
+  "word": "mature",
+  "ipa": "/məˈtʃʊə/",
+  "say": "muh-CHOOR",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "sensible like an adult",
+    "def": "Behaving in a sensible, adult way.",
+    "ur": "سمجھدار، پختہ مزاج",
+    "ex": "She's very mature for a twelve-year-old.",
+    "photo": "serious young girl reading to her two smaller brothers"
+   }
+  ],
+  "implied": "High praise for a child or teenager. For adults, \"a mature student\" simply means someone who starts university later than most.",
+  "colls": [
+   "mature for her age",
+   "a mature attitude",
+   "a mature student"
+  ],
+  "pattern": "mature FOR + his/her age",
+  "trap": "\"Matured\" → \"He is very matured\" → \"He's very mature\". No \"-d\".",
+  "ask": "Were you mature for your age at fifteen?",
+  "syn": [],
+  "opp": [
+   "immature",
+   "childish"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-how-old-are-you-if-you-dont",
+  "word": "How old are you, if you don't mind me asking?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask an adult's age politely",
+    "def": "You ask someone's age and show that they need not answer.",
+    "ur": "اگر برا نہ مانیں تو آپ کی عمر کتنی ہے؟",
+    "ex": "\"How old are you, if you don't mind me asking?\" \"I don't mind at all. I'm forty-one.\""
+   }
+  ],
+  "implied": "The second half is what makes it acceptable. If the answer is \"Old enough!\" with a laugh, change the subject.",
+  "colls": [
+   "How old are you turning?",
+   "When's your birthday?",
+   "Old enough!",
+   "I'm in my forties."
+  ],
+  "pattern": "..., if you don't mind me asking",
+  "trap": "\"What is your good age?\" or \"Tell me your age\" → \"How old are you, if you don't mind me asking?\"",
+  "ask": "How would you ask, and how would you politely refuse to answer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-shes-getting-on-a-bit",
+  "word": "She's getting on a bit.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "she is becoming old",
+    "def": "You say gently that someone is becoming old.",
+    "ur": "اب ان کی عمر ہو چلی ہے",
+    "ex": "\"Does your gran still drive?\" \"No, she's getting on a bit now.\""
+   }
+  ],
+  "implied": "British understatement: soft and affectionate. It is said about someone, not to them.",
+  "colls": [
+   "He's getting on a bit.",
+   "He's no spring chicken.",
+   "She's still going strong."
+  ],
+  "pattern": "be getting on (a bit)",
+  "trap": "\"Getting on\" with a person means being friends: \"She's getting on with him\" is a different meaning.",
+  "ask": "Talk about an older relative who is getting on a bit but is still active.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-hes-old-enough-to-know-better",
+  "word": "He's old enough to know better.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "he should not have behaved like that",
+    "def": "You say that someone's age means they have no excuse.",
+    "ur": "اس عمر میں اسے اتنی سمجھ ہونی چاہیے",
+    "ex": "\"He's only sixteen.\" \"He's old enough to know better.\""
+   }
+  ],
+  "implied": "It blames the person without naming the fault. Parents, teachers and grandparents say it most.",
+  "colls": [
+   "You should know better.",
+   "She's old enough to decide.",
+   "At his age!"
+  ],
+  "pattern": "old enough TO + verb",
+  "trap": "\"He is enough old\" → \"He's old enough\". \"Enough\" goes after the adjective.",
+  "ask": "Tell a story about someone who was old enough to know better.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-youre-only-as-old-as-you-feel",
+  "word": "You're only as old as you feel.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "your attitude matters more than your age",
+    "def": "You cheer up someone who feels old.",
+    "ur": "انسان اتنا ہی بوڑھا ہے جتنا وہ محسوس کرے",
+    "ex": "\"Fifty today! I feel ancient.\" \"Rubbish. You're only as old as you feel.\""
+   }
+  ],
+  "implied": "A standard birthday line, a little worn but kind. The joking reply is \"Then I'm ninety.\"",
+  "colls": [
+   "Age is just a number.",
+   "You don't look it!",
+   "Life begins at forty."
+  ],
+  "pattern": "only as + adjective + as + clause",
+  "trap": "\"Age is only number\" → \"Age is just a number\". Keep \"a\".",
+  "ask": "Do you feel older or younger than your real age? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-in-my-day-we-didnt-have-all",
+  "word": "In my day, we didn't have all this.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "older people compare then and now",
+    "def": "An older person says that life was simpler when they were young.",
+    "ur": "ہمارے زمانے میں یہ سب کچھ نہیں تھا",
+    "ex": "\"In my day, we didn't have all this.\" \"I know, Grandad. You walked ten miles to school.\""
+   }
+  ],
+  "implied": "Usually the start of a long story or a small complaint about young people. Smile and ask a question; they will love it.",
+  "colls": [
+   "Back in my day",
+   "Those were the days.",
+   "You don't know how lucky you are.",
+   "Things were different then."
+  ],
+  "pattern": "In my day, + past simple",
+  "trap": "\"In our times it was not so\" → \"In my day it wasn't like this\". \"In my days\" → \"in my day\".",
+  "ask": "Speak as your grandfather or grandmother: \"In my day ...\"",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-what-do-you-want-to-be-when",
+  "word": "What do you want to be when you grow up?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask a child about future work",
+    "def": "You ask a child what job they would like to have.",
+    "ur": "بڑے ہو کر کیا بنو گے؟",
+    "ex": "\"What do you want to be when you grow up?\" \"A vet. Or a dinosaur.\""
+   }
+  ],
+  "implied": "Only for children. Adults say it to each other as a joke when somebody changes jobs.",
+  "colls": [
+   "I want to be a pilot.",
+   "What did you want to be?",
+   "I still don't know!"
+  ],
+  "pattern": "when you grow up (present, not \"will grow\")",
+  "trap": "\"When you will grow up\" → \"when you grow up\". \"I want to become doctor\" → \"I want to be a doctor\".",
+  "ask": "What did you want to be when you were seven, and what happened?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-those-were-the-days",
+  "word": "Those were the days.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "the past was a happy time",
+    "def": "You remember an earlier time as happy.",
+    "ur": "وہ بھی کیا دن تھے",
+    "ex": "\"Remember when petrol was sixty rupees?\" \"Ah, those were the days.\""
+   }
+  ],
+  "implied": "Said with a sigh and a smile. It can also be sarcastic about something that was really awful.",
+  "colls": [
+   "the good old days",
+   "I miss those days.",
+   "Time flies.",
+   "It feels like yesterday."
+  ],
+  "pattern": "fixed sentence, always past",
+  "trap": "\"Those days were very golden\" → \"Those were the days\".",
+  "ask": "Which time in your life makes you say \"Those were the days\"?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-im-not-getting-any-younger",
+  "word": "I'm not getting any younger.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "time is passing for me",
+    "def": "You say you are getting older, so you should act soon.",
+    "ur": "میری عمر بھی تو نکل رہی ہے",
+    "ex": "\"Why are you starting university now?\" \"Well, I'm not getting any younger.\""
+   }
+  ],
+  "implied": "A light way to explain a big decision or a sore back. Used to push someone else (\"You're not getting any younger\") it is hurtful, above all about marriage.",
+  "colls": [
+   "It's now or never.",
+   "I feel my age today.",
+   "My knees aren't what they were."
+  ],
+  "pattern": "be not getting any + comparative",
+  "trap": "\"My age is going out\" → \"I'm not getting any younger\".",
+  "ask": "What do you want to do soon because you are not getting any younger?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-shes-young-for-her-age",
+  "word": "She's young for her age.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "she looks or acts younger than she is",
+    "def": "You say someone looks or behaves younger than their real age.",
+    "ur": "وہ اپنی عمر سے چھوٹی لگتی ہے",
+    "ex": "\"Is she really fourteen?\" \"Yes, but she's young for her age.\""
+   }
+  ],
+  "implied": "About a child it often means less mature than the others. About an adult, \"You look young for your age\" is praise that some people find clumsy.",
+  "colls": [
+   "tall for his age",
+   "mature for her age",
+   "She looks good for her age.",
+   "You don't look your age."
+  ],
+  "pattern": "adjective + FOR + his/her age",
+  "trap": "\"She looks young than her age\" → \"She looks young for her age\" or \"younger than she is\".",
+  "ask": "Describe a child with \"for his age\" or \"for her age\" three times.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-life-stages-they-grow-up-so-differently-nowadays",
+  "word": "They grow up so differently nowadays.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "childhood has changed",
+    "def": "You remark that children today live differently from before.",
+    "ur": "آج کل کے بچے کتنے مختلف ماحول میں بڑے ہوتے ہیں",
+    "ex": "\"He's four and he can unlock my phone.\" \"They grow up so differently nowadays.\""
+   }
+  ],
+  "implied": "A safe remark between parents of any country. Keep it curious; \"Children today are spoilt\" may insult the parent beside you.",
+  "colls": [
+   "Kids today!",
+   "It's a different world now.",
+   "We never had phones.",
+   "It wasn't like that for us."
+  ],
+  "pattern": "nowadays = at this time, compared with the past (at the start or end of a sentence)",
+  "trap": "\"Now a days\" → \"nowadays\", one word, with an \"s\" at the end.",
+  "ask": "Name three ways children grow up differently nowadays.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

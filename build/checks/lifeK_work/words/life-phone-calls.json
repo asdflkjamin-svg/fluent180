@@ -1,0 +1,1333 @@
+[
+ {
+  "id": "lf-phone-calls-phone",
+  "word": "phone",
+  "ipa": "/fəʊn/",
+  "say": "FOHN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "call someone",
+    "def": "To speak to someone by telephone.",
+    "ur": "فون کرنا",
+    "ex": "Phone me when you get there.",
+    "photo": "man in a street holding a mobile to his ear and smiling"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the device",
+    "def": "The thing that you use to call people.",
+    "ur": "فون",
+    "ex": "Whose phone is that ringing?",
+    "photo": "black mobile phone lying face down on a wooden table"
+   }
+  ],
+  "implied": "In Britain \"phone\", \"ring\" and \"call\" all mean the same thing. \"Ring\" is the most British, and Americans say \"call\".",
+  "colls": [
+   "phone a friend",
+   "phone the doctor",
+   "on the phone",
+   "phone back",
+   "answer the phone"
+  ],
+  "pattern": "phone + person/place (no \"to\")",
+  "trap": "\"Phone to me\" and \"Do me a phone\" → \"Phone me\" or \"Give me a call\".",
+  "ask": "Who do you phone when you have good news?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-give-someone-a-ring",
+  "word": "give someone a ring",
+  "ipa": "/ˌɡɪv sʌm.wʌn ə ˈrɪŋ/",
+  "say": "giv sum-wun uh RING",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "call someone on the phone",
+    "def": "To call someone by phone.",
+    "ur": "فون کرنا",
+    "ex": "I'll give you a ring when I'm outside.",
+    "photo": "young woman making a call beside a parked car outside a house"
+   }
+  ],
+  "implied": "Friendly and light, British. In America it may first be heard as a gift of jewellery, so say \"give you a call\".",
+  "colls": [
+   "give me a ring",
+   "give him a ring",
+   "give someone a call",
+   "give the garage a ring"
+  ],
+  "pattern": "give + person + a ring/call",
+  "trap": "\"I'll give a ring to you\" is stiff → \"I'll give you a ring\". \"Give a missed call\" is not known abroad: people simply ring or text.",
+  "ask": "When did you last give an old friend a ring?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-dial",
+  "word": "dial",
+  "ipa": "/ˈdaɪ.əl/",
+  "say": "DY-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "press the numbers",
+    "def": "To press the numbers on a phone to make a call.",
+    "ur": "نمبر ملانا",
+    "ex": "Dial zero for an outside line.",
+    "photo": "finger pressing the keys of an old office telephone"
+   }
+  ],
+  "implied": "Now that phones remember names, people \"dial\" mainly on office phones and for emergency numbers.",
+  "colls": [
+   "dial a number",
+   "dial 999",
+   "dial the wrong number",
+   "dial the code first"
+  ],
+  "pattern": "dial + number (no \"to\")",
+  "trap": "\"I dialled to him\" → \"I rang him\". You dial a number, not a person.",
+  "ask": "Which numbers can you dial from memory?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-pick-up",
+  "word": "pick up",
+  "ipa": "/ˌpɪk ˈʌp/",
+  "say": "pik UP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lift something",
+    "def": "To lift something from a surface.",
+    "ur": "اٹھانا",
+    "ex": "She picked up her keys and left.",
+    "photo": "hand lifting a bunch of keys from a hall table"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "answer the phone",
+    "def": "To answer a phone that is ringing.",
+    "ur": "فون اٹھانا",
+    "ex": "I rang three times, but nobody picked up.",
+    "photo": "sleepy man reaching for a ringing phone on a bedside table"
+   }
+  ],
+  "implied": "\"Pick up, pick up!\" is what everyone whispers while it rings. Not picking up does not mean anger: many people text back.",
+  "colls": [
+   "pick up the phone",
+   "nobody picked up",
+   "pick up on the first ring",
+   "please pick up"
+  ],
+  "pattern": "pick up (the phone)",
+  "trap": "\"He is not attending my call\" → \"He's not picking up\" or \"He's not answering\". \"Attend a call\" is Pakistani English.",
+  "ask": "What do you do when a friend does not pick up?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-missed-call",
+  "word": "missed call",
+  "ipa": "/ˌmɪst ˈkɔːl/",
+  "say": "mist KORL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "call you did not answer",
+    "def": "A call that you did not answer in time.",
+    "ur": "مسڈ کال",
+    "ex": "I had six missed calls from my mother.",
+    "photo": "worried woman looking at her phone in a car park"
+   }
+  ],
+  "implied": "Several missed calls from one person look like an emergency, so send a short message if it is not one.",
+  "colls": [
+   "a missed call",
+   "five missed calls",
+   "missed calls from",
+   "see a missed call"
+  ],
+  "pattern": "have a missed call FROM somebody",
+  "trap": "\"Give me a missed call\" as a free signal puzzles people abroad → \"Ring me once and I'll call you back\".",
+  "ask": "What do you think when you see five missed calls from home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-on-the-phone",
+  "word": "on the phone",
+  "ipa": "/ˌɒn ðə ˈfəʊn/",
+  "say": "on dhuh FOHN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "talking to someone by phone",
+    "def": "Talking to someone by telephone now.",
+    "ur": "فون پر بات کرتے ہوئے",
+    "ex": "Shh! Dad's on the phone.",
+    "photo": "man with a phone at his ear holding one finger to his lips"
+   }
+  ],
+  "implied": "Mouthed silently with a finger pointing at the phone, it means \"I'll be with you in a minute\". People then leave the room or lower their voices.",
+  "colls": [
+   "be on the phone",
+   "on the phone to",
+   "talk on the phone",
+   "still on the phone"
+  ],
+  "pattern": "be on the phone TO/WITH somebody",
+  "trap": "\"He is busy in phone\" or \"He is on call\" → \"He's on the phone\". \"On call\" is for a doctor who must be ready to come to work.",
+  "ask": "Who in your family is always on the phone, and to whom?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-call-back",
+  "word": "call back",
+  "ipa": "/ˌkɔːl ˈbæk/",
+  "say": "korl BAK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "return a phone call",
+    "def": "To phone someone who phoned you before.",
+    "ur": "واپس فون کرنا",
+    "ex": "She's in a meeting. Can she call you back?",
+    "photo": "office worker writing a number on a yellow sticky note"
+   }
+  ],
+  "implied": "\"I'll call you back\" is a promise with a time limit: do it the same day. From a company it may never happen, so ask when.",
+  "colls": [
+   "call someone back",
+   "call back later",
+   "ask her to call me back",
+   "I'll call you back"
+  ],
+  "pattern": "call somebody back (person in the middle)",
+  "trap": "\"I will back call you\" → \"I'll call you back\".",
+  "ask": "Who do you still need to call back this week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-get-through",
+  "word": "get through",
+  "ipa": "/ˌɡet ˈθruː/",
+  "say": "get THROO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "manage to reach someone by phone",
+    "def": "To succeed in reaching someone by phone.",
+    "ur": "فون مل جانا، رابطہ ہو جانا",
+    "ex": "I've been trying to get through to the bank all morning.",
+    "photo": "bored woman on a sofa holding a phone to her ear beside cold tea"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make someone understand",
+    "def": "To make someone understand what you mean.",
+    "ur": "بات سمجھا پانا",
+    "ex": "I can't get through to him; he just shrugs."
+   }
+  ],
+  "implied": "It suggests effort: busy lines, long music, bad signal. \"I finally got through\" is a small victory.",
+  "colls": [
+   "get through to",
+   "can't get through",
+   "finally get through",
+   "get through to the right person"
+  ],
+  "pattern": "get through TO somebody",
+  "trap": "\"My call is not going\" or \"The number is not meeting\" → \"I can't get through\".",
+  "ask": "Which office in your city is the hardest to get through to?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-put-through",
+  "word": "put through",
+  "ipa": "/ˌpʊt ˈθruː/",
+  "say": "puut THROO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "connect a caller",
+    "def": "To connect a caller to the person that they want.",
+    "ur": "کال ملانا، لائن منتقل کرنا",
+    "ex": "Hold on, I'll put you through to the manager.",
+    "photo": "receptionist with a headset pressing a button on a desk phone"
+   }
+  ],
+  "implied": "The receptionist says it; your only job is \"Thank you\". When the new person answers, start again from the beginning.",
+  "colls": [
+   "put you through",
+   "put me through to",
+   "could you put me through",
+   "put a call through"
+  ],
+  "pattern": "put somebody through TO + person/department",
+  "trap": "\"Transfer me to Mr Khan\" is a bit bare → \"Could you put me through to Mr Khan, please?\"",
+  "ask": "Ask a receptionist to put you through to three different people.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-hold-on",
+  "word": "hold on",
+  "ipa": "/ˌhəʊld ˈɒn/",
+  "say": "hohld ON",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "grip something",
+    "def": "To keep something tightly in your hand.",
+    "ur": "مضبوطی سے پکڑنا",
+    "ex": "Hold on to the rail; the bus is moving.",
+    "photo": "child gripping a metal pole on a moving bus"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "wait a short time",
+    "def": "To wait for a moment.",
+    "ur": "ذرا رکنا، انتظار کرنا",
+    "ex": "Hold on, there's someone at the door."
+   }
+  ],
+  "implied": "Friendly with people you know. At work \"Could you hold for a moment, please?\" is better. \"Hold on!\" also stops someone whose words surprise you.",
+  "colls": [
+   "hold on a second",
+   "hold on a minute",
+   "just hold on",
+   "hold on tight"
+  ],
+  "pattern": "hold on (a minute/a second)",
+  "trap": "\"Hold please\" from a caller sounds like an order → \"Hold on a second\" to a friend, \"Could you hold?\" to a client.",
+  "ask": "Your phone call is interrupted by a knock. What do you say?",
+  "syn": [
+   {
+    "w": "hang on",
+    "diff": "the same, even more informal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-on-hold",
+  "word": "on hold",
+  "ipa": "/ˌɒn ˈhəʊld/",
+  "say": "on HOHLD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "waiting on the phone line",
+    "def": "Waiting on the phone for someone to speak to you.",
+    "ur": "لائن پر انتظار میں",
+    "ex": "I was on hold for forty minutes.",
+    "photo": "man asleep at a desk with a phone still at his ear"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "stopped for a time",
+    "def": "Of a plan: stopped for now.",
+    "ur": "ملتوی، رکا ہوا",
+    "ex": "Our wedding plans are on hold."
+   }
+  ],
+  "implied": "A shared modern suffering, usually with terrible music, so it is an easy subject for small talk.",
+  "colls": [
+   "put someone on hold",
+   "be on hold",
+   "stay on hold",
+   "keep someone on hold"
+  ],
+  "pattern": "be ON hold; put somebody ON hold",
+  "trap": "\"They kept my call on wait\" → \"They put me on hold\".",
+  "ask": "What do you do while you are on hold?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-engaged",
+  "word": "engaged",
+  "ipa": "/ɪnˈɡeɪdʒd/",
+  "say": "in-GAYJD",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "busy (of a phone line)",
+    "def": "Of a phone line: already being used.",
+    "ur": "مصروف (لائن)",
+    "ex": "Her line's been engaged for an hour.",
+    "photo": "girl lying on a bed chatting on the phone with her feet up"
+   }
+  ],
+  "implied": "British; Americans say \"busy\". The word on a toilet door has the same meaning: someone is using it.",
+  "colls": [
+   "the line's engaged",
+   "an engaged tone",
+   "still engaged"
+  ],
+  "pattern": "the line/number is engaged",
+  "trap": "\"Her number is going busy\" → \"Her line's engaged\" (British) or \"Her line's busy\" (American).",
+  "ask": "Who in your family keeps the line engaged longest?",
+  "syn": [],
+  "opp": [
+   "free"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-line",
+  "word": "line",
+  "ipa": "/laɪn/",
+  "say": "LYN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "phone connection",
+    "def": "A connection between two phones.",
+    "ur": "لائن، رابطہ",
+    "ex": "It's a really bad line. Shall I ring you again?",
+    "photo": "woman pressing one hand over her other ear during a phone call"
+   }
+  ],
+  "implied": "\"It's a bad line\" blames the phone, not the person's accent, so it is a polite way to ask for a repeat.",
+  "colls": [
+   "a bad line",
+   "on the line",
+   "the line went dead",
+   "hold the line",
+   "stay on the line"
+  ],
+  "pattern": "be ON the line; a bad/terrible line",
+  "trap": "\"Voice is not clear\" or \"Voice is cutting\" → \"It's a bad line\" or \"You're breaking up\".",
+  "ask": "What do you do when the line is bad during an important call?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-leave-a-message",
+  "word": "leave a message",
+  "ipa": "/ˌliːv ə ˈmes.ɪdʒ/",
+  "say": "leev uh MESS-ij",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "record or give words for someone",
+    "def": "To say something to a machine or person for someone who is not there.",
+    "ur": "پیغام چھوڑنا",
+    "ex": "She didn't answer, so I left a message.",
+    "photo": "man speaking into his phone while walking under an umbrella"
+   }
+  ],
+  "implied": "Good order: name, reason, number, thanks, under twenty seconds. Many younger people never listen, so text as well.",
+  "colls": [
+   "leave a message for",
+   "leave a message after the tone",
+   "leave a short message"
+  ],
+  "pattern": "leave a message FOR/WITH somebody",
+  "trap": "\"I dropped a message on his phone\" is Pakistani office English → \"I left him a message\".",
+  "ask": "Leave a message for your dentist: name, reason and number.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-take-a-message",
+  "word": "take a message",
+  "ipa": "/ˌteɪk ə ˈmes.ɪdʒ/",
+  "say": "tayk uh MESS-ij",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "write down words for someone else",
+    "def": "To write down what a caller wants to tell another person.",
+    "ur": "کسی کے لیے پیغام لینا",
+    "ex": "He's out, I'm afraid. Can I take a message?",
+    "photo": "assistant with a phone on her shoulder writing on a notepad"
+   }
+  ],
+  "implied": "The caller leaves a message; you take it. Repeat the number back: it saves everybody trouble.",
+  "colls": [
+   "take a message",
+   "can I take a message",
+   "take a message for someone"
+  ],
+  "pattern": "take a message (FOR somebody)",
+  "trap": "\"Shall I note a message?\" → \"Can I take a message?\"",
+  "ask": "Your brother is asleep and his boss rings. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-speak-up",
+  "word": "speak up",
+  "ipa": "/ˌspiːk ˈʌp/",
+  "say": "speek UP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "talk louder",
+    "def": "To speak more loudly.",
+    "ur": "اونچا بولنا",
+    "ex": "Could you speak up a bit? It's noisy here.",
+    "photo": "old man cupping a hand behind his ear while on the phone"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "say what you think publicly",
+    "def": "To say your opinion openly, especially to support someone.",
+    "ur": "آواز اٹھانا",
+    "ex": "Nobody spoke up for him."
+   }
+  ],
+  "implied": "With \"Could you ... a bit?\" it is polite. \"Speak up!\" alone sounds like an angry teacher.",
+  "colls": [
+   "speak up a bit",
+   "could you speak up",
+   "speak up for someone",
+   "afraid to speak up"
+  ],
+  "pattern": "speak up; speak up FOR somebody",
+  "trap": "\"Speak loudly\" → \"Could you speak up, please?\"",
+  "ask": "When should people speak up although it is difficult?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-speakerphone",
+  "word": "speakerphone",
+  "ipa": "/ˈspiː.kə.fəʊn/",
+  "say": "SPEE-kuh-fohn",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "loud mode for everyone to hear",
+    "def": "A phone setting that lets everyone in the room hear the caller.",
+    "ur": "سپیکر فون",
+    "ex": "I'll put you on speakerphone so Dad can hear.",
+    "photo": "family leaning over one phone on a kitchen table and smiling"
+   }
+  ],
+  "implied": "Tell the caller at once that others can hear, before they say something private. Using it on a bus is considered very rude in Britain.",
+  "colls": [
+   "on speakerphone",
+   "put someone on speakerphone",
+   "use the speakerphone",
+   "take me off speakerphone"
+  ],
+  "pattern": "be/put somebody ON speakerphone (or \"on speaker\")",
+  "trap": "\"I opened the speaker\" → \"I put you on speaker\".",
+  "ask": "What embarrassing thing could happen on speakerphone?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-hands-free",
+  "word": "hands-free",
+  "ipa": "/ˌhændz ˈfriː/",
+  "say": "handz FREE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "used without holding",
+    "def": "Used without holding the phone in your hand.",
+    "ur": "ہاتھ لگائے بغیر",
+    "ex": "It's only legal to talk while driving if you're hands-free.",
+    "photo": "driver with both hands on the wheel wearing a small earpiece"
+   }
+  ],
+  "implied": "\"I'm driving, but I'm hands-free\" tells the caller that you can talk, but not write anything down.",
+  "colls": [
+   "a hands-free kit",
+   "go hands-free",
+   "talk hands-free",
+   "a hands-free call"
+  ],
+  "pattern": "hands-free + noun; talk hands-free",
+  "trap": "In Pakistan \"a handfree\" means earphones → \"earphones\" or \"headphones\".",
+  "ask": "Is it safe to make hands-free calls while driving? Why, or why not?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-video-call",
+  "word": "video call",
+  "ipa": "/ˈvɪd.i.əʊ ˌkɔːl/",
+  "say": "VID-ee-oh korl",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "call with pictures",
+    "def": "A call in which you can see each other.",
+    "ur": "ویڈیو کال",
+    "ex": "We have a video call with my grandparents every Sunday.",
+    "photo": "grandparents waving happily at a tablet held on their knees"
+   }
+  ],
+  "implied": "Many people like to be asked by text first (\"OK to video call?\"), because they may not be dressed for it.",
+  "colls": [
+   "have a video call",
+   "make a video call",
+   "join a video call",
+   "on a video call"
+  ],
+  "pattern": "be ON a video call; video-call somebody",
+  "trap": "\"Come on video\" → \"Shall we do a video call?\"",
+  "ask": "Who do you video-call most, and what do you show them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-helpline",
+  "word": "helpline",
+  "ipa": "/ˈhelp.laɪn/",
+  "say": "HELP-lyn",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "phone number for advice",
+    "def": "A phone service that gives advice or help.",
+    "ur": "ہیلپ لائن",
+    "ex": "I rang the helpline, and they told me to restart it.",
+    "photo": "woman wearing a headset listening kindly at a tidy desk"
+   }
+  ],
+  "implied": "Some are for products and some for people in trouble, for example someone who feels unsafe or hopeless. Calls to the second kind are private.",
+  "colls": [
+   "ring a helpline",
+   "a free helpline",
+   "a 24-hour helpline",
+   "the customer helpline"
+  ],
+  "pattern": "ring/call a helpline",
+  "trap": "\"I complained in the helpline\" → \"I rang the helpline to complain\".",
+  "ask": "What problem would make you ring a helpline?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-call-centre",
+  "word": "call centre",
+  "ipa": "/ˈkɔːl ˌsen.tə/",
+  "say": "KORL sen-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "office that handles many phone calls",
+    "def": "A large office where many people answer or make calls for a company.",
+    "ur": "کال سینٹر",
+    "ex": "He works nights in a call centre in Lahore.",
+    "photo": "rows of young workers with headsets at desks in a large office"
+   }
+  ],
+  "implied": "Callers get angry with the worker, although the company made the problem. \"I know it's not your fault, but ...\" gets better help.",
+  "colls": [
+   "work in a call centre",
+   "call centre staff",
+   "ring the call centre",
+   "a busy call centre"
+  ],
+  "pattern": "work IN/AT a call centre",
+  "trap": "The American spelling is \"call center\". \"I do job in call centre\" → \"I work in a call centre\".",
+  "ask": "Would you enjoy working in a call centre? What would be hard?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-hash-key",
+  "word": "hash key",
+  "ipa": "/ˈhæʃ ˌkiː/",
+  "say": "HASH kee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the # button",
+    "def": "The # button on a phone.",
+    "ur": "ہیش کا بٹن (#)",
+    "ex": "Type your number, and then press the hash key.",
+    "photo": "thumb pressing the bottom right button of a desk phone"
+   }
+  ],
+  "implied": "You hear it in recorded menus: \"followed by the hash key\". Americans call it the \"pound key\", which confuses British people.",
+  "colls": [
+   "press the hash key",
+   "followed by the hash key",
+   "the star key"
+  ],
+  "pattern": "press the hash key",
+  "trap": "It is not a \"hashtag\" on the phone: \"press hashtag\" → \"press hash\". The * is \"star\".",
+  "ask": "Give someone instructions for a recorded phone menu.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-menu",
+  "word": "menu",
+  "ipa": "/ˈmen.juː/",
+  "say": "MEN-yoo",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "list of choices on a phone or computer",
+    "def": "A list of choices, for example the recorded options on a phone line.",
+    "ur": "اختیارات کی فہرست",
+    "ex": "Listen to the whole menu before you press anything.",
+    "photo": "annoyed man holding a phone away from his ear and pressing keys"
+   }
+  ],
+  "implied": "\"Press one for ..., press two for ...\" is a phone menu. Pressing zero or waiting silently often brings a human.",
+  "colls": [
+   "the main menu",
+   "go back to the menu",
+   "a phone menu",
+   "options on the menu"
+  ],
+  "pattern": "choose/press an option FROM the menu",
+  "trap": "\"The computer is talking\" → \"I got a recorded menu\".",
+  "ask": "Record a funny phone menu for your own family: \"Press one for ...\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-cold-call",
+  "word": "cold call",
+  "ipa": "/ˈkəʊld ˌkɔːl/",
+  "say": "KOHLD korl",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "unwanted sales call",
+    "def": "A call from a company that you do not know, trying to sell something.",
+    "ur": "انجان کمپنی کی فروخت کی کال",
+    "ex": "I get two cold calls a day about insurance.",
+    "photo": "annoyed man at dinner looking at a ringing phone beside his plate"
+   }
+  ],
+  "implied": "\"No, thank you. Please take me off your list\" and then hanging up is accepted; you need not explain. Never give bank details.",
+  "colls": [
+   "get a cold call",
+   "make cold calls",
+   "a cold caller",
+   "block cold calls"
+  ],
+  "pattern": "get/make a cold call; the verb is \"cold-call\"",
+  "trap": "It has nothing to do with the weather or an unfriendly voice → \"cold\" here means \"without knowing you\".",
+  "ask": "How do you get rid of a cold caller politely?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-pocket-dial",
+  "word": "pocket dial",
+  "ipa": "/ˈpɒk.ɪt ˌdaɪ.əl/",
+  "say": "POK-it dy-ul",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "call someone by accident",
+    "def": "To ring someone by accident while the phone is in your pocket.",
+    "ur": "جیب میں فون سے غلطی سے کال مل جانا",
+    "ex": "Sorry, I must have pocket-dialled you.",
+    "photo": "phone half out of the back pocket of a man's jeans"
+   }
+  ],
+  "implied": "A light, slightly funny apology. If you receive such a call, hang up; listening in is not nice.",
+  "colls": [
+   "pocket dial someone",
+   "pocket-dialled my boss",
+   "a pocket dial"
+  ],
+  "pattern": "pocket dial + person",
+  "trap": "\"My call went to you by mistake\" → \"Sorry, I pocket-dialled you\" or \"I rang you by mistake\".",
+  "ask": "Who would be the worst person to pocket dial?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-go-dead",
+  "word": "go dead",
+  "ipa": "/ˌɡəʊ ˈded/",
+  "say": "goh DED",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "suddenly stop working (phone line)",
+    "def": "Of a phone line: to become silent suddenly.",
+    "ur": "لائن کٹ جانا، خاموش ہو جانا",
+    "ex": "She said \"Listen carefully\", and then the line went dead.",
+    "photo": "woman staring in surprise at a silent phone in her hand"
+   }
+  ],
+  "implied": "A favourite in thrillers. In life you simply ring back and say \"Sorry, we got cut off\".",
+  "colls": [
+   "the line went dead",
+   "the phone went dead",
+   "suddenly go dead"
+  ],
+  "pattern": "the line/phone + goes/went dead",
+  "trap": "\"The phone became dead\" → \"The phone went dead\".",
+  "ask": "Begin a mystery story with \"And then the line went dead\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-hello-is-that-sana",
+  "word": "Hello, is that Sana?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "check who has answered",
+    "def": "You ask if you are speaking to the right person.",
+    "ur": "ہیلو، کیا آپ ثنا بول رہی ہیں؟",
+    "ex": "\"Hello, is that Sana?\" \"Yes, speaking.\" \"Hi, it's Mark from the garage.\""
+   }
+  ],
+  "implied": "British people say \"Is that ...?\"; Americans say \"Is this ...?\" After the answer, give your own name at once.",
+  "colls": [
+   "Is that the dentist's?",
+   "Am I speaking to Mr Ali?",
+   "Hi, is Tom there?"
+  ],
+  "pattern": "Is that + name?",
+  "trap": "\"Who are you?\" or \"Who is speaking?\" when you are the caller is rude → \"Hello, is that Sana?\"",
+  "ask": "Ring a friend's house and their mother answers. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-hi-its-ali",
+  "word": "Hi, it's Ali.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say who you are on the phone",
+    "def": "You tell the other person who is calling.",
+    "ur": "السلام علیکم، میں علی بول رہا ہوں",
+    "ex": "\"Hello?\" \"Hi, it's Ali. Are you busy?\""
+   }
+  ],
+  "implied": "\"It's\" for friends; \"This is Ali Raza from ...\" for business. Say it before anything else, even if your name appears on their phone.",
+  "colls": [
+   "It's me!",
+   "This is Ali Raza from Metro Travel.",
+   "It's Ali here.",
+   "It's only me."
+  ],
+  "pattern": "It's + name / This is + name (not \"I am\")",
+  "trap": "\"I am Ali speaking\" or \"Myself Ali\" → \"It's Ali\" or \"This is Ali\".",
+  "ask": "Start three calls: to a friend, to a bank and to your landlord.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-speaking",
+  "word": "Speaking.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "yes, I am that person",
+    "def": "You say that the caller is already talking to the right person.",
+    "ur": "جی، میں ہی بول رہا ہوں",
+    "ex": "\"Could I speak to Dr Shah, please?\" \"Speaking.\""
+   }
+  ],
+  "implied": "Short, correct and not cold at all. \"Yes, that's me\" is the friendly choice.",
+  "colls": [
+   "That's me.",
+   "This is she.",
+   "Yes, who's calling, please?"
+  ],
+  "pattern": "Speaking. (alone, after your name is asked for)",
+  "trap": "\"I am speaking\" → \"Speaking\". \"Yes, tell me\" sounds impatient in English → \"How can I help?\"",
+  "ask": "Answer your work phone when the caller asks for you by name.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-could-i-speak-to-mrs-lee-please",
+  "word": "Could I speak to Mrs Lee, please?",
+  "level": "A2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for someone by phone",
+    "def": "You politely ask to talk to a certain person.",
+    "ur": "کیا میں مسز لی سے بات کر سکتا ہوں؟",
+    "ex": "\"Could I speak to Mrs Lee, please?\" \"I'll just see if she's free.\""
+   }
+  ],
+  "implied": "The standard polite opening for any office. With friends' families, \"Is Tom there, please?\" is enough.",
+  "colls": [
+   "Is Mrs Lee available?",
+   "Can I speak to Tom?",
+   "Could you put me through to sales?"
+  ],
+  "pattern": "Could I speak TO (American also WITH) + person, please?",
+  "trap": "\"I want to talk with Mrs Lee\" or \"Give phone to her\" → \"Could I speak to Mrs Lee, please?\"",
+  "ask": "Ring a school and ask for the head teacher. Give your name and reason, too.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-im-calling-about-the-flat",
+  "word": "I'm calling about the flat.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "give the reason for your call",
+    "def": "You say what your call is about.",
+    "ur": "میں فلیٹ کے بارے میں فون کر رہا ہوں",
+    "ex": "\"Good morning. I'm calling about the flat. Is it still available?\" \"It is, yes.\""
+   }
+  ],
+  "implied": "The second sentence of every business call. It saves the other person from asking \"What's it about?\"",
+  "colls": [
+   "I'm ringing about your advert.",
+   "I'm calling to ask if ...",
+   "It's about my order.",
+   "The reason I'm calling is ..."
+  ],
+  "pattern": "I'm calling ABOUT + noun / TO + verb",
+  "trap": "\"I called you because I want to ask that ...\" is long → \"I'm calling to ask if ...\".",
+  "ask": "Give the reason for four calls: a job, a sofa, a sick child and a late parcel.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-is-now-a-good-time",
+  "word": "Is now a good time?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "ask if the person can talk now",
+    "def": "You check that you are not disturbing someone.",
+    "ur": "کیا ابھی بات ہو سکتی ہے؟",
+    "ex": "\"Hi, Emma. Is now a good time?\" \"Actually, I'm just putting the kids to bed. Can I ring you at nine?\""
+   }
+  ],
+  "implied": "Shows respect for the other person's day. If you hear plates or children, ask it even with close friends.",
+  "colls": [
+   "Have you got a minute?",
+   "Are you free to talk?",
+   "Did I wake you?",
+   "Am I disturbing you?"
+  ],
+  "pattern": "Is now a good time (TO + verb)?",
+  "trap": "\"Are you free?\" is fine, but \"Can I take your two minutes?\" → \"Have you got two minutes?\"",
+  "ask": "A friend rings while you are cooking. Say it's a bad time and suggest another.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-im-just-returning-your-call",
+  "word": "I'm just returning your call.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ring back someone who rang you",
+    "def": "You explain that you are calling because they called first.",
+    "ur": "آپ نے فون کیا تھا، اس لیے کر رہا ہوں",
+    "ex": "\"I'm just returning your call. Sorry I missed you.\" \"Oh, thanks for getting back to me.\""
+   }
+  ],
+  "implied": "It reminds them that they wanted something, so they will begin. Good with offices, doctors and landlords.",
+  "colls": [
+   "Sorry I missed your call.",
+   "You rang earlier.",
+   "I had a missed call from this number."
+  ],
+  "pattern": "return somebody's call",
+  "trap": "\"You gave me a call, tell me\" → \"I'm just returning your call\".",
+  "ask": "A strange number rang you twice. Ring back and find out who it is, politely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-im-afraid-shes-on-the-other-line",
+  "word": "I'm afraid she's on the other line.",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say that someone is on another call",
+    "def": "You tell a caller that the person is already on the phone.",
+    "ur": "معذرت، وہ دوسری لائن پر بات کر رہی ہیں",
+    "ex": "\"I'm afraid she's on the other line. Would you like to hold?\" \"No, I'll try again later.\""
+   }
+  ],
+  "implied": "It gives the caller three choices: hold, leave a message or ring later. A true or untrue excuse, it sounds the same.",
+  "colls": [
+   "He's in a meeting.",
+   "She's away from her desk.",
+   "Would you like to hold?",
+   "I'll tell her you rang."
+  ],
+  "pattern": "be ON the other line",
+  "trap": "\"Madam is busy, call after some time\" → \"I'm afraid she's on the other line. Could you ring back in ten minutes?\"",
+  "ask": "Answer the phone for a busy colleague. Offer two choices.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-please-leave-a-message-after-the-tone",
+  "word": "Please leave a message after the tone.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "recorded voicemail greeting",
+    "def": "A recorded voice tells you when to speak.",
+    "ur": "بِیپ کے بعد اپنا پیغام چھوڑیں",
+    "ex": "\"Hi, this is Omar. Please leave a message after the tone.\" \"Hi, Omar. It's Dad. Ring me tonight.\""
+   }
+  ],
+  "implied": "Your own greeting should be short, clear and calm: an employer may hear it.",
+  "colls": [
+   "I can't take your call right now.",
+   "I'll get back to you.",
+   "You've reached Omar Khan."
+  ],
+  "pattern": "leave a message after + the tone/beep",
+  "trap": "\"I am not available on this time\" → \"I'm not available at the moment\".",
+  "ask": "Record a polite voicemail greeting for your own phone.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-could-you-spell-that-for-me",
+  "word": "Could you spell that for me?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for the letters of a name",
+    "def": "You ask someone to say a word letter by letter.",
+    "ur": "کیا آپ اس کے ہجے بتا سکتے ہیں؟",
+    "ex": "\"It's Siobhan.\" \"Could you spell that for me?\" \"S, I, O, B, H, A, N.\""
+   }
+  ],
+  "implied": "Normal and polite with every name. On the phone, help with words: \"B for bottle, P for Peter.\"",
+  "colls": [
+   "How do you spell that?",
+   "Was that B or P?",
+   "D for dog.",
+   "Can I read that back to you?"
+  ],
+  "pattern": "spell + noun (FOR somebody)",
+  "trap": "\"What is the spelling of your name?\" is all right; \"Tell me your spellings\" → \"Could you spell that for me?\"",
+  "ask": "Spell your full name on the phone with a word for every letter.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-let-me-just-check-ive-got-that",
+  "word": "Let me just check I've got that right.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "repeat details to be sure",
+    "def": "You repeat information to make sure that it is correct.",
+    "ur": "میں ایک بار دہرا لوں تاکہ غلطی نہ ہو",
+    "ex": "\"Let me just check I've got that right. Tuesday the ninth, at half past two?\" \"That's it.\""
+   }
+  ],
+  "implied": "It makes you sound careful, never stupid. The best tool for a second-language speaker on the phone.",
+  "colls": [
+   "So that's 0 7 7 ...?",
+   "Did you say fifteen or fifty?",
+   "Can I read that back to you?",
+   "That's right."
+  ],
+  "pattern": "check (THAT) + clause; get something right",
+  "trap": "\"Repeat again\" → \"Could you say that again?\" and then repeat it yourself with this sentence.",
+  "ask": "Someone gives you a date, a time and an address. Check all three.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-speak-soon",
+  "word": "Speak soon!",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "friendly end to a call",
+    "def": "You end a call and show that you will talk again.",
+    "ur": "پھر بات ہوتی ہے!",
+    "ex": "\"Right, I'd better go. Speak soon!\" \"Yes, speak soon. Bye. Bye!\""
+   }
+  ],
+  "implied": "British people say \"bye\" several times before hanging up. Ending with no signal at all, just silence, feels rude.",
+  "colls": [
+   "Talk to you later!",
+   "Thanks for ringing.",
+   "Lovely to hear from you.",
+   "Bye for now!"
+  ],
+  "pattern": "Speak soon! (no subject)",
+  "trap": "\"Ok, I am cutting the phone\" → \"OK, I'd better go. Speak soon!\" \"Cut the call\" → \"hang up\".",
+  "ask": "End three calls: to your mother, a friend and a bank.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-automated",
+  "word": "automated",
+  "ipa": "/ˈɔː.tə.meɪ.tɪd/",
+  "say": "OR-tuh-may-tid",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "done by a machine",
+    "def": "Done by a machine or computer and not by a person.",
+    "ur": "خودکار",
+    "ex": "I got an automated call about my electricity.",
+    "photo": "row of robot arms packing boxes in a factory without any people"
+   }
+  ],
+  "implied": "It often carries a little complaint: people want a human. \"Can I speak to a real person?\" is a common reply to an automated voice.",
+  "colls": [
+   "an automated message",
+   "an automated call",
+   "an automated system",
+   "fully automated"
+  ],
+  "pattern": "an automated + message/call/system",
+  "trap": "\"Computer voice is coming\" → \"It's an automated message\".",
+  "ask": "When do you prefer an automated service to a person?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-phone-calls-redial",
+  "word": "redial",
+  "ipa": "/ˌriːˈdaɪ.əl/",
+  "say": "ree-DY-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "ring the same number again",
+    "def": "To call the same number again.",
+    "ur": "دوبارہ نمبر ملانا",
+    "ex": "It was engaged, so I kept redialling.",
+    "photo": "impatient woman tapping her phone again and again at a kitchen table"
+   }
+  ],
+  "implied": "What people do to win radio competitions or reach a doctor at eight in the morning.",
+  "colls": [
+   "keep redialling",
+   "press redial",
+   "redial the number"
+  ],
+  "pattern": "redial (+ number)",
+  "trap": "\"Redial again\" repeats itself → \"redial\" or \"ring again\".",
+  "ask": "When did you last have to redial many times?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

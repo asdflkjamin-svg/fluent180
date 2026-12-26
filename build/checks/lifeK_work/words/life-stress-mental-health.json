@@ -1,0 +1,1356 @@
+[
+ {
+  "id": "lf-stress-mental-health-stress",
+  "word": "stress",
+  "ipa": "/stres/",
+  "say": "STRESS",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "worry and pressure",
+    "def": "The feeling of worry and pressure when you have too much to deal with.",
+    "ur": "ذہنی دباؤ، ٹینشن",
+    "ex": "The stress of moving house made him ill.",
+    "photo": "man at a desk holding his head beside tall piles of folders"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "say something is important",
+    "def": "To say strongly that something is important.",
+    "ur": "زور دینا",
+    "ex": "The doctor stressed that I need more sleep."
+   }
+  ],
+  "implied": "Everybody admits to stress, so it is a safe word for almost any difficulty. That also means it can hide something more serious.",
+  "colls": [
+   "under stress",
+   "work stress",
+   "cope with stress",
+   "stress levels",
+   "cause stress"
+  ],
+  "pattern": "be under stress; the stress OF + -ing",
+  "trap": "\"I am in tension\" → \"I'm stressed\" or \"I'm worried\". In English \"tension\" is a bad feeling between people or countries, not inside one person.",
+  "ask": "What causes most of the stress in your life at the moment?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-stressed",
+  "word": "stressed",
+  "ipa": "/strest/",
+  "say": "STREST",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "worried and under pressure",
+    "def": "Too worried and tired to relax, because of problems.",
+    "ur": "پریشان، ذہنی دباؤ کا شکار",
+    "ex": "I'm so stressed about my exams that I can't eat.",
+    "photo": "student surrounded by open books biting a pencil late at night"
+   }
+  ],
+  "implied": "\"I'm stressed\" describes you; \"It's stressful\" describes the job or situation. Friends usually answer with sympathy, not advice.",
+  "colls": [
+   "feel stressed",
+   "stressed out",
+   "stressed about work",
+   "get stressed"
+  ],
+  "pattern": "be/feel/get stressed ABOUT something",
+  "trap": "\"I am very stressful\" → \"I'm very stressed\". \"Stressful\" means that it causes stress in others.",
+  "ask": "When do you get stressed, and how do people around you notice?",
+  "syn": [
+   {
+    "w": "stressed out",
+    "diff": "the same but stronger and informal"
+   }
+  ],
+  "opp": [
+   "relaxed"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-pressure",
+  "word": "pressure",
+  "ipa": "/ˈpreʃ.ə/",
+  "say": "PRESH-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pushing force",
+    "def": "The force of something pushing on something else.",
+    "ur": "دباؤ",
+    "ex": "Check the pressure in your tyres.",
+    "photo": "hand holding a pressure gauge against a car tyre"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "strong demands on you",
+    "def": "The feeling that people expect too much from you.",
+    "ur": "دباؤ، بوجھ",
+    "ex": "There's a lot of pressure from my family to become a doctor.",
+    "photo": "teenage boy studying while both parents stand behind his chair"
+   }
+  ],
+  "implied": "\"No pressure!\" is said as a joke right after asking for something, and it admits that there is some.",
+  "colls": [
+   "under pressure",
+   "put pressure on someone",
+   "family pressure",
+   "the pressure of exams",
+   "no pressure"
+  ],
+  "pattern": "be under pressure TO + verb; put pressure ON somebody",
+  "trap": "\"They are pressurising me\" → \"They're putting pressure on me\". \"I have a BP\" → \"I've got high blood pressure\".",
+  "ask": "Do you work better under pressure or without it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-anxious",
+  "word": "anxious",
+  "ipa": "/ˈæŋk.ʃəs/",
+  "say": "ANK-shus",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "worried and uneasy",
+    "def": "Feeling worried and tense, often about something that may happen.",
+    "ur": "بے چین، گھبرایا ہوا",
+    "ex": "I get anxious before phone calls.",
+    "photo": "young woman staring at a ringing phone with a tense face"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "wanting something very much",
+    "def": "Wanting very much for something to happen.",
+    "ur": "بے تاب، خواہش مند",
+    "ex": "She was anxious to get home before dark."
+   }
+  ],
+  "implied": "Stronger than \"nervous\", which passes when the event is over. A person may use it for a medical condition, so do not answer \"Just relax\".",
+  "colls": [
+   "feel anxious",
+   "anxious about",
+   "an anxious wait",
+   "anxious to please"
+  ],
+  "pattern": "be anxious ABOUT something; be anxious TO + verb",
+  "trap": "The \"x\" is \"ksh\": ANK-shus, not \"an-zi-us\". The noun does have a \"z\": ang-ZY-uh-tee.",
+  "ask": "What makes you anxious, and what calms you down?",
+  "syn": [
+   {
+    "w": "nervous",
+    "diff": "a short feeling before an exam or speech"
+   }
+  ],
+  "opp": [
+   "calm"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-anxiety",
+  "word": "anxiety",
+  "ipa": "/æŋˈzaɪ.ə.ti/",
+  "say": "ang-ZY-uh-tee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong lasting worry",
+    "def": "A strong feeling of worry, sometimes a medical condition.",
+    "ur": "شدید بے چینی، اضطراب",
+    "ex": "He's been having treatment for anxiety.",
+    "photo": "man sitting awake on the edge of his bed in the dark"
+   }
+  ],
+  "implied": "Said as \"I have anxiety\", it names a health condition, like asthma. The respectful answer is \"That sounds hard. Does anything help?\"",
+  "colls": [
+   "suffer from anxiety",
+   "social anxiety",
+   "an anxiety attack",
+   "feelings of anxiety"
+  ],
+  "pattern": "have/suffer from anxiety; anxiety ABOUT something",
+  "trap": "\"I have a tension problem\" to a doctor → \"I suffer from anxiety\" or \"I worry all the time\".",
+  "ask": "How do people in your country talk about anxiety, if at all?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-panic-attack",
+  "word": "panic attack",
+  "ipa": "/ˈpæn.ɪk əˌtæk/",
+  "say": "PAN-ik uh-tak",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sudden strong fear in the body",
+    "def": "A sudden attack of fear with a racing heart and trouble breathing.",
+    "ur": "گھبراہٹ کا دورہ",
+    "ex": "She had a panic attack on the crowded train.",
+    "photo": "woman on a station bench breathing slowly with a hand on her chest"
+   }
+  ],
+  "implied": "It feels like a heart attack, although it passes. Stay near, speak slowly and breathe with the person; do not say \"It's nothing\".",
+  "colls": [
+   "have a panic attack",
+   "get panic attacks",
+   "a sudden panic attack"
+  ],
+  "pattern": "have/get a panic attack",
+  "trap": "\"Panic attack came to me\" → \"I had a panic attack\". You have attacks; they do not come.",
+  "ask": "What would you do if a stranger had a panic attack beside you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-depressed",
+  "word": "depressed",
+  "ipa": "/dɪˈprest/",
+  "say": "di-PREST",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "very sad for a long time",
+    "def": "Very sad and without hope or energy, for weeks or months.",
+    "ur": "افسردہ، ڈپریشن کا شکار",
+    "ex": "He was depressed for a year after he lost his job.",
+    "photo": "man sitting alone in a dim room looking at a rainy window"
+   }
+  ],
+  "implied": "Some people say it lightly (\"The news makes me depressed\"), but it is also an illness. For one bad day, say \"a bit down\".",
+  "colls": [
+   "feel depressed",
+   "severely depressed",
+   "get depressed",
+   "depressed about"
+  ],
+  "pattern": "be/feel/get depressed (ABOUT something)",
+  "trap": "\"I am in depression\" → \"I'm depressed\" or \"I have depression\".",
+  "ask": "How can you tell that a friend is depressed and not just tired?",
+  "syn": [
+   {
+    "w": "down",
+    "diff": "sad for a short time, everyday word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-depression",
+  "word": "depression",
+  "ipa": "/dɪˈpreʃ.ən/",
+  "say": "di-PRESH-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "illness of deep sadness",
+    "def": "A mental illness that makes a person feel very sad and hopeless for a long time.",
+    "ur": "ڈپریشن، شدید افسردگی",
+    "ex": "Depression is an illness, not weakness.",
+    "photo": "person lying in bed in daylight facing the wall with curtains closed"
+   }
+  ],
+  "implied": "Nobody chooses it, so \"Be strong\" or \"Pray more\" sounds like blame. \"I'm here if you want to talk\" is better.",
+  "colls": [
+   "suffer from depression",
+   "severe depression",
+   "be treated for depression",
+   "postnatal depression"
+  ],
+  "pattern": "have/suffer from depression (no \"the\" or \"a\")",
+  "trap": "\"He is a depression patient\" → \"He has depression\" or \"He suffers from depression\".",
+  "ask": "How have opinions about depression changed in your lifetime?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-mental-health",
+  "word": "mental health",
+  "ipa": "/ˌmen.təl ˈhelθ/",
+  "say": "men-tul HELTH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "condition of your mind and feelings",
+    "def": "How healthy your mind and feelings are.",
+    "ur": "ذہنی صحت",
+    "ex": "Walking every day is good for my mental health.",
+    "photo": "woman walking her dog on a quiet path through autumn trees"
+   }
+  ],
+  "implied": "Everyone has mental health, good or bad, as with physical health. Offices and schools now speak about it openly.",
+  "colls": [
+   "mental health problems",
+   "good for your mental health",
+   "poor mental health",
+   "a mental health day"
+  ],
+  "pattern": "mental health (uncountable); a mental health + noun",
+  "trap": "\"He is a mental case\" or \"He is mental\" is cruel → \"He has mental health problems\".",
+  "ask": "What do you do for your mental health every week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-burnout",
+  "word": "burnout",
+  "ipa": "/ˈbɜːn.aʊt/",
+  "say": "BURN-owt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "complete tiredness from too much work",
+    "def": "The state of having no energy left after working too hard for too long.",
+    "ur": "کام کی زیادتی سے ٹوٹ جانا، شدید تھکن",
+    "ex": "After two years without a holiday she had burnout.",
+    "photo": "exhausted nurse sitting on a hospital corridor floor with closed eyes"
+   }
+  ],
+  "implied": "It suggests that the job is the cause, not that the person is lazy. Saying it to a boss is a serious signal.",
+  "colls": [
+   "suffer from burnout",
+   "heading for burnout",
+   "avoid burnout",
+   "be burnt out"
+  ],
+  "pattern": "have/suffer from burnout; the adjective is burnt out",
+  "trap": "\"My mind has become useless\" → \"I'm burnt out\".",
+  "ask": "What are the first signs of burnout?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "A candle burns until nothing is left; then it has burnt out."
+ },
+ {
+  "id": "lf-stress-mental-health-cope",
+  "word": "cope",
+  "ipa": "/kəʊp/",
+  "say": "KOHP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "manage in a difficult situation",
+    "def": "To deal with a difficult situation without falling apart.",
+    "ur": "نباہ لینا، سنبھال لینا",
+    "ex": "I don't know how she copes with four children and a job.",
+    "photo": "mother carrying a baby while stirring a pot and helping a boy"
+   }
+  ],
+  "implied": "\"How are you coping?\" is a caring question to someone after bad news. \"I'm coping\" means just about managing, not well.",
+  "colls": [
+   "cope with stress",
+   "cope alone",
+   "find it hard to cope",
+   "struggle to cope"
+  ],
+  "pattern": "cope WITH something (no object without \"with\")",
+  "trap": "\"I can't cope up with it\" → \"I can't cope with it\". There is no \"up\".",
+  "ask": "How do you cope with a very bad day?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-get-through",
+  "word": "get through",
+  "ipa": "/ˌɡet ˈθruː/",
+  "say": "get THROO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "pass or use up",
+    "def": "To finish or use all of something.",
+    "ur": "ختم کر ڈالنا",
+    "ex": "We got through six boxes of tissues that winter.",
+    "photo": "empty tissue box surrounded by used tissues on a bedside table"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "survive a hard time",
+    "def": "To come to the end of a difficult time.",
+    "ur": "مشکل وقت گزار لینا",
+    "ex": "My sister helped me get through the divorce.",
+    "photo": "two sisters sitting close on a sofa, one with an arm round the other"
+   }
+  ],
+  "implied": "\"We'll get through this\" is one of the kindest things to say, because of the \"we\".",
+  "colls": [
+   "get through a hard time",
+   "get through the day",
+   "get through it together",
+   "help someone get through"
+  ],
+  "pattern": "get through + noun",
+  "trap": "\"I passed a very hard time\" → \"I went through a very hard time\" and \"I got through it\".",
+  "ask": "Who helped you get through the hardest time of your life?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-bottle-up",
+  "word": "bottle up",
+  "ipa": "/ˌbɒt.əl ˈʌp/",
+  "say": "bot-ul UP",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "hide your feelings inside",
+    "def": "To keep strong feelings inside and not talk about them.",
+    "ur": "جذبات کو دبائے رکھنا",
+    "ex": "Don't bottle it up; talk to somebody.",
+    "photo": "man forcing a smile at dinner while clenching his fist under the table"
+   }
+  ],
+  "implied": "It suggests that the feelings will burst out one day. It is often said about men who were told not to cry.",
+  "colls": [
+   "bottle up your feelings",
+   "bottle things up",
+   "keep it all bottled up"
+  ],
+  "pattern": "bottle something up; bottle up + feelings",
+  "trap": "\"He keeps everything in his heart\" is understood, but → \"He bottles everything up\".",
+  "ask": "Do you bottle things up, or do you say what you feel?",
+  "syn": [],
+  "opp": [
+   "open up"
+  ],
+  "link": "",
+  "hook": "Think of a shaken bottle of cola with the lid on."
+ },
+ {
+  "id": "lf-stress-mental-health-open-up",
+  "word": "open up",
+  "ipa": "/ˌəʊ.pən ˈʌp/",
+  "say": "oh-pun UP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "unlock or open for business",
+    "def": "To open a door, shop or building.",
+    "ur": "کھولنا",
+    "ex": "He opens up the shop at eight.",
+    "photo": "shopkeeper pulling up the metal shutter of his shop at dawn"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "talk about your feelings",
+    "def": "To begin to talk honestly about your feelings.",
+    "ur": "دل کی بات کہنا، کھل کر بات کرنا",
+    "ex": "It took him months to open up to me.",
+    "photo": "two friends on a park bench, one speaking seriously, the other listening"
+   }
+  ],
+  "implied": "It is a sign of trust. The best reply is to listen; jumping in with your own story closes the person again.",
+  "colls": [
+   "open up to a friend",
+   "open up about",
+   "find it hard to open up",
+   "finally open up"
+  ],
+  "pattern": "open up TO somebody ABOUT something",
+  "trap": "\"He opened his heart in front of me\" → \"He opened up to me\".",
+  "ask": "Who do you find it easy to open up to, and why?",
+  "syn": [],
+  "opp": [
+   "bottle up"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-switch-off",
+  "word": "switch off",
+  "ipa": "/ˌswɪtʃ ˈɒf/",
+  "say": "swich OFF",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop a machine or light",
+    "def": "To stop a light or machine by pressing a switch.",
+    "ur": "بند کرنا",
+    "ex": "Switch off your laptop and come to bed.",
+    "photo": "hand pressing a wall light switch in a dark hallway"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "stop thinking about work",
+    "def": "To stop thinking about work or problems and relax.",
+    "ur": "ذہن کو کام سے آزاد کرنا",
+    "ex": "I find it hard to switch off in the evening.",
+    "photo": "man lying in a hammock with eyes closed beside a turned-over phone"
+   }
+  ],
+  "implied": "The second sense is what people say about holidays and weekends. It can also mean to stop listening when someone is boring.",
+  "colls": [
+   "switch off the light",
+   "switch off from work",
+   "completely switch off",
+   "can't switch off"
+  ],
+  "pattern": "switch something off; switch off FROM work",
+  "trap": "\"Close the light\" → \"Switch off the light\" or \"Turn off the light\".",
+  "ask": "What helps you switch off after a long day?",
+  "syn": [
+   {
+    "w": "unwind",
+    "diff": "relax slowly after pressure"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-unwind",
+  "word": "unwind",
+  "ipa": "/ʌnˈwaɪnd/",
+  "say": "un-WYND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "undo something wound round",
+    "def": "To undo something that is wrapped around something else.",
+    "ur": "لپٹی ہوئی چیز کھولنا",
+    "ex": "She unwound the scarf from her neck.",
+    "photo": "woman unwrapping a long wool scarf from her neck in a hallway"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "relax after stress",
+    "def": "To relax slowly after work or worry.",
+    "ur": "تھکن اتارنا، سکون کرنا",
+    "ex": "A hot bath helps me unwind.",
+    "photo": "person in a warm bath with candles along the edge"
+   }
+  ],
+  "implied": "It belongs to evenings and weekends: tea, music, a bath, a walk. It never means laziness.",
+  "colls": [
+   "unwind after work",
+   "help you unwind",
+   "time to unwind",
+   "relax and unwind"
+  ],
+  "pattern": "unwind (no object in this sense)",
+  "trap": "It rhymes with \"find\", not with the \"wind\" that blows. \"I want to do rest\" → \"I want to rest\" or \"I need to unwind\".",
+  "ask": "How do you unwind at the end of the week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-take-it-easy",
+  "word": "take it easy",
+  "ipa": "/ˌteɪk ɪt ˈiː.zi/",
+  "say": "tayk it EE-zee",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "rest and not work hard",
+    "def": "To relax and not do too much.",
+    "ur": "آرام کرنا، خود کو نہ تھکانا",
+    "ex": "The doctor told him to take it easy for a week.",
+    "photo": "man resting on a sofa with his feet on a cushion and a book"
+   },
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "calm down",
+    "def": "Said to tell an angry or worried person to be calm.",
+    "ur": "آرام سے، ٹھنڈے رہو",
+    "ex": "Take it easy! It's only a glass."
+   }
+  ],
+  "implied": "Kind to somebody tired. To somebody angry it can sound like \"you're overreacting\", so use a soft voice.",
+  "colls": [
+   "take it easy for a while",
+   "take things easy",
+   "try to take it easy"
+  ],
+  "pattern": "take it/things easy (never \"take easy\")",
+  "trap": "\"Take easy\" and \"Take light\" → \"Take it easy\". The \"it\" cannot be left out.",
+  "ask": "When did you last take it easy for a whole day?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-relax",
+  "word": "relax",
+  "ipa": "/rɪˈlæks/",
+  "say": "ri-LAKS",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "rest and stop worrying",
+    "def": "To rest and become calm.",
+    "ur": "آرام کرنا، پرسکون ہونا",
+    "ex": "I like to relax with a book before bed.",
+    "photo": "woman curled up in an armchair reading under a warm lamp"
+   }
+  ],
+  "implied": "As an order, \"Relax!\" rarely works on a worried person and can annoy them. \"You'll be fine\" is gentler.",
+  "colls": [
+   "relax at home",
+   "relax and enjoy",
+   "find it hard to relax",
+   "relax your shoulders"
+  ],
+  "pattern": "relax (no \"myself\")",
+  "trap": "\"I relaxed myself\" → \"I relaxed\". \"Be relax\" → \"Relax!\" or \"Be relaxed\".",
+  "ask": "Where do you feel most relaxed?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-coping-mechanism",
+  "word": "coping mechanism",
+  "ipa": "/ˈkəʊ.pɪŋ ˌmek.ə.nɪ.zəm/",
+  "say": "KOH-ping mek-uh-ni-zum",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "habit that helps you handle stress",
+    "def": "Something that you do to help yourself deal with stress or pain.",
+    "ur": "ذہنی دباؤ سے نمٹنے کا طریقہ",
+    "ex": "Making jokes is his coping mechanism.",
+    "photo": "man baking bread alone in his kitchen late at night"
+   }
+  ],
+  "implied": "It began as a psychology word but is now common in chat. A coping mechanism can be healthy (running) or unhealthy (smoking).",
+  "colls": [
+   "a healthy coping mechanism",
+   "use humour as a coping mechanism",
+   "an unhealthy coping mechanism"
+  ],
+  "pattern": "something is somebody's coping mechanism; a coping mechanism FOR stress",
+  "trap": "\"Mechanism\" is MEK-uh-ni-zum: the \"ch\" is a \"k\".",
+  "ask": "What is your coping mechanism, and is it a healthy one?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-therapist",
+  "word": "therapist",
+  "ipa": "/ˈθer.ə.pɪst/",
+  "say": "THERR-uh-pist",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person trained to help with mental problems",
+    "def": "A trained person who helps people with emotional problems by talking with them.",
+    "ur": "ماہرِ نفسیات، تھراپسٹ",
+    "ex": "I've been seeing a therapist since the accident.",
+    "photo": "woman with a notebook listening to a client in a calm office"
+   }
+  ],
+  "implied": "In many countries seeing one is as ordinary as seeing a dentist. \"Seeing a therapist\" does not mean someone is mad.",
+  "colls": [
+   "see a therapist",
+   "talk to a therapist",
+   "find a good therapist",
+   "a family therapist"
+  ],
+  "pattern": "see/talk to a therapist",
+  "trap": "\"He goes to a mental doctor\" → \"He sees a therapist\". \"Mad\" and \"mental\" are insults, not medical words.",
+  "ask": "Would you talk to a therapist or to a friend? Why?",
+  "syn": [
+   {
+    "w": "counsellor",
+    "diff": "similar, often shorter help with one problem"
+   },
+   {
+    "w": "psychiatrist",
+    "diff": "a medical doctor who can give medicine"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-therapy",
+  "word": "therapy",
+  "ipa": "/ˈθer.ə.pi/",
+  "say": "THERR-uh-pee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "treatment by talking",
+    "def": "Treatment for emotional problems by talking with a trained person.",
+    "ur": "تھراپی، نفسیاتی علاج",
+    "ex": "Therapy helped her sleep again.",
+    "photo": "two people in facing armchairs talking in a quiet sunny room"
+   }
+  ],
+  "implied": "People also joke about it: \"Gardening is my therapy\" means it calms them.",
+  "colls": [
+   "go to therapy",
+   "have therapy",
+   "be in therapy",
+   "couples therapy"
+  ],
+  "pattern": "be in / go to / have therapy (no \"a\")",
+  "trap": "\"I took therapies\" → \"I had therapy\" or \"I went to therapy\".",
+  "ask": "What everyday activity is like therapy for you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-support",
+  "word": "support",
+  "ipa": "/səˈpɔːt/",
+  "say": "suh-PORT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "help and kindness",
+    "def": "Help and kindness for someone in a difficult time.",
+    "ur": "سہارا، مدد",
+    "ex": "Thank you for all your support this year.",
+    "photo": "friends gathered round a seated woman with their hands on her shoulders"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "help someone",
+    "def": "To help someone in a difficult time.",
+    "ur": "سہارا دینا، ساتھ دینا",
+    "ex": "My brothers supported me when I was ill.",
+    "photo": "young man helping his weak brother walk along a garden path"
+   }
+  ],
+  "implied": "\"I need some support\" is a respectful way to ask for help. It does not mean money unless you say \"financial support\".",
+  "colls": [
+   "emotional support",
+   "support group",
+   "get support",
+   "support each other"
+  ],
+  "pattern": "support somebody; give support TO somebody",
+  "trap": "\"Please do support me\" → \"I'd be grateful for your support\".",
+  "ask": "Who gives you the most support, and how?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-breakdown",
+  "word": "breakdown",
+  "ipa": "/ˈbreɪk.daʊn/",
+  "say": "BRAYK-down",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "when a vehicle stops working",
+    "def": "An occasion when a car or machine stops working.",
+    "ur": "گاڑی یا مشین کا خراب ہو جانا",
+    "ex": "We had a breakdown on the motorway.",
+    "photo": "family standing beside a car with its bonnet open on a roadside"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "mental collapse",
+    "def": "A time when someone becomes too ill in their mind to live normally.",
+    "ur": "اعصابی طور پر ٹوٹ جانا",
+    "ex": "He nearly had a breakdown after his son died.",
+    "photo": "woman sitting on a kitchen floor crying with her head on her knees"
+   }
+  ],
+  "implied": "\"A nervous breakdown\" is the older full name. People exaggerate with it (\"I'm having a breakdown over this essay\"), but only among friends.",
+  "colls": [
+   "a nervous breakdown",
+   "have a breakdown",
+   "close to a breakdown",
+   "the breakdown of a marriage"
+  ],
+  "pattern": "have a breakdown; the verb is \"break down\" (two words)",
+  "trap": "\"Nervous breakdown\" in Urdu often means a stroke or collapse; in English it is about mental health → for a stroke say \"He had a stroke\".",
+  "ask": "What can friends do before somebody reaches a breakdown?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-drained",
+  "word": "drained",
+  "ipa": "/dreɪnd/",
+  "say": "DRAYND",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "with no energy left",
+    "def": "With no energy left, in body or in feelings.",
+    "ur": "نچڑا ہوا، بالکل بے جان",
+    "ex": "I feel completely drained after visiting the hospital.",
+    "photo": "woman slumped on a sofa still wearing her coat and shoes"
+   }
+  ],
+  "implied": "Often it is people and feelings that drain you, not physical work. \"Emotionally drained\" explains why you want to be quiet tonight.",
+  "colls": [
+   "completely drained",
+   "emotionally drained",
+   "feel drained",
+   "look drained"
+  ],
+  "pattern": "be/feel drained (AFTER/BY something)",
+  "trap": "\"My energy is down\" or \"I am feeling low battery\" → \"I feel drained\".",
+  "ask": "Which people or tasks leave you feeling drained?",
+  "syn": [
+   {
+    "w": "exhausted",
+    "diff": "extremely tired in body or mind"
+   },
+   {
+    "w": "worn out",
+    "diff": "the same, more informal"
+   }
+  ],
+  "opp": [],
+  "link": "",
+  "hook": "Like a sink when the plug is pulled: everything has run out."
+ },
+ {
+  "id": "lf-stress-mental-health-snap",
+  "word": "snap",
+  "ipa": "/snæp/",
+  "say": "SNAP",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "speak angrily and suddenly",
+    "def": "To speak to someone in a sudden, angry way.",
+    "ur": "جھڑک دینا، ایک دم بگڑنا",
+    "ex": "Sorry I snapped at you; I'm just tired.",
+    "photo": "tired father turning sharply to speak to a surprised child"
+   }
+  ],
+  "implied": "A common sign of stress. Saying sorry soon, with the reason, repairs it quickly.",
+  "colls": [
+   "snap at someone",
+   "finally snap",
+   "snap back",
+   "snap over nothing"
+  ],
+  "pattern": "snap AT somebody",
+  "trap": "\"He shouted on me\" → \"He shouted at me\" or \"He snapped at me\".",
+  "ask": "When did you last snap at someone, and did you apologise?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-self-care",
+  "word": "self-care",
+  "ipa": "/ˌselfˈkeə/",
+  "say": "self-KAIR",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "looking after your own health",
+    "def": "Doing things to keep yourself healthy and happy.",
+    "ur": "اپنا خیال رکھنا",
+    "ex": "Sleep is the cheapest form of self-care.",
+    "photo": "woman drinking tea by a window with her phone turned face down"
+   }
+  ],
+  "implied": "A modern word, loved by magazines and social media. Some people use it as a joke for eating cake in the bath.",
+  "colls": [
+   "practise self-care",
+   "a self-care day",
+   "self-care routine",
+   "basic self-care"
+  ],
+  "pattern": "self-care (uncountable)",
+  "trap": "Do not confuse it with \"selfish\": \"I am doing self care\" → \"I'm looking after myself\" is the natural spoken form.",
+  "ask": "What is your best form of self-care?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-overthink",
+  "word": "overthink",
+  "ipa": "/ˌəʊ.vəˈθɪŋk/",
+  "say": "oh-vuh-THINK",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "think about something too much",
+    "def": "To think about something for so long that it becomes a problem.",
+    "ur": "ضرورت سے زیادہ سوچنا",
+    "ex": "You're overthinking it. Just send the message.",
+    "photo": "young woman in bed staring at a phone with an unsent message"
+   }
+  ],
+  "implied": "\"Don't overthink it\" is friendly advice about small choices. For someone with real anxiety it is not enough.",
+  "colls": [
+   "overthink everything",
+   "stop overthinking",
+   "don't overthink it",
+   "an overthinker"
+  ],
+  "pattern": "overthink + noun; stop overthinking",
+  "trap": "\"I think too much tension\" → \"I overthink things\".",
+  "ask": "What do you overthink: messages, money or what people said?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-breathe",
+  "word": "breathe",
+  "ipa": "/briːð/",
+  "say": "BREEDH",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "take air in and out",
+    "def": "To take air into your body and send it out again.",
+    "ur": "سانس لینا",
+    "ex": "Close your eyes and breathe slowly.",
+    "photo": "man with closed eyes and one hand on his stomach breathing outdoors"
+   }
+  ],
+  "implied": "\"Just breathe\" is what people say to someone who is panicking. \"Room to breathe\" means time or space without pressure.",
+  "colls": [
+   "breathe in",
+   "breathe out",
+   "breathe slowly",
+   "breathe deeply"
+  ],
+  "pattern": "breathe in/out; breathe + adverb",
+  "trap": "The verb is \"breathe\" (BREEDH) and the noun is \"breath\" (BRETH): \"Take a deep breathe\" → \"Take a deep breath\".",
+  "ask": "Try it now: breathe in for four seconds and out for six. How do you feel?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-good-days-and-bad-days",
+  "word": "good days and bad days",
+  "ipa": "/ˌɡʊd deɪz ən ˈbæd deɪz/",
+  "say": "guud dayz un BAD dayz",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "sometimes better, sometimes worse",
+    "def": "Times when you feel all right and times when you do not.",
+    "ur": "کبھی حال اچھا، کبھی برا",
+    "ex": "I have good days and bad days, but I'm improving.",
+    "photo": "woman smiling in her garden with a walking stick beside her chair"
+   }
+  ],
+  "implied": "An honest middle answer to \"How are you?\" after an illness or loss. It says \"not fixed yet\" without asking for pity.",
+  "colls": [
+   "have good days and bad days",
+   "have my good days and bad days",
+   "today's a good day"
+  ],
+  "pattern": "have (my/her) good days and bad days",
+  "trap": "\"Sometimes I am ok, sometimes not ok\" → \"I have good days and bad days\".",
+  "ask": "What makes a good day good for you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-im-really-stressed-out-at-the-moment",
+  "word": "I'm really stressed out at the moment.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone you are under pressure",
+    "def": "You tell someone that you have too much pressure now.",
+    "ur": "آج کل میں بہت ذہنی دباؤ میں ہوں",
+    "ex": "\"You seem quiet.\" \"Sorry. I'm really stressed out at the moment. It's work.\""
+   }
+  ],
+  "implied": "A normal thing to tell a friend or colleague. \"At the moment\" shows you expect it to pass.",
+  "colls": [
+   "I've got a lot on my plate.",
+   "It's all getting on top of me.",
+   "Work's been mad lately."
+  ],
+  "pattern": "stressed out + ABOUT/BY something; at the moment = now",
+  "trap": "\"I am in too much tension these days\" → \"I'm really stressed out at the moment\".",
+  "ask": "Tell a friend that you are stressed and give the reason.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-its-all-getting-a-bit-much",
+  "word": "It's all getting a bit much.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "I can hardly manage any more",
+    "def": "You say that your problems are becoming too many to handle.",
+    "ur": "اب یہ سب برداشت سے باہر ہو رہا ہے",
+    "ex": "\"How's your mum's treatment going?\" \"Honestly? It's all getting a bit much.\""
+   }
+  ],
+  "implied": "Typical understatement: \"a bit much\" here means far too much. When a British person says this, offer help at once.",
+  "colls": [
+   "I can't take much more.",
+   "I'm at the end of my tether.",
+   "I need a break."
+  ],
+  "pattern": "get + a bit much / too much (FOR somebody)",
+  "trap": "\"It is out of my control\" is about losing power → \"It's all getting a bit much\" is about feelings.",
+  "ask": "Describe a time when everything was getting a bit much.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-do-you-want-to-talk-about-it",
+  "word": "Do you want to talk about it?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offer to listen",
+    "def": "You offer to listen to someone who has a problem.",
+    "ur": "کیا تم اس بارے میں بات کرنا چاہو گے؟",
+    "ex": "\"I've had an awful week.\" \"Do you want to talk about it?\" \"Not now, but thanks.\""
+   }
+  ],
+  "implied": "It gives the person a free choice. If the answer is no, say \"OK, I'm here if you need me\" and stop there.",
+  "colls": [
+   "I'm here if you need me.",
+   "What's on your mind?",
+   "I'm all ears.",
+   "No pressure."
+  ],
+  "pattern": "want to + verb; talk ABOUT something",
+  "trap": "\"Discuss about it\" → \"discuss it\" or \"talk about it\".",
+  "ask": "Your friend is close to tears at lunch. What do you say first?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-be-kind-to-yourself",
+  "word": "Be kind to yourself.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "do not blame yourself so much",
+    "def": "You tell someone not to judge themselves too hard.",
+    "ur": "اپنے ساتھ نرمی برتو",
+    "ex": "\"I only did half of what I planned.\" \"Be kind to yourself. You've been ill.\""
+   }
+  ],
+  "implied": "Warm advice for people who blame themselves. \"Don't be so hard on yourself\" says the same.",
+  "colls": [
+   "Don't be so hard on yourself.",
+   "You're doing your best.",
+   "Give yourself a break."
+  ],
+  "pattern": "be kind TO + person",
+  "trap": "\"Be kind with yourself\" → \"Be kind to yourself\".",
+  "ask": "What would you say to a friend who failed an exam and feels stupid?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-have-you-thought-about-talking-to-someone",
+  "word": "Have you thought about talking to someone?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "suggest professional help gently",
+    "def": "You gently suggest that someone sees a doctor or therapist.",
+    "ur": "کیا آپ نے کسی ماہر سے بات کرنے کا سوچا ہے؟",
+    "ex": "\"I haven't slept properly for weeks.\" \"Have you thought about talking to someone?\""
+   }
+  ],
+  "implied": "\"Someone\" here means a doctor or therapist, and people understand that. It is far softer than \"You need a psychiatrist\".",
+  "colls": [
+   "Maybe see your GP?",
+   "I could come with you.",
+   "It might help.",
+   "There's no shame in it."
+  ],
+  "pattern": "have you thought about + -ing?",
+  "trap": "\"You should go to mental doctor\" → \"Have you thought about talking to someone?\"",
+  "ask": "How would you suggest help to an uncle who thinks therapy is only for mad people?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-i-just-need-some-time-to-myself",
+  "word": "I just need some time to myself.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to be alone for a while",
+    "def": "You tell someone that you want to be alone, without being angry.",
+    "ur": "مجھے بس کچھ وقت اکیلے رہنے کی ضرورت ہے",
+    "ex": "\"Are you annoyed with me?\" \"No, no. I just need some time to myself.\""
+   }
+  ],
+  "implied": "\"Just\" makes clear that nobody has done anything wrong. In Britain this is a normal need and not an insult to the family.",
+  "colls": [
+   "I need a bit of space.",
+   "I need to clear my head.",
+   "Give me ten minutes.",
+   "It's not about you."
+  ],
+  "pattern": "time TO myself / yourself",
+  "trap": "\"I want to live alone\" means your own flat → \"I need some time to myself\" for an hour of quiet.",
+  "ask": "How do you ask for quiet time in a busy house?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-what-do-you-do-to-relax",
+  "word": "What do you do to relax?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about ways of resting",
+    "def": "You ask how someone rests and enjoys free time.",
+    "ur": "آپ ذہنی سکون کے لیے کیا کرتے ہیں؟",
+    "ex": "\"What do you do to relax?\" \"I cook, believe it or not. It clears my head.\""
+   }
+  ],
+  "implied": "A friendly question and also a favourite in IELTS Speaking Part 1. Give one activity and one reason.",
+  "colls": [
+   "How do you unwind?",
+   "What helps you switch off?",
+   "It takes my mind off things."
+  ],
+  "pattern": "What do you do TO + verb?",
+  "trap": "\"For relaxing I am doing walk\" → \"I go for a walk to relax\".",
+  "ask": "What do you do to relax, and why does it work?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-youre-not-on-your-own",
+  "word": "You're not on your own.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "you have people who will help",
+    "def": "You tell someone that others will help and understand them.",
+    "ur": "تم اکیلے نہیں ہو",
+    "ex": "\"I don't know how I'll manage.\" \"You're not on your own. We'll sort it out together.\""
+   }
+  ],
+  "implied": "It can also mean \"other people have the same problem\". Follow it with one real offer: a lift, a meal, a call.",
+  "colls": [
+   "We're all here for you.",
+   "We'll sort it out.",
+   "You can ring me any time."
+  ],
+  "pattern": "be on your own = be alone",
+  "trap": "\"You are not only\" → \"You're not alone\" or \"You're not on your own\".",
+  "ask": "A new neighbour is lonely and worried. What would you say and offer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-stress-mental-health-im-feeling-much-more-like-myself",
+  "word": "I'm feeling much more like myself.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "I am recovering",
+    "def": "You say that you are becoming well and normal again.",
+    "ur": "اب میں خود کو پہلے جیسا محسوس کر رہا ہوں",
+    "ex": "\"You sound brighter!\" \"Thanks. I'm feeling much more like myself.\""
+   }
+  ],
+  "implied": "A good answer after illness, grief or stress. The opposite is \"I haven't been feeling myself lately\".",
+  "colls": [
+   "I'm over the worst.",
+   "I'm getting there.",
+   "I haven't been myself lately."
+  ],
+  "pattern": "feel like myself/yourself/herself",
+  "trap": "\"I am feeling myself better\" → \"I'm feeling better\" (no \"myself\") or \"I feel more like myself\". \"Feeling myself\" alone can sound rude or silly.",
+  "ask": "What helps you feel like yourself again after a hard week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

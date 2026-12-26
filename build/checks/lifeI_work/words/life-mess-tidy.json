@@ -1,0 +1,1453 @@
+[
+ {
+  "id": "lf-mess-tidy-untidy",
+  "word": "untidy",
+  "ipa": "/ʌnˈtaɪ.di/",
+  "say": "un-TY-dee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not in order",
+    "def": "Not neat or in order.",
+    "ur": "بے ترتیب، بکھرا ہوا",
+    "ex": "My desk's always untidy by Friday.",
+    "photo": "office desk covered with cups, folders and loose sheets"
+   }
+  ],
+  "implied": "Milder than \"messy\", and much milder than \"filthy\": untidy things are out of place, not dirty.",
+  "colls": [
+   "an untidy room",
+   "untidy hair",
+   "untidy handwriting",
+   "look untidy"
+  ],
+  "pattern": "be untidy; untidy + noun",
+  "trap": "\"My room is dirty\" (when clothes are lying about) → \"My room's untidy\". Dirty needs dirt.",
+  "ask": "Are you an untidy person? Which place shows it most?",
+  "syn": [],
+  "opp": [
+   "tidy"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-messy",
+  "word": "messy",
+  "ipa": "/ˈmes.i/",
+  "say": "MES-ee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "dirty or not in order",
+    "def": "Dirty or not in order.",
+    "ur": "گندا، بکھرا ہوا",
+    "ex": "Painting with children is messy but fun.",
+    "photo": "toddlers with paint on their hands and faces round a table"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "complicated and unpleasant",
+    "def": "Of a situation: confused, difficult and unpleasant.",
+    "ur": "الجھا ہوا، پیچیدہ",
+    "ex": "It was a messy divorce.",
+    "photo": "two people arguing across a table between two lawyers"
+   }
+  ],
+  "implied": "Used of activities too: eating a mango properly is messy. For relationships it means that people were hurt.",
+  "colls": [
+   "a messy room",
+   "messy hair",
+   "a messy eater",
+   "a messy divorce",
+   "get messy"
+  ],
+  "pattern": "be/get messy; messy + noun",
+  "trap": "\"My room is mess\" → \"My room's a mess\" (noun) or \"My room's messy\" (adjective).",
+  "ask": "Which food is messy to eat but worth it?",
+  "syn": [],
+  "opp": [],
+  "link": "It was a messy kitchen after a messy argument."
+ },
+ {
+  "id": "lf-mess-tidy-pigsty",
+  "word": "pigsty",
+  "ipa": "/ˈpɪɡ.staɪ/",
+  "say": "PIG-sty",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "very dirty, untidy place",
+    "def": "A very dirty or untidy room.",
+    "ur": "نہایت گندا کمرہ",
+    "ex": "This kitchen's a pigsty!",
+    "photo": "sink piled high with dirty dishes and food on the floor"
+   }
+  ],
+  "implied": "Literally the place where pigs live. A parent's word; from a guest it would be a serious insult.",
+  "colls": [
+   "this room's a pigsty",
+   "live in a pigsty",
+   "like a pigsty"
+  ],
+  "pattern": "be a pigsty",
+  "trap": "It is strong, so not for a host's house → say nothing, or \"Can I help you clear up?\"",
+  "ask": "What would a parent say on seeing your room today?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-clutter",
+  "word": "clutter",
+  "ipa": "/ˈklʌt.ə/",
+  "say": "KLUT-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "too many things lying around",
+    "def": "A lot of things in an untidy state, especially things you don't need.",
+    "ur": "فالتو سامان کا ڈھیر",
+    "ex": "There's too much clutter on the kitchen counter.",
+    "photo": "crowded shelf of old cups, wires, toys and empty boxes"
+   }
+  ],
+  "implied": "Clutter isn't dirt; it is stuff without a place. People say that clearing it clears the mind.",
+  "colls": [
+   "clear the clutter",
+   "a lot of clutter",
+   "clutter on the table",
+   "clutter-free"
+  ],
+  "pattern": "clutter (uncountable)",
+  "trap": "\"Many clutters\" → \"a lot of clutter\".",
+  "ask": "Where does clutter collect in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-declutter",
+  "word": "declutter",
+  "ipa": "/diːˈklʌt.ə/",
+  "say": "dee-KLUT-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "get rid of things you don't need",
+    "def": "To remove things you don't need from a place.",
+    "ur": "فالتو چیزیں نکالنا",
+    "ex": "I'm decluttering the wardrobe this weekend.",
+    "photo": "woman making three piles of clothes on a bedroom floor"
+   }
+  ],
+  "implied": "A fashionable word, thanks to books and TV shows about it. The rule: keep it, give it away or bin it.",
+  "colls": [
+   "declutter your home",
+   "declutter a room",
+   "declutter before you move"
+  ],
+  "pattern": "declutter (something)",
+  "trap": "\"Minimise the things\" → \"declutter\".",
+  "ask": "If you decluttered one room today, what would go first?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-lie-around",
+  "word": "lie around",
+  "ipa": "/ˌlaɪ əˈraʊnd/",
+  "say": "ly uh-ROWND",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "be left in the wrong place",
+    "def": "Of things: to be left in places where they shouldn't be.",
+    "ur": "اِدھر اُدھر پڑا رہنا",
+    "ex": "Don't leave your socks lying around.",
+    "photo": "single socks scattered on a living room carpet"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "relax and do nothing",
+    "def": "To spend time being lazy.",
+    "ur": "پڑے رہنا، سستانا",
+    "ex": "We lay around all day watching films.",
+    "photo": "friends lying on sofas with blankets and bowls of snacks"
+   }
+  ],
+  "implied": "\"I've got one lying around somewhere\" is a friendly offer: I own it, I just have to find it.",
+  "colls": [
+   "leave things lying around",
+   "toys lying around",
+   "lie around all day"
+  ],
+  "pattern": "leave something lying around; lie – lay – lain",
+  "trap": "\"Your clothes are lying everywhere\" is right; \"I laid on the sofa\" → \"I lay on the sofa\".",
+  "ask": "What do people in your home leave lying around?",
+  "syn": [],
+  "opp": [],
+  "link": "With magazines lying around everywhere, we lay around reading until noon."
+ },
+ {
+  "id": "lf-mess-tidy-all-over-the-place",
+  "word": "all over the place",
+  "ipa": "/ɔːl ˌəʊ.və ðə ˈpleɪs/",
+  "say": "awl oh-vuh thuh PLAYSS (\"th\" as in \"this\")",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "everywhere, untidily",
+    "def": "In many different places, without order.",
+    "ur": "ہر جگہ بکھرا ہوا",
+    "ex": "There were papers all over the place.",
+    "photo": "white sheets of paper scattered across an office floor"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "confused, not organised",
+    "def": "Not organised or not thinking clearly.",
+    "ur": "منتشر، بدحواس",
+    "ex": "Sorry, I'm all over the place today.",
+    "photo": "flustered woman with odd shoes and an open handbag"
+   }
+  ],
+  "implied": "Of prices, times or answers it means \"not consistent\": \"His marks are all over the place\".",
+  "colls": [
+   "toys all over the place",
+   "hair all over the place",
+   "I'm all over the place"
+  ],
+  "pattern": "be all over the place",
+  "trap": "\"Things are here and there\" → \"Things are all over the place\".",
+  "ask": "When was your mind last all over the place?",
+  "syn": [],
+  "opp": [],
+  "link": "My notes were all over the place, and in the interview so was I."
+ },
+ {
+  "id": "lf-mess-tidy-upside-down",
+  "word": "upside down",
+  "ipa": "/ˌʌp.saɪd ˈdaʊn/",
+  "say": "up-syd DOWN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "with the top at the bottom",
+    "def": "With the part that should be at the top at the bottom.",
+    "ur": "الٹا، اوپر کا نیچے",
+    "ex": "You're holding the map upside down.",
+    "photo": "bat hanging by its feet from a tree branch"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "into complete disorder",
+    "def": "Into a state of great disorder or change.",
+    "ur": "تہہ و بالا، الٹ پلٹ",
+    "ex": "The baby turned our lives upside down.",
+    "photo": "exhausted young parents on a sofa with a crying newborn"
+   }
+  ],
+  "implied": "\"I turned the house upside down\" means that I searched everywhere.",
+  "colls": [
+   "hold it upside down",
+   "turn it upside down",
+   "turn the house upside down",
+   "hang upside down"
+  ],
+  "pattern": "be/hold/turn something upside down",
+  "trap": "\"Ulta\" has three English words: upside down (top/bottom), inside out (in/out), back to front (front/back).",
+  "ask": "What have you turned the house upside down to find?",
+  "syn": [],
+  "opp": [
+   "the right way up"
+  ],
+  "link": "I turned the bag upside down, then the whole house, for one small key."
+ },
+ {
+  "id": "lf-mess-tidy-inside-out",
+  "word": "inside out",
+  "ipa": "/ˌɪn.saɪd ˈaʊt/",
+  "say": "in-syd OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "with the inside showing",
+    "def": "With the part that should be inside on the outside.",
+    "ur": "الٹا (اندر کا باہر)",
+    "ex": "Your jumper's on inside out.",
+    "photo": "boy in a sweater with its seams and label showing outside"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "completely",
+    "def": "Very well, in every detail (know something inside out).",
+    "ur": "پوری طرح، اندر باہر سے",
+    "ex": "She knows this city inside out.",
+    "photo": "taxi driver smiling with one hand pointing down a lane"
+   }
+  ],
+  "implied": "Tell a friend quietly; British people are thankful and embarrassed. Wash dark jeans inside out to save the colour.",
+  "colls": [
+   "on inside out",
+   "turn it inside out",
+   "wash it inside out",
+   "know it inside out"
+  ],
+  "pattern": "have something on inside out; know something inside out",
+  "trap": "\"You have worn shirt ulta\" → \"Your shirt's on inside out\".",
+  "ask": "What subject or place do you know inside out?",
+  "syn": [],
+  "opp": [],
+  "link": "He knows fashion inside out, yet his T-shirt was inside out."
+ },
+ {
+  "id": "lf-mess-tidy-back-to-front",
+  "word": "back to front",
+  "ipa": "/ˌbæk tə ˈfrʌnt/",
+  "say": "bak tuh FRUNT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "with the back at the front",
+    "def": "With the back part where the front should be.",
+    "ur": "آگے کا پیچھے",
+    "ex": "He's got his cap on back to front.",
+    "photo": "smiling boy with his cap's peak over his neck"
+   }
+  ],
+  "implied": "Americans say \"backwards\". With caps it is a style; with trousers it is a bad morning.",
+  "colls": [
+   "on back to front",
+   "wear it back to front",
+   "put it on back to front"
+  ],
+  "pattern": "have/put something on back to front",
+  "trap": "\"Opposite side\" → \"back to front\".",
+  "ask": "What have you ever put on back to front or inside out?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-wonky",
+  "word": "wonky",
+  "ipa": "/ˈwɒŋ.ki/",
+  "say": "WONG-kee",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not straight or level",
+    "def": "Not straight, or not steady.",
+    "ur": "ٹیڑھا، ڈگمگاتا ہوا",
+    "ex": "That picture's a bit wonky.",
+    "photo": "framed painting hanging at an angle on a white wall"
+   }
+  ],
+  "implied": "Friendly British word. Supermarkets now sell \"wonky vegetables\" cheaply: same taste, funny shapes.",
+  "colls": [
+   "a wonky table",
+   "a wonky line",
+   "a bit wonky",
+   "wonky teeth"
+  ],
+  "pattern": "be wonky; wonky + noun",
+  "trap": "\"The frame is tedha\" → \"It's a bit wonky\", or neutrally \"It's not straight\".",
+  "ask": "What is wonky in your home, and does it bother you?",
+  "syn": [
+   {
+    "w": "crooked",
+    "diff": "neutral, and also means dishonest"
+   }
+  ],
+  "opp": [
+   "straight"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-upright",
+  "word": "upright",
+  "ipa": "/ˈʌp.raɪt/",
+  "say": "UP-ryt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in a standing position",
+    "def": "Straight up, not lying down or leaning.",
+    "ur": "سیدھا کھڑا",
+    "ex": "Keep the bottle upright or it'll leak.",
+    "photo": "tall oil bottle standing straight in a shopping bag"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "honest",
+    "def": "Honest and doing what is right.",
+    "ur": "دیانت دار، کھرا",
+    "ex": "He was an upright man who never took a bribe.",
+    "photo": "dignified old man with a stick shaking hands with neighbours"
+   }
+  ],
+  "implied": "On planes you'll hear \"Please put your seat in the upright position\" at every landing.",
+  "colls": [
+   "keep it upright",
+   "stand upright",
+   "sit upright",
+   "an upright position"
+  ],
+  "pattern": "keep/stand/hold something upright",
+  "trap": "\"Keep it standing\" is understood → \"Keep it upright\".",
+  "ask": "What must you always keep upright in a bag or a fridge?",
+  "syn": [],
+  "opp": [],
+  "link": "My upright grandfather sat upright until the end."
+ },
+ {
+  "id": "lf-mess-tidy-in-a-row",
+  "word": "in a row",
+  "ipa": "/ɪn ə ˈrəʊ/",
+  "say": "in uh ROH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in a line, side by side",
+    "def": "In a line next to each other.",
+    "ur": "ایک قطار میں",
+    "ex": "She put the plants in a row on the sill.",
+    "photo": "five small green plants side by side below a window"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "one after another",
+    "def": "One after another, without a break.",
+    "ur": "لگاتار، مسلسل",
+    "ex": "We've lost four matches in a row.",
+    "photo": "sad young players sitting on grass after a game"
+   }
+  ],
+  "implied": "\"Get your ducks in a row\" is office talk for \"get organised\".",
+  "colls": [
+   "stand in a row",
+   "three in a row",
+   "four days in a row",
+   "sit in a row"
+  ],
+  "pattern": "in a row; number + noun + in a row",
+  "trap": "\"Continuous four days\" → \"four days in a row\". And \"row\" (ROW as in \"now\") is a quarrel.",
+  "ask": "What have you done several days in a row this month?",
+  "syn": [],
+  "opp": [],
+  "link": "Six chairs in a row stayed empty for six nights in a row."
+ },
+ {
+  "id": "lf-mess-tidy-organised",
+  "word": "organised",
+  "ipa": "/ˈɔː.ɡən.aɪzd/",
+  "say": "OR-guh-nyzd",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "able to plan and keep order",
+    "def": "Good at planning and keeping things in order.",
+    "ur": "منظم، سلیقہ مند",
+    "ex": "She's so organised: every spice has its place.",
+    "photo": "drawer with rows of small spice jars in perfect order"
+   }
+  ],
+  "implied": "A favourite word in interviews: say it, then give an example, because everybody says it.",
+  "colls": [
+   "well organised",
+   "get organised",
+   "an organised person",
+   "stay organised"
+  ],
+  "pattern": "be/get organised",
+  "trap": "\"I am very manage person\" → \"I'm very organised\".",
+  "ask": "Are you organised? Give one piece of proof.",
+  "syn": [],
+  "opp": [
+   "disorganised"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-mix-up",
+  "word": "mix up",
+  "ipa": "/ˌmɪks ˈʌp/",
+  "say": "miks UP",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "put out of order",
+    "def": "To change the order of things so that they are confused.",
+    "ur": "گڈمڈ کر دینا",
+    "ex": "Don't mix up the clean and dirty socks.",
+    "photo": "pile of different coloured socks spread on a bed"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "think one is the other",
+    "def": "To think that one person or thing is another.",
+    "ur": "غلطی سے ایک کو دوسرا سمجھنا",
+    "ex": "I always mix up the twins.",
+    "photo": "grandfather looking from one identical twin girl to the other"
+   }
+  ],
+  "implied": "A \"mix-up\" is a small innocent mistake: \"Sorry, there's been a mix-up with your order\".",
+  "colls": [
+   "mix up the names",
+   "get mixed up",
+   "mix them up",
+   "mix up the dates"
+  ],
+  "pattern": "mix up A and B; mix A up with B",
+  "trap": "\"I got confuse between them\" → \"I mixed them up\".",
+  "ask": "Which two English words do you always mix up?",
+  "syn": [],
+  "opp": [],
+  "link": "Someone had mixed up the labels, so I mixed up the salt and the sugar."
+ },
+ {
+  "id": "lf-mess-tidy-muddle",
+  "word": "muddle",
+  "ipa": "/ˈmʌd.əl/",
+  "say": "MUD-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "confused, untidy state",
+    "def": "A state in which things are confused or not in order.",
+    "ur": "گڑبڑ، بے ترتیبی",
+    "ex": "My receipts are in a complete muddle.",
+    "photo": "shoebox overflowing with old receipts and envelopes on a desk"
+   }
+  ],
+  "implied": "A soft, almost friendly British word. \"I got in a muddle\" blames nobody and sounds honest.",
+  "colls": [
+   "in a muddle",
+   "get into a muddle",
+   "muddle up the dates",
+   "a complete muddle"
+  ],
+  "pattern": "be in a muddle; get into a muddle (over something)",
+  "trap": "\"My papers are in confusion\" → \"My papers are in a muddle\". People are confused; papers aren't.",
+  "ask": "What gets you into a muddle: dates, names or money?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-scatter",
+  "word": "scatter",
+  "ipa": "/ˈskæt.ə/",
+  "say": "SKAT-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "throw or drop over an area",
+    "def": "To drop or throw things so that they lie over a wide area.",
+    "ur": "بکھیرنا",
+    "ex": "The kids scattered crumbs all over the sofa.",
+    "photo": "biscuit crumbs and broken pieces across a dark blue sofa"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "run in different directions",
+    "def": "Of a group: to move quickly in different directions.",
+    "ur": "تتر بتر ہو جانا",
+    "ex": "The pigeons scattered when the dog ran in.",
+    "photo": "grey pigeons flying up in every direction from a square"
+   }
+  ],
+  "implied": "\"Scattered showers\" in a forecast means a little rain here and there.",
+  "colls": [
+   "scatter crumbs",
+   "scattered on the floor",
+   "toys scattered everywhere",
+   "scattered showers"
+  ],
+  "pattern": "scatter something (over/on/around + noun); be scattered",
+  "trap": "\"He spread his toys in the whole room\" → \"His toys were scattered all over the room\". You spread butter or a sheet.",
+  "ask": "What is scattered around your room at the moment?",
+  "syn": [],
+  "opp": [],
+  "link": "As the crowd scattered, sweets lay scattered over the road."
+ },
+ {
+  "id": "lf-mess-tidy-tangled",
+  "word": "tangled",
+  "ipa": "/ˈtæŋ.ɡəld/",
+  "say": "TANG-guld",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "twisted together in knots",
+    "def": "Twisted together so that it's hard to separate.",
+    "ur": "الجھا ہوا",
+    "ex": "Why are my earphones always tangled?",
+    "photo": "white earphone wires twisted into a messy ball in a palm"
+   }
+  ],
+  "implied": "Used of wires, hair and wool, and of stories and family quarrels that nobody can follow.",
+  "colls": [
+   "tangled hair",
+   "tangled wires",
+   "get tangled up",
+   "a tangled story"
+  ],
+  "pattern": "be/get tangled (up) (in something)",
+  "trap": "\"My hair is stuck in each other\" → \"My hair's tangled\".",
+  "ask": "What do you do with a drawer full of tangled wires?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-cram",
+  "word": "cram",
+  "ipa": "/kræm/",
+  "say": "KRAM",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "push too much into a space",
+    "def": "To push too many things or people into a small space.",
+    "ur": "ٹھونس ٹھونس کر بھرنا",
+    "ex": "She crammed everything into one drawer.",
+    "photo": "drawer that won't close because of clothes hanging out of it"
+   }
+  ],
+  "implied": "Quick tidying before guests arrive is mostly cramming: out of sight, out of mind.",
+  "colls": [
+   "cram into a drawer",
+   "crammed with clothes",
+   "cram into a car",
+   "crammed full"
+  ],
+  "pattern": "cram something into + noun; be crammed with + noun",
+  "trap": "\"Fill it by force\" → \"cram it in\".",
+  "ask": "Which cupboard at home is crammed with things? What would fall out if we opened it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-face-down",
+  "word": "face down",
+  "ipa": "/ˌfeɪs ˈdaʊn/",
+  "say": "fayss DOWN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "with the front towards the ground",
+    "def": "With the front or top side towards the ground.",
+    "ur": "منہ کے بل، الٹا رکھا ہوا",
+    "ex": "Leave your phone face down on the table.",
+    "photo": "phone lying with its screen hidden on a wooden table"
+   }
+  ],
+  "implied": "A phone put face down at dinner says \"You have my attention\". Put face up, it says \"I may get a better offer\".",
+  "colls": [
+   "lie face down",
+   "place the cards face down",
+   "put it face down",
+   "land face down"
+  ],
+  "pattern": "put/lie + (something) + face down",
+  "trap": "\"Put it ulta\" → \"Put it face down\".",
+  "ask": "Do you keep your phone face up or face down when you eat with others?",
+  "syn": [],
+  "opp": [
+   "face up"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-mislay",
+  "word": "mislay",
+  "ipa": "/mɪsˈleɪ/",
+  "say": "mis-LAY",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "lose for a short time",
+    "def": "To put something somewhere and forget where.",
+    "ur": "رکھ کر بھول جانا",
+    "ex": "I seem to have mislaid my glasses.",
+    "photo": "old woman searching a table with glasses on top of her head"
+   }
+  ],
+  "implied": "Gentler than \"lose\": it promises that the thing is somewhere in the house. It sounds polite, even a little old-fashioned.",
+  "colls": [
+   "mislay your keys",
+   "mislay a letter",
+   "temporarily mislaid"
+  ],
+  "pattern": "mislay something; mislay – mislaid – mislaid",
+  "trap": "\"I kept it and forgot\" → \"I've put it somewhere and I can't find it\" (chat) or \"I've mislaid it\" (polite).",
+  "ask": "What do you mislay most often?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-hoard",
+  "word": "hoard",
+  "ipa": "/hɔːd/",
+  "say": "HORD",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "keep too many things",
+    "def": "To collect and keep large amounts of things that you don't need.",
+    "ur": "ذخیرہ کرنا، سنبھال سنبھال کر رکھنا",
+    "ex": "My uncle hoards newspapers.",
+    "photo": "old man in a room filled to the ceiling with bundles"
+   }
+  ],
+  "implied": "As a joke it's fine: \"I'm a bit of a hoarder\". Serious hoarding is an illness, so be kind.",
+  "colls": [
+   "hoard food",
+   "hoard plastic bags",
+   "hoard old clothes",
+   "a hoarder"
+  ],
+  "pattern": "hoard something",
+  "trap": "It sounds like \"horde\" (a crowd) and rhymes with \"bored\". Hoarding also means a billboard in Britain.",
+  "ask": "What does someone in your family hoard?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-storage-box",
+  "word": "storage box",
+  "ipa": "/ˈstɔː.rɪdʒ ˌbɒks/",
+  "say": "STOR-ij boks",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "box for keeping things",
+    "def": "A box with a lid for keeping things tidy.",
+    "ur": "سامان رکھنے کا ڈبہ",
+    "ex": "Put the winter clothes in storage boxes.",
+    "photo": "stacked clear plastic containers with folded jumpers inside"
+   }
+  ],
+  "implied": "Everyone buys ten to become a tidier person, then stores the boxes.",
+  "colls": [
+   "a plastic storage box",
+   "under-bed storage boxes",
+   "a storage box with a lid"
+  ],
+  "pattern": "in a storage box",
+  "trap": "\"Petti\" is a big metal chest → \"a metal trunk\"; the plastic one is \"a storage box\".",
+  "ask": "How does your family store winter clothes in summer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-underneath",
+  "word": "underneath",
+  "ipa": "/ˌʌn.dəˈniːθ/",
+  "say": "un-duh-NEETH (\"th\" as in \"thin\")",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "preposition",
+    "kind": "literal",
+    "gloss": "directly under",
+    "def": "Directly under something, often hidden by it.",
+    "ur": "کے بالکل نیچے",
+    "ex": "The remote was underneath the cushion.",
+    "photo": "hand lifting a sofa cushion to show coins and a pen"
+   }
+  ],
+  "implied": "Stronger than \"under\": it suggests something covered. Also of character: \"Underneath, he's very kind.\"",
+  "colls": [
+   "underneath the bed",
+   "look underneath",
+   "hidden underneath",
+   "the shirt underneath"
+  ],
+  "pattern": "underneath + noun; underneath (alone)",
+  "trap": "\"Underneath of the table\" → \"underneath the table\".",
+  "ask": "What would we find underneath your bed?",
+  "syn": [],
+  "opp": [
+   "on top of"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-on-top-of",
+  "word": "on top of",
+  "ipa": "/ɒn ˈtɒp əv/",
+  "say": "on TOP uv",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "preposition",
+    "kind": "literal",
+    "gloss": "on the highest part of",
+    "def": "Resting on the highest part of something.",
+    "ur": "کے اوپر",
+    "ex": "Your glasses are on top of the fridge.",
+    "photo": "pair of glasses lying above a white kitchen fridge"
+   },
+   {
+    "pos": "preposition",
+    "kind": "figurative",
+    "gloss": "in control of",
+    "def": "In control of a job or situation.",
+    "ur": "قابو میں",
+    "ex": "I'm finally on top of my emails.",
+    "photo": "relaxed woman leaning back at a clean desk with a cup"
+   }
+  ],
+  "implied": "\"On top of that\" adds another problem: \"I lost my job, and on top of that my car broke down.\"",
+  "colls": [
+   "on top of the cupboard",
+   "pile it on top of",
+   "on top of things",
+   "on top of that"
+  ],
+  "pattern": "on top of + noun",
+  "trap": "\"On the top of fridge\" → \"on top of the fridge\". No \"the\" before \"top\".",
+  "ask": "What is on top of your wardrobe or fridge?",
+  "syn": [],
+  "opp": [
+   "underneath"
+  ],
+  "link": "The bills on top of the piano remind me that I'm not on top of anything."
+ },
+ {
+  "id": "lf-mess-tidy-in-between",
+  "word": "in between",
+  "ipa": "/ˌɪn bɪˈtwiːn/",
+  "say": "in bi-TWEEN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "preposition",
+    "kind": "literal",
+    "gloss": "in the space separating two things",
+    "def": "In the space that separates two things.",
+    "ur": "کے درمیان، بیچ میں",
+    "ex": "It's slipped in between the sofa and the wall.",
+    "photo": "phone stuck in a narrow gap beside a couch"
+   }
+  ],
+  "implied": "As an answer it avoids extremes: \"Is it hot or cold?\" \"Somewhere in between.\"",
+  "colls": [
+   "in between the pages",
+   "in between meals",
+   "somewhere in between",
+   "squeeze in between"
+  ],
+  "pattern": "in between A and B",
+  "trap": "\"In between of\" → \"in between\". And \"between A to B\" → \"between A and B\".",
+  "ask": "What do you do in between classes or meetings?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-at-the-back-of",
+  "word": "at the back of",
+  "ipa": "/ət ðə ˈbæk əv/",
+  "say": "ut thuh BAK uv (\"th\" as in \"this\")",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "preposition",
+    "kind": "literal",
+    "gloss": "in the furthest part of",
+    "def": "In the part of a place that is furthest from the front.",
+    "ur": "کے پچھلے حصے میں",
+    "ex": "It's at the back of the cupboard, behind the rice.",
+    "photo": "arm reaching deep into a kitchen cupboard past jars"
+   }
+  ],
+  "implied": "\"At the back\" is inside, \"behind\" is outside: at the back of the bus, behind the bus.",
+  "colls": [
+   "at the back of the drawer",
+   "at the back of the class",
+   "at the back of my mind"
+  ],
+  "pattern": "at the back of + noun (American: in the back of)",
+  "trap": "\"In the backside of the shop\" makes people laugh, as \"backside\" is your bottom → \"at the back of the shop\" or \"behind the shop\".",
+  "ask": "What has been at the back of your cupboard for years?",
+  "syn": [],
+  "opp": [
+   "at the front of"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-in-the-corner",
+  "word": "in the corner",
+  "ipa": "/ɪn ðə ˈkɔː.nə/",
+  "say": "in thuh KOR-nuh (\"th\" as in \"this\")",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "where two walls meet",
+    "def": "In the place where two walls meet.",
+    "ur": "کونے میں",
+    "ex": "Just leave your bags in the corner.",
+    "photo": "two suitcases standing where two pale walls meet"
+   }
+  ],
+  "implied": "Inside a room it is IN the corner; on a street it is ON or AT the corner. One small word, two pictures.",
+  "colls": [
+   "the chair in the corner",
+   "sit in the corner",
+   "in the far corner",
+   "in the top corner"
+  ],
+  "pattern": "IN the corner (of a room); ON/AT the corner (of a street)",
+  "trap": "\"On the corner of the room\" → \"in the corner of the room\".",
+  "ask": "What stands in each corner of your room?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-facing",
+  "word": "facing",
+  "ipa": "/ˈfeɪ.sɪŋ/",
+  "say": "FAY-sing",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "preposition",
+    "kind": "literal",
+    "gloss": "with the front towards",
+    "def": "With the front turned towards something.",
+    "ur": "کی طرف رخ کیے ہوئے",
+    "ex": "I'd put the sofa facing the window.",
+    "photo": "grey couch turned towards a big window with trees outside"
+   }
+  ],
+  "implied": "A useful word when you rent: \"facing the street\" means noise, \"facing the garden\" means quiet.",
+  "colls": [
+   "facing the window",
+   "facing north",
+   "facing each other",
+   "facing the wrong way"
+  ],
+  "pattern": "facing + noun (no \"to\")",
+  "trap": "\"It is facing to the road\" → \"It's facing the road\".",
+  "ask": "What is your bed facing? Would you change it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-in-the-way",
+  "word": "in the way",
+  "ipa": "/ɪn ðə ˈweɪ/",
+  "say": "in thuh WAY (\"th\" as in \"this\")",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "blocking the path",
+    "def": "Blocking the space so that others can't pass or see.",
+    "ur": "راستے میں حائل",
+    "ex": "Is my chair in the way?",
+    "photo": "chair in a narrow hall with a woman carrying a tray"
+   }
+  ],
+  "implied": "Guests say \"Am I in the way?\" in a busy kitchen; the kind answer is \"Not at all\", even when they are.",
+  "colls": [
+   "get in the way",
+   "stand in the way",
+   "put it out of the way",
+   "in my way"
+  ],
+  "pattern": "be/get in the way (of something)",
+  "trap": "\"On the way\" means travelling there; \"in the way\" means blocking: \"I'm on the way\", \"You're in the way\".",
+  "ask": "What is always in the way at your home?",
+  "syn": [],
+  "opp": [
+   "out of the way"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-put-back",
+  "word": "put back",
+  "ipa": "/ˌpʊt ˈbæk/",
+  "say": "puut BAK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "return to its place",
+    "def": "To put something where it was before.",
+    "ur": "واپس اپنی جگہ رکھنا",
+    "ex": "Put the scissors back when you've finished.",
+    "photo": "child placing a book in an empty gap on a shelf"
+   }
+  ],
+  "implied": "The rule of every shared kitchen: use it, wash it, put it back.",
+  "colls": [
+   "put it back",
+   "put back the milk",
+   "put it back where you found it"
+  ],
+  "pattern": "put something back; put it back",
+  "trap": "\"Keep it back at its place\" → \"Put it back\". Pakistani English uses \"keep\" for \"put\" too often.",
+  "ask": "What do people in your home never put back?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-immaculate",
+  "word": "immaculate",
+  "ipa": "/ɪˈmæk.jə.lət/",
+  "say": "i-MAK-yuh-lut",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "perfectly clean and tidy",
+    "def": "Perfectly clean, tidy and without any mistake.",
+    "ur": "بالکل بے داغ، نہایت صاف ستھرا",
+    "ex": "Her house is always immaculate.",
+    "photo": "white living room with smooth cushions and shining glass table"
+   }
+  ],
+  "implied": "High praise, with a hint of worry: you're afraid to sit down. Also for clothes: \"immaculate white shalwar kameez\".",
+  "colls": [
+   "an immaculate house",
+   "look immaculate",
+   "immaculate condition",
+   "immaculately dressed"
+  ],
+  "pattern": "be immaculate; immaculate + noun",
+  "trap": "Don't add \"very\" → \"absolutely immaculate\".",
+  "ask": "Do you relax in an immaculate house, or feel nervous?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-excuse-the-state-of-the-place",
+  "word": "Excuse the state of the place.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "sorry it's untidy",
+    "def": "You apologise to a visitor because your home isn't tidy.",
+    "ur": "گھر کی حالت پر معذرت",
+    "ex": "\"Excuse the state of the place.\" \"Don't be silly, it's fine.\""
+   }
+  ],
+  "implied": "Said even when the house is spotless. The guest must always deny it: \"You should see mine!\"",
+  "colls": [
+   "Ignore the mess.",
+   "I haven't had time to tidy.",
+   "You should see mine!"
+  ],
+  "pattern": "Excuse/Ignore/Pardon + noun",
+  "trap": "\"Sorry, the house is in very bad condition\" sounds as if it may fall down → \"Excuse the state of the place\".",
+  "ask": "A friend visits without warning and the living room is untidy. What do you say at the door?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-which-way-up-does-it-go",
+  "word": "Which way up does it go?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "which side is the top?",
+    "def": "You ask which side of a thing should be at the top.",
+    "ur": "اس کا اوپر والا حصہ کون سا ہے؟",
+    "ex": "\"Which way up does it go?\" \"Handle at the top. That's it.\""
+   }
+  ],
+  "implied": "Needed for boxes, shelves and modern art. \"This way up\" is printed on parcels with an arrow.",
+  "colls": [
+   "The other way up.",
+   "That's upside down.",
+   "Like this?"
+  ],
+  "pattern": "Which way up/round does it go?",
+  "trap": "\"Which side is upper?\" → \"Which way up does it go?\"",
+  "ask": "You are helping a friend put a shelf together. Ask about each piece.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-have-you-seen-my-glasses-anywhere",
+  "word": "Have you seen my glasses anywhere?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for help to find something",
+    "def": "You ask others if they have noticed something you can't find.",
+    "ur": "میری عینک کہیں دیکھی ہے؟",
+    "ex": "\"Have you seen my glasses anywhere?\" \"They're on your head.\""
+   }
+  ],
+  "implied": "The oldest family joke in the world. Ask \"Where did I put ...?\" when you are really asking yourself.",
+  "colls": [
+   "They were here a minute ago.",
+   "Where did you last have them?",
+   "Try the kitchen."
+  ],
+  "pattern": "Have you seen + noun + anywhere?",
+  "trap": "\"Did you saw my glasses?\" → \"Have you seen my glasses?\"",
+  "ask": "You've lost the TV remote. Ask your family and answer their questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-it-must-be-here-somewhere",
+  "word": "It must be here somewhere.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "I'm sure it isn't lost",
+    "def": "You say you are certain that a missing thing is in this place.",
+    "ur": "یہیں کہیں ہو گی",
+    "ex": "\"Any luck?\" \"Not yet, but it must be here somewhere.\""
+   }
+  ],
+  "implied": "Said on your knees, with one arm under the sofa. \"Must\" shows logic, not duty.",
+  "colls": [
+   "It can't have gone far.",
+   "I had it a minute ago.",
+   "It'll turn up."
+  ],
+  "pattern": "must be (= I'm sure) / can't be (= I'm sure not)",
+  "trap": "\"It should must be here\" → \"It must be here somewhere\".",
+  "ask": "You've dropped an earring on the carpet. Talk while you search.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-its-right-in-front-of-you",
+  "word": "It's right in front of you.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "you're looking straight at it",
+    "def": "You tell someone that the thing they are looking for is directly before them.",
+    "ur": "بالکل تمہارے سامنے ہے",
+    "ex": "\"I can't find the butter.\" \"It's right in front of you!\""
+   }
+  ],
+  "implied": "\"Right\" makes it exact: right here, right behind you, right at the bottom. Usually said with a sigh.",
+  "colls": [
+   "To your left a bit.",
+   "Next to the jam.",
+   "Are you blind?"
+  ],
+  "pattern": "right + preposition phrase",
+  "trap": "\"It is just front of you\" → \"It's right in front of you\". \"Opposite\" is for across a road or table.",
+  "ask": "Direct someone on the phone to a thing in your kitchen: which cupboard, which shelf, behind what?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-third-shelf-down-on-the-left",
+  "word": "Third shelf down, on the left.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "exact place of a thing",
+    "def": "You tell someone exactly where something is on a set of shelves.",
+    "ur": "اوپر سے تیسرا خانہ، بائیں طرف",
+    "ex": "\"Where do you keep the tea?\" \"Third shelf down, on the left.\""
+   }
+  ],
+  "implied": "Short and exact, with no verb. Count from the top with \"down\" and from the bottom with \"up\".",
+  "colls": [
+   "Second drawer from the top.",
+   "On the right-hand side.",
+   "Behind the sugar."
+  ],
+  "pattern": "ordinal + noun + down/up/along, on the left/right",
+  "trap": "\"In the left side\" → \"on the left\". \"Third number shelf\" → \"the third shelf\".",
+  "ask": "Tell a guest where to find a cup, a spoon, tea and sugar in your kitchen.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-can-you-move-your-stuff",
+  "word": "Can you move your stuff?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "take your things away from here",
+    "def": "You ask someone to take their things from a shared place.",
+    "ur": "اپنا سامان یہاں سے ہٹا لو گے؟",
+    "ex": "\"Can you move your stuff? I need the table.\" \"Two minutes, I'm nearly done.\""
+   }
+  ],
+  "implied": "\"Stuff\" is casual for all your things. Add a reason and it becomes friendly.",
+  "colls": [
+   "I need the table.",
+   "Just put it on the chair.",
+   "Is this yours?"
+  ],
+  "pattern": "stuff (uncountable); things (plural)",
+  "trap": "\"Can you pick your luggage from the table?\" → \"Can you move your stuff?\" Luggage is for travel. \"Stuffs\" → \"stuff\".",
+  "ask": "Your flatmate's things cover the whole table and it's dinner time. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-a-place-for-everything-and-everything-in",
+  "word": "A place for everything, and everything in its place.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "the rule of tidy people",
+    "def": "A saying: every object should have a home and be kept there.",
+    "ur": "ہر چیز کی ایک جگہ، اور ہر چیز اپنی جگہ پر",
+    "ex": "\"How do you keep it so tidy?\" \"A place for everything, and everything in its place.\""
+   }
+  ],
+  "implied": "An old saying, so people say it with a small smile, often about a grandparent's workshop or kitchen.",
+  "colls": [
+   "a home for everything",
+   "everything has its place",
+   "a tidy desk, a tidy mind"
+  ],
+  "pattern": "fixed saying",
+  "trap": "The Urdu \"salika\" has no single English word; this saying comes close.",
+  "ask": "Does everything in your home have a place? What doesn't?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-i-know-exactly-where-everything-is",
+  "word": "I know exactly where everything is.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "defending an untidy desk",
+    "def": "You defend your mess by saying that you can find anything in it.",
+    "ur": "مجھے پتا ہے کہ کون سی چیز کہاں ہے",
+    "ex": "\"How can you work like this?\" \"I know exactly where everything is.\""
+   }
+  ],
+  "implied": "The proud answer of all untidy people. Never tidy such a person's desk without asking.",
+  "colls": [
+   "It's organised chaos.",
+   "Don't touch anything!",
+   "It works for me."
+  ],
+  "pattern": "know + where + subject + verb (statement order)",
+  "trap": "\"I know where is everything\" → \"I know where everything is\".",
+  "ask": "Someone criticises your messy desk. Defend yourself.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-mess-tidy-leave-it-as-you-found-it",
+  "word": "Leave it as you found it.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "make it tidy again before you go",
+    "def": "You ask people to leave a place in the same good state as before.",
+    "ur": "جیسا ملا تھا ویسا ہی چھوڑ کر جائیں",
+    "ex": "\"Can we use the kitchen?\" \"Of course, just leave it as you found it.\""
+   }
+  ],
+  "implied": "A common rule in shared kitchens, holiday homes and meeting rooms. It is polite, but they mean it.",
+  "colls": [
+   "Wipe down the sides.",
+   "Put the chairs back.",
+   "We'll clear up after us."
+  ],
+  "pattern": "leave + something + as you found it",
+  "trap": "\"Leave it like before it was\" → \"Leave it as you found it\".",
+  "ask": "You are lending your flat to friends for a weekend. Tell them the rules.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

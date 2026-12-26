@@ -1,0 +1,1225 @@
+[
+ {
+  "id": "lf-manners-thanks-a-lot",
+  "word": "Thanks a lot.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "everyday thank you",
+    "def": "A friendly way to thank someone for a small thing.",
+    "ur": "بہت شکریہ",
+    "ex": "\"Here's your change.\" \"Thanks a lot.\""
+   }
+  ],
+  "implied": "Right for shops, buses and friends. Said flat and slowly after someone causes a problem (\"Well, thanks a lot!\"), it is sarcastic.",
+  "colls": [
+   "Thanks!",
+   "Thank you so much.",
+   "Many thanks.",
+   "Thanks for that."
+  ],
+  "pattern": "thanks FOR + noun / -ing",
+  "trap": "\"Thanks for help me\" → \"Thanks for helping me\". \"Thank you\" is two words and always with \"you\": not \"I thanks you\".",
+  "ask": "Thank a shopkeeper, a friend and a teacher, each in a different way.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-cheers",
+  "word": "cheers",
+  "ipa": "/tʃɪəz/",
+  "say": "CHEERZ",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "exclamation",
+    "kind": "literal",
+    "gloss": "said before drinking together",
+    "def": "Said when people lift their glasses before a drink.",
+    "ur": "جام اٹھاتے وقت کا کلمہ",
+    "ex": "\"Cheers, everyone!\" \"Cheers! Happy birthday, Sam!\"",
+    "photo": "friends touching glasses of juice together over a dinner table"
+   },
+   {
+    "pos": "exclamation",
+    "kind": "figurative",
+    "gloss": "thanks",
+    "def": "A quick, friendly \"thank you\" in Britain.",
+    "ur": "شکریہ (بے تکلف)",
+    "ex": "Cheers, mate. You can drop me here.",
+    "photo": "passenger waving to a bus driver as he gets off"
+   }
+  ],
+  "implied": "British people say it to bus drivers, waiters and friends all day; it has nothing to do with alcohol then. Not for a formal letter.",
+  "colls": [
+   "cheers, mate",
+   "cheers for that",
+   "say cheers"
+  ],
+  "pattern": "Cheers! / Cheers FOR + noun",
+  "trap": "Americans know only the drinking sense, so say \"Thanks\" there.",
+  "ask": "When would \"cheers\" be right for you, and when would you choose \"thank you\"?",
+  "syn": [
+   {
+    "w": "ta",
+    "diff": "even shorter, very informal, common in northern England"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-appreciate",
+  "word": "appreciate",
+  "ipa": "/əˈpriː.ʃi.eɪt/",
+  "say": "uh-PREE-shee-ayt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "be grateful for",
+    "def": "To be grateful for something that someone does.",
+    "ur": "قدر کرنا، ممنون ہونا",
+    "ex": "I really appreciate your help with the move.",
+    "photo": "man shaking hands warmly with neighbours beside a van full of furniture"
+   }
+  ],
+  "implied": "One step warmer than \"thank you\". \"I'd appreciate it if you could stop\" is polite on the outside and quite cross on the inside.",
+  "colls": [
+   "really appreciate it",
+   "I'd appreciate it if",
+   "much appreciated",
+   "appreciate your help"
+  ],
+  "pattern": "appreciate + noun / -ing; I'd appreciate IT if you could ...",
+  "trap": "\"I'd appreciate if you call me\" → \"I'd appreciate it if you called me\". Do not lose the \"it\". \"Appreciate\" does not mean praise: \"The boss appreciated me\" → \"The boss praised me\".",
+  "ask": "What do your parents do for you that you appreciate more now?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-thats-really-kind-of-you",
+  "word": "That's really kind of you.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "thank someone for a kindness",
+    "def": "You thank someone and praise their kindness.",
+    "ur": "یہ آپ کی بڑی مہربانی ہے",
+    "ex": "\"Take my umbrella; I don't need it.\" \"Oh, that's really kind of you.\""
+   }
+  ],
+  "implied": "It fits offers from strangers and older people. It can also begin a refusal: \"That's really kind of you, but I'm fine.\"",
+  "colls": [
+   "That's very kind of you.",
+   "How kind!",
+   "That's so thoughtful.",
+   "You're very kind."
+  ],
+  "pattern": "That's + adjective + OF you (+ to + verb)",
+  "trap": "\"It is so nice from you\" → \"It's so nice of you\".",
+  "ask": "A stranger offers to carry your bag up the stairs. Accept once, and refuse once.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-i-cant-thank-you-enough",
+  "word": "I can't thank you enough.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "thank someone for a very big favour",
+    "def": "You say that no thanks could match what someone did.",
+    "ur": "آپ کا جتنا شکریہ ادا کروں کم ہے",
+    "ex": "\"Your passport was on the back seat.\" \"I can't thank you enough. I fly tomorrow!\""
+   }
+  ],
+  "implied": "Keep it for big things: a found passport, months of help. For a held door it sounds like a joke.",
+  "colls": [
+   "I don't know how to thank you.",
+   "You've saved my life!",
+   "I'm so grateful.",
+   "I owe you one."
+  ],
+  "pattern": "can't + verb + enough",
+  "trap": "\"I have no words for thanks\" is understood, but → \"I can't thank you enough\" is what people say.",
+  "ask": "Who can you not thank enough, and for what?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-youre-a-star",
+  "word": "You're a star!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "thank someone in a warm, playful way",
+    "def": "You thank someone who has been very helpful.",
+    "ur": "تم تو کمال ہو!",
+    "ex": "\"I've printed your ticket for you.\" \"You're a star!\""
+   }
+  ],
+  "implied": "British, warm and light; good between colleagues of any rank. \"You're a legend\" and \"You're a lifesaver\" do the same work.",
+  "colls": [
+   "You're a legend!",
+   "You're a lifesaver!",
+   "You're the best!",
+   "I owe you one."
+  ],
+  "pattern": "You're a + noun!",
+  "trap": "\"You are a hero, sir!\" sounds like flattery → \"You're a star!\"",
+  "ask": "Your colleague saved you an hour of work. Thank them in two informal ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-youre-welcome",
+  "word": "You're welcome.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "answer to \"thank you\"",
+    "def": "A polite answer when someone thanks you.",
+    "ur": "کوئی بات نہیں (شکریے کا جواب)",
+    "ex": "\"Thanks for the lift.\" \"You're welcome. Mind the step.\""
+   }
+  ],
+  "implied": "Clear and correct everywhere. In Britain many people say something lighter, such as \"No problem\" or \"That's all right\", because \"You're welcome\" can sound a little formal.",
+  "colls": [
+   "No problem.",
+   "That's all right.",
+   "Any time!",
+   "Not at all."
+  ],
+  "pattern": "You're (= you are) welcome.",
+  "trap": "\"Welcome!\" alone means \"come in\" → \"You're welcome\". \"Mention not\" is Pakistani and Indian English → \"Don't mention it\".",
+  "ask": "Answer \"Thank you\" in four different ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-no-worries",
+  "word": "No worries.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "that's fine, don't worry",
+    "def": "A relaxed answer to \"thanks\" or \"sorry\".",
+    "ur": "کوئی مسئلہ نہیں",
+    "ex": "\"Sorry I'm late!\" \"No worries, I only just got here.\""
+   }
+  ],
+  "implied": "It began in Australia and is now everywhere in Britain. It covers both thanks and small apologies. To an older customer \"You're welcome\" is safer.",
+  "colls": [
+   "No problem.",
+   "No bother.",
+   "Not a problem.",
+   "That's fine."
+  ],
+  "pattern": "No worries (always plural)",
+  "trap": "\"No tension\" or \"Don't take tension\" → \"No worries\".",
+  "ask": "A friend apologises for a small mistake. Reply in three ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-dont-mention-it",
+  "word": "Don't mention it.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "there is no need to thank me",
+    "def": "You tell someone that thanking you is not necessary.",
+    "ur": "شکریے کی کوئی بات نہیں",
+    "ex": "\"Thank you for waiting with me.\" \"Don't mention it. I had nothing else to do.\""
+   }
+  ],
+  "implied": "A little old-fashioned and very courteous, so older people like it. It makes the favour look small.",
+  "colls": [
+   "Not at all.",
+   "It was nothing.",
+   "It's the least I could do."
+  ],
+  "pattern": "Don't mention it (fixed)",
+  "trap": "\"Mention not\" → \"Don't mention it\". English puts \"don't\" first.",
+  "ask": "Your neighbour thanks you for the third time. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-my-pleasure",
+  "word": "My pleasure.",
+  "level": "B1",
+  "register": "formal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "I was happy to help",
+    "def": "A polite, warm answer when someone thanks you.",
+    "ur": "مجھے خوشی ہوئی",
+    "ex": "\"Thank you so much for showing us round.\" \"My pleasure. Enjoy the rest of your stay.\""
+   }
+  ],
+  "implied": "Common from hotel staff and hosts. \"With pleasure\" is different: it means \"yes, gladly\", before you do the thing.",
+  "colls": [
+   "It was a pleasure.",
+   "The pleasure's all mine.",
+   "Happy to help.",
+   "Any time."
+  ],
+  "pattern": "(It's/It was) my pleasure (after); with pleasure (before)",
+  "trap": "\"With pleasure\" as a reply to thanks → \"My pleasure\".",
+  "ask": "You have guided visitors around your city. They thank you. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-sorry",
+  "word": "sorry",
+  "ipa": "/ˈsɒr.i/",
+  "say": "SORR-ee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "feeling bad about something",
+    "def": "Feeling sad or ashamed about something.",
+    "ur": "شرمندہ، افسوس زدہ",
+    "ex": "I'm sorry about the mess.",
+    "photo": "small boy looking down beside a broken flowerpot"
+   },
+   {
+    "pos": "exclamation",
+    "kind": "figurative",
+    "gloss": "please say that again",
+    "def": "Said when you did not hear someone.",
+    "ur": "جی؟ دوبارہ کہیے",
+    "ex": "Sorry? What time did you say?"
+   }
+  ],
+  "implied": "In Britain it also means \"excuse me\", \"let me pass\" and \"you stepped on my foot\". It is oil for daily life, not always a confession.",
+  "colls": [
+   "I'm so sorry",
+   "sorry about that",
+   "say sorry",
+   "sorry to hear that"
+  ],
+  "pattern": "sorry ABOUT + noun; sorry FOR + -ing; sorry TO + verb",
+  "trap": "\"Sorry for late\" → \"Sorry I'm late\". \"Say me sorry\" → \"Say sorry to me\".",
+  "ask": "How many meanings of \"sorry\" can you use in one bus journey?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-my-bad",
+  "word": "My bad.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "that was my mistake",
+    "def": "A very casual way to say that a small mistake was yours.",
+    "ur": "میری غلطی تھی",
+    "ex": "\"This is oat milk.\" \"Oh, my bad! I'll get you another one.\""
+   }
+  ],
+  "implied": "Young, relaxed, and only for tiny mistakes. If you hurt someone or cost them money, it sounds as if you do not care.",
+  "colls": [
+   "Oops, sorry!",
+   "That was my fault.",
+   "My mistake."
+  ],
+  "pattern": "My bad (fixed; no verb)",
+  "trap": "\"It is my bad\" → \"My bad\" or \"It's my fault\".",
+  "ask": "Name one mistake that suits \"my bad\" and one that needs a real apology.",
+  "syn": [
+   {
+    "w": "my mistake",
+    "diff": "the same meaning, fine at work"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-im-so-sorry-i-completely-forgot",
+  "word": "I'm so sorry, I completely forgot.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "apologise for forgetting",
+    "def": "You admit that you did not remember something.",
+    "ur": "معاف کرنا، میں بالکل بھول گیا تھا",
+    "ex": "\"Did you bring my book?\" \"I'm so sorry, I completely forgot. I'll bring it tomorrow.\""
+   }
+  ],
+  "implied": "A good apology has three parts: sorry, the plain truth, and what you will do now. Long excuses spoil it.",
+  "colls": [
+   "It slipped my mind.",
+   "I should have rung you.",
+   "I'll do it right now.",
+   "It won't happen again."
+  ],
+  "pattern": "completely/totally + forgot (past simple)",
+  "trap": "\"I forgotted\" and \"It went out from my mind\" → \"I completely forgot\" or \"It slipped my mind\".",
+  "ask": "You forgot your sister's birthday. Apologise in three sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-i-didnt-mean-to",
+  "word": "I didn't mean to.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "it was not on purpose",
+    "def": "You say that you did something by accident.",
+    "ur": "میں نے جان بوجھ کر نہیں کیا",
+    "ex": "\"Ouch! That was my foot!\" \"Sorry! I didn't mean to.\""
+   }
+  ],
+  "implied": "It explains but does not apologise, so say \"sorry\" first. \"I didn't mean to hurt you\" is the full form for words as well as feet.",
+  "colls": [
+   "It was an accident.",
+   "I didn't mean to upset you.",
+   "I didn't do it on purpose."
+  ],
+  "pattern": "didn't mean TO + verb",
+  "trap": "\"I didn't do it knowingly\" → \"I didn't mean to\" or \"I didn't do it on purpose\".",
+  "ask": "Tell a story about something you broke but didn't mean to.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-i-do-apologise",
+  "word": "I do apologise.",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "polite apology to a customer or stranger",
+    "def": "A formal way of saying sorry, often at work.",
+    "ur": "میں معذرت خواہ ہوں",
+    "ex": "\"I've been waiting for half an hour.\" \"I do apologise, madam. I'll find someone at once.\""
+   }
+  ],
+  "implied": "\"Do\" adds weight. It is the voice of hotels, banks and airlines; to a friend it sounds cold or comic.",
+  "colls": [
+   "I apologise for the delay.",
+   "My sincere apologies.",
+   "We're very sorry for the inconvenience."
+  ],
+  "pattern": "apologise TO + person FOR + noun/-ing",
+  "trap": "\"I apologise you\" → \"I apologise to you\". \"Apologize for inconvenience\" → \"for the inconvenience\".",
+  "ask": "You work at a hotel and a guest's room is not ready. Apologise.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-please-accept-my-apologies",
+  "word": "Please accept my apologies.",
+  "level": "B2",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "written apology",
+    "def": "A very polite apology, mostly in letters and emails.",
+    "ur": "براہِ کرم میری معذرت قبول کیجیے",
+    "ex": "\"The parcel arrived broken.\" \"Please accept my apologies. We'll send a new one today.\""
+   }
+  ],
+  "implied": "Right for a business email or a serious mistake with someone you do not know. In a family message it sounds as if a lawyer wrote it.",
+  "colls": [
+   "my sincere apologies",
+   "accept my apologies for",
+   "I apologise unreservedly"
+  ],
+  "pattern": "Please accept my apologies FOR + noun/-ing (plural \"apologies\")",
+  "trap": "\"I beg your apology\" → \"Please accept my apologies\" or \"I beg your pardon\".",
+  "ask": "Say how you would begin an email after missing an important meeting.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-apology",
+  "word": "apology",
+  "ipa": "/əˈpɒl.ə.dʒi/",
+  "say": "uh-POL-uh-jee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "words that say you are sorry",
+    "def": "Something you say or write to show that you are sorry.",
+    "ur": "معافی، معذرت",
+    "ex": "I think you owe your sister an apology.",
+    "photo": "teenage boy offering flowers to his annoyed sister at her bedroom door"
+   }
+  ],
+  "implied": "\"I owe you an apology\" is a mature, adult beginning. \"Sorry if you were offended\" is called a non-apology, because it blames the listener.",
+  "colls": [
+   "owe someone an apology",
+   "make an apology",
+   "accept an apology",
+   "a letter of apology"
+  ],
+  "pattern": "an apology TO somebody FOR something; owe + person + an apology",
+  "trap": "\"I want to do apology\" → \"I want to apologise\". The verb is \"apologise\".",
+  "ask": "Have you ever waited a long time for an apology?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-make-it-up-to",
+  "word": "make it up to",
+  "ipa": "/ˌmeɪk ɪt ˈʌp tuː/",
+  "say": "mayk it UP too",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "do something good after a mistake",
+    "def": "To do something nice for someone because you hurt or disappointed them.",
+    "ur": "تلافی کرنا، ازالہ کرنا",
+    "ex": "I missed your party, but I'll make it up to you.",
+    "photo": "man arriving at a door with a cake and an embarrassed smile"
+   }
+  ],
+  "implied": "It turns words into action, and people take it as a promise. If you say it, do it within a few days.",
+  "colls": [
+   "make it up to you",
+   "let me make it up to you",
+   "try to make it up to her"
+  ],
+  "pattern": "make it up TO + person",
+  "trap": "\"I will fulfil your loss\" → \"I'll make it up to you\".",
+  "ask": "You missed a friend's wedding. How could you make it up to them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-no-harm-done",
+  "word": "No harm done.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "it is not serious",
+    "def": "You tell someone that their mistake caused no damage.",
+    "ur": "کوئی نقصان نہیں ہوا، خیر ہے",
+    "ex": "\"Oh no, I've spilt water on your bag!\" \"It's only water. No harm done.\""
+   }
+  ],
+  "implied": "A generous answer that ends the matter. Say it with a smile, or people think you are hiding anger.",
+  "colls": [
+   "Don't worry about it.",
+   "It's fine, honestly.",
+   "It happens.",
+   "Forget about it."
+  ],
+  "pattern": "No harm done (fixed)",
+  "trap": "\"It's ok, no issue\" is fine, but \"It's ok\" with no smile can sound cold → \"It's fine, honestly. No harm done.\"",
+  "ask": "A child kicks a ball into your garden and breaks nothing. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-please",
+  "word": "please",
+  "ipa": "/pliːz/",
+  "say": "PLEEZ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "polite word in requests",
+    "def": "A word that you add to make a request polite.",
+    "ur": "براہِ مہربانی",
+    "ex": "Two teas, please.",
+    "photo": "customer at a cafe counter smiling and holding up two fingers"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make someone happy",
+    "def": "To make someone happy or satisfied.",
+    "ur": "خوش کرنا",
+    "ex": "He only became a doctor to please his father.",
+    "photo": "young man in a white coat beside his proud smiling father"
+   }
+  ],
+  "implied": "In Britain a request without it sounds rude even if everything else is perfect. \"Yes, please\" is the complete way to accept.",
+  "colls": [
+   "yes, please",
+   "please could you",
+   "hard to please",
+   "say please"
+  ],
+  "pattern": "..., please. / Could you ..., please?",
+  "trap": "\"Kindly send\" and \"Please do the needful\" sound like old office letters → \"Could you send it, please?\"",
+  "ask": "Order something, accept an offer and ask a favour, each time with \"please\".",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-would-you-mind-opening-the-window",
+  "word": "Would you mind opening the window?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask politely for an action",
+    "def": "A very polite way to ask someone to do something.",
+    "ur": "کیا آپ کھڑکی کھول دیں گے؟",
+    "ex": "\"Would you mind opening the window?\" \"No, not at all.\""
+   }
+  ],
+  "implied": "Because \"mind\" means \"object\", the helpful answer is \"No\". People then do it. A \"Yes\" would mean refusal.",
+  "colls": [
+   "Would you mind waiting?",
+   "Not at all.",
+   "Of course not.",
+   "Would you mind if I sat here?"
+  ],
+  "pattern": "Would you mind + -ing?; Would you mind if I + past simple?",
+  "trap": "\"Would you mind to open\" → \"Would you mind opening\". Answering \"Yes, sure\" is confusing → \"No, of course not\".",
+  "ask": "Make three requests to a stranger on a train with \"Would you mind ...?\"",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-do-you-mind-if-i-sit-here",
+  "word": "Do you mind if I sit here?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask permission",
+    "def": "You ask if someone is happy for you to do something.",
+    "ur": "اگر آپ برا نہ مانیں تو میں یہاں بیٹھ جاؤں؟",
+    "ex": "\"Do you mind if I sit here?\" \"No, go ahead.\""
+   }
+  ],
+  "implied": "Expected even when the seat is clearly empty. Sitting down silently next to someone in an almost empty room feels strange.",
+  "colls": [
+   "Is anyone sitting here?",
+   "Go ahead.",
+   "Is it OK if I ...?",
+   "May I?"
+  ],
+  "pattern": "Do you mind if I + present simple?",
+  "trap": "\"Can I sit here?\" with no smile is weaker → \"Do you mind if I sit here?\" Reply \"No\" to say yes.",
+  "ask": "Ask permission to open a window, borrow a pen and leave early.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-if-its-not-too-much-trouble",
+  "word": "If it's not too much trouble.",
+  "level": "B2",
+  "register": "formal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "soften a request",
+    "def": "You add this to show that you know you are asking a favour.",
+    "ur": "اگر زحمت نہ ہو تو",
+    "ex": "\"Would you like tea?\" \"Yes, please, if it's not too much trouble.\""
+   }
+  ],
+  "implied": "Lovely from a guest. Said slowly to a lazy waiter or teenager, it becomes sarcastic.",
+  "colls": [
+   "Only if you have time.",
+   "When you get a chance.",
+   "I hate to ask, but ...",
+   "Sorry to be a pain, but ..."
+  ],
+  "pattern": "request + if it's not too much trouble",
+  "trap": "\"I give you trouble\" or \"Sorry for the disturb\" → \"Sorry to trouble you\".",
+  "ask": "You are a guest and need an extra blanket. Ask for it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-im-afraid-not",
+  "word": "I'm afraid not.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "polite no",
+    "def": "A soft way to say \"no\" to a question.",
+    "ur": "معذرت، نہیں",
+    "ex": "\"Is there a table outside?\" \"I'm afraid not. They're all taken.\""
+   }
+  ],
+  "implied": "\"I'm afraid\" here has no fear in it: it means \"I'm sorry to say\". A bare \"No\" sounds like a closed door.",
+  "colls": [
+   "I'm afraid so.",
+   "Sorry, no.",
+   "Unfortunately not.",
+   "I'm afraid we're full."
+  ],
+  "pattern": "I'm afraid + not/so/clause (no \"of\")",
+  "trap": "\"No, not possible\" → \"I'm afraid not\" or \"I'm afraid that's not possible\".",
+  "ask": "Someone asks for a room, a refund and a lift home. Say no politely each time.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-not-for-me-thanks",
+  "word": "Not for me, thanks.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "refuse food or drink politely",
+    "def": "You say no to something that someone offers.",
+    "ur": "میرے لیے نہیں، شکریہ",
+    "ex": "\"Another samosa?\" \"Not for me, thanks. They were delicious, though.\""
+   }
+  ],
+  "implied": "In Britain one refusal is believed: nobody will offer five times. So if you want it, say yes the first time.",
+  "colls": [
+   "I'm fine, thanks.",
+   "No, thank you.",
+   "I couldn't eat another thing.",
+   "Maybe later."
+  ],
+  "pattern": "Not for me, thanks. / No, I'm fine, thanks.",
+  "trap": "\"No, no, no need\" → \"Not for me, thanks\". Pushing food on people who have said no feels uncomfortable to them.",
+  "ask": "Refuse a third plate of food at an English friend's house, and then at your aunt's house.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-i-was-wondering-if-you-could-help",
+  "word": "I was wondering if you could help me.",
+  "level": "B2",
+  "register": "formal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "very polite way to ask for help",
+    "def": "You ask for help in a soft, indirect way.",
+    "ur": "کیا آپ میری کچھ مدد کر سکتے ہیں؟",
+    "ex": "\"I was wondering if you could help me.\" \"Of course. What are you looking for?\""
+   }
+  ],
+  "implied": "The past form is not about the past: it makes the request gentle and leaves room for \"no\". Use it for bigger favours and with people you do not know.",
+  "colls": [
+   "I was wondering if I could ...",
+   "Could you possibly ...?",
+   "Sorry to trouble you, but ...",
+   "Is there any chance you could ...?"
+  ],
+  "pattern": "I was wondering IF + you/I + could + verb (no question mark needed)",
+  "trap": "\"Sir, I have a request that you do my work\" → \"I was wondering if you could help me with something\".",
+  "ask": "Ask a professor, a neighbour and a stranger for a favour with this opening.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-hold-the-door",
+  "word": "hold the door",
+  "ipa": "/ˌhəʊld ðə ˈdɔː/",
+  "say": "hohld dhuh DOR",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "keep a door open for someone",
+    "def": "To keep a door open so the next person can come through.",
+    "ur": "کسی کے لیے دروازہ پکڑ کر رکھنا",
+    "ex": "She held the door for a man with a pushchair.",
+    "photo": "woman holding a shop door open for a father with a pushchair"
+   }
+  ],
+  "implied": "Expected for anyone within a few steps. The other person says \"Thanks\" and hurries a little. Silence is noticed.",
+  "colls": [
+   "hold the door open",
+   "hold the door for someone",
+   "thanks for holding the door"
+  ],
+  "pattern": "hold the door (open) FOR somebody",
+  "trap": "\"Catch the door\" → \"Hold the door\". The past is \"held\".",
+  "ask": "What do you say if someone lets the door close in your face?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-push-in",
+  "word": "push in",
+  "ipa": "/ˌpʊʃ ˈɪn/",
+  "say": "puush IN",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go in front of people in a queue",
+    "def": "To join a queue in front of people who were there before you.",
+    "ur": "قطار توڑ کر آگے گھسنا",
+    "ex": "Excuse me, you can't push in!",
+    "photo": "man stepping ahead of annoyed people in a line at a counter"
+   }
+  ],
+  "implied": "Among the worst everyday crimes in Britain. People may only cough or say \"Actually, there's a queue\", but they are furious.",
+  "colls": [
+   "push in at the front",
+   "don't push in",
+   "push in front of someone"
+  ],
+  "pattern": "push in (front of somebody)",
+  "trap": "\"He broke the line\" → \"He pushed in\" (British) or \"He cut in line\" (American).",
+  "ask": "What do you say when someone pushes in front of you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-etiquette",
+  "word": "etiquette",
+  "ipa": "/ˈet.ɪ.ket/",
+  "say": "ET-i-ket",
+  "level": "C1",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rules of polite behaviour",
+    "def": "The rules of polite behaviour in a certain group or place.",
+    "ur": "آداب",
+    "ex": "Phone etiquette on trains is simple: keep it short.",
+    "photo": "neatly laid formal dinner table with several forks and glasses"
+   }
+  ],
+  "implied": "It sounds like a small rule book: \"wedding etiquette\", \"email etiquette\". For everyday politeness say \"manners\".",
+  "colls": [
+   "email etiquette",
+   "wedding etiquette",
+   "table etiquette",
+   "breach of etiquette"
+  ],
+  "pattern": "etiquette (uncountable); noun + etiquette",
+  "trap": "\"He has no etiquettes\" → \"He has no manners\". There is no plural.",
+  "ask": "Explain the etiquette of a wedding in your family to a foreign guest.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-considerate",
+  "word": "considerate",
+  "ipa": "/kənˈsɪd.ər.ət/",
+  "say": "kun-SID-uh-rut",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "careful not to trouble others",
+    "def": "Careful to think about what other people need or feel.",
+    "ur": "دوسروں کا خیال رکھنے والا",
+    "ex": "It was considerate of you to ring first.",
+    "photo": "man wearing headphones to watch television while his wife sleeps beside him"
+   }
+  ],
+  "implied": "Real praise in a crowded country. Its opposite, \"inconsiderate\", is a strong but polite complaint about neighbours.",
+  "colls": [
+   "considerate of others",
+   "a considerate neighbour",
+   "very considerate",
+   "considerate drivers"
+  ],
+  "pattern": "considerate OF/TOWARDS somebody; it was considerate of you TO + verb",
+  "trap": "\"He is very caring to others' rest\" → \"He's very considerate\".",
+  "ask": "Who is the most considerate person you know, and what do they do?",
+  "syn": [],
+  "opp": [
+   "inconsiderate",
+   "selfish"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-courteous",
+  "word": "courteous",
+  "ipa": "/ˈkɜː.ti.əs/",
+  "say": "KUR-tee-us",
+  "level": "C1",
+  "register": "formal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "polite and respectful",
+    "def": "Polite in a respectful, slightly formal way.",
+    "ur": "بااخلاق، شائستہ",
+    "ex": "The officer was firm but courteous.",
+    "photo": "uniformed hotel doorman opening a car door with a slight bow"
+   }
+  ],
+  "implied": "For staff, drivers and officials. Between friends \"polite\" or \"nice\" is enough.",
+  "colls": [
+   "courteous staff",
+   "a courteous reply",
+   "polite and courteous",
+   "always courteous"
+  ],
+  "pattern": "courteous TO somebody",
+  "trap": "The first part sounds like \"curt\", not \"court\": KUR-tee-us.",
+  "ask": "Describe the most courteous service you have ever received.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-blunt",
+  "word": "blunt",
+  "ipa": "/blʌnt/",
+  "say": "BLUNT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "saying things too directly",
+    "def": "Saying what you think without trying to be polite.",
+    "ur": "منہ پھٹ، دو ٹوک",
+    "ex": "Sorry to be blunt, but that's a terrible idea.",
+    "photo": "woman speaking firmly while the man opposite raises his eyebrows"
+   }
+  ],
+  "implied": "\"To be blunt\" warns the listener that something hard is coming. Direct Urdu translations often sound blunter in English than you intend.",
+  "colls": [
+   "a blunt answer",
+   "to be blunt",
+   "sorry to be blunt",
+   "a bit blunt"
+  ],
+  "pattern": "be blunt WITH somebody; to be blunt, ...",
+  "trap": "\"He is straightforward\" is usually praise in Pakistani English; when it hurts people → \"He's a bit blunt\".",
+  "ask": "When is it right to be blunt with a friend?",
+  "syn": [],
+  "opp": [
+   "tactful"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-tactful",
+  "word": "tactful",
+  "ipa": "/ˈtækt.fəl/",
+  "say": "TAKT-ful",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "careful not to upset people",
+    "def": "Careful to say things in a way that does not hurt people.",
+    "ur": "موقع شناس، سلیقے سے بات کرنے والا",
+    "ex": "She was too tactful to mention his weight.",
+    "photo": "woman gently pointing out something on a page to a nervous colleague"
+   }
+  ],
+  "implied": "A tactful person tells the truth but wraps it: \"It's a good start\" for a bad essay.",
+  "colls": [
+   "a tactful answer",
+   "try to be tactful",
+   "tactful silence",
+   "not very tactful"
+  ],
+  "pattern": "be tactful ABOUT something",
+  "trap": "Not \"tactical\", which is about clever plans: \"He was very tactical with her feelings\" → \"He was very tactful\".",
+  "ask": "A friend asks if you like an ugly shirt. Give a tactful answer.",
+  "syn": [],
+  "opp": [
+   "tactless",
+   "blunt"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-take-for-granted",
+  "word": "take for granted",
+  "ipa": "/ˌteɪk fə ˈɡrɑːn.tɪd/",
+  "say": "tayk fuh GRAHN-tid",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "forget to be thankful for",
+    "def": "To be so used to something that you no longer value it.",
+    "ur": "قدر نہ کرنا، معمولی سمجھ لینا",
+    "ex": "We took our mother for granted until she was ill.",
+    "photo": "mother washing dishes alone while the family watches television behind her"
+   }
+  ],
+  "implied": "\"I feel taken for granted\" is a serious complaint in a marriage or job. It asks for thanks, not money.",
+  "colls": [
+   "take someone for granted",
+   "feel taken for granted",
+   "take it for granted that",
+   "never take your health for granted"
+  ],
+  "pattern": "take somebody/something for granted",
+  "trap": "\"Don't take me for grant\" → \"Don't take me for granted\".",
+  "ask": "What did you take for granted until you lost it?",
+  "syn": [],
+  "opp": [
+   "appreciate"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-ungrateful",
+  "word": "ungrateful",
+  "ipa": "/ʌnˈɡreɪt.fəl/",
+  "say": "un-GRAYT-ful",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not thankful",
+    "def": "Not showing thanks for what someone has done for you.",
+    "ur": "ناشکرا",
+    "ex": "I don't want to sound ungrateful, but it's the wrong size.",
+    "photo": "teenager frowning at a jumper pulled out of a gift box"
+   }
+  ],
+  "implied": "Calling someone ungrateful is an attack, usually from a parent. The safe use is about yourself: \"I don't want to seem ungrateful, but ...\".",
+  "colls": [
+   "sound ungrateful",
+   "an ungrateful child",
+   "seem ungrateful"
+  ],
+  "pattern": "be ungrateful (TO somebody / FOR something)",
+  "trap": "The spelling is \"grate\", not \"great\": \"ungreatful\" → \"ungrateful\".",
+  "ask": "How can you return a present without sounding ungrateful?",
+  "syn": [],
+  "opp": [
+   "grateful"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-that-was-rude-of-me",
+  "word": "That was rude of me.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "admit your own bad manners",
+    "def": "You admit that you behaved impolitely.",
+    "ur": "یہ میری بدتمیزی تھی",
+    "ex": "\"That was rude of me. I didn't even offer you a drink.\" \"Oh, don't be silly.\""
+   }
+  ],
+  "implied": "Often about a tiny thing, and the other person always denies it. It shows good manners by criticising your own.",
+  "colls": [
+   "How rude of me!",
+   "Where are my manners?",
+   "I should have asked.",
+   "Sorry, go on."
+  ],
+  "pattern": "That was + adjective + OF me (+ TO + verb)",
+  "trap": "\"I did rudeness\" → \"That was rude of me\".",
+  "ask": "You have talked for ten minutes and not asked about your friend. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-thank-you-for-your-patience",
+  "word": "Thank you for your patience.",
+  "level": "B1",
+  "register": "formal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "polite words to people who are waiting",
+    "def": "You thank people for waiting without complaining.",
+    "ur": "انتظار کرنے کا شکریہ",
+    "ex": "\"Thank you for your patience. We'll be with you shortly.\" \"That's all right.\""
+   }
+  ],
+  "implied": "Companies say it before you have been patient, so really it means \"You will have to wait\". It is a gentle order.",
+  "colls": [
+   "Thank you for waiting.",
+   "Sorry to keep you waiting.",
+   "I won't be a moment.",
+   "Bear with me."
+  ],
+  "pattern": "thank you FOR + noun/-ing",
+  "trap": "\"Thanks for your cooperation\" sounds like a police notice → \"Thanks for waiting\" or \"Thanks for being so patient\".",
+  "ask": "You are helping a long queue of customers alone. What do you say to them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-manners-thanks-but-you-really-didnt-have-to",
+  "word": "Thanks, but you really didn't have to.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "thank someone who did more than needed",
+    "def": "You thank someone for something generous that you did not expect.",
+    "ur": "شکریہ، لیکن اس کی ضرورت نہیں تھی",
+    "ex": "\"I've washed all your dishes.\" \"Thanks, but you really didn't have to!\""
+   }
+  ],
+  "implied": "It is thanks, not a complaint. The usual answer is \"I wanted to\" or \"It was no trouble\".",
+  "colls": [
+   "It was no trouble.",
+   "I wanted to.",
+   "You're too kind.",
+   "That's so sweet of you."
+  ],
+  "pattern": "didn't have to = it was not necessary (past)",
+  "trap": "\"You must not have done this\" is wrong → \"You didn't have to do this\".",
+  "ask": "Your guest cleans the kitchen. Thank them warmly.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]
