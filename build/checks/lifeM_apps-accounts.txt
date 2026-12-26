@@ -1,0 +1,348 @@
+# app store | /ˈæp ˌstɔː/ | AP stor | A2
+= noun | L | online shop for apps | The place on your phone where you find and download apps. | ایپ سٹور | Search for the bank's name in the app store and check who made the app. | thumb hovering over a phone showing rows of colourful blank icons
+i People say "the app store" for any phone. An app that is not in the store is a warning sign, because nobody has checked it.
+c search the app store; download from the app store; on the app store; the official app store
+p download something FROM the app store; find it ON/IN the app store
+t "I downloaded it from net" → "I downloaded it from the app store". Installing an app file from a chat message is risky.
+a How do you decide if an app in the app store is safe?
+
+# home screen | /ˈhəʊm ˌskriːn/ | HOHM skreen | B1
+= noun | L | first screen on your phone | The main screen you see when you unlock a phone, with your apps on it. | موبائل کی مین سکرین | I keep only six apps on my home screen. | hand holding a phone with a few neat coloured icons
+i When somebody helps you by phone they will say "Go back to your home screen", so know the words.
+c go back to the home screen; add to your home screen; on my home screen; clear your home screen
+p ON the home screen
+t "Come out of the app" → "Go back to the home screen" or "Close the app".
+a What is on your home screen, and which app do you open first?
+s lock screen = the screen you see before you unlock the phone
+
+# icon | /ˈaɪ.kɒn/ | EYE-kon | A2
+= noun | L | small picture you press | A small picture on a screen that opens an app or does something. | آئیکن، چھوٹا نشان | Press the icon that looks like a little gear. | finger about to touch one bright round symbol on a phone
+= noun | F | famous person who stands for something | A very famous person whom many people admire as a symbol. | مثالی شخصیت، علامت | The singer became a style icon in the eighties. | glamorous singer in a shiny jacket standing in bright stage light
+i Because icons have no names, people describe them: "the little bin", "the three dots", "the gear". Learn to say the shape.
+c click the icon; the app icon; a fashion icon; a national icon
+p the icon FOR + app; an icon OF + thing
+t Do not say "EE-kon". The first sound is "eye".
+a Describe three icons on your phone without naming the apps.
+l Press the icon with the star to read about the fashion icon.
+
+# settings | /ˈset.ɪŋz/ | SET-ingz | A2
+= noun | L | place to change how it works | The part of a phone or app where you choose how it works. | سیٹنگز، ترتیبات | Go into your settings and turn off location. | person holding a phone with one hand and turning a small gear model
+i "Have you checked your settings?" is the first advice you will get for almost any phone problem.
+c go into settings; change your settings; privacy settings; check your settings
+p IN (your) settings; go INTO settings
+t "Do the setting of my phone" → "Set up my phone" or "Change the settings on my phone". It is normally plural.
+a Which settings did you change on your phone when you first got it?
+
+# swipe | /swaɪp/ | SWYPE | B1
+= verb | L | move your finger across | To move your finger quickly across a screen. | سکرین پر انگلی پھیرنا | Swipe left to see the next photo. | close-up of a finger sliding sideways across a glowing phone
+= verb | F | steal something small | To steal something quickly (informal). | چپکے سے اڑا لینا | Somebody swiped my umbrella from the office. | hand quickly taking an umbrella from a stand by a door
+i From dating apps, "swipe right" now means "like" and "swipe left" means "reject", even in jokes about jobs or food.
+c swipe up; swipe left; swipe right; swipe through photos
+p swipe + left/right/up/down; swipe THROUGH + things
+t "Slide the screen with finger" → "Swipe up".
+a Explain to an older relative how to open the camera, using "swipe" and "press".
+s scroll = move slowly up and down a page; tap = touch once and lift
+
+# username | /ˈjuː.zə.neɪm/ | YOO-zuh-naym | A2
+= noun | L | name you log in with | The name you use for an account, which may not be your real name. | یوزر نیم، صارف نام | My first choice of username was already taken. | person at a laptop resting chin on hand, thinking hard
+i A username with your birth year in it tells strangers your age, and a funny one from school looks bad on a job application.
+c choose a username; username and password; that username is taken; forget your username
+p a username FOR + site
+t "Write your ID" → "Type your username". "ID" usually means a card that proves who you are.
+a How would you help a friend choose a good username for work?
+
+# reset | /ˌriːˈset/ | ree-SET | B1
+= verb | L | make new or start again | To change a password to a new one, or put a machine back to how it was at the start. | دوبارہ سیٹ کرنا | I reset my password twice this month. | person pressing a tiny button on a router with a pin
+i "Reset your password" emails that you did not ask for mean that somebody is trying to get in. Do not press the link.
+c reset your password; reset the router; a password reset; factory reset
+p reset + noun; past form is also "reset"
+t "I resetted it" → "I reset it". The past is the same.
+a When did you last reset a password? Why?
+
+# two-step verification | /ˌtuː.step ˌver.ɪ.fɪˈkeɪ.ʃən/ | TOO-step verri-fi-KAY-shun | B2 | technical
+= noun | L | second check after the password | A safety system that asks for a code as well as a password. | دوہری تصدیق | Turn on two-step verification, and a stolen password is useless. | person at a laptop looking down at a phone held in one hand
+i It is a small daily nuisance that stops most break-ins. Banks and universities now expect it, so carry your phone.
+c turn on two-step verification; set up two-step verification; use two-step verification
+p two-step verification ON/FOR + account
+t "Double verification" → "two-step verification". Also called "two-factor authentication" or "2FA".
+a Which of your accounts have two-step verification, and why those?
+s two-factor authentication = the same idea with a more technical name
+
+# verification code | /ˌver.ɪ.fɪˈkeɪ.ʃən ˌkəʊd/ | verri-fi-KAY-shun kohd | B1
+= noun | L | number that proves it is you | A short number sent to your phone to prove who you are. | تصدیقی کوڈ | The verification code only works for ten minutes. | person reading a phone while typing on a laptop keyboard
+i It is the key to your account. No real company will ever ring you and ask you to read it out.
+c enter the verification code; send a verification code; get a verification code; a six-digit code
+p a verification code FOR + account
+t In Pakistan everybody says "OTP". Abroad ordinary people say "the code": "They've texted me a code".
+a What would you say to a caller who asks for your verification code?
+s passcode = number you choose yourself to unlock a phone
+
+# face recognition | /ˈfeɪs rek.əɡˌnɪʃ.ən/ | FAYSS rek-ug-nish-un | B2
+= noun | L | unlocking by looking | Technology that knows a person by the shape of their face. | چہرے کی شناخت | Face recognition doesn't work when I'm wearing a mask. | man holding a phone level with his face in soft light
+i Handy on your own phone, but many people dislike cameras that use it in streets and shops, so it can start a serious debate.
+c use face recognition; turn on face recognition; face recognition cameras; unlock with face recognition
+p unlock a phone WITH/BY face recognition
+t "Face lock" → "face recognition" or "face unlock".
+a Do you feel comfortable with face recognition in public places?
+s facial recognition = the more formal name, used in news and law
+
+# permission | /pəˈmɪʃ.ən/ | puh-MISH-un | B1
+= noun | L | being allowed | When someone in charge says you may do something; on a phone, letting an app use your camera, photos or contacts. | اجازت | Why does a torch app need permission to read my contacts? | person frowning at a phone while holding it at arm's length
+i An app that asks for more than it needs is collecting information to sell. Saying no rarely breaks it.
+c give permission; ask for permission; app permissions; without permission
+p permission TO + verb; permission FROM + person
+t "Take permission from the teacher" → "Ask the teacher for permission". No plural when it means being allowed.
+a Which permissions would you refuse to give an app?
+o refusal
+
+# sync | /sɪŋk/ | SINK | B2
+= verb | L | make devices match | To make the same files or information appear on two or more devices. | ڈیوائسز کا ڈیٹا ایک جیسا کرنا | My phone syncs with my laptop, so my photos are on both. | phone and laptop side by side showing the same mountain picture
+= noun | F | moving or happening together | In the phrase "in sync": matching in time or in ideas. | ہم آہنگی | The dancers were perfectly in sync. | row of dancers lifting the same arm at the same moment
+i "Out of sync" is what you say when the sound and the picture of a video do not match.
+c sync your phone; in sync; out of sync; sync with
+p sync something WITH something; be in sync WITH
+t It is spelt "sync" but said like "sink". Do not say "SAI-nk".
+a What do you keep synced across your devices?
+l I synced the music, but the dancers were still out of sync.
+
+# subscription | /səbˈskrɪp.ʃən/ | sub-SKRIP-shun | B1
+= noun | L | regular payment for a service | Money you pay every month or year to keep using something. | سبسکرپشن، ماہانہ فیس | I found three subscriptions I'd forgotten about. | person at a kitchen table with bank papers and a pen
+i "Everything's a subscription now" is a common complaint: people feel they pay for ever and own nothing.
+c a monthly subscription; cancel a subscription; pay for a subscription; a yearly subscription
+p a subscription TO + service
+t "I have subscribed this channel" → "I've subscribed TO this channel".
+a What subscriptions do you pay for? Which would you give up first?
+f subscribe = verb = I subscribe to a newspaper online.
+
+# free trial | /ˌfriː ˈtraɪəl/ | free TRY-ul | B1
+= noun | L | try before paying | A short time when you can use something without paying. | مفت آزمائشی مدت | The free trial lasts thirty days, then it's nine pounds a month. | relaxed woman on a sofa trying a laptop with a mug beside her
+i If it asks for your card, it is counting on you to forget. People set a reminder for the day before it ends.
+c start a free trial; a 30-day free trial; the free trial ends; sign up for a free trial
+p a free trial OF + product
+t "Free demo of one month" → "a one-month free trial".
+a Have you ever forgotten to cancel a free trial? What happened?
+
+# in-app purchase | /ˌɪn.æp ˈpɜː.tʃəs/ | in-ap PUR-chus | B2
+= noun | L | thing you buy inside an app | Something extra you pay for while using an app or game. | ایپ کے اندر خریداری | The game is free, but it's full of in-app purchases. | child playing on a tablet while a parent looks worried at a bank card
+i This is how "free" games make money. Parents' stories of huge bills are common, so turn purchases off on a child's device.
+c make an in-app purchase; turn off in-app purchases; contains in-app purchases
+p an in-app purchase OF + amount
+t "PUR-chayz" → "PUR-chus". The end sounds like the end of "focus".
+a Should games for children be allowed to have in-app purchases?
+
+# auto-renew | /ˌɔː.təʊ rɪˈnjuː/ | OR-toh ri-NYOO | B2
+= verb | L | continue and charge by itself | To start again and take payment without asking you. | خود بخود تجدید ہونا | It'll auto-renew on the first of June unless you cancel. | calendar on a wall with one day circled in red
+i Companies like it because people forget. In a complaint you can say, "I wasn't told it would auto-renew."
+c set to auto-renew; turn off auto-renew; auto-renew every year
+p auto-renew ON + date; auto-renew FOR + period
+t "It cut my money automatically" → "It auto-renewed and charged me".
+a Is it fair that subscriptions auto-renew? Why or why not?
+s renew = continue something yourself when it ends
+
+# locked out | /ˌlɒkt ˈaʊt/ | lokt OWT | B1
+= adjective | L | unable to get in | Not able to enter a place because the door is locked. | باہر رہ جانا، اندر نہ جا سکنا | I left my keys inside and got locked out. | woman sitting on a doorstep beside a closed front door at dusk
+= adjective | F | unable to use your account | Not able to open an account, usually after wrong passwords. | اکاؤنٹ بند ہو جانا | After three wrong tries I was locked out of my email. | man at a laptop holding his head in both hands
+i It says that you are the real owner with a problem. Support staff understand it at once.
+c get locked out; locked out of your account; locked out of the house; lock yourself out
+p be/get locked out OF + place/account
+t "My account is locked from inside" or "My ID is not opening" → "I'm locked out of my account".
+a Tell me about a time you were locked out of a house or an account.
+l I was locked out of the flat, and then locked out of the app that opens it.
+
+# password manager | /ˈpɑːs.wɜːd ˌmæn.ɪ.dʒə/ | PAHSS-wurd man-i-juh | B2
+= noun | L | app that remembers passwords | A program that keeps all your passwords safe behind one main password. | پاس ورڈ محفوظ رکھنے والی ایپ | With a password manager I only have to remember one password. | large bunch of keys lying next to a laptop
+i Saying you use one makes you sound careful. Saying "I use the same password for everything" makes friends gasp.
+c use a password manager; save it in your password manager; a free password manager
+p save something IN a password manager
+t A "manager" here is a program, not a person: do not say "my password manager he told me".
+a How do you remember all your passwords? Is it safe?
+
+# QR code | /ˌkjuːˈɑː ˌkəʊd/ | kyoo-AR kohd | B1
+= noun | L | square pattern you scan | A square of small black shapes that a phone camera can read to open a page. | کیو آر کوڈ | Scan the QR code on the table to see the menu. | phone held over a square black and white pattern on a table
+i Common for menus, tickets and payments. Criminals stick their own over real ones on parking machines, so look closely.
+c scan the QR code; point your camera at the QR code; show your QR code; a QR code for
+p scan a QR code; a QR code FOR + thing
+t "Do scan of the barcode" → "Scan the QR code". A barcode is the row of lines on shopping.
+a Where do you use QR codes? Do you like them for menus?
+
+# bug | /bʌɡ/ | BUG | B1
+= noun | L | insect | A small insect. | کیڑا | There's a bug in the bath. | small brown beetle walking across a white bathroom tile
+= noun | F | mistake in a program | A mistake in a program that makes it work badly. | سافٹ ویئر کی خرابی | The new update has a bug that turns the sound off. | programmer staring closely at a glowing monitor late at night
+= noun | F | mild illness | A common illness that passes from person to person. | ہلکی بیماری، وائرس | Half the class is off with a stomach bug. | child lying on a sofa under a blanket with a bucket beside
+i "It's a bug, not you" is kind: it tells a worried user that they did nothing wrong.
+c fix a bug; a software bug; a stomach bug; report a bug
+p a bug IN + program
+t "There is an error in my mobile" is understood, but for apps say "It's a bug".
+a Have you met a bug in an app lately? What did it do?
+l I was home with a stomach bug, fixing a bug in the app, when a real bug landed on my screen.
+
+# glitch | /ɡlɪtʃ/ | GLITCH | B2 | informal
+= noun | L | small sudden problem | A small problem that stops a machine working for a short time. | عارضی تکنیکی خرابی | Sorry I vanished, there was a glitch with the video. | laptop on a desk showing a broken pattern of coloured lines
+i It makes a problem sound small and nobody's fault, so companies love "a technical glitch" even for big failures.
+c a technical glitch; a small glitch; a glitch in the system; it keeps glitching
+p a glitch IN/WITH + system
+t A glitch is short and strange. If it is always there, it is a "fault" or a "bug".
+a Tell me about a technical glitch that happened at a bad time.
+s bug = the mistake in the code that causes it; fault = a real defect that needs repair
+
+# uninstall | /ˌʌn.ɪnˈstɔːl/ | un-in-STORL | B1
+= verb | L | remove an app | To take a program completely off a phone or computer. | ایپ ہٹا دینا | I uninstalled the game because I was playing it all night. | finger holding down a small coloured square on a phone
+i Removing an app does not stop a subscription or delete your account. Many people learn this from their bank statement.
+c uninstall an app; uninstall and reinstall; completely uninstall
+p uninstall + app; uninstall something FROM + device
+t "I have finished this app from my mobile" → "I've uninstalled it" or "I've deleted it".
+a Which app should you uninstall for your own good?
+o install
+
+# deactivate | /diˈæk.tɪ.veɪt/ | dee-AK-ti-vayt | B2
+= verb | L | switch off for now | To stop an account working without deleting it for ever. | عارضی طور پر بند کرنا | She deactivated her account during her exams. | student at a desk pushing a phone away into a drawer
+i To friends it says "I need a break", and it can worry them. A short message first is kind.
+c deactivate your account; temporarily deactivate; deactivate a card
+p deactivate + account/card/alarm
+t "I closed my ID for some days" → "I deactivated my account for a few days".
+a Would you deactivate your social media for a month? What would you miss?
+s delete = remove for ever
+o activate
+
+# log out | /ˌlɒɡ ˈaʊt/ | log OWT | A2
+= verb | L | leave your account | To close your account on a device so that nobody else can use it. | لاگ آؤٹ کرنا | Always log out when you use a library computer. | student closing a laptop in a quiet library before leaving
+i If you do not, friends may post something silly from your account as a joke. Strangers may do worse.
+c log out of your account; remember to log out; log out of all devices; get logged out
+p log out OF + account
+t "I logged out from my account" → "I logged out OF my account". "Sign out" is the same.
+a Where do you always log out, and where do you stay logged in?
+o log in
+
+# profile picture | /ˈprəʊ.faɪl ˌpɪk.tʃə/ | PROH-file pik-chuh | A2
+= noun | L | photo that shows who you are | The small photo beside your name on an app. | پروفائل تصویر | You need a clear profile picture for your work account. | smiling woman in a plain shirt against a light wall
+i It is a first impression. For work use your own face, not a flower, a child or a film star; no photo at all can look like a fake account.
+c change your profile picture; a new profile picture; a professional profile picture; in your profile picture
+p use something AS your profile picture
+t "DP" is not understood in Britain or America → "profile picture" or "profile pic".
+a What does your profile picture say about you?
+
+# storage space | /ˈstɔː.rɪdʒ ˌspeɪs/ | STOR-ij spayss | B1
+= noun | L | room for keeping things | The amount of room you have for files on a device, or for things at home. | سٹوریج کی گنجائش | Videos use up most of my storage space. | overfull cupboard with boxes pushed in and one falling out
+i "I'm out of storage" is a normal excuse for not installing an app or not taking a video.
+c run out of storage space; free up storage space; plenty of storage space; use up storage space
+p storage space FOR + things; storage space ON + device
+t "My mobile's memory is full" is understood; people usually say "My phone's full" or "I'm out of storage".
+a What takes up most of the storage space on your phone, and in your home?
+
+# hand over | /ˌhænd ˈəʊ.və/ | hand OH-vuh | B2
+= verb | L | give to someone | To put something into another person's hands. | حوالے کرنا | He handed over his phone at the exam door. | student giving a phone to a woman holding a box
+= verb | F | give your information | To give away control or information, often without wanting to. | معلومات دے دینا | We hand over so much personal information for a free app. | crowd of people each holding out a small golden key
+i It suggests you did not really want to. "I gave them my email" is neutral; "I had to hand over my email" is a complaint.
+c hand over your phone; hand over your details; hand over the keys; hand over control
+p hand something over TO + person
+t "I handovered the keys" → "I handed over the keys". The verb is two words.
+a What information are you happy to hand over to a company, and what is too much?
+l I handed over my phone, and with it I handed over my whole life.
+
+# pop up | /ˌpɒp ˈʌp/ | pop UP | B1
+= verb | L | appear suddenly | To appear quickly when you do not expect it. | اچانک سامنے آ جانا | A box popped up asking me to rate the app. | toy clown springing out of a colourful open box
+i It sounds light and slightly annoying. People "pop up" too: an old friend can pop up at a party.
+c pop up on the screen; a message popped up; keep popping up; pop up everywhere
+p pop up + place (no object)
+t "A message came out on my mobile" → "A message popped up on my phone".
+a What keeps popping up on your phone when you do not want it?
+
+# offline | /ˌɒfˈlaɪn/ | off-LYNE | B1
+= adjective | L | not connected | Not connected to the internet. | انٹرنیٹ سے منقطع، آف لائن | Download the map so you can use it offline. | traveller looking at a phone on an empty mountain road
+= adverb | F | in real life, privately | Away from the internet, or outside a meeting. | آن لائن دنیا سے باہر، الگ سے | Let's talk about this offline, after the meeting. | two colleagues talking quietly in a corridor beside a window
+i At work "Let's take this offline" is a polite way to stop a long discussion in front of everybody.
+c work offline; go offline; offline maps; take it offline
+p be/go offline; use something offline
+t "My net is not coming" → "I'm offline" or "I've got no internet".
+a What do you download so that you can use it offline?
+o online
+l My phone was offline, so we had to sort it out offline, over tea.
+
+# up to date | /ˌʌp tə ˈdeɪt/ | up tuh DAYT | B1
+= adjective | L | newest or with the latest information | Having the newest version or the latest information. | جدید ترین، تازہ ترین | Keep your apps up to date, because updates fix security holes. | neat desk with a new laptop, fresh calendar and tidy papers
+i "I'm not up to date with that" is an easy way to say you have not followed the news on something.
+c keep up to date; bring someone up to date; stay up to date with; up-to-date information
+p be/keep up to date WITH + thing; hyphens before a noun: up-to-date phone
+t "Uptodate me about the matter" → "Bring me up to date" or "Keep me posted".
+a How do you keep up to date with the news?
+o out of date
+
+# It says my password's wrong. | | | A2
+= phrase | L | report a login problem | You tell someone that the site will not accept your password. | یہ کہہ رہا ہے کہ پاس ورڈ غلط ہے | "It says my password's wrong." "Check the caps lock."
+i "It says ..." is how people report any message on a screen. It makes the machine responsible, not you.
+c It says I'm not registered.; It says there's an error.; It says my card was refused.
+p It says (that) + the message in your own words
+t "It is writing wrong password" → "It says the password's wrong". Screens and signs "say" things in English.
+a Your login does not work. Tell a helper exactly what you see.
+
+# I've forgotten my password again. | | | A2
+= phrase | L | admit you need a new password | You say that you cannot remember your password. | میں پھر اپنا پاس ورڈ بھول گیا ہوں | "I've forgotten my password again." "Just press 'Forgot password' and they'll email you a link."
+i Everybody does it, so it is said with a laugh or a sigh. "Again" makes fun of yourself.
+c What was my password?; I'll have to reset it.; I can never remember it.
+p I've forgotten + noun (present perfect: it matters now)
+t "I forgot my password yesterday" needs a time. With no time: "I've forgotten". Americans also say "I forgot my password".
+a How often does this happen to you? What do you do next?
+
+# They've just texted me a code. | | | B1
+= phrase | L | say a code has arrived | You tell someone that the security number is now on your phone. | انہوں نے ابھی مجھے کوڈ بھیجا ہے | "They've just texted me a code." "Great, type it in before it runs out."
+i Fine to say to a person beside you. Never say it, or the number, to somebody who rang you.
+c The code hasn't come through.; Can you send it again?; The code's run out.
+p They've just + past participle; text somebody something
+t "They sent me a message of code" → "They've texted me a code". "Text" is a verb too.
+a The code has not arrived. What do you say to the helpline?
+
+# Which email did you sign up with? | | | B1
+= phrase | L | ask which address is on the account | Someone asks which email address you gave when you made the account. | آپ نے کس ای میل سے اکاؤنٹ بنایا تھا؟ | "Which email did you sign up with?" "It might be my old work one, let me check."
+i Support staff ask this first. Saying "I'm not sure, can you try both?" is perfectly normal.
+c What's the email on the account?; It's under my wife's name.; Can you try my other one?
+p Which + noun + did you + verb + with? The preposition stays at the end.
+t "With which email you signed up?" → "Which email did you sign up with?"
+a You are helping a customer who cannot log in. Ask three questions.
+
+# This app keeps crashing. | | | B1
+= phrase | L | complain that it stops again and again | You say that an app closes by itself many times. | یہ ایپ بار بار بند ہو جاتی ہے | "This app keeps crashing." "Have you tried deleting it and downloading it again?"
+i "Keeps" shows that you have been patient but are now annoyed. It works for any repeated problem.
+c It keeps freezing.; It keeps logging me out.; It keeps asking for my password.
+p keep + verb-ing = happen again and again
+t "This app is crashing again and again" is correct, but "keeps crashing" is what people say.
+a Complain about three things that keep happening on your phone or at home.
+
+# Is there an app for that? | | | A2
+= phrase | L | ask for a digital solution | You ask whether an app exists that does a certain job. | کیا اس کے لیے کوئی ایپ ہے؟ | "I never remember to drink water." "Is there an app for that?" "There's an app for everything!"
+i Often a real question, but also a gentle joke about how we use phones for the simplest things.
+c Do I need an app for it?; What's the app called?; Can I do it on the website?
+p Is there + noun + for + noun?
+t "Is there any app of this?" → "Is there an app for this?"
+a What job in your life needs an app that does not exist yet?
+
+# How do I turn off notifications? | | | A2
+= phrase | L | ask how to stop alerts | You ask how to stop an app from sending you messages and sounds. | نوٹیفکیشن کیسے بند کروں؟ | "How do I turn off notifications?" "Go to settings, find the app, and switch them off there."
+i "How do I ...?" is the everyday way to ask for instructions. It is friendlier than "Tell me how to".
+c How do I change the language?; How do I make the text bigger?; How do I log out?
+p How do I + verb? ("I" means anybody)
+t "How to turn off notifications?" → "How do I turn off notifications?" "How to" alone is a title, not a question.
+a Ask a phone expert how to do four different things.
+
+# How do I cancel my subscription? | | | B1
+= phrase | L | ask to stop paying | You ask a company how to end a regular payment. | میں اپنی سبسکرپشن کیسے ختم کروں؟ | "How do I cancel my subscription?" "Can I ask why you're leaving us today?" "I'd just like to cancel, thanks."
+i They will offer a discount to keep you. You do not owe a reason; repeat the last sentence calmly.
+c I'd like to cancel, please.; Will I get a refund?; Can you confirm that by email?
+p cancel + noun (never "cancel from")
+t "I want to discontinue my subscription" is stiff → "I'd like to cancel my subscription".
+a Role-play: cancel something while the company tries to keep you.
+
+# I've been charged twice. | | | B1
+= phrase | L | complain about a double payment | You tell a company that it took the same money two times. | مجھ سے دو بار پیسے کاٹ لیے گئے ہیں | "I've been charged twice for the same order." "I'm sorry about that. I'll refund one of them now."
+i The passive is polite: it reports the fact without shouting "You took my money!" Have the date and amount ready.
+c I was charged by mistake.; I didn't order this.; Could I have a refund, please?
+p I've been + past participle; be charged FOR + thing
+t "My money has been cut two times" → "I've been charged twice".
+a Ring a company about a wrong payment. What details will you give?
+
+# Do I need to make an account? | | | A2
+= phrase | L | ask if you must register | You ask whether you can use a site or buy something without signing up. | کیا مجھے اکاؤنٹ بنانا پڑے گا؟ | "Do I need to make an account?" "No, you can check out as a guest."
+i A guest is somebody who buys without an account. It saves time and stops many advertising emails.
+c Can I pay as a guest?; Do I have to register?; Can I use my email instead?
+p Do I need to + verb?
+t "Is it compulsory to make ID?" → "Do I need to make an account?"
+a When do you make an account, and when do you buy as a guest?

@@ -1,0 +1,1438 @@
+[
+ {
+  "id": "lf-art-museums-art",
+  "word": "art",
+  "ipa": "/ɑːt/",
+  "say": "AHT",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paintings, sculptures and similar work",
+    "def": "Things that people make to be beautiful or to express ideas, such as paintings.",
+    "ur": "فن، آرٹ",
+    "ex": "I like art, but I don't know much about it.",
+    "photo": "visitors standing quietly before large colourful paintings in a white room"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "a skill that needs practice",
+    "def": "A special skill in doing something well.",
+    "ur": "ہنر، فن",
+    "ex": "There's an art to making good chai.",
+    "photo": "hands pouring milky tea from high above into a small cup"
+   }
+  ],
+  "implied": "\"I don't know much about art, but I know what I like\" is a famous honest line, so nobody will judge you for having no expert words.",
+  "colls": [
+   "modern art",
+   "a work of art",
+   "an art class",
+   "Islamic art",
+   "the art of conversation"
+  ],
+  "pattern": "art (uncountable); a work/piece OF art",
+  "trap": "\"He made an art\" → \"He made a work of art\" or \"He painted a picture\".",
+  "ask": "What kind of art do you have at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-artist",
+  "word": "artist",
+  "ipa": "/ˈɑː.tɪst/",
+  "say": "AH-tist",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who makes art",
+    "def": "A person who paints, draws or makes other art.",
+    "ur": "مصور، فن کار",
+    "ex": "The artist lived in this house for ten years.",
+    "photo": "woman with paint on her hands working at an easel by a window"
+   }
+  ],
+  "implied": "In English a singer or actor is not usually \"an artist\" in chat; say \"singer\" or \"actor\". The music business does use \"artist\" for singers.",
+  "colls": [
+   "a local artist",
+   "a famous artist",
+   "a street artist",
+   "a make-up artist"
+  ],
+  "pattern": "an artist",
+  "trap": "\"Film artist\" → \"actor\". \"Artist\" stresses the first part: AH-tist.",
+  "ask": "Would you like to be an artist? What would you make?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-draw",
+  "word": "draw",
+  "ipa": "/drɔː/",
+  "say": "DRAW",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make a picture with a pencil or pen",
+    "def": "To make a picture with a pencil, pen or chalk.",
+    "ur": "(پنسل سے) تصویر بنانا",
+    "ex": "Can you draw a horse?",
+    "photo": "child lying on the floor making a pencil picture of a horse"
+   }
+  ],
+  "implied": "Pencil or pen is \"draw\"; brush and colour is \"paint\". People love to say how badly they draw.",
+  "colls": [
+   "draw a picture",
+   "draw a map",
+   "draw a line",
+   "good at drawing"
+  ],
+  "pattern": "draw something; draw someone a picture",
+  "trap": "\"Make a drawing of him\" is correct; but \"He is drawing a paint\" → \"He's painting a picture\".",
+  "ask": "What can you draw well? What is impossible for you to draw?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "drawing",
+    "pos": "noun",
+    "ex": "There's a drawing of a ship on his wall."
+   }
+  ]
+ },
+ {
+  "id": "lf-art-museums-sketch",
+  "word": "sketch",
+  "ipa": "/sketʃ/",
+  "say": "SKECH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "quick simple drawing",
+    "def": "A drawing made quickly, without much detail.",
+    "ur": "خاکہ",
+    "ex": "She did a quick sketch of the old gate.",
+    "photo": "open sketchbook with a rough pencil picture of a doorway beside a pencil"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "short funny scene",
+    "def": "A short comedy scene on TV or on stage.",
+    "ur": "مزاحیہ خاکہ",
+    "ex": "There's a brilliant sketch about a man returning a dead parrot.",
+    "photo": "two actors in silly costumes performing on a small stage"
+   }
+  ],
+  "implied": "\"It's only a sketch\" is modest: it asks people not to judge it as finished work.",
+  "colls": [
+   "a rough sketch",
+   "a quick sketch",
+   "a comedy sketch",
+   "sketch a face"
+  ],
+  "pattern": "a sketch OF something",
+  "trap": "\"I made his scatch\" → \"sketch\", with \"e\". A \"scratch\" is a mark on your car.",
+  "ask": "Describe a place near you as if you were making a sketch of it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-painting",
+  "word": "painting",
+  "ipa": "/ˈpeɪn.tɪŋ/",
+  "say": "PAYN-ting",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "picture made with paint",
+    "def": "A picture that someone has made with paint.",
+    "ur": "پینٹنگ، رنگوں سے بنی تصویر",
+    "ex": "There's a lovely painting of the harbour in the hall.",
+    "photo": "framed picture of fishing boats hanging above a wooden table"
+   }
+  ],
+  "implied": "\"A painting of my grandfather\" shows him; \"a painting by my grandfather\" was made by him; \"my grandfather's painting\" could be either.",
+  "colls": [
+   "a painting of",
+   "a painting by",
+   "hang a painting",
+   "an old painting",
+   "a famous painting"
+  ],
+  "pattern": "a painting OF + subject BY + artist",
+  "trap": "\"Scenery\" for a picture on the wall is South Asian → \"a landscape painting\" or \"a picture of the mountains\".",
+  "ask": "Describe a painting that you remember well.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-self-portrait",
+  "word": "self-portrait",
+  "ipa": "/ˌself ˈpɔː.trət/",
+  "say": "self POR-trut",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "picture you make of yourself",
+    "def": "A picture that artists make of themselves.",
+    "ur": "اپنی بنائی ہوئی اپنی تصویر",
+    "ex": "He painted a self-portrait every year until he died.",
+    "photo": "painter looking into a mirror while painting his own face"
+   }
+  ],
+  "implied": "People joke that a selfie is the modern self-portrait. In a gallery the word tells you to look at the artist's mood and age.",
+  "colls": [
+   "paint a self-portrait",
+   "a famous self-portrait",
+   "an early self-portrait"
+  ],
+  "pattern": "a self-portrait BY + artist",
+  "trap": "\"His own portrait\" may be by anyone → \"his self-portrait\" if he made it. Say POR-trut, not \"por-TRAYT\".",
+  "ask": "If you painted a self-portrait, what would be in the background?",
+  "syn": [
+   {
+    "w": "portrait",
+    "diff": "a picture of any person, by anyone"
+   },
+   {
+    "w": "selfie",
+    "diff": "a phone photo of yourself"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-still-life",
+  "word": "still life",
+  "ipa": "/ˌstɪl ˈlaɪf/",
+  "say": "stil LYF",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "picture of objects",
+    "def": "A painting or photograph of objects that do not move, such as fruit or flowers.",
+    "ur": "بے جان اشیا کی تصویر",
+    "ex": "It's a still life with lemons and a silver cup.",
+    "photo": "bowl of lemons, a silver cup and a cloth in soft window light"
+   }
+  ],
+  "implied": "A gallery word, and easy to remember: nothing in the picture is alive and moving.",
+  "colls": [
+   "paint a still life",
+   "a still life of",
+   "a still life with flowers"
+  ],
+  "pattern": "a still life; plural: still lifes (not \"lives\")",
+  "trap": "\"Two still lives\" → \"two still lifes\".",
+  "ask": "Which objects from your home would you put in a still life?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-watercolour",
+  "word": "watercolour",
+  "ipa": "/ˈwɔː.təˌkʌl.ə/",
+  "say": "WOR-tuh-kul-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "paint mixed with water",
+    "def": "Paint that you mix with water, or a picture made with it.",
+    "ur": "آبی رنگ، واٹر کلر",
+    "ex": "He does watercolours of the village.",
+    "photo": "small paintbox and wet brush beside a pale painting of hills"
+   }
+  ],
+  "implied": "It suggests something soft, light and quiet, and is a typical hobby of retired people in England. American spelling: \"watercolor\".",
+  "colls": [
+   "a set of watercolours",
+   "paint in watercolour",
+   "a watercolour of"
+  ],
+  "pattern": "paint IN watercolour(s); a watercolour OF something",
+  "trap": "\"Water paints\" → \"watercolours\".",
+  "ask": "Do you prefer soft watercolours or strong bright pictures?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-oil-painting",
+  "word": "oil painting",
+  "ipa": "/ˈɔɪl ˌpeɪn.tɪŋ/",
+  "say": "OYL payn-ting",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "picture made with oil paint",
+    "def": "A picture made with thick paint that contains oil.",
+    "ur": "روغنی رنگوں کی تصویر",
+    "ex": "That oil painting is three hundred years old.",
+    "photo": "thick shiny brush strokes on a dark old picture in a gold frame"
+   }
+  ],
+  "implied": "In British humour \"He's no oil painting\" means he is not good-looking. It is unkind, so understand it but do not use it.",
+  "colls": [
+   "an old oil painting",
+   "an oil painting of",
+   "clean an oil painting"
+  ],
+  "pattern": "an oil painting OF something; paint IN oils",
+  "trap": "\"An oil paint of my grandfather\" → \"an oil painting of my grandfather\". The paint is in the tube.",
+  "ask": "Would you hang a large oil painting in your living room?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-canvas",
+  "word": "canvas",
+  "ipa": "/ˈkæn.vəs/",
+  "say": "KAN-vuss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong cloth for painting on",
+    "def": "Strong cloth stretched on a frame for painting, also used for bags and tents.",
+    "ur": "کینوس، موٹا کپڑا",
+    "ex": "She stood in front of the empty canvas for an hour.",
+    "photo": "blank white square on an easel in a bright studio"
+   }
+  ],
+  "implied": "\"A blank canvas\" is also figurative: an empty flat or a new start where you can do anything.",
+  "colls": [
+   "a blank canvas",
+   "paint on canvas",
+   "a canvas bag",
+   "a canvas print"
+  ],
+  "pattern": "paint ON canvas",
+  "trap": "Same sound, different word: \"canvass\" means to ask people for their votes.",
+  "ask": "If I gave you a blank canvas, what would you paint first?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-abstract",
+  "word": "abstract",
+  "ipa": "/ˈæb.strækt/",
+  "say": "AB-strakt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not showing real things",
+    "def": "Of art: using shapes and colours and not showing real people or objects.",
+    "ur": "تجریدی",
+    "ex": "I prefer abstract paintings to portraits.",
+    "photo": "large picture of red and blue shapes and wild lines on a white wall"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "about ideas and not real things",
+    "def": "Based on general ideas and not on real objects or events.",
+    "ur": "خیالی، مجرد",
+    "ex": "The talk was too abstract for me.",
+    "photo": "bored listener staring at the ceiling in a lecture hall"
+   }
+  ],
+  "implied": "With abstract art there is no right answer to \"What is it?\" Say what it makes you feel, and you will sound like a regular visitor.",
+  "colls": [
+   "abstract art",
+   "an abstract painting",
+   "an abstract idea",
+   "too abstract"
+  ],
+  "pattern": "abstract + noun",
+  "trap": "\"It is abstract because I don't understand\" → abstract does not mean \"difficult\"; it means \"not showing real things\".",
+  "ask": "What do you feel when you look at abstract art?",
+  "syn": [],
+  "opp": [
+   "realistic"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-realistic",
+  "word": "realistic",
+  "ipa": "/ˌrɪəˈlɪs.tɪk/",
+  "say": "ree-uh-LISS-tik",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "looking like real life",
+    "def": "Showing things as they really are.",
+    "ur": "حقیقت سے قریب",
+    "ex": "The wax figures are so realistic that I said hello.",
+    "photo": "boy staring at a very lifelike wax figure of an old man"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "sensible about what is possible",
+    "def": "Accepting what can really happen.",
+    "ur": "حقیقت پسند",
+    "ex": "Let's be realistic: we can't see the whole museum in an hour.",
+    "photo": "couple with a map looking at a huge museum building"
+   }
+  ],
+  "implied": "\"Let's be realistic\" politely ends a dream. It can disappoint, so soften it with another idea.",
+  "colls": [
+   "a realistic painting",
+   "look realistic",
+   "be realistic",
+   "a realistic plan"
+  ],
+  "pattern": "realistic ABOUT something; It's not realistic TO do",
+  "trap": "\"It is looking like real\" → \"It looks realistic\" or \"It looks real\".",
+  "ask": "Do you like realistic paintings best? Why?",
+  "syn": [],
+  "opp": [
+   "unrealistic"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-masterpiece",
+  "word": "masterpiece",
+  "ipa": "/ˈmɑː.stə.piːs/",
+  "say": "MAH-stuh-peess",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "an artist's greatest work",
+    "def": "An extremely good painting, book, film or other work.",
+    "ur": "شاہکار",
+    "ex": "People queue for hours to see this one masterpiece.",
+    "photo": "crowd holding up phones before a small picture behind glass"
+   }
+  ],
+  "implied": "Jokingly, a parent calls a toddler's drawing \"a masterpiece\", and a cook uses it for a cake.",
+  "colls": [
+   "a real masterpiece",
+   "create a masterpiece",
+   "a masterpiece of",
+   "an absolute masterpiece"
+  ],
+  "pattern": "a masterpiece (OF + type)",
+  "trap": "\"It is a master piece of art\" is one word → \"masterpiece\".",
+  "ask": "Which film or book would you call a masterpiece?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-sculpture",
+  "word": "sculpture",
+  "ipa": "/ˈskʌlp.tʃə/",
+  "say": "SKULP-chuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "art made from stone, metal or wood",
+    "def": "A solid piece of art made by cutting or shaping stone, wood or metal.",
+    "ur": "مجسمہ، سنگ تراشی",
+    "ex": "There's a huge metal sculpture outside the station.",
+    "photo": "giant shiny steel shape in a square with people walking under it"
+   }
+  ],
+  "implied": "A statue is a person or animal; a sculpture can be any shape at all. A person who makes them is a \"sculptor\".",
+  "colls": [
+   "a stone sculpture",
+   "a modern sculpture",
+   "a sculpture garden",
+   "a sculpture of"
+  ],
+  "pattern": "a sculpture OF something; sculpture (the art, uncountable)",
+  "trap": "\"Statue\" for every solid art object → \"sculpture\" when it is not a figure.",
+  "ask": "What sculpture would you put in the middle of your town?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-calligraphy",
+  "word": "calligraphy",
+  "ipa": "/kəˈlɪɡ.rə.fi/",
+  "say": "kuh-LIG-ruh-fee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "art of beautiful handwriting",
+    "def": "The art of writing beautifully with a special pen or brush.",
+    "ur": "خطاطی",
+    "ex": "My uncle does Arabic calligraphy.",
+    "photo": "hand drawing a long black curve with a wooden pen on cream paper"
+   }
+  ],
+  "implied": "People abroad admire Urdu and Arabic calligraphy, so writing a friend's name for them is a lovely small gift.",
+  "colls": [
+   "Arabic calligraphy",
+   "learn calligraphy",
+   "a piece of calligraphy",
+   "a calligraphy pen"
+  ],
+  "pattern": "calligraphy (uncountable); do calligraphy",
+  "trap": "\"A calligraphy\" → \"a piece of calligraphy\". Nice normal handwriting is simply \"nice handwriting\".",
+  "ask": "Is there any calligraphy in your home? What does it say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-mural",
+  "word": "mural",
+  "ipa": "/ˈmjʊə.rəl/",
+  "say": "MYOOR-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large picture painted on a wall",
+    "def": "A large picture painted directly on a wall.",
+    "ur": "دیوار پر بنی بڑی تصویر",
+    "ex": "The children painted a mural on the school wall.",
+    "photo": "long outdoor wall covered in a bright painted jungle scene"
+   }
+  ],
+  "implied": "A mural is wanted and planned; graffiti usually is not. Pakistani truck art on a wall would be called a mural.",
+  "colls": [
+   "paint a mural",
+   "a colourful mural",
+   "a mural of",
+   "a mural on the wall"
+  ],
+  "pattern": "a mural OF something ON a wall",
+  "trap": "\"Wall painting\" often means changing the colour of the room → \"a mural\" for a picture.",
+  "ask": "Design a mural for a wall in your street.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-graffiti",
+  "word": "graffiti",
+  "ipa": "/ɡrəˈfiː.ti/",
+  "say": "gruh-FEE-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "writing or pictures on public walls",
+    "def": "Words or pictures drawn on walls without permission, often with spray paint.",
+    "ur": "دیواروں پر لکھائی، گرافٹی",
+    "ex": "They spent all morning cleaning graffiti off the wall.",
+    "photo": "brick underpass covered from end to end with bright spray-painted shapes"
+   }
+  ],
+  "implied": "For some it is art, for others damage. \"Street art\" is the friendly name, \"vandalism\" the angry one.",
+  "colls": [
+   "covered in graffiti",
+   "clean off graffiti",
+   "graffiti on the wall",
+   "a graffiti artist"
+  ],
+  "pattern": "graffiti (treated as uncountable): there IS graffiti",
+  "trap": "\"Wall chalking\" is only understood in Pakistan → \"graffiti\".",
+  "ask": "Is graffiti art or damage? Give your view.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-craft",
+  "word": "craft",
+  "ipa": "/krɑːft/",
+  "say": "KRAHFT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "skilled making by hand",
+    "def": "An activity in which you make things skilfully with your hands.",
+    "ur": "دست کاری، ہنر",
+    "ex": "The market sells local crafts.",
+    "photo": "potter shaping a clay bowl on a spinning wheel"
+   }
+  ],
+  "implied": "\"Arts and crafts\" for children means glue, paper and mess. For adults a craft is a respected skill.",
+  "colls": [
+   "traditional crafts",
+   "arts and crafts",
+   "a craft fair",
+   "learn a craft"
+  ],
+  "pattern": "a craft; crafts (the objects)",
+  "trap": "\"Handicraft items\" → \"crafts\" or \"handmade things\".",
+  "ask": "What crafts is your region famous for?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-creative",
+  "word": "creative",
+  "ipa": "/kriˈeɪ.tɪv/",
+  "say": "kree-AY-tiv",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "full of new ideas",
+    "def": "Good at thinking of new ideas or making new things.",
+    "ur": "تخلیقی صلاحیت والا",
+    "ex": "You're so creative! I'd never have thought of that.",
+    "photo": "girl building a castle from boxes, tape and coloured paper"
+   }
+  ],
+  "implied": "Usually warm praise. \"A creative answer\" from a teacher, or \"creative with the truth\", may be a polite joke about lying.",
+  "colls": [
+   "a creative person",
+   "creative ideas",
+   "creative writing",
+   "feel creative"
+  ],
+  "pattern": "be creative WITH something",
+  "trap": "\"He has a creative mind for doing creation\" → \"He's very creative\".",
+  "ask": "When do you feel most creative?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-talented",
+  "word": "talented",
+  "ipa": "/ˈtæl.ən.tɪd/",
+  "say": "TAL-un-tid",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "naturally very good at something",
+    "def": "Having a natural ability to do something well.",
+    "ur": "باصلاحیت، ہنرمند",
+    "ex": "She's a really talented photographer.",
+    "photo": "young musician playing for an amazed family in a living room"
+   }
+  ],
+  "implied": "Pleasant to hear, but artists who worked for years also like \"You've worked so hard at this\".",
+  "colls": [
+   "a talented artist",
+   "naturally talented",
+   "incredibly talented",
+   "talented at"
+  ],
+  "pattern": "talented AT something; a talented + noun",
+  "trap": "\"He is talent\" and \"He is having talent\" → \"He's talented\" or \"He has talent\".",
+  "ask": "Who is the most talented person in your family, and at what?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-photograph",
+  "word": "photograph",
+  "ipa": "/ˈfəʊ.tə.ɡrɑːf/",
+  "say": "FOH-tuh-grahf",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "picture made with a camera",
+    "def": "A picture taken with a camera; the full form of \"photo\".",
+    "ur": "تصویر، فوٹو",
+    "ex": "It's an old photograph of my grandparents.",
+    "photo": "faded black and white picture of a young couple in a wooden frame"
+   }
+  ],
+  "implied": "\"Photo\" is for your phone; \"photograph\" sounds older, more serious or more artistic.",
+  "colls": [
+   "an old photograph",
+   "take a photograph",
+   "a photograph of",
+   "a wedding photograph"
+  ],
+  "pattern": "take a photograph OF someone",
+  "trap": "The stress moves: FOH-tuh-grahf, fuh-TOG-ruh-fuh, foh-tuh-GRAF-ik. And \"a photographer\" is the person, not the picture.",
+  "ask": "Describe the oldest photograph in your family.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-film-camera",
+  "word": "film camera",
+  "ipa": "/ˈfɪlm ˌkæm.rə/",
+  "say": "FILM kam-ruh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "old-style camera with a roll of film",
+    "def": "A camera that keeps pictures on a roll of film and not as digital files.",
+    "ur": "ریل والا کیمرا",
+    "ex": "He takes all his holiday pictures with an old film camera.",
+    "photo": "worn metal camera and two small rolls of film on a table"
+   }
+  ],
+  "implied": "Fashionable again with young people, who like waiting for the pictures. You \"develop\" a film, and that costs money.",
+  "colls": [
+   "an old film camera",
+   "a roll of film",
+   "shoot on film",
+   "get the film developed"
+  ],
+  "pattern": "shoot/take pictures ON film",
+  "trap": "\"Reel camera\" → \"film camera\"; \"wash the photos\" → \"develop the film\".",
+  "ask": "Would you enjoy a camera that shows no picture until a week later?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-print",
+  "word": "print",
+  "ipa": "/prɪnt/",
+  "say": "PRINT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "copy of a picture on paper",
+    "def": "A copy of a photograph or painting on paper.",
+    "ur": "چھپی ہوئی تصویر",
+    "ex": "I bought a print of it, because the real one costs millions.",
+    "photo": "cardboard tube and unrolled poster of waves on a bed"
+   }
+  ],
+  "implied": "The sensible way to own famous art. \"It's only a print\" is honest and nobody minds.",
+  "colls": [
+   "a framed print",
+   "buy a print",
+   "a print of",
+   "a signed print"
+  ],
+  "pattern": "a print OF something",
+  "trap": "\"I took out the print\" → for documents \"I printed it out\"; for pictures \"I had a print made\".",
+  "ask": "Which picture would you like as a print for your wall?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-exhibit",
+  "word": "exhibit",
+  "ipa": "/ɪɡˈzɪb.ɪt/",
+  "say": "ig-ZIB-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "one object shown in a museum",
+    "def": "An object that is shown in a museum or gallery.",
+    "ur": "نمائش میں رکھی چیز",
+    "ex": "The oldest exhibit is a clay pot from Mohenjo-daro.",
+    "photo": "single clay pot lit from above on a dark stand"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "show your work in public",
+    "def": "To show art or objects to the public.",
+    "ur": "نمائش کے لیے پیش کرنا",
+    "ex": "She has exhibited her photos in three cities.",
+    "photo": "artist standing proudly beside her framed pictures as guests look"
+   }
+  ],
+  "implied": "In Britain one object is an \"exhibit\" and the whole show an \"exhibition\"; Americans often call the show an \"exhibit\" too.",
+  "colls": [
+   "a museum exhibit",
+   "the main exhibit",
+   "exhibit work",
+   "touch the exhibits"
+  ],
+  "pattern": "an exhibit; exhibit something AT/IN + place",
+  "trap": "The \"h\" is silent: ig-ZIB-it, not \"ex-HI-bit\".",
+  "ask": "What was the most surprising exhibit you have ever seen?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-on-display",
+  "word": "on display",
+  "ipa": "/ɒn dɪˈspleɪ/",
+  "say": "on di-SPLAY",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "placed where people can see it",
+    "def": "Put in a public place for people to look at.",
+    "ur": "نمائش کے لیے رکھا ہوا",
+    "ex": "Only half of the paintings are on display.",
+    "photo": "row of ancient swords lit up on a museum wall"
+   }
+  ],
+  "implied": "Museums keep most of their things in storage, so ask \"Is it on display today?\" before a long journey for one object.",
+  "colls": [
+   "on display",
+   "go on display",
+   "put on display",
+   "permanently on display"
+  ],
+  "pattern": "be/go/put something ON display",
+  "trap": "\"It is in display\" → \"It's on display\".",
+  "ask": "What do you keep on display at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-glass-case",
+  "word": "glass case",
+  "ipa": "/ˌɡlɑːs ˈkeɪs/",
+  "say": "glahss KAYSS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "see-through box for objects",
+    "def": "A box with glass sides in which a museum shows valuable things.",
+    "ur": "شیشے کی الماری، شو کیس",
+    "ex": "The crown is in a glass case in the last room.",
+    "photo": "gold crown shining on velvet inside a clear box"
+   }
+  ],
+  "implied": "Do not lean on it: some have alarms, and a guard will be there in seconds.",
+  "colls": [
+   "in a glass case",
+   "a locked glass case",
+   "behind glass"
+  ],
+  "pattern": "IN a glass case",
+  "trap": "\"Showcase\" as a noun for home furniture is South Asian → \"a display cabinet\" at home, \"a glass case\" in a museum.",
+  "ask": "What object from your life would you put in a glass case?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-artefact",
+  "word": "artefact",
+  "ipa": "/ˈɑː.tɪ.fækt/",
+  "say": "AH-ti-fakt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "old object made by people",
+    "def": "An object made by people long ago that tells us about history.",
+    "ur": "قدیم نوادرات، آثار",
+    "ex": "Many artefacts from Taxila are in museums abroad.",
+    "photo": "small stone figures and broken pottery laid out on white cloth"
+   }
+  ],
+  "implied": "A museum word. In chat, \"old things\" or \"ancient objects\" is enough. American spelling: \"artifact\".",
+  "colls": [
+   "ancient artefacts",
+   "a priceless artefact",
+   "return artefacts",
+   "artefacts from"
+  ],
+  "pattern": "an artefact FROM + place/time",
+  "trap": "\"Antique pieces\" are old things people buy; \"artefacts\" are found or kept for history.",
+  "ask": "Should museums return artefacts to the countries they came from?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-curator",
+  "word": "curator",
+  "ipa": "/kjʊəˈreɪ.tə/",
+  "say": "kyoo-RAY-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person in charge of a collection",
+    "def": "A person who chooses and looks after the objects in a museum or gallery.",
+    "ur": "میوزیم کا نگران",
+    "ex": "The curator showed us a room that is normally closed.",
+    "photo": "woman in white gloves lifting an old book from a box"
+   }
+  ],
+  "implied": "If you get to speak to one, ask \"What's your favourite piece here?\" They love that question.",
+  "colls": [
+   "the museum's curator",
+   "a curator of",
+   "a talk by the curator"
+  ],
+  "pattern": "a curator OF/AT + place",
+  "trap": "The person watching the room is a \"gallery attendant\" or \"guard\", not the curator.",
+  "ask": "What would you ask the curator of your favourite museum?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-permanent-collection",
+  "word": "permanent collection",
+  "ipa": "/ˌpɜː.mə.nənt kəˈlek.ʃən/",
+  "say": "pur-muh-nunt kuh-LEK-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "what a museum always owns and shows",
+    "def": "The things that belong to a museum and stay there all year.",
+    "ur": "مستقل ذخیرہ",
+    "ex": "The permanent collection is free, but you pay for the special exhibition.",
+    "photo": "long quiet gallery with old pictures and one visitor on a bench"
+   }
+  ],
+  "implied": "Good to know in London: many big museums let you see the permanent collection for nothing.",
+  "colls": [
+   "see the permanent collection",
+   "part of the permanent collection",
+   "free entry to the permanent collection"
+  ],
+  "pattern": "be IN the permanent collection",
+  "trap": "\"Collection\" alone can also mean money collected → name it fully when you ask at the desk.",
+  "ask": "Which would you visit first, the permanent collection or the special exhibition?",
+  "syn": [],
+  "opp": [
+   "temporary exhibition"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-admission",
+  "word": "admission",
+  "ipa": "/ədˈmɪʃ.ən/",
+  "say": "ud-MISH-un",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "permission or price to enter",
+    "def": "Permission to go into a place, or the money you pay to go in.",
+    "ur": "داخلہ، داخلہ فیس",
+    "ex": "Admission is free on the first Sunday of the month.",
+    "photo": "family walking through tall museum doors past a smiling guard"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "saying that something bad is true",
+    "def": "A statement that you did something wrong.",
+    "ur": "اعتراف",
+    "ex": "His silence was an admission of guilt.",
+    "photo": "teenager looking at the floor beside a broken window"
+   }
+  ],
+  "implied": "\"Admission free\" means nobody pays, but there may be a donation box at the door.",
+  "colls": [
+   "free admission",
+   "admission to",
+   "the price of admission",
+   "an admission of guilt"
+  ],
+  "pattern": "admission TO + place; an admission OF + fault",
+  "trap": "For schools, \"I took admission in college\" → \"I got into college\" or \"I enrolled at college\".",
+  "ask": "Should admission to all museums be free?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-concession",
+  "word": "concession",
+  "ipa": "/kənˈseʃ.ən/",
+  "say": "kun-SESH-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cheaper ticket for some people",
+    "def": "A lower price for groups such as students, children or older people.",
+    "ur": "رعایتی ٹکٹ",
+    "ex": "Two adults and one concession, please.",
+    "photo": "older man showing a small card at a ticket window"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something given up to end an argument",
+    "def": "Something you accept or give up so that both sides can agree.",
+    "ur": "رعایت، لچک",
+    "ex": "As a concession, they let us keep the old room.",
+    "photo": "two people shaking hands across a table after long talks"
+   }
+  ],
+  "implied": "British ticket language. Americans say \"student discount\" or \"senior discount\". Bring proof, because staff may ask.",
+  "colls": [
+   "a student concession",
+   "buy a concession",
+   "concessions available",
+   "make a concession"
+  ],
+  "pattern": "a concession FOR students; a concession TO someone",
+  "trap": "\"Is there any concession for me?\" asks for bargaining → \"Do you do student concessions?\"",
+  "ask": "Who should get concessions at a museum?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-interactive",
+  "word": "interactive",
+  "ipa": "/ˌɪn.təˈræk.tɪv/",
+  "say": "in-tur-AK-tiv",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "that you can touch and take part in",
+    "def": "Allowing visitors to do things, and not only look.",
+    "ur": "جس میں خود حصہ لیا جا سکے",
+    "ex": "The science museum is great for kids because it's so interactive.",
+    "photo": "children pressing buttons and turning wheels at a museum table"
+   }
+  ],
+  "implied": "The word parents look for when they choose a museum. It says \"Here you may touch\".",
+  "colls": [
+   "an interactive exhibit",
+   "interactive displays",
+   "very interactive",
+   "an interactive game"
+  ],
+  "pattern": "interactive + noun",
+  "trap": "\"Interacting museum\" → \"an interactive museum\".",
+  "ask": "Describe an interactive exhibit that would teach children about your city.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-auction",
+  "word": "auction",
+  "ipa": "/ˈɔːk.ʃən/",
+  "say": "AWK-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sale to the person who offers most",
+    "def": "A sale where things go to the person who offers the highest price.",
+    "ur": "نیلامی",
+    "ex": "The painting sold at auction for two million.",
+    "photo": "crowded room with people raising hands before a man at a high desk"
+   }
+  ],
+  "implied": "People \"bid\" at an auction. Online auctions made the word an everyday one: \"I got it at auction\".",
+  "colls": [
+   "at auction",
+   "hold an auction",
+   "an online auction",
+   "an auction house",
+   "win an auction"
+  ],
+  "pattern": "sell/buy something AT auction",
+  "trap": "\"They did bidding of it\" → \"They sold it at auction\".",
+  "ask": "Have you ever bought anything at an auction?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-whats-it-supposed-to-be",
+  "word": "What's it supposed to be?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask what a strange artwork shows",
+    "def": "You ask what a picture or object is meant to show.",
+    "ur": "یہ آخر ہے کیا؟",
+    "ex": "\"What's it supposed to be?\" \"It says it's a horse.\" \"Really?\""
+   }
+  ],
+  "implied": "Among friends it is funny. To the artist it hurts; ask \"What gave you the idea?\" instead.",
+  "colls": [
+   "Which way up does it go?",
+   "I can't make it out.",
+   "What do you see in it?"
+  ],
+  "pattern": "be supposed + TO be",
+  "trap": "\"What is this suppose to be?\" → \"What's it supposed to be?\", with a \"d\".",
+  "ask": "You are in front of a very strange sculpture with a friend. Start the conversation.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-my-five-year-old-could-do-that",
+  "word": "My five-year-old could do that!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "joke that modern art is too simple",
+    "def": "You say that an artwork looks as easy as a child's drawing.",
+    "ur": "یہ تو میرا پانچ سال کا بچہ بھی بنا لے!",
+    "ex": "\"It's worth a million.\" \"What? My five-year-old could do that!\""
+   }
+  ],
+  "implied": "Probably the most repeated joke in galleries. The usual reply is \"Yes, but they didn't.\"",
+  "colls": [
+   "I could have done that myself.",
+   "Is that it?",
+   "You call that art?"
+  ],
+  "pattern": "My + age-with-hyphens + could do that",
+  "trap": "\"My five years old kid\" → \"my five-year-old\". No \"s\" on \"year\".",
+  "ask": "Do you agree with people who say this about modern art?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-am-i-allowed-to-take-photos-in",
+  "word": "Am I allowed to take photos in here?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about photography",
+    "def": "You ask staff if photos are permitted.",
+    "ur": "کیا یہاں تصویر لینے کی اجازت ہے؟",
+    "ex": "\"Am I allowed to take photos in here?\" \"Yes, but no flash, please.\""
+   }
+  ],
+  "implied": "Always ask in museums, mosques, churches and small shops. \"No flash\" protects old colours.",
+  "colls": [
+   "Is it OK to take photos?",
+   "No flash, please.",
+   "Can I use a tripod?",
+   "Would you mind taking one of us?"
+  ],
+  "pattern": "be allowed + TO + verb",
+  "trap": "\"Is photo allow?\" → \"Are photos allowed?\" or \"Am I allowed to take photos?\"",
+  "ask": "Ask a guard about photos, bags and food.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-please-dont-touch-the-exhibits",
+  "word": "Please don't touch the exhibits.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "staff ask you to keep your hands off",
+    "def": "A guard asks visitors not to touch the objects.",
+    "ur": "براہِ کرم چیزوں کو ہاتھ نہ لگائیں",
+    "ex": "\"Please don't touch the exhibits.\" \"Oh, sorry, I didn't realise.\""
+   }
+  ],
+  "implied": "It is a routine line, so do not feel insulted. A quick \"Sorry!\" and a step back is perfect.",
+  "colls": [
+   "Stand behind the line, please.",
+   "Could you step back, please?",
+   "Sorry, I didn't realise.",
+   "Keep your bag in front of you."
+  ],
+  "pattern": "Please don't + base verb",
+  "trap": "\"Sorry, I didn't knew\" → \"Sorry, I didn't know\" or \"I didn't realise\".",
+  "ask": "A guard says this to your child. Reply politely and explain the rule to the child.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-i-dont-really-get-modern-art",
+  "word": "I don't really get modern art.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say you do not understand it",
+    "def": "You admit that you do not understand or enjoy modern art.",
+    "ur": "مجھے جدید آرٹ سمجھ نہیں آتا",
+    "ex": "\"What do you think?\" \"To be honest, I don't really get modern art.\""
+   }
+  ],
+  "implied": "Honest and socially safe; half the room agrees with you. \"Get\" means \"understand\".",
+  "colls": [
+   "It does nothing for me.",
+   "It's not my sort of thing.",
+   "I prefer older paintings.",
+   "Can you explain it to me?"
+  ],
+  "pattern": "don't really get + noun",
+  "trap": "\"I don't get understand it\" → \"I don't get it\" or \"I don't understand it\".",
+  "ask": "What kind of art, music or sport do you not really get?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-i-cant-draw-to-save-my-life",
+  "word": "I can't draw to save my life.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "I draw very badly",
+    "def": "You say, with exaggeration, that you are terrible at drawing.",
+    "ur": "مجھے ڈرائنگ بالکل نہیں آتی",
+    "ex": "\"Can you do the poster?\" \"Me? I can't draw to save my life.\""
+   }
+  ],
+  "implied": "Cheerful self-mockery, which British people do all the time. Use it for any skill: sing, cook, dance.",
+  "colls": [
+   "I'm hopeless at it.",
+   "It looks nothing like him.",
+   "You're much better than me."
+  ],
+  "pattern": "can't + verb + to save my life",
+  "trap": "It is always negative: \"I can draw to save my life\" does not work.",
+  "ask": "Name three things you can't do to save your life.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-two-adults-and-one-child-please",
+  "word": "Two adults and one child, please.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "buy tickets",
+    "def": "You tell the ticket desk who is coming in.",
+    "ur": "دو بڑے اور ایک بچہ، پلیز",
+    "ex": "\"Next, please.\" \"Two adults and one child, please.\" \"That's twenty-four pounds.\""
+   }
+  ],
+  "implied": "Short is polite here, as long as \"please\" is there. Then ask about family tickets, which are often cheaper.",
+  "colls": [
+   "Is there a family ticket?",
+   "Do you do student discounts?",
+   "Do we need to book?",
+   "Is the exhibition included?"
+  ],
+  "pattern": "number + adult(s)/child(ren) + please",
+  "trap": "\"Give me two tickets of adults\" → \"Two adults, please\".",
+  "ask": "Buy tickets for your whole family and ask for a discount.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-what-time-is-last-entry",
+  "word": "What time is last entry?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask when they stop letting people in",
+    "def": "You ask the latest time that visitors may go in.",
+    "ur": "آخری داخلہ کتنے بجے ہے؟",
+    "ex": "\"What time is last entry?\" \"Half past four. We close at five.\""
+   }
+  ],
+  "implied": "Museums stop letting people in thirty to sixty minutes before closing, so this is a cleverer question than \"When do you close?\"",
+  "colls": [
+   "What time do you close?",
+   "Are you open on Mondays?",
+   "How long does it take to go round?"
+  ],
+  "pattern": "What time + is + last entry / last orders?",
+  "trap": "\"What is the timing?\" → \"What are your opening times?\" or \"What time do you close?\"",
+  "ask": "Ring a museum and ask three questions about your visit.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-art-museums-i-could-look-at-it-for-hours",
+  "word": "I could look at it for hours.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say you find something beautiful",
+    "def": "You say that a picture or view is so good that you never get tired of it.",
+    "ur": "میں اسے گھنٹوں دیکھ سکتا ہوں",
+    "ex": "\"Shall we go to the next room?\" \"In a minute. I could look at this one for hours.\""
+   }
+  ],
+  "implied": "An easy, warm way to praise art without any expert vocabulary. It also works for the sea or a sleeping baby.",
+  "colls": [
+   "The colours are amazing.",
+   "It's so peaceful.",
+   "There's so much detail.",
+   "It's even better in real life."
+  ],
+  "pattern": "could + verb + for hours",
+  "trap": "\"I can see it for hours\" → \"I could look at it for hours\". Use \"look at\" for something still.",
+  "ask": "What could you look at for hours?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

@@ -113,10 +113,49 @@
   "link": ""
  },
  {
-  "id": "lf-news-politics-journalist",
-  "word": "journalist",
-  "ipa": "/ˈdʒɜː.nə.lɪst/",
-  "say": "JUR-nuh-list",
+  "id": "lf-news-politics-the-press",
+  "word": "the press",
+  "ipa": "/ðə ˈpres/",
+  "say": "dhuh PRESS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "newspapers and reporters",
+    "def": "Newspapers, news websites and the people who write for them.",
+    "ur": "پریس، صحافی اور اخبارات",
+    "ex": "The minister refused to talk to the press.",
+    "photo": "crowd of reporters holding microphones toward a woman outside a courthouse"
+   }
+  ],
+  "implied": "\"The press\" sounds a little serious. Everyday people say \"the papers\" for newspapers and \"the media\" for everything, including TV.",
+  "colls": [
+   "talk to the press",
+   "the local press",
+   "freedom of the press",
+   "a press conference",
+   "get a bad press"
+  ],
+  "pattern": "the press + IS or ARE (both are used in British English)",
+  "trap": "\"He is a press reporter\" → \"He's a journalist\". And \"Press\" on a car is a South Asian habit that means nothing abroad.",
+  "ask": "How free is the press in your country, in your view?",
+  "syn": [
+   {
+    "w": "the media",
+    "diff": "wider: TV, radio, papers and online news together"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-news-politics-front-page",
+  "word": "front page",
+  "ipa": "/ˌfrʌnt ˈpeɪdʒ/",
+  "say": "frunt PAYJ",
   "level": "B1",
   "register": "neutral",
   "tone": "neutral",
@@ -124,76 +163,27 @@
    {
     "pos": "noun",
     "kind": "literal",
-    "gloss": "person who reports the news",
-    "def": "A person whose job is to find, write or present news stories.",
-    "ur": "صحافی",
-    "ex": "A journalist rang to ask about the flood.",
-    "photo": "woman with a notebook interviewing a farmer beside a flooded field"
+    "gloss": "first page of a newspaper",
+    "def": "The first page of a newspaper, where the most important stories go.",
+    "ur": "پہلا صفحہ، صفحۂ اوّل",
+    "ex": "The flood was on the front page of every paper.",
+    "photo": "stack of folded newspapers on a shop counter with a large storm photo"
    }
   ],
-  "implied": "A neutral, respectful word. \"The media\" or \"the press\" is used when people complain about them all together.",
+  "implied": "\"Front-page news\" means something really important. People joke about small family events: \"Dad cooked dinner. That's front-page news!\"",
   "colls": [
-   "a freelance journalist",
-   "a political journalist",
-   "talk to a journalist"
+   "on the front page",
+   "front-page news",
+   "make the front page",
+   "a front-page story"
   ],
-  "pattern": "a journalist WITH/FOR + newspaper or channel",
-  "trap": "\"He is a media person\" → \"He's a journalist\" or \"He works in the media\".",
-  "ask": "What question would you ask if you were a journalist in your town?",
-  "syn": [
-   {
-    "w": "reporter",
-    "diff": "a journalist who goes out to the event and describes it"
-   },
-   {
-    "w": "presenter",
-    "diff": "the person who reads or hosts the programme"
-   }
+  "pattern": "ON the front page; front-page + noun (with a hyphen)",
+  "trap": "\"In the first page\" → \"on the front page\". English uses \"on\" with pages of a newspaper.",
+  "ask": "What would you like to see on the front page tomorrow?",
+  "syn": [],
+  "opp": [
+   "back page"
   ],
-  "opp": [],
-  "link": ""
- },
- {
-  "id": "lf-news-politics-article",
-  "word": "article",
-  "ipa": "/ˈɑː.tɪ.kəl/",
-  "say": "AH-ti-kul",
-  "level": "A2",
-  "register": "neutral",
-  "tone": "neutral",
-  "senses": [
-   {
-    "pos": "noun",
-    "kind": "literal",
-    "gloss": "piece of writing in a paper or online",
-    "def": "One piece of writing about a subject in a newspaper, magazine or website.",
-    "ur": "مضمون",
-    "ex": "I read an interesting article about sleep.",
-    "photo": "person on a train reading a magazine spread with a large photo"
-   }
-  ],
-  "implied": "\"I read an article that said ...\" is a very common way to bring a topic into a chat. It also shows that the idea is not your own.",
-  "colls": [
-   "read an article",
-   "write an article",
-   "an article about",
-   "a newspaper article",
-   "an online article"
-  ],
-  "pattern": "an article ABOUT/ON something",
-  "trap": "\"I read in one article\" → \"I read in an article\". Use \"a/an\", not \"one\", when the number does not matter.",
-  "ask": "Tell me about an article you read recently.",
-  "syn": [
-   {
-    "w": "essay",
-    "diff": "a piece written for school or university"
-   },
-   {
-    "w": "column",
-    "diff": "a regular piece by the same writer"
-   }
-  ],
-  "opp": [],
   "link": ""
  },
  {
@@ -1467,8 +1457,8 @@
   "link": ""
  },
  {
-  "id": "lf-news-politics-where-did-you-read-that",
-  "word": "Where did you read that?",
+  "id": "lf-news-politics-is-that-actually-true",
+  "word": "Is that actually true?",
   "level": "B1",
   "register": "neutral",
   "tone": "neutral",
@@ -1476,21 +1466,21 @@
    {
     "pos": "phrase",
     "kind": "literal",
-    "gloss": "ask for the source",
-    "def": "You ask where some information comes from.",
-    "ur": "یہ آپ نے کہاں پڑھا؟",
-    "ex": "\"Apparently they're closing the airport.\" \"Really? Where did you read that?\""
+    "gloss": "doubt a piece of news",
+    "def": "You ask whether a story is real, because it sounds strange.",
+    "ur": "کیا یہ واقعی سچ ہے؟",
+    "ex": "\"They're closing the airport for a year.\" \"Is that actually true? I haven't seen it anywhere.\""
    }
   ],
-  "implied": "With a curious voice it is interest; with a flat voice it means \"I don't believe you\".",
+  "implied": "With a curious voice it is interest; with a flat voice it means \"I don't believe you\". \"Actually\" makes the doubt softer.",
   "colls": [
-   "Is that true?",
-   "Who told you that?",
    "Are you sure about that?",
-   "I saw it online."
+   "Who told you that?",
+   "That doesn't sound right.",
+   "Let me look it up."
   ],
-  "pattern": "Where did you + base verb + that?",
-  "trap": "\"From where you read it?\" → \"Where did you read that?\"",
+  "pattern": "Is that + actually + true?",
+  "trap": "\"Is it a true?\" → \"Is that true?\" \"True\" is an adjective, so there is no \"a\".",
   "ask": "A friend shares a strange story. Question it politely.",
   "syn": [],
   "opp": [],

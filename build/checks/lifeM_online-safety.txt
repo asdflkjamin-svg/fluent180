@@ -1,0 +1,341 @@
+# scammer | /ˈskæm.ə/ | SKAM-uh | B1 | informal | negative
+= noun | L | person who cheats people for money | Someone who tricks people to get their money or information. | دھوکے باز، جعل ساز | The scammer said he was from my bank. | man in shadow talking on a phone beside several other phones
+i Everybody meets them now, so saying "It was a scammer" needs no explanation and brings no shame.
+c a phone scammer; an online scammer; report a scammer; the scammer pretended to be
+p a scammer WHO + verb
+t "Fraudia" and "420" mean nothing abroad → "a scammer" or "a con man".
+a What would you say to keep a scammer from getting your details?
+s fraudster = the word used in news and by the police
+
+# phishing | /ˈfɪʃ.ɪŋ/ | FISH-ing | B2 | technical | negative
+= noun | L | fake messages that steal details | Sending false emails or messages to make people give their passwords or card numbers. | جعلی پیغامات سے معلومات چرانا | It looked like a real bank email, but it was phishing. | fishing hook hanging in front of a laptop with a card on it
+i Companies teach staff this word. In ordinary talk people say "a dodgy email" or "a scam email".
+c a phishing email; a phishing attack; report phishing; fall for a phishing scam
+p uncountable; phishing + noun
+t It sounds exactly like "fishing". Do not write "fishing email".
+a What signs show that an email is phishing?
+h The criminal throws out a message like a hook and waits for someone to bite.
+
+# spam | /spæm/ | SPAM | B1
+= noun | L | messages nobody asked for | Advertising emails or messages sent to a lot of people. | فضول اشتہاری پیغامات | I get fifty spam emails a day. | metal letterbox overflowing with colourful leaflets and envelopes
+= verb | L | send too many messages | To send someone lots of messages they do not want. | بے شمار پیغامات بھیجنا | Stop spamming the group with good-morning pictures! | hand pressing a phone again and again at breakfast
+i "Sorry for the spam" is a friendly apology when you send ten messages in a row.
+c spam emails; a spam folder; mark as spam; stop spamming me
+p uncountable: "a lot of spam"
+t "Check your spams" → "Check your spam folder". No plural.
+a How much spam do you get, and what is it about?
+
+# junk folder | /ˈdʒʌŋk ˌfəʊl.də/ | JUNK fohl-duh | B1
+= noun | L | place where unwanted emails go | The part of an email account where unwanted messages are put. | فضول ای میلز کا فولڈر | The job offer was sitting in my junk folder. | overfull wastepaper basket next to a desk with one good letter
+i "Have you checked your junk folder?" is the first thing people say when an email has not arrived.
+c check your junk folder; go into the junk folder; end up in the junk folder
+p IN the junk folder; go INTO junk
+t "Junk" is rubbish; "junk food" is burgers and crisps. Neither is "junky", which describes a drug user.
+a Has something important ever gone into your junk folder?
+s spam folder = the same place with another name
+
+# hacker | /ˈhæk.ə/ | HAK-uh | B1 | neutral | negative
+= noun | L | person who breaks into computers | Someone who gets into computers or accounts without permission. | ہیکر | Hackers got into the hospital's computers. | person in a hooded top typing in a dark room
+i Not always a criminal: companies pay "ethical hackers" to find weak points before thieves do.
+c a computer hacker; hackers got into; protect against hackers; an ethical hacker
+p a hacker WHO + verb
+t "Hacker made my ID hack" → "Someone hacked my account". You need no "make".
+a What would a hacker find on your phone?
+
+# money mule | /ˈmʌn.i ˌmjuːl/ | MUN-ee myool | C1 | neutral | negative
+= noun | F | person whose account moves stolen money | Someone who lets criminals move stolen money through their bank account. | چوری کا پیسہ اپنے اکاؤنٹ سے گزارنے والا | He became a money mule without knowing it. | young student holding a bank card while a stranger whispers to him
+i Criminals look for foreign students: "Easy money, just use your account." It is a crime even if you did not understand.
+c become a money mule; act as a money mule; recruit money mules
+p a money mule FOR + criminals
+t "I only gave him my account for some days" is no defence. Never lend your account, even to someone from home.
+a A new friend offers you £200 to use your account for a day. What do you say?
+h A mule is an animal that carries heavy loads for others.
+
+# con | /kɒn/ | KON | B2 | informal | negative
+= verb | L | trick for money | To make someone believe a lie so that you get their money. | جھانسہ دینا، ٹھگنا | They conned my uncle out of his savings. | smooth man in a suit shaking hands with a trusting old man
+= noun | L | dishonest trick | A trick to get money. | ٹھگی، دھوکہ | "Free" holidays are usually a con. | man moving three cups quickly on a street table
+= noun | L | disadvantage (pros and cons) | A bad point of something. | نقصان، خامی | Let's go through the pros and cons. | old set of scales with stones on both sides
+i It puts the blame on the trickster, so "You were conned" is kinder than "You were stupid".
+c con someone out of money; a con man; it's a con; pros and cons
+p con somebody OUT OF + money; con somebody INTO + verb-ing
+t "He did 420 with me" → "He conned me".
+a What are the pros and cons of buying things online?
+l One con of trusting everybody is that somebody will con you.
+
+# fall for | /ˈfɔːl ˌfɔː/ | FORL for | B2 | informal
+= verb | F | be tricked by | To believe a lie or a trick. | جھانسے میں آ جانا | I can't believe I fell for that message! | embarrassed woman covering her face beside an open laptop
+= verb | F | start to love | To begin to love someone. | دل دے بیٹھنا | He fell for her the day they met. | young man staring happily at a woman across a library
+i "I fell for it" is a brave, light way to admit a mistake. "Nice try, I'm not falling for that" is the friendly reply to a joke.
+c fall for it; fall for a scam; fall for a trick; fall for someone
+p fall FOR + noun (no passive)
+t "I came in his talks" → "I fell for it".
+a What trick or joke have you fallen for?
+l She fell for his story first, and then she fell for him.
+
+# pretend | /prɪˈtend/ | pri-TEND | B1
+= verb | L | act as if something is true | To behave as if something is true when it is not. | ظاہر کرنا، بہانہ کرنا | The caller pretended to be a police officer. | child wearing a bedsheet cape and standing like a hero
+i Of children it is sweet; of an adult caller it is a crime. "Stop pretending" can sound quite sharp.
+c pretend to be; pretend that; pretend not to notice; just pretending
+p pretend TO + verb; pretend (that) + clause
+t "He was doing acting of sleeping" → "He was pretending to be asleep".
+a When is it kind to pretend? Give an example.
+
+# impersonate | /ɪmˈpɜː.sən.eɪt/ | im-PUR-suh-nayt | C1 | formal
+= verb | L | pretend to be a certain person | To copy someone's voice, look or identity to trick or amuse people. | کسی اور کا روپ دھارنا | Criminals impersonate bank staff to win your trust. | man putting on a false moustache and a uniform cap
+i A formal word for police warnings. For a funny copy of a famous person, people say "do an impression of".
+c impersonate a police officer; impersonate a bank; impersonate someone online
+p impersonate + person
+t "He made himself police" → "He pretended to be a policeman" or, formally, "He impersonated a police officer".
+a How could a bank prove to you that the caller is not impersonating its staff?
+
+# personal details | /ˌpɜː.sən.əl ˈdiː.teɪlz/ | pur-suh-nul DEE-taylz | B1
+= noun | L | facts such as name, address and birthday | Private facts about you, such as your address and date of birth. | ذاتی معلومات | Never give your personal details to somebody who rings you. | hand covering an identity card held close to the chest
+i If you ring the bank, giving them is normal. If "the bank" rings you, it is a warning sign.
+c give your personal details; keep your personal details safe; ask for personal details; update your personal details
+p plural: "my details ARE ..."
+t "Give me your particulars" and "bio-data" are old-fashioned → "your details" or "your personal details".
+a Which personal details would you never post online?
+
+# leak | /liːk/ | LEEK | B2
+= verb | F | let secret information out | To make secret information public. | راز افشا کرنا، معلومات لیک ہونا | Millions of email addresses were leaked last year. | papers with blank pages flying out of an open drawer
+= noun | F | secret information made public | An occasion when private information gets out. | معلومات کا افشا ہونا | The company only told us about the leak a month later. | three worried office workers standing round one computer
+i "Leaked" often hides who did it. Was it an accident or somebody on the inside? Ask.
+c a data leak; leak a video; leaked photos; leak to the press
+p leak something TO + person/newspaper
+t "Paper out ho gaya" → "The exam paper was leaked".
+a A company leaks your details. What should it do for you?
+
+# data breach | /ˈdeɪ.tə ˌbriːtʃ/ | DAY-tuh breech | C1 | technical | negative
+= noun | L | private data getting out | An event in which private information is stolen or seen by the wrong people. | ڈیٹا کی چوری | After the data breach, they told us to change our passwords. | open metal safe with papers scattered on the floor
+i It comes in careful company emails: "We take your privacy seriously" usually means something has already gone wrong.
+c a serious data breach; suffer a data breach; report a data breach; after the data breach
+p a data breach AT + company
+t "Breach" (BREECH) rhymes with "teach". It is not "bridge" or "branch".
+a What would you do first after an email about a data breach?
+
+# too good to be true | /tuː ˌɡʊd tə bi ˈtruː/ | too GUUD tuh bee TROO | B1
+= adjective | F | so good that it must be false | So attractive that you should not believe it. | اتنا اچھا کہ یقین نہ آئے | A new phone for ten pounds? That's too good to be true. | sparkling gift box held out by a hand from a dark doorway
+i It is the golden rule against scams: "If it looks too good to be true, it probably is."
+c sound too good to be true; look too good to be true; seem too good to be true
+p sound/look/seem too good to be true
+t "It is very good to be true" → "TOO good to be true". "Too" here means more than possible.
+a What offer have you seen that was too good to be true?
+
+# legitimate | /ləˈdʒɪt.ə.mət/ | luh-JIT-uh-mut | C1
+= adjective | L | real and allowed by law | Honest, legal and really what it says it is. | جائز، قانونی، اصلی | How do I know this is a legitimate company? | shop owner proudly standing in a bright tidy shop doorway
+= adjective | F | fair and reasonable | Reasonable and with a good cause behind it. | معقول، جائز | That's a legitimate question. | student raising a hand while a teacher nods
+i Asking "Is this legitimate?" doubts the company, not the person. Friends shorten it to "legit".
+c a legitimate business; a legitimate website; a legitimate reason; perfectly legitimate
+p a legitimate + noun
+t "Is it a genuine-type company?" → "Is it a legitimate company?" The stress is on JIT.
+a How do you check that an online shop is legitimate?
+s genuine = real, not a copy, used for goods and feelings
+l A legitimate business will always answer a legitimate question.
+
+# wary | /ˈweə.ri/ | WAIR-ee | B2
+= adjective | L | careful because there may be danger | Not trusting something completely. | محتاط، چوکنا | Be wary of anybody who asks you to hurry. | cat looking carefully at a big dog from behind a chair
+i Calmer than "afraid". A wary person has learned from experience.
+c be wary of; keep a wary eye on; a wary look; wary of strangers
+p be wary OF + noun/verb-ing
+t "Weary" (WEER-ee) means very tired. "I'm weary of scams" says you are tired of them.
+a What are you wary of when you buy something second-hand?
+
+# on your guard | /ɒn jɔː ˈɡɑːd/ | on yor GARD | B2
+= adjective | F | ready for a trick | Watching carefully because someone may try to trick or hurt you. | ہوشیار، چوکس | Be on your guard when somebody asks for a favour in a hurry. | alert guard dog sitting upright beside a garden gate
+i A little formal, used by banks and the police. A friend would say "Just be careful".
+c be on your guard; stay on your guard; put someone on their guard; catch someone off guard
+p on your guard AGAINST + thing
+t "Be alert from him" → "Be on your guard against him" or "Watch out for him".
+a When are you most on your guard?
+o off guard
+
+# gullible | /ˈɡʌl.ə.bəl/ | GUL-uh-bul | B2 | neutral | negative
+= adjective | L | too ready to believe | Easy to trick because you believe everything. | بھولا بھالا، جلد یقین کرنے والا | I was so gullible, I sent him the money at once. | wide-eyed man handing coins to a grinning stranger
+i Fine about yourself, unkind about a victim. The oldest joke is "Did you know the word 'gullible' isn't in the dictionary?"
+c a gullible tourist; so gullible; gullible enough to believe
+p gullible enough TO + verb
+t "He is very simple" → "He's a bit gullible" or "too trusting". "Simple" can sound like "stupid".
+a Are you gullible or suspicious? Tell a story that shows it.
+s naive = having little experience of life, a wider word
+
+# cautious | /ˈkɔː.ʃəs/ | KOR-shuss | B2
+= adjective | L | careful to avoid danger | Taking care not to take risks. | محتاط | I'm cautious about paying on websites I don't know. | hiker testing an icy path with one foot and a stick
+i A respectful word: a cautious person thinks first. "Overcautious" is the criticism.
+c cautious about; a cautious driver; cautious optimism; overly cautious
+p cautious ABOUT + noun/verb-ing
+t "Be conscious of scams" means know about them; "be cautious" means take care. The two are often confused.
+a Are you more cautious online or in the street?
+
+# secure | /sɪˈkjʊə/ | si-KYOOR | B2
+= adjective | F | protected against attack | (of a website or account) protected so that others cannot get in. | محفوظ | Only pay if the site is secure. | small brass padlock resting on a laptop keyboard
+= adjective | F | feeling safe and confident | Feeling sure about your life or yourself. | مطمئن، پُراعتماد | Children need to feel secure at home. | child asleep in a father's arms under a soft blanket
+i A "secure" site only means that nobody can read what you send. The owner may still be a thief.
+c a secure website; keep your account secure; a secure password; feel secure
+p secure AGAINST + attack
+t "My account is safe from hackers" is fine too: "safe" is the everyday word, "secure" the technical one.
+a How do you keep your accounts secure?
+o insecure
+
+# cookies | /ˈkʊk.iz/ | KUUK-eez | B1
+= noun | L | sweet flat biscuits (American) | Small flat sweet cakes; British people say "biscuits" for most kinds. | میٹھے بسکٹ | She baked chocolate cookies for the class. | plate of warm round chocolate chip biscuits beside milk
+= noun | F | files that remember your visit | Small files that a website saves so that it remembers you. | ویب سائٹ کی یادداشتی فائلیں | I always reject the cookies. | hand waving away a plate of biscuits near a laptop
+i Every website asks, and most people press "Accept" without reading. Saying "I reject them all" shows that you care about privacy.
+c accept cookies; reject cookies; clear your cookies; bake cookies
+p accept/reject + (all) cookies
+t The "oo" is short as in "book": KUUK-eez, not "KOO-keez".
+a Do you accept cookies on websites? Why or why not?
+l I accept cookies from my neighbour and reject them from websites.
+
+# track | /træk/ | TRAK | B2
+= verb | F | follow what someone does online | To collect information about where you go and what you do. | نگرانی کرنا، نقل و حرکت پر نظر رکھنا | That app tracks you even when it's closed. | footprints in wet sand leading to a phone
+i "They're tracking us" is said half as a joke when an advert appears for something you only spoke about.
+c track your location; track your activity; stop apps tracking you; track users
+p track + person/location
+t "It is catching my location" → "It's tracking my location".
+a Do you mind being tracked if the app is free?
+
+# privacy settings | /ˈprɪv.ə.si ˌset.ɪŋz/ | PRIV-uh-see set-ingz | B1
+= noun | L | choices about who sees your things | The choices in an app that decide who can see your information. | پرائیویسی کی ترتیبات | Check your privacy settings before you post family photos. | person drawing a curtain across a bright window
+i A friend who asks "Are your privacy settings on?" is being kind, not nosy.
+c check your privacy settings; change your privacy settings; strict privacy settings
+p IN your privacy settings
+t British "PRIV-uh-see", American "PRY-vuh-see". Both are correct.
+a Who can see your posts and photos? Who should?
+
+# parental controls | /pəˌren.təl kənˈtrəʊlz/ | puh-ren-tul kun-TROHLZ | B2
+= noun | L | limits set for children | Settings that stop children seeing or buying certain things. | والدین کے کنٹرول | We put parental controls on her tablet. | mother and small child looking at a tablet together on a sofa
+i Parents argue about them in a friendly way: some say "trust your child", others say "lock everything".
+c set up parental controls; turn on parental controls; get round parental controls
+p parental controls ON + device
+t "Parents" is PAIR-unts, but "parental" is puh-REN-tul.
+a At what age should parental controls be removed?
+
+# cyberbullying | /ˈsaɪ.bəˌbʊl.i.ɪŋ/ | SY-buh-buul-ee-ing | B2 | neutral | negative
+= noun | L | being cruel to someone online | Hurting or frightening a person again and again by messages or posts. | آن لائن ہراسانی | The school takes cyberbullying very seriously. | sad teenager sitting on a bed beside a glowing phone
+i A word that schools and police act on. Using it says "This is serious", not "They were teasing".
+c a victim of cyberbullying; report cyberbullying; stop cyberbullying
+p uncountable; the person is a cyberbully; the verb is "cyberbully somebody"
+t "They are ragging her on net" → "She's being bullied online". "Ragging" is not understood abroad.
+a What should a teenager do about cyberbullying?
+
+# anonymous | /əˈnɒn.ɪ.məs/ | uh-NON-i-muss | B2
+= adjective | L | with no name given | Not giving a name, or having a name that is not known. | گمنام | The cruel message came from an anonymous account. | person with a plain white mask sitting at a computer
+i It can protect the weak, who report a crime safely, or hide a coward who writes cruel things.
+c an anonymous message; stay anonymous; an anonymous account; an anonymous gift
+p remain/stay anonymous; an anonymous + noun
+t "Unknown person's ID" → "an anonymous account". Stress the second part: uh-NON-i-muss.
+a Should people be allowed to post anonymously? Why?
+
+# harass | /ˈhær.əs/ | HA-russ | B2 | neutral | negative
+= verb | L | keep upsetting or frightening someone | To annoy or frighten someone again and again. | ہراساں کرنا، تنگ کرنا | He kept messaging her after she said no; that's harassing someone. | woman walking quickly while a man follows close behind
+i A strong word with legal force. For a brother who keeps asking for sweets, use "pester".
+c harass someone online; sexual harassment; feel harassed; stop harassing me
+p harass + person; be harassed BY
+t "He is teasing girls" is far too light abroad → "He's harassing women". "Eve-teasing" is only South Asian English.
+a What is the difference between annoying someone and harassing them?
+
+# blackmail | /ˈblæk.meɪl/ | BLAK-mayl | B2 | neutral | negative
+= noun | L | demanding money to keep a secret | The crime of saying you will tell a secret unless someone pays you. | بلیک میلنگ | Asking for money to delete a photo is blackmail. | dark gloved hand holding an envelope of photographs
+= verb | F | make someone feel guilty to get your way | To use someone's feelings to control them (emotionally). | جذباتی دباؤ ڈالنا | Don't blackmail me with those big sad eyes! | small dog with huge sad eyes looking at a sandwich
+i "Emotional blackmail" is often said half jokingly about mothers and children, but it can describe real control.
+c emotional blackmail; blackmail someone into; pay a blackmailer; that's blackmail
+p blackmail somebody INTO + verb-ing
+t "He did blackmailing to me" → "He blackmailed me".
+a A friend is being blackmailed online. What advice would you give?
+l The thief used real blackmail; my grandmother uses the emotional kind.
+
+# antivirus software | /ˈæn.ti.vaɪ.rəs ˌsɒft.weə/ | AN-tee-vy-russ soft-wair | B2 | technical
+= noun | L | program that protects a computer | A program that finds and removes harmful programs. | اینٹی وائرس پروگرام | My antivirus software stopped the download. | laptop standing behind a small metal shield on a desk
+i Pop-up boxes that shout "You have 5 viruses!" are usually the scam itself, not your software.
+c install antivirus software; run antivirus software; up-to-date antivirus software
+p uncountable: "some antivirus software"
+t "Softwares" is wrong → "programs" or "pieces of software".
+a How do you protect your computer? Is it enough?
+
+# warn | /wɔːn/ | WORN | B1
+= verb | L | tell about a danger | To tell someone that something bad may happen. | خبردار کرنا | I warned my parents about fake bank calls. | man holding out an arm to stop a friend near a wet floor
+i "I'm warning you" is a threat. "Just to warn you" or "Just a warning" is friendly.
+c warn someone about; warn someone not to; just to warn you; a warning sign
+p warn somebody ABOUT/OF + thing; warn somebody NOT TO + verb
+t "I warned him to not go" → "I warned him not to go". It sounds like "worn", not "barn".
+a Who in your family should you warn about scams, and what will you say?
+
+# Is this email genuine? | | | B1
+= phrase | L | ask if a message is real | You ask someone whether an email is really from the company it names. | کیا یہ ای میل اصلی ہے؟ | "Is this email genuine?" "No, look at the address. That's not the bank."
+i Always worth asking, and nobody will laugh. Ring the company on the number on your card, not the one in the email.
+c Does this look right to you?; It looks a bit dodgy.; Have you had one of these?
+p Is this + noun + adjective?
+t "Is this mail original?" → "Is this email genuine?" or "Is it real?"
+a Show a friend a strange message and say what worries you about it.
+
+# I think I've been scammed. | | | B1
+= phrase | L | report that you were cheated | You tell your bank or a friend that someone has tricked you. | میرے خیال میں میرے ساتھ دھوکہ ہوا ہے | "I think I've been scammed." "OK, don't worry. When did you make the payment?"
+i Say it fast and without shame: the first hour matters most. Banks hear it hundreds of times a day.
+c I've sent money to the wrong person.; Can you stop the payment?; I'd like to report a fraud.
+p I think + I've been + past participle
+t "Fraud has happened with me" → "I've been scammed".
+a Ring your bank after a scam. Explain what happened, in order.
+
+# Someone's got into my account. | | | B1
+= phrase | L | say your account was broken into | You tell people that another person is using your account. | کوئی میرے اکاؤنٹ میں گھس گیا ہے | "Someone's got into my account. If I ask you for money, it's not me!" "Thanks for the warning."
+i Tell your friends at once by another route, because the thief will ask them for money in your name.
+c My account's been hacked.; That message wasn't from me.; I'm changing my password now.
+p someone has got INTO + noun
+t "My ID is hacked by someone" → "My account's been hacked".
+a Your account sends strange messages. What do you tell your friends?
+
+# Can you freeze my card, please? | | | B1
+= phrase | F | ask the bank to stop a card | You ask your bank to stop a card from working. | میرا کارڈ بند کر دیں، پلیز | "Can you freeze my card, please? I've lost my purse." "I've done that now. Any payments you don't recognise?"
+i "Freeze" means stop for now; "cancel" means end for ever and send a new one. Ask which you need.
+c I've lost my card.; I don't recognise this payment.; Can you send me a new one?
+p freeze/block/cancel + card
+t "Close my card" → "Freeze my card" or "Cancel my card".
+a You cannot find your card. Ring the bank and answer three questions.
+
+# I'll ring the bank back myself. | | | B1
+= phrase | L | end a doubtful call safely | You tell a caller that you will call the bank on its real number. | میں خود بینک کو فون کر لوں گا | "I need your code now, sir." "No, thanks. I'll ring the bank back myself."
+i Real staff will say "That's fine". A scammer will get angry or try to rush you, and that tells you everything.
+c I don't give details over the phone.; What's your name and department?; I'm going to hang up now.
+p I'll + verb + back + myself
+t "I will do back call" → "I'll ring back" or "I'll call you back".
+a A caller says your account is in danger. Say no three times, politely.
+
+# How did you get my number? | | | B1
+= phrase | L | question a stranger who contacts you | You ask an unknown caller where they found your phone number. | آپ کو میرا نمبر کہاں سے ملا؟ | "How did you get my number?" "You filled in a form online." "Please take it off your list."
+i A cool, firm question. To a friend's friend it can sound cold, so add a smile: "Oh, how did you get my number?"
+c Who gave you my number?; Please don't call again.; Take me off your list, please.
+p How did you + verb?
+t "From where you got my number?" → "Where did you get my number?"
+a An unknown company keeps calling you. End it politely but for good.
+
+# Whatever you do, don't click on it. | | | B1
+= phrase | L | warn someone strongly | You tell someone very strongly not to open a link. | کچھ بھی ہو، اس پر کلک مت کرنا | "I've got a text about a parcel." "Whatever you do, don't click on it. Just delete it."
+i "Whatever you do" makes the warning strong without shouting. It shows that you care.
+c Just ignore it.; Don't open it.; Delete it straight away.
+p Whatever you do, don't + verb
+t "Don't click at it" → "Don't click ON it".
+a Give a friend three strong warnings about life online.
+
+# Something doesn't feel right. | | | B1
+= phrase | F | express doubt | You say that you have a bad feeling although you have no proof. | کچھ گڑبڑ لگ رہی ہے | "He says he loves me, but he's never turned on his camera." "Hmm. Something doesn't feel right."
+i A gentle way to warn a friend without calling anyone a liar. Trusting the feeling is good sense.
+c That sounds a bit odd.; I've got a bad feeling about this.; It doesn't add up.
+p something doesn't + feel/sound/look + right
+t "I am feeling something wrong" → "Something doesn't feel right".
+a Describe a time when something did not feel right. Were you correct?
+
+# Don't let them rush you. | | | B1
+= phrase | L | advise someone to take time | You tell someone not to decide quickly because of pressure. | ان کے دباؤ میں جلدی نہ کرنا | "They say the offer ends in ten minutes." "Don't let them rush you. A real company will wait."
+i Good advice for sellers, landlords and callers alike. Hurry is the scammer's favourite tool.
+c Take your time.; Sleep on it.; Let me think about it.
+p let + person + bare verb
+t "Don't let them to rush you" → "Don't let them rush you". No "to" after "let".
+a Somebody is pushing you to sign today. What do you say?
+
+# I've got nothing to hide, but ... | | | B2
+= phrase | L | defend your privacy | You say you have done nothing wrong but still want your life to be private. | میرے پاس چھپانے کو کچھ نہیں، مگر | "I've got nothing to hide, but I still don't want an app reading my messages." "Exactly."
+i The usual start to a privacy discussion. It answers the common claim that only guilty people want privacy.
+c It's the principle.; It's none of their business.; I like my privacy.
+p have got nothing TO + verb
+t "I have not anything to hide" → "I've got nothing to hide" or "I haven't got anything to hide".
+a Do people with nothing to hide still need privacy? Give your opinion.

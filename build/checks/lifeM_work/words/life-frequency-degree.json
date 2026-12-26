@@ -1,0 +1,1448 @@
+[
+ {
+  "id": "lf-frequency-degree-always",
+  "word": "always",
+  "ipa": "/ˈɔːl.weɪz/",
+  "say": "ORL-wayz",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "every time",
+    "def": "Every time, or at all times.",
+    "ur": "ہمیشہ",
+    "ex": "I always lock the door twice.",
+    "photo": "man checking a front door handle for the second time"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "too often (always + -ing)",
+    "def": "Again and again, in a way that annoys you.",
+    "ur": "ہر وقت، بار بار",
+    "ex": "He's always borrowing my charger!",
+    "photo": "annoyed woman holding an empty cable while a man hides a phone"
+   }
+  ],
+  "implied": "\"I always do it\" is a fact; \"You're always doing it!\" is a complaint. The -ing form changes the feeling.",
+  "colls": [
+   "always late",
+   "almost always",
+   "always wanted to",
+   "as always"
+  ],
+  "pattern": "before the main verb, after \"be\": I always go; he is always late",
+  "trap": "\"Always I drink tea\" → \"I always drink tea\".",
+  "ask": "What do you always do before you leave home? What is your family always doing that annoys you?",
+  "syn": [],
+  "opp": [
+   "never"
+  ],
+  "link": "I always pay for lunch because he's always forgetting his wallet."
+ },
+ {
+  "id": "lf-frequency-degree-hardly-ever",
+  "word": "hardly ever",
+  "ipa": "/ˌhɑːd.li ˈev.ə/",
+  "say": "hard-lee EV-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "almost never",
+    "def": "Very rarely; almost never.",
+    "ur": "شاید ہی کبھی",
+    "ex": "We hardly ever eat out.",
+    "photo": "dusty restaurant menu lying forgotten under fruit in a kitchen"
+   }
+  ],
+  "implied": "The natural spoken choice. \"Seldom\" means the same but sounds like a book.",
+  "colls": [
+   "hardly ever go",
+   "hardly ever see him",
+   "hardly ever late",
+   "hardly ever happens"
+  ],
+  "pattern": "before the main verb; no \"not\": it is already negative",
+  "trap": "\"I don't hardly ever go\" → \"I hardly ever go\". And \"hardly\" is not \"hard\": \"I work hardly\" means almost not at all.",
+  "ask": "What do you hardly ever do, though you would like to?",
+  "syn": [
+   {
+    "w": "rarely",
+    "diff": "the same, a little more formal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-rarely",
+  "word": "rarely",
+  "ipa": "/ˈreə.li/",
+  "say": "RAIR-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "not often",
+    "def": "Not happening very often.",
+    "ur": "شاذ و نادر",
+    "ex": "It rarely snows here.",
+    "photo": "child amazed by a thin layer of snow on a palm tree"
+   }
+  ],
+  "implied": "Calm and slightly formal, good for writing and exams. In chat, \"not very often\" or \"hardly ever\" is more usual.",
+  "colls": [
+   "very rarely",
+   "rarely see",
+   "rarely if ever",
+   "only rarely"
+  ],
+  "pattern": "before the main verb, after \"be\"",
+  "trap": "\"Rarely I go there\" → \"I rarely go there\".",
+  "ask": "Name something that rarely happens in your town.",
+  "syn": [],
+  "opp": [
+   "often"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-every-now-and-then",
+  "word": "every now and then",
+  "ipa": "/ˌev.ri ˌnaʊ ən ˈðen/",
+  "say": "ev-ree now un THEN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "sometimes, but not regularly",
+    "def": "Sometimes, with no fixed pattern.",
+    "ur": "کبھی کبھار",
+    "ex": "Every now and then I ring my old teacher.",
+    "photo": "man smiling into a telephone beside an old school photo"
+   }
+  ],
+  "implied": "Relaxed and warm: it suggests a small pleasure, not a habit or a duty.",
+  "colls": [
+   "every now and then",
+   "every now and again",
+   "now and then"
+  ],
+  "pattern": "at the start or the end of the sentence",
+  "trap": "\"Some times\" in two words means \"a few occasions\". For the adverb write \"sometimes\".",
+  "ask": "What do you treat yourself to every now and then?",
+  "syn": [
+   {
+    "w": "once in a while",
+    "diff": "the same"
+   },
+   {
+    "w": "from time to time",
+    "diff": "the same, a bit more formal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-once-in-a-while",
+  "word": "once in a while",
+  "ipa": "/ˌwʌns ɪn ə ˈwaɪl/",
+  "say": "wunss in uh WYLE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "not often, but sometimes",
+    "def": "Occasionally.",
+    "ur": "کبھی کبھی",
+    "ex": "It's nice to have breakfast in bed once in a while.",
+    "photo": "breakfast tray with toast and tea on a white bed"
+   }
+  ],
+  "implied": "Often used to excuse a small pleasure: \"One cake once in a while won't hurt.\"",
+  "colls": [
+   "once in a while",
+   "every once in a while",
+   "just once in a while"
+  ],
+  "pattern": "usually at the end of the sentence",
+  "trap": "\"Once in a while\" does not mean \"once upon a time\", which starts a story for children.",
+  "ask": "What unhealthy thing do you enjoy once in a while?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-all-the-time",
+  "word": "all the time",
+  "ipa": "/ˌɔːl ðə ˈtaɪm/",
+  "say": "orl thuh TYME",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "very often or without stopping",
+    "def": "Very often, or continuously.",
+    "ur": "ہر وقت",
+    "ex": "They argue all the time, but they love each other.",
+    "photo": "old couple disagreeing over a map on a park bench"
+   }
+  ],
+  "implied": "It exaggerates. \"It happens all the time\" comforts a person who has made a common mistake.",
+  "colls": [
+   "happen all the time",
+   "all the time",
+   "use it all the time",
+   "get asked all the time"
+  ],
+  "pattern": "at the end of the sentence",
+  "trap": "\"He is every time busy\" → \"He's busy all the time\" or \"He's always busy\". \"Every time\" needs an event: \"every time I call\".",
+  "ask": "What do people ask you all the time?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-constantly",
+  "word": "constantly",
+  "ipa": "/ˈkɒn.stənt.li/",
+  "say": "KON-stunt-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "without stopping",
+    "def": "All the time, or again and again.",
+    "ur": "مسلسل، لگاتار",
+    "ex": "My phone's constantly buzzing.",
+    "photo": "phone shaking on a table while a woman covers her ears"
+   }
+  ],
+  "implied": "Stronger than \"always\" and usually a complaint. In writing it is neutral: \"constantly changing\".",
+  "colls": [
+   "constantly changing",
+   "constantly worry",
+   "constantly on the phone",
+   "constantly tired"
+  ],
+  "pattern": "be constantly + verb-ing",
+  "trap": "\"Continuously he is calling\" → \"He's constantly calling\" or \"He keeps calling\".",
+  "ask": "What in your life is constantly changing?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-as-a-rule",
+  "word": "as a rule",
+  "ipa": "/ˌæz ə ˈruːl/",
+  "say": "az uh ROOL",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "usually",
+    "def": "Normally; in most cases.",
+    "ur": "عام طور پر",
+    "ex": "As a rule, I don't answer calls after ten.",
+    "photo": "phone lying face down beside a bed and a dim lamp"
+   }
+  ],
+  "implied": "It sounds firm but polite, as if you had decided once. A good soft way to refuse: \"I don't lend money, as a rule.\"",
+  "colls": [
+   "as a rule",
+   "as a general rule",
+   "not, as a rule"
+  ],
+  "pattern": "at the start or the end, with a comma",
+  "trap": "It does not mean there is an official rule. \"By rule\" is wrong.",
+  "ask": "What do you not do, as a rule? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-quite",
+  "word": "quite",
+  "ipa": "/kwaɪt/",
+  "say": "KWYTE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "fairly, but not very (British)",
+    "def": "To some degree; more than a little but less than \"very\".",
+    "ur": "کافی حد تک، خاصا",
+    "ex": "The film was quite good, but I wouldn't see it again.",
+    "photo": "man tilting his hand from side to side with a half smile"
+   },
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "completely",
+    "def": "Completely, with strong words such as \"sure\" or \"right\".",
+    "ur": "بالکل",
+    "ex": "You're quite right, I'm sorry.",
+    "photo": "woman nodding firmly with a hand on her heart"
+   }
+  ],
+  "implied": "Danger: in Britain \"quite good\" is weak praise and can disappoint. In America it means \"very good\". Stress matters: \"QUITE good\" is weaker than \"quite GOOD\".",
+  "colls": [
+   "quite good",
+   "quite a lot",
+   "quite sure",
+   "not quite"
+  ],
+  "pattern": "quite + adjective; quite A + adjective + noun (quite a long way)",
+  "trap": "\"Quiet\" (KWY-ut) means silent. \"A quite big house\" → \"quite a big house\".",
+  "ask": "Name a film that was quite good and one that was really good. What is the difference?",
+  "syn": [],
+  "opp": [],
+  "link": "The test was quite hard, but you were quite right to try it."
+ },
+ {
+  "id": "lf-frequency-degree-pretty",
+  "word": "pretty",
+  "ipa": "/ˈprɪt.i/",
+  "say": "PRIT-ee",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "fairly or very",
+    "def": "To a fairly high degree; more than \"a bit\".",
+    "ur": "کافی، خاصا",
+    "ex": "It's pretty cold out there, take a coat.",
+    "photo": "person in a thick scarf breathing white mist outdoors"
+   }
+  ],
+  "implied": "The favourite spoken word for \"quite\" in both Britain and America. Too casual for an essay: write \"fairly\" or \"relatively\".",
+  "colls": [
+   "pretty good",
+   "pretty sure",
+   "pretty much",
+   "pretty expensive"
+  ],
+  "pattern": "pretty + adjective/adverb; pretty much = almost completely",
+  "trap": "It has nothing to do with beauty here: \"pretty ugly\" simply means \"quite ugly\".",
+  "ask": "What are you pretty good at?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-fairly",
+  "word": "fairly",
+  "ipa": "/ˈfeə.li/",
+  "say": "FAIR-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "to a medium degree",
+    "def": "More than a little, but less than very.",
+    "ur": "کسی حد تک، خاصا",
+    "ex": "The exam was fairly easy.",
+    "photo": "student leaving an exam hall with a relaxed shrug"
+   },
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in a just way",
+    "def": "In a way that treats people equally.",
+    "ur": "انصاف سے",
+    "ex": "Share it fairly, please.",
+    "photo": "mother cutting a cake into exactly equal pieces"
+   }
+  ],
+  "implied": "A careful, cool word. \"I'm fairly confident\" at work means \"Do not blame me if I'm wrong\".",
+  "colls": [
+   "fairly easy",
+   "fairly certain",
+   "fairly well",
+   "treat people fairly"
+  ],
+  "pattern": "fairly + adjective/adverb",
+  "trap": "\"Fairly\" is weaker than \"very\". \"I am fairly happy\" does not say you are delighted.",
+  "ask": "Describe your week with three \"fairly\" sentences.",
+  "syn": [],
+  "opp": [],
+  "link": "The money was shared fairly, so everybody was fairly happy."
+ },
+ {
+  "id": "lf-frequency-degree-slightly",
+  "word": "slightly",
+  "ipa": "/ˈslaɪt.li/",
+  "say": "SLYTE-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "a little",
+    "def": "To a small degree.",
+    "ur": "ذرا سا، تھوڑا سا",
+    "ex": "Could you move slightly to the left?",
+    "photo": "photographer waving a girl a little to one side"
+   }
+  ],
+  "implied": "The British use it to make complaints small: \"I'm slightly worried\" may mean very worried.",
+  "colls": [
+   "slightly different",
+   "slightly better",
+   "slightly late",
+   "move slightly"
+  ],
+  "pattern": "slightly + adjective/comparative; verb + slightly",
+  "trap": "\"Little bit slightly\" says it twice → \"slightly\" or \"a little bit\".",
+  "ask": "How is your life slightly different from last year?",
+  "syn": [],
+  "opp": [
+   "much",
+   "far"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-a-bit",
+  "word": "a bit",
+  "ipa": "/ə ˈbɪt/",
+  "say": "uh BIT",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "a little",
+    "def": "To a small degree, or for a short time.",
+    "ur": "تھوڑا سا",
+    "ex": "I'm a bit tired, can we sit down?",
+    "photo": "hiker resting on a rock and rubbing her knees"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small amount (a bit of)",
+    "def": "A small piece or amount.",
+    "ur": "تھوڑی سی مقدار",
+    "ex": "Would you like a bit of cake?",
+    "photo": "thin slice of chocolate cake on a small plate"
+   }
+  ],
+  "implied": "It softens anything negative: \"a bit expensive\" is really \"too expensive\". British people use it all day long.",
+  "colls": [
+   "a bit late",
+   "a bit of",
+   "a little bit",
+   "wait a bit"
+  ],
+  "pattern": "a bit + adjective; a bit OF + noun; a bit + too/comparative",
+  "trap": "\"A bit\" before a positive adjective is odd: \"a bit beautiful\" → \"quite beautiful\".",
+  "ask": "Complain politely about three things, using \"a bit\".",
+  "syn": [],
+  "opp": [],
+  "link": "I'm a bit hungry, so just a bit of rice, please."
+ },
+ {
+  "id": "lf-frequency-degree-extremely",
+  "word": "extremely",
+  "ipa": "/ɪkˈstriːm.li/",
+  "say": "ik-STREEM-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "very, very",
+    "def": "To a very high degree.",
+    "ur": "انتہائی، بے حد",
+    "ex": "Be careful, the plate is extremely hot.",
+    "photo": "cook with thick gloves carrying a steaming dish"
+   }
+  ],
+  "implied": "Serious and a little formal, so it is good in emails: \"I'd be extremely grateful.\" With friends use \"really\" or \"so\".",
+  "colls": [
+   "extremely careful",
+   "extremely rare",
+   "extremely grateful",
+   "extremely hot"
+  ],
+  "pattern": "extremely + ordinary adjective (not \"extremely freezing\")",
+  "trap": "With strong adjectives use \"absolutely\": \"extremely exhausted\" → \"absolutely exhausted\".",
+  "ask": "When were you extremely nervous? What did you do?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-completely",
+  "word": "completely",
+  "ipa": "/kəmˈpliːt.li/",
+  "say": "kum-PLEET-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in every way",
+    "def": "Totally; in every part.",
+    "ur": "مکمل طور پر، بالکل",
+    "ex": "I completely forgot about your birthday!",
+    "photo": "man slapping his forehead beside a kitchen calendar"
+   }
+  ],
+  "implied": "With \"forgot\" or \"wrong\" it is an open admission, so it makes an apology stronger.",
+  "colls": [
+   "completely different",
+   "completely forget",
+   "completely full",
+   "completely wrong"
+  ],
+  "pattern": "completely + adjective/verb",
+  "trap": "\"I fully forgot\" → \"I completely forgot\". \"I am fully agree\" → \"I completely agree\".",
+  "ask": "What did you completely forget to do recently?",
+  "syn": [],
+  "opp": [
+   "partly"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-far-too",
+  "word": "far too",
+  "ipa": "/ˌfɑː ˈtuː/",
+  "say": "far TOO",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "much more than is good",
+    "def": "Much more than is acceptable or possible.",
+    "ur": "حد سے بہت زیادہ",
+    "ex": "This suitcase is far too heavy.",
+    "photo": "man failing to lift a huge brown suitcase"
+   }
+  ],
+  "implied": "\"Too\" always signals a problem. In Pakistani English \"too good\" is praise; abroad, \"too\" means something is wrong.",
+  "colls": [
+   "far too expensive",
+   "far too much",
+   "far too many",
+   "far too young"
+  ],
+  "pattern": "far too + adjective; far too MUCH/MANY + noun",
+  "trap": "\"The food was too much delicious\" → \"The food was really delicious\".",
+  "ask": "What is far too expensive in your city?",
+  "syn": [
+   {
+    "w": "way too",
+    "diff": "the same, more informal"
+   },
+   {
+    "w": "much too",
+    "diff": "the same"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-almost",
+  "word": "almost",
+  "ipa": "/ˈɔːl.məʊst/",
+  "say": "ORL-mohst",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "nearly",
+    "def": "Not quite, but very close.",
+    "ur": "تقریباً، قریب قریب",
+    "ex": "Dinner's almost ready.",
+    "photo": "cook tasting soup from a wooden spoon over a steaming pot"
+   }
+  ],
+  "implied": "\"We're almost there!\" keeps children and tired friends going. It may still mean half an hour.",
+  "colls": [
+   "almost ready",
+   "almost there",
+   "almost always",
+   "almost everyone"
+  ],
+  "pattern": "almost + adjective/verb/all/every",
+  "trap": "\"Almost people like it\" → \"Almost ALL people like it\" or \"Most people like it\".",
+  "ask": "What have you almost finished?",
+  "syn": [
+   {
+    "w": "nearly",
+    "diff": "the same; British people say it more often"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-barely",
+  "word": "barely",
+  "ipa": "/ˈbeə.li/",
+  "say": "BAIR-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "only just",
+    "def": "Almost not; only just.",
+    "ur": "بمشکل",
+    "ex": "I could barely keep my eyes open.",
+    "photo": "exhausted student with drooping eyes over a book at night"
+   }
+  ],
+  "implied": "It shows struggle: \"I barely slept\" asks for sympathy more than \"I slept badly\".",
+  "colls": [
+   "barely enough",
+   "can barely hear",
+   "barely awake",
+   "barely know him"
+  ],
+  "pattern": "before the main verb; after \"can/could\"; no extra \"not\"",
+  "trap": "\"I couldn't barely hear\" → \"I could barely hear\".",
+  "ask": "What could you barely do when you were a beginner?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-just",
+  "word": "just",
+  "ipa": "/dʒʌst/",
+  "say": "JUST",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "a very short time ago",
+    "def": "Very recently.",
+    "ur": "ابھی ابھی",
+    "ex": "She's just left; you might catch her.",
+    "photo": "door closing behind a woman while a man runs up"
+   },
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "only",
+    "def": "Only; nothing more.",
+    "ur": "صرف، بس",
+    "ex": "It's just a scratch.",
+    "photo": "child showing a tiny red mark on his elbow"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "softening a request",
+    "def": "A word that makes a request sound small.",
+    "ur": "ذرا",
+    "ex": "Could you just hold this for a second?",
+    "photo": "woman passing a box to a man while finding her keys"
+   }
+  ],
+  "implied": "\"I just wanted to ask ...\" makes any question politer. Too many in one email make you sound unsure.",
+  "colls": [
+   "just arrived",
+   "just a minute",
+   "just in time",
+   "just looking"
+  ],
+  "pattern": "have just + past participle (US also: I just ate)",
+  "trap": "\"I am coming just now\" confuses people: say \"I'll be there in five minutes\".",
+  "ask": "What have you just done? What are you just about to do?",
+  "syn": [],
+  "opp": [],
+  "link": "I've just arrived, it's just me, and could I just borrow a chair?"
+ },
+ {
+  "id": "lf-frequency-degree-even",
+  "word": "even",
+  "ipa": "/ˈiː.vən/",
+  "say": "EE-vun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "surprisingly",
+    "def": "Used to show that something is surprising.",
+    "ur": "یہاں تک کہ، بھی",
+    "ex": "Even my grandad's got a smartphone.",
+    "photo": "old man laughing at a video on a phone"
+   },
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "more strongly (with comparatives)",
+    "def": "Used to make a comparison stronger.",
+    "ur": "اور بھی زیادہ",
+    "ex": "It's even hotter today.",
+    "photo": "man fanning himself beside a dog lying on cool tiles"
+   }
+  ],
+  "implied": "It shows your feeling: \"He didn't even say hello\" is hurt, \"He didn't say hello\" is only a report.",
+  "colls": [
+   "even better",
+   "not even",
+   "even if",
+   "even though"
+  ],
+  "pattern": "just before the surprising word: even MY GRANDAD; not even",
+  "trap": "\"Even I don't know\" about yourself sounds as if you should know everything → \"I don't know either\".",
+  "ask": "What can even a child do in your family that you cannot?",
+  "syn": [],
+  "opp": [],
+  "link": "It was so hot that even the camel sat down, and tomorrow will be even hotter."
+ },
+ {
+  "id": "lf-frequency-degree-still",
+  "word": "still",
+  "ipa": "/stɪl/",
+  "say": "STIL",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "continuing until now",
+    "def": "Continuing to happen or be true.",
+    "ur": "اب تک، ابھی بھی",
+    "ex": "Are you still working? It's nine o'clock!",
+    "photo": "man alone at a lit desk in a dark office"
+   },
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in spite of that",
+    "def": "Even so; but.",
+    "ur": "پھر بھی",
+    "ex": "It rained all day, but we still had fun.",
+    "photo": "laughing family in raincoats eating sandwiches under a tree"
+   }
+  ],
+  "implied": "\"Are you STILL here?\" with stress can sound like \"Please go\".",
+  "colls": [
+   "still waiting",
+   "still here",
+   "still don't know",
+   "but still"
+  ],
+  "pattern": "before the main verb, after \"be\"; before \"don't\": I still don't know",
+  "trap": "\"I am still not received\" → \"I still haven't received it\".",
+  "ask": "What are you still learning? What do you still not understand?",
+  "syn": [],
+  "opp": [],
+  "link": "I still have his old coat, and I still miss him."
+ },
+ {
+  "id": "lf-frequency-degree-yet",
+  "word": "yet",
+  "ipa": "/jet/",
+  "say": "YET",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "until now (questions and negatives)",
+    "def": "Up to this time, in questions and negatives.",
+    "ur": "ابھی تک",
+    "ex": "Has the post come yet?",
+    "photo": "dog waiting by a letterbox in a hallway"
+   }
+  ],
+  "implied": "\"Not yet\" is a hopeful \"no\": it promises \"later\". \"I can't swim yet\" sounds much better than \"I can't swim\".",
+  "colls": [
+   "not yet",
+   "have you ... yet?",
+   "yet again",
+   "best yet"
+  ],
+  "pattern": "have + not/subject + past participle + yet (at the end)",
+  "trap": "\"I have done it yet\" → \"I've ALREADY done it\". \"I didn't eat yet\" is American; British: \"I haven't eaten yet\".",
+  "ask": "What have you not done yet this week?",
+  "syn": [
+   {
+    "w": "already",
+    "diff": "before now, in positive sentences"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-definitely",
+  "word": "definitely",
+  "ipa": "/ˈdef.ɪ.nət.li/",
+  "say": "DEF-i-nut-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "without any doubt",
+    "def": "Certainly; with no doubt.",
+    "ur": "یقیناً، ضرور",
+    "ex": "I'll definitely be there.",
+    "photo": "girl with thumbs up and a wide smile"
+   }
+  ],
+  "implied": "A promise in one word. If you say \"definitely\" and do not come, people remember. \"Probably\" is safer.",
+  "colls": [
+   "definitely not",
+   "definitely coming",
+   "most definitely",
+   "definitely worth it"
+  ],
+  "pattern": "will definitely + verb; definitely WON'T (before \"won't\")",
+  "trap": "It is spelt with \"finite\" inside: \"definitely\", not \"definately\". \"I will must come\" → \"I'll definitely come\".",
+  "ask": "What will you definitely do this month?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-probably",
+  "word": "probably",
+  "ipa": "/ˈprɒb.ə.bli/",
+  "say": "PROB-uh-blee",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "almost certainly",
+    "def": "Likely to happen or be true.",
+    "ur": "غالباً، شاید",
+    "ex": "We'll probably stay at home.",
+    "photo": "family in pyjamas looking out at heavy rain"
+   }
+  ],
+  "implied": "About 80 per cent sure. As an answer to an invitation, \"Probably\" is still not a yes.",
+  "colls": [
+   "probably not",
+   "will probably",
+   "probably right",
+   "most probably"
+  ],
+  "pattern": "will probably + verb; probably WON'T",
+  "trap": "\"May be he is ill\" as a guess → \"He's probably ill\" or \"Maybe he's ill\". \"May be\" in two words is a verb.",
+  "ask": "What will you probably be doing at this time tomorrow?",
+  "syn": [],
+  "opp": [
+   "definitely",
+   "unlikely"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-possibly",
+  "word": "possibly",
+  "ipa": "/ˈpɒs.ə.bli/",
+  "say": "POSS-uh-blee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "perhaps",
+    "def": "Maybe, but not certainly.",
+    "ur": "ممکن ہے، شاید",
+    "ex": "\"Are you coming?\" \"Possibly. I'll let you know.\"",
+    "photo": "man shrugging with both hands open and raised eyebrows"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "making a request very polite",
+    "def": "Used in a question to make it very polite.",
+    "ur": "اگر ممکن ہو تو",
+    "ex": "Could I possibly borrow your pen?",
+    "photo": "shy woman pointing at a pen on a stranger's desk"
+   }
+  ],
+  "implied": "As an answer it is often a gentle \"no\". In \"I couldn't possibly eat any more\" it makes the refusal strong and polite.",
+  "colls": [
+   "quite possibly",
+   "could I possibly",
+   "possibly the best",
+   "can't possibly"
+  ],
+  "pattern": "Could you possibly + verb?",
+  "trap": "\"It can possible\" → \"It's possible\" or \"Possibly\".",
+  "ask": "Ask me for three big favours using \"possibly\".",
+  "syn": [],
+  "opp": [],
+  "link": "Could you possibly wait? It will possibly take an hour."
+ },
+ {
+  "id": "lf-frequency-degree-obviously",
+  "word": "obviously",
+  "ipa": "/ˈɒb.vi.əs.li/",
+  "say": "OB-vee-uss-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "easy to see or understand",
+    "def": "In a way that is clear to everyone.",
+    "ur": "ظاہر ہے",
+    "ex": "He was obviously tired, so we let him sleep.",
+    "photo": "man asleep at a table with his cheek on a book"
+   }
+  ],
+  "implied": "Take care: \"Obviously\" as an answer can sound like \"What a stupid question\". \"Yes, of course\" is kinder.",
+  "colls": [
+   "obviously not",
+   "so obviously",
+   "quite obviously",
+   "obviously tired"
+  ],
+  "pattern": "before the main verb, after \"be\", or first with a comma",
+  "trap": "Do not use it to teach somebody: \"Obviously you press here\" can insult them.",
+  "ask": "Describe how you know when a friend is obviously upset.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-surely",
+  "word": "surely",
+  "ipa": "/ˈʃɔː.li/",
+  "say": "SHOR-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "I believe it must be true",
+    "def": "Used when you are almost sure and are surprised if others do not agree.",
+    "ur": "یقیناً ایسا ہی ہوگا، ہے نا؟",
+    "ex": "Surely you're not going out in that weather?",
+    "photo": "mother at a door staring at a boy in shorts and snow"
+   }
+  ],
+  "implied": "It does not mean \"certainly\". It shows surprise or doubt: \"Surely he knows\" means \"I think so, but now I'm worried\".",
+  "colls": [
+   "surely not",
+   "surely you",
+   "slowly but surely"
+  ],
+  "pattern": "at the start or the end: Surely ...? / ..., surely?",
+  "trap": "\"I will surely come\" → \"I'll definitely come\". This is the most common mistake with this word.",
+  "ask": "React with \"Surely ...\" to this: \"He eats twelve eggs for breakfast.\"",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-bound-to",
+  "word": "bound to",
+  "ipa": "/ˈbaʊnd tə/",
+  "say": "BOWND tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "certain to happen",
+    "def": "Almost certain to do something or to happen.",
+    "ur": "لازماً، یقیناً ہونے والا",
+    "ex": "You're bound to feel nervous on your first day.",
+    "photo": "nervous young woman smoothing her jacket outside an office"
+   }
+  ],
+  "implied": "Kind when you comfort someone: \"It's bound to get easier.\" It comes from experience, not from facts.",
+  "colls": [
+   "bound to happen",
+   "bound to be",
+   "bound to fail",
+   "bound to ask"
+  ],
+  "pattern": "be bound TO + verb",
+  "trap": "\"He is bound to come\" does not mean he is forced; it means he will certainly come.",
+  "ask": "What is bound to happen when your whole family meets?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-unlikely",
+  "word": "unlikely",
+  "ipa": "/ʌnˈlaɪ.kli/",
+  "say": "un-LY-klee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "probably not going to happen",
+    "def": "Not expected to happen or be true.",
+    "ur": "جس کا امکان کم ہو",
+    "ex": "It's unlikely to rain today.",
+    "photo": "clear blue sky over a dry yellow field"
+   }
+  ],
+  "implied": "A polite way to give bad news: \"I'm afraid it's unlikely\" is softer than \"No\".",
+  "colls": [
+   "highly unlikely",
+   "unlikely to happen",
+   "seems unlikely",
+   "an unlikely friendship"
+  ],
+  "pattern": "be unlikely TO + verb; it's unlikely THAT + clause",
+  "trap": "\"There are no chances of rain\" → \"It's unlikely to rain\" or \"There's no chance of rain\".",
+  "ask": "What change is unlikely in your country in the next ten years?",
+  "syn": [],
+  "opp": [
+   "likely"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-mostly",
+  "word": "mostly",
+  "ipa": "/ˈməʊst.li/",
+  "say": "MOHST-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "mainly, usually",
+    "def": "In most cases, or for the largest part.",
+    "ur": "زیادہ تر",
+    "ex": "I mostly work from home.",
+    "photo": "woman with a laptop and a cat at a sunny kitchen table"
+   }
+  ],
+  "implied": "An honest small escape: \"It's mostly finished\" warns that something is still missing.",
+  "colls": [
+   "mostly because",
+   "mostly true",
+   "mostly women",
+   "mostly at night"
+  ],
+  "pattern": "before the main verb, or before the noun: mostly students",
+  "trap": "\"Mostly people say\" → \"MOST people say\". \"Mostly\" describes verbs and parts, not \"people\" directly at the start.",
+  "ask": "What do you mostly talk about with your friends?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-at-least",
+  "word": "at least",
+  "ipa": "/ət ˈliːst/",
+  "say": "ut LEEST",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "not less than",
+    "def": "That number or more.",
+    "ur": "کم از کم",
+    "ex": "You need at least two hours for the museum.",
+    "photo": "visitor with tired feet on a bench in a long gallery"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "one good thing is",
+    "def": "Used to mention something good in a bad situation.",
+    "ur": "شکر ہے کہ، کم از کم",
+    "ex": "We lost, but at least we scored.",
+    "photo": "muddy football team smiling after a match in rain"
+   }
+  ],
+  "implied": "For your own bad luck it is brave. To somebody in grief, \"At least ...\" hurts: \"At least he was old\" is never comforting.",
+  "colls": [
+   "at least once",
+   "at least try",
+   "at least twenty",
+   "at least you tried"
+  ],
+  "pattern": "at least + number; at least + clause",
+  "trap": "\"Atleast\" is two words. \"At last\" means finally.",
+  "ask": "Think of a bad day and find three \"at least\" sentences.",
+  "syn": [],
+  "opp": [],
+  "link": "It took at least five hours, but at least we had seats."
+ },
+ {
+  "id": "lf-frequency-degree-not-as-often-as-id-like",
+  "word": "Not as often as I'd like.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you want to do something more",
+    "def": "You answer that you do something, but wish you did it more.",
+    "ur": "جتنا دل چاہتا ہے اتنا نہیں",
+    "ex": "\"Do you see your parents much?\" \"Not as often as I'd like. It's a five-hour drive.\""
+   }
+  ],
+  "implied": "Honest and warm. It shows that the person or hobby is important to you, but life is busy.",
+  "colls": [
+   "Hardly ever, these days.",
+   "Whenever I can.",
+   "About twice a year."
+  ],
+  "pattern": "(not) as often as + clause",
+  "trap": "\"Not so much often\" → \"Not very often\".",
+  "ask": "What do you do less often than you would like? What stops you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-about-twice-a-week",
+  "word": "About twice a week.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say how often",
+    "def": "You tell someone how frequently you do something.",
+    "ur": "ہفتے میں تقریباً دو بار",
+    "ex": "\"How often do you go to the gym?\" \"About twice a week. Well, that's the plan.\""
+   }
+  ],
+  "implied": "A number is a better answer than \"sometimes\": doctors, teachers and new friends all prefer it.",
+  "colls": [
+   "Every other day.",
+   "Once or twice a month.",
+   "Three times a year."
+  ],
+  "pattern": "number + A + day/week/month (no \"in a\")",
+  "trap": "\"Two times in a week\" → \"twice a week\". \"Thrice\" is old-fashioned → \"three times\".",
+  "ask": "How often do you cook, exercise, phone home and check your phone?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-more-or-less",
+  "word": "More or less.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say \"almost completely\"",
+    "def": "You say that something is nearly true or nearly finished.",
+    "ur": "تقریباً، کم و بیش",
+    "ex": "\"Have you finished packing?\" \"More or less. I just can't find my charger.\""
+   }
+  ],
+  "implied": "It promises a lot but hides a small gap. A careful listener asks, \"What's left?\"",
+  "colls": [
+   "Pretty much.",
+   "Nearly.",
+   "Give or take."
+  ],
+  "pattern": "a short answer, or before a verb/adjective: it's more or less ready",
+  "trap": "It does not mean \"sometimes more, sometimes less\". It means \"almost, roughly\".",
+  "ask": "What have you more or less finished this week? What is left?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-im-pretty-sure-its-tuesday",
+  "word": "I'm pretty sure it's Tuesday.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you are almost certain",
+    "def": "You say that you believe something but could be wrong.",
+    "ur": "مجھے کافی یقین ہے کہ منگل کو ہے",
+    "ex": "\"When's the meeting?\" \"I'm pretty sure it's Tuesday, but check the email.\""
+   }
+  ],
+  "implied": "About 90 per cent. It protects you if you are wrong. \"I'm sure\" with no softener can sound impatient.",
+  "colls": [
+   "I'm almost certain.",
+   "I think so.",
+   "Don't quote me on that."
+  ],
+  "pattern": "I'm pretty sure (that) + clause",
+  "trap": "\"I am sure but not confirm\" → \"I'm pretty sure\".",
+  "ask": "Answer five questions about your city, and show how sure you are each time.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-not-that-i-know-of",
+  "word": "Not that I know of.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say \"no, but I may be wrong\"",
+    "def": "You say that the answer is no as far as you know.",
+    "ur": "میرے علم میں تو نہیں",
+    "ex": "\"Has anyone called for me?\" \"Not that I know of. Ask Sana, she was here earlier.\""
+   }
+  ],
+  "implied": "A careful \"no\" that leaves a door open. It is very common with doctors: \"Any allergies?\" \"Not that I know of.\"",
+  "colls": [
+   "As far as I know, no.",
+   "I don't think so.",
+   "I couldn't tell you."
+  ],
+  "pattern": "a full answer by itself",
+  "trap": "\"Not in my knowledge\" → \"Not that I know of\".",
+  "ask": "A doctor asks about allergies and family illnesses. Answer naturally.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-as-far-as-i-know-its-still",
+  "word": "As far as I know, it's still open.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "give information with a small warning",
+    "def": "You say what you believe is true but do not promise.",
+    "ur": "جہاں تک مجھے معلوم ہے، ابھی کھلا ہے",
+    "ex": "\"Is that café still there?\" \"As far as I know, it's still open. I was there in June.\""
+   }
+  ],
+  "implied": "It marks the edge of your knowledge. \"As far as I'm concerned\" is different: it gives an opinion.",
+  "colls": [
+   "I think so, but check.",
+   "Last I heard, yes.",
+   "I may be wrong."
+  ],
+  "pattern": "As far as I know, + clause",
+  "trap": "\"As per my knowledge\" is only used in South Asia → \"As far as I know\".",
+  "ask": "Tell a visitor three things about your town that you are not fully sure of.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-i-have-no-idea",
+  "word": "I have no idea.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you do not know at all",
+    "def": "You say that you know nothing about it.",
+    "ur": "مجھے بالکل معلوم نہیں",
+    "ex": "\"What time does the library close?\" \"I have no idea, sorry. It's probably on their website.\""
+   }
+  ],
+  "implied": "Friendly if you add \"sorry\" or a suggestion; cold if you say it alone and turn away.",
+  "colls": [
+   "I haven't got a clue.",
+   "Not a clue, sorry.",
+   "Your guess is as good as mine."
+  ],
+  "pattern": "have no idea + question word: I have no idea where he is",
+  "trap": "\"I have no any idea\" → \"I have no idea\". \"No idea where is he\" → \"where he is\".",
+  "ask": "Say you do not know in four ways, from friendly to formal.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-i-doubt-it",
+  "word": "I doubt it.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say something is probably not true",
+    "def": "You say that you do not think something will happen or is true.",
+    "ur": "مجھے نہیں لگتا",
+    "ex": "\"Will he say sorry?\" \"I doubt it. He never does.\""
+   }
+  ],
+  "implied": "Short and a bit dry. To a hopeful friend, soften it: \"Maybe, but I wouldn't count on it.\"",
+  "colls": [
+   "Probably not.",
+   "I wouldn't count on it.",
+   "There's not much chance."
+  ],
+  "pattern": "doubt it / doubt (that) + clause",
+  "trap": "\"I doubt that he is a thief\" in Pakistani English means \"I suspect him\"; in English it means \"I do NOT think he is a thief\"!",
+  "ask": "Will it snow in your city this year? Will robots cook dinner? Answer with this phrase or its opposite.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-you-never-know",
+  "word": "You never know.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say that anything is possible",
+    "def": "You say that something surprising could happen.",
+    "ur": "کیا پتا، ہو بھی سکتا ہے",
+    "ex": "\"I'll never get that job.\" \"You never know. Send it anyway!\""
+   }
+  ],
+  "implied": "Encouraging in hope, careful in risk: \"Take an umbrella, you never know.\"",
+  "colls": [
+   "It might happen.",
+   "Stranger things have happened.",
+   "It's worth a try."
+  ],
+  "pattern": "a full sentence by itself",
+  "trap": "\"You don't know\" is not the same: it tells someone that they lack knowledge, and can sound rude.",
+  "ask": "Encourage a friend to try something that will probably fail.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-frequency-degree-not-really",
+  "word": "Not really.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say a soft \"no\"",
+    "def": "You say no in a gentle way, or \"only a little\".",
+    "ur": "کچھ خاص نہیں",
+    "ex": "\"Did you enjoy it?\" \"Not really. It was a bit long.\""
+   }
+  ],
+  "implied": "Much kinder than \"No\". Listeners expect one more sentence after it, giving a reason.",
+  "colls": [
+   "Not much.",
+   "Not especially.",
+   "Not particularly, no."
+  ],
+  "pattern": "a short answer; or \"not really + adjective\"",
+  "trap": "\"No, not at all\" is far stronger; use it only when you mean it.",
+  "ask": "Say \"not really\" to five questions about food, sport and music, each with a reason.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

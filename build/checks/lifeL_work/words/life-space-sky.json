@@ -1,0 +1,1476 @@
+[
+ {
+  "id": "lf-space-sky-sky",
+  "word": "sky",
+  "ipa": "/skaɪ/",
+  "say": "SKY",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "space above us",
+    "def": "The space above the earth where you see clouds, the sun and stars.",
+    "ur": "آسمان",
+    "ex": "There isn't a cloud in the sky.",
+    "photo": "wide clear blue space above a flat yellow field"
+   }
+  ],
+  "implied": "\"The sky's the limit\" means there is no limit to what you can do. British people comment on the sky as others comment on food.",
+  "colls": [
+   "a clear sky",
+   "a grey sky",
+   "the night sky",
+   "in the sky",
+   "the sky's the limit"
+  ],
+  "pattern": "IN the sky; a + adjective + sky",
+  "trap": "\"The sky is clean today\" → \"The sky's clear today\".",
+  "ask": "Describe the sky above you at this moment.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-moon",
+  "word": "moon",
+  "ipa": "/muːn/",
+  "say": "MOON",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "round object that shines at night",
+    "def": "The round object that goes round the earth and shines at night.",
+    "ur": "چاند",
+    "ex": "Look how bright the moon is tonight.",
+    "photo": "large white disc rising behind dark city rooftops"
+   }
+  ],
+  "implied": "\"Once in a blue moon\" means almost never. Praising a face as \"like the moon\" is lovely in Urdu but in English it sounds round and pale.",
+  "colls": [
+   "a full moon",
+   "a new moon",
+   "the moon's out",
+   "once in a blue moon",
+   "land on the moon"
+  ],
+  "pattern": "THE moon; ON the moon",
+  "trap": "\"Your face is like a moon\" → \"You look beautiful\".",
+  "ask": "What do you do only once in a blue moon?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-crescent",
+  "word": "crescent",
+  "ipa": "/ˈkrez.ənt/",
+  "say": "KREZ-unt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thin curved moon",
+    "def": "The curved shape of the moon when only a thin part is bright.",
+    "ur": "ہلال",
+    "ex": "We stood on the roof looking for the crescent.",
+    "photo": "very thin curved moon in a pink sky just after sunset"
+   }
+  ],
+  "implied": "The word you need to explain Eid: \"The month begins when somebody sees the crescent moon.\" British streets that curve are also called \"Crescent\".",
+  "colls": [
+   "a crescent moon",
+   "a thin crescent",
+   "see the crescent",
+   "the Red Crescent"
+  ],
+  "pattern": "a crescent (moon)",
+  "trap": "\"Moon sighting committee\" confuses people → \"a group of people who look for the new moon\".",
+  "ask": "Explain to a colleague why you do not know the exact date of Eid.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-sunrise",
+  "word": "sunrise",
+  "ipa": "/ˈsʌn.raɪz/",
+  "say": "SUN-ryz",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "time when the sun appears",
+    "def": "The time when the sun comes up in the morning.",
+    "ur": "طلوعِ آفتاب",
+    "ex": "We got up at four to watch the sunrise.",
+    "photo": "golden light spreading over dark hills and a quiet lake"
+   }
+  ],
+  "implied": "Seeing one is either romantic, a sign of a bad night or part of a long journey.",
+  "colls": [
+   "watch the sunrise",
+   "at sunrise",
+   "before sunrise",
+   "a beautiful sunrise"
+  ],
+  "pattern": "AT sunrise; before/after sunrise (no article for time)",
+  "trap": "\"In the sunrise\" for time → \"at sunrise\".",
+  "ask": "When did you last watch the sunrise, and why were you awake?",
+  "syn": [],
+  "opp": [
+   "sunset"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-dusk",
+  "word": "dusk",
+  "ipa": "/dʌsk/",
+  "say": "DUSK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "time when it gets dark",
+    "def": "The time in the evening when the light is almost gone.",
+    "ur": "شام کا دھندلکا، جھٹپٹا",
+    "ex": "The park closes at dusk.",
+    "photo": "street lamps coming on along a blue evening road"
+   }
+  ],
+  "implied": "A park or beach that closes \"at dusk\" has no fixed hour: leave when you can hardly read.",
+  "colls": [
+   "at dusk",
+   "from dawn to dusk",
+   "just after dusk",
+   "dusk was falling"
+  ],
+  "pattern": "AT dusk; dusk falls",
+  "trap": "It is not \"dust\": \"The park closes at dust\" → \"at dusk\".",
+  "ask": "What happens in your street at dusk?",
+  "syn": [],
+  "opp": [
+   "dawn"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-rainbow",
+  "word": "rainbow",
+  "ipa": "/ˈreɪn.bəʊ/",
+  "say": "RAYN-boh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "coloured curve in the sky",
+    "def": "A curve of colours that appears in the sky when there is sun and rain together.",
+    "ur": "قوسِ قزح، دھنک",
+    "ex": "Quick, there's a double rainbow!",
+    "photo": "bright band of colours over a wet green valley with dark clouds"
+   }
+  ],
+  "implied": "People stop strangers to point one out. A rainbow flag is a symbol of gay pride, so know what it means before you buy the T-shirt.",
+  "colls": [
+   "a double rainbow",
+   "a rainbow appeared",
+   "the colours of the rainbow",
+   "the end of the rainbow"
+  ],
+  "pattern": "a rainbow; IN the sky",
+  "trap": "The \"bow\" rhymes with \"go\", not with \"now\".",
+  "ask": "What are the colours of the rainbow, in order?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-shooting-star",
+  "word": "shooting star",
+  "ipa": "/ˌʃuː.tɪŋ ˈstɑː/",
+  "say": "shoo-ting STAH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "light that moves fast across the sky",
+    "def": "A piece of rock from space that burns as a bright line in the sky.",
+    "ur": "ٹوٹتا ہوا تارا",
+    "ex": "I saw a shooting star! Make a wish!",
+    "photo": "thin white line of light crossing a sky full of stars"
+   }
+  ],
+  "implied": "Everyone must make a wish and keep it secret. It is a game, and few people really believe it.",
+  "colls": [
+   "see a shooting star",
+   "wish on a shooting star",
+   "watch for shooting stars"
+  ],
+  "pattern": "see a shooting star; wish ON a star",
+  "trap": "\"A broken star\" → \"a shooting star\".",
+  "ask": "If you saw a shooting star tonight, what would you wish for?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-planet",
+  "word": "planet",
+  "ipa": "/ˈplæn.ɪt/",
+  "say": "PLAN-it",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "large round object that goes round a star",
+    "def": "A large round object in space that moves around a star, such as the Earth or Mars.",
+    "ur": "سیارہ",
+    "ex": "That bright one isn't a star, it's a planet.",
+    "photo": "orange striped ball with wide pale rings in black space"
+   }
+  ],
+  "implied": "\"What planet are you on?\" is an annoyed way to say that someone's ideas are not realistic.",
+  "colls": [
+   "the planet Mars",
+   "save the planet",
+   "the largest planet",
+   "what planet are you on"
+  ],
+  "pattern": "ON + this/another + planet",
+  "trap": "A star makes its own light; a planet does not. \"Star Mars\" → \"the planet Mars\".",
+  "ask": "Would you go to another planet if you could never come back?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-universe",
+  "word": "universe",
+  "ipa": "/ˈjuː.nɪ.vɜːs/",
+  "say": "YOO-ni-vurss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "everything that exists",
+    "def": "All of space and everything in it.",
+    "ur": "کائنات",
+    "ex": "The universe is bigger than we can imagine.",
+    "photo": "countless stars and coloured clouds of gas in deep black space"
+   }
+  ],
+  "implied": "\"The universe is telling me something\" is a half-serious modern way to talk about luck or fate.",
+  "colls": [
+   "in the universe",
+   "the whole universe",
+   "the centre of the universe",
+   "a mystery of the universe"
+  ],
+  "pattern": "THE universe; IN the universe",
+  "trap": "\"He thinks he is centre of universe\" → \"He thinks he's the centre of the universe\".",
+  "ask": "Do you think we are alone in the universe?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-galaxy",
+  "word": "galaxy",
+  "ipa": "/ˈɡæl.ək.si/",
+  "say": "GAL-uk-see",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "huge group of stars",
+    "def": "A very large group of billions of stars; ours is called the Milky Way.",
+    "ur": "کہکشاں",
+    "ex": "Our galaxy has at least a hundred billion stars.",
+    "photo": "glowing spiral of stars turning in dark space"
+   }
+  ],
+  "implied": "\"In the galaxy\" is a playful exaggeration: \"the best kebab in the galaxy\".",
+  "colls": [
+   "our galaxy",
+   "a distant galaxy",
+   "the best in the galaxy",
+   "the Milky Way galaxy"
+  ],
+  "pattern": "IN + our/another + galaxy",
+  "trap": "The universe holds galaxies, and a galaxy holds stars; do not swap them.",
+  "ask": "Have you ever seen the Milky Way? Where?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-orbit",
+  "word": "orbit",
+  "ipa": "/ˈɔː.bɪt/",
+  "say": "OR-bit",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "path around a planet or star",
+    "def": "The curved path of an object that goes round a planet or star.",
+    "ur": "مدار",
+    "ex": "The station has been in orbit for more than twenty years.",
+    "photo": "bright metal object passing above the blue curve of the Earth"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move round something in space",
+    "def": "To go round a planet or star again and again.",
+    "ur": "گرد گھومنا",
+    "ex": "The moon orbits the Earth in about a month.",
+    "photo": "small grey ball circling a larger blue ball in a school model"
+   }
+  ],
+  "implied": "A news and school word. Informally, prices or tempers can \"go into orbit\", which means rise wildly.",
+  "colls": [
+   "in orbit",
+   "go into orbit",
+   "orbit the Earth",
+   "put a satellite into orbit"
+  ],
+  "pattern": "IN orbit; orbit something (no \"around\" needed)",
+  "trap": "\"The Earth orbits around of the sun\" → \"The Earth orbits the sun\".",
+  "ask": "Explain to a child why we have day and night.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-eclipse",
+  "word": "eclipse",
+  "ipa": "/ɪˈklɪps/",
+  "say": "i-KLIPS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "when the sun or moon goes dark",
+    "def": "A time when the moon hides the sun, or the Earth's shadow covers the moon.",
+    "ur": "گرہن",
+    "ex": "Don't look straight at the eclipse.",
+    "photo": "black disc covering the sun with a ring of white light"
+   }
+  ],
+  "implied": "In South Asia many families keep pregnant women indoors; abroad people have eclipse parties with special glasses. Both make a good story.",
+  "colls": [
+   "a solar eclipse",
+   "a total eclipse",
+   "watch the eclipse",
+   "a partial eclipse"
+  ],
+  "pattern": "an eclipse OF the sun/moon",
+  "trap": "\"Sun grehan\" → \"a solar eclipse\"; \"moon grehan\" → \"a lunar eclipse\".",
+  "ask": "What do people in your family believe about eclipses?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-northern-lights",
+  "word": "northern lights",
+  "ipa": "/ˌnɔː.ðən ˈlaɪts/",
+  "say": "nor-dhun LYTS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "coloured lights in northern skies",
+    "def": "Green and pink lights that move in the night sky in the far north.",
+    "ur": "شمالی روشنیاں",
+    "ex": "Seeing the northern lights is on my list.",
+    "photo": "green curtains of light above a snowy field and a red cabin"
+   }
+  ],
+  "implied": "A favourite \"one day I'll ...\" dream. Tours never promise that you will see them, and the pictures look brighter than real life.",
+  "colls": [
+   "see the northern lights",
+   "a trip to see the northern lights",
+   "photograph the northern lights"
+  ],
+  "pattern": "THE northern lights (plural)",
+  "trap": "\"North light\" → \"the northern lights\".",
+  "ask": "What natural sight would you travel far to see?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-telescope",
+  "word": "telescope",
+  "ipa": "/ˈtel.ɪ.skəʊp/",
+  "say": "TEL-i-skohp",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tube for seeing far things",
+    "def": "A long instrument that makes distant things look nearer and larger.",
+    "ur": "دوربین",
+    "ex": "You can see the rings of Saturn through a telescope.",
+    "photo": "girl on a roof at night looking up through a long white tube"
+   }
+  ],
+  "implied": "One tube for one eye is a telescope; two tubes for both eyes are \"binoculars\". Urdu \"doorbeen\" covers both.",
+  "colls": [
+   "look through a telescope",
+   "a powerful telescope",
+   "a space telescope",
+   "set up a telescope"
+  ],
+  "pattern": "see something THROUGH a telescope",
+  "trap": "\"From telescope\" → \"through a telescope\".",
+  "ask": "What would you look at first with a good telescope?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-astronaut",
+  "word": "astronaut",
+  "ipa": "/ˈæs.trə.nɔːt/",
+  "say": "ASS-truh-nawt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who travels in space",
+    "def": "A person trained to travel and work in space.",
+    "ur": "خلا باز",
+    "ex": "Every child in the class wanted to be an astronaut.",
+    "photo": "person in a thick white suit floating above the blue Earth"
+   }
+  ],
+  "implied": "The classic childhood dream, so \"I wanted to be an astronaut\" is a good opening for a chat about jobs.",
+  "colls": [
+   "become an astronaut",
+   "a famous astronaut",
+   "an astronaut's suit",
+   "train as an astronaut"
+  ],
+  "pattern": "an astronaut",
+  "trap": "\"Astrologer\" reads stars to tell your future; \"astronomer\" studies stars; \"astronaut\" goes there.",
+  "ask": "Would you go into space if it were free? Why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-rocket",
+  "word": "rocket",
+  "ipa": "/ˈrɒk.ɪt/",
+  "say": "ROK-it",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "vehicle that goes into space",
+    "def": "A tall vehicle that travels into space with great force.",
+    "ur": "راکٹ",
+    "ex": "The rocket took off just after sunrise.",
+    "photo": "tall white tube rising on a column of fire and smoke"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "rise very fast",
+    "def": "To increase very quickly and suddenly.",
+    "ur": "تیزی سے بڑھنا",
+    "ex": "Prices have rocketed since last year.",
+    "photo": "shocked shopper staring at a small bag of vegetables and an empty wallet"
+   }
+  ],
+  "implied": "\"It's not rocket science\" means \"It isn't difficult\". In a British salad, \"rocket\" is a green leaf!",
+  "colls": [
+   "launch a rocket",
+   "a space rocket",
+   "prices rocket",
+   "rocket fuel",
+   "rocket science"
+  ],
+  "pattern": "prices/costs + rocket (no object)",
+  "trap": "A firework that flies up is also a \"rocket\". \"The prices are touching sky\" → \"Prices have rocketed\".",
+  "ask": "What has rocketed in price in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-satellite",
+  "word": "satellite",
+  "ipa": "/ˈsæt.əl.aɪt/",
+  "say": "SAT-ul-yt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine that goes round the Earth",
+    "def": "A machine that moves round the Earth to send information, pictures or phone signals.",
+    "ur": "مصنوعی سیارہ، سیٹلائٹ",
+    "ex": "You can see the storm from the satellite pictures.",
+    "photo": "metal box with long blue panels floating above white clouds"
+   }
+  ],
+  "implied": "Your maps, weather and some TV depend on it, so the word turns up in ordinary talk: \"We've got satellite TV.\"",
+  "colls": [
+   "satellite TV",
+   "a satellite dish",
+   "a satellite picture",
+   "launch a satellite",
+   "a weather satellite"
+  ],
+  "pattern": "BY satellite; a satellite + noun",
+  "trap": "\"Dish is not coming\" for TV trouble → \"The satellite's not working\" or \"We've got no signal\".",
+  "ask": "How would your day change if all satellites stopped working?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-space-station",
+  "word": "space station",
+  "ipa": "/ˈspeɪs ˌsteɪ.ʃən/",
+  "say": "SPAYSS stay-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place where astronauts live",
+    "def": "A large structure in space where people live and work for months.",
+    "ur": "خلائی اسٹیشن",
+    "ex": "You can sometimes see the space station pass over your house.",
+    "photo": "large metal structure with wide panels above the glowing edge of Earth"
+   }
+  ],
+  "implied": "Spotting it is free and easy: a steady bright light that crosses the sky in a few minutes. Children love it.",
+  "colls": [
+   "the International Space Station",
+   "live on a space station",
+   "see the space station"
+  ],
+  "pattern": "ON the space station (not \"in\")",
+  "trap": "\"Space\" here has no \"the\": \"in the space\" → \"in space\".",
+  "ask": "What would you miss most on a space station?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-alien",
+  "word": "alien",
+  "ipa": "/ˈeɪ.li.ən/",
+  "say": "AY-lee-un",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "creature from another planet",
+    "def": "A creature from another world in stories and films.",
+    "ur": "خلائی مخلوق",
+    "ex": "He swears he saw an alien in the field.",
+    "photo": "small green figure with huge dark eyes beside a silver craft at night"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "very strange to you",
+    "def": "Strange and completely different from what you know.",
+    "ur": "اجنبی، نامانوس",
+    "ex": "Silence at dinner was alien to me.",
+    "photo": "silent family eating with lowered eyes at a long table"
+   }
+  ],
+  "implied": "In old American law \"alien\" meant a foreigner; it now feels insulting for people, so say \"immigrant\" or \"foreign national\".",
+  "colls": [
+   "an alien from space",
+   "believe in aliens",
+   "an alien idea",
+   "completely alien to"
+  ],
+  "pattern": "alien TO someone",
+  "trap": "\"I am an alien here\" as a joke about being foreign is risky → \"I'm new here\" or \"I'm not from here\".",
+  "ask": "What custom of another country seems alien to you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-natural-disaster",
+  "word": "natural disaster",
+  "ipa": "/ˌnætʃ.ər.əl dɪˈzɑː.stə/",
+  "say": "nach-uh-rul di-ZAH-stuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "terrible event caused by nature",
+    "def": "A terrible event such as a flood or earthquake that is caused by nature.",
+    "ur": "قدرتی آفت",
+    "ex": "It was the worst natural disaster in the country's history.",
+    "photo": "destroyed houses and fallen trees under a clearing grey sky"
+   }
+  ],
+  "implied": "\"Disaster\" alone is also used lightly: \"My cake was a disaster.\" With \"natural\" it is always serious.",
+  "colls": [
+   "a major natural disaster",
+   "after a natural disaster",
+   "hit by a natural disaster",
+   "prepare for natural disasters"
+  ],
+  "pattern": "be hit BY a natural disaster",
+  "trap": "\"Natural calamity\" is South Asian newspaper English → \"natural disaster\".",
+  "ask": "Which natural disasters happen in your country, and when?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-hurricane",
+  "word": "hurricane",
+  "ipa": "/ˈhʌr.ɪ.kən/",
+  "say": "HURR-i-kun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "violent storm with very strong wind",
+    "def": "A violent tropical storm with very strong winds, especially in the Atlantic.",
+    "ur": "شدید سمندری طوفان",
+    "ex": "They've put boards over the windows before the hurricane.",
+    "photo": "man nailing wood across a window as palm trees bend"
+   }
+  ],
+  "implied": "The same storm is a \"hurricane\" near America, a \"cyclone\" near Pakistan and India and a \"typhoon\" near Japan and China. They are given people's names.",
+  "colls": [
+   "a hurricane warning",
+   "hit by a hurricane",
+   "the hurricane season",
+   "the eye of the hurricane"
+  ],
+  "pattern": "a hurricane HITS + place",
+  "trap": "\"Toofan\" may be only a \"storm\"; keep \"hurricane\" or \"cyclone\" for the giant ones.",
+  "ask": "What would you prepare if a hurricane were coming tomorrow?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-tornado",
+  "word": "tornado",
+  "ipa": "/tɔːˈneɪ.dəʊ/",
+  "say": "tor-NAY-doh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tall spinning column of wind",
+    "def": "A violent wind that spins in a tall narrow column and destroys what it touches.",
+    "ur": "بگولا",
+    "ex": "The tornado missed our house by a hundred metres.",
+    "photo": "dark twisting column of cloud touching flat farmland"
+   }
+  ],
+  "implied": "Americans also say \"twister\". A messy child or visitor \"came through like a tornado\".",
+  "colls": [
+   "a tornado warning",
+   "hit by a tornado",
+   "a tornado touched down",
+   "like a tornado"
+  ],
+  "pattern": "a tornado hits / touches down",
+  "trap": "A hurricane is hundreds of miles wide and lasts days; a tornado is narrow and lasts minutes.",
+  "ask": "Who goes through your house like a tornado?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-tsunami",
+  "word": "tsunami",
+  "ipa": "/tsuːˈnɑː.mi/",
+  "say": "tsoo-NAH-mee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "giant wave after an earthquake",
+    "def": "A huge wave caused by an earthquake under the sea.",
+    "ur": "سونامی، دیوہیکل سمندری لہر",
+    "ex": "If the sea suddenly goes back, run: a tsunami may be coming.",
+    "photo": "huge wall of water racing toward an empty beach"
+   }
+  ],
+  "implied": "News writers say \"a tsunami of emails\" for a great number; people who have lost family in one may not like it.",
+  "colls": [
+   "a tsunami warning",
+   "hit by a tsunami",
+   "a tsunami wave",
+   "after the tsunami"
+  ],
+  "pattern": "a tsunami hits + place",
+  "trap": "Many people say soo-NAH-mee, and that is fine.",
+  "ask": "What should people on a beach do if there is a tsunami warning?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-volcano",
+  "word": "volcano",
+  "ipa": "/vɒlˈkeɪ.nəʊ/",
+  "say": "vol-KAY-noh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "mountain that can throw out hot rock",
+    "def": "A mountain with a hole at the top from which hot rock, gas and ash can come.",
+    "ur": "آتش فشاں",
+    "ex": "You can walk up the volcano if it's quiet.",
+    "photo": "cone-shaped mountain with grey smoke rising from its open top"
+   }
+  ],
+  "implied": "Ash from one volcano in Iceland stopped most flights in Europe in 2010, and people still tell their stories.",
+  "colls": [
+   "an active volcano",
+   "a volcano erupts",
+   "climb a volcano",
+   "the top of a volcano"
+  ],
+  "pattern": "a volcano; plural volcanoes",
+  "trap": "The first letter is \"v\", with teeth on the lip: not \"wolcano\".",
+  "ask": "Would you live near a volcano if the land were cheap and beautiful?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-erupt",
+  "word": "erupt",
+  "ipa": "/ɪˈrʌpt/",
+  "say": "i-RUPT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "explode with fire and ash",
+    "def": "Of a volcano: to throw out hot rock, gas and ash.",
+    "ur": "(آتش فشاں کا) پھٹنا",
+    "ex": "The volcano erupted without any warning.",
+    "photo": "red glowing rock shooting up from a mountain at night"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "start suddenly and loudly",
+    "def": "To begin suddenly, with noise or violence.",
+    "ur": "اچانک بھڑک اٹھنا",
+    "ex": "The room erupted in laughter.",
+    "photo": "audience members doubled over laughing in a small theatre"
+   }
+  ],
+  "implied": "For crowds, anger and joy: \"The stadium erupted\" is a sports writer's favourite.",
+  "colls": [
+   "a volcano erupts",
+   "erupt in laughter",
+   "violence erupted",
+   "erupt into"
+  ],
+  "pattern": "erupt (no object); erupt IN/INTO + laughter/violence",
+  "trap": "\"The volcano burst\" → \"The volcano erupted\". Tyres burst.",
+  "ask": "When did a room full of people erupt in laughter because of you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-aftershock",
+  "word": "aftershock",
+  "ipa": "/ˈɑːf.tə.ʃɒk/",
+  "say": "AHF-tuh-shok",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "smaller earthquake after a big one",
+    "def": "A smaller earthquake that comes after a larger one.",
+    "ur": "زلزلے کے بعد کے جھٹکے",
+    "ex": "We slept in the car because of the aftershocks.",
+    "photo": "families sitting on blankets in an open field at night"
+   }
+  ],
+  "implied": "Anyone who lived through 2005 in Pakistan knows this fear. Officials say \"Expect aftershocks\", which means \"Do not go back in yet\".",
+  "colls": [
+   "a strong aftershock",
+   "feel an aftershock",
+   "dozens of aftershocks",
+   "expect aftershocks"
+  ],
+  "pattern": "an aftershock; an aftershock OF + magnitude",
+  "trap": "\"After shocks jerks came\" → \"There were aftershocks\". A \"jerk\" is a rude word for an unpleasant person.",
+  "ask": "What should a family do between an earthquake and its aftershocks?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-magnitude",
+  "word": "magnitude",
+  "ipa": "/ˈmæɡ.nɪ.tʃuːd/",
+  "say": "MAG-ni-chood",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "size of an earthquake",
+    "def": "The number that shows how strong an earthquake is.",
+    "ur": "شدت، زلزلے کی طاقت",
+    "ex": "It was a magnitude six earthquake, but it was very deep.",
+    "photo": "needle drawing sharp black waves on a roll of white paper"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "great size or importance",
+    "def": "The great size or importance of something.",
+    "ur": "وسعت، سنگینی",
+    "ex": "Nobody understood the magnitude of the problem.",
+    "photo": "tiny people standing before a huge collapsed bridge"
+   }
+  ],
+  "implied": "The first question after any earthquake is \"What was the magnitude?\" Below four, most people only notice a light shake.",
+  "colls": [
+   "a magnitude six earthquake",
+   "the magnitude of the problem",
+   "a magnitude of"
+  ],
+  "pattern": "a magnitude + number + earthquake; the magnitude OF something",
+  "trap": "\"Earthquake of 6 richter scale\" → \"a magnitude 6 earthquake\".",
+  "ask": "Describe a problem whose magnitude surprised you.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-avalanche",
+  "word": "avalanche",
+  "ipa": "/ˈæv.əl.ɑːntʃ/",
+  "say": "AV-uh-lahnch",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "mass of falling snow",
+    "def": "A huge amount of snow that slides quickly down a mountain.",
+    "ur": "برفانی تودہ گرنا",
+    "ex": "An avalanche has blocked the road to Skardu.",
+    "photo": "huge white cloud of snow rushing down a steep mountain"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "a sudden large amount",
+    "def": "A very large number of things that arrive at the same time.",
+    "ur": "بھرمار، سیلاب",
+    "ex": "We've had an avalanche of applications.",
+    "photo": "office desk buried under tall piles of paper envelopes"
+   }
+  ],
+  "implied": "Rock and earth make a \"landslide\"; snow makes an \"avalanche\".",
+  "colls": [
+   "an avalanche warning",
+   "buried in an avalanche",
+   "trigger an avalanche",
+   "an avalanche of"
+  ],
+  "pattern": "an avalanche OF + plural noun",
+  "trap": "\"Snow sliding\" → \"an avalanche\".",
+  "ask": "When did you last face an avalanche of work or messages?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-wildfire",
+  "word": "wildfire",
+  "ipa": "/ˈwaɪld.faɪə/",
+  "say": "WYLD-fy-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fire that spreads through nature",
+    "def": "A large fire that spreads quickly through forest or dry land.",
+    "ur": "جنگل کی آگ",
+    "ex": "The wildfire reached the edge of the village.",
+    "photo": "orange flames moving up a dry hillside under brown smoke"
+   }
+  ],
+  "implied": "\"To spread like wildfire\" is the standard phrase for news and rumours, as \"jungle ki aag\" is in Urdu.",
+  "colls": [
+   "a wildfire spreads",
+   "spread like wildfire",
+   "fight a wildfire",
+   "wildfire smoke"
+  ],
+  "pattern": "spread like wildfire (no article)",
+  "trap": "\"Spread like jungle fire\" → \"spread like wildfire\". Australians say \"bushfire\".",
+  "ask": "What news spread like wildfire in your neighbourhood?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-hit",
+  "word": "hit",
+  "ipa": "/hɪt/",
+  "say": "HIT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "reach a place and do harm",
+    "def": "Of a storm or disaster: to reach a place and cause damage.",
+    "ur": "آ ٹکرانا، نشانہ بنانا",
+    "ex": "The storm hit the coast early this morning.",
+    "photo": "huge waves crashing over a sea wall and wet houses"
+   }
+  ],
+  "implied": "The normal verb of weather news. It is used for hard times too: \"The village was hit badly by the rise in prices.\"",
+  "colls": [
+   "hit the coast",
+   "badly hit",
+   "hard hit",
+   "hit by a storm",
+   "when disaster hits"
+  ],
+  "pattern": "hit + place; be hit BY + disaster (past: hit, not \"hitted\")",
+  "trap": "\"The flood came on our village\" → \"The flood hit our village\" or \"Our village was hit by the flood\".",
+  "ask": "Which areas of your country are hit hardest by bad weather?",
+  "syn": [
+   {
+    "w": "strike",
+    "diff": "the same, more formal; past: struck"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-devastating",
+  "word": "devastating",
+  "ipa": "/ˈdev.ə.steɪ.tɪŋ/",
+  "say": "DEV-uh-stay-ting",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "causing terrible damage",
+    "def": "Causing very great damage.",
+    "ur": "تباہ کن",
+    "ex": "The floods were devastating for small farmers.",
+    "photo": "flattened crops and a broken farmhouse in brown floodwater"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "extremely sad or shocking",
+    "def": "Making you feel great shock and sadness.",
+    "ur": "انتہائی دکھ دینے والا",
+    "ex": "It was devastating news for the family.",
+    "photo": "woman sitting down slowly with a phone in her hand and tears in her eyes"
+   }
+  ],
+  "implied": "The kind response to someone's great loss is \"That must have been devastating\".",
+  "colls": [
+   "devastating floods",
+   "devastating news",
+   "a devastating effect",
+   "absolutely devastating"
+  ],
+  "pattern": "devastating FOR someone",
+  "trap": "Stress the first part: DEV-uh-stay-ting. \"Destroying news\" → \"devastating news\".",
+  "ask": "What could a government do to make floods less devastating?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-rubble",
+  "word": "rubble",
+  "ipa": "/ˈrʌb.əl/",
+  "say": "RUB-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "broken stones and bricks",
+    "def": "Broken bricks and stones from a building that has fallen.",
+    "ur": "ملبہ",
+    "ex": "They pulled a baby alive from the rubble.",
+    "photo": "rescue worker in a helmet lifting broken concrete by hand"
+   }
+  ],
+  "implied": "It belongs to news about earthquakes and war. Waste from your own building work is \"rubble\" too, and must go in a skip.",
+  "colls": [
+   "a pile of rubble",
+   "trapped under the rubble",
+   "clear the rubble",
+   "pulled from the rubble"
+  ],
+  "pattern": "rubble (uncountable); UNDER / FROM the rubble",
+  "trap": "\"Malba\" is not \"debris\" in every case: small mixed pieces are \"debris\", stones and bricks are \"rubble\".",
+  "ask": "How can neighbours help before rescue workers arrive?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-trapped",
+  "word": "trapped",
+  "ipa": "/træpt/",
+  "say": "TRAPT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "unable to get out",
+    "def": "Not able to escape from a place.",
+    "ur": "پھنسا ہوا",
+    "ex": "Two miners are still trapped underground.",
+    "photo": "hand reaching out through a gap between broken concrete blocks"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "unable to leave a bad situation",
+    "def": "Feeling that you cannot change a bad situation.",
+    "ur": "مجبور، گھرا ہوا",
+    "ex": "I felt trapped in that job.",
+    "photo": "man at a small desk staring at a high grey window"
+   }
+  ],
+  "implied": "For a lift that stops, \"We're stuck\" is calm and \"We're trapped\" is frightened. Choose according to how much help you need.",
+  "colls": [
+   "trapped inside",
+   "feel trapped",
+   "get trapped",
+   "trapped under"
+  ],
+  "pattern": "be trapped IN/UNDER something",
+  "trap": "\"I was trapped in traffic\" is too strong → \"I was stuck in traffic\".",
+  "ask": "Have you ever been trapped in a lift or felt trapped in a situation?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-survivor",
+  "word": "survivor",
+  "ipa": "/səˈvaɪ.və/",
+  "say": "suh-VY-vuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who lived through a disaster",
+    "def": "A person who is still alive after an accident, illness or disaster.",
+    "ur": "زندہ بچ جانے والا",
+    "ex": "Rescue teams are still looking for survivors.",
+    "photo": "person wrapped in a blanket holding a hot cup beside an ambulance"
+   }
+  ],
+  "implied": "A strong and proud word. People who have had cancer or been attacked often prefer \"survivor\" to \"victim\".",
+  "colls": [
+   "a survivor of",
+   "look for survivors",
+   "the only survivor",
+   "a cancer survivor"
+  ],
+  "pattern": "a survivor OF something",
+  "trap": "\"He is the only survival\" → \"He's the only survivor\". \"Survival\" is the act of staying alive.",
+  "ask": "Do you know a survivor of something difficult? What helped them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-look-at-the-moon-tonight",
+  "word": "Look at the moon tonight!",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "share a beautiful sky",
+    "def": "You ask someone to look up because the moon is lovely.",
+    "ur": "آج چاند دیکھو!",
+    "ex": "\"Come outside. Look at the moon tonight!\" \"Wow, it's huge!\""
+   }
+  ],
+  "implied": "A small, sweet way to share a moment. It also works by text with someone far away who can see the same moon.",
+  "colls": [
+   "It's so bright!",
+   "It's a full moon.",
+   "Come and see!",
+   "You can see it from the balcony."
+  ],
+  "pattern": "Look AT + thing!",
+  "trap": "\"See the moon!\" → \"Look at the moon!\" You look at something on purpose.",
+  "ask": "Send a voice message to a friend describing the sky tonight.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-you-can-see-so-many-stars-out",
+  "word": "You can see so many stars out here.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "admire a dark sky",
+    "def": "You say that far from the city many more stars are visible.",
+    "ur": "یہاں تو کتنے سارے تارے نظر آتے ہیں",
+    "ex": "\"You can see so many stars out here.\" \"It's because there are no street lights.\""
+   }
+  ],
+  "implied": "\"Out here\" means far from town. It often starts a deep late-night conversation.",
+  "colls": [
+   "What's that bright one?",
+   "You never see this in the city.",
+   "It makes you feel tiny.",
+   "Turn off the torch."
+  ],
+  "pattern": "can see + so many + plural noun",
+  "trap": "\"So much stars\" → \"so many stars\".",
+  "ask": "Where have you seen the most stars? Who were you with?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-do-you-believe-in-aliens",
+  "word": "Do you believe in aliens?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "playful big question",
+    "def": "You ask if someone thinks there is life on other planets.",
+    "ur": "کیا آپ خلائی مخلوق پر یقین رکھتے ہیں؟",
+    "ex": "\"Do you believe in aliens?\" \"There must be something out there, I suppose.\""
+   }
+  ],
+  "implied": "A favourite question for long car journeys. No answer is wrong, but give a reason.",
+  "colls": [
+   "There must be life somewhere.",
+   "I don't buy it.",
+   "It's a big universe.",
+   "I'll believe it when I see one."
+  ],
+  "pattern": "believe IN + something that may not exist",
+  "trap": "\"Do you believe on aliens?\" → \"believe in aliens\".",
+  "ask": "Answer the question with two reasons.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-did-you-feel-that",
+  "word": "Did you feel that?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask about a possible earthquake",
+    "def": "You ask if others also felt the ground move.",
+    "ur": "کیا تم نے بھی محسوس کیا؟",
+    "ex": "\"Did you feel that?\" \"Yes! The lamp's still moving. Let's get outside.\""
+   }
+  ],
+  "implied": "Everybody goes quiet and looks at the ceiling light. In countries without earthquakes people will think of a lorry first.",
+  "colls": [
+   "Was that an earthquake?",
+   "The lights are swinging.",
+   "It was only a small one.",
+   "Is everyone all right?"
+  ],
+  "pattern": "Did you + feel + that?",
+  "trap": "\"Did you felt it?\" → \"Did you feel that?\"",
+  "ask": "Describe an earthquake that you felt: where you were and what you did.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-the-whole-building-was-shaking",
+  "word": "The whole building was shaking.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "describe an earthquake",
+    "def": "You say that everything around you moved strongly.",
+    "ur": "پوری عمارت ہل رہی تھی",
+    "ex": "\"Were you at home?\" \"Yes, on the fifth floor. The whole building was shaking.\""
+   }
+  ],
+  "implied": "Use the past continuous for the background, then the simple past for what you did: \"It was shaking, so I ran out.\"",
+  "colls": [
+   "Things were falling off the shelves.",
+   "I couldn't stand up.",
+   "It lasted about twenty seconds.",
+   "We ran outside."
+  ],
+  "pattern": "the whole + noun + was/were + -ing",
+  "trap": "\"The whole building was vibrating by earthquake\" → \"was shaking\".",
+  "ask": "Tell an earthquake story using \"was/were + -ing\" at least three times.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-get-under-the-table",
+  "word": "Get under the table!",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "order during an earthquake",
+    "def": "You shout to people to protect their heads under furniture.",
+    "ur": "میز کے نیچے ہو جاؤ!",
+    "ex": "\"It's an earthquake! Get under the table!\" \"Hold on to the leg!\""
+   }
+  ],
+  "implied": "In danger, short orders are right, and nobody expects \"please\". Schools teach \"drop, cover and hold on\".",
+  "colls": [
+   "Stay away from the windows!",
+   "Cover your head!",
+   "Don't use the lift!",
+   "Hold on!"
+  ],
+  "pattern": "Get + under/out/down/back!",
+  "trap": "\"Go to under the table\" → \"Get under the table!\"",
+  "ask": "Give five short orders that could save lives in an earthquake.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-were-all-safe-thank-god",
+  "word": "We're all safe, thank God.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell people you are not hurt",
+    "def": "You tell worried friends that nobody in your family is hurt.",
+    "ur": "اللہ کا شکر ہے، ہم سب خیریت سے ہیں",
+    "ex": "\"I've just seen the news. Are you OK?\" \"We're all safe, thank God. The house has a few cracks.\""
+   }
+  ],
+  "implied": "Give this first and the details afterwards. \"Thank God\" is used by religious and non-religious people alike.",
+  "colls": [
+   "Nobody's hurt.",
+   "We're fine, don't worry.",
+   "Thanks for checking on us.",
+   "I'll call you later."
+  ],
+  "pattern": "We're all + safe/fine",
+  "trap": "\"We are all in safe\" → \"We're all safe\".",
+  "ask": "A friend abroad writes after a flood in your city. Reply in three sentences.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-weve-been-told-to-leave",
+  "word": "We've been told to leave.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say officials ordered you out",
+    "def": "You say that the authorities want people to go to a safer place.",
+    "ur": "ہمیں یہاں سے نکلنے کو کہا گیا ہے",
+    "ex": "\"Why are you packing?\" \"We've been told to leave. The river's still rising.\""
+   }
+  ],
+  "implied": "Official words are \"evacuate\" and \"evacuation\"; families simply say this. Do not wait for a second warning.",
+  "colls": [
+   "Take only what you need.",
+   "Where are we supposed to go?",
+   "Have you got your documents?",
+   "When can we go back?"
+  ],
+  "pattern": "have been told + TO + verb",
+  "trap": "\"They told to leave us\" → \"They've told us to leave\" or \"We've been told to leave\".",
+  "ask": "You have ten minutes to leave. What do you take, and what do you tell your neighbour?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-space-sky-the-roads-been-washed-away",
+  "word": "The road's been washed away.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "the flood destroyed the road",
+    "def": "You say that water has destroyed a road or bridge.",
+    "ur": "سڑک بہہ گئی ہے",
+    "ex": "\"Can you get to the village?\" \"Not by car. The road's been washed away.\""
+   }
+  ],
+  "implied": "Every summer someone needs this sentence in the north of Pakistan. It tells listeners that help will be slow.",
+  "colls": [
+   "We're completely cut off.",
+   "The bridge is gone.",
+   "There's no way through.",
+   "They're sending a helicopter."
+  ],
+  "pattern": "be washed away (BY + water)",
+  "trap": "\"Road is finished by water\" → \"The road's been washed away\".",
+  "ask": "Explain on the phone why you cannot reach a wedding because of rain.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

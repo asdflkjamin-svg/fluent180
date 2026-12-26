@@ -25,23 +25,23 @@ p breaking news ABOUT/FROM ...
 t "A breaking news came" → "There was some breaking news". It cannot be counted.
 a Where do you hear breaking news first, and do you trust it?
 
-# journalist | /ˈdʒɜː.nə.lɪst/ | JUR-nuh-list | B1
-= noun | L | person who reports the news | A person whose job is to find, write or present news stories. | صحافی | A journalist rang to ask about the flood. | woman with a notebook interviewing a farmer beside a flooded field
-i A neutral, respectful word. "The media" or "the press" is used when people complain about them all together.
-c a freelance journalist; a political journalist; talk to a journalist
-p a journalist WITH/FOR + newspaper or channel
-t "He is a media person" → "He's a journalist" or "He works in the media".
-a What question would you ask if you were a journalist in your town?
-s reporter = a journalist who goes out to the event and describes it; presenter = the person who reads or hosts the programme
+# the press | /ðə ˈpres/ | dhuh PRESS | B2
+= noun | L | newspapers and reporters | Newspapers, news websites and the people who write for them. | پریس، صحافی اور اخبارات | The minister refused to talk to the press. | crowd of reporters holding microphones toward a woman outside a courthouse
+i "The press" sounds a little serious. Everyday people say "the papers" for newspapers and "the media" for everything, including TV.
+c talk to the press; the local press; freedom of the press; a press conference; get a bad press
+p the press + IS or ARE (both are used in British English)
+t "He is a press reporter" → "He's a journalist". And "Press" on a car is a South Asian habit that means nothing abroad.
+a How free is the press in your country, in your view?
+s the media = wider: TV, radio, papers and online news together
 
-# article | /ˈɑː.tɪ.kəl/ | AH-ti-kul | A2
-= noun | L | piece of writing in a paper or online | One piece of writing about a subject in a newspaper, magazine or website. | مضمون | I read an interesting article about sleep. | person on a train reading a magazine spread with a large photo
-i "I read an article that said ..." is a very common way to bring a topic into a chat. It also shows that the idea is not your own.
-c read an article; write an article; an article about; a newspaper article; an online article
-p an article ABOUT/ON something
-t "I read in one article" → "I read in an article". Use "a/an", not "one", when the number does not matter.
-a Tell me about an article you read recently.
-s essay = a piece written for school or university; column = a regular piece by the same writer
+# front page | /ˌfrʌnt ˈpeɪdʒ/ | frunt PAYJ | B1
+= noun | L | first page of a newspaper | The first page of a newspaper, where the most important stories go. | پہلا صفحہ، صفحۂ اوّل | The flood was on the front page of every paper. | stack of folded newspapers on a shop counter with a large storm photo
+i "Front-page news" means something really important. People joke about small family events: "Dad cooked dinner. That's front-page news!"
+c on the front page; front-page news; make the front page; a front-page story
+p ON the front page; front-page + noun (with a hyphen)
+t "In the first page" → "on the front page". English uses "on" with pages of a newspaper.
+a What would you like to see on the front page tomorrow?
+o back page
 
 # reliable source | /rɪˌlaɪ.ə.bəl ˈsɔːs/ | ri-ly-uh-bul SORSS | B2 | neutral | positive
 = noun | L | place you can trust for information | A person, website or paper whose information is usually true. | معتبر ذریعہ | Check it with a reliable source before you share it. | student at a library table comparing two open books carefully
@@ -349,12 +349,12 @@ p Let's not + base verb
 t "Let's don't talk" → "Let's not talk".
 a Two guests begin to argue about politics. Stop them kindly and offer a new topic.
 
-# Where did you read that? | | | B1 | neutral
-= phrase | L | ask for the source | You ask where some information comes from. | یہ آپ نے کہاں پڑھا؟ | "Apparently they're closing the airport." "Really? Where did you read that?"
-i With a curious voice it is interest; with a flat voice it means "I don't believe you".
-c Is that true?; Who told you that?; Are you sure about that?; I saw it online.
-p Where did you + base verb + that?
-t "From where you read it?" → "Where did you read that?"
+# Is that actually true? | | | B1 | neutral
+= phrase | L | doubt a piece of news | You ask whether a story is real, because it sounds strange. | کیا یہ واقعی سچ ہے؟ | "They're closing the airport for a year." "Is that actually true? I haven't seen it anywhere."
+i With a curious voice it is interest; with a flat voice it means "I don't believe you". "Actually" makes the doubt softer.
+c Are you sure about that?; Who told you that?; That doesn't sound right.; Let me look it up.
+p Is that + actually + true?
+t "Is it a true?" → "Is that true?" "True" is an adjective, so there is no "a".
 a A friend shares a strange story. Question it politely.
 
 # You can't believe everything you read. | | | B1 | neutral

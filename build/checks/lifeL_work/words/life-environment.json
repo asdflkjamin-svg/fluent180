@@ -1,0 +1,1383 @@
+[
+ {
+  "id": "lf-environment-the-environment",
+  "word": "the environment",
+  "ipa": "/ði ɪnˈvaɪ.rən.mənt/",
+  "say": "dhee in-VY-run-munt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the natural world around us",
+    "def": "The air, water, land, animals and plants around us.",
+    "ur": "ماحول",
+    "ex": "Plastic is bad for the environment.",
+    "photo": "clear river running through green hills under a bright sky"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "conditions around a person",
+    "def": "The conditions in which someone lives, works or learns.",
+    "ur": "ماحول، فضا",
+    "ex": "It's a friendly working environment.",
+    "photo": "relaxed office team laughing together around a shared table"
+   }
+  ],
+  "implied": "With \"the\" it means nature. Without nature in mind, name the type: \"a work environment\", \"a safe environment\".",
+  "colls": [
+   "protect the environment",
+   "good for the environment",
+   "harm the environment",
+   "a learning environment"
+  ],
+  "pattern": "THE environment (nature); a/an + adjective + environment (conditions)",
+  "trap": "\"The environment of the party was good\" → \"The atmosphere at the party was good\". Also do not lose the middle \"n\": en-vi-RON-ment in spelling.",
+  "ask": "What is the biggest danger to the environment in your area?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-climate-change",
+  "word": "climate change",
+  "ipa": "/ˈklaɪ.mət ˌtʃeɪndʒ/",
+  "say": "KLY-mut chaynj",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "long-term change in the world's weather",
+    "def": "The way the world's weather is changing, mainly because of human activity.",
+    "ur": "موسمیاتی تبدیلی",
+    "ex": "Farmers here can already see climate change.",
+    "photo": "farmer standing on dry cracked earth and looking up at the sky"
+   }
+  ],
+  "implied": "Weather is today; climate is the pattern over many years. One cold day does not disprove it, though somebody always says so.",
+  "colls": [
+   "fight climate change",
+   "the effects of climate change",
+   "caused by climate change",
+   "tackle climate change"
+  ],
+  "pattern": "climate change (uncountable, no article)",
+  "trap": "\"The climate is hot today\" → \"The weather is hot today\". And no \"the\": \"the climate change\" → \"climate change\".",
+  "ask": "What signs of climate change have you noticed yourself?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-global-warming",
+  "word": "global warming",
+  "ipa": "/ˌɡləʊ.bəl ˈwɔː.mɪŋ/",
+  "say": "gloh-bul WOR-ming",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "the earth getting hotter",
+    "def": "The slow rise in the temperature of the whole earth.",
+    "ur": "عالمی حدت",
+    "ex": "Global warming is melting the ice at the poles.",
+    "photo": "polar bear standing alone on a small piece of floating ice"
+   }
+  ],
+  "implied": "An older, narrower term than \"climate change\". On a freezing day people joke, \"So much for global warming!\"",
+  "colls": [
+   "cause global warming",
+   "slow down global warming",
+   "the effects of global warming"
+  ],
+  "pattern": "global warming (uncountable)",
+  "trap": "\"Warming\" is WOR-ming, like \"war\", not \"farming\".",
+  "ask": "How will global warming change daily life in your city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-greenhouse-gas",
+  "word": "greenhouse gas",
+  "ipa": "/ˌɡriːn.haʊs ˈɡæs/",
+  "say": "green-howss GASS",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "gas that traps heat",
+    "def": "A gas, such as carbon dioxide, that keeps heat close to the earth.",
+    "ur": "گرین ہاؤس گیس، حرارت روکنے والی گیس",
+    "ex": "Cows produce a lot of greenhouse gas.",
+    "photo": "herd of cows on a field with factory smoke in the distance"
+   }
+  ],
+  "implied": "Useful for IELTS and news, rare at the dinner table, where people just say \"carbon\" or \"pollution\".",
+  "colls": [
+   "greenhouse gas emissions",
+   "produce greenhouse gases",
+   "cut greenhouse gases"
+  ],
+  "pattern": "usually plural: greenhouse gases",
+  "trap": "This is not the cooking \"gas\" at home. \"Green house gas\" → \"greenhouse\", one word, like the glass building for plants.",
+  "ask": "Which everyday activities produce greenhouse gases?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "A greenhouse lets the sun in and keeps the heat inside; so do these gases."
+ },
+ {
+  "id": "lf-environment-emissions",
+  "word": "emissions",
+  "ipa": "/iˈmɪʃ.ənz/",
+  "say": "i-MISH-unz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "gases sent into the air",
+    "def": "Gases that cars, factories and power stations send out into the air.",
+    "ur": "خارج ہونے والی گیسیں، اخراج",
+    "ex": "The city wants to cut emissions from old buses.",
+    "photo": "old bus pulling away with a thick cloud of dark smoke"
+   }
+  ],
+  "implied": "A word from news and car sales. \"Zero-emission\" on a car or bus means it is electric.",
+  "colls": [
+   "carbon emissions",
+   "cut emissions",
+   "car emissions",
+   "zero emissions",
+   "an emissions test"
+  ],
+  "pattern": "emissions FROM + source; cut/reduce emissions BY + amount",
+  "trap": "\"Emission of smoke is there\" → \"It gives off a lot of smoke\".",
+  "ask": "How could your city cut emissions?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-carbon-footprint",
+  "word": "carbon footprint",
+  "ipa": "/ˌkɑː.bən ˈfʊt.prɪnt/",
+  "say": "kah-bun FUUT-print",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "total pollution one person causes",
+    "def": "The amount of carbon dioxide produced by what a person or company does.",
+    "ur": "کسی فرد کا پیدا کردہ کاربن",
+    "ex": "Flying less is the quickest way to cut your carbon footprint.",
+    "photo": "single muddy footprint on a path beside fresh green grass"
+   }
+  ],
+  "implied": "It often makes people feel a little guilty. Asking about someone else's footprint sounds like a lecture; talk about your own.",
+  "colls": [
+   "reduce your carbon footprint",
+   "a large carbon footprint",
+   "work out your carbon footprint"
+  ],
+  "pattern": "the carbon footprint OF something; cut/reduce + my/our + carbon footprint",
+  "trap": "\"My carbon footprints\" → singular: \"my carbon footprint\".",
+  "ask": "What makes up most of your carbon footprint?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "Like the mark your foot leaves behind on the ground."
+ },
+ {
+  "id": "lf-environment-fossil-fuels",
+  "word": "fossil fuels",
+  "ipa": "/ˈfɒs.əl ˌfjuː.əlz/",
+  "say": "FOSS-ul fyoo-ulz",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "coal, oil and gas",
+    "def": "Fuels such as coal, oil and gas that formed underground over millions of years.",
+    "ur": "معدنی ایندھن",
+    "ex": "Most of our electricity still comes from fossil fuels.",
+    "photo": "oil pump working in a flat desert at sunset"
+   }
+  ],
+  "implied": "It almost always appears in an argument for change, so it sounds slightly critical.",
+  "colls": [
+   "burn fossil fuels",
+   "depend on fossil fuels",
+   "move away from fossil fuels",
+   "run on fossil fuels"
+  ],
+  "pattern": "usually plural; burn / depend ON fossil fuels",
+  "trap": "\"Fossils fuel\" → \"fossil fuels\". Only the second word is plural.",
+  "ask": "How would your day change without fossil fuels?",
+  "syn": [],
+  "opp": [
+   "renewable energy"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-coal",
+  "word": "coal",
+  "ipa": "/kəʊl/",
+  "say": "KOHL",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "black rock burned for heat",
+    "def": "A hard black rock dug from the ground and burned to make heat or electricity.",
+    "ur": "پتھر کا کوئلہ",
+    "ex": "The old power station ran on coal.",
+    "photo": "heap of shiny black rocks beside a shovel"
+   }
+  ],
+  "implied": "In Britain it brings back memories of mines, miners and cold houses. For a barbecue the word is \"charcoal\".",
+  "colls": [
+   "burn coal",
+   "a coal mine",
+   "a lump of coal",
+   "a coal fire"
+  ],
+  "pattern": "coal (uncountable); a lump/piece of coal",
+  "trap": "The wood kind for grilling is not \"coal\" in a shop → \"a bag of charcoal\".",
+  "ask": "Did people in your family ever cook or heat with coal?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-renewable-energy",
+  "word": "renewable energy",
+  "ipa": "/rɪˌnjuː.ə.bəl ˈen.ə.dʒi/",
+  "say": "ri-nyoo-uh-bul EN-uh-jee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "power that never runs out",
+    "def": "Energy from sources that do not run out, such as sun, wind and water.",
+    "ur": "قابلِ تجدید توانائی",
+    "ex": "The whole village runs on renewable energy.",
+    "photo": "rows of solar panels on a hillside with sheep grazing between them"
+   }
+  ],
+  "implied": "A hopeful term. In chat people simply name the type: \"We've gone solar.\"",
+  "colls": [
+   "switch to renewable energy",
+   "invest in renewable energy",
+   "a source of renewable energy",
+   "renewables"
+  ],
+  "pattern": "renewable energy (uncountable); renewables (plural noun)",
+  "trap": "\"Energies\" → \"energy\" or \"sources of energy\".",
+  "ask": "Which kind of renewable energy suits your country best?",
+  "syn": [],
+  "opp": [
+   "fossil fuels"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-wind-turbine",
+  "word": "wind turbine",
+  "ipa": "/ˈwɪnd ˌtɜː.baɪn/",
+  "say": "WIND tur-byn",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tall machine that makes power from wind",
+    "def": "A tall tower with large blades that turn in the wind to make electricity.",
+    "ur": "ہوا سے بجلی بنانے والی چکی",
+    "ex": "You can see the wind turbines from the motorway.",
+    "photo": "row of tall white towers with three blades above green fields"
+   }
+  ],
+  "implied": "Some people find them beautiful and others say they spoil the view, so they start friendly arguments. A group of them is a \"wind farm\".",
+  "colls": [
+   "a row of wind turbines",
+   "put up a wind turbine",
+   "offshore wind turbines",
+   "a wind farm"
+  ],
+  "pattern": "a wind turbine (countable)",
+  "trap": "An old one that grinds flour is a \"windmill\"; \"electric fan\" is the thing in your room.",
+  "ask": "Would you mind having a wind turbine near your house?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-nuclear-power",
+  "word": "nuclear power",
+  "ipa": "/ˌnjuː.kli.ə ˈpaʊ.ə/",
+  "say": "nyoo-klee-uh POW-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "electricity made by splitting atoms",
+    "def": "Electricity produced in a power station by splitting atoms.",
+    "ur": "ایٹمی توانائی، جوہری بجلی",
+    "ex": "France gets most of its electricity from nuclear power.",
+    "photo": "huge pale cooling towers with white steam beside a river"
+   }
+  ],
+  "implied": "It divides people: clean for the air, but frightening if something goes wrong. \"Nuclear weapons\" are a separate topic.",
+  "colls": [
+   "a nuclear power station",
+   "rely on nuclear power",
+   "against nuclear power"
+  ],
+  "pattern": "nuclear power (uncountable)",
+  "trap": "Say NYOO-klee-uh, not \"NOO-kyoo-lur\".",
+  "ask": "Are you for or against nuclear power?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-sustainable",
+  "word": "sustainable",
+  "ipa": "/səˈsteɪ.nə.bəl/",
+  "say": "suh-STAY-nuh-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not using up nature",
+    "def": "Able to continue without destroying or using up what nature gives us.",
+    "ur": "پائیدار",
+    "ex": "They only sell fish from sustainable sources.",
+    "photo": "fisherman pulling a small net with a few fish into a wooden boat"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "possible to keep doing",
+    "def": "That you can continue for a long time without breaking down.",
+    "ur": "دیر تک چل سکنے والا",
+    "ex": "Working seven days a week isn't sustainable.",
+    "photo": "exhausted woman at a desk at night among empty coffee cups"
+   }
+  ],
+  "implied": "Shops love this word, and many buyers no longer believe it without facts. The second sense is common at work.",
+  "colls": [
+   "sustainable fishing",
+   "a sustainable lifestyle",
+   "sustainable fashion",
+   "not sustainable"
+  ],
+  "pattern": "be sustainable; a sustainable + noun",
+  "trap": "It does not mean \"strong\": \"a sustainable chair\" → \"a sturdy chair\".",
+  "ask": "Is your present routine sustainable?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "Sustain = keep going. Sustainable = able to keep going."
+ },
+ {
+  "id": "lf-environment-green",
+  "word": "green",
+  "ipa": "/ɡriːn/",
+  "say": "GREEN",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "good for the environment",
+    "def": "Caring about nature, or causing little harm to it.",
+    "ur": "ماحول دوست",
+    "ex": "We're trying to be greener at home.",
+    "photo": "family carrying shopping home on bicycles with cloth bags"
+   }
+  ],
+  "implied": "Light and friendly. The Green Party is a real party in many countries, so \"She votes Green\" has a capital letter.",
+  "colls": [
+   "go green",
+   "green energy",
+   "a greener lifestyle",
+   "green ideas",
+   "green spaces"
+  ],
+  "pattern": "be/go green; greener THAN",
+  "trap": "\"Green\" also means \"without experience\", and \"green with envy\" is jealous; check the context.",
+  "ask": "What is the greenest thing you do every week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-impact",
+  "word": "impact",
+  "ipa": "/ˈɪm.pækt/",
+  "say": "IM-pakt",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "force of one thing hitting another",
+    "def": "The act or force of one thing hitting another.",
+    "ur": "ٹکر، تصادم",
+    "ex": "The windscreen broke on impact.",
+    "photo": "ball frozen in the air as it hits and cracks a window"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "strong effect",
+    "def": "A strong effect that something has.",
+    "ur": "گہرا اثر",
+    "ex": "Tourism has a big impact on the mountains.",
+    "photo": "crowded mountain path with worn earth and dropped bottles"
+   }
+  ],
+  "implied": "Stronger than \"effect\", and a favourite in essays. Use it once, then change to \"effect\" or \"affect\".",
+  "colls": [
+   "have an impact on",
+   "a huge impact",
+   "environmental impact",
+   "a positive impact",
+   "on impact"
+  ],
+  "pattern": "have an impact ON something",
+  "trap": "\"It impacts on badly\" and \"give impact\" → \"It has a bad impact on ...\".",
+  "ask": "What has had the biggest impact on your town in the last ten years?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-air-quality",
+  "word": "air quality",
+  "ipa": "/ˈeə ˌkwɒl.ə.ti/",
+  "say": "AIR kwol-uh-tee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "how clean the air is",
+    "def": "How clean or dirty the air in a place is.",
+    "ur": "ہوا کا معیار",
+    "ex": "Air quality gets much worse in November.",
+    "photo": "city skyline half hidden behind thick grey haze"
+   }
+  ],
+  "implied": "Weather apps show it as a number: the higher, the dirtier. People from Lahore will find that everyone abroad understands this topic quickly.",
+  "colls": [
+   "poor air quality",
+   "check the air quality",
+   "improve air quality",
+   "air quality index"
+  ],
+  "pattern": "air quality IN + place; poor/good air quality",
+  "trap": "\"The air is having bad quality\" → \"The air quality is bad\".",
+  "ask": "What is the air quality like where you live in winter?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-toxic",
+  "word": "toxic",
+  "ipa": "/ˈtɒk.sɪk/",
+  "say": "TOK-sik",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "poisonous",
+    "def": "Containing poison; very harmful to living things.",
+    "ur": "زہریلا",
+    "ex": "The river is full of toxic waste.",
+    "photo": "dead fish floating on foamy brown river water"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "harmful to your feelings",
+    "def": "Making people unhappy over time by unkind behaviour.",
+    "ur": "زہر آلود، تکلیف دہ",
+    "ex": "She finally left that toxic relationship.",
+    "photo": "woman walking out of a house with a suitcase while a man shouts"
+   }
+  ],
+  "implied": "The second meaning is now more common in chat. It is a strong judgement, so do not use it for one small argument.",
+  "colls": [
+   "toxic waste",
+   "toxic fumes",
+   "highly toxic",
+   "a toxic relationship",
+   "a toxic workplace"
+  ],
+  "pattern": "toxic TO + living thing; toxic + noun",
+  "trap": "\"Toxicated\" does not exist; \"intoxicated\" means drunk. → \"The water is toxic\".",
+  "ask": "What makes a workplace toxic?",
+  "syn": [],
+  "opp": [
+   "harmless"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-oil-spill",
+  "word": "oil spill",
+  "ipa": "/ˈɔɪl ˌspɪl/",
+  "say": "OYL spil",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "oil leaking into the sea",
+    "def": "An accident in which oil escapes into the sea from a ship or pipe.",
+    "ur": "سمندر میں تیل کا اخراج",
+    "ex": "The oil spill killed thousands of birds.",
+    "photo": "seabird covered in black oil on a dirty beach"
+   }
+  ],
+  "implied": "It always sounds like a disaster. A little oil on the kitchen floor is \"I've spilt some oil\".",
+  "colls": [
+   "a huge oil spill",
+   "clean up an oil spill",
+   "an oil spill off the coast"
+  ],
+  "pattern": "an oil spill IN/OFF + place",
+  "trap": "\"Oil leakage in sea\" → \"an oil spill\".",
+  "ask": "Who should pay to clean up an oil spill?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-deforestation",
+  "word": "deforestation",
+  "ipa": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+  "say": "dee-for-i-STAY-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cutting down forests",
+    "def": "The cutting down of trees over large areas.",
+    "ur": "جنگلات کی کٹائی",
+    "ex": "Deforestation makes floods worse.",
+    "photo": "bare hillside covered with tree stumps beside remaining forest"
+   }
+  ],
+  "implied": "An essay word. In conversation say \"They're cutting down all the trees\".",
+  "colls": [
+   "cause deforestation",
+   "stop deforestation",
+   "the effects of deforestation"
+  ],
+  "pattern": "deforestation (uncountable)",
+  "trap": "\"Cutting of the trees is going on\" → \"They're cutting down the trees\".",
+  "ask": "What happens to a valley after its trees are gone?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "de (away) + forest + ation: taking the forest away."
+ },
+ {
+  "id": "lf-environment-endangered",
+  "word": "endangered",
+  "ipa": "/ɪnˈdeɪn.dʒəd/",
+  "say": "in-DAYN-jud",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "at risk of dying out",
+    "def": "So few in number that the type of animal or plant may soon disappear.",
+    "ur": "معدومی کے خطرے سے دوچار",
+    "ex": "The snow leopard is an endangered species.",
+    "photo": "snow leopard resting on a rocky ledge in light snow"
+   }
+  ],
+  "implied": "Used with a smile for things going out of fashion: \"People who write letters are an endangered species.\"",
+  "colls": [
+   "an endangered species",
+   "critically endangered",
+   "protect endangered animals"
+  ],
+  "pattern": "be endangered; endangered + noun",
+  "trap": "\"In danger\" is any danger now; \"endangered\" is a whole species. \"The boy is endangered\" → \"The boy is in danger\".",
+  "ask": "Which endangered animals live in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-extinct",
+  "word": "extinct",
+  "ipa": "/ɪkˈstɪŋkt/",
+  "say": "ik-STINKT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "no longer existing",
+    "def": "Of a type of animal or plant: with none left alive.",
+    "ur": "ناپید، معدوم",
+    "ex": "Nobody knows exactly why the dinosaurs became extinct.",
+    "photo": "huge dinosaur skeleton standing in a museum hall"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "no longer active",
+    "def": "Of a volcano: never going to erupt again.",
+    "ur": "مردہ، خاموش (آتش فشاں)",
+    "ex": "The castle stands on an extinct volcano.",
+    "photo": "old stone castle on a steep dark rock above a city"
+   }
+  ],
+  "implied": "Final: there is no \"a little extinct\". People joke that handwriting or cheap rent is \"nearly extinct\".",
+  "colls": [
+   "become extinct",
+   "go extinct",
+   "an extinct species",
+   "almost extinct"
+  ],
+  "pattern": "become/go extinct",
+  "trap": "\"They got extincted\" → \"They became extinct\" or \"They died out\".",
+  "ask": "Which animal would you bring back if it were extinct?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-habitat",
+  "word": "habitat",
+  "ipa": "/ˈhæb.ɪ.tæt/",
+  "say": "HAB-i-tat",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "natural home of an animal",
+    "def": "The natural place where an animal or plant lives.",
+    "ur": "قدرتی مسکن",
+    "ex": "The new road destroyed the birds' habitat.",
+    "photo": "heron standing among tall reeds at the edge of a marsh"
+   }
+  ],
+  "implied": "For animals and plants. Said about a person it is a joke: \"Here he is in his natural habitat: the sofa.\"",
+  "colls": [
+   "natural habitat",
+   "lose their habitat",
+   "protect a habitat",
+   "destroy a habitat"
+  ],
+  "pattern": "the habitat OF something; in + its + natural habitat",
+  "trap": "It is not \"habit\": \"natural habit of lions\" → \"the lions' natural habitat\".",
+  "ask": "Describe the habitat of an animal you like.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-glacier",
+  "word": "glacier",
+  "ipa": "/ˈɡlæs.i.ə/",
+  "say": "GLASS-ee-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "slow river of ice",
+    "def": "A huge mass of ice that moves very slowly down a mountain.",
+    "ur": "گلیشیئر، برفانی تودہ",
+    "ex": "The glacier has moved back half a mile in fifty years.",
+    "photo": "wide tongue of blue-white ice between dark mountain walls"
+   }
+  ],
+  "implied": "Pakistan has more glaciers than almost anywhere outside the poles, which surprises people abroad: a good thing to mention.",
+  "colls": [
+   "a melting glacier",
+   "walk on a glacier",
+   "the glacier is shrinking"
+  ],
+  "pattern": "a glacier (countable)",
+  "trap": "Americans say GLAY-shur. A mass of snow that falls suddenly is an \"avalanche\", not a glacier.",
+  "ask": "Have you seen a glacier? What did it look like?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-sea-level",
+  "word": "sea level",
+  "ipa": "/ˈsiː ˌlev.əl/",
+  "say": "SEE lev-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "average height of the sea",
+    "def": "The normal height of the sea, used for measuring land.",
+    "ur": "سطحِ سمندر",
+    "ex": "Murree is over two thousand metres above sea level.",
+    "photo": "waves reaching the doorsteps of small houses on a flat coast"
+   }
+  ],
+  "implied": "Used with mountains (height) and climate news (rising seas).",
+  "colls": [
+   "above sea level",
+   "below sea level",
+   "rising sea levels",
+   "at sea level"
+  ],
+  "pattern": "above/below/at sea level (no article)",
+  "trap": "\"Above from the sea level\" → \"above sea level\".",
+  "ask": "How far above sea level is your hometown?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-extreme-weather",
+  "word": "extreme weather",
+  "ipa": "/ɪkˌstriːm ˈweð.ə/",
+  "say": "ik-streem WEDH-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "unusually violent weather",
+    "def": "Very hot, cold, wet or windy weather that causes damage.",
+    "ur": "شدید موسم",
+    "ex": "Extreme weather has closed the airport twice this year.",
+    "photo": "palm trees bending in a violent storm over a flooded road"
+   }
+  ],
+  "implied": "The careful phrase of news readers and insurers. Friends just say \"The weather's gone mad\".",
+  "colls": [
+   "extreme weather events",
+   "extreme weather warning",
+   "cope with extreme weather"
+  ],
+  "pattern": "extreme weather (uncountable)",
+  "trap": "\"An extreme weather\" → \"extreme weather\" or \"an extreme weather event\".",
+  "ask": "What extreme weather have you lived through?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-water-shortage",
+  "word": "water shortage",
+  "ipa": "/ˈwɔː.tə ˌʃɔː.tɪdʒ/",
+  "say": "WOR-tuh shor-tij",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "not enough water",
+    "def": "A situation in which there is not enough water for people's needs.",
+    "ur": "پانی کی قلت",
+    "ex": "There's a water shortage every summer in Karachi.",
+    "photo": "women with plastic cans waiting beside a water tanker"
+   }
+  ],
+  "implied": "In Britain a dry summer brings a \"hosepipe ban\": you may not water the garden with a hose. It is a rule, with a fine.",
+  "colls": [
+   "a severe water shortage",
+   "face a water shortage",
+   "during a water shortage"
+  ],
+  "pattern": "a shortage OF water; a water shortage",
+  "trap": "\"Shortness of water\" → \"a shortage of water\".",
+  "ask": "How does your family manage during a water shortage?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-run-on",
+  "word": "run on",
+  "ipa": "/ˈrʌn ɒn/",
+  "say": "RUN on",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "use as its power",
+    "def": "To use a particular fuel or type of power to work.",
+    "ur": "(کسی ایندھن) پر چلنا",
+    "ex": "These buses run on natural gas.",
+    "photo": "clean modern city bus at a stop on a sunny day"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "keep going thanks to something",
+    "def": "To keep working only because of food, drink or feeling.",
+    "ur": "کے سہارے چلنا",
+    "ex": "I'm running on coffee today.",
+    "photo": "tired young man at a desk with a row of empty mugs"
+   }
+  ],
+  "implied": "The joke use is very common in offices and among new parents: \"I'm running on three hours' sleep.\"",
+  "colls": [
+   "run on electricity",
+   "run on batteries",
+   "run on diesel",
+   "run on coffee"
+  ],
+  "pattern": "run ON + fuel",
+  "trap": "\"It runs by petrol\" or \"with petrol\" → \"It runs on petrol\".",
+  "ask": "What does your family's car or motorbike run on? And you, in the morning?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-cut-back-on",
+  "word": "cut back on",
+  "ipa": "/ˌkʌt ˈbæk ɒn/",
+  "say": "kut BAK on",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "use or spend less",
+    "def": "To reduce how much of something you use, buy or do.",
+    "ur": "کم کرنا",
+    "ex": "We're cutting back on plastic.",
+    "photo": "shopper choosing loose apples and leaving plastic-wrapped ones on the shelf"
+   }
+  ],
+  "implied": "It means less, not zero, so it is an honest promise. Also used for money: \"We're cutting back this month.\"",
+  "colls": [
+   "cut back on plastic",
+   "cut back on flying",
+   "cut back on spending",
+   "have to cut back"
+  ],
+  "pattern": "cut back ON something / ON doing",
+  "trap": "\"Cut back the plastic\" → \"cut back on plastic\". Without \"on\", you cut back a bush.",
+  "ask": "What are you trying to cut back on?",
+  "syn": [
+   {
+    "w": "cut down on",
+    "diff": "the same; very common for food and smoking"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-do-your-bit",
+  "word": "do your bit",
+  "ipa": "/ˌduː jɔː ˈbɪt/",
+  "say": "doo yor BIT",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "help with your small share",
+    "def": "To do a fair, small part of a big shared job.",
+    "ur": "اپنے حصے کا کام کرنا",
+    "ex": "Everyone can do their bit, even children.",
+    "photo": "small boy putting a bottle into a recycling box at home"
+   }
+  ],
+  "implied": "Modest and cheerful; it says \"I'm no hero, but I help\". Americans say \"do your part\".",
+  "colls": [
+   "do your bit for the environment",
+   "do our bit",
+   "try to do your bit"
+  ],
+  "pattern": "do + my/your/our + bit (FOR something)",
+  "trap": "\"I did my duty\" sounds military or official → \"I did my bit\".",
+  "ask": "How do you do your bit at home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-wasteful",
+  "word": "wasteful",
+  "ipa": "/ˈweɪst.fəl/",
+  "say": "WAYST-ful",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "using too much",
+    "def": "Using more than is needed, so that some is lost.",
+    "ur": "فضول خرچ، ضائع کرنے والا",
+    "ex": "It's wasteful to leave the heating on all day.",
+    "photo": "open window above a hot radiator in an empty room"
+   }
+  ],
+  "implied": "It criticises the action more than the person: \"That's a bit wasteful\" is softer than \"You waste everything\".",
+  "colls": [
+   "a bit wasteful",
+   "wasteful packaging",
+   "a wasteful habit",
+   "terribly wasteful"
+  ],
+  "pattern": "It is wasteful TO do something; wasteful OF something",
+  "trap": "\"Wastage\" is common in South Asia → \"It's a waste of food\", not \"wastage of food\".",
+  "ask": "What is the most wasteful habit in your home?",
+  "syn": [],
+  "opp": [
+   "economical"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-activist",
+  "word": "activist",
+  "ipa": "/ˈæk.tɪ.vɪst/",
+  "say": "AK-ti-vist",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who works for change",
+    "def": "A person who takes public action to bring about change.",
+    "ur": "سرگرم کارکن",
+    "ex": "Activists climbed the tower to hang a banner.",
+    "photo": "young people linking arms in front of a large old tree"
+   }
+  ],
+  "implied": "Neutral in the news. Some people use it proudly, and others with irritation when a road is blocked.",
+  "colls": [
+   "a climate activist",
+   "a human rights activist",
+   "a group of activists"
+  ],
+  "pattern": "a + topic + activist",
+  "trap": "\"Social worker\" is a paid, trained job abroad; a person who protests is an \"activist\".",
+  "ask": "Would you call yourself an activist about anything?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-fast-fashion",
+  "word": "fast fashion",
+  "ipa": "/ˌfɑːst ˈfæʃ.ən/",
+  "say": "fahst FASH-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "cheap clothes worn briefly",
+    "def": "Cheap clothes made quickly, worn a few times and thrown away.",
+    "ur": "سستے، جلد پھینکے جانے والے کپڑے",
+    "ex": "I've stopped buying fast fashion.",
+    "photo": "huge heap of colourful unwanted clothes on open ground"
+   }
+  ],
+  "implied": "Critical, like \"fast food\". Many clothes are made in Pakistan and Bangladesh, so you may have something interesting to add.",
+  "colls": [
+   "give up fast fashion",
+   "a fast-fashion brand",
+   "the cost of fast fashion"
+  ],
+  "pattern": "fast fashion (uncountable)",
+  "trap": "It does not mean the latest style: \"She wears fast fashion\" is no compliment → \"She's very fashionable\".",
+  "ask": "How many times do you wear a shirt before you get rid of it?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-greenwashing",
+  "word": "greenwashing",
+  "ipa": "/ˈɡriːn.wɒʃ.ɪŋ/",
+  "say": "GREEN-wosh-ing",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "pretending to be green",
+    "def": "When a company pretends to care for nature in order to sell more.",
+    "ur": "ماحول دوستی کا دکھاوا",
+    "ex": "Calling bottled water \"natural\" is just greenwashing.",
+    "photo": "plastic bottles arranged among fresh leaves and moss for a photograph"
+   }
+  ],
+  "implied": "A sharp word for doubt about adverts. Saying it shows that you read past the green leaf on the packet.",
+  "colls": [
+   "pure greenwashing",
+   "accuse a company of greenwashing",
+   "an example of greenwashing"
+  ],
+  "pattern": "greenwashing (uncountable); accuse someone OF greenwashing",
+  "trap": "It has nothing to do with laundry. For an honest company say \"They're genuinely green\".",
+  "ask": "Have you seen an advert that looked like greenwashing?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "From \"whitewash\": painting over something dirty so it looks clean."
+ },
+ {
+  "id": "lf-environment-dont-leave-the-tap-running",
+  "word": "Don't leave the tap running.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask someone to stop wasting water",
+    "def": "You tell someone to turn off the water while they are not using it.",
+    "ur": "نل کھلا مت چھوڑو",
+    "ex": "\"Don't leave the tap running while you brush your teeth.\" \"Oops, sorry.\""
+   }
+  ],
+  "implied": "Normal from parents and flatmates. To a guest, just turn it off quietly yourself.",
+  "colls": [
+   "Turn it off properly.",
+   "You've left the light on.",
+   "Who left the heating on?"
+  ],
+  "pattern": "leave + thing + -ing / on / open",
+  "trap": "\"Don't open the tap for long time\" → \"Don't leave the tap running\". Taps are \"on\" and \"off\", not \"open\" and \"closed\".",
+  "ask": "Remind a flatmate kindly about water, lights and heating.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-ive-brought-my-own-bag-thanks",
+  "word": "I've brought my own bag, thanks.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "refuse a shop bag",
+    "def": "You tell the cashier that you do not need a bag.",
+    "ur": "شکریہ، میرے پاس اپنا تھیلا ہے",
+    "ex": "\"Do you need a bag?\" \"I've brought my own, thanks.\""
+   }
+  ],
+  "implied": "Bags cost money in many countries, so the question is really \"Do you want to buy one?\"",
+  "colls": [
+   "No bag, thanks.",
+   "I don't need a bag.",
+   "I'll just carry it.",
+   "Have you got a paper one?"
+  ],
+  "pattern": "have brought + my own + noun",
+  "trap": "\"I have my own shopper\" → \"I've brought my own bag\". A \"shopper\" is a person who shops.",
+  "ask": "The cashier asks if you need a bag. Answer in two ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-can-i-refill-my-bottle-here",
+  "word": "Can I refill my bottle here?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for free water",
+    "def": "You ask if you may fill your water bottle.",
+    "ur": "کیا میں یہاں بوتل بھر سکتا ہوں؟",
+    "ex": "\"Excuse me, can I refill my bottle here?\" \"Of course, there's a tap by the door.\""
+   }
+  ],
+  "implied": "Perfectly normal in cafes, stations and airports, and it is not begging. In Britain tap water is safe to drink.",
+  "colls": [
+   "Could you fill this up for me?",
+   "Is there a water fountain?",
+   "Is this drinking water?"
+  ],
+  "pattern": "Can/Could I + refill + thing + here?",
+  "trap": "\"Can you give me water in this bottle?\" is fine; do not ask for \"filter water\" → \"drinking water\".",
+  "ask": "You are in a cafe with an empty bottle. Ask nicely.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-it-gets-hotter-every-year",
+  "word": "It gets hotter every year.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain about rising heat",
+    "def": "You say that each summer is worse than the last one.",
+    "ur": "ہر سال گرمی بڑھتی جا رہی ہے",
+    "ex": "\"I can't sleep in this heat.\" \"I know. It gets hotter every year.\""
+   }
+  ],
+  "implied": "Small talk that can stay light or lead into climate change. Agreement is the expected answer.",
+  "colls": [
+   "Summers never used to be like this.",
+   "The seasons are all mixed up.",
+   "It's not normal, this weather."
+  ],
+  "pattern": "get + comparative + every year",
+  "trap": "\"Day by day the heat is becoming more\" → \"It gets hotter every year\".",
+  "ask": "Compare the summers of your childhood with summers now.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-what-difference-can-one-person-make",
+  "word": "What difference can one person make?",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "doubt that small actions help",
+    "def": "You say that one person's effort seems too small to matter.",
+    "ur": "ایک آدمی کے کرنے سے کیا ہوتا ہے؟",
+    "ex": "\"You should cycle to work.\" \"What difference can one person make?\" \"More than you think.\""
+   }
+  ],
+  "implied": "Not a real question: it is a tired excuse or an honest worry. The usual reply is \"Every little helps\".",
+  "colls": [
+   "It's a drop in the ocean.",
+   "Someone has to start.",
+   "If everyone thought like that ..."
+  ],
+  "pattern": "What difference + can/does + subject + make?",
+  "trap": "\"What one person can do?\" → \"What can one person do?\" The helping verb comes before the subject.",
+  "ask": "A friend says this. Convince them that small actions matter.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-every-little-helps",
+  "word": "Every little helps.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "small amounts are useful",
+    "def": "You say that even a small effort or amount is worth it.",
+    "ur": "قطرہ قطرہ دریا بنتا ہے",
+    "ex": "\"I only saved a couple of pounds.\" \"Every little helps.\""
+   }
+  ],
+  "implied": "Encouraging, and good for money, effort and nature. It thanks people without pretending the help was big.",
+  "colls": [
+   "It all adds up.",
+   "It's better than nothing.",
+   "It's a start."
+  ],
+  "pattern": "fixed phrase",
+  "trap": "\"Every little help\" → \"Every little helps\", with an \"s\".",
+  "ask": "Give three small actions at home and end with this phrase.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-were-trying-to-use-the-car-less",
+  "word": "We're trying to use the car less.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "explain a greener habit",
+    "def": "You say that your family is driving less than before.",
+    "ur": "ہم گاڑی کم استعمال کرنے کی کوشش کر رہے ہیں",
+    "ex": "\"Did you come by bus?\" \"Yes, we're trying to use the car less.\""
+   }
+  ],
+  "implied": "\"We're trying to\" is modest: it does not tell the other person what to do, so nobody feels judged.",
+  "colls": [
+   "We've given up plastic bottles.",
+   "We're eating less meat.",
+   "We walk whenever we can."
+  ],
+  "pattern": "be trying + TO + verb + less/more",
+  "trap": "\"We are trying to less use the car\" → \"to use the car less\". \"Less\" goes at the end.",
+  "ask": "Tell a friend about two habits you are trying to change.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-you-can-hardly-breathe-out-there",
+  "word": "You can hardly breathe out there.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "the air is terrible",
+    "def": "You say that the air outside is so dirty or hot that breathing is difficult.",
+    "ur": "باہر تو سانس لینا مشکل ہے",
+    "ex": "\"Shall we walk?\" \"No, you can hardly breathe out there today.\""
+   }
+  ],
+  "implied": "A strong complaint about smoke, smog or heat. \"You\" means everybody.",
+  "colls": [
+   "The smog's awful today.",
+   "Wear a mask.",
+   "My eyes are burning.",
+   "Keep the windows shut."
+  ],
+  "pattern": "can hardly + base verb",
+  "trap": "\"You can't hardly breathe\" has two negatives → \"You can hardly breathe\".",
+  "ask": "Describe the worst air you have ever been in.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-environment-weve-only-got-one-planet",
+  "word": "We've only got one planet.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "we must look after the earth",
+    "def": "You say that people must protect the earth because there is no other.",
+    "ur": "ہمارے پاس ایک ہی زمین ہے",
+    "ex": "\"Why do you bother with all this recycling?\" \"Well, we've only got one planet.\""
+   }
+  ],
+  "implied": "Short and hard to argue with. Say it lightly, or it sounds like a speech.",
+  "colls": [
+   "We should look after it.",
+   "Think of the next generation.",
+   "There's no planet B."
+  ],
+  "pattern": "have only got + one + noun",
+  "trap": "\"We have one planet only\" → \"We've only got one planet\". Put \"only\" before \"got\", not at the end of the sentence.",
+  "ask": "Someone laughs at you for saving water. Answer calmly.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

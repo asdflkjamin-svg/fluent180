@@ -1,0 +1,1436 @@
+[
+ {
+  "id": "lf-charity-community-volunteer",
+  "word": "volunteer",
+  "ipa": "/ˌvɒl.ənˈtɪə/",
+  "say": "vol-un-TEER",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who works for free",
+    "def": "A person who helps an organisation without being paid.",
+    "ur": "رضاکار",
+    "ex": "The museum is run by volunteers.",
+    "photo": "smiling helpers in matching aprons handing out hot meals"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "offer to do something",
+    "def": "To offer to do something without being told or paid.",
+    "ur": "رضاکارانہ طور پر کرنا",
+    "ex": "She volunteered to drive us home.",
+    "photo": "student raising her hand first in a full classroom"
+   }
+  ],
+  "implied": "Volunteering is a normal way to meet people, practise English and fill a gap on a CV abroad. \"I was volunteered\" is a joke: someone else gave my name.",
+  "colls": [
+   "a volunteer at",
+   "volunteer to help",
+   "volunteer work",
+   "need volunteers",
+   "volunteer for"
+  ],
+  "pattern": "volunteer TO do; volunteer FOR/AT + organisation",
+  "trap": "\"I did volunteer in hospital\" → \"I volunteered at a hospital\" or \"I was a volunteer at a hospital\".",
+  "ask": "Where would you like to volunteer, and why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-voluntary-work",
+  "word": "voluntary work",
+  "ipa": "/ˈvɒl.ən.tri ˌwɜːk/",
+  "say": "VOL-un-tree wurk",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "unpaid helpful work",
+    "def": "Work that you choose to do for no money, usually to help others.",
+    "ur": "رضاکارانہ کام",
+    "ex": "He does voluntary work at a hospice.",
+    "photo": "young man reading a book aloud to an elderly woman"
+   }
+  ],
+  "implied": "A good line for a British CV. Check your visa first: some visitors are not allowed to do unpaid work.",
+  "colls": [
+   "do voluntary work",
+   "voluntary work abroad",
+   "look for voluntary work"
+  ],
+  "pattern": "do voluntary work AT/FOR/WITH ...",
+  "trap": "\"Social work\" is a paid profession abroad → \"voluntary work\" if you help for free.",
+  "ask": "What voluntary work do people do in your town?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-good-cause",
+  "word": "good cause",
+  "ipa": "/ˌɡʊd ˈkɔːz/",
+  "say": "guud KAWZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "something worth helping",
+    "def": "An organisation or aim that deserves money or help.",
+    "ur": "نیک مقصد",
+    "ex": "All the money goes to a good cause.",
+    "photo": "jar full of coins on a table beside home-made cakes"
+   }
+  ],
+  "implied": "\"It's for a good cause\" makes people open their wallets, and gently excuses a bad song or an ugly T-shirt.",
+  "colls": [
+   "for a good cause",
+   "support a good cause",
+   "money for good causes",
+   "a worthy cause"
+  ],
+  "pattern": "FOR a good cause",
+  "trap": "\"For a good reason\" explains why you did something; \"for a good cause\" is about charity.",
+  "ask": "Which good cause matters most to you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-raise-money",
+  "word": "raise money",
+  "ipa": "/ˌreɪz ˈmʌn.i/",
+  "say": "rayz MUN-ee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "collect money for a purpose",
+    "def": "To collect money from many people for a particular purpose.",
+    "ur": "چندہ جمع کرنا",
+    "ex": "We raised over a thousand pounds for the hospital.",
+    "photo": "children in fancy dress shaking collecting tins in a town square"
+   }
+  ],
+  "implied": "A proud, active phrase: you did something to get the money, such as a run or a cake sale.",
+  "colls": [
+   "raise money for charity",
+   "raise money by",
+   "help raise money",
+   "raise a lot of money"
+  ],
+  "pattern": "raise money FOR something BY + -ing",
+  "trap": "\"We rose money\" and \"We arranged money\" → \"We raised money\". Raise needs an object; rise does not.",
+  "ask": "How would you raise money for your old school?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-fundraiser",
+  "word": "fundraiser",
+  "ipa": "/ˈfʌndˌreɪ.zə/",
+  "say": "FUND-ray-zuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "event or person that collects money",
+    "def": "An event held to collect money for charity, or a person who does this.",
+    "ur": "فنڈ جمع کرنے کی تقریب؛ چندہ جمع کرنے والا",
+    "ex": "The school is holding a fundraiser on Friday.",
+    "photo": "busy hall with stalls of food and games and families walking round"
+   }
+  ],
+  "implied": "An invitation to a fundraiser means you are expected to spend a little there, not only to come and eat.",
+  "colls": [
+   "hold a fundraiser",
+   "a charity fundraiser",
+   "organise a fundraiser",
+   "a school fundraiser"
+  ],
+  "pattern": "a fundraiser FOR something",
+  "trap": "\"Fund-raising function\" → \"a fundraiser\".",
+  "ask": "Describe a good idea for a fundraiser.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-donation",
+  "word": "donation",
+  "ipa": "/dəʊˈneɪ.ʃən/",
+  "say": "doh-NAY-shun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "gift of money or things to help",
+    "def": "Money or things that you give to help people or an organisation.",
+    "ur": "عطیہ، چندہ",
+    "ex": "Entry is free, but they ask for a small donation.",
+    "photo": "hand dropping a banknote into a clear box at a museum entrance"
+   }
+  ],
+  "implied": "\"Suggested donation: five pounds\" is not a fixed price; you may give less or nothing, politely. Online charities may ask to add \"Gift Aid\", a tax benefit for British taxpayers.",
+  "colls": [
+   "make a donation",
+   "a small donation",
+   "a generous donation",
+   "ask for donations",
+   "a one-off donation"
+  ],
+  "pattern": "a donation TO + organisation; a donation OF + amount",
+  "trap": "\"I gave him charity\" can shame the person → \"I made a donation\" or \"I helped him out\".",
+  "ask": "What was the last donation you made?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-sponsor",
+  "word": "sponsor",
+  "ipa": "/ˈspɒn.sə/",
+  "say": "SPON-suh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "promise money for a challenge",
+    "def": "To promise to give money to charity if someone completes a challenge.",
+    "ur": "کسی کے چیلنج پر عطیہ دینا",
+    "ex": "Will you sponsor me? I'm running ten kilometres.",
+    "photo": "tired runner with a number bib crossing a finish line"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "company that pays for an event",
+    "def": "A company that pays for an event or team in order to advertise.",
+    "ur": "اسپانسر، مالی معاون",
+    "ex": "A local bank is the team's main sponsor.",
+    "photo": "football team lined up in plain shirts receiving a large cheque"
+   }
+  ],
+  "implied": "Colleagues will ask you to sponsor them. A few pounds is fine, and nobody checks who gave what, although online pages may show names.",
+  "colls": [
+   "sponsor a runner",
+   "sponsor a child",
+   "the main sponsor",
+   "find a sponsor"
+  ],
+  "pattern": "sponsor someone FOR/TO do something",
+  "trap": "The visa \"sponsor\" is another meaning; at work \"Will you sponsor me?\" is only about charity.",
+  "ask": "Would you rather run, swim or stay silent for charity? Who would sponsor you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-sponsored-walk",
+  "word": "sponsored walk",
+  "ipa": "/ˌspɒn.səd ˈwɔːk/",
+  "say": "spon-sud WORK",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "charity walk",
+    "def": "A long walk that people do to collect money for charity.",
+    "ur": "خیراتی پیدل سفر",
+    "ex": "The whole class did a sponsored walk along the river.",
+    "photo": "group of cheerful walkers in bright T-shirts on a country path"
+   }
+  ],
+  "implied": "A typical British school event. There are also sponsored silences, which parents are glad to pay for.",
+  "colls": [
+   "do a sponsored walk",
+   "go on a sponsored walk",
+   "organise a sponsored walk"
+  ],
+  "pattern": "do/go on a sponsored walk FOR + charity",
+  "trap": "\"Walk-a-thon\" is understood in America; in Britain → \"a sponsored walk\".",
+  "ask": "How far could you go on a sponsored walk?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-bake-sale",
+  "word": "bake sale",
+  "ipa": "/ˈbeɪk ˌseɪl/",
+  "say": "BAYK sayl",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "selling home-made cakes for charity",
+    "def": "An event where people sell home-made cakes to collect money.",
+    "ur": "گھر کے بنے کیک بیچ کر چندہ جمع کرنا",
+    "ex": "I'm making brownies for the bake sale.",
+    "photo": "table covered with home-made cakes and biscuits in a school hall"
+   }
+  ],
+  "implied": "An American term that is now common in Britain too, where \"cake sale\" is older. Shop cakes are allowed, but people will tease you.",
+  "colls": [
+   "hold a bake sale",
+   "bake something for the bake sale",
+   "a school bake sale"
+  ],
+  "pattern": "a bake sale FOR/IN AID OF something",
+  "trap": "This is not a shop's price \"sale\": \"Bakery sale is there\" → \"There's a bake sale\".",
+  "ask": "What would you make for a bake sale?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-raffle",
+  "word": "raffle",
+  "ipa": "/ˈræf.əl/",
+  "say": "RAF-ul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "ticket game for prizes",
+    "def": "A way to collect money by selling numbered tickets, some of which win prizes.",
+    "ur": "قرعہ اندازی (ٹکٹ خرید کر)",
+    "ex": "I won a box of soap in the raffle.",
+    "photo": "hand pulling a folded ticket out of a round glass bowl"
+   }
+  ],
+  "implied": "The prizes are often funny or useless, which is part of the fun. If you avoid gambling, say \"Not for me, thanks, but here's a donation\".",
+  "colls": [
+   "a raffle ticket",
+   "win a raffle",
+   "buy raffle tickets",
+   "the raffle prize",
+   "draw the raffle"
+  ],
+  "pattern": "win something IN a raffle",
+  "trap": "\"Lucky draw\" is South Asian English → \"raffle\" when tickets are sold, \"prize draw\" when they are free.",
+  "ask": "What is the best or worst prize you could win in a raffle?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-food-bank",
+  "word": "food bank",
+  "ipa": "/ˈfuːd ˌbæŋk/",
+  "say": "FOOD bangk",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place that gives free food",
+    "def": "A place where people who cannot afford food can get it for free.",
+    "ur": "مفت راشن مرکز",
+    "ex": "We leave tins for the food bank every week.",
+    "photo": "volunteers packing tins and pasta into boxes in a storeroom"
+   }
+  ],
+  "implied": "Many supermarkets have a food bank box by the exit. Users are often working people, so speak about it with respect.",
+  "colls": [
+   "use a food bank",
+   "donate to a food bank",
+   "rely on food banks",
+   "the local food bank"
+  ],
+  "pattern": "go to / donate TO a food bank",
+  "trap": "It is not a shop: \"I bought it from the food bank\" → \"I got it from the food bank\".",
+  "ask": "Is there something like a food bank in your city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-soup-kitchen",
+  "word": "soup kitchen",
+  "ipa": "/ˈsuːp ˌkɪtʃ.ɪn/",
+  "say": "SOOP kich-in",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place serving free meals",
+    "def": "A place where people without money can eat a free hot meal.",
+    "ur": "لنگر، مفت کھانے کا مرکز",
+    "ex": "He helps at a soup kitchen on Sundays.",
+    "photo": "steaming pot being ladled into bowls for a line of people"
+   }
+  ],
+  "implied": "The easiest way to explain a langar or a free Ramadan table: \"It's like a soup kitchen, but anyone can come.\"",
+  "colls": [
+   "help at a soup kitchen",
+   "run a soup kitchen",
+   "queue at a soup kitchen"
+  ],
+  "pattern": "at a soup kitchen",
+  "trap": "It may serve any food, not only soup. \"Free food point\" → \"soup kitchen\".",
+  "ask": "Explain a langar to someone who has never heard of it.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-homeless",
+  "word": "homeless",
+  "ipa": "/ˈhəʊm.ləs/",
+  "say": "HOHM-luss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without a place to live",
+    "def": "Having no home to live in.",
+    "ur": "بے گھر",
+    "ex": "The flood left thousands of families homeless.",
+    "photo": "family sitting with blankets and bags beside a damaged house"
+   }
+  ],
+  "implied": "\"Homeless people\" or \"people who are homeless\" sounds more respectful than \"the homeless\". \"Beggar\" is harsh in modern English.",
+  "colls": [
+   "homeless people",
+   "become homeless",
+   "leave someone homeless",
+   "a homeless shelter"
+  ],
+  "pattern": "be/become homeless; homeless + people/families",
+  "trap": "\"He is a homeless\" → \"He's homeless\" or \"He's a homeless man\". It is an adjective.",
+  "ask": "What would help homeless people most in your city?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-shelter",
+  "word": "shelter",
+  "ipa": "/ˈʃel.tə/",
+  "say": "SHEL-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "protection from weather or danger",
+    "def": "A place that protects you from bad weather or danger.",
+    "ur": "پناہ گاہ",
+    "ex": "We found shelter under a big tree.",
+    "photo": "hikers sitting under a rock while heavy rain falls outside"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place for people or animals without a home",
+    "def": "A building where people or animals with no home can stay for a time.",
+    "ur": "دارالامان، پناہ گاہ",
+    "ex": "They got their cat from a shelter.",
+    "photo": "volunteer kneeling beside a small dog in a clean kennel"
+   }
+  ],
+  "implied": "\"Shelter\" alone may be for weather, women in danger, the homeless or animals, so add which one.",
+  "colls": [
+   "take shelter",
+   "an animal shelter",
+   "a night shelter",
+   "a women's shelter",
+   "a bus shelter"
+  ],
+  "pattern": "take/find shelter FROM the rain; a shelter FOR + people",
+  "trap": "\"We took shade from rain\" → \"We took shelter from the rain\". Shade is only from the sun.",
+  "ask": "Where would you take shelter in a sudden storm in your town?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-sleep-rough",
+  "word": "sleep rough",
+  "ipa": "/ˌsliːp ˈrʌf/",
+  "say": "sleep RUF",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "sleep outside with no home",
+    "def": "To sleep outdoors because you have no home.",
+    "ur": "کھلے آسمان تلے سونا، فٹ پاتھ پر سونا",
+    "ex": "He slept rough for a year before he found a flat.",
+    "photo": "sleeping bag and cardboard in the doorway of a closed shop"
+   }
+  ],
+  "implied": "British. The official term is \"rough sleeper\". A camping trip by choice is not sleeping rough.",
+  "colls": [
+   "sleep rough",
+   "a rough sleeper",
+   "end up sleeping rough"
+  ],
+  "pattern": "sleep rough (no object)",
+  "trap": "\"He sleeps roughly\" means badly or violently → \"He sleeps rough\".",
+  "ask": "What should you do if you see someone sleeping rough in winter?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-poverty",
+  "word": "poverty",
+  "ipa": "/ˈpɒv.ə.ti/",
+  "say": "POV-uh-tee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "being poor",
+    "def": "The state of having very little money and not enough for basic needs.",
+    "ur": "غربت",
+    "ex": "She grew up in poverty and became a doctor.",
+    "photo": "barefoot child standing outside a small mud house"
+   }
+  ],
+  "implied": "A serious word for articles and speeches. For daily money trouble say \"We're a bit short this month\".",
+  "colls": [
+   "live in poverty",
+   "escape poverty",
+   "extreme poverty",
+   "below the poverty line",
+   "fight poverty"
+  ],
+  "pattern": "live/grow up IN poverty",
+  "trap": "\"Poorness\" → \"poverty\". \"Below poverty line\" → \"below the poverty line\".",
+  "ask": "What is the best way out of poverty, in your view?",
+  "syn": [],
+  "opp": [
+   "wealth"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-in-need",
+  "word": "in need",
+  "ipa": "/ɪn ˈniːd/",
+  "say": "in NEED",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without enough money or help",
+    "def": "Not having enough food, money or help to live well.",
+    "ur": "ضرورت مند",
+    "ex": "The mosque collects clothes for families in need.",
+    "photo": "bags of folded clothes and blankets lined up along a wall"
+   }
+  ],
+  "implied": "A kind, respectful phrase. \"Needy\" can now mean \"always wanting attention\", so do not use it about a person to their face.",
+  "colls": [
+   "people in need",
+   "families in need",
+   "children in need",
+   "help those in need",
+   "badly in need of"
+  ],
+  "pattern": "noun + in need; in need OF something",
+  "trap": "\"He is a needy person\" may be understood as \"clingy\" → \"He's in need\".",
+  "ask": "How do people in your area help families in need?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-less-fortunate",
+  "word": "less fortunate",
+  "ipa": "/ˌles ˈfɔː.tʃən.ət/",
+  "say": "less FOR-chun-ut",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "having less money or luck",
+    "def": "Poorer or with a harder life than other people.",
+    "ur": "کم خوش نصیب، محروم",
+    "ex": "They were taught to share with those less fortunate.",
+    "photo": "child giving her own toy to another child in worn clothes"
+   }
+  ],
+  "implied": "A soft way to avoid the word \"poor\". It can sound a little superior, so many people now prefer \"people who are struggling\".",
+  "colls": [
+   "the less fortunate",
+   "those less fortunate than us",
+   "help the less fortunate"
+  ],
+  "pattern": "those/people less fortunate THAN + person",
+  "trap": "\"Unfortunate people\" suggests bad luck once → \"the less fortunate\" for people with little money.",
+  "ask": "Did your parents teach you to help the less fortunate? How?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-disadvantaged",
+  "word": "disadvantaged",
+  "ipa": "/ˌdɪs.ədˈvɑːn.tɪdʒd/",
+  "say": "diss-ud-VAHN-tijd",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without the usual chances",
+    "def": "Not having the money, education or chances that most people have.",
+    "ur": "محروم، پسماندہ",
+    "ex": "The scholarship is for disadvantaged students.",
+    "photo": "students sharing one old textbook in a bare classroom"
+   }
+  ],
+  "implied": "A formal, official word that says the situation is unfair and not the person's fault.",
+  "colls": [
+   "disadvantaged children",
+   "disadvantaged areas",
+   "from a disadvantaged background"
+  ],
+  "pattern": "disadvantaged + noun; from a disadvantaged background",
+  "trap": "\"Backward area\" is insulting abroad → \"a disadvantaged area\" or \"a poor area\".",
+  "ask": "What do disadvantaged children need most?",
+  "syn": [],
+  "opp": [
+   "privileged"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-aid",
+  "word": "aid",
+  "ipa": "/eɪd/",
+  "say": "AYD",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "food, money or medicine sent to help",
+    "def": "Help such as food, medicine or money sent to people in trouble.",
+    "ur": "امداد",
+    "ex": "Aid arrived two days after the earthquake.",
+    "photo": "workers unloading sacks and boxes from the back of a lorry"
+   }
+  ],
+  "implied": "A news word for large-scale help. For a friend, use \"help\": \"Thanks for your help\", never \"for your aid\".",
+  "colls": [
+   "food aid",
+   "emergency aid",
+   "send aid",
+   "an aid worker",
+   "foreign aid"
+  ],
+  "pattern": "aid TO/FOR + place; in aid OF + charity",
+  "trap": "\"Aids\" is an illness → \"aid\" has no plural in this sense.",
+  "ask": "What kind of aid is most useful after a flood?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-relief",
+  "word": "relief",
+  "ipa": "/rɪˈliːf/",
+  "say": "ri-LEEF",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "emergency help after a disaster",
+    "def": "Food, tents and medicine given to people after a disaster.",
+    "ur": "امدادی سامان، ریلیف",
+    "ex": "The team is collecting money for flood relief.",
+    "photo": "boat loaded with food boxes crossing floodwater toward a rooftop"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "happy feeling when worry ends",
+    "def": "The good feeling when something bad ends or does not happen.",
+    "ur": "سکون، اطمینان",
+    "ex": "It was such a relief to hear her voice.",
+    "photo": "mother hugging her son tightly at a hospital door"
+   }
+  ],
+  "implied": "The second sense is the daily one: \"What a relief!\"",
+  "colls": [
+   "flood relief",
+   "a relief worker",
+   "what a relief",
+   "pain relief",
+   "a sigh of relief"
+  ],
+  "pattern": "relief FOR + victims; it's a relief TO do / THAT ...",
+  "trap": "The verb is different: \"I am relief now\" → \"I'm relieved now\".",
+  "ask": "When did you last feel great relief?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-non-profit",
+  "word": "non-profit",
+  "ipa": "/ˌnɒnˈprɒf.ɪt/",
+  "say": "non-PROF-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not run to make money",
+    "def": "Of an organisation: using all its money for its work, not for owners.",
+    "ur": "غیر منافع بخش",
+    "ex": "She works for a non-profit organisation.",
+    "photo": "small team packing school bags in a simple office"
+   }
+  ],
+  "implied": "Mostly American; in Britain people say \"a charity\". \"NGO\" is understood, but it sounds international and official.",
+  "colls": [
+   "a non-profit organisation",
+   "work for a non-profit",
+   "non-profit work"
+  ],
+  "pattern": "a non-profit (+ organisation)",
+  "trap": "\"I work in an NGO\" is clear to some; a wider choice → \"I work for a charity\".",
+  "ask": "Which non-profit organisations are well known in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-give-back",
+  "word": "give back",
+  "ipa": "/ˌɡɪv ˈbæk/",
+  "say": "giv BAK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "return a thing",
+    "def": "To return something to the person who owns it.",
+    "ur": "واپس کرنا",
+    "ex": "Give me back my pen!",
+    "photo": "girl holding out a borrowed book to a friend"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "help the community that helped you",
+    "def": "To help others because you have been lucky yourself.",
+    "ur": "معاشرے کا قرض چکانا",
+    "ex": "He teaches for free because he wants to give back.",
+    "photo": "older man helping a teenager with maths at a library table"
+   }
+  ],
+  "implied": "The figurative sense needs no object: \"I want to give back.\" It is a favourite in interviews and scholarship essays.",
+  "colls": [
+   "give back to the community",
+   "want to give back",
+   "a way of giving back",
+   "give it back"
+  ],
+  "pattern": "give back TO + community; give something back (TO someone)",
+  "trap": "\"I want to return the society\" → \"I want to give something back to society\".",
+  "ask": "How would you like to give back to your community?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-make-a-difference",
+  "word": "make a difference",
+  "ipa": "/ˌmeɪk ə ˈdɪf.rəns/",
+  "say": "mayk uh DIF-runss",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "have a good effect",
+    "def": "To have a real, usually good, effect on someone or something.",
+    "ur": "فرق ڈالنا، بہتری لانا",
+    "ex": "Even an hour a week makes a difference.",
+    "photo": "volunteer and small child smiling as the child reads aloud"
+   }
+  ],
+  "implied": "Warm and common in charity adverts. \"It makes no difference\" is neutral: the result is the same.",
+  "colls": [
+   "make a real difference",
+   "make a big difference",
+   "make all the difference",
+   "make no difference"
+  ],
+  "pattern": "make a difference TO someone/something",
+  "trap": "\"It creates difference\" and \"It does difference\" → \"It makes a difference\".",
+  "ask": "Who made a difference in your life?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-lend-a-hand",
+  "word": "lend a hand",
+  "ipa": "/ˌlend ə ˈhænd/",
+  "say": "lend uh HAND",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "help with a job",
+    "def": "To help someone do something, usually physical work.",
+    "ur": "ہاتھ بٹانا",
+    "ex": "Can you lend a hand with these chairs?",
+    "photo": "neighbours lifting a heavy table together through a doorway"
+   }
+  ],
+  "implied": "Friendly, and suggests a short job. \"Give me a hand\" is even more common.",
+  "colls": [
+   "lend a hand with",
+   "always ready to lend a hand",
+   "lend someone a hand"
+  ],
+  "pattern": "lend (someone) a hand WITH something",
+  "trap": "\"Borrow me a hand\" → \"Lend me a hand\". The helper lends; you borrow.",
+  "ask": "When did you last lend someone a hand?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-pitch-in",
+  "word": "pitch in",
+  "ipa": "/ˌpɪtʃ ˈɪn/",
+  "say": "pich IN",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "join in and help",
+    "def": "To join others and help with work that has to be done.",
+    "ur": "مل کر ہاتھ بٹانا",
+    "ex": "Everyone pitched in, and we finished by noon.",
+    "photo": "mixed group painting a fence together on a sunny day"
+   }
+  ],
+  "implied": "Team spirit: nobody is the boss, and everyone does some of the work.",
+  "colls": [
+   "everyone pitched in",
+   "pitch in and help",
+   "pitch in with"
+  ],
+  "pattern": "pitch in (WITH something / TO do something)",
+  "trap": "\"All did participation\" → \"Everyone pitched in\".",
+  "ask": "Does everybody pitch in at your family gatherings?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-blood-donor",
+  "word": "blood donor",
+  "ipa": "/ˈblʌd ˌdəʊ.nə/",
+  "say": "BLUD doh-nuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who gives blood",
+    "def": "A person who gives some of their blood to help sick people.",
+    "ur": "خون کا عطیہ دینے والا",
+    "ex": "He's been a blood donor since he was eighteen.",
+    "photo": "man lying on a couch with a bandaged arm squeezing a small ball"
+   }
+  ],
+  "implied": "In Britain strangers give blood regularly for free and get only a biscuit and tea. The action is \"give blood\".",
+  "colls": [
+   "become a blood donor",
+   "a regular blood donor",
+   "need blood donors",
+   "give blood"
+  ],
+  "pattern": "a blood donor; give/donate blood",
+  "trap": "\"I gave my blood to him\" sounds dramatic → \"I gave blood\" or \"I donated blood\".",
+  "ask": "Have you ever given blood? How did it feel?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-orphanage",
+  "word": "orphanage",
+  "ipa": "/ˈɔː.fən.ɪdʒ/",
+  "say": "OR-fun-ij",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "home for children without parents",
+    "def": "A place where children without parents live and are looked after.",
+    "ur": "یتیم خانہ",
+    "ex": "She sends money to an orphanage every Ramadan.",
+    "photo": "children playing in the yard of a large simple building"
+   }
+  ],
+  "implied": "Britain now has \"children's homes\" and foster families, so \"orphanage\" there sounds like an old story. For Pakistan it is the right word.",
+  "colls": [
+   "grow up in an orphanage",
+   "run an orphanage",
+   "support an orphanage"
+  ],
+  "pattern": "IN an orphanage",
+  "trap": "\"Orphan house\" → \"orphanage\".",
+  "ask": "How can people help an orphanage besides giving money?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-community-centre",
+  "word": "community centre",
+  "ipa": "/kəˈmjuː.nə.ti ˌsen.tə/",
+  "say": "kuh-MYOO-nuh-tee sen-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "building for local activities",
+    "def": "A building where people of an area meet for classes, sports and events.",
+    "ur": "کمیونٹی سینٹر، محلے کا مرکز",
+    "ex": "There's a free English class at the community centre.",
+    "photo": "people of all ages chatting over tea in a bright hall"
+   }
+  ],
+  "implied": "One of the best first stops in a new city: cheap classes, playgroups and people with time to talk. American spelling: \"center\".",
+  "colls": [
+   "the local community centre",
+   "a class at the community centre",
+   "hire the community centre"
+  ],
+  "pattern": "AT the community centre",
+  "trap": "It is not a wedding hall, though you can often hire it → \"We hired the community centre for the party\".",
+  "ask": "What would you like your local community centre to offer?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-litter-pick",
+  "word": "litter pick",
+  "ipa": "/ˈlɪt.ə ˌpɪk/",
+  "say": "LIT-uh pik",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "group clean-up of rubbish",
+    "def": "An event where people walk around together and collect rubbish.",
+    "ur": "مل کر کچرا اٹھانا",
+    "ex": "We're doing a litter pick on the beach on Sunday.",
+    "photo": "people with bags and long grabbers collecting rubbish on a sandy beach"
+   }
+  ],
+  "implied": "Teachers and bankers do this side by side; in Britain picking up rubbish brings respect, not shame. American: \"a clean-up\".",
+  "colls": [
+   "do a litter pick",
+   "join a litter pick",
+   "organise a litter pick",
+   "a beach clean"
+  ],
+  "pattern": "do/join a litter pick",
+  "trap": "\"We picked the garbage\" → \"We did a litter pick\" or \"We picked up the litter\".",
+  "ask": "Where in your town is a litter pick needed most?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-raise-awareness",
+  "word": "raise awareness",
+  "ipa": "/ˌreɪz əˈweə.nəs/",
+  "say": "rayz uh-WAIR-nuss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make people know about a problem",
+    "def": "To tell people about a problem so that more of them understand it.",
+    "ur": "آگاہی پھیلانا",
+    "ex": "The walk is to raise awareness of diabetes.",
+    "photo": "walkers in matching blue shirts moving through a city park"
+   }
+  ],
+  "implied": "A useful aim, but people sometimes ask, \"And then what?\" Say what you want people to do as well.",
+  "colls": [
+   "raise awareness of",
+   "raise awareness about",
+   "help raise awareness",
+   "public awareness"
+  ],
+  "pattern": "raise awareness OF/ABOUT something",
+  "trap": "\"Give awareness to people\" → \"raise awareness\".",
+  "ask": "What health problem should people raise awareness of in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-rota",
+  "word": "rota",
+  "ipa": "/ˈrəʊ.tə/",
+  "say": "ROH-tuh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "list of who works when",
+    "def": "A list that shows whose turn it is to do a job.",
+    "ur": "باری کی فہرست، ڈیوٹی چارٹ",
+    "ex": "I'm on the rota for Saturday morning.",
+    "photo": "person pinning a plain grid of coloured cards to a kitchen board"
+   }
+  ],
+  "implied": "British; Americans say \"schedule\". Flatmates use a \"cleaning rota\", and it often causes arguments.",
+  "colls": [
+   "on the rota",
+   "a cleaning rota",
+   "draw up a rota",
+   "check the rota"
+  ],
+  "pattern": "be ON the rota FOR + day",
+  "trap": "\"Duty list\" and \"roster\" may confuse people in Britain → \"rota\".",
+  "ask": "Would a cleaning rota work in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-anonymous",
+  "word": "anonymous",
+  "ipa": "/əˈnɒn.ɪ.məs/",
+  "say": "uh-NON-i-muss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with the name not given",
+    "def": "With a name that is not known or not told.",
+    "ur": "گمنام",
+    "ex": "An anonymous donor paid for the new roof.",
+    "photo": "plain envelope full of money left on a wooden doorstep"
+   }
+  ],
+  "implied": "In giving it is a virtue; in a letter or online comment it can feel cowardly or frightening.",
+  "colls": [
+   "an anonymous donor",
+   "stay anonymous",
+   "an anonymous letter",
+   "remain anonymous"
+  ],
+  "pattern": "be/stay anonymous; an anonymous + noun",
+  "trap": "\"Unknown donor\" means nobody could find out; \"anonymous\" means they chose it. Say uh-NON-i-muss.",
+  "ask": "Is it better to give openly or stay anonymous?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-selfless",
+  "word": "selfless",
+  "ipa": "/ˈself.ləs/",
+  "say": "SELF-luss",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "thinking of others first",
+    "def": "Caring more about other people than about yourself.",
+    "ur": "بے لوث، ایثار پسند",
+    "ex": "What a selfless thing to do!",
+    "photo": "nurse sitting late at night beside an old patient and holding his hand"
+   }
+  ],
+  "implied": "High praise, often heard in speeches and at funerals. For small kindness, \"That's really kind of you\" fits better.",
+  "colls": [
+   "a selfless act",
+   "completely selfless",
+   "selfless people",
+   "selfless work"
+  ],
+  "pattern": "be selfless; a selfless + noun",
+  "trap": "\"Selfless\" and \"selfish\" are opposites and sound close, so finish the word clearly.",
+  "ask": "Who is the most selfless person you know?",
+  "syn": [],
+  "opp": [
+   "selfish"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-how-can-i-help",
+  "word": "How can I help?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offer your help",
+    "def": "You ask what you can do for someone or for a group.",
+    "ur": "میں کیا مدد کر سکتا ہوں؟",
+    "ex": "\"We've got fifty meals to pack by six.\" \"Right, how can I help?\""
+   }
+  ],
+  "implied": "Better than \"Do you need help?\", because it is harder to refuse. \"Can I help you?\" with a cold voice can mean \"What are you doing here?\"",
+  "colls": [
+   "What can I do?",
+   "Just tell me what to do.",
+   "Where do you want me?",
+   "Do you need a hand?"
+  ],
+  "pattern": "How can I + help?",
+  "trap": "\"What I can help?\" → \"How can I help?\"",
+  "ask": "You arrive at a busy charity event. Offer your help and ask two questions.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-id-like-to-volunteer",
+  "word": "I'd like to volunteer.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to help an organisation",
+    "def": "You tell a charity that you want to work for them for free.",
+    "ur": "میں رضاکار بننا چاہتا ہوں",
+    "ex": "\"Hello, I'd like to volunteer.\" \"Lovely! Have you got ten minutes for a chat?\""
+   }
+  ],
+  "implied": "They will probably give you a form and ask for references, especially for work with children. That is a rule and not distrust.",
+  "colls": [
+   "Do you need any volunteers?",
+   "Do I need any experience?",
+   "How many hours is it?",
+   "When can I start?"
+  ],
+  "pattern": "would like + TO volunteer (AT/WITH ...)",
+  "trap": "\"I want to become volunteer\" → \"I'd like to volunteer\" or \"to become a volunteer\".",
+  "ask": "Walk into a charity shop and offer to volunteer.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-would-you-like-to-sponsor-me",
+  "word": "Would you like to sponsor me?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for charity money for your challenge",
+    "def": "You ask someone to give money because you are doing a challenge.",
+    "ur": "کیا آپ میرے چیلنج کے لیے عطیہ دیں گے؟",
+    "ex": "\"I'm doing a sponsored swim. Would you like to sponsor me?\" \"Sure, put me down for a fiver.\""
+   }
+  ],
+  "implied": "Ask once and accept a no. \"Put me down for a fiver\" means \"I promise five pounds\".",
+  "colls": [
+   "Put me down for five pounds.",
+   "Is there a page where I can donate?",
+   "What are you raising money for?"
+  ],
+  "pattern": "Would you like + TO sponsor + person?",
+  "trap": "\"Will you be my sponsor?\" sounds like a visa request → \"Would you like to sponsor me?\"",
+  "ask": "Ask a colleague to sponsor you, and explain the challenge and the charity.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-sorry-not-today",
+  "word": "Sorry, not today.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "refuse a street collector",
+    "def": "You politely say no to someone asking for money or a signature.",
+    "ur": "معاف کیجیے، آج نہیں",
+    "ex": "\"Hi there! Have you got a minute for the children's hospital?\" \"Sorry, not today.\""
+   }
+  ],
+  "implied": "Say it with a small smile and keep walking. You owe no explanation, and it is not rude.",
+  "colls": [
+   "I'm in a bit of a hurry.",
+   "I already give to charity.",
+   "No, thank you.",
+   "I haven't got any cash on me."
+  ],
+  "pattern": "Sorry, + not today / not now",
+  "trap": "\"No no, forgive me\" (ma'af karo) sounds strange in English → \"Sorry, not today\".",
+  "ask": "A collector stops you in the street. Refuse in three polite ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-where-does-the-money-go",
+  "word": "Where does the money go?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask how a charity uses money",
+    "def": "You ask what the charity does with donations.",
+    "ur": "یہ پیسے کہاں جاتے ہیں؟",
+    "ex": "\"Would you like to donate?\" \"Where does the money go?\" \"Mostly on school meals.\""
+   }
+  ],
+  "implied": "A fair question that good charities are glad to answer. Ask with interest and not like a police officer.",
+  "colls": [
+   "How much goes to the families?",
+   "Are you a registered charity?",
+   "Have you got a website?"
+  ],
+  "pattern": "Where does + the money + go?",
+  "trap": "\"Where the money goes?\" → \"Where does the money go?\"",
+  "ask": "Ask a charity worker three questions before you give.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-can-you-spare-a-couple-of-hours",
+  "word": "Can you spare a couple of hours?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask for someone's time",
+    "def": "You ask someone if they have some free time to help.",
+    "ur": "کیا آپ دو ایک گھنٹے نکال سکتے ہیں؟",
+    "ex": "\"Can you spare a couple of hours on Saturday?\" \"Yes, I'm free until lunch.\""
+   }
+  ],
+  "implied": "\"Spare\" shows that you know their time is valuable. To say no: \"I'd love to, but I'm away this weekend.\"",
+  "colls": [
+   "Can you spare a minute?",
+   "I could do with some help.",
+   "Any time you've got would be great."
+  ],
+  "pattern": "Can you spare + time / money / a person?",
+  "trap": "\"Can you give me your precious time?\" is too flowery → \"Can you spare a couple of hours?\"",
+  "ask": "Ask a busy neighbour to help at a school event.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-i-can-only-do-weekends",
+  "word": "I can only do weekends.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say when you are free",
+    "def": "You explain that you are available only on Saturday and Sunday.",
+    "ur": "میں صرف ہفتہ اتوار کو آ سکتا ہوں",
+    "ex": "\"Could you do Wednesday evenings?\" \"Sorry, I can only do weekends.\""
+   }
+  ],
+  "implied": "\"Do\" here means \"be available for\". Clear limits are welcome; volunteers who promise too much and disappear are not.",
+  "colls": [
+   "I can do Tuesdays.",
+   "Mornings are best for me.",
+   "I'm free every other week."
+  ],
+  "pattern": "can (only) do + day / time",
+  "trap": "\"I can come only on weekends timing\" → \"I can only do weekends\".",
+  "ask": "Tell an organiser which days you can and cannot do.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-many-hands-make-light-work",
+  "word": "Many hands make light work.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "jobs are easy when shared",
+    "def": "You say that a job is quicker when many people help.",
+    "ur": "مل کر کام کرنے سے کام آسان ہو جاتا ہے",
+    "ex": "\"We've cleared the whole hall in ten minutes!\" \"Well, many hands make light work.\""
+   }
+  ],
+  "implied": "An old proverb still used after a shared job. Its opposite is \"Too many cooks spoil the broth\".",
+  "colls": [
+   "That was quick!",
+   "We make a good team.",
+   "Let's all do a bit."
+  ],
+  "pattern": "fixed proverb",
+  "trap": "Here \"light\" means \"not heavy\", not a lamp: \"makes the light work\" → \"make light work\".",
+  "ask": "Describe a job that was fun because many people helped.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-charity-community-we-couldnt-have-done-it-without-you",
+  "word": "We couldn't have done it without you.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "thank a helper warmly",
+    "def": "You tell someone that their help was very important.",
+    "ur": "آپ کے بغیر یہ ممکن نہ تھا",
+    "ex": "\"Thanks for having me today.\" \"Thank you! We couldn't have done it without you.\""
+   }
+  ],
+  "implied": "Generous and a little exaggerated; everybody understands that. The usual answer is \"Oh, it was nothing\" or \"Happy to help\".",
+  "colls": [
+   "You've been a star.",
+   "Thanks for all your hard work.",
+   "It was a real team effort.",
+   "Happy to help."
+  ],
+  "pattern": "couldn't have + past participle + WITHOUT someone",
+  "trap": "\"We could not do it without you\" is about ability in general → for a finished event, \"couldn't have done\".",
+  "ask": "Thank three people who helped you with something big.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

@@ -1,0 +1,341 @@
+# artificial intelligence (AI) | /ˌɑː.tɪ.fɪʃ.əl ɪnˈtel.ɪ.dʒəns/ | ar-ti-fish-ul in-TEL-i-junss | B1
+= noun | L | computers that seem to think | Computer systems that can do things that normally need a human mind, such as writing or recognising faces. | مصنوعی ذہانت | The hospital uses artificial intelligence to check X-rays. | robot hand and human hand reaching towards each other
+i In speech almost everybody says the two letters, "AI" (ay-EYE). It can sound exciting, worrying or like advertising, depending on the speaker.
+c use AI; an AI tool; made with AI; AI-generated pictures
+p AI is uncountable for the subject; "an AI" for one program
+t "This is made by A.I. technology software" → "It was made with AI".
+a How has AI changed your daily life? Give two examples.
+
+# chatbot | /ˈtʃæt.bɒt/ | CHAT-bot | B1
+= noun | L | program that talks to you | A computer program that answers your questions in ordinary sentences. | چیٹ بوٹ، گفتگو کرنے والا پروگرام | The chatbot couldn't help, so I asked for a real person. | small friendly toy robot sitting beside a laptop on a desk
+i On a company website it is often a wall between you and the staff. Typing "speak to a person" usually gets you through.
+c ask a chatbot; talk to a chatbot; a customer service chatbot; an AI chatbot
+p ask a chatbot TO + verb; a chatbot FOR + job
+t A chatbot is "it", not "he": "I asked the chatbot and it said ..."
+a Do you prefer a chatbot or a person when you have a problem? Why?
+
+# prompt | /prɒmpt/ | PROMPT | B2
+= noun | L | instruction you give an AI | The words you type to tell an AI what you want. | اے آئی کو دی گئی ہدایت | A clear prompt gets you a much better answer. | person typing thoughtfully on a laptop in a quiet café
+= adjective | L | quick, without delay | Done quickly or at the right time. | فوری، بروقت | Thank you for your prompt reply. | waiter arriving quickly at a table with a hot plate
+= verb | F | cause someone to act | To make someone decide to do or say something. | آمادہ کرنا | A bad cough prompted him to see a doctor. | man holding his chest and coughing while picking up a phone
+i The adjective is formal and polite, good for emails. The AI sense is new and now used by everybody.
+c write a prompt; a good prompt; a prompt reply; prompt someone to
+p prompt somebody TO + verb
+t "Give prompt to it" → "Type a prompt" or "Ask it to ...".
+a What prompt would you write to practise English with an AI?
+l My boss's prompt reply prompted me to write a better prompt.
+
+# generate | /ˈdʒen.ə.reɪt/ | JEN-uh-rayt | B2
+= verb | L | make electricity | To produce power. | بجلی پیدا کرنا | The panels on the roof generate enough power for the lights. | rows of solar panels shining on a house roof
+= verb | F | create with a computer or cause | To produce text, pictures or ideas, often with a computer. | تیار کرنا، تخلیق کرنا | It can generate a picture from one sentence. | colourful painted landscape glowing on a large computer monitor
+i "AI-generated" is often said with a small frown: it can suggest that nobody took any care.
+c generate an image; generate electricity; computer-generated; generate ideas
+p generate something FROM + material
+t In Pakistan a "generator" gives power when the light goes. People generate ideas or text, not food or children.
+a Should AI-generated pictures always carry a label? Why?
+l The wind farm generates the power, and the computer generates the pictures.
+
+# make something up | /ˌmeɪk sʌm.θɪŋ ˈʌp/ | mayk sum-thing UP | B1
+= verb | L | invent false information | To say something untrue as if it were a fact. | گھڑ لینا، من گھڑت بات کہنا | The chatbot made up a book that doesn't exist. | child with chocolate on his face pointing innocently at a dog
+i This is the everyday way to describe AI mistakes. Of a person it is a strong charge, close to "you're lying".
+c make up an answer; make up an excuse; completely made up; make it up
+p make something up / make up something; make IT up
+t "It is telling from its own side" → "It's making it up".
+a How would you check whether an AI has made something up?
+s hallucinate = the technical word for an AI inventing facts; lie = say something false on purpose, which a program cannot really do
+
+# deepfake | /ˈdiːp.feɪk/ | DEEP-fayk | B2
+= noun | L | false video or voice made by AI | A video, picture or recording changed by a computer so that a person seems to do or say something they never did. | مصنوعی ذہانت سے بنی جعلی ویڈیو یا آواز | The video of the minister was a deepfake. | woman's face half real and half made of glowing dots
+i It has made people doubt everything they see. "It could be a deepfake" is now a common, sensible reaction.
+c a deepfake video; spot a deepfake; a deepfake of someone; a deepfake voice
+p a deepfake OF + person
+t "Editing video" → "an edited video" or, with AI faces, "a deepfake".
+a How can you tell that a video might be a deepfake?
+
+# voice assistant | /ˈvɔɪs əˌsɪs.tənt/ | VOYSS uh-sis-tunt | B1
+= noun | L | device you talk to | A program that does things when you speak to it. | آواز سے چلنے والا اسسٹنٹ | I asked the voice assistant to set a timer for the rice. | man cooking with messy hands talking towards a small round speaker
+i People feel silly talking to it in public, and many ask whether it is always listening.
+c ask the voice assistant; a voice assistant on my phone; use a voice assistant
+p ask a voice assistant TO + verb
+t It is good free practice: if it understands "sheet" and "seat" from you, people will too.
+a What would you ask a voice assistant to do every morning?
+
+# smart | /smɑːt/ | SMART | B1
+= adjective | L | clever | Quick to learn and understand (more American). | ذہین، ہوشیار | She's a smart kid. | girl solving a wooden puzzle while adults watch in surprise
+
+= adjective | F | connected to the internet | (of a machine) able to connect and do things by itself. | انٹرنیٹ سے جڑا ہوا، سمارٹ | We've got a smart meter that shows how much power we use. | small glowing display on a kitchen wall beside a kettle
+i Shops call everything "smart" now. Sceptical people joke, "Does a fridge really need to be smart?"
+c a smart TV; a smart home; a smart idea; a smart move
+p smart + noun; be smart
+t In Pakistan "smart" often means slim. Abroad "You've become smart" → "You've lost weight" or "You look slim".
+a Which smart device is useful, and which one is silly?
+l A smart girl fixed our smart lock in two minutes.
+
+# smartwatch | /ˈsmɑːt.wɒtʃ/ | SMART-woch | B1
+= noun | L | watch that works with your phone | A watch that shows messages and counts your steps. | سمارٹ گھڑی | My smartwatch tells me off for sitting too long. | runner checking a black watch on her wrist in a park
+i Looking at it during a talk seems rude, as if you are bored and checking the time.
+c wear a smartwatch; check your smartwatch; charge your smartwatch
+p ON my smartwatch
+t "I have tied a smartwatch" → "I'm wearing a smartwatch". You wear or put on a watch.
+a Would you like a smartwatch? What would you use it for?
+
+# earbuds | /ˈɪə.bʌdz/ | EER-budz | B1
+= noun | L | tiny earphones | Very small headphones that sit inside your ears. | کان میں لگانے والے چھوٹے ایئرفون | I've lost one of my earbuds again. | pair of small white earphones lying in an open case
+i Wearing them tells people "please don't talk to me". Take one out when somebody speaks, or it looks rude.
+c wireless earbuds; put your earbuds in; take your earbuds out; a pair of earbuds
+p put earbuds IN; take them OUT
+t "Handsfree" in Pakistan means wired earphones. Abroad say "earphones" or "earbuds".
+a Is it rude to wear earbuds on a walk with a friend?
+s headphones = the larger kind that go over your head
+
+# wireless | /ˈwaɪə.ləs/ | WYRE-luss | B1
+= adjective | L | without wires | Working without cables. | بغیر تار کے | I bought a wireless keyboard to clear my desk. | tidy desk with a keyboard and mouse and no cables
+i A selling word: it promises less mess. The hidden cost is one more thing to charge.
+c a wireless charger; wireless headphones; a wireless mouse; go wireless
+p wireless + noun
+t An old person in Britain may say "the wireless" and mean the radio.
+a Which things in your home would you like to be wireless?
+o wired
+
+# connect | /kəˈnekt/ | kuh-NEKT | A2
+= verb | L | join to a network or device | To link one device with another or with the internet. | جوڑنا، کنیکٹ کرنا | I can't connect my earbuds to the laptop. | hands holding a phone close to a small speaker
+= verb | F | feel close to someone | To understand and like someone easily. | دل سے جڑنا، ہم آہنگی محسوس کرنا | We connected straight away over our love of cricket. | two people laughing together over tea at a small table
+i The second sense is warmer than "I know her". At work, "Let's connect" just means "Let's keep in touch".
+c connect to the wifi; connect a device; connect with people; it won't connect
+p connect something TO something; connect WITH a person
+t "Connect with the wifi" → "Connect TO the wifi".
+a Which person did you connect with quickly? Why?
+o disconnect
+l My phone would not connect to the speaker, but we connected over the silence.
+
+# pair | /peə/ | PAIR | B2 | technical
+= verb | L | link two devices | To make two wireless devices recognise each other. | دو ڈیوائسز کو آپس میں ملانا | Hold the button down to pair the speaker with your phone. | thumb pressing a button on a small speaker beside a phone
+i Instructions love this word. In speech people often just say "connect".
+c pair a device; pair your phone with; pair by Bluetooth; paired devices
+p pair something WITH something
+t It sounds the same as "pear". "Attach the Bluetooth" → "Pair it" or "Connect by Bluetooth".
+a Explain step by step how to pair headphones with a phone.
+
+# unplug | /ʌnˈplʌɡ/ | un-PLUG | B1
+= verb | L | take the plug out | To disconnect a machine from the electricity. | پلگ نکالنا | Unplug the iron before you go out. | hand pulling a white plug out of a wall socket
+= verb | F | rest from screens | To stop using phones and computers for a while. | سکرین سے وقفہ لینا | We went to the mountains to unplug for a week. | two people sitting quietly beside a mountain lake at sunset
+i Fixing machines often starts here: "Unplug it, wait ten seconds, plug it back in."
+c unplug the charger; unplug it at the wall; time to unplug; unplug from work
+p unplug + thing; unplug FROM + work/screens
+t "Remove the switch" → "Unplug it" or "Take the plug out". A switch is the part you press.
+a How do you unplug at the end of a busy week?
+o plug in
+l I unplugged the router so the whole family could unplug.
+
+# robot vacuum | /ˈrəʊ.bɒt ˌvæk.juːm/ | ROH-bot vak-yoom | B1
+= noun | L | machine that cleans floors alone | A small round machine that moves around and cleans the floor. | خودکار جھاڑو لگانے والی مشین | The robot vacuum got stuck under the sofa again. | round flat cleaning machine moving across a wooden floor
+i Owners often give it a name and talk about it like a pet, which is a favourite joke.
+c buy a robot vacuum; run the robot vacuum; the robot vacuum gets stuck
+p a robot vacuum FOR + floor type
+t "Vacuum" is two parts: VAK-yoom, not "wackum". Your top teeth touch your lip for the V.
+a What housework would you give to a robot first?
+
+# drone | /drəʊn/ | DROHN | B1
+= noun | L | flying machine with no pilot inside | A small aircraft controlled from the ground, often with a camera. | ڈرون، بغیر پائلٹ کا طیارہ | They filmed the wedding with a drone. | small flying machine with four spinning blades above a green field
+= verb | F | talk in a boring way | To speak for a long time in a flat, boring voice (drone on). | بور کن انداز میں بولتے رہنا | He droned on about his new car for an hour. | tired audience yawning while a man speaks at length
+i For some people it means wedding videos, for others war, so the tone depends on who is listening.
+c fly a drone; a drone camera; drone footage; drone on about
+p drone on ABOUT + topic
+t Many countries need a licence or ban drones in parks and near airports. Ask before you pack one.
+a Should ordinary people be allowed to fly drones in parks?
+l He droned on about his drone until it ran out of power.
+
+# sensor | /ˈsen.sə/ | SEN-suh | B2
+= noun | L | part that notices changes | A small part that notices light, heat or movement. | سینسر، محسوس کرنے والا آلہ | The lights have a sensor, so just wave your arm. | person waving an arm under a ceiling light in a dark corridor
+i If a toilet flushes or a tap runs by itself, it has a sensor. Waving your hands about in search of it is normal.
+c a motion sensor; a parking sensor; a heat sensor; the sensor picks up movement
+p a sensor FOR + thing; the sensor detects + noun
+t "Sensor" is a thing; "censor" sounds the same and means to cut out words or scenes.
+a Where do you meet sensors in a normal day?
+
+# self-driving | /ˌselfˈdraɪ.vɪŋ/ | self-DRY-ving | B2
+= adjective | L | moving without a human driver | (of a car) able to drive itself. | خودکار، بغیر ڈرائیور کے چلنے والی | A self-driving taxi stopped for us with nobody in it. | car interior on a road with an empty driver's seat
+i A good small-talk subject: nearly everybody has a strong opinion on whether they would get in.
+c a self-driving car; self-driving technology; a self-driving taxi
+p self-driving + noun
+t "Automatic car" means a car that changes gear itself, not one that drives itself.
+a Would you let a self-driving car take your children to school?
+s driverless = the same, often used for trains
+
+# high-tech | /ˌhaɪˈtek/ | high-TEK | B2
+= adjective | L | using the newest technology | Using very modern machines or methods. | جدید ٹیکنالوجی والا | The new hospital is very high-tech, with robots carrying medicine. | bright modern operating room with large machines and blue light
+i Usually praise, but "all very high-tech" with a smile can mean "too complicated for me".
+c a high-tech kitchen; high-tech equipment; the high-tech industry
+p high-tech + noun; be very high-tech
+t "Hi-fi" means good sound equipment, not modern. "A hi-fi hotel" → "a high-tech hotel" or "a very smart hotel".
+a Describe the most high-tech place you have ever been in.
+o low-tech
+
+# user-friendly | /ˌjuː.zəˈfrend.li/ | yoo-zuh-FREND-lee | B2
+= adjective | L | easy to use | Simple for people to understand and use. | استعمال میں آسان | The old remote was much more user-friendly. | grandmother happily pressing a large button on a simple phone
+i "Not very user-friendly" is polite British criticism. It means the thing is badly designed.
+c a user-friendly website; very user-friendly; more user-friendly; not exactly user-friendly
+p be user-friendly; a user-friendly + noun
+t "This mobile is friendly for user" → "This phone is user-friendly".
+a Which machine in your life is not user-friendly at all?
+
+# fiddly | /ˈfɪd.əl.i/ | FID-uh-lee | B2 | informal | negative
+= adjective | L | small and difficult to handle | Hard to do because the parts are very small. | باریک اور مشکل، جھنجھٹ والا | Changing the SIM card is really fiddly. | large fingers struggling to pick up a tiny screw
+i A very British word for small annoyance. It blames the thing, not your hands.
+c a fiddly job; a bit fiddly; fiddly buttons; too fiddly for me
+p fiddly TO + verb
+t "It is very minor work" → "It's a fiddly job". "Minor" means not important.
+a What is the most fiddly job you do at home?
+
+# handy | /ˈhæn.di/ | HAN-dee | B1 | informal | positive
+= adjective | L | useful and easy to use | Useful in a simple, practical way. | کارآمد، کام کی چیز | A torch on your phone is really handy. | person using a phone light to find a keyhole at night
+= adjective | L | good at practical jobs | Skilled at mending and making things. | ہنرمند، دستکاری میں ماہر | My aunt's very handy with a drill. | woman on a ladder drilling a hole in a wall
+= adjective | L | close and convenient | Near and easy to get to. | قریب، دسترس میں | Keep a pen handy during the call. | notepad and pen lying ready beside a telephone
+i "That could come in handy" is why people never throw old cables away.
+c come in handy; keep it handy; handy with tools; a handy little gadget
+p handy FOR + noun/verb-ing; handy WITH + tool
+t In German-speaking countries "handy" means a mobile phone; in English it never does.
+a What small object always comes in handy when you travel?
+l My handy neighbour keeps a handy little toolbox handy by the door.
+
+# gimmick | /ˈɡɪm.ɪk/ | GIM-ik | B2 | neutral | negative
+= noun | L | clever trick to sell something | Something that gets attention but has no real use. | محض توجہ کھینچنے کا حربہ | A fridge that sends messages is just a gimmick. | shiny kettle covered in many strange coloured lights
+i Calling something a gimmick is a quick way to say "I'm not fooled by the advertising."
+c just a gimmick; a marketing gimmick; a sales gimmick; more than a gimmick
+p a gimmick TO + verb
+t "It's only a show-off" → "It's just a gimmick". A "show-off" is a person who boasts.
+a Which modern gadget is a gimmick in your opinion? Defend your view.
+
+# state-of-the-art | /ˌsteɪt.əv.ðiˈɑːt/ | stayt-uv-thee-ART | B2
+= adjective | L | the most modern | Using the newest and best technology that exists. | جدید ترین | The university has a state-of-the-art lab. | shining white laboratory with modern microscopes and glass walls
+i A phrase from brochures and speeches. In friendly talk it sounds a bit like advertising; "really modern" is enough.
+c state-of-the-art equipment; a state-of-the-art kitchen; state-of-the-art technology
+p state-of-the-art + noun
+t It has nothing to do with paintings. "State" here means "level" or "condition".
+a Describe a state-of-the-art classroom. What would be in it?
+o old-fashioned
+
+# outdated | /ˌaʊtˈdeɪ.tɪd/ | owt-DAY-tid | B2
+= adjective | L | old and no longer good enough | Too old to be useful or modern. | پرانا، فرسودہ | The office still uses an outdated printer. | dusty old computer with a thick screen on a table
+i Said of ideas as well as machines: calling somebody's view "outdated" is a firm but clean criticism.
+c outdated technology; an outdated idea; look outdated; completely outdated
+p outdated + noun; become outdated
+t Food and medicine go "out of date"; machines and ideas are "outdated". "Outdated milk" sounds odd.
+a What idea about men and women do you find outdated?
+o modern; up-to-date
+
+# tech-savvy | /ˈtekˌsæv.i/ | TEK-sav-ee | B2 | informal | positive
+= adjective | L | good with technology | Knowing how to use modern technology well. | ٹیکنالوجی کا ماہر | My gran's more tech-savvy than I am. | smiling old woman teaching a young man on a tablet
+i Friendly praise. "I'm not very tech-savvy" is a gentle way to ask for patience and help.
+c a tech-savvy teenager; not very tech-savvy; tech-savvy parents
+p be tech-savvy; a tech-savvy + noun
+t "He is very sharp in mobiles" → "He's very tech-savvy".
+a Who is the most tech-savvy person you know?
+
+# rely on | /rɪˈlaɪ ˌɒn/ | ri-LY on | B1
+= verb | L | need or trust | To need something, or to trust that it will work or help. | انحصار کرنا، بھروسا کرنا | I rely on my phone to wake me up. | sleepy person reaching for a ringing phone beside a bed
+i Of a person it is warm praise: "You can rely on her." Of a gadget it is often a worry: "We rely on them too much."
+c rely on technology; rely too much on; someone you can rely on; rely heavily on
+p rely ON + noun/verb-ing; rely on somebody TO + verb
+t "I rely upon at him" or "rely to him" → "I rely ON him".
+a What would you find hard if you could not rely on your phone for a week?
+s depend on = the same, a little more neutral
+
+# replace | /rɪˈpleɪs/ | ri-PLAYSS | B1
+= verb | L | change for a new one | To take away something old or broken and put a new one there. | بدلنا، تبدیل کرنا | It's cheaper to replace the phone than to mend it. | cracked phone lying beside a shiny new one on a table
+= verb | L | do the job instead of | To take the place of someone or something. | جگہ لے لینا | Do you think AI will replace teachers? | robot standing at the front of a classroom beside a blackboard
+i Asked about jobs, it is a worried word. "Help" is the hopeful version: "It'll help teachers, not replace them."
+c replace the battery; replace a broken part; be replaced by; replace workers
+p replace X WITH Y; be replaced BY Y
+t "Replace it by a new one" → "Replace it WITH a new one".
+a Which jobs will never be replaced by machines, in your view?
+
+# die | /daɪ/ | DY | A2
+= verb | L | stop living | To stop being alive. | مر جانا | The plant died because nobody watered it. | brown dried plant drooping in a pot on a windowsill
+= verb | F | (of a machine) stop working | To stop working, usually because there is no power. | بند ہو جانا، بیٹری ختم ہونا | My laptop died in the middle of the call. | annoyed woman staring at a black laptop at her desk
+i Of machines and batteries it is light and normal. Of people it is direct; "pass away" is the soft choice.
+c the battery died; my phone died; die on me; about to die
+p die OF + illness; die ON + somebody (a machine)
+t "My mobile's charging is finished" → "My phone's died". Spelling: die, dying, died.
+a When did a gadget die on you at the worst moment?
+l My laptop died the same week my plant died.
+
+# What does this button do? | | | A2
+= phrase | L | ask the purpose of a control | You ask what happens if you press something. | یہ بٹن کس کام کا ہے؟ | "What does this button do?" "No idea. Press it and see!"
+i Curious and a little playful. In films, somebody who says it is about to cause a disaster, so it often gets a laugh.
+c What's this for?; Which one turns it on?; What happens if I press this?
+p What does + noun + do?
+t "What is the work of this button?" → "What does this button do?"
+a Pick up a remote control. Explain what three of the buttons do.
+
+# It's just stopped working. | | | A2
+= phrase | L | report a sudden fault | You say that a machine worked until a moment ago and now does not. | یہ ابھی اچانک بند ہو گیا | "It's just stopped working." "What were you doing when it happened?" "Nothing, I promise!"
+i "Just" says it was sudden and that you did not break it. Repair people have heard this many times and smile.
+c It was fine yesterday.; I didn't touch it.; It's making a funny noise.
+p stop + verb-ing; It's just + past participle
+t "It stopped to work" → "It stopped working". "Stop to work" means stop something else in order to work.
+a Your laptop has failed. Explain to a repair shop what happened before it stopped.
+
+# Have you charged it? | | | A2
+= phrase | L | ask if the battery is full | You ask whether someone has put power into a device. | کیا آپ نے اسے چارج کیا ہے؟ | "My headphones have stopped working." "Have you charged them?" "Oh. No."
+i Helpful but slightly teasing, because it is such a simple reason. Say it with a smile.
+c Is it plugged in?; Is it switched on?; When did you last charge it?
+p Have you + past participle?
+t "Have you put it on charging?" → "Have you charged it?" or "Is it on charge?"
+a Ask a friend four simple questions about a gadget that does not work.
+
+# I got AI to help me with it. | | | B1
+= phrase | L | say you used an AI | You admit that an AI program did part of the work. | میں نے اس میں اے آئی سے مدد لی | "This letter's very polished!" "I got AI to help me with it, but the ideas are mine."
+i Honest and relaxed. At school or work, say it before people ask, because hiding it can be treated as cheating.
+c I used AI for the first draft.; I wrote it myself.; Did you use AI for this?
+p get + person/thing + TO + verb
+t "I made it do by AI" → "I got AI to do it".
+a When is it fair to get help from an AI, and when is it cheating?
+
+# Don't take its word for it. | | | B2
+= phrase | F | check before you believe | You tell someone not to trust an answer until they have checked it. | آنکھ بند کر کے یقین نہ کریں | "The chatbot says it's safe to eat." "Don't take its word for it. Look it up properly."
+i Advice, not anger. "Take my word for it" is the opposite: "Trust me, I know."
+c Take my word for it.; I'd double-check that.; Where did it get that from?
+p take somebody's word for it
+t "Don't come in its words" → "Don't take its word for it".
+a What kind of question would you never trust an AI with?
+
+# Do I really need one? | | | A2
+= phrase | L | question whether to buy | You ask yourself or a friend whether a new gadget is necessary. | کیا مجھے واقعی اس کی ضرورت ہے؟ | "Do I really need one?" "No, but you'll buy it anyway. I know you."
+i Said aloud in a shop, it invites a friend to stop you or to give you an excuse. "Really" carries the doubt.
+c What's wrong with my old one?; I don't need it, I just want it.; I'll sleep on it.
+p Do I really + verb? "One" replaces the thing you are looking at.
+t "Is it my need?" → "Do I need it?"
+a Think of a gadget you want. Argue for and against buying it.
+
+# I'd be lost without it. | | | B1
+= phrase | F | say you need something very much | You say that you depend on a thing or person every day. | اس کے بغیر میرا گزارا نہیں | "You're always looking at that calendar app." "I know, I'd be lost without it!"
+i Friendly exaggeration. Said to a person, "I'd be lost without you" is loving and grateful.
+c I use it all the time.; I couldn't live without it.; How did we manage before?
+p would be lost WITHOUT + noun
+t "I can't live without of it" → "I can't live without it". "Without" takes no "of".
+a What gadget would you be lost without? Convince me.
+
+# I can't get it to work. | | | B1
+= phrase | L | say you tried and failed | You say that you have tried but the thing still does not work. | مجھ سے یہ چل نہیں رہا | "I can't get it to work." "Give it here, let me have a look."
+i It asks for help without asking. A kind person will answer with "Let me have a look".
+c I can't get it to connect.; What am I doing wrong?; Can you have a look at it?
+p can't get + thing + TO + verb
+t "It is not working from me" → "I can't get it to work".
+a Tell a friend about something you could not get to work this week.
+
+# Did you read the instructions? | | | A2
+= phrase | L | ask if someone followed the guide | You ask whether someone looked at the paper that explains how to use it. | کیا آپ نے ہدایات پڑھی تھیں؟ | "It's all in the wrong place!" "Did you read the instructions?" "Nobody reads the instructions."
+i Usually teasing. Said coldly it means "This is your own fault", so watch your voice.
+c Where are the instructions?; Is there a video for it?; It's not very clear, is it?
+p read/follow the instructions (plural)
+t "Did you read the literature?" → "Did you read the instructions?" In shops here, small medicine papers are "the leaflet".
+a Do you read instructions first or just start? Tell me about a time it went wrong.
+
+# What will they think of next? | | | B2
+= phrase | F | show amazement at an invention | You show surprise at a new and clever or silly thing. | اب اور کیا ایجاد کریں گے! | "It's a cup that tells you when to drink." "What will they think of next?"
+i Half admiring, half laughing. Older people say it often; it is a safe comment about any strange gadget.
+c Whatever next?; That's clever!; Who needs that?
+p a fixed question that needs no answer
+t Do not answer it. It is a comment, not a real question.
+a Show me an odd invention and react to it in two different ways.
