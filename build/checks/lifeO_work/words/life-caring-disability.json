@@ -587,7 +587,7 @@
    "a mild learning disability"
   ],
   "pattern": "have a learning disability",
-  "trap": "Never say \"mental\", \"retarded\" or \"abnormal\": \"He is abnormal child\" → \"He has a learning disability\".",
+  "trap": "Never say \"mental\" or \"abnormal\": \"He is abnormal child\" → \"He has a learning disability\".",
   "ask": "What jobs do people with a learning disability do in your country?",
   "syn": [
    {

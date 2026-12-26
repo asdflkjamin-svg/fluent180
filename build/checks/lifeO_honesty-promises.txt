@@ -208,13 +208,14 @@ a How can you tell that an apology is sincere?
 f sincerely = adverb = I sincerely hope you get the job.
 o insincere
 
-# to be honest | /tə bi ˈɒn.ɪst/ | tuh bee ON-ist | B1 | informal
-= phrase | F | here comes my real opinion | Words that introduce a frank, often slightly negative opinion. | سچ کہوں تو | To be honest, I didn't enjoy the film much.
-i It does not mean you lied before. It softens bad news and warns the listener. Said in every sentence, it becomes annoying.
-c to be honest with you; to be perfectly honest; if I'm honest; quite honestly
-p To be honest, + sentence (or at the end)
-t "To be very honest" is common in Pakistan → "to be honest" or "to be perfectly honest".
-a To be honest, what do you think of your last haircut?
+# integrity | /ɪnˈteɡ.rə.ti/ | in-TEG-ruh-tee | C1 | neutral | positive
+= noun | L | honesty and strong principles | The quality of being honest and doing right even when nobody is watching. | دیانت داری، اصول پسندی | She refused the gift, and everyone respected her integrity. | woman in an office politely pushing a wrapped gift back across her desk
+i Serious praise, for leaders, doctors, judges and in job references. It is bigger than honesty: it includes keeping your principles when that costs you something.
+c a man of integrity; a woman of integrity; professional integrity; question someone's integrity
+p a person OF integrity; do something WITH integrity
+t Stress the second part: "IN-teg-rity" → "in-TEG-rity". The noun has no everyday adjective, so say "a person of integrity".
+a Who do you know with real integrity, and how do they show it?
+s honesty = telling the truth; integrity is wider and more formal
 
 # fishy | /ˈfɪʃ.i/ | FISH-ee | B2 | informal | negative
 = adjective | L | tasting or smelling of fish | Having the smell or taste of fish. | مچھلی جیسی بو والا | The fridge smells a bit fishy. | person pinching their nose in front of an open fridge

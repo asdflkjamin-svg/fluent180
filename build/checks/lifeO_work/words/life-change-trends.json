@@ -1,0 +1,1451 @@
+[
+ {
+  "id": "lf-change-trends-gradually",
+  "word": "gradually",
+  "ipa": "/ˈɡrædʒ.u.ə.li/",
+  "say": "GRAJ-oo-uh-lee",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "slowly, step by step",
+    "def": "Slowly, in small steps over a long time.",
+    "ur": "آہستہ آہستہ، رفتہ رفتہ",
+    "ex": "My English is gradually getting better.",
+    "photo": "row of plant pots showing a seedling growing taller step by step"
+   }
+  ],
+  "implied": "Calm and patient: it promises that a change is real even if you cannot see it each day.",
+  "colls": [
+   "gradually improve",
+   "gradually increase",
+   "gradually get used to",
+   "gradually realise"
+  ],
+  "pattern": "gradually + verb (also at the start of a sentence)",
+  "trap": "\"Slowly slowly he learned\" → \"He gradually learned\". English does not double adverbs like Urdu.",
+  "ask": "What has gradually changed in your life in the last year?",
+  "syn": [],
+  "opp": [
+   "suddenly"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "gradual",
+    "pos": "adjective",
+    "ex": "There's been a gradual change in the weather."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-sudden",
+  "word": "sudden",
+  "ipa": "/ˈsʌd.ən/",
+  "say": "SUD-un",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "quick and not expected",
+    "def": "Happening quickly when nobody expects it.",
+    "ur": "اچانک",
+    "ex": "There was a sudden drop in temperature.",
+    "photo": "people running for cover from an unexpected heavy shower in a park"
+   }
+  ],
+  "implied": "It carries a little shock, so it appears in stories, health and weather. A \"sudden death\" is a very sad event, or a way to finish a football match.",
+  "colls": [
+   "a sudden change",
+   "a sudden noise",
+   "a sudden pain",
+   "no sudden movements"
+  ],
+  "pattern": "a sudden + noun; it was very sudden",
+  "trap": "\"Suddenly he came\" is fine, but \"He came sudden\" → \"He came suddenly\".",
+  "ask": "What sudden change have you had to deal with?",
+  "syn": [],
+  "opp": [
+   "gradual"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "suddenly",
+    "pos": "adverb",
+    "ex": "Suddenly all the lights went out."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-steadily",
+  "word": "steadily",
+  "ipa": "/ˈsted.əl.i/",
+  "say": "STED-uh-lee",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "at an even, regular rate",
+    "def": "At a regular rate, without stopping or jumping.",
+    "ur": "مسلسل، یکساں رفتار سے",
+    "ex": "The number of students has risen steadily since 2015.",
+    "photo": "cyclist climbing a long hill at an even pace on a quiet road"
+   }
+  ],
+  "implied": "Good news in a graph and in a career: reliable, not exciting. Useful in IELTS Writing Task 1.",
+  "colls": [
+   "rise steadily",
+   "steadily improve",
+   "grow steadily",
+   "fall steadily"
+  ],
+  "pattern": "verb + steadily",
+  "trap": "Not the same as \"slowly\": something can rise fast and steadily.",
+  "ask": "What has risen steadily in your country?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "steady",
+    "pos": "adjective",
+    "ex": "She's making steady progress."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-dramatic",
+  "word": "dramatic",
+  "ipa": "/drəˈmæt.ɪk/",
+  "say": "druh-MAT-ik",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "very big and sudden",
+    "def": "Of a change: very large and surprising.",
+    "ur": "نمایاں، ڈرامائی",
+    "ex": "There's been a dramatic fall in the price of phones.",
+    "photo": "tall cliff dropping sharply to the sea under dark clouds"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "acting too emotional",
+    "def": "Of a person: showing too much feeling to get attention.",
+    "ur": "ڈرامے باز",
+    "ex": "Don't be so dramatic, it's only a scratch.",
+    "photo": "teenager lying on a sofa with a hand on the forehead and a tiny plaster"
+   }
+  ],
+  "implied": "For numbers it means only \"very big\", with no theatre in it. For people it is a criticism.",
+  "colls": [
+   "a dramatic change",
+   "a dramatic increase",
+   "dramatic results",
+   "don't be so dramatic"
+  ],
+  "pattern": "a dramatic + rise / fall / change IN something",
+  "trap": "\"He is doing drama\" → \"He's being dramatic\" or \"He's making a scene\".",
+  "ask": "What dramatic change have you seen in technology?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "dramatically",
+    "pos": "adverb",
+    "ex": "Prices have risen dramatically."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-rapid",
+  "word": "rapid",
+  "ipa": "/ˈræp.ɪd/",
+  "say": "RAP-id",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "very fast (of change or movement)",
+    "def": "Happening in a short time or at great speed.",
+    "ur": "تیز رفتار",
+    "ex": "The town has seen rapid growth in ten years.",
+    "photo": "cranes and half-built towers rising beside old low houses"
+   }
+  ],
+  "implied": "A written, factual word. We say \"a fast car\" but \"rapid growth\": use it for changes and processes.",
+  "colls": [
+   "rapid growth",
+   "rapid change",
+   "a rapid increase",
+   "a rapid recovery"
+  ],
+  "pattern": "rapid + noun",
+  "trap": "\"He is a rapid runner\" → \"He's a fast runner\".",
+  "ask": "What are the problems of rapid growth in a city?",
+  "syn": [],
+  "opp": [
+   "slow"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "rapidly",
+    "pos": "adverb",
+    "ex": "The disease spread rapidly."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-improvement",
+  "word": "improvement",
+  "ipa": "/ɪmˈpruːv.mənt/",
+  "say": "im-PROOV-munt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "becoming better",
+    "def": "A change that makes something better, or the result of it.",
+    "ur": "بہتری",
+    "ex": "That's a big improvement on last time!",
+    "photo": "proud teacher and pupil looking at two pieces of handwriting side by side"
+   }
+  ],
+  "implied": "Praise with a small shadow: it reminds the person that it was worse before. \"Room for improvement\" politely means \"not good enough yet\".",
+  "colls": [
+   "a big improvement",
+   "room for improvement",
+   "show improvement",
+   "an improvement on last year"
+  ],
+  "pattern": "an improvement IN + skill; an improvement ON + earlier thing",
+  "trap": "\"Improvement of my English\" → \"an improvement in my English\".",
+  "ask": "Where is there room for improvement in your English?",
+  "syn": [],
+  "opp": [
+   "decline"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-get-worse",
+  "word": "get worse",
+  "ipa": "/ˌɡet ˈwɜːs/",
+  "say": "get WURSS",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become more bad",
+    "def": "To become more unpleasant, serious or painful.",
+    "ur": "مزید خراب ہونا، بگڑنا",
+    "ex": "If the pain gets worse, ring the doctor.",
+    "photo": "man holding his lower back in pain while climbing out of a chair"
+   }
+  ],
+  "implied": "The everyday choice; \"worsen\" and \"deteriorate\" are for news and reports. Pharmacists always say \"Come back if it gets worse\".",
+  "colls": [
+   "get worse",
+   "get much worse",
+   "get worse and worse",
+   "things got worse"
+  ],
+  "pattern": "get worse; get even / much worse",
+  "trap": "\"More worse\" and \"worst\" → \"worse\": \"It's getting more worse\" → \"It's getting worse\".",
+  "ask": "What would make traffic in your city get worse?",
+  "syn": [
+   {
+    "w": "worsen",
+    "diff": "the same, more formal"
+   }
+  ],
+  "opp": [
+   "get better"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-deteriorate",
+  "word": "deteriorate",
+  "ipa": "/dɪˈtɪə.ri.ə.reɪt/",
+  "say": "di-TEER-ee-uh-rayt",
+  "level": "C1",
+  "register": "formal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "slowly become worse",
+    "def": "To become worse, especially of health, weather or relations.",
+    "ur": "بگڑنا، ابتر ہونا",
+    "ex": "His health deteriorated quickly after the operation.",
+    "photo": "crumbling old house with peeling paint and a broken wooden door"
+   }
+  ],
+  "implied": "A serious word from hospitals and news. For your bad mood or a boring film, it is too heavy.",
+  "colls": [
+   "health deteriorates",
+   "deteriorate rapidly",
+   "deteriorating conditions",
+   "the situation deteriorated"
+  ],
+  "pattern": "something deteriorates (no object)",
+  "trap": "Nobody \"deteriorates\" a thing: \"The rain deteriorated the road\" → \"The rain damaged the road\".",
+  "ask": "What makes a friendship deteriorate?",
+  "syn": [],
+  "opp": [
+   "improve"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "deterioration",
+    "pos": "noun",
+    "ex": "There's been a deterioration in air quality."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-go-downhill",
+  "word": "go downhill",
+  "ipa": "/ˌɡəʊ ˌdaʊnˈhɪl/",
+  "say": "goh down-HIL",
+  "level": "B2",
+  "register": "informal",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "travel down a slope",
+    "def": "To move down a slope.",
+    "ur": "ڈھلوان سے نیچے جانا",
+    "ex": "It's easier going downhill on a bike.",
+    "photo": "child on a bicycle rolling happily down a grassy slope"
+   },
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "get worse and worse",
+    "def": "To become worse and worse.",
+    "ur": "زوال کا شکار ہونا، بگڑتے جانا",
+    "ex": "The restaurant has gone downhill since the chef left.",
+    "photo": "empty dusty restaurant with one bored waiter leaning on a chair"
+   }
+  ],
+  "implied": "A favourite complaint about restaurants, areas and parties. \"It all went downhill from there\" is a funny way to tell a bad story.",
+  "colls": [
+   "go downhill fast",
+   "went downhill after",
+   "it's all downhill from here",
+   "start to go downhill"
+  ],
+  "pattern": "go downhill (SINCE / AFTER + event)",
+  "trap": "Careful: \"It's all downhill from here\" can mean easier OR worse; tone decides.",
+  "ask": "Which shop or show has gone downhill?",
+  "syn": [],
+  "opp": [
+   "improve",
+   "pick up"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-turn-into",
+  "word": "turn into",
+  "ipa": "/ˈtɜːn ˌɪn.tə/",
+  "say": "TURN in-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "become something different",
+    "def": "To change and become a different thing.",
+    "ur": "بن جانا، تبدیل ہو جانا",
+    "ex": "The rain turned into snow overnight.",
+    "photo": "caterpillar and bright butterfly on the same green leaf"
+   }
+  ],
+  "implied": "Good for surprises: \"A quick coffee turned into a three-hour chat.\"",
+  "colls": [
+   "turn into a problem",
+   "turn water into ice",
+   "turn into a nightmare",
+   "turned into a hotel"
+  ],
+  "pattern": "turn into + noun; turn something INTO something",
+  "trap": "With adjectives use \"turn\" or \"become\": \"It turned into cold\" → \"It turned cold\".",
+  "ask": "What small thing turned into a big problem for you?",
+  "syn": [
+   {
+    "w": "become",
+    "diff": "more general; also takes adjectives"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-transform",
+  "word": "transform",
+  "ipa": "/trænsˈfɔːm/",
+  "say": "tranz-FORM",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "change completely",
+    "def": "To change the look or nature of something completely, usually for the better.",
+    "ur": "یکسر بدل دینا",
+    "ex": "A coat of paint transformed the kitchen.",
+    "photo": "bright freshly painted kitchen with yellow walls and open windows"
+   }
+  ],
+  "implied": "A wow word that adverts love. For a small change it sounds exaggerated; say \"change\" or \"improve\".",
+  "colls": [
+   "completely transform",
+   "transform your life",
+   "transform a room",
+   "be transformed into"
+  ],
+  "pattern": "transform something (INTO something)",
+  "trap": "\"Transform from village to city\": say \"transformed from a village into a city\".",
+  "ask": "What would transform your street?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "transformation",
+    "pos": "noun",
+    "ex": "The before and after photos show an amazing transformation."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-develop",
+  "word": "develop",
+  "ipa": "/dɪˈvel.əp/",
+  "say": "di-VEL-up",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "grow or become more advanced",
+    "def": "To grow or change into something bigger, stronger or more advanced.",
+    "ur": "ترقی کرنا، پروان چڑھنا",
+    "ex": "Children develop at different speeds.",
+    "photo": "three children of the same age standing together at very different heights"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "begin to have a problem",
+    "def": "To begin to have an illness or problem.",
+    "ur": "(بیماری) لاحق ہونا",
+    "ex": "He developed a cough after the trip.",
+    "photo": "man coughing into his elbow on a railway platform"
+   }
+  ],
+  "implied": "\"A developing country\" is polite but some people now find it old; the news often names the region instead.",
+  "colls": [
+   "develop skills",
+   "develop into",
+   "develop a cough",
+   "a developing country"
+  ],
+  "pattern": "develop (INTO something); develop + illness",
+  "trap": "Stress the middle: \"DEV-elop\" → \"de-VEL-op\". There is no e at the end.",
+  "ask": "What skill would you like to develop this year?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "development",
+    "pos": "noun",
+    "ex": "There's been a new development in the case."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-decrease",
+  "word": "decrease",
+  "ipa": "/dɪˈkriːs/",
+  "say": "di-KREESS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "become or make smaller",
+    "def": "To become less, or to make something less.",
+    "ur": "کم ہونا، کم کرنا",
+    "ex": "Sales decrease in January.",
+    "photo": "nearly empty clothes shop with a lone assistant folding jumpers"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "fall in amount",
+    "def": "A fall in the amount or number of something.",
+    "ur": "کمی",
+    "ex": "There was a decrease in road accidents.",
+    "photo": "calm wide road with just two cars on a clear morning"
+   }
+  ],
+  "implied": "A report word. In conversation we say \"go down\" or \"drop\". The noun is stressed on the first part: DEE-kreess.",
+  "colls": [
+   "a decrease in numbers",
+   "decrease by ten per cent",
+   "decrease steadily",
+   "a slight decrease"
+  ],
+  "pattern": "decrease BY + amount, TO + result; a decrease IN something",
+  "trap": "\"Decrease the volume\" → \"Turn the volume down\". \"Decreased from 20%\" may confuse: \"by\" = the difference, \"to\" = the result.",
+  "ask": "What would help to decrease accidents in your city?",
+  "syn": [],
+  "opp": [
+   "increase"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-halve",
+  "word": "halve",
+  "ipa": "/hɑːv/",
+  "say": "HAHV",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make or become half",
+    "def": "To reduce something by half, or to become half as much.",
+    "ur": "آدھا کرنا، آدھا رہ جانا",
+    "ex": "Taking the train halved my travel time.",
+    "photo": "knife cutting a round orange into two equal pieces"
+   }
+  ],
+  "implied": "Neat and strong in reports: \"The number of smokers has halved\" says it in one word.",
+  "colls": [
+   "halve the cost",
+   "halve in size",
+   "halve the number",
+   "more than halved"
+  ],
+  "pattern": "halve something; something halves",
+  "trap": "Say it like \"half\" but with a v sound at the end; the l is silent. \"Become half\" → \"halve\".",
+  "ask": "What would you do if your working hours were halved?",
+  "syn": [],
+  "opp": [
+   "double"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-level-off",
+  "word": "level off",
+  "ipa": "/ˌlev.əl ˈɒf/",
+  "say": "lev-ul OF",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "stop rising or falling",
+    "def": "To stop going up or down and stay at about the same level.",
+    "ur": "ایک سطح پر ٹھہر جانا",
+    "ex": "House prices rose for years and have now levelled off.",
+    "photo": "steep hillside path that becomes flat near the top"
+   }
+  ],
+  "implied": "First said of planes, now of graphs. It suggests calm after movement, so it is useful in IELTS Task 1.",
+  "colls": [
+   "prices level off",
+   "level off at",
+   "start to level off",
+   "growth levelled off"
+  ],
+  "pattern": "level off (AT + figure)",
+  "trap": "It happens only after a rise or fall; if there was no change at all, say \"remained stable\".",
+  "ask": "What do you hope will level off soon?",
+  "syn": [
+   {
+    "w": "level out",
+    "diff": "the same"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-fluctuate",
+  "word": "fluctuate",
+  "ipa": "/ˈflʌk.tʃu.eɪt/",
+  "say": "FLUK-choo-ayt",
+  "level": "C1",
+  "register": "formal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go up and down often",
+    "def": "To change often, going up and down.",
+    "ur": "اتار چڑھاؤ ہونا",
+    "ex": "The price of tomatoes fluctuates all year.",
+    "photo": "market seller rearranging tomatoes while a customer looks unsure"
+   }
+  ],
+  "implied": "An essay and business word; in conversation, \"go up and down\". It suggests that you cannot be sure about the next move.",
+  "colls": [
+   "prices fluctuate",
+   "fluctuate wildly",
+   "fluctuate between",
+   "a fluctuating temperature"
+  ],
+  "pattern": "fluctuate BETWEEN x AND y",
+  "trap": "\"My mood is fluctuating\" is correct but stiff → \"My mood's up and down\".",
+  "ask": "What fluctuates a lot in your country?",
+  "syn": [],
+  "opp": [
+   "remain stable"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "fluctuation",
+    "pos": "noun",
+    "ex": "There are small fluctuations every month."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-stay-the-same",
+  "word": "stay the same",
+  "ipa": "/ˌsteɪ ðə ˈseɪm/",
+  "say": "stay thuh SAYM",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "not change",
+    "def": "To not change.",
+    "ur": "ویسا ہی رہنا",
+    "ex": "Everything went up, but my salary stayed the same.",
+    "photo": "same bench under one tree in a quiet unchanged village square"
+   }
+  ],
+  "implied": "Often a quiet complaint about pay, or a comfort about people: \"You've stayed the same!\" is a compliment.",
+  "colls": [
+   "stay the same",
+   "stay exactly the same",
+   "stay the same size",
+   "nothing stays the same"
+  ],
+  "pattern": "stay the same (\"the\" is needed)",
+  "trap": "\"It remained same\" → \"It stayed the same\". Always \"the same\".",
+  "ask": "What has stayed the same in your family for years?",
+  "syn": [
+   {
+    "w": "remain stable",
+    "diff": "the formal version for figures"
+   }
+  ],
+  "opp": [
+   "change"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-stable",
+  "word": "stable",
+  "ipa": "/ˈsteɪ.bəl/",
+  "say": "STAY-bul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not likely to change or fall",
+    "def": "Firm, steady and not likely to change.",
+    "ur": "مستحکم",
+    "ex": "The patient is stable now.",
+    "photo": "nurse checking calmly on a sleeping patient in a quiet ward"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "building for horses",
+    "def": "A building where horses are kept.",
+    "ur": "اصطبل",
+    "ex": "The horses are back in the stable.",
+    "photo": "brown horse looking out over a wooden half door"
+   }
+  ],
+  "implied": "In a hospital \"stable\" does not mean well, only \"not getting worse\". In \"a stable job\" it means safe.",
+  "colls": [
+   "a stable job",
+   "remain stable",
+   "in a stable condition",
+   "a stable relationship"
+  ],
+  "pattern": "be / remain stable",
+  "trap": "\"The rate is stable at same\" → \"The rate has remained stable\".",
+  "ask": "How important is a stable job to you?",
+  "syn": [],
+  "opp": [
+   "unstable"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-on-the-rise",
+  "word": "on the rise",
+  "ipa": "/ˌɒn ðə ˈraɪz/",
+  "say": "on thuh RIZE",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "increasing",
+    "def": "Becoming more common or higher.",
+    "ur": "بڑھ رہا ہے",
+    "ex": "Online fraud is on the rise.",
+    "photo": "long queue of worried people outside a bank on a weekday"
+   }
+  ],
+  "implied": "A headline phrase, more often for bad things such as crime and prices. For a person, \"a star on the rise\" is praise.",
+  "colls": [
+   "on the rise",
+   "crime is on the rise",
+   "prices are on the rise",
+   "a star on the rise"
+  ],
+  "pattern": "something is on the rise",
+  "trap": "\"Dengue is rising day by day\" → \"Dengue is on the rise\". \"Day by day\" is fine but overused.",
+  "ask": "What is on the rise in your city, good or bad?",
+  "syn": [],
+  "opp": [
+   "in decline",
+   "on the way down"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-on-the-mend",
+  "word": "on the mend",
+  "ipa": "/ˌɒn ðə ˈmend/",
+  "say": "on thuh MEND",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "getting better after illness",
+    "def": "Recovering after an illness or injury.",
+    "ur": "صحت یاب ہو رہا ہے",
+    "ex": "She was in hospital for a week, but she's on the mend.",
+    "photo": "woman in dressing gown smiling and sipping soup in a sunny armchair"
+   }
+  ],
+  "implied": "A cheerful answer to \"How is he?\" It says \"not well yet, but don't worry\". It also works for a broken heart.",
+  "colls": [
+   "on the mend",
+   "well on the mend",
+   "glad you're on the mend"
+  ],
+  "pattern": "be on the mend",
+  "trap": "\"He is recovering now, he is better than before\" → \"He's on the mend\".",
+  "ask": "What helps you when you are on the mend?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-recover",
+  "word": "recover",
+  "ipa": "/rɪˈkʌv.ə/",
+  "say": "ri-KUV-uh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "get well again",
+    "def": "To become healthy again after illness or injury.",
+    "ur": "صحت یاب ہونا",
+    "ex": "It took him weeks to recover from the flu.",
+    "photo": "man taking a slow first walk outdoors with a scarf on"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "return to normal or get back",
+    "def": "To return to a normal state, or to get back something lost.",
+    "ur": "بحال ہونا، واپس حاصل کرنا",
+    "ex": "The economy is slowly recovering.",
+    "photo": "shopkeepers opening shutters again on a sunny busy street"
+   }
+  ],
+  "implied": "Rather formal for small illnesses; for a cold people say \"I'm over it now\".",
+  "colls": [
+   "recover from an operation",
+   "fully recover",
+   "recover quickly",
+   "recover lost files"
+  ],
+  "pattern": "recover FROM something",
+  "trap": "\"He recovered his illness\" → \"He recovered from his illness\".",
+  "ask": "What is the best way to recover after a very hard week?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "recovery",
+    "pos": "noun",
+    "ex": "We wish you a speedy recovery."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-for-the-better",
+  "word": "for the better",
+  "ipa": "/fə ðə ˈbet.ə/",
+  "say": "fuh thuh BET-uh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "so that things improve",
+    "def": "In a way that improves the situation.",
+    "ur": "بہتری کی طرف",
+    "ex": "Moving here was a change for the better.",
+    "photo": "happy family having a picnic outside a small new home with garden"
+   }
+  ],
+  "implied": "Used with \"change\" or \"turn\". Its opposite is \"for the worse\".",
+  "colls": [
+   "a change for the better",
+   "change for the better",
+   "take a turn for the better",
+   "a turn for the worse"
+  ],
+  "pattern": "a change / turn FOR the better",
+  "trap": "\"It changed for better\" → \"It changed for the better\". The article stays.",
+  "ask": "What change for the better have you made this year?",
+  "syn": [],
+  "opp": [
+   "for the worse"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-adjust",
+  "word": "adjust",
+  "ipa": "/əˈdʒʌst/",
+  "say": "uh-JUST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "move something a little to fit",
+    "def": "To change something slightly so that it fits or works better.",
+    "ur": "تھوڑا سا ٹھیک کرنا، سیٹ کرنا",
+    "ex": "Adjust the seat until your feet reach the pedals.",
+    "photo": "driver sliding a car seat forward with one hand below it"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "get used to something new",
+    "def": "To become familiar with a new situation.",
+    "ur": "عادی ہونا، ڈھل جانا",
+    "ex": "It took me months to adjust to the cold.",
+    "photo": "newly arrived student in a thick coat looking at snow in wonder"
+   }
+  ],
+  "implied": "\"Give yourself time to adjust\" is kind advice to newcomers, new parents and anyone after a loss.",
+  "colls": [
+   "adjust the mirror",
+   "adjust to a new life",
+   "time to adjust",
+   "adjust the settings"
+  ],
+  "pattern": "adjust something; adjust TO + noun / -ing",
+  "trap": "\"Please adjust\" for squeezing in on a seat is South Asian → \"Could you move up a bit, please?\"",
+  "ask": "What was hardest to adjust to when you last moved?",
+  "syn": [
+   {
+    "w": "adapt",
+    "diff": "change yourself or a thing more deeply"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-reduce",
+  "word": "reduce",
+  "ipa": "/rɪˈdʒuːs/",
+  "say": "ri-JOOSS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "make smaller or less",
+    "def": "To make something smaller in size, amount or price.",
+    "ur": "کم کرنا، گھٹانا",
+    "ex": "We're trying to reduce our food waste.",
+    "photo": "hands putting small portions of leftovers into boxes in a kitchen"
+   }
+  ],
+  "implied": "A tidy, planned word: shops, doctors and governments \"reduce\" things. At home we say \"cut down on\".",
+  "colls": [
+   "reduce the price",
+   "reduce stress",
+   "reduced to clear",
+   "reduce the risk"
+  ],
+  "pattern": "reduce something BY + amount / TO + result",
+  "trap": "\"I want to reduce my weight\" → \"I want to lose weight\". \"Low the price\" → \"reduce the price\".",
+  "ask": "How could you reduce the money you spend each month?",
+  "syn": [],
+  "opp": [
+   "increase"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "reduction",
+    "pos": "noun",
+    "ex": "There's a reduction for students."
+   }
+  ]
+ },
+ {
+  "id": "lf-change-trends-phase-out",
+  "word": "phase out",
+  "ipa": "/ˌfeɪz ˈaʊt/",
+  "say": "fayz OWT",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "stop using step by step",
+    "def": "To stop using something slowly, in stages.",
+    "ur": "مرحلہ وار ختم کرنا",
+    "ex": "The city is phasing out diesel buses.",
+    "photo": "shiny electric bus parked beside an old smoky diesel bus"
+   }
+  ],
+  "implied": "A planner's word: it tells people the change will not be sudden. Its opposite is \"phase in\".",
+  "colls": [
+   "phase out plastic bags",
+   "be phased out",
+   "phase out old models",
+   "phase out by 2030"
+  ],
+  "pattern": "phase something out; be phased out BY + date",
+  "trap": "It is \"phase\", not \"face\": \"faced out\" → \"phased out\".",
+  "ask": "What should be phased out in your country?",
+  "syn": [],
+  "opp": [
+   "phase in",
+   "bring in"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-catch-on",
+  "word": "catch on",
+  "ipa": "/ˌkætʃ ˈɒn/",
+  "say": "kach ON",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "become popular",
+    "def": "To become popular or fashionable.",
+    "ur": "مقبول ہو جانا",
+    "ex": "Working from home really caught on after 2020.",
+    "photo": "relaxed worker with a laptop at a kitchen table beside a cat"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "understand after a while",
+    "def": "To understand something, often slowly.",
+    "ur": "بات سمجھ جانا",
+    "ex": "It took me a minute to catch on to the joke.",
+    "photo": "one friend starting to laugh later than the others at a table"
+   }
+  ],
+  "implied": "\"It'll never catch on!\" is a joke about something new that has already become a great success.",
+  "colls": [
+   "catch on quickly",
+   "never catch on",
+   "catch on with young people",
+   "catch on to something"
+  ],
+  "pattern": "something catches on (WITH people); somebody catches on (TO something)",
+  "trap": "\"This fashion is caught by everyone\" → \"This fashion has caught on\".",
+  "ask": "What new habit has caught on among your friends?",
+  "syn": [
+   {
+    "w": "take off",
+    "diff": "become successful very fast"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-die-out",
+  "word": "die out",
+  "ipa": "/ˌdaɪ ˈaʊt/",
+  "say": "dy OWT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "disappear completely over time",
+    "def": "To become less common and finally disappear.",
+    "ur": "ناپید ہو جانا، ختم ہو جانا",
+    "ex": "Handwritten letters are dying out.",
+    "photo": "dusty writing desk with a fountain pen and unused paper"
+   }
+  ],
+  "implied": "For customs, languages and animals. It has sadness in it, and invites \"What a shame.\"",
+  "colls": [
+   "a custom dies out",
+   "a language dies out",
+   "almost died out",
+   "in danger of dying out"
+  ],
+  "pattern": "something dies out (no object)",
+  "trap": "\"This tradition is finished now\" → \"This tradition has died out\".",
+  "ask": "Which tradition in your family is dying out?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-overnight",
+  "word": "overnight",
+  "ipa": "/ˌəʊ.vəˈnaɪt/",
+  "say": "oh-vuh-NITE",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "during the night",
+    "def": "During the night, from evening to morning.",
+    "ur": "رات بھر",
+    "ex": "Leave the beans in water overnight.",
+    "photo": "bowl of beans in water on a kitchen counter under dim light"
+   },
+   {
+    "pos": "adverb",
+    "kind": "figurative",
+    "gloss": "very suddenly",
+    "def": "Very quickly or suddenly.",
+    "ur": "راتوں رات",
+    "ex": "She became famous overnight.",
+    "photo": "surprised young singer surrounded by eager photographers at a door"
+   }
+  ],
+  "implied": "\"You won't lose weight overnight\" is a common gentle warning that a change needs time.",
+  "colls": [
+   "stay overnight",
+   "an overnight success",
+   "change overnight",
+   "happen overnight"
+  ],
+  "pattern": "verb + overnight; an overnight + noun",
+  "trap": "\"In one night he became rich\" → \"He got rich overnight\".",
+  "ask": "What change can never happen overnight?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-get-back-to-normal",
+  "word": "get back to normal",
+  "ipa": "/ɡet ˌbæk tə ˈnɔː.məl/",
+  "say": "get bak tuh NOR-mul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "return to the usual state",
+    "def": "To become as things usually are after a problem or change.",
+    "ur": "معمول پر آنا",
+    "ex": "Trains should get back to normal by Monday.",
+    "photo": "commuters boarding a train calmly on a sunny morning platform"
+   }
+  ],
+  "implied": "A phrase of relief after illness, strikes, storms or Eid. \"The new normal\" means the change is here to stay.",
+  "colls": [
+   "get back to normal",
+   "slowly get back to normal",
+   "things are back to normal",
+   "the new normal"
+  ],
+  "pattern": "get / be back TO normal (no \"the\")",
+  "trap": "\"The situation became normal\" → \"Things got back to normal\".",
+  "ask": "How long does it take you to get back to normal after a holiday?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-little-by-little",
+  "word": "little by little",
+  "ipa": "/ˌlɪt.əl baɪ ˈlɪt.əl/",
+  "say": "lit-ul by LIT-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adverb",
+    "kind": "literal",
+    "gloss": "in small amounts over time",
+    "def": "Slowly, in very small steps.",
+    "ur": "تھوڑا تھوڑا کر کے",
+    "ex": "Little by little, she learned to trust the dog.",
+    "photo": "nervous girl slowly reaching out a hand to a calm sitting dog"
+   }
+  ],
+  "implied": "More personal and encouraging than \"gradually\": right for learning, saving and healing.",
+  "colls": [
+   "little by little",
+   "improve little by little",
+   "save little by little",
+   "bit by bit"
+  ],
+  "pattern": "at the start or end of a sentence",
+  "trap": "\"Little little\" → \"little by little\". \"Drop by drop a river is made\" is an Urdu proverb; the English is \"Every little helps\".",
+  "ask": "What are you improving little by little?",
+  "syn": [
+   {
+    "w": "bit by bit",
+    "diff": "the same, more informal"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-things-are-looking-up",
+  "word": "Things are looking up.",
+  "level": "B2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say life is getting better",
+    "def": "You say that your situation is improving after a bad time.",
+    "ur": "حالات بہتر ہو رہے ہیں",
+    "ex": "\"How's the new job?\" \"Great. Things are looking up at last.\""
+   }
+  ],
+  "implied": "It tells people that things were bad before, so friends will be glad and may ask for the story.",
+  "colls": [
+   "It's all coming together.",
+   "I can't complain.",
+   "Not before time!"
+  ],
+  "pattern": "things are looking up (continuous, plural)",
+  "trap": "\"Things are looking upward\" → \"Things are looking up\".",
+  "ask": "What would make you say \"Things are looking up\"?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-its-going-from-bad-to-worse",
+  "word": "It's going from bad to worse.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "say a bad situation is worsening",
+    "def": "You say that something bad keeps getting worse.",
+    "ur": "حالت بد سے بدتر ہو رہی ہے",
+    "ex": "\"How's the traffic on your road?\" \"It's going from bad to worse.\""
+   }
+  ],
+  "implied": "The Urdu phrase matches almost exactly, so it is easy to remember. A little dramatic, as complaints often are.",
+  "colls": [
+   "It's getting out of hand.",
+   "It couldn't be worse.",
+   "Something has to change."
+  ],
+  "pattern": "go FROM bad TO worse",
+  "trap": "\"From bad to worst\" → \"from bad to worse\".",
+  "ask": "What in your city is going from bad to worse?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-youve-changed",
+  "word": "You've changed!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "mixed",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone they are different",
+    "def": "You tell someone that their looks or character are different now.",
+    "ur": "تم بدل گئے ہو!",
+    "ex": "\"You've changed! You used to hate parties.\" \"I know. I grew up.\""
+   }
+  ],
+  "implied": "Tone decides: with a smile it is friendly surprise; said quietly it is a hurt accusation between close people.",
+  "colls": [
+   "You haven't changed a bit!",
+   "I hardly recognised you.",
+   "You look different."
+  ],
+  "pattern": "present perfect: have changed",
+  "trap": "\"You are changed\" → \"You've changed\".",
+  "ask": "Have you changed much in the last five years?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-whats-changed",
+  "word": "What's changed?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask why things are different now",
+    "def": "You ask for the reason behind a new decision or feeling.",
+    "ur": "اب کیا بدل گیا ہے؟",
+    "ex": "\"I don't want to go any more.\" \"You were so keen last week. What's changed?\""
+   }
+  ],
+  "implied": "Curious and open when said softly. With a hard voice it sounds like a challenge to somebody who has changed their mind.",
+  "colls": [
+   "Why the change of heart?",
+   "Did something happen?",
+   "What made you change your mind?"
+  ],
+  "pattern": "What's (= what has) + past participle?",
+  "trap": "\"What is change?\" → \"What's changed?\" The full form is \"What has changed?\"",
+  "ask": "Think of something you stopped doing. What changed?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-its-gone-up-again",
+  "word": "It's gone up again.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "complain about a price rise",
+    "def": "You notice that a price is higher than last time.",
+    "ur": "پھر مہنگا ہو گیا",
+    "ex": "\"Four pounds for a coffee?\" \"I know, it's gone up again.\""
+   }
+  ],
+  "implied": "Shared grumbling about prices is safe small talk everywhere. Nobody expects a solution.",
+  "colls": [
+   "Everything's so expensive now.",
+   "It was half that last year.",
+   "Where will it end?"
+  ],
+  "pattern": "go up (BY + amount); have gone up",
+  "trap": "\"The rate is increased again\" → \"It's gone up again\" or \"The price has gone up again\".",
+  "ask": "What has gone up most in price this year?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-is-it-getting-any-better",
+  "word": "Is it getting any better?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask if a problem or pain is improving",
+    "def": "You ask about someone's illness, pain or trouble.",
+    "ur": "کچھ بہتری آ رہی ہے؟",
+    "ex": "\"Is it getting any better?\" \"A little. I can walk on it now.\""
+   }
+  ],
+  "implied": "Kind, and it does not assume good news. \"Any\" keeps it open.",
+  "colls": [
+   "Is there any change?",
+   "Any improvement?",
+   "It's about the same."
+  ],
+  "pattern": "get better / worse (continuous for a change now)",
+  "trap": "\"Is it getting any good?\" → \"Is it getting any better?\"",
+  "ask": "When did you last ask someone this?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-it-takes-some-getting-used-to",
+  "word": "It takes some getting used to.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say something new feels strange at first",
+    "def": "You say that people need time before a new thing feels normal.",
+    "ur": "عادت پڑنے میں وقت لگتا ہے",
+    "ex": "\"How do you like driving on the right?\" \"It takes some getting used to.\""
+   }
+  ],
+  "implied": "A diplomatic way to say \"I don't like it yet\" about food, weather or a new boss.",
+  "colls": [
+   "You'll get used to it.",
+   "It grows on you.",
+   "It's not what I'm used to."
+  ],
+  "pattern": "get used TO + noun / -ing",
+  "trap": "\"I am not use to of it\" → \"I'm not used to it\".",
+  "ask": "What takes some getting used to in a new country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-change-trends-lets-see-how-it-goes",
+  "word": "Let's see how it goes.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "wait before deciding",
+    "def": "You agree to try something and decide later.",
+    "ur": "دیکھتے ہیں کیسا رہتا ہے",
+    "ex": "\"Are you staying in the job?\" \"Let's see how it goes. I'll decide in March.\""
+   }
+  ],
+  "implied": "Friendly and careful: neither yes nor no. In dating it means \"nothing serious yet\".",
+  "colls": [
+   "It's early days.",
+   "We'll see.",
+   "Give it time."
+  ],
+  "pattern": "see how it goes (present for the future)",
+  "trap": "\"Let's see how will it go\" → \"Let's see how it goes\".",
+  "ask": "What are you trying at the moment to see how it goes?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

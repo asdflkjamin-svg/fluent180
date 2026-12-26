@@ -1,0 +1,1378 @@
+[
+ {
+  "id": "lf-smoking-habits-smoker",
+  "word": "smoker",
+  "ipa": "/ˈsməʊ.kə/",
+  "say": "SMOH-kuh",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person who smokes",
+    "def": "Someone who smokes cigarettes regularly.",
+    "ur": "سگریٹ نوش، تمباکو نوش",
+    "ex": "Both my uncles are heavy smokers.",
+    "photo": "middle-aged man smoking alone on a balcony at dusk"
+   }
+  ],
+  "implied": "Forms and doctors ask \"Are you a smoker?\" as a plain fact. A \"social smoker\" smokes only at parties, or says so.",
+  "colls": [
+   "a heavy smoker",
+   "an ex-smoker",
+   "a social smoker",
+   "a non-smoker"
+  ],
+  "pattern": "a heavy / light smoker (not \"big\")",
+  "trap": "\"He is a chain smoker\" is right only if he lights one after another; otherwise \"a heavy smoker\".",
+  "ask": "Are there many smokers in your family?",
+  "syn": [],
+  "opp": [
+   "non-smoker"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-cigarette",
+  "word": "cigarette",
+  "ipa": "/ˌsɪɡ.əˈret/",
+  "say": "sig-uh-RET",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thin paper tube of tobacco",
+    "def": "A thin tube of paper filled with tobacco for smoking.",
+    "ur": "سگریٹ",
+    "ex": "He went outside for a cigarette.",
+    "photo": "single lit cigarette resting on the edge of a glass ashtray"
+   }
+  ],
+  "implied": "\"Got a light?\" and \"Can I pinch a cigarette?\" were once small talk. Offering one is no longer automatic good manners in Britain or America.",
+  "colls": [
+   "light a cigarette",
+   "a packet of cigarettes",
+   "smoke a cigarette",
+   "go out for a cigarette"
+  ],
+  "pattern": "smoke / light / have a cigarette",
+  "trap": "\"He drinks cigarettes\" (from the Urdu verb) → \"He smokes cigarettes\" or just \"He smokes\".",
+  "ask": "How has the price of cigarettes changed in your country?",
+  "syn": [
+   {
+    "w": "roll-up",
+    "diff": "one that the smoker rolls by hand from loose tobacco"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-tobacco",
+  "word": "tobacco",
+  "ipa": "/təˈbæk.əʊ/",
+  "say": "tuh-BAK-oh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dried leaves for smoking or chewing",
+    "def": "Dried leaves used in cigarettes, pipes and chewing mixtures.",
+    "ur": "تمباکو",
+    "ex": "The shop sells tobacco behind the counter.",
+    "photo": "heap of dried brown leaves beside a wooden pipe"
+   }
+  ],
+  "implied": "A business and health word: \"the tobacco industry\", \"tobacco products\". Paan with tobacco counts when a dentist asks.",
+  "colls": [
+   "chewing tobacco",
+   "tobacco products",
+   "the tobacco industry",
+   "loose tobacco"
+  ],
+  "pattern": "uncountable: some tobacco",
+  "trap": "A doctor's \"Do you smoke?\" does not cover paan or naswar; say \"I chew tobacco\" as well.",
+  "ask": "Should all tobacco be banned?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-vape",
+  "word": "vape",
+  "ipa": "/veɪp/",
+  "say": "VAYP",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "breathe in flavoured vapour",
+    "def": "To breathe in vapour from a small electric device.",
+    "ur": "ویپ پینا، الیکٹرک سگریٹ پینا",
+    "ex": "She vapes now instead of smoking.",
+    "photo": "young woman breathing out a white cloud at a bus stop"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "electronic smoking device",
+    "def": "A small battery device used instead of a cigarette.",
+    "ur": "الیکٹرک سگریٹ، ویپ",
+    "ex": "Is that your vape on the sofa?",
+    "photo": "small colourful plastic device lying on a wooden table"
+   }
+  ],
+  "implied": "Seen as the lesser evil by ex-smokers and as a new worry by parents and teachers. Rules in no-smoking places usually cover it.",
+  "colls": [
+   "vape indoors",
+   "a disposable vape",
+   "a vape shop",
+   "stop vaping"
+  ],
+  "pattern": "vape (no object needed)",
+  "trap": "\"He smokes vape\" → \"He vapes\".",
+  "ask": "Is vaping a good way to stop smoking?",
+  "syn": [
+   {
+    "w": "e-cigarette",
+    "diff": "the more formal name"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-chain-smoke",
+  "word": "chain-smoke",
+  "ipa": "/ˈtʃeɪn.sməʊk/",
+  "say": "CHAYN-smohk",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "smoke one after another",
+    "def": "To smoke cigarettes one after another without stopping.",
+    "ur": "مسلسل سگریٹ پینا",
+    "ex": "He chain-smoked all through the match.",
+    "photo": "tense man with a full ashtray watching television in a dark room"
+   }
+  ],
+  "implied": "It paints a picture of worry or stress, so novels and films use it to show nerves.",
+  "colls": [
+   "chain-smoke all day",
+   "a chain-smoker",
+   "chain-smoke through a meeting"
+  ],
+  "pattern": "chain-smoke (cigarettes)",
+  "trap": "It is about the habit at that moment, not only the number per day.",
+  "ask": "What do people do with their hands when they are nervous?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "chain-smoker",
+    "pos": "noun",
+    "ex": "My old boss was a chain-smoker."
+   }
+  ]
+ },
+ {
+  "id": "lf-smoking-habits-light-up",
+  "word": "light up",
+  "ipa": "/ˌlaɪt ˈʌp/",
+  "say": "lite UP",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "start smoking a cigarette",
+    "def": "To light a cigarette and begin to smoke.",
+    "ur": "سگریٹ سلگانا",
+    "ex": "You can't light up in here, sorry.",
+    "photo": "hands cupped around a small flame near a cigarette outdoors"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "become bright or happy",
+    "def": "To become bright, or suddenly look happy.",
+    "ur": "چمک اٹھنا، کھل اٹھنا",
+    "ex": "Her face lit up when she saw the cake.",
+    "photo": "small girl with shining eyes in front of birthday candles"
+   }
+  ],
+  "implied": "Without an object it means a cigarette, as everybody understands. With \"face\" or \"eyes\" it is one of the loveliest verbs for joy.",
+  "colls": [
+   "light up a cigarette",
+   "light up outside",
+   "her face lit up",
+   "light up the room"
+  ],
+  "pattern": "light (something) up; past: lit up",
+  "trap": "\"He fired the cigarette\" → \"He lit a cigarette\".",
+  "ask": "What makes your face light up?",
+  "syn": [],
+  "opp": [
+   "put out"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-put-out",
+  "word": "put out",
+  "ipa": "/ˌpʊt ˈaʊt/",
+  "say": "puut OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "literal",
+    "gloss": "stop something burning",
+    "def": "To make a fire or cigarette stop burning.",
+    "ur": "بجھانا",
+    "ex": "Could you put that out, please?",
+    "photo": "hand pressing a cigarette into a sand-filled bin"
+   },
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "cause extra trouble",
+    "def": "To cause someone extra work or trouble.",
+    "ur": "زحمت دینا",
+    "ex": "I'd love to stay, if I'm not putting you out.",
+    "photo": "host carrying bedding to the sofa for an overnight guest"
+   }
+  ],
+  "implied": "\"Would you mind putting that out?\" is firm but polite. \"I don't want to put you out\" is a kind guest's phrase.",
+  "colls": [
+   "put out a cigarette",
+   "put out a fire",
+   "put the candles out",
+   "put someone out"
+  ],
+  "pattern": "put something out; put somebody out",
+  "trap": "\"Off the cigarette\" or \"close the fire\" → \"put it out\".",
+  "ask": "How would you ask a stranger to put out a cigarette?",
+  "syn": [
+   {
+    "w": "stub out",
+    "diff": "press the end of a cigarette on something hard"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-cigarette-end",
+  "word": "cigarette end",
+  "ipa": "/ˌsɪɡ.əˈret ˌend/",
+  "say": "sig-uh-RET end",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "part left after smoking",
+    "def": "The small piece that is left when a cigarette is finished.",
+    "ur": "سگریٹ کا ٹکڑا، ٹوٹا",
+    "ex": "The beach was covered in cigarette ends.",
+    "photo": "many small brown filters scattered on sand near a wave line"
+   }
+  ],
+  "implied": "Dropping one is littering and can bring a fine in many cities. They are the commonest rubbish on many beaches.",
+  "colls": [
+   "drop a cigarette end",
+   "pick up cigarette ends",
+   "a cigarette end on the floor"
+  ],
+  "pattern": "plural: cigarette ends",
+  "trap": "\"Cigarette piece\" → \"cigarette end\" (British) or \"cigarette butt\".",
+  "ask": "What should happen to people who drop cigarette ends?",
+  "syn": [
+   {
+    "w": "cigarette butt",
+    "diff": "American, and common in Britain too"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-ashtray",
+  "word": "ashtray",
+  "ipa": "/ˈæʃ.treɪ/",
+  "say": "ASH-tray",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dish for ash",
+    "def": "A small dish for the ash and ends of cigarettes.",
+    "ur": "ایش ٹرے، راکھ دان",
+    "ex": "Have you got an ashtray for the balcony?",
+    "photo": "glass dish with grey ash and two cigarette ends on a table"
+   }
+  ],
+  "implied": "Now rare inside homes: its absence is a polite sign that guests should smoke outside. \"It smells like an ashtray\" is a complaint.",
+  "colls": [
+   "empty the ashtray",
+   "a full ashtray",
+   "use the ashtray",
+   "smell like an ashtray"
+  ],
+  "pattern": "in the ashtray",
+  "trap": "It has \"ash\" (grey powder), not \"ass\": say ASH-tray clearly.",
+  "ask": "Do people still keep ashtrays in homes in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-lighter",
+  "word": "lighter",
+  "ipa": "/ˈlaɪ.tə/",
+  "say": "LY-tuh",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small tool that makes a flame",
+    "def": "A small device that makes a flame.",
+    "ur": "لائٹر",
+    "ex": "Can I borrow your lighter for the candles?",
+    "photo": "thumb pressing a small plastic device with a tiny flame"
+   }
+  ],
+  "implied": "\"Have you got a light?\" asks for a flame, not a lamp. The answer is to hand over a lighter or say \"Sorry, I don't smoke\".",
+  "colls": [
+   "a cigarette lighter",
+   "borrow a lighter",
+   "a gas lighter",
+   "run out of lighter fuel"
+  ],
+  "pattern": "a lighter; \"Got a light?\"",
+  "trap": "\"Give me light\" → \"Have you got a light?\"",
+  "ask": "Do you carry a lighter or matches, and why?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-passive-smoking",
+  "word": "passive smoking",
+  "ipa": "/ˌpæs.ɪv ˈsməʊ.kɪŋ/",
+  "say": "pass-iv SMOH-king",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "breathing other people's smoke",
+    "def": "Breathing in the smoke from other people's cigarettes.",
+    "ur": "دوسروں کے دھوئیں کا سانس میں جانا",
+    "ex": "Passive smoking is dangerous for children.",
+    "photo": "child coughing at a table while an adult smokes beside him"
+   }
+  ],
+  "implied": "The main argument for smoking bans, so it comes up in essays about public health.",
+  "colls": [
+   "the dangers of passive smoking",
+   "protect children from passive smoking",
+   "exposed to passive smoking"
+  ],
+  "pattern": "uncountable, no article",
+  "trap": "\"Second person smoke\" → \"passive smoking\" or \"second-hand smoke\".",
+  "ask": "How can people protect their children from passive smoking?",
+  "syn": [
+   {
+    "w": "second-hand smoke",
+    "diff": "the smoke itself; more common in America"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-nicotine",
+  "word": "nicotine",
+  "ipa": "/ˈnɪk.ə.tiːn/",
+  "say": "NIK-uh-teen",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "drug in tobacco",
+    "def": "The substance in tobacco that makes people want more.",
+    "ur": "نکوٹین",
+    "ex": "Nicotine reaches your brain in seconds.",
+    "photo": "nicotine patch on an upper arm beside a cup of tea"
+   }
+  ],
+  "implied": "People who are giving up use patches, gum or sprays with nicotine; pharmacists talk about it openly and kindly.",
+  "colls": [
+   "a nicotine patch",
+   "nicotine gum",
+   "addicted to nicotine",
+   "nicotine withdrawal"
+  ],
+  "pattern": "uncountable",
+  "trap": "Stress the first part: \"ni-CO-tin\" → \"NIK-uh-teen\".",
+  "ask": "What would you say to a teenager who tries nicotine for fun?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-quit",
+  "word": "quit",
+  "ipa": "/kwɪt/",
+  "say": "KWIT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop a habit for ever",
+    "def": "To stop doing something, especially smoking.",
+    "ur": "چھوڑ دینا",
+    "ex": "I quit six months ago and I feel great.",
+    "photo": "man breaking a cigarette in half with both hands"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "leave a job",
+    "def": "To leave your job.",
+    "ur": "نوکری چھوڑنا",
+    "ex": "She quit after an argument with her boss.",
+    "photo": "woman walking out of an office with a box of belongings"
+   }
+  ],
+  "implied": "Short and determined. \"I quit!\" shouted at a boss is a film scene; in real life you hand in your notice.",
+  "colls": [
+   "quit smoking",
+   "quit your job",
+   "try to quit",
+   "quit for good"
+  ],
+  "pattern": "quit + -ing; past: quit",
+  "trap": "\"I quitted to smoke\" → \"I quit smoking\".",
+  "ask": "What habit would you most like to quit?",
+  "syn": [
+   {
+    "w": "give up",
+    "diff": "the same, more common in Britain"
+   },
+   {
+    "w": "stop",
+    "diff": "the plainest word"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-cold-turkey",
+  "word": "cold turkey",
+  "ipa": "/ˌkəʊld ˈtɜː.ki/",
+  "say": "kohld TUR-kee",
+  "level": "C1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "idiom",
+    "kind": "figurative",
+    "gloss": "stopping all at once",
+    "def": "Stopping a bad habit suddenly and completely, with no help.",
+    "ur": "ایک دم مکمل چھوڑ دینا",
+    "ex": "He went cold turkey and never smoked again.",
+    "photo": "man throwing a full cigarette packet into a kitchen bin"
+   }
+  ],
+  "implied": "It suggests a hard, brave way with bad days. People also joke about going cold turkey on sugar or their phone.",
+  "colls": [
+   "go cold turkey",
+   "quit cold turkey",
+   "try going cold turkey"
+  ],
+  "pattern": "go cold turkey (ON something); quit cold turkey",
+  "trap": "It has nothing to do with the country or with food at the table.",
+  "ask": "Could you go cold turkey on your phone for a week?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-withdrawal-symptoms",
+  "word": "withdrawal symptoms",
+  "ipa": "/wɪðˈdrɔː.əl ˌsɪmp.təmz/",
+  "say": "with-DRAW-ul simp-tumz",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "bad feelings after stopping a drug",
+    "def": "The unpleasant feelings you get when you stop taking something addictive.",
+    "ur": "نشہ چھوڑنے کی علامات",
+    "ex": "Headaches are common withdrawal symptoms.",
+    "photo": "tired man holding his head beside a glass of water"
+   }
+  ],
+  "implied": "Used seriously for drugs and nicotine, and as a joke for coffee, a series or someone you miss.",
+  "colls": [
+   "have withdrawal symptoms",
+   "suffer withdrawal symptoms",
+   "severe withdrawal symptoms",
+   "caffeine withdrawal"
+  ],
+  "pattern": "withdrawal symptoms FROM + thing",
+  "trap": "\"Withdrawal\" also means taking money out of a bank; the context tells you which.",
+  "ask": "What would give you withdrawal symptoms if you had to stop?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-addiction",
+  "word": "addiction",
+  "ipa": "/əˈdɪk.ʃən/",
+  "say": "uh-DIK-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong need you cannot control",
+    "def": "Being unable to stop taking or doing something harmful.",
+    "ur": "لت، نشے کی عادت",
+    "ex": "Gambling addiction can destroy a family.",
+    "photo": "worried man at a gaming machine late at night with empty pockets"
+   }
+  ],
+  "implied": "Now treated as an illness, not a weakness, so respectful speakers say \"a person with an addiction\". \"Addict\" sounds hard.",
+  "colls": [
+   "drug addiction",
+   "an addiction to gambling",
+   "fight an addiction",
+   "recover from addiction"
+  ],
+  "pattern": "addiction TO something",
+  "trap": "\"Addiction of mobile\" → \"addiction to your phone\".",
+  "ask": "Is phone addiction a real illness?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "addict",
+    "pos": "noun",
+    "ex": "He's a recovering addict and helps others now."
+   }
+  ]
+ },
+ {
+  "id": "lf-smoking-habits-bad-habit",
+  "word": "bad habit",
+  "ipa": "/ˌbæd ˈhæb.ɪt/",
+  "say": "bad HAB-it",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thing you often do but shouldn't",
+    "def": "Something you do often that is annoying or bad for you.",
+    "ur": "بری عادت",
+    "ex": "Biting my nails is my worst bad habit.",
+    "photo": "woman biting her thumbnail while reading at a desk"
+   }
+  ],
+  "implied": "Light and forgiving: it is easier to say \"It's a bad habit\" than \"I can't stop\". A favourite IELTS topic.",
+  "colls": [
+   "a bad habit",
+   "get into bad habits",
+   "break a bad habit",
+   "pick up bad habits"
+  ],
+  "pattern": "have a bad habit OF + -ing",
+  "trap": "\"I have a bad habit to sleep late\" → \"I have a bad habit of going to bed late\".",
+  "ask": "What is your worst bad habit?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-break-a-habit",
+  "word": "break a habit",
+  "ipa": "/ˌbreɪk ə ˈhæb.ɪt/",
+  "say": "brayk uh HAB-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop a habit",
+    "def": "To manage to stop doing something you often do.",
+    "ur": "عادت چھوڑنا",
+    "ex": "It takes weeks to break a habit.",
+    "photo": "jar full of coins beside a hand dropping in one more"
+   }
+  ],
+  "implied": "\"Break\" for bad habits, \"get out of\" for good ones by accident: \"I've got out of the habit of running.\"",
+  "colls": [
+   "break a habit",
+   "a hard habit to break",
+   "break the habit of",
+   "kick the habit"
+  ],
+  "pattern": "break the habit OF + -ing",
+  "trap": "\"Leave the habit\" → \"break the habit\" or \"get out of the habit\".",
+  "ask": "Which habit was the hardest to break?",
+  "syn": [
+   {
+    "w": "kick the habit",
+    "diff": "informal, mostly for smoking and drugs"
+   }
+  ],
+  "opp": [
+   "get into a habit"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-get-into-the-habit",
+  "word": "get into the habit",
+  "ipa": "/ˌɡet ɪn.tə ðə ˈhæb.ɪt/",
+  "say": "get in-tuh thuh HAB-it",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "start doing something regularly",
+    "def": "To begin to do something regularly.",
+    "ur": "عادت ڈالنا، عادت پڑ جانا",
+    "ex": "I've got into the habit of walking after dinner.",
+    "photo": "couple strolling along a lit street in the evening"
+   }
+  ],
+  "implied": "Good for advice: \"Get into the habit of writing things down\" sounds wiser than \"You must\".",
+  "colls": [
+   "get into the habit of saving",
+   "get into bad habits",
+   "get into good habits",
+   "get out of the habit"
+  ],
+  "pattern": "get into the habit OF + -ing",
+  "trap": "\"I made habit of walking\" → \"I got into the habit of walking\".",
+  "ask": "What good habit have you got into this year?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-trigger",
+  "word": "trigger",
+  "ipa": "/ˈtrɪɡ.ə/",
+  "say": "TRIG-uh",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "part of a gun you pull",
+    "def": "The part of a gun that you pull to fire it.",
+    "ur": "بندوق کا گھوڑا، ٹریگر",
+    "ex": "He never puts his finger on the trigger.",
+    "photo": "close view of an old rifle hanging safely on a wall"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "thing that starts a feeling or habit",
+    "def": "Something that makes you want an old habit, or starts a bad reaction.",
+    "ur": "محرک، بھڑکانے والی چیز",
+    "ex": "Coffee is a trigger for me: I always want a cigarette with it.",
+    "photo": "cup of black coffee next to an empty ashtray on a café table"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "make something start",
+    "def": "To make something start suddenly.",
+    "ur": "شروع کر دینا، بھڑکانا",
+    "ex": "Stress can trigger a headache.",
+    "photo": "office worker rubbing her forehead at a crowded desk"
+   }
+  ],
+  "implied": "\"Know your triggers\" is standard advice for habits, asthma and anxiety. \"Triggered\" as a joke for \"annoyed\" can hurt people who really suffer.",
+  "colls": [
+   "a common trigger",
+   "know your triggers",
+   "trigger an attack",
+   "pull the trigger"
+  ],
+  "pattern": "a trigger FOR something; trigger something",
+  "trap": "\"It started my asthma\" is fine; \"it triggered on my asthma\" → \"it triggered my asthma\".",
+  "ask": "What triggers a bad mood in you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-temptation",
+  "word": "temptation",
+  "ipa": "/tempˈteɪ.ʃən/",
+  "say": "temp-TAY-shun",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "strong wish for something bad for you",
+    "def": "A strong wish to have or do something you know you should not.",
+    "ur": "لالچ، ورغلاہٹ",
+    "ex": "Don't keep biscuits in the house: remove the temptation.",
+    "photo": "plate of chocolate biscuits in front of a person holding an apple"
+   }
+  ],
+  "implied": "Religious in origin, but mostly playful now, about cake and online shopping.",
+  "colls": [
+   "resist temptation",
+   "give in to temptation",
+   "the temptation to check my phone",
+   "too much temptation"
+  ],
+  "pattern": "the temptation TO + verb",
+  "trap": "\"Temptation of eating\" → \"the temptation to eat\".",
+  "ask": "Which temptation is hardest for you to resist?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-resist",
+  "word": "resist",
+  "ipa": "/rɪˈzɪst/",
+  "say": "ri-ZIST",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop yourself from doing or having",
+    "def": "To stop yourself doing something that you want to do.",
+    "ur": "خود کو روکنا",
+    "ex": "I can't resist fresh samosas.",
+    "photo": "hand hovering over a plate of golden fried pastries"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "fight against",
+    "def": "To fight against something or refuse to accept it.",
+    "ur": "مزاحمت کرنا",
+    "ex": "Many villagers resisted the plan.",
+    "photo": "crowd of villagers sitting peacefully across a dirt road"
+   }
+  ],
+  "implied": "\"I couldn't resist\" is a cheerful excuse for a small weakness: buying shoes, making a joke, eating the last piece.",
+  "colls": [
+   "can't resist",
+   "hard to resist",
+   "resist the urge",
+   "resist change"
+  ],
+  "pattern": "resist + noun / -ing",
+  "trap": "\"I can't resist to eat\" → \"I can't resist eating\".",
+  "ask": "What food can you never resist?",
+  "syn": [],
+  "opp": [
+   "give in to"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-relapse",
+  "word": "relapse",
+  "ipa": "/ˈriː.læps/",
+  "say": "REE-laps",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "return of an illness or habit",
+    "def": "A return to an illness or bad habit after getting better.",
+    "ur": "مرض یا لت کا لوٹ آنا",
+    "ex": "He had a relapse at New Year but stopped again.",
+    "photo": "man sitting on back steps at night looking sadly at a cigarette"
+   }
+  ],
+  "implied": "Doctors say relapse is a normal part of getting better, so the kind reply is \"It happens. Start again.\"",
+  "colls": [
+   "have a relapse",
+   "suffer a relapse",
+   "prevent a relapse",
+   "the risk of relapse"
+  ],
+  "pattern": "have a relapse; relapse INTO + noun / -ing (verb)",
+  "trap": "For tiny failures it is too medical: \"I relapsed on my diet\" is a joke; \"I slipped up\" is normal.",
+  "ask": "What helps someone after a relapse?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-gambling",
+  "word": "gambling",
+  "ipa": "/ˈɡæm.blɪŋ/",
+  "say": "GAM-bling",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "risking money on games or races",
+    "def": "Risking money on a game, race or match in the hope of winning more.",
+    "ur": "جوا",
+    "ex": "He lost his car through gambling.",
+    "photo": "hands pushing coins across a green table with playing cards"
+   }
+  ],
+  "implied": "Legal and advertised in Britain, with betting shops on many high streets; saying \"I don't gamble\" needs no explanation.",
+  "colls": [
+   "a gambling problem",
+   "online gambling",
+   "gambling debts",
+   "give up gambling"
+  ],
+  "pattern": "gambling ON + sport",
+  "trap": "\"Playing gamble\" → \"gambling\". For cricket: \"He bets on matches\", not \"He does satta\".",
+  "ask": "Should adverts for gambling be banned?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "family": [
+   {
+    "form": "gamble",
+    "pos": "verb",
+    "ex": "He gambled away his savings."
+   }
+  ]
+ },
+ {
+  "id": "lf-smoking-habits-bet",
+  "word": "bet",
+  "ipa": "/bet/",
+  "say": "BET",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "risk money on a result",
+    "def": "To risk money on the result of a game or race.",
+    "ur": "شرط لگانا",
+    "ex": "He bet fifty pounds on the wrong horse.",
+    "photo": "excited men leaning on a rail as horses race past"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "be almost sure",
+    "def": "Used to say that you are almost certain.",
+    "ur": "یقین ہے، شرط لگا لو",
+    "ex": "I bet she's forgotten again.",
+    "photo": "two friends looking at an empty chair and smiling knowingly"
+   }
+  ],
+  "implied": "\"I bet\" costs nothing: it only means \"I'm sure\". \"You bet!\" is American for \"Yes, of course!\"",
+  "colls": [
+   "bet on a horse",
+   "place a bet",
+   "I bet you're tired",
+   "you bet!"
+  ],
+  "pattern": "bet (money) ON something; I bet (that) ...",
+  "trap": "Past is \"bet\": \"He betted\" → \"He bet\".",
+  "ask": "What do you bet will happen in the next World Cup?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-alcoholic",
+  "word": "alcoholic",
+  "ipa": "/ˌæl.kəˈhɒl.ɪk/",
+  "say": "al-kuh-HOL-ik",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person addicted to alcohol",
+    "def": "Someone who cannot stop drinking alcohol.",
+    "ur": "شراب کا عادی",
+    "ex": "His father was an alcoholic for twenty years.",
+    "photo": "lonely man at a kitchen table with an empty glass"
+   },
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "containing alcohol",
+    "def": "Having alcohol in it.",
+    "ur": "الکحل والا",
+    "ex": "Do you have any non-alcoholic drinks?",
+    "photo": "tall glass of fruit juice with ice and mint on a bar"
+   }
+  ],
+  "implied": "A heavy label. In polite talk people say \"He has a drinking problem\". Someone who has stopped may still say \"I'm an alcoholic\".",
+  "colls": [
+   "a recovering alcoholic",
+   "an alcoholic drink",
+   "non-alcoholic beer",
+   "become an alcoholic"
+  ],
+  "pattern": "an alcoholic; an alcoholic + noun",
+  "trap": "\"Is it alcoholic?\" asks about a drink; \"Is he alcoholic?\" → \"Is he an alcoholic?\"",
+  "ask": "How do people in your country treat someone with a drinking problem?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-sober",
+  "word": "sober",
+  "ipa": "/ˈsəʊ.bə/",
+  "say": "SOH-buh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not drunk",
+    "def": "Not having drunk alcohol, or having stopped drinking.",
+    "ur": "نشے میں نہیں، ہوش میں",
+    "ex": "She's been sober for two years.",
+    "photo": "friends raising glasses of juice at a cheerful outdoor table"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "serious and calm",
+    "def": "Serious, sensible or plain.",
+    "ur": "سنجیدہ",
+    "ex": "It was a sober meeting about money.",
+    "photo": "serious people in dark suits around a long table"
+   }
+  ],
+  "implied": "\"Two years sober\" is a real achievement: say \"Well done\" or \"Good for you\".",
+  "colls": [
+   "stay sober",
+   "stone-cold sober",
+   "two years sober",
+   "a sober mood"
+  ],
+  "pattern": "be / stay sober",
+  "trap": "In Pakistan \"a sober person\" means calm and decent; abroad it first means \"not drunk\": \"He's very sober\" → \"He's a calm, sensible man\".",
+  "ask": "How would you describe a calm, serious person without the word \"sober\"?",
+  "syn": [],
+  "opp": [
+   "drunk"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-support-group",
+  "word": "support group",
+  "ipa": "/səˈpɔːt ˌɡruːp/",
+  "say": "suh-PORT groop",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "people with the same problem who meet",
+    "def": "A group of people with the same problem who meet and help each other.",
+    "ur": "ہم درد افراد کا گروپ",
+    "ex": "He goes to a support group every Tuesday.",
+    "photo": "small circle of people on chairs listening to one speaker"
+   }
+  ],
+  "implied": "What is said there stays there: first names only and no judging. Going is seen as strength.",
+  "colls": [
+   "join a support group",
+   "a support group for smokers",
+   "an online support group",
+   "run a support group"
+  ],
+  "pattern": "a support group FOR + people",
+  "trap": "\"Committee\" is an official body: for sharing problems say \"support group\".",
+  "ask": "What problem would be easier with a support group?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-wean-yourself-off",
+  "word": "wean yourself off",
+  "ipa": "/ˈwiːn jəˌself ɒf/",
+  "say": "WEEN yuh-self of",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "kind": "figurative",
+    "gloss": "stop slowly, step by step",
+    "def": "To slowly stop using something you depend on.",
+    "ur": "آہستہ آہستہ چھڑانا",
+    "ex": "I'm weaning myself off sugar in my tea.",
+    "photo": "spoon with very little sugar held over a steaming cup"
+   }
+  ],
+  "implied": "From babies who move from milk to food, so it suggests patience. Often humorous about coffee and phones.",
+  "colls": [
+   "wean yourself off coffee",
+   "wean someone off painkillers",
+   "wean yourself off your phone"
+  ],
+  "pattern": "wean yourself / somebody OFF something",
+  "trap": "Say WEEN, like \"clean\". \"I am leaving sugar slowly\" → \"I'm weaning myself off sugar\".",
+  "ask": "What would you like to wean yourself off?",
+  "syn": [],
+  "opp": [
+   "go cold turkey"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-do-you-mind-if-i-smoke",
+  "word": "Do you mind if I smoke?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask permission to smoke",
+    "def": "You ask people near you if smoking would bother them.",
+    "ur": "اگر میں سگریٹ پی لوں تو آپ کو اعتراض تو نہیں؟",
+    "ex": "\"Do you mind if I smoke?\" \"Actually, I'd rather you didn't.\""
+   }
+  ],
+  "implied": "Expected politeness, even outdoors at a shared table. In somebody's home, go outside without being asked.",
+  "colls": [
+   "Is it OK to smoke here?",
+   "Is there a smoking area?",
+   "I'll just pop outside."
+  ],
+  "pattern": "Do you mind if + present simple?",
+  "trap": "The answer \"Yes\" means \"Yes, I mind\". To allow it, say \"No, go ahead\".",
+  "ask": "How would you politely refuse this request?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-im-trying-to-give-up",
+  "word": "I'm trying to give up.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "say you want to stop a habit",
+    "def": "You tell people you are working on stopping.",
+    "ur": "میں چھوڑنے کی کوشش کر رہا ہوں",
+    "ex": "\"Cigarette?\" \"No thanks, I'm trying to give up.\""
+   }
+  ],
+  "implied": "The most effective polite refusal: decent people stop offering at once and wish you luck.",
+  "colls": [
+   "I've cut down.",
+   "I haven't had one since Monday.",
+   "Wish me luck!"
+  ],
+  "pattern": "give up + noun / -ing",
+  "trap": "\"I am trying to leave smoking\" → \"I'm trying to give up smoking\".",
+  "ask": "What are you trying to give up?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-id-rather-you-didnt-smoke-in-here",
+  "word": "I'd rather you didn't smoke in here.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "politely forbid smoking",
+    "def": "You ask someone not to smoke in your home or car.",
+    "ur": "بہتر ہوگا آپ یہاں سگریٹ نہ پئیں",
+    "ex": "\"Is it all right if I light up?\" \"I'd rather you didn't smoke in here. The balcony's fine.\""
+   }
+  ],
+  "implied": "Soft words, clear meaning: it is a no. Offering another place keeps it friendly.",
+  "colls": [
+   "Would you mind going outside?",
+   "It's a no-smoking room.",
+   "The smoke bothers me."
+  ],
+  "pattern": "I'd rather + person + past simple",
+  "trap": "\"I'd rather you don't smoke\" is heard, but the standard form is \"I'd rather you didn't\".",
+  "ask": "What do you not like guests doing in your home?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-i-dont-smoke-thanks",
+  "word": "I don't smoke, thanks.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "refuse a cigarette",
+    "def": "You turn down a cigarette simply.",
+    "ur": "شکریہ، میں سگریٹ نہیں پیتا",
+    "ex": "\"Want one?\" \"I don't smoke, thanks.\""
+   }
+  ],
+  "implied": "Complete in itself. No reason, no lecture about health and no apology is needed.",
+  "colls": [
+   "Not for me, thanks.",
+   "I've given up.",
+   "I'm fine, thanks."
+  ],
+  "pattern": "present simple = a general fact",
+  "trap": "\"I am not smoking\" describes only this moment → \"I don't smoke\".",
+  "ask": "How do you refuse something without sounding superior?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-its-harder-than-i-thought",
+  "word": "It's harder than I thought.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "admit that stopping is difficult",
+    "def": "You admit that something is more difficult than you expected.",
+    "ur": "یہ میری سوچ سے زیادہ مشکل ہے",
+    "ex": "\"How's day three without coffee?\" \"It's harder than I thought.\""
+   }
+  ],
+  "implied": "Honest, and it invites encouragement: \"You're doing really well\" or \"The first week's the worst\".",
+  "colls": [
+   "The first week's the worst.",
+   "I nearly gave in.",
+   "I'm taking it one day at a time."
+  ],
+  "pattern": "comparative + than I thought / expected",
+  "trap": "\"It is more harder than I thought\" → \"It's harder than I thought\".",
+  "ask": "What was harder than you thought?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-go-on-just-one",
+  "word": "Go on, just one!",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "push someone to join in",
+    "def": "Someone tries to make you have a drink, cigarette or sweet.",
+    "ur": "چلو بھئی، بس ایک!",
+    "ex": "\"Go on, just one!\" \"No, honestly. If I have one, I'll have ten.\""
+   }
+  ],
+  "implied": "Friendly pressure, but pressure all the same. A smile and the same short answer twice is enough; you owe nobody an explanation.",
+  "colls": [
+   "One won't kill you.",
+   "Don't be boring!",
+   "No, I'm good, thanks."
+  ],
+  "pattern": "Go on (= please do it)",
+  "trap": "\"Go on\" does not mean \"leave\" here: it means \"say yes\".",
+  "ask": "How do you answer when people keep pushing?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-how-long-have-you-been-off-them",
+  "word": "How long have you been off them?",
+  "level": "B2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask when someone stopped",
+    "def": "You ask how long someone has lived without cigarettes or a similar habit.",
+    "ur": "آپ کو چھوڑے ہوئے کتنا عرصہ ہو گیا؟",
+    "ex": "\"I don't smoke any more.\" \"Good for you! How long have you been off them?\""
+   }
+  ],
+  "implied": "Warm interest. Follow the answer with \"Well done\", however short the time is.",
+  "colls": [
+   "How did you manage it?",
+   "Do you miss it?",
+   "You must feel better."
+  ],
+  "pattern": "be off something; How long + present perfect?",
+  "trap": "\"Since how long you left?\" → \"How long have you been off them?\" or \"When did you give up?\"",
+  "ask": "What would you ask someone who has just given up?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-smoking-habits-ive-fallen-off-the-wagon",
+  "word": "I've fallen off the wagon.",
+  "level": "C1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "admit that you started again",
+    "def": "You admit that you have gone back to an old habit, often drinking.",
+    "ur": "میں پھر سے پرانی عادت میں پڑ گیا",
+    "ex": "\"How's the no-sugar month?\" \"I've fallen off the wagon. There was a birthday.\""
+   }
+  ],
+  "implied": "Light when it is about cake; serious when it is about alcohol, so do not joke about it to a former drinker.",
+  "colls": [
+   "I couldn't help it.",
+   "I'm back on it tomorrow.",
+   "It was only one!"
+  ],
+  "pattern": "fall off the wagon; be on the wagon (= not drinking)",
+  "trap": "Nobody fell from a vehicle; the wagon carried water, so being on it meant not drinking alcohol.",
+  "ask": "What makes people fall off the wagon?",
+  "syn": [],
+  "opp": [],
+  "link": "",
+  "hook": "The old \"water wagon\" carried water: on it you drank no alcohol, off it you did."
+ },
+ {
+  "id": "lf-smoking-habits-one-day-at-a-time",
+  "word": "One day at a time.",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "encourage slow, steady effort",
+    "def": "You tell someone, or yourself, to think only about today.",
+    "ur": "ایک وقت میں ایک دن",
+    "ex": "\"I can't imagine never smoking again.\" \"Don't. One day at a time.\""
+   }
+  ],
+  "implied": "Well known from support groups, and used in illness and grief too. It is comfort, not a plan.",
+  "colls": [
+   "Take it one day at a time.",
+   "Baby steps.",
+   "You're doing really well."
+  ],
+  "pattern": "take it one day at a time",
+  "trap": "\"Day by day do it\" → \"Take it one day at a time\".",
+  "ask": "What are you taking one day at a time?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]

@@ -134,7 +134,7 @@ s assistance dog = also helps with deafness, fits or other conditions; seeing-ey
 i In Britain it covers conditions such as Down's syndrome. In America it more often means dyslexia and similar.
 c have a learning disability; people with learning disabilities; a mild learning disability
 p have a learning disability
-t Never say "mental", "retarded" or "abnormal": "He is abnormal child" → "He has a learning disability".
+t Never say "mental" or "abnormal": "He is abnormal child" → "He has a learning disability".
 a What jobs do people with a learning disability do in your country?
 s learning difficulty = British term for dyslexia and similar problems
 

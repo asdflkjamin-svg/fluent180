@@ -698,5 +698,55 @@
    "size-comparing",
    "Size, weight and comparing things"
   ]
+ ],
+ "O": [
+  [
+   "parents-school",
+   "School from the parent's side"
+  ],
+  [
+   "caring-disability",
+   "Disability, older relatives and care"
+  ],
+  [
+   "public-services",
+   "Benefits, the council and public services"
+  ],
+  [
+   "honesty-promises",
+   "Truth, lies, trust and promises"
+  ],
+  [
+   "past-regrets",
+   "The past: used to, back then and regrets"
+  ],
+  [
+   "change-trends",
+   "Change: getting better, getting worse"
+  ],
+  [
+   "smoking-habits",
+   "Smoking, addiction and breaking habits"
+  ],
+  [
+   "sewing-crafts",
+   "Sewing, knitting and making things"
+  ],
+  [
+   "stage-dance",
+   "Theatre, dance and performing"
+  ],
+  [
+   "war-history",
+   "War, peace and history"
+  ],
+  [
+   "equality-identity",
+   "Equality, race, gender and discrimination"
+  ],
+  [
+   "timing",
+   "Timing: soon, ages ago, about to"
+  ]
  ]
 }
