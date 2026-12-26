@@ -9,7 +9,12 @@ for f in ['data/staging/%s.json' % a for a in sys.argv[1:]]:
     name = os.path.basename(f)[:-5]
     if name.startswith('merged-'): continue
     kind = name.rsplit('-', 1)[0]
-    if kind in ('listening', 'scenes', 'readings', 'writing', 'grammar', 'culture', 'pron', 'social'):
+    if name.startswith('life-'):                      # one daily-life topic deck: gets picture paths and goes live as it is
+        ws = L(f)
+        for w in ws:
+            w['imgs'] = ['img/w/%s_%d.jpg' % (w['id'], k) if s.get('photo') else None for k, s in enumerate(w['senses'])]
+        W('data/words/%s.json' % name, ws); print(name, len(ws))
+    elif kind in ('listening', 'scenes', 'readings', 'writing', 'grammar', 'culture', 'pron', 'social'):
         main = 'data/%s.json' % kind; a = L(main); ids = {x['id'] for x in a}; b = [x for x in L(f) if x['id'] not in ids]
         used = {x.get('day') for x in a if x.get('day')}
         for x in b:                                   # a pinned day already taken -> let the day builder place it

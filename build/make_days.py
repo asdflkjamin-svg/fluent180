@@ -19,6 +19,9 @@ ACCENTS = ["en-GB", "en-US", "en-AU", "en-IN", "en-IE", "en-scotland", "en-CA", 
 EXPR_DECKS = {"phrasal": "Phrasal verbs", "idioms": "Idioms", "slang": "Slang", "abbr": "Texting abbreviations",
               "slang-old": "Slang and internet English"}
 SPECIAL_TITLES = {**EXPR_DECKS, "notorious": "Notorious words (18+)", "looked-up": "Extra words", "ielts": "IELTS words"}
+LIFE_PER_DAY = 12
+LIFE = [t for row in zip(*json.loads((ROOT / "build" / "life_topics.json").read_text(encoding="utf-8")).values()) for t in row]
+LIFE_TITLES = {"life-" + slug: title for slug, title in LIFE}  # topic order mixes travel, food, home, work, people and the world
 THEMES = ["Meeting people", "Home and family", "Daily routines", "Food and eating out", "Travel and getting around",
           "Work and careers", "Study and exams", "Health and the body", "Money and shopping", "Feelings and moods",
           "Friendship", "Technology", "The news", "Nature and weather", "Films and series", "Music", "Books and stories",
@@ -103,12 +106,15 @@ def load_decks():
         order = ["basic", "common", "advanced"]
         if head in order and num.isdigit():
             return (order.index(head), int(num), name)
+        if name in LIFE_TITLES:
+            return (10, list(LIFE_TITLES).index(name), name)
         return (9, list(SPECIAL_TITLES).index(name) if name in SPECIAL_TITLES else 99, name)
     return {name: decks[name] for name in sorted(decks, key=key)}
 
 
 def vocab_days(decks):
-    """Yield (words, expr, again) for each day, sliding from basic towards advanced."""
+    """Yield (words, expr, again, life) for each day, sliding from basic towards advanced."""
+    life = Pool([w for n in LIFE_TITLES for w in decks.get(n, [])])  # daily-life words, a topic at a time
     groups = {g: Pool([w for n, ws in decks.items() if n.startswith(g + "-") for w in ws]) for g in ("basic", "common", "advanced")}
     looked = Pool(decks.get("looked-up", []))
     both = Pool(decks.get("phrasal", []) + decks.get("idioms", [])) if not (decks.get("phrasal") and decks.get("idioms")) else None
@@ -159,7 +165,7 @@ def vocab_days(decks):
             expr += slang.take(day, 2) + abbr.take(day, 1)
         else:
             expr += (slang or abbr).take(day, EXPR_PER_POOL)
-        yield words + picks, expr, again
+        yield words + picks, expr, again, (life.take(day, LIFE_PER_DAY) if life and (life.queue or day == 1) else [])
 
 
 def main():
@@ -195,13 +201,13 @@ def main():
         return got[0] if got else None
 
     if grammar:
-        for n, (words, expr, again) in enumerate(vocab_days(planned), 1):
+        for n, (words, expr, again, life) in enumerate(vocab_days(planned), 1):
             accent = ACCENTS[(n - 1) % len(ACCENTS)]
             same = lambda item: item.get("accent") == accent
             test = "level" if n % 30 == 0 else "weekly" if n % 7 == 0 else None
             # A weekly test takes 40 minutes and a level test 70 (js/pages/tests.js says the same); the day stays at 480.
             level = test == "level"
-            vocab = block("vocab", 40 if test else 60, words=words, expr=expr)
+            vocab = block("vocab", 40 if test else 60, words=words, expr=expr, life=life)
             if again:
                 vocab["again"] = True
             blocks = [
@@ -226,7 +232,8 @@ def main():
         for name, ws in decks.items() for w in ws])
     write(DATA / "index.json", {
         "days": written,
-        "decks": [{"id": name, "title": SPECIAL_TITLES.get(name, name.replace("-", " ").capitalize()), "count": len(ws)}
+        "decks": [{"id": name, "title": LIFE_TITLES.get(name) or SPECIAL_TITLES.get(name, name.replace("-", " ").capitalize()), "count": len(ws),
+                   "group": "life" if name in LIFE_TITLES else "course" if name.split("-")[0] in ("basic", "common", "advanced") else "extra"}
                   for name, ws in decks.items()],
         "adult": [w["id"] for ws in decks.values() for w in ws if w["id"] in adult],
         "counts": {"words": sum(map(len, decks.values())), "grammar": len(grammar.cycle), "pron": len(pron.cycle),

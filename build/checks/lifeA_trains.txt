@@ -1,0 +1,359 @@
+# railway station | /ˈreɪl.weɪ ˌsteɪ.ʃən/ | RAYL-way stay-shun | A2
+= noun | L | place where trains stop | A place where trains stop so that people can get on and off. | ریلوے اسٹیشن | I'll meet you outside the railway station at six. | old brick station with an arched glass roof and waiting trains
+i In Britain "the station" alone means the train station. British station names matter: London has many, so "London" is not enough.
+c at the railway station; the nearest railway station; the main station
+p at the station; get to the station (no "reach to")
+t The word starts with st-, not "is-": say "station", not "istation".
+a How far is your home from the railway station, and how do you get there?
+s train station = just as common in speech, and the American choice
+
+# ticket office | /ˈtɪk.ɪt ˌɒf.ɪs/ | TIK-it of-iss | A2
+= noun | L | place that sells tickets | The room or window where you buy train tickets from a person. | ٹکٹ گھر | The ticket office shuts at seven, so use the machine. | clerk behind a glass window passing a small ticket to a traveller
+i Staff here know cheaper routes that the machine will not tell you, so it is worth queuing for a complicated trip.
+c queue at the ticket office; the ticket office is closed; ask at the ticket office
+p at the ticket office
+t "Ticket window" and "booking office" are understood; "ticket ghar" of course is not.
+a Do you prefer a ticket office, a machine or an app? Why?
+s ticket machine = the same service with no person
+
+# single ticket | /ˌsɪŋ.ɡəl ˈtɪk.ɪt/ | SING-gul TIK-it | A2
+= noun | L | ticket one way | A ticket to a place, but not back. | یک طرفہ ٹکٹ | A single ticket to York, please. | traveller holding one small orange card ticket on a platform
+i In Britain a single can cost almost as much as a return, so ask for both prices.
+c a single to York; buy a single ticket; a single or return
+p a single (ticket) TO + place
+t "One side ticket" → "a single" (British) or "a one-way ticket" (American, and clear everywhere).
+a When would you buy a single instead of a return?
+s one-way ticket = the American term, understood everywhere
+o return ticket
+
+# return ticket | /rɪˌtɜːn ˈtɪk.ɪt/ | ri-TURN TIK-it | A2
+= noun | L | ticket there and back | A ticket to a place and back again. | دو طرفہ ٹکٹ، آنے جانے کا ٹکٹ | Is a return ticket cheaper than two singles? | two small paper tickets lying beside coins on a wooden counter
+i "Day return" means you come back the same day; "open return" lets you choose the day later. Clerks expect you to know which.
+c a day return; an open return; a return to Bath; buy a return ticket
+p a return (ticket) TO + place
+t "Up-down ticket" → "a return".
+a Where would you go on a cheap day return from your city?
+s round-trip ticket = the American term
+o single ticket
+
+# fare | /feər/ | FAIR | B1
+= noun | L | price of a journey | The money you pay to travel by train, bus or taxi. | کرایہ | Train fares have gone up again. | passenger counting coins into a driver's palm at a vehicle door
+i Complaining about fares is a national hobby in Britain and safe small talk with any stranger on a platform.
+c train fares; the full fare; the return fare; pay the fare; a cheap fare
+p the fare TO/FROM + place
+t "Rent" is for homes and cars, "fare" for journeys: "taxi rent" → "taxi fare".
+a Are bus and train fares fair where you live?
+s fee = for services such as a school or lawyer; price = for things you buy
+
+# off-peak | /ˌɒfˈpiːk/ | of-PEEK | B2
+= adjective | L | at quieter, cheaper times | At a time when fewer people travel, so the price is lower. | کم رش والے وقت کا | With an off-peak ticket you can't travel before half past nine. | nearly empty train carriage at midday with sunlight on the seats
+i It saves money but carries a rule: use it at a busy time and you may pay a fine, and "I didn't know" is not accepted.
+c an off-peak ticket; off-peak fares; travel off-peak; peak time
+p an off-peak + ticket/fare; travel off-peak
+t "Not rush timing" → "off-peak".
+a Would you change your working hours to travel off-peak?
+o peak; rush hour
+
+# timetable | /ˈtaɪmˌteɪ.bəl/ | TYM-tay-bul | A2
+= noun | L | list of times | A list of the times when trains or buses arrive and leave. | اوقات نامہ، ٹائم ٹیبل | According to the timetable, there's one every twenty minutes. | traveller running a finger down a printed list on a station wall
+i "According to the timetable" often hides a sigh: that is the plan, but trains do what they like.
+c check the timetable; a train timetable; the Sunday timetable; a school timetable
+p on/according to the timetable
+t Use the present simple for timetables: "The train will leave at 6.10 daily" → "The train leaves at 6.10".
+a What does your weekly timetable look like at the moment?
+s schedule = the American word
+
+# platform | /ˈplæt.fɔːm/ | PLAT-form | A2
+= noun | L | where you wait for the train | The raised area beside the track where you get on a train. | پلیٹ فارم | The Leeds train goes from platform four. | people with bags waiting on a raised concrete edge beside railway tracks
+= noun | F | place to express ideas | A chance or website that lets people share ideas with many others. | اظہار کا ذریعہ، پلیٹ فارم | The channel gave young writers a platform.
+i Late platform changes are common; when the whole crowd suddenly walks one way, follow and look at the board.
+c platform four; the wrong platform; wait on the platform; a social media platform
+p on platform + number (no "the")
+t "At the platform number 4" → "on platform four".
+a Have you ever waited on the wrong platform or at the wrong stop? What happened?
+s track = the American word in "The train is on track 4"
+l On platform two, a man was speaking to his phone, his only platform.
+
+# track | /træk/ | TRAK | B1
+= noun | L | rails for a train | The metal lines that a train runs on. | ریل کی پٹری | There's a tree on the track near Derby. | two shining steel rails curving through green countryside
+= verb | L | follow movement | To follow where someone or something is. | سراغ رکھنا، پتا رکھنا | You can track the train live on the app. | phone in a hand showing a moving dot on a plain map
+i "On track" means going to plan and pleases a boss; "lose track of time" is a friendly excuse for being late.
+c on the track; track a train; on track; lose track of time; railway tracks
+p on the track(s); track something; be on track TO + verb
+t "The train went down from the line" → "The train came off the track(s)".
+a What do you track on your phone: parcels, steps, money, trains?
+l We tracked the delayed train online while workers cleared the track.
+
+# carriage | /ˈkær.ɪdʒ/ | KA-rij | B1
+= noun | L | one part of a train | One of the long sections of a train where people sit. | ریل کا ڈبہ | We're in carriage C, seats 21 and 22. | inside of a long train section with rows of seats and tables
+i The "quiet carriage" is a serious British idea: no calls, no loud talk, and somebody will politely tell you off.
+c the quiet carriage; the front carriage; carriage C; a crowded carriage
+p in carriage + letter
+t "Bogie" and "compartment" → "carriage". A "bogie" in English is the wheels under it, and sounds like "bogey", a rude word for nose dirt.
+a Should every train have a quiet carriage? Why?
+s coach = the same part of a train, used when booking seats; car = the American word
+
+# seat | /siːt/ | SEET | A2
+= noun | L | place to sit | A place where you can sit, especially on a train, bus or plane. | نشست، سیٹ | I couldn't get a seat, so I stood all the way to Crewe. | empty blue seat beside a train window with fields outside
+= verb | L | have places for | To have enough places for a number of people to sit. | گنجائش ہونا، بٹھانا | The new carriages seat eighty people.
+i Giving up your seat for an older, pregnant or disabled person is expected. Offer with "Would you like to sit down?" since some people do not like to be thought old.
+c a free seat; reserve a seat; give up your seat; a front-facing seat; take a seat
+p in/on a seat; seat + number of people
+t "Seat" and "sit" sound different: SEET is long. "Please seat" → "Please have a seat" or "Please sit down".
+a Who do you give up your seat for on public transport?
+l The bus seats fifty, but there wasn't one free seat.
+
+# change trains | /ˌtʃeɪndʒ ˈtreɪnz/ | chaynj TRAYNZ | A2
+= verb phrase | L | get off one and onto another | To leave one train and get on another to finish your journey. | ٹرین بدلنا | You have to change trains at Birmingham. | passengers stepping off one train and hurrying across to another
+i "Change at Reading" is the shortest full instruction you will hear. "Is it direct?" is the question that avoids it.
+c change at Reading; change trains twice; without changing trains
+p change trains AT/IN + place (plural, no "the")
+t "Change the train" → "change trains". "Change" is also coins: "Have you got any change?"
+a On which journey do you have to change buses or trains?
+
+# connection | /kəˈnek.ʃən/ | kuh-NEK-shun | B1
+= noun | L | next train you need | A train, bus or plane that you catch after getting off another. | اگلی گاڑی، کنیکشن | We've got a tight connection, only six minutes at Crewe. | passengers with bags running up station steps towards a waiting train
+= noun | L | link to the phone or internet | A link between phones or computers. | کنکشن، رابطہ | Sorry, the connection's bad; I'm on a train.
+= noun | F | relationship or link | A feeling or fact that joins people or things. | تعلق | There's a real connection between the two families.
+i "I'm worried about my connection" makes staff act quickly; they can sometimes hold a train or show you a quicker way.
+c a tight connection; miss your connection; a bad connection; an internet connection
+p a connection AT/IN + place; a connection BETWEEN A and B; a connection TO something
+t "Link train" → "my connection" or "my connecting train".
+a What do you do if you miss your connection late at night?
+l I lost the phone connection just as I was telling her I'd missed my connection.
+
+# on time | /ɒn ˈtaɪm/ | on TYM | A2 | neutral | positive
+= adverb | L | not late | At the planned time, not late. | وقت پر | For once, the 7.42 was on time. | station clock above a train arriving beside waiting passengers
+i In Britain a train two minutes late is "late". For meeting people, on time means at the minute, while for a dinner at home five or ten minutes after is kind.
+c arrive on time; right on time; leave on time; exactly on time
+p be/arrive/leave on time
+t "On time" = at the exact time; "in time" = early enough: "We got there in time to buy tea."
+a How important is being on time in your family and at your work?
+s punctual = a person's habit, more formal
+o late; delayed
+
+# passenger | /ˈpæs.ən.dʒər/ | PASS-un-jer | A2
+= noun | L | person travelling but not driving | A person travelling in a vehicle who is not the driver. | مسافر، سواری | Passengers for Hull should sit in the front four carriages. | people reading and looking at phones in rows of train seats
+i Announcements call you "passengers" or "customers". In a group project, "a passenger" is someone who does no work.
+c a train passenger; the passenger seat; passengers must change; fellow passengers
+p a passenger ON a train / IN a car
+t "Sawari" as "ride" or "seat" → "passenger": "I'm waiting for one more passenger".
+a Are you a talkative passenger or a quiet one?
+
+# conductor | /kənˈdʌk.tər/ | kun-DUK-ter | B1
+= noun | L | person who checks tickets | The person on a train or bus who checks or sells tickets. | کنڈکٹر، ٹکٹ چیک کرنے والا | The conductor let me buy a ticket on board. | uniformed worker checking a passenger's ticket in a train aisle
+= noun | L | leader of an orchestra | A person who stands in front of musicians and directs them. | سازندوں کی رہنمائی کرنے والا | The conductor raised her hands and the hall went silent. | person in black waving a thin stick before seated violin players
+i Honesty first pays: walk up and say "I didn't have time to buy a ticket" before being asked, and you will usually just pay the fare.
+c the train conductor; ask the conductor; a bus conductor; an orchestra conductor
+p ask/tell the conductor
+t "TT" or "ticket checker" → "the conductor", "the guard" or "the ticket inspector".
+a What would you say to a conductor if you had lost your ticket?
+s guard = the traditional British word on trains; ticket inspector = checks tickets and can give fines
+l The conductor of our train had once been conductor of a school orchestra.
+
+# ticket barrier | /ˈtɪk.ɪt ˌbær.i.ər/ | TIK-it ba-ree-er | B1
+= noun | L | gates that open with a ticket | The row of small gates at a station that open with a ticket or card. | ٹکٹ سے کھلنے والا گیٹ | My ticket won't open the barrier. | commuters passing through a row of low automatic gates in a station
+i Follow the person ahead at one step's distance, not touching; pushing through behind someone is treated as avoiding the fare.
+c go through the barrier; meet me at the barrier; tap at the ticket barrier
+p at/through the barrier
+t "The gate is not accepting my ticket" → "My ticket won't work".
+a What do you do if the ticket barrier does not open and people are waiting behind you?
+
+# underground | /ˈʌn.də.ɡraʊnd/ | UN-duh-grownd | A2
+= noun | L | city trains below the streets | A city railway system that runs in tunnels under the streets. | زیرِ زمین ریل، میٹرو | It's quicker by underground than by taxi. | train with rounded roof entering a tiled tunnel station full of people
+= adjective | L | below the ground | Under the surface of the earth. | زیرِ زمین | There's an underground car park next door. | dim car park below a building with rows of parked cars
+i London's is called "the Tube". On it nobody talks to strangers, and on escalators you must stand on the right.
+c take the underground; an underground station; an underground car park; the London Underground
+p by underground; take/go on the underground
+t In America "subway" is the train; in Britain a "subway" is a walking tunnel under a road.
+a Would an underground help the traffic in your city?
+s subway = the American word; metro = the usual word for most other cities; the Tube = only London
+l The underground station has an underground market beside it.
+
+# tunnel | /ˈtʌn.əl/ | TUN-ul | A2
+= noun | L | passage under ground | A long passage through a hill or under the ground. | سرنگ | I'll lose you in a second, we're going into a tunnel. | train entering a dark stone arch in the side of a hill
+i "Going into a tunnel" is a real reason and also a famous fake one for ending a phone call. "Light at the end of the tunnel" means hope.
+c go through a tunnel; a railway tunnel; light at the end of the tunnel
+p go THROUGH/INTO a tunnel
+t It rhymes with "funnel": TUN-ul, not "too-nal".
+a What is the longest tunnel you have been through? How did it feel?
+
+# sleeper train | /ˈsliː.pə ˌtreɪn/ | SLEE-per trayn | B2
+= noun | L | night train with beds | A train that travels at night and has beds. | سونے کی سہولت والی رات کی ٹرین | We took the sleeper train and woke up in the mountains. | narrow train cabin with two made beds and a small dark window
+i It has a romantic image abroad and is much dearer than sitting. You may share the cabin with a stranger of the same sex.
+c take the sleeper train; book a berth on the sleeper; an overnight sleeper train
+p on the sleeper (train)
+t A bed on a train or ship is a "berth"; it sounds like "birth".
+a Describe a night journey you remember, by train or by bus.
+
+# commuter | /kəˈmjuː.tər/ | kuh-MYOO-ter | B2
+= noun | L | person travelling to work daily | A person who regularly travels some distance to work. | روزانہ کام پر آنے جانے والا | The 7.10 is packed with commuters. | tired office workers standing close together in a crowded morning train
+i The word suggests routine and tiredness. People ask "How was your commute?" as office small talk.
+c a commuter train; packed with commuters; a daily commuter; a commuter town
+p a commuter; commute FROM A TO B
+t "I do up-down daily" → "I commute every day".
+a What do commuters in your city do to pass the time?
+f commute = verb = She commutes from Kasur to Lahore every day.
+
+# crowded | /ˈkraʊ.dɪd/ | KROW-did | A2 | neutral | negative
+= adjective | L | full of people | With too many people in one place. | رش والا، بھرا ہوا | The train was so crowded I couldn't get my bag off my back. | people pressed together standing inside a full train at the doors
+i A complaint, but a mild one; use "packed" to sound more natural and stronger.
+c a crowded train; crowded with tourists; too crowded; a crowded street
+p crowded WITH people; it's crowded
+t "There is a lot of rush" → "It's really crowded" or "It's packed". "Rush" means hurry.
+a Where is it most crowded in your city, and when?
+s packed = informal, completely full; busy = lots of activity, not always bad
+o empty
+
+# rush hour | /ˈrʌʃ ˌaʊər/ | RUSH ow-er | B1
+= noun | L | busiest travel time | The time when many people travel to or from work. | رش کا وقت | Try not to travel at rush hour. | huge crowd walking along a station platform on a dark winter morning
+i A complete excuse for being late, and a reason to suggest another meeting time. It lasts far more than one hour.
+c in the rush hour; avoid rush hour; the morning rush hour; rush hour traffic
+p at/in/during rush hour
+t "Rush timings" → "rush hour". The h of "hour" is silent.
+a How does rush hour change your day?
+
+# catch a train | /ˌkætʃ ə ˈtreɪn/ | KACH uh TRAYN | A2
+= verb phrase | L | get on in time | To be in time for a train and get on it. | ٹرین پکڑنا | I've got to run, I'm catching the 5.15. | man with a briefcase running along a platform towards open doors
+i "I've got a train to catch" is a perfectly polite way to end any conversation.
+c catch the 5.15; a train to catch; catch the last train; catch a bus
+p catch a train TO + place; miss a train
+t "Miss" for trains is about time, not feeling: "The train missed from me" → "I missed the train".
+a Tell me about a time you ran to catch a train or bus.
+o miss a train
+
+# get off | /ˌɡet ˈɒf/ | get OF | A2
+= verb | L | leave a train or bus | To leave a train, bus, plane or bike. | اترنا | Get off at the next stop and walk back. | passengers stepping down from an open train door onto the platform
+= verb | F | avoid punishment | To receive little or no punishment. | سزا سے بچ جانا | He had no ticket, but he got off with a warning.
+i Let people get off before you get on: this rule is taken very seriously, and pushing in first earns hard looks.
+c get off the train; get off at the next stop; get off lightly; get off with a warning
+p get off (a train/bus/plane); get OUT OF a car/taxi
+t "Get down from the train" → "get off the train". For cars: "get out of the car", never "get off".
+a Where do you get off when you go to work or college?
+o get on
+l She got off the train without a ticket and got off with a warning.
+
+# waiting room | /ˈweɪ.tɪŋ ˌruːm/ | WAY-ting room | A2
+= noun | L | room to sit in before a train | A room at a station or doctor's where people wait. | انتظار گاہ | It's freezing; let's sit in the waiting room. | small room with wooden benches, a heater and one sleeping traveller
+i Strangers sit as far apart as they can. A nod is enough; taking the chair next to the only other person feels odd to British people.
+c sit in the waiting room; a warm waiting room; the doctor's waiting room
+p in the waiting room
+t "Wait room" → "waiting room".
+a What do people do in waiting rooms in your country?
+
+# escalator | /ˈes.kə.leɪ.tər/ | ESS-kuh-lay-ter | A2
+= noun | L | moving stairs | Stairs that move and carry people up or down. | چلتی سیڑھیاں، ایسکلیٹر | Take the escalator down to platform six. | people standing on long moving metal stairs in an underground station
+i In London stand on the right and leave the left for people walking. Blocking the left side is the quickest way to annoy a whole city.
+c take the escalator; the up escalator; an escalator is out of order; stand on the escalator
+p take the escalator UP/DOWN TO + place
+t "Electric stairs" → "escalator". The verb "escalate" means a problem gets worse.
+a Do people in your city stand still or walk on escalators?
+s lift = a small closed room that goes up and down
+
+# railcard | /ˈreɪl.kɑːd/ | RAYL-kahd | B1
+= noun | L | card for cheaper train tickets | A card you buy that makes train tickets cheaper for a year. | ٹرین کے ٹکٹ پر رعایت کا کارڈ | With a student railcard you save a third. | young traveller holding a plain card and phone beside a ticket machine
+i "Have you got a railcard?" is a standard question in Britain. You must carry it, because a discounted ticket without the card counts as no ticket.
+c have a railcard; a student railcard; show your railcard; a 16-25 railcard
+p a railcard; with a railcard
+t "Concession card" is not the usual name → "railcard" or "a discount card".
+a What discounts can students get on transport where you live?
+
+# strike | /straɪk/ | STRYK | B1 | neutral | negative
+= noun | L | stopping work as a protest | A time when workers refuse to work, often to ask for better pay. | ہڑتال | There's a train strike on Thursday, so I'm working from home. | railway workers standing together outside a closed station entrance in winter coats
+= verb | L | hit hard | To hit someone or something with force. | زور سے مارنا، ٹکرانا | Lightning struck a tree beside the line. | bright lightning hitting a tall tree in a dark field
+i People have strong political views on strikes, so with strangers complain about the inconvenience, not about the workers.
+c go on strike; a train strike; call a strike; strike a match
+p be/go ON strike; strike FOR more pay
+t "Drivers did strike" → "The drivers went on strike".
+a Do strikes ever stop transport in your city? How do people manage?
+f striker = noun = One striker told reporters that pay had not risen for years.
+l The drivers were on strike the day the lightning struck.
+
+# mind the gap | /ˌmaɪnd ðə ˈɡæp/ | mynd thuh GAP | B1
+= phrase | L | watch the space by the platform | Be careful of the space between the train and the platform. | ٹرین اور پلیٹ فارم کے درمیان خلا کا خیال رکھیں | "Mind the gap between the train and the platform."
+= phrase | F | notice a difference | A joking way to point at a difference between two things. | فرق کا خیال رکھیں | Mind the gap between what they promise and what they do.
+i The most famous announcement in London, printed on cups and T-shirts. "Mind" here means "be careful of", as in "Mind your head".
+c Mind your head!; Mind the step!; Mind the doors!; Mind out!
+p mind + the + noun (warning)
+t "Take care of the gap" → "Mind the gap". "Mind" is a warning here, not the brain.
+a Where at home or work would you put up a "mind" warning, and what would it say?
+
+# A return to York, please. | | | A2
+= phrase | L | buy a ticket | The usual short way to ask for a ticket there and back. | یارک کا آنے جانے کا ٹکٹ دے دیں | "A return to York, please." "Coming back today?"
+i Short is polite here, because of "please" and the queue behind you. Expect the question "Coming back today?" as it changes the price.
+c A single to Leeds, please.; Two singles and a child's.; Coming back today.
+p a return/single TO + place, please
+t "Give me one ticket of York" → "A single to York, please". Tickets are TO a place.
+a Buy a ticket for yourself and one child to a town you know.
+
+# Which platform is it for Leeds? | | | A2
+= phrase | L | ask where the train leaves | You ask where to wait for your train. | لیڈز کی گاڑی کس پلیٹ فارم سے جاتی ہے؟ | "Which platform is it for Leeds?" "Four, over the bridge. You'd better hurry."
+i Fine to ask staff or strangers; start with "Excuse me". "You'd better hurry" is a kind warning, not a threat.
+c Where does the Leeds train go from?; What time's the next one?; Has it gone yet?
+p Which platform is it FOR + place?
+t "From which platform train will go?" → "Which platform does it go from?"
+a You are late and lost in a big station. Ask someone for help.
+
+# Is this seat taken? | | | A2
+= phrase | L | ask if you can sit there | You ask politely if the place beside someone is free. | کیا یہ سیٹ خالی ہے؟ | "Is this seat taken?" "No, go ahead."
+i Always ask, even when the seat is clearly empty. Careful with the answer: "No" is the good news here, and a bag on the seat means "I hope you will not ask", but you may.
+c Is anyone sitting here?; No, go ahead.; Sorry, someone's sitting there.; Do you mind if I sit here?
+p be taken = already used by someone
+t "Is this seat empty?" is understood, but people say "taken" or "free".
+a Ask for a seat on a full train where a bag is on the only free one.
+
+# Tickets, please. | | | A2
+= phrase | L | conductor asks to see tickets | The ticket checker asks everyone to show a ticket. | ٹکٹ دکھائیں | "Tickets, please. Any more tickets?" "Here you are."
+i Not an accusation. Hold it out with "Here you are"; silence with a phone in the face looks cold.
+c Here you are.; It's on my phone.; Can I see your railcard?
+p plural noun + please (short for "Can I see your ...")
+t When handing it over, "Take" sounds rude → "Here you are" or "There you go".
+a The conductor comes and your phone battery is dead. What do you say?
+
+# Does this train stop at Preston? | | | A2
+= phrase | L | check before getting on | You ask if the train will stop at your station. | کیا یہ ٹرین پریسٹن پر رکتی ہے؟ | "Does this train stop at Preston?" "No, this one's the fast train. You want the 10.20."
+i Ask it at the open door; anyone on the train will answer. "You want the 10.20" means "you need", and is not rude.
+c Is this the right train for Preston?; Is it direct?; Where do I change?
+p Does this train stop AT / go TO + place?
+t "This train will stop at Preston?" → "Does this train stop at Preston?"
+a Ask a passenger two things to be sure you are on the right train.
+
+# This train is now running late. | | | B1 | formal | negative
+= phrase | L | announcement of a delay | Staff tell passengers that the train will arrive after the planned time. | یہ ٹرین تاخیر سے چل رہی ہے | "This train is now running approximately twelve minutes late. We apologise for the delay."
+i Passengers answer with a sigh and a small smile to each other, a tiny moment of British friendship.
+c We apologise for the delay.; due to a signal failure; The 9.15 has been cancelled.
+p be running + number + minutes late
+t "Train is late of ten minutes" → "It's running ten minutes late". You can use it for yourself too: "I'm running late".
+a Text a friend that your train is late and give a new time.
+
+# This is a quiet carriage. | | | B1
+= phrase | L | ask someone to be quieter | You remind a person politely that calls are not allowed there. | یہ خاموش ڈبہ ہے | "Sorry, I think this is a quiet carriage." "Oh! I didn't realise. I'll go outside."
+i Start with "Sorry" and "I think", as if you might be wrong. That softness is what makes a stranger obey without a fight.
+c Sorry, would you mind keeping it down?; Could you use headphones?; I didn't realise.
+p Would you mind + verb-ing?
+t "Don't make noise" → "Would you mind keeping it down a bit?"
+a Someone near you is watching videos aloud. Ask them to stop, politely.
+
+# I've got the wrong ticket. | | | B1
+= phrase | L | explain a ticket mistake | You tell staff that your ticket is not right for this train. | میرے پاس غلط ٹکٹ ہے | "I'm sorry, I think I've got the wrong ticket." "This one's off-peak. You'll have to pay the difference."
+i Admitting it first and calmly often turns a fine into a small extra payment. "Pay the difference" means only the extra amount.
+c I bought it for the wrong day.; Can I pay the difference?; I got on the wrong train.
+p the wrong + noun (always "the")
+t "I have a wrong ticket" → "I've got THE wrong ticket".
+a Explain to a conductor that you got on the wrong train by mistake.
+
+# The next station is Oxford. | | | A2
+= phrase | L | announcement before a stop | A recorded voice tells you the name of the next stop. | اگلا اسٹیشن آکسفورڈ ہے | "The next station is Oxford. Change here for trains to Banbury."
+i "This train terminates here" means it goes no further and everyone must get off. "Alight" is the official old word for "get off".
+c Change here for Banbury.; This train terminates here.; All change, please.
+p change here FOR + place
+t In "All change, please", nobody wants coins: everyone must leave the train.
+a Make an announcement for the last stop of a bus or train you use.
+
+# Are you getting off here? | | | A2
+= phrase | L | ask if someone is leaving the train | You ask a person near the door if they are getting off, so that you can pass. | کیا آپ یہاں اتر رہے ہیں؟ | "Are you getting off here?" "No, sorry, let me move."
+i Its real message is "I need to get past you". A softer way to move people than touching a shoulder.
+c This is my stop.; Excuse me, I'm getting off here.; Can I get past?
+p get off here / at + place
+t "Will you go down?" → "Are you getting off here?"
+a Your stop is next and the train is packed. What do you say to the people in the way?

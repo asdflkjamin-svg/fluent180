@@ -1,0 +1,374 @@
+# terminal | /ˈtɜː.mɪ.nəl/ | TUR-mi-nul | B1
+= noun | L | airport building | The large airport building where passengers arrive, wait and leave. | ٹرمینل، ہوائی اڈے کی عمارت | Our flight goes from Terminal 3, not Terminal 5. | wide airport hall with high glass walls and travellers pulling suitcases
+= adjective | F | that ends in death | Of an illness: impossible to cure and leading to death. | لاعلاج، جان لیوا | Her uncle flew home after learning that his cancer was terminal.
+i Big airports have several terminals, sometimes a train ride apart, so people always ask "Which terminal?" before "Which gate?". The medical sense is serious: never use it lightly about someone's illness.
+c Terminal 2; the departures terminal; change terminals; a terminal illness
+p from/at Terminal + number (no "the")
+t "I am at the Terminal 3" → "I'm at Terminal 3". No article before a numbered terminal.
+a Which terminal do you usually use at your nearest airport, and what is it like?
+s concourse = the long hall inside a terminal that leads to the gates
+h Latin terminus = end: the end of the road, and the end of a life.
+
+# departures | /dɪˈpɑː.tʃəz/ | di-PAH-chuz | A2
+= noun | L | where you leave from | The part of the airport for people who are flying out. | روانگی کا حصہ | The taxi dropped us right outside departures. | taxi stopped outside airport entrance while a family unloads their suitcases
+i Taxi drivers ask "Departures or arrivals?" because the two are often on different floors. Answer with one word; that is normal, not rude.
+c the departures board; departures hall; drop someone at departures
+p at/outside departures (usually no "the")
+t "I will leave you on departure" → "I'll drop you at departures". The place is plural.
+a Who usually comes with you as far as departures, and do they wait until you have gone in?
+s departure = one flight or person leaving, not the place
+o arrivals
+
+# check in | /ˌtʃek ˈɪn/ | chek IN | A2
+= verb | L | register for your flight | To show your booking and passport, get your boarding pass and hand over your big bags. | چیک اِن کرنا | We checked in online and only had to drop our bags. | airline clerk handing a passport back to a traveller across the counter
+= verb | F | contact someone briefly | To contact someone quickly to see how they are or give them news. | خیریت معلوم کرنا، رابطہ کرنا | I'll check in with you once we land in Doha. | woman smiling at her phone while sitting beside her cabin suitcase
+i "Have you checked in?" nowadays usually means online, on your phone. The friendly sense, "just checking in", tells a person you care and do not want anything from them.
+c check in online; check in a bag; check in for a flight; check in with a friend
+p check in (for a flight); check something in; check in with somebody
+t The noun is "check-in" and the verb is "check in": "I have done my checking" → "I've checked in". "Checking" alone sounds like inspection.
+a Do you prefer to check in online or at the desk? Why?
+o check out
+l After checking in for the flight, I called home to check in with my mother.
+
+# check-in desk | /ˈtʃek.ɪn ˌdesk/ | CHEK-in desk | A2
+= noun | L | counter where you register | The counter where airline staff check your documents and take your bags. | چیک اِن کاؤنٹر | The check-in desk closes an hour before departure. | long row of airline counters with staff and passengers handing over suitcases
+i Staff here can move your seat, wave through an extra kilo or refuse it, so a smile and a greeting really do help. Arguing loudly usually makes them follow the rules more strictly.
+c go to the check-in desk; queue at the check-in desk; the check-in desk closes
+p at the check-in desk
+t "Counter is closed now" → "The check-in desk has closed". Both words are understood, but keep "the".
+a What questions do staff ask you at the check-in desk?
+s bag drop = a faster desk only for people who have already checked in online
+
+# boarding pass | /ˈbɔː.dɪŋ ˌpɑːs/ | BOR-ding pahs | A2
+= noun | L | card or code to get on | The paper or phone code that shows your seat and gate and lets you onto the plane. | بورڈنگ پاس | Keep your boarding pass handy; they scan it at the gate. | hand holding a passport with a paper boarding card tucked inside
+i Having it means the airline expects you, but the gate still closes without you. Posting a photo of it online is unwise, because the code opens your booking.
+c print a boarding pass; scan your boarding pass; a mobile boarding pass; show your boarding pass
+p a boarding pass for + flight/city
+t "Boarding card" is fine in Britain; "my boarding" is not: "I got my boarding" → "I've got my boarding pass".
+a Do you keep your boarding pass on your phone or on paper?
+s ticket = proof that you paid, which is not enough to get on the plane
+
+# passport control | /ˈpɑː.spɔːt kənˌtrəʊl/ | PAH-sport kun-trohl | B1
+= noun | L | where passports are checked | The place where officers check your passport and visa when you enter or leave a country. | پاسپورٹ چیکنگ، امیگریشن کاؤنٹر | It took forty minutes to get through passport control. | officer behind glass looking at a traveller's open passport and face
+i Officers ask short, flat questions; this is routine, not suspicion. Short, calm answers work best, and jokes about bombs or illegal work are taken seriously.
+c go through passport control; queue at passport control; get stuck at passport control
+p go/get THROUGH passport control
+t "I cleared the immigration" → "I got through immigration" or "I got through passport control".
+a How long does passport control usually take in your country?
+s immigration = the same place, and the usual word in America; border control = the whole service that guards the border
+
+# queue | /kjuː/ | KYOO | A2
+= noun | L | line of waiting people | A line of people waiting for their turn. | قطار، لائن | The security queue was right back to the doors. | long orderly line of passengers with suitcases between belt barriers
+= verb | L | wait in a line | To stand in a line and wait for your turn. | قطار میں لگنا | We queued for an hour and nearly missed the flight. | tired travellers standing in line one behind another beside their luggage
+i In Britain a queue is almost sacred. Moving ahead of others is seen as really bad manners, and people show it with sighs and looks, not shouting. If you are late, ask those in front, and most will let you pass.
+c join the queue; jump the queue; a long queue; the back of the queue; queue up
+p queue (up) for something; queue to do something
+t "Stand in the line" is American style; "make a queue" → "join the queue" when there is one already. It sounds exactly like the letter Q.
+a Do people queue patiently in your city, or do they push in?
+s line = the American word: "stand in line"
+
+# luggage | /ˈlʌɡ.ɪdʒ/ | LUG-ij | A2
+= noun | L | bags for a journey | All the bags and cases you take on a journey. | سامان | We had too much luggage for one trolley. | several suitcases and bags stacked on an airport trolley beside a family
+i Neutral and practical. Airlines often say "baggage" in rules and signs, while people say "luggage" or simply "bags" when talking.
+c hand luggage; lost luggage; pack your luggage; a piece of luggage
+p uncountable: some luggage, a piece of luggage, much luggage
+t "Two luggages" → "two bags" or "two pieces of luggage". It never takes -s.
+a How much luggage do you take when you travel for a week?
+s baggage = the airline's word, and also emotional problems from the past; bags = the everyday spoken word
+
+# suitcase | /ˈsuːt.keɪs/ | SOOT-kays | A2
+= noun | L | big case for clothes | A large case with a handle, often on wheels, for carrying clothes. | سوٹ کیس، اٹیچی | My suitcase is the blue one with a broken wheel. | large blue suitcase on wheels standing alone on a shiny floor
+i "Living out of a suitcase" means moving around so much that you never unpack; it sounds tiring, not glamorous.
+c pack a suitcase; unpack a suitcase; a wheeled suitcase; live out of a suitcase
+p pack/unpack a suitcase; in my suitcase
+t "Attachi" is not English abroad: "my attachi" → "my suitcase" (large) or "briefcase" (thin, for papers).
+a What do you always put in your suitcase first?
+s case = the short British spoken form; holdall = a soft bag with handles
+
+# hand luggage | /ˈhænd ˌlʌɡ.ɪdʒ/ | HAND lug-ij | B1
+= noun | L | bag you take on board | The small bag or case you keep with you in the cabin. | ہاتھ کا سامان، دستی سامان | I only had hand luggage, so I walked straight out. | traveller walking through an airport with one small wheeled case and a backpack
+i "I'm travelling with hand luggage only" suggests an experienced, light traveller. Budget airlines measure it strictly and charge at the gate.
+c hand luggage only; hand luggage allowance; take something in your hand luggage
+p in my hand luggage; uncountable
+t "Hand carry" as a noun puzzles people: "This is my hand carry" → "This is my hand luggage".
+a What do you always keep in your hand luggage, and why?
+s carry-on = the American word, countable: "one carry-on"; cabin bag = the same thing, countable, on airline websites
+o checked baggage; hold luggage
+
+# baggage allowance | /ˈbæɡ.ɪdʒ əˌlaʊ.əns/ | BAG-ij uh-LOW-uns | B1
+= noun | L | weight you may take | The number and weight of bags you can take without paying more. | سامان کی اجازت شدہ حد | The baggage allowance is thirty kilos in economy. | suitcase resting on airport scales while its owner watches anxiously
+i If staff mention your allowance, they are politely telling you that you are near or over the limit.
+c a generous baggage allowance; exceed your baggage allowance; a 23-kilo baggage allowance
+p a baggage allowance OF + weight
+t "How much weight is allowed me?" → "What's the baggage allowance?"
+a Do you usually stay within your baggage allowance, or do relatives fill your bags with gifts?
+
+# excess baggage | /ˌek.ses ˈbæɡ.ɪdʒ/ | EK-sess BAG-ij | B2
+= noun | L | bags over the limit | Luggage that is heavier than your ticket allows, so you must pay extra. | مقررہ حد سے زائد سامان | They charged me sixty pounds for excess baggage. | worried traveller moving clothes between two open suitcases on the airport floor
+i The word is a warning about money. Staff rarely bargain over it, but they will usually let you step aside and repack.
+c pay for excess baggage; an excess baggage fee; charge for excess baggage
+p uncountable; pay (a fee) FOR excess baggage
+t "My luggage became over" → "My bag is over the limit" or "I've got excess baggage".
+a Have you ever had to pay for excess baggage or repack at the airport?
+s overweight bag = one bag that is too heavy
+
+# trolley | /ˈtrɒl.i/ | TROL-ee | A2
+= noun | L | cart for bags | A metal cart on wheels that you push to move your bags. | ٹرالی | Grab a trolley; we've got four cases. | man pushing a metal luggage cart loaded with suitcases through arrivals
+= noun | L | food cart on a plane | The narrow cart that cabin crew push down the aisle with food and drinks. | کھانے کی ٹرالی | The drinks trolley got stuck behind a queue for the toilet. | cabin crew member pushing a narrow drinks cart along an aeroplane aisle
+i In some airports it needs a coin or card, and in some a porter offers to push it and expects a tip, so ask the price first.
+c push a trolley; a luggage trolley; a supermarket trolley; the drinks trolley
+p push a trolley; load bags ONTO a trolley
+t In America a "trolley" is a tram, so ask there for a "luggage cart".
+a When do you take a trolley, and when do you carry your own bags?
+s cart = the American word for this and for the supermarket one
+
+# weigh | /weɪ/ | WAY | A2
+= verb | L | measure how heavy | To find out how heavy something is; to be a certain weight. | تولنا، وزن ہونا | Weigh your case at home; mine weighed 26 kilos. | person lifting a suitcase with a small handheld luggage scale at home
+= verb | F | consider carefully | To think about good and bad points before deciding. | سوچنا، موازنہ کرنا | We weighed the cheaper fare against the ten-hour wait in Dubai.
+i Asking someone what THEY weigh is rude in most English-speaking situations. Asking what a bag weighs is fine.
+c weigh a bag; weigh 20 kilos; weigh up the options; weigh yourself
+p weigh something; weigh + number (no "of"); weigh A against B
+t "The weight of bag is 20 kg heavy" → "The bag weighs 20 kilos". The final gh is silent.
+a How much does your packed suitcase usually weigh?
+f weight = noun = What's the weight of this bag?
+l She weighed the case, then weighed up whether paying extra was worth it.
+
+# go through security | /ˌɡəʊ θruː sɪˈkjʊə.rə.ti/ | goh throo si-KYOOR-uh-tee | B1
+= verb phrase | L | have your bags and body checked | To pass the point where staff scan you and your bags for dangerous things. | سیکیورٹی چیک سے گزرنا | Drink your water before you go through security. | passenger placing a laptop and jacket in a plastic tray near a scanner
+i Staff give short commands ("Shoes off", "Arms up"). They are not angry; that is just how the job is done. Be ready, because people behind notice delay.
+c go through security; get through security; the security queue; airport security
+p go/get THROUGH security (no "the")
+t "I crossed the security" → "I went through security".
+a What do you have to take out or take off when you go through security?
+
+# liquids | /ˈlɪk.wɪdz/ | LIK-widz | B1
+= noun | L | drinks, creams and gels | Things like water, shampoo, perfume and cream, which are limited in hand luggage. | مائع چیزیں | Any liquids over 100 ml? You'll have to throw those away. | small bottles of shampoo and cream inside a clear plastic bag
+i At security the word covers more than you expect: chutney, honey, yoghurt, toothpaste and achaar all count. Homemade food is often what gets taken.
+c liquids over 100 ml; take out your liquids; a clear bag for liquids
+p countable in rules: liquids over/under + amount
+t "But it is not a liquid, it is a chutney" does not work: put sauces and pickles in your checked bag.
+a What food would you like to carry abroad that counts as a liquid?
+
+# metal detector | /ˈmet.əl dɪˌtek.tər/ | MET-ul di-TEK-ter | B1
+= noun | L | gate that finds metal | A frame you walk through, or a stick, that makes a sound when it finds metal. | دھات کا پتا لگانے والا آلہ | My belt set off the metal detector. | traveller walking through a grey security gate watched by an officer
+i If it beeps, you may be "patted down", which means touched lightly over your clothes. You can ask for an officer of your own sex or a private room, and that is a normal request.
+c walk through the metal detector; set off the metal detector; a handheld metal detector
+p set off a metal detector (make it sound)
+t "The machine shouted on me" → "I set off the metal detector" or "It beeped".
+a What do you take out of your pockets before a metal detector?
+
+# customs | /ˈkʌs.təmz/ | KUS-tumz | B1
+= noun | L | check on goods | The place or officers that check what goods you bring into a country. | کسٹمز | Customs opened my bag and asked about the sweets. | officer in gloves looking through an open suitcase on a metal table
+= noun | L | traditions | Things that people in a society have always done. | رسم و رواج | Removing your shoes is one of our customs at home. | family sharing a traditional meal on the floor around a cloth
+i The green lane means "nothing to declare" and the red one "something to declare". Walking through green is a legal statement, so choose carefully with meat, plants or a lot of cash.
+c go through customs; a customs officer; customs duty; local customs
+p go through customs (no "the"); always plural for the airport
+t "Custom" alone means a tradition: "I was stopped at custom" → "I was stopped at customs".
+a Have you ever been stopped at customs? What did they ask?
+l At customs I explained our custom of bringing sweets to a new house.
+
+# declare | /dɪˈkleər/ | di-KLAIR | B2 | formal | neutral
+= verb | L | tell customs about goods | To tell officers about things you are bringing in that may be taxed or controlled. | حکام کو سامان کے بارے میں بتانا، ظاہر کرنا | Anything over ten thousand dollars must be declared. | traveller handing a paper form to an officer at a counter
+= verb | F | announce firmly | To say something openly and strongly. | اعلان کرنا | He declared that he would never fly with them again. | man standing at a table speaking firmly to a listening family
+i Honest declaring rarely leads to more than a short talk or some tax; hiding things leads to fines. In ordinary talk "declare" sounds dramatic, so use "say".
+c declare goods; nothing to declare; declare an amount of cash; declare war
+p declare something; declare THAT + clause
+t "Do you have anything to declare?" is not about speaking. Answer "No, nothing" or "Yes, some dried fruit".
+a What would you have to declare if you came home from a long trip abroad?
+f declaration = noun = Fill in the customs declaration before you land.
+l He declared his gold at customs, then declared loudly that the tax was unfair.
+
+# duty-free | /ˌdjuː.tiˈfriː/ | DYOO-tee FREE | B1
+= adjective | L | sold without tax | Sold at the airport without the usual tax. | ڈیوٹی فری، ٹیکس کے بغیر | I bought a duty-free perfume for my sister. | bright airport shop with shelves of perfume bottles and chocolates
+i People treat "duty-free" as a place: "I'll be in duty-free." The word suggests a bargain, but prices are often no better than in town.
+c the duty-free shop; duty-free perfume; buy something duty-free
+p duty-free + noun; buy something duty-free
+t "Free" here means "without tax", not "costs nothing".
+a What do people in your family ask you to bring from duty-free?
+
+# departure lounge | /dɪˈpɑː.tʃə ˌlaʊndʒ/ | di-PAH-chuh lownj | B1
+= noun | L | waiting area after security | The big waiting area with seats and shops after you pass security. | روانگی کی انتظار گاہ | We had two hours to kill in the departure lounge. | rows of seats by tall windows with parked aeroplanes outside
+i An ordinary waiting area for everyone. "The lounge" alone usually means the comfortable paid one with free food, so say which you mean.
+c wait in the departure lounge; the airport lounge; a crowded departure lounge
+p in the departure lounge
+t "Waiting room" is for a doctor or a small station: "airport waiting room" → "departure lounge".
+a How do you pass the time in a departure lounge?
+
+# gate | /ɡeɪt/ | GAYT | A2
+= noun | L | door to the plane | The numbered door in the airport where you get on your plane. | گیٹ، جہاز میں جانے کا دروازہ | Our gate is a fifteen-minute walk from here. | passengers waiting on seats beside a glass door leading to a plane
+= noun | L | door in a fence or wall | A door in a wall or fence outside a building. | پھاٹک، گیٹ | Close the gate or the goats will get out. | iron gate standing half open in a brick garden wall
+i "The gate has closed" means you have missed the flight, even if you can still see the plane. There is almost never an exception.
+c Gate 14; go to the gate; the gate closes; a gate change; the garden gate
+p at/from Gate + number (no "the")
+t "The gate number 14" → "Gate 14".
+a How early do you like to be at the gate?
+l He opened the garden gate at five and was sitting at Gate 9 by eight.
+
+# board | /bɔːd/ | BORD | B1
+= verb | L | get on | To get on a plane, ship, train or bus. | سوار ہونا | We'll be boarding in ten minutes, starting with families. | passengers climbing the steps to the open door of a white aeroplane
+= noun | L | screen or flat surface for information | A large screen or flat surface where information is shown. | بورڈ، تختہ | Keep an eye on the board; the gate hasn't come up yet. | travellers looking up at a large dark screen high on a wall
+i "Now boarding" means go now. Passengers are called by group or row, and standing up before your group is called is so common that it is a joke among travellers.
+c board a plane; now boarding; the departures board; priority boarding
+p board a plane (no preposition); on the board
+t "Board on the plane" → "board the plane" or "get on the plane".
+a Do you like to board first or wait until the queue has gone?
+f boarding = noun = Boarding starts at 6.40 and closes at seven.
+s get on = the everyday spoken form
+o get off
+l The board changed to green, so we went to board the plane.
+
+# delayed | /dɪˈleɪd/ | di-LAYD | A2 | neutral | negative
+= adjective | L | late | Happening or leaving later than planned. | تاخیر کا شکار، لیٹ | The flight's delayed by three hours because of fog. | bored passengers lying across airport seats beside their bags at night
+i "Delayed" blames nobody; staff use it with "due to" and a reason, and "We apologise for the inconvenience". After a few hours, ask politely about a meal voucher or hotel, because many airlines must provide one.
+c delayed by two hours; badly delayed; delayed due to fog; a delayed flight
+p be delayed BY + time; delayed due to/because of + reason
+t "The flight got late" → "The flight's been delayed" or "The flight's running late".
+a What is the longest you have ever been delayed, and what did you do?
+s late = for people and things; cancelled = will not go at all
+o on time
+
+# connecting flight | /kəˌnek.tɪŋ ˈflaɪt/ | kuh-NEK-ting FLYT | B1
+= noun | L | second flight on a journey | A second plane you take after changing at an airport on the way. | اگلی پرواز، کنیکٹنگ فلائٹ | We landed late and missed our connecting flight to Manchester. | travellers running with cabin cases down a long airport corridor
+i If both flights are on one booking, the airline must rebook you after a delay. With two separate tickets it is your problem, so mention "one booking" when asking for help.
+c miss a connecting flight; catch a connecting flight; a connecting flight to Leeds
+p a connecting flight TO + place
+t "Connected flight" → "connecting flight". You can also say "I've got a connection in Dubai".
+a Would you choose a cheaper trip with a connecting flight or a dearer direct one?
+s connection = the shorter everyday word; layover = the American word for the waiting time between flights
+o direct flight
+
+# transit | /ˈtræn.zɪt/ | TRAN-zit | B2
+= noun | L | passing through on the way | The state of being in an airport between two flights, without entering the country. | ٹرانزٹ، راستے کا قیام | I was in transit in Istanbul for six hours. | tired traveller sleeping on airport seats with a backpack as a pillow
+i "I'm in transit" tells staff you are not entering the country. Some passports still need a transit visa even for a few hours, so check before you book.
+c in transit; a transit visa; a transit passenger; lost in transit
+p in transit (no "the")
+t "I had a transit of six hours" → "I had a six-hour layover" or "I was in transit for six hours".
+a Which airports have you been in transit through, or would you like to see?
+s stopover = a longer break, often a night or more, on the way
+
+# arrivals | /əˈraɪ.vəlz/ | uh-RY-vulz | A2
+= noun | L | where you come out | The part of the airport where passengers come out and people meet them. | آمد کا حصہ | I'll be waiting in arrivals with a flask of tea. | smiling family holding flowers and waiting behind a rail for travellers
+i In Pakistan a whole family may come to arrivals; in Britain often one person comes, or nobody, and you take the train. That is about cost and habit, not a lack of love.
+c the arrivals hall; meet someone in arrivals; wait at arrivals
+p in/at arrivals (no "the" in speech)
+t "I will receive you at the airport" → "I'll meet you at arrivals" or "I'll pick you up from the airport".
+a Who would you like to see waiting for you in arrivals?
+o departures
+
+# baggage reclaim | /ˈbæɡ.ɪdʒ rɪˌkleɪm/ | BAG-ij ri-KLAYM | B1
+= noun | L | where you collect bags | The hall where you wait for your checked bags after landing. | سامان وصول کرنے کی جگہ | Meet me at baggage reclaim, by belt four. | suitcases moving on a curved belt with passengers watching closely
+i People stand right against the belt and block the view; saying "Excuse me, that's mine" as you reach in is polite enough.
+c go to baggage reclaim; wait at baggage reclaim; follow the signs for baggage reclaim
+p at/in baggage reclaim (no "the" in speech)
+t "I'm taking out my luggage" → "I'm collecting my bags" or "I'm at baggage reclaim".
+a How do you make your suitcase easy to spot at baggage reclaim?
+s baggage claim = the American name
+
+# conveyor belt | /kənˈveɪ.ə ˌbelt/ | kun-VAY-uh belt | B2
+= noun | L | moving strip that carries things | A moving strip that carries bags or goods from one place to another. | سامان لانے والی چلتی پٹی، کنویئر بیلٹ | My case came off the conveyor belt with a broken handle. | single red suitcase riding on a black rubber moving belt
+= noun | F | endless repeated production | A system that turns out people or things one after another, all the same. | ایک ہی طرز پر مسلسل پیداوار | The course felt like a conveyor belt of bored tourists.
+i At the airport people just say "the belt" or "the carousel". The figurative use is a criticism: no personal attention.
+c on the conveyor belt; come off the conveyor belt; a conveyor belt system
+p on/off the conveyor belt
+t "Luggage is coming on belt number 4" → "The bags are coming out on belt four".
+a What do you do while you wait at the conveyor belt?
+s carousel = the round belt in baggage reclaim
+
+# lost property | /ˌlɒst ˈprɒp.ə.ti/ | lost PROP-uh-tee | B1
+= noun | L | things people left behind | Things that people have left by mistake, and the office that keeps them. | گمشدہ سامان کا دفتر | Try lost property; someone may have handed your phone in. | shelves full of umbrellas, bags and hats in a storage room
+i It suggests hope: in many airports and stations people really do hand things in. For a suitcase that did not arrive, go to the airline's baggage desk instead.
+c the lost property office; hand something in to lost property; check with lost property
+p at/in lost property; hand something in TO lost property
+t "My bag has been lost by me" → "I've lost my bag". Do not call it "theft" unless someone took it.
+a What have you left behind on a journey, and did you get it back?
+s lost and found = the American name
+
+# jet-lagged | /ˈdʒet.læɡd/ | JET-lagd | B1 | neutral | negative
+= adjective | L | tired from changing time zones | Tired and awake at the wrong times after a long flight. | لمبی پرواز کے بعد وقت کے فرق سے تھکا ہوا | I'm so jet-lagged that I had breakfast at midnight. | tired man in bed wide awake while the bedside lamp glows at night
+i A perfect polite excuse for leaving early, being slow or forgetting a name on your first days. Everyone accepts it.
+c badly jet-lagged; feel jet-lagged; still jet-lagged
+p be/feel jet-lagged
+t It needs a time difference: after a tiring bus ride say "worn out", not "jet-lagged".
+a How do you get back to normal when you are jet-lagged?
+f jet lag = noun = It took me four days to get over the jet lag.
+
+# Where are you flying to today? | | | A2
+= phrase | L | staff ask your destination | The standard first question at the check-in desk. | آج آپ کہاں جا رہے ہیں؟ | "Where are you flying to today?" "Toronto, via Istanbul."
+i It is a work question, not small talk. Give the city and hand over your passport at the same time.
+c Where are you travelling to today?; What's your final destination?; Toronto, via Istanbul.
+p Where + be + you + flying TO?
+t Answer "I am going to my cousin" → "To Toronto". They want the city, not the reason.
+a You are at the desk with your passport. Where are you flying to today?
+
+# Did you pack this bag yourself? | | | B1
+= phrase | L | security question about your bag | Staff ask if you alone put everything in your bag. | کیا یہ بیگ آپ نے خود پیک کیا ہے؟ | "Did you pack this bag yourself?" "Yes, I did."
+i The only good answer is a calm "Yes, I did". Saying "my mother packed it" is honest and common in many families, but it leads to more questions and maybe a search.
+c Has anyone given you anything to carry?; Has the bag been with you the whole time?; Yes, I packed it myself.
+p Did you + verb ... yourself?
+t Answer "Yes, I did", not "Yes, I packed by myself only".
+a Did you pack your last bag yourself, or did somebody help you?
+
+# Could I have a window seat, please? | | | A2
+= phrase | L | ask for a certain seat | A polite way to ask for a seat beside the window. | کیا مجھے کھڑکی والی سیٹ مل سکتی ہے؟ | "Could I have a window seat, please?" "I've only got the middle one left, I'm afraid."
+i "Could I have" is the safe polite form for almost anything at a counter. "I'm afraid" in the reply means "sorry, no".
+c Could I have an aisle seat, please?; Could we sit together, please?; Is there anything near the front?
+p Could I have + noun, please?
+t "Give me window seat" → "Could I have a window seat, please?" Without "could" and "please" it sounds like an order.
+a Ask for the seat you like best, and say why you like it.
+
+# Can I take this as hand luggage? | | | A2
+= phrase | L | ask if a bag may go on board | You ask if your bag is small enough for the cabin. | کیا میں یہ اپنے ساتھ جہاز میں لے جا سکتا ہوں؟ | "Can I take this as hand luggage?" "It's a bit big; you'll have to check it in."
+i A question to ask at check-in, not at the gate, where the answer costs more.
+c Is this small enough for the cabin?; Do I have to check this in?; How many bags can I take on?
+p take something AS hand luggage
+t "Can I hand carry this?" → "Can I take this as hand luggage?" or "Can I take this on board?"
+a You have a small case and a backpack. What would you ask the clerk?
+
+# Any liquids, laptops or tablets? | | | B1
+= phrase | L | security staff tell you what to take out | Staff ask if your bag has things that must go in the tray separately. | کوئی مائع چیز، لیپ ٹاپ یا ٹیبلٹ ہے؟ | "Any liquids, laptops or tablets?" "Just a laptop. Shall I take it out?"
+i A question that is really an instruction: if yes, take them out. Staff drop "Do you have" to save time; it is not rude.
+c Anything in your pockets?; Belt and shoes off, please.; Could you step this way?
+p Any + noun? (short for "Have you got any ...?")
+t Do not answer "Yes" and stand still. Say "Yes, a laptop" and take it out.
+a What would you take out of your bag if you heard this?
+
+# What's the purpose of your visit? | | | B1 | formal | neutral
+= phrase | L | officer asks why you came | The officer wants to know why you are entering the country. | آپ کے آنے کا مقصد کیا ہے؟ | "What's the purpose of your visit?" "I'm visiting my brother for two weeks."
+i Give one clear reason that matches your visa, plus how long. Long stories sound nervous, and "work" is a dangerous word if you hold a visitor visa.
+c How long are you staying?; Where will you be staying?; I'm here on holiday.; I'm here to study.
+p I'm here ON holiday / ON business / TO + verb
+t "For the purpose of tourism I have come" → "I'm on holiday". "I'm on a visit visa" does not answer the question.
+a Imagine you land in London. What is the purpose of your visit?
+
+# This is the final call for flight 204. | | | B1 | formal | neutral
+= phrase | L | last announcement before the gate closes | The last warning that passengers must go to the gate at once. | پرواز کے لیے آخری اعلان | "This is the final call for flight 204 to Karachi. Please go immediately to Gate 9."
+i It means run. If they read out your name, the whole plane is waiting for you, and your bags may be taken off.
+c the final call for passengers; Please proceed to Gate 9.; Now boarding at Gate 9.
+p the final call FOR + flight/passengers
+t In announcements "proceed to" just means "go to". You need not use it yourself.
+a What would you do if you heard the final call while you were still in the shop?
+s last call = the same warning in America, and also the last chance to buy a drink in a bar
+
+# Has the gate changed? | | | A2
+= phrase | L | check the departure gate | You ask whether your plane now leaves from another gate. | کیا گیٹ بدل گیا ہے؟ | "Excuse me, has the gate changed?" "Yes, it's 22 now, down the escalator."
+i Strangers happily answer this, and it is a natural way to start talking to someone waiting beside you.
+c Is this the gate for Lahore?; Do you know why we're delayed?; Have they started boarding?
+p Has + noun + changed?
+t "Is the gate changed?" → "Has the gate changed?" Use the present perfect for recent news.
+a You see no staff at your gate. What would you ask the person beside you?
+
+# My suitcase hasn't turned up. | | | B1
+= phrase | L | report a missing bag | You tell staff that your bag did not come out on the belt. | میرا سوٹ کیس نہیں آیا | "My suitcase hasn't turned up." "Can I see your baggage tag? I'll trace it for you."
+i Calm and factual, so staff want to help. Report it before you leave the hall and keep the reference number; you can ask for money for basic things you need.
+c My bag's missing.; My case is damaged.; Can you trace it?; Here's my baggage tag.
+p hasn't turned up = has not appeared yet
+t "My luggage has not reached" → "My bag hasn't arrived" or "hasn't turned up". "Reach" needs an object in English.
+a Your bag is missing. Describe it to the airline: colour, size, anything special.
+
+# Someone's picking me up. | | | A2
+= phrase | L | say that a person is collecting you | You tell a driver or friend that you already have a lift. | کوئی مجھے لینے آ رہا ہے | "Taxi, sir?" "No thanks, someone's picking me up."
+i The easiest polite way to stop taxi touts: smile, keep walking, do not explain more.
+c My cousin's meeting me.; Can you pick me up at eight?; I'll get a taxi, thanks.
+p pick somebody up FROM + place
+t "My brother is coming to receive me" → "My brother's picking me up". "Receive" sounds like an official ceremony.
+a Who picks you up when you travel, and where do you meet?

@@ -19,7 +19,7 @@ REGISTERS = {"neutral", "formal", "informal", "slang", "vulgar", "offensive", "l
 TONES = {"positive", "negative", "neutral", "mixed"}
 ACCENTS = {"en-GB", "en-US", "en-AU", "en-IN", "en-IE", "en-scotland", "en-ZA", "en-NZ", "en-CA", "mixed"}
 STATUS = {"current", "fading", "classic", "dated"}
-DECK_PREFIX = {"phrasal": "ph-", "idioms": "id-", "slang": "sl-", "abbr": "ab-", "notorious": "no-", "ielts": "ie-"}
+DECK_PREFIX = {"phrasal": "ph-", "idioms": "id-", "slang": "sl-", "abbr": "ab-", "notorious": "no-", "ielts": "ie-", "life": "lf-"}
 BLOCKS = ["review", "vocab", "grammar", "listening", "scene", "speaking", "reading", "writing"]
 
 
@@ -135,6 +135,8 @@ def source(c, item, licences=None):
 
 
 def word(c, w, deck):
+    if deck.startswith("life-"):  # one deck per daily-life topic
+        deck = "life"
     c.text(w, "word", "implied")
     c.text(w, "ipa", "say", "hook", "ask", optional=deck in DECK_PREFIX)
     for name in ("pattern", "trap", "link"):  # may be empty when there is nothing useful to say
@@ -346,7 +348,7 @@ def check_day(c, d, path):
 
     words = {i["id"] for p in (ROOT / "data" / "words").glob("*.json") for i in json.loads(p.read_text(encoding="utf-8"))}
     for b in blocks:
-        for i in (b.get("words") or []) + (b.get("expr") or []):
+        for i in (b.get("words") or []) + (b.get("expr") or []) + (b.get("life") or []):
             if i not in words:
                 c.bad(f"word {i!r} is in no deck")
         for key, file in (("unit", "grammar.json"), ("scene", "scenes.json"), ("pron", "pron.json"), ("social", "social.json"),

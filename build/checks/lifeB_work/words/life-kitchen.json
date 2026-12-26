@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "lf-kitchen-saucepan",
+  "word": "saucepan",
+  "ipa": "/ˈsɔːs.pən/",
+  "say": "SAWSS-pun",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "deep pan with a handle",
+    "def": "A deep round metal pan with a long handle and usually a lid.",
+    "ur": "ساس پین، دستے والی پتیلی",
+    "ex": "Heat the milk in a small saucepan.",
+    "photo": "steel saucepan with a long handle on a gas burner"
+   }
+  ],
+  "implied": "The normal pan in a British kitchen for boiling and sauces, not only for sauce.",
+  "colls": [
+   "a large saucepan",
+   "a small saucepan",
+   "a heavy saucepan",
+   "a saucepan lid",
+   "a saucepan of water"
+  ],
+  "pattern": "a saucepan; a saucepan OF water = full of it",
+  "trap": "The end is weak: \"SAWSS-pun\", not \"sauce-PAAN\". \"Pateeli\" is a \"pan\" or \"cooking pot\".",
+  "ask": "Which pan do you use most at home, and what for?",
+  "syn": [
+   {
+    "w": "pot",
+    "diff": "deeper, with two small handles"
+   },
+   {
+    "w": "frying pan",
+    "diff": "flat and shallow"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-frying-pan",
+  "word": "frying pan",
+  "ipa": "/ˈfraɪ.ɪŋ ˌpæn/",
+  "say": "FRY-ing pan",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat pan for frying",
+    "def": "A flat, shallow pan with a long handle, used for frying.",
+    "ur": "فرائی پین، توا نما کڑاہی",
+    "ex": "Don't use a metal spoon on that frying pan.",
+    "photo": "black frying pan with two eggs frying on a stove"
+   }
+  ],
+  "implied": "\"Out of the frying pan into the fire\" means going from a bad situation to a worse one.",
+  "colls": [
+   "a non-stick frying pan",
+   "a heavy frying pan",
+   "a hot frying pan",
+   "heat a frying pan"
+  ],
+  "pattern": "a frying pan; IN a frying pan",
+  "trap": "\"Fry pan\" is Pakistani and Australian English → \"frying pan\" (UK), \"skillet\" or \"frying pan\" (US). A tawa is \"a flat griddle pan\".",
+  "ask": "What could you cook with only one frying pan?",
+  "syn": [
+   {
+    "w": "skillet",
+    "diff": "American, often heavy iron"
+   },
+   {
+    "w": "wok",
+    "diff": "round, deep, for stir-frying, close to a karahi"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-pressure-cooker",
+  "word": "pressure cooker",
+  "ipa": "/ˈpreʃ.ə ˌkʊk.ər/",
+  "say": "PRESH-er kuuk-er",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "closed fast-cooking pot",
+    "def": "A strong closed pot that cooks food fast with steam under pressure.",
+    "ur": "پریشر ککر",
+    "ex": "The chickpeas take only twenty minutes in the pressure cooker.",
+    "photo": "steel pressure cooker releasing steam from its valve on a stove"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "very stressful situation",
+    "def": "A place or situation full of stress.",
+    "ur": "شدید دباؤ والی جگہ",
+    "ex": "A restaurant kitchen on Saturday night is a pressure cooker."
+   }
+  ],
+  "implied": "Many British people are afraid of them and imagine explosions, so expect a surprised face.",
+  "colls": [
+   "use a pressure cooker",
+   "an electric pressure cooker",
+   "a pressure cooker whistle",
+   "open the pressure cooker"
+  ],
+  "pattern": "IN a pressure cooker",
+  "trap": "\"Cooker\" alone in Britain means the whole stove with the oven. \"Put it in the cooker\" → \"in the pressure cooker\".",
+  "ask": "Is a pressure cooker safe? Explain how to use one.",
+  "link": "The kitchen was a pressure cooker, and the real pressure cooker was whistling too."
+ },
+ {
+  "id": "lf-kitchen-lid",
+  "word": "lid",
+  "ipa": "/lɪd/",
+  "say": "LID",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cover of a pot or jar",
+    "def": "A cover for a pot, box or jar that you can take off.",
+    "ur": "ڈھکن",
+    "ex": "Put the lid on and leave it for ten minutes.",
+    "photo": "hand lifting a glass lid from a steaming cooking pot"
+   }
+  ],
+  "implied": "Neighbours and flatmates argue about lids: a recipe says \"with the lid on\" when steam must stay inside.",
+  "colls": [
+   "put the lid on",
+   "take the lid off",
+   "with the lid on",
+   "a tight lid",
+   "a jar with a lid"
+  ],
+  "pattern": "put the lid ON; take the lid OFF",
+  "trap": "\"Cover of the pot\" → \"lid\". And \"cap\" is for bottles, \"lid\" for pots, jars and boxes.",
+  "ask": "Which jars are hardest to open? What is your trick?",
+  "syn": [
+   {
+    "w": "cap",
+    "diff": "small, for bottles and pens"
+   },
+   {
+    "w": "cover",
+    "diff": "general, may be cloth"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-handle",
+  "word": "handle",
+  "ipa": "/ˈhæn.dəl/",
+  "say": "HAN-dul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "part you hold",
+    "def": "The part of a pan, knife, cup or door that you hold.",
+    "ur": "دستہ، ہینڈل",
+    "ex": "Careful, the handle's hot. Use a cloth.",
+    "photo": "hand holding the wooden handle of a heavy iron pan"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "deal with",
+    "def": "To deal with a problem, person or job.",
+    "ur": "سنبھالنا، نمٹنا",
+    "ex": "She can handle six pans at once without stress.",
+    "photo": "calm chef managing several pans on a large busy stove"
+   }
+  ],
+  "implied": "\"I can handle it\" sounds confident, and may mean \"I don't need your help\".",
+  "colls": [
+   "a pan handle",
+   "a wooden handle",
+   "hold it by the handle",
+   "handle with care",
+   "handle hot food"
+  ],
+  "pattern": "hold something BY the handle; handle something/somebody",
+  "trap": "\"Steering\" is Pakistani English for a car's wheel, and \"handle\" for a bike's \"handlebars\".",
+  "ask": "Which kitchen job can you not handle?",
+  "link": "Hold the pan by its handle; I'll handle the rest."
+ },
+ {
+  "id": "lf-kitchen-chopping-board",
+  "word": "chopping board",
+  "ipa": "/ˈtʃɒp.ɪŋ ˌbɔːd/",
+  "say": "CHOP-ing bord",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat board for cutting",
+    "def": "A flat piece of wood or plastic that you cut food on.",
+    "ur": "کٹنگ بورڈ، کاٹنے کا تختہ",
+    "ex": "Use a separate chopping board for raw chicken.",
+    "photo": "wooden chopping board with sliced tomatoes and a sharp knife"
+   }
+  ],
+  "implied": "Good cooks keep different boards for meat and vegetables; using one for both looks careless about hygiene.",
+  "colls": [
+   "a wooden chopping board",
+   "a plastic chopping board",
+   "a clean chopping board",
+   "wipe the chopping board"
+  ],
+  "pattern": "ON a chopping board",
+  "trap": "\"Cutting board\" is the American term. Say \"bord\", with a b that vibrates: not \"chopping port\".",
+  "ask": "Do you cut vegetables on a board or in your hand?",
+  "syn": [
+   {
+    "w": "cutting board",
+    "diff": "American name"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-blunt",
+  "word": "blunt",
+  "ipa": "/blʌnt/",
+  "say": "BLUNT",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "not sharp",
+    "def": "About a knife: not sharp enough to cut well.",
+    "ur": "کند",
+    "ex": "This knife's so blunt it won't even cut a tomato.",
+    "photo": "dull old kitchen knife squashing a red tomato on a board"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "too direct",
+    "def": "Saying what you think directly, without trying to be polite.",
+    "ur": "منہ پھٹ، دو ٹوک",
+    "ex": "To be blunt, the soup tastes like water.",
+    "photo": "woman speaking frankly while a man looks shocked over soup"
+   }
+  ],
+  "implied": "About a person, \"blunt\" is half praise (honest) and half criticism (not kind). \"To be blunt\" warns that something hard is coming.",
+  "colls": [
+   "a blunt knife",
+   "go blunt",
+   "a blunt question",
+   "to be blunt",
+   "brutally blunt"
+  ],
+  "pattern": "go blunt; be blunt WITH somebody ABOUT something",
+  "trap": "\"The knife has no edge / is not cutting\" → \"The knife is blunt.\"",
+  "ask": "Is it better to be blunt or polite about bad food?",
+  "opp": [
+   "sharp",
+   "tactful"
+  ],
+  "syn": [
+   {
+    "w": "dull",
+    "diff": "American for a knife that does not cut"
+   },
+   {
+    "w": "direct",
+    "diff": "a kinder word for people"
+   }
+  ],
+  "link": "He was blunt about my blunt knives."
+ },
+ {
+  "id": "lf-kitchen-peeler",
+  "word": "peeler",
+  "ipa": "/ˈpiː.lər/",
+  "say": "PEE-ler",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tool for removing skin",
+    "def": "A small tool with a blade for taking the skin off vegetables and fruit.",
+    "ur": "چھیلنے والا، پیلر",
+    "ex": "Where's the peeler? I've got a kilo of potatoes to do.",
+    "photo": "metal vegetable peeler removing thin strips from an orange carrot"
+   }
+  ],
+  "implied": "A cheap everyday tool; using a knife instead looks skilled or old-fashioned.",
+  "colls": [
+   "a potato peeler",
+   "a vegetable peeler",
+   "a sharp peeler",
+   "use a peeler"
+  ],
+  "pattern": "a peeler; WITH a peeler",
+  "trap": "\"Cutter\" in Pakistani kitchens can mean anything → \"peeler\" for skin, \"grater\" for thin bits.",
+  "ask": "Which kitchen tool do you lose most often?"
+ },
+ {
+  "id": "lf-kitchen-grater",
+  "word": "grater",
+  "ipa": "/ˈɡreɪ.tər/",
+  "say": "GRAY-ter",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "rough tool for grating",
+    "def": "A metal tool with small sharp holes for rubbing cheese or vegetables into thin bits.",
+    "ur": "کدوکش",
+    "ex": "Mind your fingers on that grater.",
+    "photo": "metal box grater with a pile of grated carrot beneath it"
+   }
+  ],
+  "implied": "Its danger is a family joke: everybody has grated a knuckle once.",
+  "colls": [
+   "a cheese grater",
+   "a box grater",
+   "a fine grater",
+   "wash the grater"
+  ],
+  "pattern": "a grater; grate something ON a grater",
+  "trap": "It sounds the same as \"greater\", so say \"cheese grater\" to be clear.",
+  "ask": "Have you ever cut yourself in the kitchen? What happened?"
+ },
+ {
+  "id": "lf-kitchen-sieve",
+  "word": "sieve",
+  "ipa": "/sɪv/",
+  "say": "SIV",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "net tool for flour or liquid",
+    "def": "A round tool with a fine wire net that separates big bits from small ones.",
+    "ur": "چھلنی",
+    "ex": "Put the flour through a sieve to get rid of the lumps.",
+    "photo": "white flour falling through a fine metal sieve into bowl"
+   }
+  ],
+  "implied": "\"A memory like a sieve\" means you forget everything; people say it about themselves with a smile.",
+  "colls": [
+   "a fine sieve",
+   "a flour sieve",
+   "through a sieve",
+   "a memory like a sieve"
+  ],
+  "pattern": "put something THROUGH a sieve; sieve something (verb)",
+  "trap": "It rhymes with \"give\", not \"leave\": \"SIV\", not \"SEEV\". The tea one is \"a tea strainer\".",
+  "ask": "Do you have a memory like a sieve? Give an example.",
+  "syn": [
+   {
+    "w": "colander",
+    "diff": "a bowl with big holes for pasta and vegetables"
+   },
+   {
+    "w": "strainer",
+    "diff": "small, for tea"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-colander",
+  "word": "colander",
+  "ipa": "/ˈkʌl.ən.dər/",
+  "say": "KUL-un-der",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "bowl with holes",
+    "def": "A bowl with many holes, used to wash vegetables or drain pasta.",
+    "ur": "سوراخوں والا برتن، چھاننا",
+    "ex": "Tip the pasta into the colander in the sink.",
+    "photo": "metal colander full of wet washed vegetables in a sink"
+   }
+  ],
+  "implied": "A word even some native speakers hesitate over; \"the thing with holes\" is a normal substitute.",
+  "colls": [
+   "drain in a colander",
+   "a metal colander",
+   "a large colander",
+   "rinse in a colander"
+  ],
+  "pattern": "IN a colander",
+  "trap": "Do not confuse with \"calendar\" (dates): \"KUL-un-der\" against \"KAL-in-der\".",
+  "ask": "Describe a kitchen tool without its name, and let someone guess."
+ },
+ {
+  "id": "lf-kitchen-rolling-pin",
+  "word": "rolling pin",
+  "ipa": "/ˈrəʊ.lɪŋ ˌpɪn/",
+  "say": "ROH-ling pin",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "stick for flattening dough",
+    "def": "A long round wooden tool for rolling dough flat.",
+    "ur": "بیلن",
+    "ex": "Dust the rolling pin with flour so it doesn't stick.",
+    "photo": "wooden rolling pin on flattened dough with scattered white flour"
+   }
+  ],
+  "implied": "In old British cartoons, an angry wife waits at the door with a rolling pin, just as in South Asian comedy.",
+  "colls": [
+   "a wooden rolling pin",
+   "flour the rolling pin",
+   "use a rolling pin",
+   "roll with a rolling pin"
+  ],
+  "pattern": "WITH a rolling pin",
+  "trap": "\"Roller\" → \"rolling pin\". A roller is for paint or hair.",
+  "ask": "Is a perfectly round roti important? Defend your view."
+ },
+ {
+  "id": "lf-kitchen-ladle",
+  "word": "ladle",
+  "ipa": "/ˈleɪ.dəl/",
+  "say": "LAY-dul",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "deep serving spoon",
+    "def": "A large, deep spoon with a long handle for soup or daal.",
+    "ur": "کرچھی، ڈوئی",
+    "ex": "Give everyone two ladles of soup.",
+    "photo": "metal ladle lifting hot lentil soup from a large pot"
+   }
+  ],
+  "implied": "A quiet, homely word, connected with soup and feeding many people.",
+  "colls": [
+   "a soup ladle",
+   "a metal ladle",
+   "a ladle of daal",
+   "ladle out the soup"
+  ],
+  "pattern": "a ladle OF soup; ladle something INTO bowls (verb)",
+  "trap": "Not \"a big spoon\" when you need the deep one. \"LAY-dul\", not \"LAD-ul\".",
+  "ask": "Describe how food is served at a big family dinner.",
+  "syn": [
+   {
+    "w": "serving spoon",
+    "diff": "large but shallow, for rice"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-spatula",
+  "word": "spatula",
+  "ipa": "/ˈspætʃ.ə.lə/",
+  "say": "SPACH-uh-luh",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat turning or mixing tool",
+    "def": "A tool with a wide flat end, for turning food or scraping a bowl.",
+    "ur": "چپٹا چمچ، پلٹا",
+    "ex": "Flip the omelette with a spatula.",
+    "photo": "spatula flipping a yellow omelette in a non-stick frying pan"
+   }
+  ],
+  "implied": "In Britain it is often the soft rubber one for cake mix; the metal one for turning eggs is called \"a fish slice\".",
+  "colls": [
+   "a rubber spatula",
+   "a wooden spatula",
+   "flip with a spatula",
+   "a plastic spatula"
+  ],
+  "pattern": "WITH a spatula",
+  "trap": "Stress the first part: \"SPACH-uh-luh\", not \"spa-TOO-la\".",
+  "ask": "How do you flip an omelette without breaking it?",
+  "syn": [
+   {
+    "w": "turner",
+    "diff": "plain American name for the flipping kind"
+   },
+   {
+    "w": "fish slice",
+    "diff": "British name for the same"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-tongs",
+  "word": "tongs",
+  "ipa": "/tɒŋz/",
+  "say": "TONGZ",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tool for gripping food",
+    "def": "A tool with two long arms that you press together to pick up hot food.",
+    "ur": "چمٹا",
+    "ex": "Turn the kebabs with tongs, not with your fingers.",
+    "photo": "metal tongs turning grilled chicken pieces over glowing hot charcoal"
+   }
+  ],
+  "implied": "A barbecue sign of authority: the person holding the tongs is in charge.",
+  "colls": [
+   "a pair of tongs",
+   "kitchen tongs",
+   "barbecue tongs",
+   "use tongs",
+   "metal tongs"
+  ],
+  "pattern": "always plural: these tongs ARE; a pair of tongs",
+  "trap": "\"A tong\" → \"tongs\" or \"a pair of tongs\", like scissors and trousers.",
+  "ask": "What do you use to turn chapatis on the fire?"
+ },
+ {
+  "id": "lf-kitchen-measuring-jug",
+  "word": "measuring jug",
+  "ipa": "/ˈmeʒ.ər.ɪŋ ˌdʒʌɡ/",
+  "say": "MEZH-er-ing jug",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "jug with marks",
+    "def": "A jug with lines on the side that show how much liquid is in it.",
+    "ur": "ناپنے والا جگ",
+    "ex": "Fill the measuring jug up to the 500 line.",
+    "photo": "clear measuring jug with milk filled to a marked line"
+   }
+  ],
+  "implied": "British recipes measure liquid in millilitres and solids in grams; American ones use cups.",
+  "colls": [
+   "a plastic measuring jug",
+   "a glass measuring jug",
+   "a measuring cup",
+   "fill the measuring jug"
+  ],
+  "pattern": "a measuring jug; IN a measuring jug",
+  "trap": "An American \"cup\" is a fixed measure (about 240 ml), not any teacup.",
+  "ask": "Do you measure when you cook, or do you just guess?",
+  "syn": [
+   {
+    "w": "measuring cup",
+    "diff": "the American tool"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-scales",
+  "word": "scales",
+  "ipa": "/skeɪlz/",
+  "say": "SKAYLZ",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine for weighing",
+    "def": "A machine that shows how heavy something is.",
+    "ur": "ترازو، وزن کرنے کی مشین",
+    "ex": "Put the bowl on the scales and add 200 grams of flour.",
+    "photo": "digital kitchen scales weighing a bowl of white flour"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small plates on fish skin",
+    "def": "The small, flat, hard pieces that cover the skin of a fish.",
+    "ur": "مچھلی کے چھلکے",
+    "ex": "Scrape the scales off before you cook the fish.",
+    "photo": "knife scraping shiny silver scales off a whole fresh fish"
+   }
+  ],
+  "implied": "Bathroom scales make people nervous: \"I'm scared to get on the scales\" is a joke after holidays.",
+  "colls": [
+   "kitchen scales",
+   "bathroom scales",
+   "digital scales",
+   "a set of scales",
+   "fish scales"
+  ],
+  "pattern": "plural in the UK: the scales ARE; US: a scale",
+  "trap": "\"Weight machine\" → \"scales\". \"Check my weight\" → \"weigh myself\".",
+  "ask": "How often do you weigh yourself?",
+  "link": "The fishmonger scraped off the scales and put the fish on the scales."
+ },
+ {
+  "id": "lf-kitchen-tin-opener",
+  "word": "tin opener",
+  "ipa": "/ˈtɪn ˌəʊ.pən.ər/",
+  "say": "TIN oh-pun-er",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "tool for opening tins",
+    "def": "A tool for cutting the top off a metal tin of food.",
+    "ur": "ٹین کھولنے والا، ٹن کٹر",
+    "ex": "I've got the beans but I can't find the tin opener.",
+    "photo": "hand turning a tin opener on a metal can"
+   }
+  ],
+  "implied": "The thing nobody packs for a picnic or a new flat, so it is a famous lost item.",
+  "colls": [
+   "an electric tin opener",
+   "use a tin opener",
+   "find the tin opener",
+   "a bottle opener"
+  ],
+  "pattern": "a tin opener",
+  "trap": "\"Tin cutter\" → \"tin opener\" (UK) or \"can opener\" (US). For bottles: \"bottle opener\"; for corks: \"corkscrew\".",
+  "ask": "What five things does a new kitchen need first?",
+  "syn": [
+   {
+    "w": "can opener",
+    "diff": "the American word"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-kettle",
+  "word": "kettle",
+  "ipa": "/ˈket.əl/",
+  "say": "KET-ul",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pot for boiling water",
+    "def": "A container with a lid and handle for boiling water, usually electric.",
+    "ur": "کیتلی",
+    "ex": "Put the kettle on, I'm dying for a cup of tea.",
+    "photo": "electric kettle steaming on a kitchen worktop beside two mugs"
+   }
+  ],
+  "implied": "\"I'll put the kettle on\" is a British offer of tea and comfort, after bad news as much as after a long walk.",
+  "colls": [
+   "put the kettle on",
+   "boil the kettle",
+   "an electric kettle",
+   "the kettle's boiled",
+   "fill the kettle"
+  ],
+  "pattern": "put the kettle ON",
+  "trap": "\"Boil the kettle\" is correct, although it is the water that boils. A kettle boils water; a \"teapot\" holds the tea.",
+  "ask": "What do you do when a friend arrives upset?"
+ },
+ {
+  "id": "lf-kitchen-hob",
+  "word": "hob",
+  "ipa": "/hɒb/",
+  "say": "HOB",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "top part of a cooker",
+    "def": "The flat top of a cooker, with gas or electric rings, where you put pans.",
+    "ur": "چولہا",
+    "ex": "Leave the soup on the hob to keep warm.",
+    "photo": "gas hob with four burners and one blue flame lit"
+   }
+  ],
+  "implied": "A purely British word. Flats are advertised with \"a gas hob\" or \"an induction hob\".",
+  "colls": [
+   "a gas hob",
+   "an electric hob",
+   "on the hob",
+   "turn off the hob",
+   "clean the hob"
+  ],
+  "pattern": "ON the hob",
+  "trap": "\"On the gas\" is fine informally; \"stove\" is understood everywhere. \"Choolha\" is not \"oven\": the oven is the closed box.",
+  "ask": "Is cooking on gas better than on electricity?",
+  "syn": [
+   {
+    "w": "stove",
+    "diff": "American, and general"
+   },
+   {
+    "w": "burner",
+    "diff": "one single ring or flame"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-oven",
+  "word": "oven",
+  "ipa": "/ˈʌv.ən/",
+  "say": "UV-un",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "closed box for baking",
+    "def": "The closed, hot box where you bake or roast food.",
+    "ur": "اوون، تنور",
+    "ex": "Is the oven on? It feels cold.",
+    "photo": "glowing open oven with a tray of golden bread inside"
+   }
+  ],
+  "implied": "\"It's like an oven in here\" means a room is far too hot.",
+  "colls": [
+   "preheat the oven",
+   "a hot oven",
+   "in the oven",
+   "oven-baked",
+   "straight from the oven"
+  ],
+  "pattern": "IN the oven; OUT OF the oven",
+  "trap": "The first sound is as in \"love\": \"UV-un\", not \"OH-ven\". The tandoor is \"a clay oven\".",
+  "ask": "Do many homes in your country have an oven? What do people use instead?",
+  "syn": [
+   {
+    "w": "cooker",
+    "diff": "British for hob and oven together"
+   },
+   {
+    "w": "stove",
+    "diff": "the top part or the whole thing"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-microwave",
+  "word": "microwave",
+  "ipa": "/ˈmaɪ.krə.weɪv/",
+  "say": "MY-kruh-wayv",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine that heats fast",
+    "def": "An electric box that heats food very quickly.",
+    "ur": "مائیکروویو",
+    "ex": "Your dinner's in the microwave; give it two minutes.",
+    "photo": "plate of rice turning inside a lit open microwave oven"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "heat in a microwave",
+    "def": "To heat or cook food in a microwave.",
+    "ur": "مائیکروویو میں گرم کرنا",
+    "ex": "You can microwave the rice, but cover it first.",
+    "photo": "hand pressing buttons to heat food in a white microwave"
+   }
+  ],
+  "implied": "Linked with quick, lazy meals; \"microwave dinner\" suggests eating alone without much effort.",
+  "colls": [
+   "put it in the microwave",
+   "microwave for two minutes",
+   "a microwave meal",
+   "microwave-safe",
+   "pop it in the microwave"
+  ],
+  "pattern": "IN the microwave; microwave something",
+  "trap": "\"Heat it in the oven\" means the big oven in English, so say \"microwave\" for the small one.",
+  "ask": "What food should never go in a microwave?",
+  "link": "The microwave is broken, so you can't microwave the soup."
+ },
+ {
+  "id": "lf-kitchen-fridge",
+  "word": "fridge",
+  "ipa": "/frɪdʒ/",
+  "say": "FRIJ",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cold box for food",
+    "def": "An electric cupboard that keeps food cold.",
+    "ur": "فریج",
+    "ex": "Put the leftovers in the fridge before you go to bed.",
+    "photo": "open fridge full of vegetables, milk, eggs and covered bowls"
+   }
+  ],
+  "implied": "In a shared flat, taking food from someone's shelf in the fridge is a real offence. \"Help yourself to anything in the fridge\" shows trust.",
+  "colls": [
+   "in the fridge",
+   "the fridge door",
+   "keep in the fridge",
+   "a fridge magnet",
+   "a full fridge"
+  ],
+  "pattern": "IN the fridge",
+  "trap": "Spelled with d, \"fridge\", although \"refrigerator\" has none. The very cold part is \"the freezer\", not \"the deep freezer/chiller\".",
+  "ask": "What is always in your fridge?",
+  "syn": [
+   {
+    "w": "refrigerator",
+    "diff": "the long, formal form"
+   },
+   {
+    "w": "freezer",
+    "diff": "where food becomes hard as ice"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-sink",
+  "word": "sink",
+  "ipa": "/sɪŋk/",
+  "say": "SINK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "basin for washing up",
+    "def": "The large basin in a kitchen with taps, where you wash dishes.",
+    "ur": "سنک، برتن دھونے کی جگہ",
+    "ex": "Just leave your plate in the sink.",
+    "photo": "kitchen sink with a pile of dirty plates and running tap"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go down in water",
+    "def": "To go down below the surface of water.",
+    "ur": "ڈوبنا",
+    "ex": "If the egg sinks, it's fresh.",
+    "photo": "egg lying at the bottom of a clear glass of water"
+   }
+  ],
+  "implied": "\"Everything but the kitchen sink\" means far too many things: \"She packed everything but the kitchen sink.\"",
+  "colls": [
+   "the kitchen sink",
+   "a blocked sink",
+   "leave it in the sink",
+   "sink to the bottom",
+   "dishes in the sink"
+  ],
+  "pattern": "IN the sink; sink, sank, sunk",
+  "trap": "\"Basin\" is for the bathroom; \"sink\" for the kitchen. End with \"nk\", not \"zinc\".",
+  "ask": "Who washes what is in the sink at your home?",
+  "opp": [
+   "float"
+  ],
+  "link": "The spoon sank to the bottom of the full sink."
+ },
+ {
+  "id": "lf-kitchen-worktop",
+  "word": "worktop",
+  "ipa": "/ˈwɜːk.tɒp/",
+  "say": "WURK-top",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "flat kitchen surface",
+    "def": "The flat surface in a kitchen where you prepare food.",
+    "ur": "کچن کا کاؤنٹر، سلیب",
+    "ex": "Wipe the worktop down when you've finished.",
+    "photo": "clean stone kitchen worktop with a bowl of lemons on it"
+   }
+  ],
+  "implied": "British word; clean worktops are the first sign of a good flatmate.",
+  "colls": [
+   "wipe the worktop",
+   "a granite worktop",
+   "on the worktop",
+   "a clean worktop",
+   "clear the worktop"
+  ],
+  "pattern": "ON the worktop",
+  "trap": "\"Slab\" and \"shelf\" (Pakistani \"shelf\" for the counter) → \"worktop\" (UK), \"counter\" (US). A shelf is on the wall.",
+  "ask": "What stands on your kitchen worktop all the time?",
+  "syn": [
+   {
+    "w": "counter",
+    "diff": "American and also widely used in Britain"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-drawer",
+  "word": "drawer",
+  "ipa": "/drɔːr/",
+  "say": "DROR",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "sliding box in furniture",
+    "def": "A box in a cupboard or table that you pull out to open.",
+    "ur": "دراز",
+    "ex": "The knives and forks are in the top drawer.",
+    "photo": "open kitchen drawer with neatly arranged forks, knives and spoons"
+   }
+  ],
+  "implied": "Every home has a \"messy drawer\" for batteries, string and old keys.",
+  "colls": [
+   "the top drawer",
+   "open the drawer",
+   "the cutlery drawer",
+   "a drawer full of",
+   "close the drawer"
+  ],
+  "pattern": "IN the drawer; the top/bottom drawer",
+  "trap": "One beat in Britain: \"DROR\", not \"DRAA-wer\". \"Drawers\" is also an old word for underwear.",
+  "ask": "What would I find in your kitchen drawers?",
+  "syn": [
+   {
+    "w": "cupboard",
+    "diff": "with doors, say \"KUB-erd\""
+   },
+   {
+    "w": "shelf",
+    "diff": "open and flat"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-tap",
+  "word": "tap",
+  "ipa": "/tæp/",
+  "say": "TAP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thing water comes from",
+    "def": "The thing you turn to let water run or to stop it.",
+    "ur": "نل، ٹونٹی",
+    "ex": "Don't leave the tap running.",
+    "photo": "shiny kitchen tap with clear water flowing into the sink"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hit lightly",
+    "def": "To touch or hit something lightly and quickly.",
+    "ur": "ہلکا سا تھپتھپانا",
+    "ex": "Tap the egg on the side of the bowl to crack it.",
+    "photo": "egg being tapped on the rim of a glass bowl"
+   }
+  ],
+  "implied": "Leaving a tap running looks wasteful, and people will say so.",
+  "colls": [
+   "turn on the tap",
+   "turn off the tap",
+   "a dripping tap",
+   "the cold tap",
+   "tap water"
+  ],
+  "pattern": "turn the tap ON/OFF",
+  "trap": "\"Open the tap\" and \"close the tap\" → \"turn on the tap\" and \"turn off the tap\". US: \"faucet\".",
+  "ask": "How do you save water in the kitchen?",
+  "syn": [
+   {
+    "w": "faucet",
+    "diff": "American word"
+   }
+  ],
+  "link": "Tap the pipe gently if the tap stops working."
+ },
+ {
+  "id": "lf-kitchen-dishwasher",
+  "word": "dishwasher",
+  "ipa": "/ˈdɪʃˌwɒʃ.ər/",
+  "say": "DISH-wosh-er",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine for washing dishes",
+    "def": "A machine that washes plates, glasses and pans.",
+    "ur": "برتن دھونے کی مشین",
+    "ex": "Whose turn is it to empty the dishwasher?",
+    "photo": "open dishwasher loaded with clean white plates and glasses"
+   }
+  ],
+  "implied": "Couples famously disagree about the \"right\" way to load it.",
+  "colls": [
+   "load the dishwasher",
+   "empty the dishwasher",
+   "put the dishwasher on",
+   "dishwasher-safe",
+   "stack the dishwasher"
+  ],
+  "pattern": "IN the dishwasher; load/empty it",
+  "trap": "The person who washes dishes in a restaurant is \"a dishwasher\" (US) or \"a kitchen porter\" (UK).",
+  "ask": "Is a dishwasher a luxury or a need?"
+ },
+ {
+  "id": "lf-kitchen-blender",
+  "word": "blender",
+  "ipa": "/ˈblen.dər/",
+  "say": "BLEN-der",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "machine for mixing smooth",
+    "def": "An electric machine that turns food into a smooth liquid.",
+    "ur": "بلینڈر، گرائنڈر",
+    "ex": "Put the mango, yoghurt and ice in the blender.",
+    "photo": "blender jug full of bright mango drink on a worktop"
+   }
+  ],
+  "implied": "Noisy, so people apologise before switching it on early in the morning.",
+  "colls": [
+   "a hand blender",
+   "put it in the blender",
+   "a blender jug",
+   "blend until smooth"
+  ],
+  "pattern": "IN a blender; blend something (verb)",
+  "trap": "\"Juicer machine\" and \"grinder\" → \"blender\" for shakes, \"juicer\" for juice, \"grinder\" for dry spices or coffee.",
+  "ask": "What drink can you make in a blender? Give the steps.",
+  "syn": [
+   {
+    "w": "food processor",
+    "diff": "chops, grates and mixes solid food"
+   },
+   {
+    "w": "liquidiser",
+    "diff": "older British word"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-pestle-and-mortar",
+  "word": "pestle and mortar",
+  "ipa": "/ˌpes.əl ən ˈmɔː.tər/",
+  "say": "pess-ul un MOR-ter",
+  "level": "C1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "bowl and stick for crushing",
+    "def": "A small heavy bowl (mortar) and a thick stick (pestle) for crushing spices.",
+    "ur": "ہاون دستہ، کونڈی ڈنڈا",
+    "ex": "Crush the cardamom in a pestle and mortar.",
+    "photo": "stone pestle and mortar with crushed green herbs and garlic inside"
+   }
+  ],
+  "implied": "Suggests traditional, serious cooking; many Western homes own one mainly for decoration.",
+  "colls": [
+   "a stone pestle and mortar",
+   "use a pestle and mortar",
+   "crush with a pestle and mortar"
+  ],
+  "pattern": "IN / WITH a pestle and mortar; US: mortar and pestle",
+  "trap": "The t in \"pestle\" is silent, like \"castle\" and \"whistle\".",
+  "ask": "Do hand-ground spices taste better? Why?"
+ },
+ {
+  "id": "lf-kitchen-tea-towel",
+  "word": "tea towel",
+  "ipa": "/ˈtiː ˌtaʊəl/",
+  "say": "TEE towl",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "cloth for drying dishes",
+    "def": "A thin cloth for drying plates and glasses.",
+    "ur": "برتن پونچھنے کا کپڑا",
+    "ex": "You wash, I'll dry. Where's the tea towel?",
+    "photo": "striped tea towel hanging beside clean plates on a rack"
+   }
+  ],
+  "implied": "Taking the tea towel and drying up is the best quiet way for a guest to help.",
+  "colls": [
+   "a clean tea towel",
+   "dry with a tea towel",
+   "a damp tea towel",
+   "hang up the tea towel"
+  ],
+  "pattern": "WITH a tea towel",
+  "trap": "\"Duster\" and \"kitchen towel\" → \"tea towel\" for dishes. \"Kitchen towel\" or \"kitchen roll\" is the paper kind in Britain.",
+  "ask": "How do you usually help when you are a guest?",
+  "syn": [
+   {
+    "w": "dish towel",
+    "diff": "American name"
+   },
+   {
+    "w": "dishcloth",
+    "diff": "wet cloth for washing or wiping"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-cling-film",
+  "word": "cling film",
+  "ipa": "/ˈklɪŋ fɪlm/",
+  "say": "KLING film",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thin plastic wrap",
+    "def": "Very thin clear plastic that sticks to bowls and keeps food fresh.",
+    "ur": "پلاسٹک کی باریک جھلی، کلنگ فلم",
+    "ex": "Cover the salad with cling film and put it in the fridge.",
+    "photo": "bowl of salad covered tightly with clear cling film"
+   }
+  ],
+  "implied": "Many people now avoid it to use less plastic and choose a box with a lid.",
+  "colls": [
+   "wrap in cling film",
+   "cover with cling film",
+   "a roll of cling film",
+   "a sheet of cling film"
+  ],
+  "pattern": "uncountable: some cling film",
+  "trap": "\"Film\" is one beat: \"film\", not \"FIL-um\". Americans say \"plastic wrap\" or \"Saran wrap\".",
+  "ask": "How do you keep food fresh without plastic?",
+  "syn": [
+   {
+    "w": "foil",
+    "diff": "thin metal sheet, for hot food and ovens"
+   },
+   {
+    "w": "plastic wrap",
+    "diff": "American"
+   }
+  ]
+ },
+ {
+  "id": "lf-kitchen-where-do-you-keep-the-glasses",
+  "word": "Where do you keep the glasses?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking where things are",
+    "def": "You ask where something is stored in another person's kitchen.",
+    "ur": "گلاس کہاں رکھتے ہیں؟",
+    "ex": "I'll lay the table. Where do you keep the glasses?"
+   }
+  ],
+  "implied": "Better than opening cupboards yourself in a home you do not know well; it also shows that you want to help.",
+  "colls": [
+   "Where does this go?",
+   "Which cupboard are the plates in?",
+   "Is there a clean one?",
+   "in the cupboard above the sink"
+  ],
+  "pattern": "Where do you keep + plural noun?",
+  "trap": "\"Where you put the glasses?\" → \"Where do you keep the glasses?\"",
+  "ask": "Ask where five things are in a new kitchen."
+ },
+ {
+  "id": "lf-kitchen-where-does-this-go",
+  "word": "Where does this go?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "what is its place?",
+    "def": "You hold something and ask where to put it away.",
+    "ur": "یہ کہاں رکھنا ہے؟",
+    "ex": "I've dried the big pan. Where does this go?"
+   }
+  ],
+  "implied": "The typical line of a helpful guest. \"Go\" here means \"have its place\".",
+  "colls": [
+   "It goes in the top drawer.",
+   "Just leave it on the side.",
+   "It lives under the sink.",
+   "Put it anywhere."
+  ],
+  "pattern": "something GOES in/on/under + place",
+  "trap": "\"Where I keep this?\" → \"Where does this go?\"",
+  "ask": "Tell a helper where six things go in your kitchen."
+ },
+ {
+  "id": "lf-kitchen-mind-the-pans-hot",
+  "word": "Mind, the pan's hot.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "warning about heat",
+    "def": "You warn someone not to touch a hot thing.",
+    "ur": "دھیان سے، پین گرم ہے۔",
+    "ex": "Mind, the pan's hot. Use the oven glove."
+   }
+  ],
+  "implied": "\"Mind\" is a British warning word, as in \"Mind the gap\". It is caring, not bossy.",
+  "colls": [
+   "Mind your fingers.",
+   "Watch out, it's hot.",
+   "Careful with that knife.",
+   "Behind you!"
+  ],
+  "pattern": "Mind + noun; Mind (that) you don't...",
+  "trap": "\"Don't mind\" is something else: \"I don't mind\" = it is all right with me.",
+  "ask": "Warn a child about three dangers in the kitchen."
+ },
+ {
+  "id": "lf-kitchen-pass-me-the-big-knife-would-you",
+  "word": "Pass me the big knife, would you?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking someone to hand you something",
+    "def": "You ask someone close to you to give you a tool.",
+    "ur": "ذرا بڑی چھری پکڑانا۔",
+    "ex": "My hands are wet. Pass me the big knife, would you?"
+   }
+  ],
+  "implied": "\"Would you?\" at the end turns an order into a friendly request. Pass a knife with the handle first.",
+  "colls": [
+   "Pass me that bowl, please.",
+   "Can you hand me the salt?",
+   "Could you grab the milk?",
+   "Here you go."
+  ],
+  "pattern": "pass somebody something = pass something TO somebody",
+  "trap": "\"Give me knife\" is too hard → \"Pass me the knife, would you?\"",
+  "ask": "Ask for four things while you are cooking."
+ },
+ {
+  "id": "lf-kitchen-how-does-this-oven-work",
+  "word": "How does this oven work?",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "asking for instructions",
+    "def": "You ask someone to show you how to use a machine.",
+    "ur": "یہ اوون کیسے چلتا ہے؟",
+    "ex": "Sorry, how does this oven work? I can't get it to come on."
+   }
+  ],
+  "implied": "A wise question in a rented flat; nobody thinks you are foolish.",
+  "colls": [
+   "How do you turn it on?",
+   "Which button is it?",
+   "I can't get it to work.",
+   "Press and hold it."
+  ],
+  "pattern": "How does + noun + work?; get something TO work",
+  "trap": "\"How this oven works?\" → \"How does this oven work?\" \"On the oven\" (as a verb) → \"Turn the oven on.\"",
+  "ask": "Explain how your microwave or washing machine works."
+ },
+ {
+  "id": "lf-kitchen-the-dishwashers-not-working",
+  "word": "The dishwasher's not working.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "negative",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "reporting a fault",
+    "def": "You report that a machine is broken.",
+    "ur": "برتن دھونے والی مشین کام نہیں کر رہی۔",
+    "ex": "Hi, it's Flat 4. The dishwasher's not working and there's water on the floor."
+   }
+  ],
+  "implied": "Neutral and clear for a landlord or host. Add since when, and what happens.",
+  "colls": [
+   "It's broken.",
+   "It won't turn on.",
+   "It's making a funny noise.",
+   "It's leaking.",
+   "It keeps stopping."
+  ],
+  "pattern": "is not working; won't + verb (a machine \"refuses\")",
+  "trap": "\"It is out of order\" is for signs and public machines; \"It is not doing work\" → \"It's not working.\"",
+  "ask": "Report a broken fridge to a landlord."
+ },
+ {
+  "id": "lf-kitchen-you-wash-ill-dry",
+  "word": "You wash, I'll dry.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "sharing the dishes",
+    "def": "You suggest how two people will share the job of washing up.",
+    "ur": "تم دھوؤ، میں خشک کرتا / کرتی ہوں۔",
+    "ex": "Come on, it'll take five minutes. You wash, I'll dry."
+   }
+  ],
+  "implied": "Friendly teamwork: many good conversations happen at the sink. It also makes it hard to refuse.",
+  "colls": [
+   "I'll do the dishes.",
+   "It's your turn.",
+   "You cook, I'll wash up.",
+   "Leave it, I'll do it later."
+  ],
+  "pattern": "You + verb, I'll + verb",
+  "trap": "\"You will wash, I will dry\" sounds like an order for the future; use the short form.",
+  "ask": "Divide the jobs for a dinner between three friends."
+ },
+ {
+  "id": "lf-kitchen-can-this-go-in-the-microwave",
+  "word": "Can this go in the microwave?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "is it safe to heat?",
+    "def": "You ask whether a dish or box is safe to use in the microwave.",
+    "ur": "کیا یہ مائیکروویو میں رکھ سکتے ہیں؟",
+    "ex": "This bowl has a gold edge. Can this go in the microwave?"
+   }
+  ],
+  "implied": "A careful question about someone else's things; metal and thin plastic are the usual problems.",
+  "colls": [
+   "Is it microwave-safe?",
+   "Can this go in the dishwasher?",
+   "Is it oven-proof?",
+   "Not with the lid on."
+  ],
+  "pattern": "something can GO IN + machine",
+  "trap": "\"Can I give it in microwave?\" → \"Can this go in the microwave?\"",
+  "ask": "Say what must never go in a microwave, and why."
+ },
+ {
+  "id": "lf-kitchen-can-i-do-anything-to-help",
+  "word": "Can I do anything to help?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offering help to the cook",
+    "def": "You offer to help the person who is cooking.",
+    "ur": "کیا میں کوئی مدد کر سکتا / سکتی ہوں؟",
+    "ex": "It smells wonderful in here. Can I do anything to help?"
+   }
+  ],
+  "implied": "Expected from guests in Britain. \"No, you sit down\" may be only polite, so offer once more or carry some plates.",
+  "colls": [
+   "Do you need a hand?",
+   "Shall I lay the table?",
+   "Let me wash up.",
+   "No, it's all under control."
+  ],
+  "pattern": "Can I do anything TO + verb?",
+  "trap": "\"May I help you?\" is what shop staff say; to a host say \"Can I do anything to help?\"",
+  "ask": "Offer help to a host, then answer when they refuse."
+ },
+ {
+  "id": "lf-kitchen-ill-clean-up-as-i-go",
+  "word": "I'll clean up as I go.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tidying while cooking",
+    "def": "You say that you will wash and tidy during the cooking, not after it.",
+    "ur": "میں ساتھ ساتھ صفائی کرتا / کرتی جاؤں گا / گی۔",
+    "ex": "Don't worry about the mess in the sink. I'll clean up as I go."
+   }
+  ],
+  "implied": "Reassures flatmates or a host. People who \"clean as they go\" are seen as good to live with.",
+  "colls": [
+   "clean as you go",
+   "What a mess!",
+   "I'll tidy up after.",
+   "Leave it how you found it."
+  ],
+  "pattern": "verb + AS I GO = while I am doing the main job",
+  "trap": "\"I will clean side by side\" → \"I'll clean up as I go.\"",
+  "ask": "Are you a tidy cook or a messy one?"
+ }
+]

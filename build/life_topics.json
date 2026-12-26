@@ -1,0 +1,652 @@
+{
+ "A": [
+  [
+   "airport",
+   "At the airport"
+  ],
+  [
+   "plane",
+   "On the plane"
+  ],
+  [
+   "hotel",
+   "Hotels and places to stay"
+  ],
+  [
+   "trip-planning",
+   "Planning and booking a trip"
+  ],
+  [
+   "trains",
+   "Trains and stations"
+  ],
+  [
+   "bus-taxi",
+   "Buses, taxis and ride apps"
+  ],
+  [
+   "directions",
+   "Streets and directions"
+  ],
+  [
+   "car-outside",
+   "The car: outside and under the bonnet"
+  ],
+  [
+   "car-driving",
+   "The car: inside and driving"
+  ],
+  [
+   "car-trouble",
+   "Breakdowns and the garage"
+  ],
+  [
+   "road-traffic",
+   "Roads, traffic and rules"
+  ],
+  [
+   "other-vehicles",
+   "Bikes, motorbikes and other vehicles"
+  ]
+ ],
+ "B": [
+  [
+   "fruit-veg",
+   "Fruit and vegetables"
+  ],
+  [
+   "meat-fish-dairy",
+   "Meat, fish and dairy"
+  ],
+  [
+   "staples-spices",
+   "Bread, grains, spices and basics"
+  ],
+  [
+   "cooking",
+   "Cooking: verbs and methods"
+  ],
+  [
+   "kitchen",
+   "Kitchen tools and appliances"
+  ],
+  [
+   "restaurant",
+   "Eating out: ordering and paying"
+  ],
+  [
+   "cafe-fast-food",
+   "Cafés, takeaway and fast food"
+  ],
+  [
+   "taste-texture",
+   "Tastes, textures and describing food"
+  ],
+  [
+   "drinks",
+   "Drinks"
+  ],
+  [
+   "market",
+   "The market and bargaining"
+  ],
+  [
+   "supermarket",
+   "The supermarket and checkout"
+  ],
+  [
+   "mealtimes",
+   "Meals at home and the table"
+  ]
+ ],
+ "C": [
+  [
+   "rooms-furniture",
+   "Rooms and furniture"
+  ],
+  [
+   "housework",
+   "Housework and cleaning"
+  ],
+  [
+   "laundry",
+   "Laundry and looking after clothes"
+  ],
+  [
+   "bathroom",
+   "Bathroom and grooming"
+  ],
+  [
+   "sleep",
+   "Bedroom and sleep"
+  ],
+  [
+   "diy",
+   "Tools, repairs and DIY"
+  ],
+  [
+   "renting",
+   "Renting, moving and landlords"
+  ],
+  [
+   "bills",
+   "Bills, electricity, gas and water"
+  ],
+  [
+   "garden",
+   "Garden, balcony and outdoors"
+  ],
+  [
+   "pets-animals",
+   "Pets and animals"
+  ],
+  [
+   "neighbours",
+   "Neighbours and the building"
+  ],
+  [
+   "daily-routine",
+   "Daily routine"
+  ]
+ ],
+ "D": [
+  [
+   "clothes",
+   "Clothes and how they fit"
+  ],
+  [
+   "shoes-accessories",
+   "Shoes, bags and accessories"
+  ],
+  [
+   "shopping",
+   "Shopping, returns and buying online"
+  ],
+  [
+   "money-bank",
+   "Money and the bank"
+  ],
+  [
+   "post-delivery",
+   "Post, parcels and deliveries"
+  ],
+  [
+   "phone-plans",
+   "Phones, SIMs and mobile plans"
+  ],
+  [
+   "computers",
+   "Computers and the internet"
+  ],
+  [
+   "workplace",
+   "The office and workplace"
+  ],
+  [
+   "job-hunting",
+   "Job hunting and interviews"
+  ],
+  [
+   "meetings-email",
+   "Meetings, email and messages at work"
+  ],
+  [
+   "campus",
+   "School and university life"
+  ],
+  [
+   "paperwork",
+   "Offices, forms and documents"
+  ]
+ ],
+ "E": [
+  [
+   "body",
+   "The body"
+  ],
+  [
+   "illness",
+   "Feeling ill: symptoms"
+  ],
+  [
+   "doctor",
+   "The doctor and the hospital"
+  ],
+  [
+   "pharmacy",
+   "The pharmacy and medicine"
+  ],
+  [
+   "dentist-optician",
+   "Dentist and optician"
+  ],
+  [
+   "gym",
+   "Gym and fitness"
+  ],
+  [
+   "salon",
+   "Barber, hair and beauty"
+  ],
+  [
+   "feelings",
+   "Feelings and moods"
+  ],
+  [
+   "personality",
+   "Personality and character"
+  ],
+  [
+   "family",
+   "Family and relationships"
+  ],
+  [
+   "friends-dating",
+   "Friendship and dating"
+  ],
+  [
+   "children",
+   "Babies and children"
+  ]
+ ],
+ "F": [
+  [
+   "weather",
+   "Weather and seasons"
+  ],
+  [
+   "nature",
+   "Nature and landscape"
+  ],
+  [
+   "city-places",
+   "The city and public places"
+  ],
+  [
+   "sport",
+   "Sport: football, cricket and more"
+  ],
+  [
+   "hobbies",
+   "Games and hobbies"
+  ],
+  [
+   "screen-music",
+   "Cinema, TV and music"
+  ],
+  [
+   "social-media",
+   "Social media and phone habits"
+  ],
+  [
+   "celebrations",
+   "Parties, weddings and celebrations"
+  ],
+  [
+   "faith-festivals",
+   "Religion and festivals"
+  ],
+  [
+   "emergencies",
+   "Emergencies, police and safety"
+  ],
+  [
+   "time-numbers",
+   "Time, dates, numbers and measures"
+  ],
+  [
+   "small-talk",
+   "Small talk and politeness"
+  ]
+ ],
+ "G": [
+  [
+   "visa-border",
+   "Passports, visas and border control"
+  ],
+  [
+   "sea-travel",
+   "Ferries, ships and the sea"
+  ],
+  [
+   "sightseeing",
+   "Sightseeing and tourism"
+  ],
+  [
+   "camping-hiking",
+   "Camping, hiking and the outdoors"
+  ],
+  [
+   "beach-pool",
+   "The beach and the swimming pool"
+  ],
+  [
+   "countries",
+   "Countries, nationalities and maps"
+  ],
+  [
+   "fuel-station",
+   "The petrol station and car wash"
+  ],
+  [
+   "buying-a-car",
+   "Buying, renting and insuring a car"
+  ],
+  [
+   "parking-fines",
+   "Parking, tolls and fines"
+  ],
+  [
+   "learning-to-drive",
+   "Driving lessons, tests and licences"
+  ],
+  [
+   "accidents-first-aid",
+   "Accidents and first aid"
+  ],
+  [
+   "luggage-packing",
+   "Luggage and packing"
+  ]
+ ],
+ "H": [
+  [
+   "desserts-baking",
+   "Sweets, desserts and baking"
+  ],
+  [
+   "breakfast-snacks",
+   "Breakfast and snacks"
+  ],
+  [
+   "south-asian-food",
+   "South Asian food in English"
+  ],
+  [
+   "diet-nutrition",
+   "Diets, nutrition and allergies"
+  ],
+  [
+   "hosting-guests",
+   "Guests, invitations and hosting"
+  ],
+  [
+   "specialist-shops",
+   "Butcher, baker and small shops"
+  ],
+  [
+   "electronics-shop",
+   "Buying electronics and appliances"
+  ],
+  [
+   "home-store",
+   "Furniture and home shops"
+  ],
+  [
+   "stationery-books",
+   "Stationery and bookshops"
+  ],
+  [
+   "hardware-store",
+   "The hardware shop"
+  ],
+  [
+   "quantities-containers",
+   "Quantities, containers and packaging"
+  ],
+  [
+   "prices-deals",
+   "Prices, discounts and deals"
+  ]
+ ],
+ "I": [
+  [
+   "house-parts",
+   "Types of home and parts of a building"
+  ],
+  [
+   "doors-locks",
+   "Doors, locks, keys and security"
+  ],
+  [
+   "heating-cooling",
+   "Heating, cooling and electrical things"
+  ],
+  [
+   "plumbing-problems",
+   "Leaks, blockages and things that break"
+  ],
+  [
+   "pests-damp",
+   "Pests, damp and mould"
+  ],
+  [
+   "rubbish-recycling",
+   "Rubbish and recycling"
+  ],
+  [
+   "colours-shapes",
+   "Colours, shapes and patterns"
+  ],
+  [
+   "materials",
+   "Materials and what things are made of"
+  ],
+  [
+   "senses",
+   "Sounds, smells, textures and sights"
+  ],
+  [
+   "body-movement",
+   "Moving the body: lean, crouch, stretch"
+  ],
+  [
+   "hand-actions",
+   "Actions with the hands: grab, twist, fold"
+  ],
+  [
+   "mess-tidy",
+   "Mess, tidiness and where things are"
+  ]
+ ],
+ "J": [
+  [
+   "jobs",
+   "Jobs and occupations"
+  ],
+  [
+   "trades-services",
+   "Tradespeople and services"
+  ],
+  [
+   "construction-factory",
+   "Building sites and factories"
+  ],
+  [
+   "farm-village",
+   "Farming and village life"
+  ],
+  [
+   "business",
+   "Business, sales and customers"
+  ],
+  [
+   "pay-contracts",
+   "Pay, tax and contracts"
+  ],
+  [
+   "loans-insurance",
+   "Loans, debt and insurance"
+  ],
+  [
+   "buying-a-home",
+   "Buying a home"
+  ],
+  [
+   "exams-studying",
+   "Studying, revising and exams"
+  ],
+  [
+   "classroom",
+   "Classroom and lecture language"
+  ],
+  [
+   "library-research",
+   "The library and research"
+  ],
+  [
+   "everyday-maths-science",
+   "Everyday maths and science words"
+  ]
+ ],
+ "K": [
+  [
+   "appearance",
+   "Describing how people look"
+  ],
+  [
+   "life-stages",
+   "Age and the stages of life"
+  ],
+  [
+   "stress-mental-health",
+   "Stress and mental health"
+  ],
+  [
+   "pregnancy-birth",
+   "Pregnancy and birth"
+  ],
+  [
+   "body-reactions",
+   "What the body does: yawn, sneeze, shiver"
+  ],
+  [
+   "manners",
+   "Thanks, apologies and manners"
+  ],
+  [
+   "arguments",
+   "Arguments and making up"
+  ],
+  [
+   "opinions",
+   "Opinions: agreeing and disagreeing"
+  ],
+  [
+   "phone-calls",
+   "Phone calls and voicemail"
+  ],
+  [
+   "making-plans",
+   "Invitations and making plans"
+  ],
+  [
+   "gossip-stories",
+   "Gossip, news and telling stories"
+  ],
+  [
+   "death-condolences",
+   "Death, funerals and condolences"
+  ]
+ ],
+ "L": [
+  [
+   "news-politics",
+   "News, politics and elections"
+  ],
+  [
+   "law-crime",
+   "Law, courts and crime"
+  ],
+  [
+   "environment",
+   "Environment and climate"
+  ],
+  [
+   "charity-community",
+   "Charity, volunteering and community"
+  ],
+  [
+   "art-museums",
+   "Art, museums and photography"
+  ],
+  [
+   "books-reading",
+   "Books and reading"
+  ],
+  [
+   "video-games",
+   "Video games and gaming talk"
+  ],
+  [
+   "music-concerts",
+   "Instruments, concerts and gigs"
+  ],
+  [
+   "wildlife",
+   "Birds, insects and wild animals"
+  ],
+  [
+   "plants-trees",
+   "Trees, flowers and plants"
+  ],
+  [
+   "space-sky",
+   "Sky, space and natural disasters"
+  ],
+  [
+   "living-abroad",
+   "Moving abroad and settling in"
+  ]
+ ],
+ "M": [
+  [
+   "apps-accounts",
+   "Apps, accounts and passwords"
+  ],
+  [
+   "gadgets-ai",
+   "Gadgets, AI and smart devices"
+  ],
+  [
+   "photos-video",
+   "Taking photos and video"
+  ],
+  [
+   "online-safety",
+   "Scams, privacy and online safety"
+  ],
+  [
+   "tv-streaming",
+   "Streaming, series and spoilers"
+  ],
+  [
+   "comedy-jokes",
+   "Jokes, teasing and banter"
+  ],
+  [
+   "nightlife-going-out",
+   "Going out in the evening"
+  ],
+  [
+   "holidays-festive",
+   "Public holidays and the festive season"
+  ],
+  [
+   "gifts-cards",
+   "Presents, cards and wishes"
+  ],
+  [
+   "languages-accents",
+   "Languages, accents and learning"
+  ],
+  [
+   "frequency-degree",
+   "How often, how much, how sure: everyday adverbs"
+  ],
+  [
+   "fillers-reactions",
+   "Fillers, reactions and little words in speech"
+  ]
+ ]
+}

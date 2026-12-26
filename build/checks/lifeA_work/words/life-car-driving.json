@@ -1,0 +1,1492 @@
+[
+ {
+  "id": "lf-car-driving-steering-wheel",
+  "word": "steering wheel",
+  "ipa": "/ˈstɪə.rɪŋ ˌwiːl/",
+  "say": "STEER-ing weel",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "wheel that turns the car",
+    "def": "The round thing a driver holds to turn a car.",
+    "ur": "سٹیئرنگ",
+    "ex": "Keep both hands on the steering wheel.",
+    "photo": "two hands holding a round black car wheel on a sunny road"
+   }
+  ],
+  "implied": "\"Behind the wheel\" simply means driving: \"She's calmer behind the wheel than I am.\"",
+  "colls": [
+   "hold the steering wheel",
+   "both hands on the wheel",
+   "behind the wheel",
+   "turn the wheel"
+  ],
+  "pattern": "at/behind the wheel",
+  "trap": "\"Steering\" alone for the object → \"steering wheel\": \"Hold the steering\" → \"Hold the wheel\".",
+  "ask": "How did you feel the first time you sat behind a steering wheel?",
+  "syn": [
+   {
+    "w": "wheel",
+    "diff": "the short form, once it is clear you mean driving"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-steer",
+  "word": "steer",
+  "ipa": "/stɪər/",
+  "say": "STEER",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "control the direction",
+    "def": "To make a car, boat or bike go in the direction you want.",
+    "ur": "سمت دینا، موڑنا",
+    "ex": "He steered with one hand and waved with the other.",
+    "photo": "father guiding a child's hands on the wheel of a small boat"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "guide a talk or person",
+    "def": "To guide a person or conversation in a certain direction.",
+    "ur": "رخ موڑنا، رہنمائی کرنا",
+    "ex": "She steered the conversation away from money."
+   }
+  ],
+  "implied": "\"Steer clear of\" something means avoid it: a friendly warning, as in \"Steer clear of that restaurant\".",
+  "colls": [
+   "steer a car",
+   "steer clear of",
+   "steer the conversation",
+   "power steering"
+  ],
+  "pattern": "steer something + direction; steer clear OF somebody/something",
+  "trap": "\"Do the steering left\" → \"Steer left\" or \"Turn the wheel to the left\".",
+  "ask": "Which topics do you steer clear of with people you have just met?",
+  "syn": [],
+  "opp": [],
+  "link": "He steered us home while steering the talk away from politics."
+ },
+ {
+  "id": "lf-car-driving-brake",
+  "word": "brake",
+  "ipa": "/breɪk/",
+  "say": "BRAYK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "part that stops a car",
+    "def": "The part of a vehicle that makes it slow down or stop.",
+    "ur": "بریک",
+    "ex": "The brakes are making a horrible noise.",
+    "photo": "foot in a brown shoe pressing down a metal pedal in a car"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "slow down with the brake",
+    "def": "To use the brake to slow or stop.",
+    "ur": "بریک لگانا",
+    "ex": "A cat ran out and I had to brake hard.",
+    "photo": "red rear lights glowing brightly as a car stops in rain"
+   }
+  ],
+  "implied": "\"Put the brakes on\" a plan means slow it down, a gentle way for a boss to say \"not now\".",
+  "colls": [
+   "hit the brakes",
+   "slam on the brakes",
+   "brake hard",
+   "the brakes failed",
+   "brake lights"
+  ],
+  "pattern": "brake (hard/suddenly); put on the brakes",
+  "trap": "It sounds exactly like \"break\" but is spelt b-r-a-k-e: \"The breaks failed\" → \"The brakes failed\". \"I applied brakes\" → \"I braked\".",
+  "ask": "When did you, or your driver, last have to brake suddenly?",
+  "syn": [],
+  "opp": [],
+  "link": "She felt the brake with her foot and braked gently on the ice."
+ },
+ {
+  "id": "lf-car-driving-accelerator",
+  "word": "accelerator",
+  "ipa": "/əkˈsel.ə.reɪ.tər/",
+  "say": "uk-SEL-uh-ray-ter",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pedal that makes a car faster",
+    "def": "The pedal you press to make a car go faster.",
+    "ur": "ریس، ایکسلریٹر",
+    "ex": "Take your foot off the accelerator before the bend.",
+    "photo": "shoe pressing the right-hand pedal on the floor of a car"
+   }
+  ],
+  "implied": "\"Put your foot down\" means go faster in a car, but at home it means refuse firmly.",
+  "colls": [
+   "press the accelerator",
+   "take your foot off the accelerator",
+   "the accelerator pedal"
+  ],
+  "pattern": "your foot on/off the accelerator",
+  "trap": "\"Give race\" → \"press the accelerator\" or \"put your foot down\". A race is a competition.",
+  "ask": "Are you a driver who enjoys the accelerator or one who prefers the slow lane?",
+  "syn": [
+   {
+    "w": "gas pedal",
+    "diff": "the American name: \"Step on the gas!\""
+   }
+  ],
+  "opp": [
+   "brake"
+  ],
+  "link": "",
+  "family": [
+   {
+    "form": "accelerate",
+    "pos": "verb",
+    "ex": "The car accelerated up the hill."
+   }
+  ]
+ },
+ {
+  "id": "lf-car-driving-clutch",
+  "word": "clutch",
+  "ipa": "/klʌtʃ/",
+  "say": "KLUCH",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "pedal used to change gear",
+    "def": "The left pedal in a manual car that you press before changing gear.",
+    "ur": "کلچ",
+    "ex": "Bring the clutch up slowly or you'll stall.",
+    "photo": "left foot pushing down a pedal beside two others in a car"
+   },
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "hold tightly",
+    "def": "To hold something very tightly because you are afraid.",
+    "ur": "مضبوطی سے پکڑنا",
+    "ex": "She clutched the door handle on every bend.",
+    "photo": "nervous passenger gripping a car door handle with white knuckles"
+   }
+  ],
+  "implied": "In a driving lesson it is the word you hear most. American drivers often cannot use one, as their cars are mostly automatic.",
+  "colls": [
+   "press the clutch",
+   "clutch control",
+   "clutch a bag",
+   "let the clutch out"
+  ],
+  "pattern": "put the clutch down/in; let it up/out",
+  "trap": "\"Leave the clutch slowly\" → \"Let the clutch out slowly\" or \"Bring it up slowly\".",
+  "ask": "Was the clutch the hardest part of learning to drive? If not, what was?",
+  "syn": [],
+  "opp": [],
+  "link": "While he fought with the clutch, his mother clutched her handbag."
+ },
+ {
+  "id": "lf-car-driving-gear",
+  "word": "gear",
+  "ipa": "/ɡɪər/",
+  "say": "GEER",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "speed position in a car",
+    "def": "One of the positions that control how a car's power is used.",
+    "ur": "گیئر",
+    "ex": "Change into third gear now.",
+    "photo": "hand moving a short black stick between two front seats"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "equipment",
+    "def": "The clothes or things you need for an activity.",
+    "ur": "ساز و سامان",
+    "ex": "We put all the camping gear on the back seat.",
+    "photo": "tent, sleeping bags and boots piled on a car's rear seat"
+   }
+  ],
+  "implied": "\"Step up a gear\" is said of teams and workers who start trying harder.",
+  "colls": [
+   "change gear",
+   "in first gear",
+   "reverse gear",
+   "fishing gear",
+   "the gear stick"
+  ],
+  "pattern": "in + first/second + gear; change/shift INTO third",
+  "trap": "\"Put the gear\" → \"Put it in gear\" or \"Change gear\". Sports gear is uncountable: \"a gear\" → \"some gear\".",
+  "ask": "What gear would you need for a week in the mountains?",
+  "syn": [
+   {
+    "w": "stick shift",
+    "diff": "American for a car whose gears you change by hand"
+   }
+  ],
+  "opp": [],
+  "link": "Put the car in second gear on the hill, with all that fishing gear in the back."
+ },
+ {
+  "id": "lf-car-driving-handbrake",
+  "word": "handbrake",
+  "ipa": "/ˈhænd.breɪk/",
+  "say": "HAND-brayk",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "brake for a parked car",
+    "def": "A brake that you pull by hand to stop a parked car from moving.",
+    "ur": "ہینڈ بریک",
+    "ex": "Put the handbrake on when you stop on a hill.",
+    "photo": "hand pulling up a lever between the front seats of a car"
+   }
+  ],
+  "implied": "\"Is the handbrake on?\" from a nervous passenger is half a joke, half a real worry.",
+  "colls": [
+   "put the handbrake on",
+   "take the handbrake off",
+   "leave the handbrake on",
+   "the handbrake's still on"
+  ],
+  "pattern": "put the handbrake on; take it off",
+  "trap": "\"Pull the handbrake\" is fine; \"open the handbrake\" → \"take the handbrake off\" or \"release it\".",
+  "ask": "What are the steps for starting a car on a hill?",
+  "syn": [
+   {
+    "w": "parking brake / emergency brake",
+    "diff": "the American names"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-reverse",
+  "word": "reverse",
+  "ipa": "/rɪˈvɜːs/",
+  "say": "ri-VURSS",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "drive backwards",
+    "def": "To drive a car backwards.",
+    "ur": "گاڑی پیچھے کرنا، ریورس کرنا",
+    "ex": "He reversed into a tree in front of the whole family.",
+    "photo": "car moving backwards slowly while a man waves both hands behind it"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "the opposite",
+    "def": "The opposite of something.",
+    "ur": "الٹ، برعکس",
+    "ex": "People think I'm strict; the reverse is true."
+   }
+  ],
+  "implied": "People like to help a reversing driver by waving and shouting; thank them, even if they are no help at all.",
+  "colls": [
+   "reverse into a space",
+   "put the car in reverse",
+   "reverse out",
+   "in reverse order"
+  ],
+  "pattern": "reverse INTO/OUT OF something; in reverse",
+  "trap": "\"Take the car back\" means return it to the shop → \"reverse the car\" or \"back the car up\". \"Reverse back\" repeats itself.",
+  "ask": "Are you good at reversing into a small space?",
+  "syn": [
+   {
+    "w": "back up",
+    "diff": "the American phrase"
+   },
+   {
+    "w": "go back",
+    "diff": "return, not necessarily backwards"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-horn",
+  "word": "horn",
+  "ipa": "/hɔːn/",
+  "say": "HORN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "thing that makes a warning sound",
+    "def": "The thing in a car that makes a loud warning noise.",
+    "ur": "ہارن",
+    "ex": "He pressed the horn at a sheep in the road.",
+    "photo": "driver's palm pushing the centre of a car wheel"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "hard pointed part on an animal",
+    "def": "A hard pointed growth on the head of some animals.",
+    "ur": "سینگ",
+    "ex": "The goat had one broken horn.",
+    "photo": "brown goat with two curved horns looking over a fence"
+   }
+  ],
+  "implied": "The great cultural difference: in Pakistan it says \"I am here\"; in Britain it says \"You idiot!\" and people feel attacked. Use it there only for danger.",
+  "colls": [
+   "sound the horn",
+   "beep the horn",
+   "honk your horn",
+   "a car horn"
+  ],
+  "pattern": "sound/beep/honk the horn (AT somebody)",
+  "trap": "\"Give horn\" and \"blow horn\" → \"beep the horn\" or \"sound the horn\".",
+  "ask": "How would your city change if nobody used the horn for one day?",
+  "syn": [],
+  "opp": [],
+  "link": "The bull with the long horns did not move when I beeped the horn."
+ },
+ {
+  "id": "lf-car-driving-rear-view-mirror",
+  "word": "rear-view mirror",
+  "ipa": "/ˌrɪə.vjuː ˈmɪr.ər/",
+  "say": "reer-vyoo MIR-er",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "inside mirror for looking back",
+    "def": "The mirror inside a car that shows what is behind.",
+    "ur": "گاڑی کے اندر والا شیشہ",
+    "ex": "I saw blue lights in the rear-view mirror.",
+    "photo": "small mirror inside a car showing a road and the car behind"
+   }
+  ],
+  "implied": "Drivers hang things from it: beads, prayers, perfume. A taxi's small decorations are a safe topic for conversation.",
+  "colls": [
+   "check the rear-view mirror",
+   "look in the rear-view mirror",
+   "adjust the mirror"
+  ],
+  "pattern": "IN the mirror (not \"from\" the mirror)",
+  "trap": "\"Back mirror\" → \"rear-view mirror\".",
+  "ask": "What do people hang from the rear-view mirror in your country?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-dashboard",
+  "word": "dashboard",
+  "ipa": "/ˈdæʃ.bɔːd/",
+  "say": "DASH-bord",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "panel in front of the driver",
+    "def": "The panel in front of the driver with dials and lights.",
+    "ur": "ڈیش بورڈ",
+    "ex": "A red light's come on on the dashboard.",
+    "photo": "dials and small glowing lights behind a car wheel at night"
+   },
+   {
+    "pos": "noun",
+    "kind": "figurative",
+    "gloss": "screen showing key information",
+    "def": "A computer page that shows important information in one place.",
+    "ur": "اہم معلومات والی سکرین",
+    "ex": "The sales dashboard shows today's orders."
+   }
+  ],
+  "implied": "A red light means stop soon, an orange one means see to it this week. \"The dash\" is the short friendly form.",
+  "colls": [
+   "a light on the dashboard",
+   "a dashboard camera",
+   "on the dash",
+   "a sales dashboard"
+  ],
+  "pattern": "on the dashboard",
+  "trap": "The box on the passenger's side is the \"glove box\", not the \"dashboard\": \"Keep it in the dashboard\" → \"Put it in the glove box\".",
+  "ask": "What would you do if a red light appeared on your dashboard?",
+  "syn": [
+   {
+    "w": "dash",
+    "diff": "the short spoken form"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-glove-box",
+  "word": "glove box",
+  "ipa": "/ˈɡlʌv ˌbɒks/",
+  "say": "GLUV boks",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "small cupboard in a car",
+    "def": "A small space with a lid in front of the passenger's seat.",
+    "ur": "گاڑی کا سامنے والا چھوٹا خانہ",
+    "ex": "The papers are in the glove box.",
+    "photo": "open compartment in a car holding papers, sweets and sunglasses"
+   }
+  ],
+  "implied": "Almost nobody keeps gloves in it. If police stop you abroad, say what you are doing before you reach into it.",
+  "colls": [
+   "in the glove box",
+   "open the glove box",
+   "keep papers in the glove box"
+  ],
+  "pattern": "in the glove box",
+  "trap": "\"Dashboard\" for this box → \"glove box\" or \"glove compartment\".",
+  "ask": "What is in the glove box of your family's car?",
+  "syn": [
+   {
+    "w": "glove compartment",
+    "diff": "the longer name, common in America"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-speedometer",
+  "word": "speedometer",
+  "ipa": "/spiːˈdɒm.ɪ.tər/",
+  "say": "spee-DOM-i-ter",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "dial that shows speed",
+    "def": "The dial in a car that shows how fast you are going.",
+    "ur": "رفتار بتانے والا میٹر",
+    "ex": "The speedometer said ninety, and I felt sick.",
+    "photo": "needle on a round car dial pointing far to the right"
+   }
+  ],
+  "implied": "In Britain and America speed is in miles: 70 there is 113 kilometres an hour, so do not relax when you see a small number.",
+  "colls": [
+   "check the speedometer",
+   "the speedometer reads sixty",
+   "a broken speedometer"
+  ],
+  "pattern": "the speedometer says/reads + number",
+  "trap": "\"Meter\" alone is a taxi meter. Speak of speed as \"sixty miles AN hour\", not \"sixty miles per one hour\".",
+  "ask": "Do you watch the speedometer when someone else is driving?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-ignition",
+  "word": "ignition",
+  "ipa": "/ɪɡˈnɪʃ.ən/",
+  "say": "ig-NISH-un",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "place for the key; start system",
+    "def": "The place where you turn the key, or the system that starts the engine.",
+    "ur": "اگنیشن، گاڑی چالو کرنے کی جگہ",
+    "ex": "You've left the key in the ignition.",
+    "photo": "key with a leather tag turned in a slot beside a wheel"
+   }
+  ],
+  "implied": "New cars have a button instead, so the word is slowly moving into stories and repair bills.",
+  "colls": [
+   "the key in the ignition",
+   "turn the ignition on",
+   "switch off the ignition"
+  ],
+  "pattern": "in the ignition; turn the ignition on/off",
+  "trap": "\"Self\" for starting a car (\"I gave self\") → \"I turned the key\" or \"I tried to start the car\".",
+  "ask": "Have you ever left your key in the ignition?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-manual",
+  "word": "manual",
+  "ipa": "/ˈmæn.ju.əl/",
+  "say": "MAN-yoo-ul",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "with gears you change by hand",
+    "def": "Of a car: with gears that the driver changes.",
+    "ur": "مینوئل، ہاتھ سے گیئر بدلنے والی",
+    "ex": "Do you want a manual or an automatic?",
+    "photo": "driver's hand on a gear stick with one foot on the left pedal"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "book of instructions",
+    "def": "A book that tells you how to use something.",
+    "ur": "ہدایات کی کتاب",
+    "ex": "It's all in the manual, page forty.",
+    "photo": "thick instruction book open on a car seat beside a torch"
+   }
+  ],
+  "implied": "Hire firms in Europe give manual cars unless you ask; in America the reverse is true. If you learnt only on an automatic, say so when booking.",
+  "colls": [
+   "a manual car",
+   "drive a manual",
+   "manual work",
+   "read the manual",
+   "an instruction manual"
+  ],
+  "pattern": "a manual (car); a manual FOR something",
+  "trap": "\"Gear car\" and \"auto car\" → \"a manual\" and \"an automatic\".",
+  "ask": "Can you drive a manual car, or would you like to learn?",
+  "syn": [],
+  "opp": [
+   "automatic"
+  ],
+  "link": "The manual for our manual car is thicker than a novel."
+ },
+ {
+  "id": "lf-car-driving-start-the-car",
+  "word": "start the car",
+  "ipa": "/ˌstɑːt ðə ˈkɑːr/",
+  "say": "start thuh KAR",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb phrase",
+    "kind": "literal",
+    "gloss": "turn the engine on",
+    "def": "To make the engine begin to run.",
+    "ur": "گاڑی سٹارٹ کرنا",
+    "ex": "Start the car; I'll lock the front door.",
+    "photo": "driver turning a key while breath shows in the cold air"
+   }
+  ],
+  "implied": "\"The car won't start\" is one of the best-known excuses, and people offer a lift at once.",
+  "colls": [
+   "start the car",
+   "the car won't start",
+   "the car started first time"
+  ],
+  "pattern": "start the car; the car starts (no object)",
+  "trap": "\"On the car\" / \"Off the car\" as verbs → \"Start the car\" / \"Turn the engine off\".",
+  "ask": "What do you do in the first minute after you start a car?",
+  "syn": [],
+  "opp": [
+   "turn off the engine"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-pull-out",
+  "word": "pull out",
+  "ipa": "/ˌpʊl ˈaʊt/",
+  "say": "puul OWT",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "drive onto the road",
+    "def": "To move from the side or a side road into the traffic.",
+    "ur": "سڑک پر نکلنا",
+    "ex": "A van pulled out right in front of me.",
+    "photo": "white van moving from a side road in front of a car"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "stop taking part",
+    "def": "To stop taking part in something you agreed to.",
+    "ur": "دستبردار ہونا، پیچھے ہٹنا",
+    "ex": "Two teams pulled out at the last minute."
+   }
+  ],
+  "implied": "\"Pulled out in front of me\" always blames the other driver, and it opens thousands of accident stories.",
+  "colls": [
+   "pull out in front of",
+   "pull out of a junction",
+   "pull out of a deal",
+   "pull out without looking"
+  ],
+  "pattern": "pull out (OF somewhere); pull out OF an agreement",
+  "trap": "\"The car came out suddenly\" → \"The car suddenly pulled out\".",
+  "ask": "Have you ever had to pull out of a plan? How did you explain it?",
+  "syn": [],
+  "opp": [
+   "pull in"
+  ],
+  "link": "The driver who pulled out in front of us later pulled out of the race."
+ },
+ {
+  "id": "lf-car-driving-pull-over",
+  "word": "pull over",
+  "ipa": "/ˌpʊl ˈəʊ.vər/",
+  "say": "puul OH-ver",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop at the side of the road",
+    "def": "To move to the side of the road and stop.",
+    "ur": "گاڑی سائیڈ پر روکنا",
+    "ex": "Pull over, I think I'm going to be sick.",
+    "photo": "car stopped on a grassy roadside with its orange lights blinking"
+   }
+  ],
+  "implied": "When police say it, it is an order: stop, stay in the car, keep your hands where they can be seen. Getting out quickly is dangerous in America.",
+  "colls": [
+   "pull over",
+   "get pulled over by the police",
+   "pull over to answer the phone"
+  ],
+  "pattern": "pull over; be pulled over BY + police",
+  "trap": "\"Do the car on side\" → \"Pull over\". \"Side pe karo\" has this one perfect match.",
+  "ask": "What would make you pull over during a long drive?",
+  "syn": [
+   {
+    "w": "pull in",
+    "diff": "stop at the side, often at a shop or parking place"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-overtake",
+  "word": "overtake",
+  "ipa": "/ˌəʊ.vəˈteɪk/",
+  "say": "oh-ver-TAYK",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "pass a moving vehicle",
+    "def": "To go past another vehicle that is moving in the same direction.",
+    "ur": "اوور ٹیک کرنا، آگے نکلنا",
+    "ex": "Never overtake on a bend.",
+    "photo": "small car passing a slow tractor on a country road"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "become bigger or better than",
+    "def": "To become greater than someone or something.",
+    "ur": "سبقت لے جانا",
+    "ex": "Online sales have overtaken shop sales."
+   }
+  ],
+  "implied": "Overtaking from the inside lane is illegal or very bad manners in Britain. In newspapers the figurative use is common, and useful for IELTS charts.",
+  "colls": [
+   "overtake a lorry",
+   "overtake on a bend",
+   "be overtaken by",
+   "dangerous overtaking"
+  ],
+  "pattern": "overtake something (no \"from\")",
+  "trap": "\"He took over me\" → \"He overtook me\". \"Take over\" means get control of a company or job.",
+  "ask": "Describe an overtaking that frightened you.",
+  "syn": [
+   {
+    "w": "pass",
+    "diff": "the American word for vehicles"
+   }
+  ],
+  "opp": [],
+  "link": "Karachi overtook other cities in size, and everyone there overtakes everyone."
+ },
+ {
+  "id": "lf-car-driving-indicate",
+  "word": "indicate",
+  "ipa": "/ˈɪn.dɪ.keɪt/",
+  "say": "IN-di-kayt",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "show that you will turn",
+    "def": "To use a car's flashing light to show that you will turn.",
+    "ur": "اشارہ دینا",
+    "ex": "You forgot to indicate before that turn.",
+    "photo": "flashing orange light at the rear corner of a car at a junction"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "show or suggest",
+    "def": "To show that something is probably true.",
+    "ur": "ظاہر کرنا",
+    "ex": "The figures indicate that fewer people are driving."
+   }
+  ],
+  "implied": "Not indicating is seen as laziness and rudeness together. In essays the other sense is a useful careful verb: it claims less than \"prove\".",
+  "colls": [
+   "indicate left",
+   "forget to indicate",
+   "the results indicate",
+   "indicate that"
+  ],
+  "pattern": "indicate left/right; indicate THAT + clause",
+  "trap": "\"Give indicator\" → \"indicate\". In America: \"signal\" or \"put your blinker on\".",
+  "ask": "Tell a learner exactly when to indicate.",
+  "syn": [
+   {
+    "w": "signal",
+    "diff": "the American verb for drivers"
+   }
+  ],
+  "opp": [],
+  "link": "The report indicates that one driver in three does not indicate."
+ },
+ {
+  "id": "lf-car-driving-park",
+  "word": "park",
+  "ipa": "/pɑːk/",
+  "say": "PARK",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "leave a car somewhere",
+    "def": "To put a car in a place and leave it there.",
+    "ur": "گاڑی کھڑی کرنا",
+    "ex": "I parked behind the bakery.",
+    "photo": "driver looking back while moving into a narrow space between cars"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "green public place",
+    "def": "A public place with grass and trees.",
+    "ur": "پارک، باغ",
+    "ex": "We ate our sandwiches in the park.",
+    "photo": "families sitting on grass under large trees near a small lake"
+   }
+  ],
+  "implied": "Parking across someone's gate, even \"for just two minutes\", is a real offence to neighbours in Britain.",
+  "colls": [
+   "park the car",
+   "a parking space",
+   "double park",
+   "a car park",
+   "go to the park"
+  ],
+  "pattern": "park (the car) + place",
+  "trap": "\"I did my car parking\" → \"I parked (the car)\". Pronounce the long \"ah\": PAHK in Britain.",
+  "ask": "What is parking like near your home or office?",
+  "syn": [],
+  "opp": [],
+  "link": "We parked by the gate and walked across the park."
+ },
+ {
+  "id": "lf-car-driving-speed-up",
+  "word": "speed up",
+  "ipa": "/ˌspiːd ˈʌp/",
+  "say": "speed UP",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go faster",
+    "def": "To begin to move or happen faster.",
+    "ur": "رفتار بڑھانا",
+    "ex": "Don't speed up just because the light's turning yellow.",
+    "photo": "car racing towards a changing light on an empty evening road"
+   }
+  ],
+  "implied": "To a driver, \"Can you speed up a bit?\" sounds impatient; \"We're a bit late\" works better.",
+  "colls": [
+   "speed up the process",
+   "speed up on the motorway",
+   "speed things up"
+  ],
+  "pattern": "speed up; speed something up",
+  "trap": "\"Fast the car\" → \"Speed up\" or \"Go a bit faster\". \"Fast\" is not a verb with this meaning.",
+  "ask": "What would speed up your English learning?",
+  "syn": [],
+  "opp": [
+   "slow down"
+  ],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-slow-down",
+  "word": "slow down",
+  "ipa": "/ˌsləʊ ˈdaʊn/",
+  "say": "sloh DOWN",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "go more slowly",
+    "def": "To begin to move or happen more slowly.",
+    "ur": "رفتار کم کرنا، آہستہ ہونا",
+    "ex": "Slow down, there's a school here.",
+    "photo": "car approaching children who are waiting beside a school gate"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "relax and do less",
+    "def": "To work less and rest more.",
+    "ur": "کام کم کرنا، آرام کرنا",
+    "ex": "The doctor told him to slow down."
+   }
+  ],
+  "implied": "To a friend driving, \"Could you slow down a bit? I get nervous\" blames your nerves, not their driving, so it works.",
+  "colls": [
+   "slow down a bit",
+   "slow down for the bend",
+   "slow down in old age"
+  ],
+  "pattern": "slow down; slow somebody/something down",
+  "trap": "\"Slow the car\" → \"Slow down\". It also helps in talk: \"Could you slow down a little?\" for a fast speaker.",
+  "ask": "Where in your life do you need to slow down?",
+  "syn": [],
+  "opp": [
+   "speed up"
+  ],
+  "link": "Slow down in the car, and slow down in life too."
+ },
+ {
+  "id": "lf-car-driving-stall",
+  "word": "stall",
+  "ipa": "/stɔːl/",
+  "say": "STAWL",
+  "level": "B2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "verb",
+    "kind": "literal",
+    "gloss": "stop suddenly (engine)",
+    "def": "Of an engine: to stop by mistake while driving.",
+    "ur": "گاڑی کا بند ہو جانا",
+    "ex": "I stalled at the lights with ten cars behind me.",
+    "photo": "embarrassed learner in a stopped car with others waiting behind"
+   },
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "table where things are sold",
+    "def": "A table or small open shop in a market.",
+    "ur": "سٹال، ٹھیلا",
+    "ex": "She has a fruit stall by the station.",
+    "photo": "market table piled with oranges and mangoes under a striped cover"
+   },
+   {
+    "pos": "verb",
+    "kind": "figurative",
+    "gloss": "delay on purpose",
+    "def": "To avoid giving an answer in order to get more time.",
+    "ur": "ٹال مٹول کرنا",
+    "ex": "Stop stalling and tell me what happened."
+   }
+  ],
+  "implied": "Every driver has done it, so patience is expected; laugh, restart, go.",
+  "colls": [
+   "stall the engine",
+   "the car stalled",
+   "a market stall",
+   "stall for time"
+  ],
+  "pattern": "stall (the car); stall FOR time",
+  "trap": "\"The car got off\" → \"The car stalled\". Stopped by the driver = \"I turned it off\".",
+  "ask": "What do you say to yourself when you stall in front of other cars?",
+  "syn": [],
+  "opp": [],
+  "link": "I stalled beside a fruit stall and stalled for time while my father shouted."
+ },
+ {
+  "id": "lf-car-driving-sat-nav",
+  "word": "sat nav",
+  "ipa": "/ˈsæt næv/",
+  "say": "SAT nav",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "device that gives directions",
+    "def": "A screen in a car that tells you which way to go.",
+    "ur": "راستہ بتانے والا آلہ، نیویگیشن",
+    "ex": "The sat nav sent us down a farm track.",
+    "photo": "small screen fixed on a car's front glass with a coloured route line"
+   }
+  ],
+  "implied": "Short for \"satellite navigation\". Blaming the sat nav for being late or lost is accepted by all, and \"The sat nav says so\" is a joke about trusting machines too much.",
+  "colls": [
+   "follow the sat nav",
+   "put the postcode in the sat nav",
+   "the sat nav says turn left"
+  ],
+  "pattern": "put an address INTO the sat nav; on the sat nav",
+  "trap": "\"Location is showing left\" → \"The sat nav says turn left\".",
+  "ask": "Has your phone or sat nav ever sent you the wrong way?",
+  "syn": [
+   {
+    "w": "GPS",
+    "diff": "the American word for the same device"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-child-seat",
+  "word": "child seat",
+  "ipa": "/ˈtʃaɪld ˌsiːt/",
+  "say": "CHYLD seet",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "special car seat for a child",
+    "def": "A small safety seat for a baby or child in a car.",
+    "ur": "بچوں کی حفاظتی سیٹ",
+    "ex": "Can we hire a child seat with the car?",
+    "photo": "toddler strapped into a padded small seat in the back of a car"
+   }
+  ],
+  "implied": "Holding a baby on your lap in the front, common in many places, shocks people in Britain and is against the law there. Order a seat when you book the car.",
+  "colls": [
+   "fit a child seat",
+   "hire a child seat",
+   "a baby seat",
+   "strap a child in"
+  ],
+  "pattern": "in a child seat; strap somebody INTO a seat",
+  "trap": "\"Baby will sit in my lap\" (in a car) → \"Do you have a child seat?\"",
+  "ask": "What are the rules for children in cars in your country, and do people follow them?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-give-someone-a-lift",
+  "word": "give someone a lift",
+  "ipa": "/ˌɡɪv sʌm.wʌn ə ˈlɪft/",
+  "say": "giv sum-wun uh LIFT",
+  "level": "A2",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "verb phrase",
+    "kind": "literal",
+    "gloss": "take someone in your car",
+    "def": "To take someone somewhere in your car for free.",
+    "ur": "کسی کو گاڑی میں چھوڑ دینا",
+    "ex": "Can you give me a lift to work tomorrow?",
+    "photo": "driver stopping to let a colleague with an umbrella into the car"
+   },
+   {
+    "pos": "phrase",
+    "kind": "figurative",
+    "gloss": "make someone happier",
+    "def": "To make someone feel more cheerful.",
+    "ur": "حوصلہ بڑھانا، خوش کر دینا",
+    "ex": "Your message really gave me a lift."
+   }
+  ],
+  "implied": "A friendly favour. On a regular trip offer petrol money; the driver will often refuse, but the offer matters.",
+  "colls": [
+   "give me a lift",
+   "need a lift",
+   "offer someone a lift",
+   "get a lift home",
+   "thanks for the lift"
+  ],
+  "pattern": "give somebody a lift TO + place",
+  "trap": "\"Drop me\" as a request is a bit bare → \"Could you give me a lift?\" In America: \"give me a ride\".",
+  "ask": "Who gave you a lift last, and how did you thank them?",
+  "syn": [
+   {
+    "w": "give someone a ride",
+    "diff": "the American phrase"
+   }
+  ],
+  "opp": [],
+  "link": "She gave me a lift to the clinic, and her jokes gave me a lift too."
+ },
+ {
+  "id": "lf-car-driving-learner-driver",
+  "word": "learner driver",
+  "ipa": "/ˌlɜː.nə ˈdraɪ.vər/",
+  "say": "LUR-nuh DRY-ver",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "person learning to drive",
+    "def": "A person who is still learning to drive.",
+    "ur": "گاڑی چلانا سیکھنے والا",
+    "ex": "Be patient, it's a learner driver.",
+    "photo": "nervous young person at the wheel beside a calm teacher with notes"
+   }
+  ],
+  "implied": "Everyone was one once, so horn-blowing at a learner is thought unkind.",
+  "colls": [
+   "a learner driver",
+   "a driving lesson",
+   "pass your driving test",
+   "fail your test"
+  ],
+  "pattern": "a learner (driver)",
+  "trap": "\"I am in learning\" → \"I'm learning to drive\". \"I cleared my test\" → \"I passed my test\".",
+  "ask": "How did you, or would you, learn to drive? Who taught you?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-driving-licence",
+  "word": "driving licence",
+  "ipa": "/ˈdraɪ.vɪŋ ˌlaɪ.səns/",
+  "say": "DRY-ving ly-sunss",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "noun",
+    "kind": "literal",
+    "gloss": "card that lets you drive",
+    "def": "An official card that says you may drive.",
+    "ur": "ڈرائیونگ لائسنس",
+    "ex": "Can I see your driving licence, please?",
+    "photo": "police officer looking at a small plastic card beside a car window"
+   }
+  ],
+  "implied": "In Britain and America it also serves as identity in shops and offices. Driving without one is a serious matter, not a small favour to be forgiven.",
+  "colls": [
+   "a full driving licence",
+   "an international driving licence",
+   "lose your licence",
+   "a clean licence"
+  ],
+  "pattern": "a driving licence; have/hold a licence",
+  "trap": "\"I have a licence of car\" → \"I've got a driving licence\". American: \"driver's license\".",
+  "ask": "What did you have to do to get your driving licence, or what will you have to do?",
+  "syn": [
+   {
+    "w": "driver's license",
+    "diff": "the American name and spelling"
+   }
+  ],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-smooth",
+  "word": "smooth",
+  "ipa": "/smuːð/",
+  "say": "SMOOTH",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "adjective",
+    "kind": "literal",
+    "gloss": "without shaking or bumps",
+    "def": "Even, with no sudden movement or rough parts.",
+    "ur": "ہموار، بغیر جھٹکے کے",
+    "ex": "She's a lovely smooth driver; the baby never wakes.",
+    "photo": "baby asleep in a car seat while sunlight falls through the window"
+   },
+   {
+    "pos": "adjective",
+    "kind": "figurative",
+    "gloss": "without problems",
+    "def": "Happening without difficulty.",
+    "ur": "بغیر رکاوٹ کے",
+    "ex": "We had a smooth start to the school year."
+   }
+  ],
+  "implied": "A high compliment to a driver. Of a man, \"smooth\" can mean charming in a way you should not quite trust.",
+  "colls": [
+   "a smooth ride",
+   "a smooth journey",
+   "run smoothly",
+   "smooth skin"
+  ],
+  "pattern": "a smooth + noun; go smoothly",
+  "trap": "The end is the voiced th, as in \"this\", not \"smoot\" or \"smoos\".",
+  "ask": "Describe a day that went really smoothly.",
+  "syn": [],
+  "opp": [
+   "bumpy"
+  ],
+  "link": "After a smooth drive we hoped for a smooth meeting.",
+  "family": [
+   {
+    "form": "smoothly",
+    "pos": "adverb",
+    "ex": "Everything went smoothly at the border."
+   }
+  ]
+ },
+ {
+  "id": "lf-car-driving-put-your-seat-belt-on",
+  "word": "Put your seat belt on.",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell someone to fasten the belt",
+    "def": "You tell a passenger to use the belt before you move.",
+    "ur": "سیٹ بیلٹ باندھ لو",
+    "ex": "\"Put your seat belt on.\" \"In the back too?\" \"Yes, everyone.\""
+   }
+  ],
+  "implied": "Refusing the belt because \"it's only a short way\" or \"I trust you\" is not a compliment to the driver; in most countries the driver or you will be fined.",
+  "colls": [
+   "Everyone belted up?",
+   "Belts on, please.",
+   "Is the baby strapped in?"
+  ],
+  "pattern": "put your seat belt on / put on your seat belt",
+  "trap": "\"Wear the belt\" is understood; \"Tie the belt\" → \"Put your seat belt on\".",
+  "ask": "You are driving friends who do not like belts. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-shall-i-drive-for-a-bit",
+  "word": "Shall I drive for a bit?",
+  "level": "B1",
+  "register": "informal",
+  "tone": "positive",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "offer to take over driving",
+    "def": "You offer to drive so that the other person can rest.",
+    "ur": "کیا میں تھوڑی دیر چلا لوں؟",
+    "ex": "\"You look tired. Shall I drive for a bit?\" \"Would you? Thanks. I'll pull in at the next services.\""
+   }
+  ],
+  "implied": "\"For a bit\" makes the offer small and easy to accept, with no hint that the driver is doing badly.",
+  "colls": [
+   "Do you want me to take over?",
+   "Let's take turns.",
+   "Let's stop for a break."
+  ],
+  "pattern": "Shall I + verb?; for a bit = for a short time",
+  "trap": "\"Can I do driving?\" → \"Shall I drive?\"",
+  "ask": "You are on a six-hour journey with a tired friend at the wheel. What do you say?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-mind-that-cyclist",
+  "word": "Mind that cyclist!",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "quick warning to the driver",
+    "def": "You warn a driver about a person on a bike.",
+    "ur": "سائیکل والے سے بچو!",
+    "ex": "\"Mind that cyclist!\" \"I've seen him, thanks.\""
+   }
+  ],
+  "implied": "Short warnings are fine because there is danger. Too many of them make you a back-seat driver, and the answer gets colder each time.",
+  "colls": [
+   "Watch out!",
+   "Look out for that dog!",
+   "Careful, it's icy.",
+   "You're a bit close."
+  ],
+  "pattern": "Mind + noun! = be careful of",
+  "trap": "\"See cycle!\" → \"Watch out, there's a bike!\"",
+  "ask": "Warn a driver about four different dangers, one short phrase each.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-theres-a-space-over-there",
+  "word": "There's a space over there.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "point out a parking place",
+    "def": "You help the driver by showing a free place to park.",
+    "ur": "وہاں ایک جگہ خالی ہے",
+    "ex": "\"There's a space over there, behind the van.\" \"Will we fit?\" \"Just about.\""
+   }
+  ],
+  "implied": "The passenger's proper job. \"Just about\" means yes, but with almost no room left.",
+  "colls": [
+   "Will we fit?",
+   "He's just leaving.",
+   "It's permit holders only.",
+   "Keep going round."
+  ],
+  "pattern": "there's + a space + place",
+  "trap": "\"There is parking\" (the area) and \"there is a space\" (one place) differ. \"Free place is there\" → \"There's a space there\".",
+  "ask": "Help a driver park: say where, how much room there is, and when to stop.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-youre-all-right-on-this-side",
+  "word": "You're all right on this side.",
+  "level": "B1",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "tell a driver there is room",
+    "def": "You tell the driver that nothing will be hit on your side.",
+    "ur": "اس طرف جگہ ہے، آ جاؤ",
+    "ex": "\"Am I going to hit it?\" \"No, you're all right on this side. Keep coming... stop!\""
+   }
+  ],
+  "implied": "British for \"it is safe\". People who guide a driver say \"Keep coming\" and then a clear \"Stop!\" or \"Whoa!\"",
+  "colls": [
+   "Keep coming.",
+   "A bit more.",
+   "Left hand down a bit.",
+   "Whoa, stop there!"
+  ],
+  "pattern": "you're all right / you're fine + place",
+  "trap": "\"Come, come, come\" → \"Keep coming, keep coming\".",
+  "ask": "Guide someone into a tight parking space, step by step.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-can-you-turn-the-heating-down",
+  "word": "Can you turn the heating down?",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "ask to make the car cooler",
+    "def": "You ask someone to make the car less hot.",
+    "ur": "ہیٹر ذرا کم کر دو گے؟",
+    "ex": "\"Can you turn the heating down? I'm boiling.\" \"Sure. Shall I open a window as well?\""
+   }
+  ],
+  "implied": "\"I'm boiling\" and \"I'm freezing\" are normal exaggerations in English and sound friendlier than \"I'm hot\", which can also mean attractive.",
+  "colls": [
+   "Can you turn the music down?",
+   "Do you mind if I open the window?",
+   "Is there any air con?"
+  ],
+  "pattern": "turn something up/down/on/off",
+  "trap": "\"Slow the heater\" → \"Turn the heating down\". \"Close the music\" → \"Turn the music off\".",
+  "ask": "You are cold, the music is loud and the window is open. What three things do you ask?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-are-we-nearly-there-yet",
+  "word": "Are we nearly there yet?",
+  "level": "A2",
+  "register": "informal",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "child asks how long is left",
+    "def": "The famous question of bored children on car journeys.",
+    "ur": "کیا ہم پہنچنے والے ہیں؟",
+    "ex": "\"Are we nearly there yet?\" \"We've only just left the house!\""
+   }
+  ],
+  "implied": "Adults say it as a joke on any long trip or long meeting, copying a child's voice.",
+  "colls": [
+   "How much further is it?",
+   "Another ten minutes.",
+   "We're almost there."
+  ],
+  "pattern": "be nearly there; yet at the end of questions",
+  "trap": "\"Are we reached?\" → \"Are we there yet?\" \"We are reaching\" → \"We're nearly there\".",
+  "ask": "How do you keep children happy on a long drive?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-lets-stop-for-a-break",
+  "word": "Let's stop for a break.",
+  "level": "A2",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "suggest a rest",
+    "def": "You suggest stopping the car to rest.",
+    "ur": "چلو تھوڑی دیر رک کر آرام کرتے ہیں",
+    "ex": "\"Let's stop for a break.\" \"Good idea, I need a coffee and the loo.\""
+   }
+  ],
+  "implied": "The driver often waits for somebody else to say it. Drivers are advised to rest for fifteen minutes every two hours.",
+  "colls": [
+   "stop for petrol",
+   "stop for a coffee",
+   "I need the loo.",
+   "Let's pull in here."
+  ],
+  "pattern": "stop FOR + noun; stop TO + verb",
+  "trap": "\"Stop to drink tea\" = stop driving in order to drink; \"stop drinking tea\" = never drink it again.",
+  "ask": "Where do people stop on the long road between two cities you know?",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ },
+ {
+  "id": "lf-car-driving-i-dont-drink-and-drive",
+  "word": "I don't drink and drive.",
+  "level": "B1",
+  "register": "neutral",
+  "tone": "neutral",
+  "senses": [
+   {
+    "pos": "phrase",
+    "kind": "literal",
+    "gloss": "refuse to drive after alcohol",
+    "def": "You say that you never drive after drinking alcohol.",
+    "ur": "میں نشے میں گاڑی نہیں چلاتا",
+    "ex": "\"Just one before you go?\" \"No thanks, I don't drink and drive.\""
+   }
+  ],
+  "implied": "For a Muslim who does not drink at all, \"I'm driving\" is a complete, easy excuse that no one will question. The \"designated driver\" is the friend who stays sober.",
+  "colls": [
+   "I'm driving, thanks.",
+   "Just a juice for me.",
+   "I'm the designated driver."
+  ],
+  "pattern": "drink and drive; drink-driving (British noun), drunk driving (American)",
+  "trap": "\"I don't drink\" by itself means alcohol, not water or tea.",
+  "ask": "Someone offers you wine at a dinner. Refuse in two different ways.",
+  "syn": [],
+  "opp": [],
+  "link": ""
+ }
+]
